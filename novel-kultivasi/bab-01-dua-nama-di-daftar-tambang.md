@@ -15,6 +15,8 @@ Di luar barak, langit di atas Kekaisaran Dacheng masih biru kelam. Kabut menggan
 
 Qian turun dari tikar tanpa suara. Sendal jeraminya sudah putus sebelah sejak tiga bulan lalu; ia mengikatnya dengan kawat tipis agar tidak benar-benar putus. Kemeja rami abu-abunya lebih besar dari badannya, dulu milik ayahnya. Lengan yang terlalu panjang itu ia gulung sampai tiga kali. Di lehernya tergantung dua keping kayu bertuliskan nama — *tally* buruh yang harus ia tunjukkan kepada juru catat setiap kali masuk shaft.
 
+Wajah anak itu tampan, dan dalam kegelapan barak pagi itu ketampanan itu terlihat lebih jelas daripada kapan pun juga — dahi bersih yang lebar, alis hitam lurus agak tebal, mata gelap berbentuk panjang yang jernih, hidung mancung tegas, dan bibir yang bentuknya jelas meski jarang tersenyum. Debu besi dan kurang tidur memang menempel di kulitnya, rambut hitamnya terpotong tidak rapi oleh pisau kerja dan helaiannya jatuh ke kening, tetapi tulang wajah Qian tidak bisa menyembunyikan apa yang akan tumbuh bersamanya: bukan ketampanan manis, melainkan ketampanan tajam yang kelak akan membuat orang dewasa menoleh dua kali. Qian terbiasa menundukkan wajah justru karena itu. Di tambang, anak yang menarik perhatian terlalu lama jarang mendapat hal baik karena perhatian.
+
 Satu keping bertuliskan **Chen Shou**. Ayahnya.
 Satu keping lagi bertuliskan **Liu Mei**. Ibunya.
 
@@ -22,7 +24,7 @@ Dua nama itu seharusnya sudah mati. Menurut peraturan Tambang Besi Beishan, buru
 
 Tetapi kayu-kayu itu tidak ikut dikubur.
 
-Juru tulis tambang, Tuan Zhou dengan kacamata kacanya yang selalu retak di sudut kiri, menahan keping-keping itu di laci mejanya selama sepekan, lalu menyerahkannya kembali kepada Qian dengan gerakan yang dibuat-buat seperti orang yang sedang beramal.
+Juru tulis tambang, Tuan Zhou, adalah lelaki kecil bungkuk akhir lima puluhan yang bahunya miring karena belasan tahun duduk di meja sempit sambil menulis. Rambutnya menipis dan selalu disisir ke belakang dengan minyak tipis sampai kepalanya mengilap di bawah lampu minyak. Wajahnya pucat oleh ruangan tertutup, pipinya cekung, dan jari tengah serta telunjuk tangan kanannya selalu hitam oleh tinta. Kacamatanya selalu retak di sudut kiri; setiap kali harus membaca lebih dekat, ia mendorong kacamata itu ke atas dengan jari bertinta tersebut — kebiasaan kecil yang sudah dilihat semua buruh tambang bertahun-tahun. Ia menahan keping-keping itu di laci mejanya selama sepekan, lalu menyerahkannya kembali kepada Qian dengan gerakan yang dibuat-buat seperti orang yang sedang beramal.
 
 "Keluarga Chen masih punya utang paku dan beras di kios tambang," kata Tuan Zhou. "Selama utang itu belum lunas, salah satu dari kalian tetap harus bekerja. Kau anak satu-satunya, bukan?"
 
@@ -66,7 +68,7 @@ Ayahnya tidak sempat menghitung.
 
 Qian tidak berpikir tentang itu dengan kata-kata. Tubuhnya yang berpikir. Setiap kali tali penopang di lorong utama shaft berderit dengan bunyi yang sama seperti enam bulan lalu, bahu Qian menegang sendiri. Setiap kali mandor berteriak “runtuh” sebagai lelucon untuk menakuti buruh baru, Qian berhenti bernapas selama tiga detik sebelum ia bisa memaksa dirinya bekerja lagi.
 
-Orang tuanya mati ketika penyangga tua di Shaft Tujuh patah saat shift malam. Ayahnya berada di ujung lorong, mengisi gerobak. Ibunya berlari membawa air untuk suaminya karena peraturan shift malam melarang istri mendekat, dan ibu Qian melanggarnya pembawa air kedua. Juru tulis menulisnya sebagai kecelakaan kerja biasa. Tambang menyebutnya nasib buruk.
+Orang tuanya mati ketika penyangga tua di Shaft Tujuh patah saat shift malam. Ayahnya, lelaki bertangan besar dan selalu menunduk di lorong rendah shaft, berada di ujung lorong mengisi gerobak. Ibunya — perempuan kecil yang tegak, rambutnya selalu disanggul rapat dengan jepit kayu — berlari membawa air untuk suaminya karena peraturan shift malam melarang istri mendekat, dan ibu Qian melanggarnya, menjadi pembawa air kedua. Juru tulis menulisnya sebagai kecelakaan kerja biasa. Tambang menyebutnya nasib buruk.
 
 Qian menyebutnya alasan mengapa dua keping kayu tergantung di lehernya.
 
@@ -76,7 +78,7 @@ Istirahat siang di dalam tambang bukanlah istirahat. Itu hanya jeda untuk makan 
 
 Qian makan pelan-pelan. Ia membelah ubinya menjadi dua. Separuh ia makan sekarang. Separuh lagi ia sembunyikan di dalam lipatan kemeja ayahnya, untuk nanti malam, ketika perutnya terbangun oleh rasa kosong di jam yang tidak diizinkan siapa pun untuk lapar.
 
-Di sampingnya, seorang buruh tua bernama Pak Geng terbatuk-batuk sampai membungkuk dua. Dahak hitam keluar dari mulutnya dan menempel di tanah. Pak Geng sudah bekerja di Beishan selama tiga puluh tahun. Anaknya mati tahun lalu di Shaft Lima. Ia tidak punya siapa-siapa lagi yang bisa menggantikan namanya di daftar, jadi setiap pagi ia datang lebih awal dan pulang paling akhir, seolah jika ia berhenti sejenak, tambang akan lupa ia masih hidup.
+Di sampingnya, seorang buruh tua bernama Pak Geng terbatuk-batuk sampai membungkuk dua. Dahak hitam keluar dari mulutnya dan menempel di tanah. Pak Geng kurus keriput dengan punggung bungkuk permanen dan langkah menyeret; kulit wajah dan tangannya mengeras seperti akar kayu yang lama terendam air, retak-retak di buku jari, dan jenggot tipis putihnya selalu tercukur miring oleh pisau tambang karena tangannya gemetar. Ia sudah bekerja di Beishan selama tiga puluh tahun. Anaknya mati tahun lalu di Shaft Lima. Ia tidak punya siapa-siapa lagi yang bisa menggantikan namanya di daftar, jadi setiap pagi ia datang lebih awal dan pulang paling akhir, seolah jika ia berhenti sejenak, tambang akan lupa ia masih hidup.
 
 "Qian," bisik Pak Geng ketika mandor tidak melihat. "Ubinya... kau mau tukar dengan ini?"
 
@@ -100,7 +102,7 @@ Senja adalah waktu perhitungan.
 
 Di halaman penimbangan di mulut tambang, setiap buruh harus menyerahkan keranjang bijihnya untuk ditimbang di hadapan mandor dan juru catat. Bijih yang kurang dari kuota berarti potongan makanan. Bijih yang terlalu banyak dicurigai menyembunyikan curian.
 
-Mandor Hu Biao berdiri di samping timbangan besar dengan wajah bekas luka bakar di pipi kirinya. Hu Biao bukan orang yang berteriak tanpa sebab. Ia lebih berbahaya dari itu: ia diam, menghitung, dan mengingat setiap wajah. Buruh-buruh memanggilnya Mandor Hu bukan karena hormat, melainkan karena nama lengkapnya terlalu jarang diucapkan di mulut tambang untuk terasa aman.
+Mandor Hu Biao berdiri di samping timbangan besar. Tubuhnya kekar berotot kerja tambang, bahu dan lengannya menekan rompi kulit cokelat kusam yang tergantung sabuk besar berisi cincin kunci dan cambuk pendek yang jarang ia sentuh. Luka bakar di pipi kirinya menarik kulit wajahnya dari tulang pipi sampai rahang dan menghilangkan sebagian alis kirinya, membuat satu sisinya tampak lebih tua dan mata kirinya menyipit; hanya alis kanannya yang terangkat ketika ia menatap orang, seolah separuh wajahnya selalu sedang menahan vonis. Hu Biao bukan orang yang berteriak tanpa sebab. Ia lebih berbahaya dari itu: ia diam, menghitung, dan mengingat setiap wajah. Buruh-buruh memanggilnya Mandor Hu bukan karena hormat, melainkan karena nama lengkapnya terlalu jarang diucapkan di mulut tambang untuk terasa aman.
 
 "Chen Qian. Keranjangmu."
 
@@ -132,7 +134,7 @@ Qian menatap pedang-pedang itu tanpa berkedip.
 
 Ia tidak pernah menyentuh pedang sebelumnya. Di Beishan, buruh tambang dilarang memegang pedang sekte dengan hukuman potongan jari. Pedang adalah barang dunia lain: dunia orang yang boleh makan nasi putih, bukan bubur encer; dunia orang yang namanya tidak perlu digantikan anaknya sendiri.
 
-Rombongan itu berhenti di halaman penimbangan. Seorang pengelola tambang dari sekte turun dari kuda. Pria paruh baya bernama Yan Qingshan, pengawas urusan dalam Tambang Besi Beishan, mengenakan jubah biru bersih yang membuat semua buruh tampak lebih kotor hanya dengan berdiri di dekatnya.
+Rombongan itu berhenti di halaman penimbangan. Seorang pengelola tambang dari sekte turun dari kuda. Yan Qingshan, pengawas urusan dalam Tambang Besi Beishan, adalah lelaki paruh baya akhir empat puluhan berwajah lonjong pucat bersih, dengan jenggot tipis terpelihara rapi di dagu dan rambut disanggul biru tua memakai tusuk kayu sederhana. Jubah birunya bersih tanpa setetes pun debu tambang, sepatu kainnya berkilau baru, dan tangannya yang halus tidak menunjukkan kapalan kerja gunung mana pun — seluruh penampilannya membuat semua buruh tampak lebih kotor hanya dengan berdiri di dekatnya, seolah ia datang dari dunia di atas tambang dan akan kembali ke sana sebelum senja.
 
 Yan Qingshan membuka gulungan kertas yang dibawanya. Ia membaca tanpa ekspresi, lalu mengangkat mata ke arah kerumunan buruh yang kini berlutut setengah hati.
 
@@ -142,7 +144,7 @@ Kerumunan bergemuruh pelan. Bagi buruh Beishan, menjadi murid luar sekte adalah 
 
 "Malam ini," lanjut Yan Qingshan, "seorang anak telah melakukan pelanggaran di Shaft Tujuh. Bijih hilang dari timbangan. Kerusakan penyangga diduga disembunyikan. Menurut peraturan tambang, pencuri bijih urat-dalam dihukum kerja di shaft terdalam sampai mati — atau, jika pengelola berkenan, ia dapat menebus nyawanya dengan menjadi murid luar dan melayani sekte selama sepuluh tahun tanpa upah."
 
-Mata Yan Qingshan bergerak lambat melintasi wajah-wajah kotor sampai berhenti tepat pada seorang anak kurus dengan kemeja terlalu besar dan dua keping kayu di lehernya.
+Mata Yan Qingshan bergerak lambat melintasi wajah-wajah kotor sampai berhenti tepat pada seorang anak kurus tampan dengan kemeja terlalu besar dan dua keping kayu di lehernya — wajah yang, jika dibersihkan dari debu tambang, sama sekali tidak pantas berada di barisan buruh.
 
 "Chen Qian," katanya. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu satu nyawa sebagai gantinya. Sekarang pilih."
 
