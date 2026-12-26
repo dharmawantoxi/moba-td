@@ -187,7 +187,7 @@ Yan Qingshan membuka gulungan kertas. Ia membaca tanpa ekspresi. Lalu ia mengang
 
 Yan Qingshan memang sudah membawa daftar anak tambang untuk tahun ini sejak pagi. Sekte membutuhkan anak-anak itu. Anak tambang sudah tahu jalan shaft. Mereka kuat bekerja di tempat sempit. Mereka juga murah. Sekte tidak perlu membayar mereka selama sepuluh tahun.
 
-Pencurian Qian membuat segalanya lebih mudah bagi sekte. Sekte tidak perlu membujuk keluarga Qian. Sekte cukup memakai peraturan tambang. Qian bersalah. Sekte boleh mengambil nyawanya. Atau sekte boleh memakai nyawa itu sebagai pekerja selama sepuluh tahun.
+Pencurian Qian membuat segalanya lebih mudah bagi sekte. Qian tidak punya keluarga lagi. Ayah dan ibunya sudah mati. Tidak ada orang yang bisa menolak untuknya. Sekte cukup memakai peraturan tambang. Qian bersalah. Sekte boleh mengambil nyawanya. Atau sekte boleh memakai nyawa itu sebagai pekerja selama sepuluh tahun.
 
 Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya jalan keluar dari tambang selain mati.
 
@@ -207,7 +207,11 @@ Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, ia mencuri biji
 
 Qian mengerti satu hal. Pilihan yang diberikan kepadanya bukan pilihan yang bebas.
 
-Menjadi murid luar bukan hadiah. Itu hanya cara lain untuk memakai tenaganya. Di tambang, ia akan mati bekerja di shaft terdalam. Di sekte, ia akan bekerja sepuluh tahun tanpa upah. Bedanya hanya satu. Di sekte, ia diberi makan dan diajari pedang. Setelah sepuluh tahun, nyawanya menjadi milik sekte sepenuhnya.
+Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada dikirim ke shaft terdalam untuk mati. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat jalan keluar dari gunung ini.
+
+Tetapi kesempatan itu datang dengan harga. Ia harus bekerja untuk sekte selama sepuluh tahun tanpa upah. Sekte juga mendapat untung. Sekte mendapat pekerja murah yang sudah tahu jalan shaft dan kuat bekerja di tempat sempit.
+
+Jadi tawaran itu baik bagi Qian karena menyelamatkan nyawanya. Tawaran itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
 
 Sekte Lingjian memegang hidupnya. Sekte itu yang menentukan ia boleh hidup sebagai apa.
 
