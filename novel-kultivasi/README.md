@@ -29,6 +29,7 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: alur rinci Bab 1–100, era wuxia 1000 bab, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Bab 1 — Dua Nama di Daftar Tambang (2246 kata) |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
+| [`bab-02-tebusan-nyawa.md`](./bab-02-tebusan-nyawa.md) | Bab 2 — Tebusan Nyawa (2001 kata) |
 
 ## Aturan penting proyek
 
