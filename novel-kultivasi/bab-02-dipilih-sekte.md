@@ -1,8 +1,8 @@
-# Bab 2 — Tebusan Nyawa
+# Bab 2 — Dipilih Sekte
 
 ---
 
-Lonceng hukuman masih berbunyi di menara tambang.
+Lonceng panggilan resmi sekte masih berbunyi di menara tambang.
 
 Yan Qingshan menunggu jawaban Qian.
 
@@ -19,17 +19,17 @@ Suara Qian pelan. Tetapi Yan Qingshan mendengarnya dengan jelas.
 
 Yan membuka gulungan kertas kedua. Ia membentangkan kertas itu di atas meja penimbangan.
 
-"Ini perjanjian tebusan nyawa," kata Yan. "Baca. Atau dengarkan saya bacakan."
+"Ini perjanjian murid luar," kata Yan. "Baca. Atau dengarkan saya bacakan."
 
 Qian tidak bisa membaca huruf dengan baik. Ia hanya bisa mengenali beberapa huruf di papan tambang. Jadi Qian mendengarkan.
 
 Yan membacakan isi kertas itu dengan suara datar.
 
-Pertama, Qian menjadi murid luar Sekte Lingjian mulai malam ini.
+Pertama, Qian diangkat menjadi murid luar Sekte Lingjian mulai malam ini karena catatan kerjanya yang baik.
 Kedua, Qian melayani sekte selama sepuluh tahun.
 Ketiga, Qian tidak mendapat upah selama sepuluh tahun.
 Keempat, Qian harus mematuhi semua peraturan sekte.
-Kelima, jika Qian melanggar peraturan berat, sekte boleh mengirimnya kembali ke shaft terdalam.
+Kelima, jika Qian melanggar peraturan berat atau gagal ujian murid luar, sekte boleh membatalkan posisinya dan mengirimnya kembali ke tambang.
 
 "Apakah kau setuju?" tanya Yan.
 
@@ -105,7 +105,7 @@ Fang Lie adalah lelaki pertengahan umur dengan rahang keras dan alis tebal. Ramb
 
 Fang Lie menatap Qian dari atas sampai bawah.
 
-"Kau anak tambang yang mencuri bijih?" tanya Fang Lie.
+"Kau anak tambang yang hasil keranjangnya paling berat di Shaft Tujuh?" tanya Fang Lie.
 
 "Benar," jawab Qian.
 
@@ -161,7 +161,7 @@ Murid luar yang tidur di ranjang sebelah adalah anak berusia lima belas tahun da
 
 "Chen Qian," jawab Qian.
 
-Guo Ping menatap wajah Qian cukup lama. Lalu ia berkata pelan, "Kau anak tambang yang mencuri bijih itu?"
+Guo Ping menatap wajah Qian cukup lama. Lalu ia berkata pelan, "Kau anak tambang yang dipromosikan karena kerja terbaik itu?"
 
 "Benar."
 

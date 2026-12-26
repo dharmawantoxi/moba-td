@@ -119,7 +119,7 @@ Putra pemimpin Sekte Lingjian. Karena iri setelah Qian memenangkan Turnamen Tuju
 
 ### Pemimpin Sekte Lingjian
 
-Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Rasa *tebusan nyawa* yang dulu membuatnya menerima Qian sebagai murid luar berubah menjadi keheningan yang membunuh.
+Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Kesempatan promosi yang dulu diberikan kepadanya sebagai murid luar berubah menjadi keheningan yang membunuh.
 
 ### Shen Qingyuan
 
@@ -130,7 +130,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 Ringkas, versi rinci ada di roadmap:
 
 1. Qian yang yatim bekerja di Tambang Besi Beishan menggantikan orang tuanya.
-2. Kesepakatan **tebusan nyawa**: menjadi murid luar Sekte Lingjian atau mati.
+2. Promosi karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian ditawari menjadi murid luar dengan kewajiban layanan sepuluh tahun sebagai jalan keluar dari daftar buruh tambang.
 3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
 4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
 5. Luo Tian iri dan memfitnahnya mencuri manual/bijih. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.

@@ -127,7 +127,7 @@ Keadaan tambang mengajarkan Qian satu hal. Anak yang terlalu baik hati akan cepa
 
 ---
 
-Pada sore hari, semua buruh harus menimbang bijihnya. Bijih yang kurang dari kuota akan mengurangi makanan buruh itu. Bijih yang terlalu banyak akan dicurigai sebagai curian.
+Pada sore hari, semua buruh harus menimbang bijihnya. Bijih yang kurang dari kuota akan mengurangi makanan buruh itu. Bijih yang melebihi kuota akan dicatat baik oleh juru tulis di buku catatan kerja.
 
 Mandor Hu Biao berdiri di samping timbangan besar. Tubuhnya kekar. Lengan dan bahunya besar karena kerja tambang. Ia memakai rompi kulit cokelat. Di sabuknya tergantung cincin kunci dan cambuk pendek.
 
@@ -139,25 +139,23 @@ Hu Biao tidak banyak bicara. Ia tidak berteriak tanpa alasan. Ia diam, menghitun
 
 Qian menyeret keranjang pertamanya ke timbangan. Di dalamnya ada bijih merah cokelat.
 
-Hu Biao menatap jarum timbangan. Lalu ia menatap Qian.
+Hu Biao menatap jarum timbangan. Lalu ia menatap Qian lagi.
 
-"Kurang dua jin dari kuota irisan tipis."
+"Lebih tiga jin dari kuota irisan tipis."
 
-Halaman mendadak senyap. Buruh lain berhenti bergerak. Mereka pura-pura memeriksa keranjang mereka.
+Halaman mendadak senyap. Buruh lain menoleh kepada Qian. Seorang anak berumur dua belas tahun baru saja melewati kuota celah tersulit di Shaft Tujuh.
 
-Qian tahu kenapa keranjangnya kurang. Siang tadi, ia memindahkan segenggam kecil bijih merah terbaik ke dalam kantong dalam kemejanya.
+"Bagaimana bisa?" tanya Hu Biao.
 
-Ia mencuri bijih itu. Ia ingin menukarnya di Tieyuan. Segenggam bijih itu bisa ditukar dengan buku bekas. Bisa juga ditukar dengan obat batuk untuk Pak Geng. Atau bisa ia simpan untuk membeli pisau kecil miliknya sendiri.
+Qian menunduk. "Saya tidak mengobrol siang tadi, Mandor. Saya kembali ke celah itu setelah makan. Saya bekerja terus sampai keranjang penuh."
 
-Qian mencuri dari tambang yang membunuh orang tuanya. Ia tidak merasa seperti pencuri besar. Ia hanya merasa sedang mengambil kembali sedikit dari gunung yang sudah mengambil segalanya.
+Hu Biao terdiam sejenak. Lalu ia mengangguk sekali.
 
-Tetapi perasaan itu tidak berguna di depan timbangan.
+Tuan Zhou membuka buku catatan kerja. Ia membalik halaman dengan jarinya yang hitam oleh tinta.
 
-"Mandor, celah di ujung barat menyempit lagi," kata Qian pelan. "Batu penutupnya keras. Saya sudah—"
+"Sudah tiga bulan," kata Tuan Zhou. "Anak ini selalu paling banyak hasilnya di irisan tipis. Tidak pernah hilang alat. Tidak pernah terlambat. Tidak pernah dihukum."
 
-Hu Biao memotong ucapannya. "Semua orang keras. Kuota tidak peduli keras atau lunak."
-
-Qian menunduk. Ia sudah menyiapkan alasan lain. Ia ingin bilang pahatnya patah. Ia ingin bilang waktunya hilang untuk menolong buruh lain.
+Hu Biao berkata pelan, "Benar. Anak ini bekerja baik."
 
 Tetapi lonceng kecil di menara tambang berbunyi dua kali.
 
@@ -183,38 +181,40 @@ Jubah Yan Qingshan biru dan bersih. Tidak ada debu tambang di bajunya. Sepatu ka
 
 Yan Qingshan membuka gulungan kertas. Ia membaca tanpa ekspresi. Lalu ia mengangkat mata kepada buruh-buruh yang berlutut setengah hati.
 
-"Setiap tahun," katanya dengan suara keras, "Sekte Lingjian menerima sejumlah kecil anak tambang sebagai murid luar dengan tebusan nyawa. Mereka yang terpilih akan keluar dari daftar buruh. Mereka akan belajar pedang. Mereka akan makan dari dapur sekte."
+"Setiap tahun," katanya dengan suara keras, "Sekte Lingjian memberi kesempatan kepada sejumlah kecil anak tambang untuk menjadi murid luar. Mereka yang terpilih akan keluar dari daftar buruh. Mereka akan belajar pedang. Mereka akan makan dari dapur sekte."
 
 Yan Qingshan memang sudah membawa daftar anak tambang untuk tahun ini sejak pagi. Sekte membutuhkan anak-anak itu. Anak tambang sudah tahu jalan shaft. Mereka kuat bekerja di tempat sempit. Mereka juga murah. Sekte tidak perlu membayar mereka selama sepuluh tahun.
 
-Pencurian Qian membuat segalanya lebih mudah bagi sekte. Qian tidak punya keluarga lagi. Ayah dan ibunya sudah mati. Tidak ada orang yang bisa menolak untuknya. Sekte cukup memakai peraturan tambang. Qian bersalah. Sekte boleh mengambil nyawanya. Atau sekte boleh memakai nyawa itu sebagai pekerja selama sepuluh tahun.
+Tetapi tahun ini, hanya satu nama yang jelas paling baik catatannya. Nama itu adalah nama Qian. Tuan Zhou sudah menunjukkan catatan kerja Qian selama tiga bulan. Mandor Hu juga sudah membenarkannya di depan semua orang.
+
+Qian tidak punya keluarga lagi. Ayah dan ibunya sudah mati. Tidak ada orang yang bisa menolak untuknya. Karena itu Yan Qingshan datang sendiri hari ini untuk memberikan kesempatan itu kepada Qian.
 
 Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya jalan keluar dari tambang selain mati.
 
-Yan Qingshan melanjutkan, "Malam ini, seorang anak telah melanggar peraturan di Shaft Tujuh. Bijih hilang dari timbangan. Kerusakan penyangga diduga disembunyikan. Menurut peraturan tambang, pencuri bijih urat-dalam dihukum kerja di shaft terdalam sampai mati. Atau, ia boleh menebus nyawanya menjadi murid luar dan melayani sekte selama sepuluh tahun tanpa upah."
+Yan Qingshan melanjutkan, "Menurut catatan Tuan Zhou dan laporan Mandor Hu, Chen Qian adalah anak tambang dengan hasil kerja irisan tipis terbaik di Shaft Tujuh. Karena kerja baik itu, Sekte Lingjian memberi dia kesempatan menjadi murid luar. Ia harus melayani sekte selama sepuluh tahun tanpa upah. Jika ia menolak, ia tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas."
 
 Mata Yan Qingshan bergerak pelan melintasi wajah buruh-buruh. Lalu mata itu berhenti pada Qian.
 
 Qian adalah anak kurus yang tampan. Ia memakai kemeja kebesaran dan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang. Tetapi jika wajah itu dibersihkan, wajah itu sama sekali tidak pantas berada di barisan buruh.
 
-"Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu satu nyawa sebagai gantinya. Sekarang pilih."
+"Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu jalan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
 
-Lonceng menara berbunyi lagi. Bunyi itu bunyi hukuman.
+Lonceng menara berbunyi lagi. Bunyi itu bunyi panggilan resmi sekte.
 
 Qian menatap pedang murid-murid sekte. Ia menatap Mandor Hu yang menyingkir memberi jalan. Ia menatap dua keping kayu di dadanya.
 
-Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, ia mencuri bijih untuk pertama kalinya.
+Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, kerja kerasnya selama enam bulan akhirnya dilihat orang.
 
-Qian mengerti satu hal. Pilihan yang diberikan kepadanya bukan pilihan yang bebas.
+Qian mengerti satu hal. Pilihan yang diberikan kepadanya memang pilihan. Tetapi pilihan itu tidak sepenuhnya bebas.
 
-Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada dikirim ke shaft terdalam untuk mati. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat jalan keluar dari gunung ini.
+Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat jalan keluar dari gunung ini.
 
 Tetapi kesempatan itu datang dengan harga. Ia harus bekerja untuk sekte selama sepuluh tahun tanpa upah. Sekte juga mendapat untung. Sekte mendapat pekerja murah yang sudah tahu jalan shaft dan kuat bekerja di tempat sempit.
 
-Jadi tawaran itu baik bagi Qian karena menyelamatkan nyawanya. Tawaran itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
+Jadi promosi itu baik bagi Qian karena membuka jalan keluar hidupnya. Promosi itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
 
-Sekte Lingjian memegang hidupnya. Sekte itu yang menentukan ia boleh hidup sebagai apa.
+Kerja baik Qian membuka pintu. Tetapi pintu itu tetap milik Sekte Lingjian.
 
 ---
 
-*Bersambung — Bab 2: Tebusan Nyawa*
+*Bersambung — Bab 2: Dipilih Sekte*

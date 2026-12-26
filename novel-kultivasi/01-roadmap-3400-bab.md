@@ -8,12 +8,12 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 ## Bagian I — Wuxia (±1000 bab)
 
-### Era 1: Tambang & Tebusan Nyawa (Bab 1–35)
+### Era 1: Tambang & Promosi (Bab 1–35)
 
 Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan Tambang Besi Beishan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
 
 - Kehidupan buruh tambang dan status yatim yang tidak punya pelindung.
-- Kesepakatan tebusan nyawa dengan Sekte Lingjian: menjadi murid luar atau mati.
+- Promosi karena kerja terbaik: Qian ditawari menjadi murid luar dengan kewajiban layanan sepuluh tahun. Jika menolak, ia tetap menjadi buruh tambang.
 - Transisi dari buruh tambang menjadi murid formal dengan aturan sekte yang kejam.
 
 *Tambang hanya panggung awal era ini. Begitu Qian resmi menjadi murid Lingjian, cerita segera bergerak ke latihan, sekte, dan jianghu.*
@@ -94,4 +94,4 @@ Jumlah bab per Langit boleh bergeser ratusan bab mengikuti kebutuhan cerita, asa
 
 ## Catatan Produksi
 
-Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → tebusan nyawa Lingjian → turnamen → fitnah Luo Tian → dantian hancur ±Bab 100 → bertemu Xie San saat pelarian → jianghu panjang → puncak wuxia → Saptaloka → ending tertutup.
+Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → dantian hancur ±Bab 100 → bertemu Xie San saat pelarian → jianghu panjang → puncak wuxia → Saptaloka → ending tertutup.
