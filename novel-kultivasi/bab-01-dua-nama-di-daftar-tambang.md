@@ -9,7 +9,7 @@ Lonceng tambang berdentang sebelum fajar, dan Chen Qian membuka mata di kegelapa
 
 Ia tidak langsung bangun. Anak berusia dua belas tahun itu berbaring di tikar tipis di antara puluhan buruh lain, mendengarkan napas mereka yang tersengal, mendengarkan kayu barak berkeretak oleh dingin Pegunungan Beishan, dan menghitung dalam hati berapa banyak dari mereka yang hari ini tidak akan naik kembali dari perut gunung.
 
-Hitungan itu tidak pernah sama dua hari berturut-turut. Itulah satu-satunya hal yang bisa ia andalkan dari tambang.
+Dan jumlah orang yang tidak kembali itu tidak pernah sama dua hari berturut-turut — ada hari tanpa kematian sama sekali, ada hari Shaft Tujuh mengambil tiga nyawa sekaligus. Itulah satu-satunya hal yang bisa ia andalkan dari tambang.
 
 Di luar barak, langit di atas Kekaisaran Dacheng masih biru kelam. Kabut menggantung di lereng-lereng Beishan seperti asap tungku raksasa. Di mulut tambang, obor-obor sudah menyala lebih dulu daripada matahari. Dari kejauhan, Tambang Besi Beishan terlihat seperti luka yang menganga di kaki gunung — mulut hitam selebar rumah, dijaga menara kayu, pagar bambu tajam, dan panji biru tua Sekte Lingjian yang berkibar lesu tanpa angin.
 
