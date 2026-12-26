@@ -350,6 +350,8 @@ Apakah pedang kayu ini akan menjadi jalan keluarnya dari tambang.
 
 Atau hanya jalan memutar yang membawanya kembali ke shaft yang sama.
 
+Qian menatap pedang kayunya yang melengkung itu. Ia tidak takut pada pedang itu. Ia takut pada kata yang akan diucapkan Fang Zheng pagi ini.
+
 ---
 
 *Bersambung — Bab 4: Ujian Bulan Pertama*
