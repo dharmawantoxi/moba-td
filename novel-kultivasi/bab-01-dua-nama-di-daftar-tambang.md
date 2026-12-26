@@ -185,6 +185,10 @@ Yan Qingshan membuka gulungan kertas. Ia membaca tanpa ekspresi. Lalu ia mengang
 
 "Setiap tahun," katanya dengan suara keras, "Sekte Lingjian menerima sejumlah kecil anak tambang sebagai murid luar dengan tebusan nyawa. Mereka yang terpilih akan keluar dari daftar buruh. Mereka akan belajar pedang. Mereka akan makan dari dapur sekte."
 
+Yan Qingshan memang sudah membawa daftar anak tambang untuk tahun ini sejak pagi. Sekte membutuhkan anak-anak itu. Anak tambang sudah tahu jalan shaft. Mereka kuat bekerja di tempat sempit. Mereka juga murah. Sekte tidak perlu membayar mereka selama sepuluh tahun.
+
+Pencurian Qian membuat segalanya lebih mudah bagi sekte. Sekte tidak perlu membujuk keluarga Qian. Sekte cukup memakai peraturan tambang. Qian bersalah. Sekte boleh mengambil nyawanya. Atau sekte boleh memakai nyawa itu sebagai pekerja selama sepuluh tahun.
+
 Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya jalan keluar dari tambang selain mati.
 
 Yan Qingshan melanjutkan, "Malam ini, seorang anak telah melanggar peraturan di Shaft Tujuh. Bijih hilang dari timbangan. Kerusakan penyangga diduga disembunyikan. Menurut peraturan tambang, pencuri bijih urat-dalam dihukum kerja di shaft terdalam sampai mati. Atau, ia boleh menebus nyawanya menjadi murid luar dan melayani sekte selama sepuluh tahun tanpa upah."
@@ -201,7 +205,11 @@ Qian menatap pedang murid-murid sekte. Ia menatap Mandor Hu yang menyingkir memb
 
 Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, ia mencuri bijih untuk pertama kalinya.
 
-Qian mengerti satu hal. Pilihan yang diberikan kepadanya bukan pilihan yang bebas. Sekte Lingjian memegang hidupnya. Sekte itu yang menentukan ia boleh hidup sebagai apa.
+Qian mengerti satu hal. Pilihan yang diberikan kepadanya bukan pilihan yang bebas.
+
+Menjadi murid luar bukan hadiah. Itu hanya cara lain untuk memakai tenaganya. Di tambang, ia akan mati bekerja di shaft terdalam. Di sekte, ia akan bekerja sepuluh tahun tanpa upah. Bedanya hanya satu. Di sekte, ia diberi makan dan diajari pedang. Setelah sepuluh tahun, nyawanya menjadi milik sekte sepenuhnya.
+
+Sekte Lingjian memegang hidupnya. Sekte itu yang menentukan ia boleh hidup sebagai apa.
 
 ---
 
