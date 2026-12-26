@@ -30,6 +30,7 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Bab 1 — Dua Nama di Daftar Tambang (2256 kata) |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`bab-02-dipilih-sekte.md`](./bab-02-dipilih-sekte.md) | Bab 2 — Dipilih Sekte (2023 kata) |
+| [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (1989 kata) |
 
 ## Aturan penting proyek
 
