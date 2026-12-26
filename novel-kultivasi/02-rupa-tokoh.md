@@ -116,3 +116,23 @@ Chen Shou, ayah Qian, diingat Qian sebagai lelaki yang tangannya lebih besar dar
 Liu Mei, ibunya, diingat Qian sebagai perempuan yang lebih kecil dan lebih tegak daripada kebanyakan istri buruh. Rambut hitamnya selalu disanggul rapat dengan jepit kayu. Tangannya ramping tetapi kuat; ia bisa memikul dua ember air melewati jalan tambang tanpa menumpahkannya. Ia adalah orang yang melanggar peraturan shift malam untuk membawakan air kepada suaminya — pelanggaran kecil yang membunuhnya bersama runtuhan itu. Dalam ingatan Qian, ibunya tidak menangis saat pamit bekerja; ia hanya merapikan kerah kemeja suaminya, mengambil embernya, dan berjalan ke mulut shaft seperti orang yang melakukan hal yang paling biasa di dunia.
 
 Keduanya tidak pernah muncul kembali sebagai tokoh hidup dalam cerita sesudah Bab 1. Mereka hidup di novel ini dengan cara yang lebih menyakitkan: sebagai dua nama yang tergantung di leher seorang anak, sebagai utang yang diwariskan, dan sebagai alasan mengapa Chen Qian tidak punya siapa pun yang membelanya ketika Sekte Lingjian memfitnahnya.
+
+---
+
+## 11. Guo Ping
+
+**Murid luar dari Tieyuan yang bahunya lebar dan bicaranya langsung.**
+
+Guo Ping berumur lima belas tahun. Tubuhnya lebih besar daripada Chen Qian, bahunya lebar, lengannya kuat oleh kerja ladang, bukan kerja tambang. Wajahnya bulat dengan pipi yang masih muda, alisnya tidak tebal, dan matanya jernih seperti anak desa yang belum banyak berbohong. Rambut hitamnya dipotong pendek dan selalu terlihat terburu-buru. Pakaian murid luarnya sama seperti pakaian Qian, tetapi di tubuh Guo Ping pakaian itu terlihat lebih pas karena badannya lebih besar. Ia adalah anak pertama yang berbicara baik kepada Qian di barak murid luar, dan ia memperingatkan Qian dengan cara yang sama langsungnya seperti ia berbicara.
+
+## 12. Fang Lie
+
+**Pengurus halaman murid luar dengan rahang keras dan alis tebal.**
+
+Fang Lie adalah lelaki pertengahan umur yang mengatur tugas harian murid luar Sekte Lingjian. Rambutnya disanggul hitam. Jubah abu-abu sektenya selalu rapi, dan sabuk kain cokelatnya selalu terikat kencang. Rahangnya keras, alisnya tebal, dan tangannya kurus tetapi kuat. Ia bukan guru pedang. Ia adalah orang yang memastikan semua murid luar makan, bekerja, dan tidak kabur. Fang Lie menilai orang pertama kali dari kejujurannya: anak yang berbohong di hari pertama akan selalu ia awasi.
+
+## 13. Fang Zheng
+
+**Instruktur murid luar berjenggot pendek beruban yang mengajar dengan tongkat kayu.**
+
+Fang Zheng adalah instruktur latihan murid luar. Ia lebih tua daripada Fang Lie. Jenggot pendeknya sudah beruban. Matanya tajam dan tenang. Ia selalu membawa tongkat kayu untuk mengetuk kaki atau pergelangan murid yang salah posisi. Ia tidak berteriak dan tidak memuji berlebihan. Gerakannya sendiri lambat, bersih, dan tepat — ia memperagakan Jurus Pertama Pedang Lingjian dengan pedang kayu seolah pedang itu pedang asli. Murid luar menghormatinya bukan karena takut, melainkan karena ia tidak pernah mengajarkan sesuatu yang tidak bisa ia lakukan sendiri.
