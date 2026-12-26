@@ -1,0 +1,164 @@
+# Bible Final: LANGIT KEDUA
+
+Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah dipilih penulis; detail kecil yang masih bertanda *usulan bible* boleh dipoles, tetapi tidak boleh mengubah keputusan besar tanpa revisi eksplisit.
+
+---
+
+## 1. Keputusan Terkunci
+
+| Aspek | Keputusan |
+|---|---|
+| Judul | *Langit Kedua* |
+| Skala | 3000+ bab, target ±3400 bab |
+| Panjang bab | 2000–3000 kata per bab |
+| Nada | Dark & brutal realistis |
+| Transisi genre | Wuxia ±1000 bab → xianxia Saptaloka |
+| Fase wuxia | Tiongkok klasik **fiktif** (bukan Shaolin/Wudang asli) |
+| Fase xianxia | Sanskrit penuh, **buatan** untuk Saptaloka |
+| Dunia atas | 7 Langit bertingkat, pembagian bab per Langit **fleksibel** |
+| Tokoh utama | Chen Qian, mulai umur 12 tahun |
+| Sifat | Anti-hero, dibentuk oleh keadaan; garis moral terkikis saat naik ke langit |
+| Pendamping | Mayoritas sendirian; guru datang-pergi, romance tipis |
+| Senjata sejati | Selalu pedang (wuxia & xianxia), tetapi mahir senjata lain/tangan kosong |
+| Ending | Tertutup di Langit Ketujuh |
+
+## 2. Premis
+
+Di dunia fana, ilmu tertinggi yang dikenal manusia adalah martial arts jianghu: tenaga dalam, meridian, langkah ringan, dan pedang. Tidak ada yang terbang ke langit.
+
+Chen Qian membuktikan sebaliknya dengan cara paling mahal. Setelah mencapai puncak wuxia, batas dunia fana terbuka — dan di atasnya ada Saptaloka, tujuh lapis dunia kultivator dengan bahasa dan hukumnya sendiri.
+
+Judul *Langit Kedua* adalah pertanyaan yang digantung sampai akhir: jika ada Langit Kedua, ada berapa langit yang disembunyikan, dan siapa yang menyusunnya?
+
+## 3. Nada & Aturan Dark Brutal
+
+- Kemenangan selalu berbayar: luka, kehilangan, keretakan meridian/dantian, nama baik, atau orang yang ditinggalkan.
+- Membunuh adalah peristiwa berat, bukan efek suara. Chen Qian membunuh sebagai anti-hero bentukan keadaan, bukan sebagai pendekar suci dan bukan sebagai penjahat kartun.
+- Tidak ada kekuatan gratis dan tidak ada guru kuat yang memberi kultivasi cuma-cuma. Xie San/Devan rusak mental, datang-pergi, dan ajarannya hanya membuka jalan; Qian yang berjalan.
+- Garis moral Qian **terkikis** seiring naik Saptaloka: di fana ia masih punya batas, di langit batas itu makin diuji dan makin mahal.
+- Setiap kenaikan besar meninggalkan bekas permanen pada tubuh atau hidupnya.
+
+## 4. Dunia Fase Wuxia — Tiongkok Klasik Fiktif
+
+Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte utama menjadi Shaolin, Wudang, Emei, Huashan, Kunlun, atau institusi nyata lain sebagai sekte fiksi cerita.
+
+- **Zhongyuan** — daratan jianghu di dunia fana.
+- **Kekaisaran Dacheng** — kerajaan fana, ibu kota **Shengjing**.
+- **Pegunungan Beishan** — wilayah utara tempat Tambang Besi Beishan berada.
+- **Tambang Besi Beishan** — tambang bijih besi milik Sekte Lingjian. **Hanya latar masa kecil Chen Qian, bukan tema semua novel.**
+- **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
+- **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
+- **Turnamen Tujuh Sekte** — turnamen pedang besar antar-sekte di Zhongyuan; kemenangan Qian di sini membuatnya terkenal.
+
+## 5. Dunia Fase Xianxia — Saptaloka
+
+Setelah transisi, penulis meninggalkan gaya Tiongkok untuk dunia atas. Penghuni Saptaloka memakai nama dan istilah **Sanskrit penuh buatan** untuk dunia mereka. Orang fana menyebutnya Tujuh Langit; orang Saptaloka menyebut kumpulan lapisannya **Saptaloka** (*usulan bible*: nama per lapis memakai ordinal Sanskrit buatan):
+
+| Lapis | Nama Saptaloka (usulan) | Fungsi cerita |
+|---|---|---|
+| Langit Pertama | Prathama-loka | Gerbang xianxia; Qian belajar ia bukan apa-apa di sini |
+| Langit Kedua | Dwitiya-loka | Saga inti judul |
+| Langit Ketiga | Tritiya-loka | Misteri susunan langit terbuka |
+| Langit Keempat | Caturtha-loka | Kebenaran Devan mulai pecah |
+| Langit Kelima | Pancama-loka | Harga moral anti-hero mencapai titik kritis |
+| Langit Keenam | Sastha-loka | Segel asal Saptaloka terlihat |
+| Langit Ketujuh | Saptama-loka | Final tertutup: asal-usul langit & buronan Devan terjawab |
+
+Istilah, nama orang, dan nama tempat di Saptaloka memakai bunyi Sanskrit buatan. Bukan ajaran agama nyata dan bukan pakem Hindu asli.
+
+## 6. Sistem Wuxia — 9 Lapis
+
+Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaikan terasa lambat dalam ±1000 bab (*nama lapis adalah usulan bible, struktur 9 lapisnya terkunci*):
+
+| Lapis | Istilah | Makna |
+|---|---|---|
+| 1 | Lian Ti | Melatih tubuh — kulit, otot, fondasi fisik |
+| 2 | Tong Jin | Menembus tendon — kekuatan tersalur |
+| 3 | Duan Gu | Menempa tulang — tubuh tahan pukul |
+| 4 | Xue Yong | Darah mengalir — sirkulasi & daya tahan |
+| 5 | Nei Xi | Napas dalam awal — tenaga dalam tipis, dantian mulai terbentuk |
+| 6 | Tong Mai | Meridian terbuka — jurus bisa dilepas |
+| 7 | Hua Jin | Mengubah tenaga — tenaga dalam keluar dari tubuh |
+| 8 | Yin Jin | Tenaga tersembunyi — tenaga dipadatkan & dikendalikan |
+| 9 | Dian Feng | Puncak — wuxia tertinggi manusia fana |
+
+Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan di ±Bab 100 pada kisaran masa akhir Lapis 4–5; jalan bangkitnya sesudah itu adalah inti era jianghu yang panjang.
+
+## 7. Sistem Xianxia — Tahap Sanskrit Buatan
+
+Tahap kultivasi Saptaloka adalah kreasi bunyi Sanskrit (*usulan bible*), besarnya kira-kira 7 tahap mengikuti pendakian antar-loka. Tahap bukan angka game; setiap tahap mengubah tubuh, umur, dan cara bertarung:
+
+1. **Adi-Prana** — menarik napas/prana langit pertama kali ke tubuh fana.
+2. **Prana-Bandha** — mengikat prana menjadi fondasi stabil.
+3. **Citta-Suddhi** — pemurnian kesadaran & kendali prana.
+4. **Deha-Parinama** — transformasi tubuh melebihi wuxia.
+5. **Nama-Jyoti** — inti cahaya/jiwa mulai terbentuk.
+6. **Atma-Vistara** — jiwa memanjang keluar dari tubuh.
+7. **Satya-Cakra** — tahap puncak Saptaloka; hanya dikaitkan dengan Langit Ketujuh.
+
+Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten: bunyi Sanskrit buatan, bukan nama tahap Tiongkok klasik.
+
+## 8. Chen Qian
+
+- **Mulai cerita:** 12 tahun, yatim. Orang tuanya sudah meninggal dalam runtuhan tambang **sebelum cerita dimulai**; Qian bekerja di Tambang Besi Beishan menggantikan mereka.
+- **Bakat:** Setelah resmi menjadi murid Sekte Lingjian, Qian ternyata berbakat dan cepat terkenal di sekte maupun jianghu. Bakatnya bukan cheat bawaan langit, melainkan daya adaptasi dan daya tahan dari masa kecilnya yang keras — tetapi referensi tambang berhenti di masa awal itu dan tidak dipakai untuk setiap bab.
+- **Sifat:** Anti-hero yang dibentuk keadaan. Di awal ia masih anak yang bertahan hidup; jianghu, pengkhianatan sekte, dan pendakian Saptaloka membentuknya menjadi semakin pragmatis dan garis moralnya terkikis.
+- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era; romance hanya tipis dan tidak menjadi motor plot.
+- **Umur:** Fase wuxia membawanya tumbuh dewasa selama ±1000 bab; umur tepat saat transisi ke xianxia **tidak dikunci** dan mengikuti alur. Setelah menembus xianxia, tubuh fisiknya berhenti menua dan tetap terlihat muda meski berabad melintas di Saptaloka.
+- **Senjata:** **Pedang selalu menjadi senjata sejatinya**, di wuxia maupun xianxia. Namun ia tetap mahir memakai senjata lain apa adanya dan bertarung tangan kosong — pedang adalah identitas, bukan satu-satunya ketergantungan.
+
+### Pedang Eksekusi
+
+Pedang sejati pertama Chen Qian adalah **Pedang Eksekusi Sekte Lingjian** — pedang yang dipakai dalam hukuman atas dirinya sendiri saat dantiannya dihancurkan. Ia kabur membawa pedang itu dan menjadikannya pedangnya. Luka pengkhianatan itu adalah asal-usul senjata terpentingnya.
+
+## 9. Antagonis Awal
+
+### Luo Tian
+
+Putra pemimpin Sekte Lingjian. Karena iri setelah Qian memenangkan Turnamen Tujuh Sekte dan mendapat akses manual/harta sekte sebagai hadiah, Luo Tian memfitnah Qian mencuri manual/bijih sekte. Latar belakang tambang Qian membuat tidak ada yang membelanya.
+
+### Pemimpin Sekte Lingjian
+
+Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Rasa *tebusan nyawa* yang dulu membuatnya menerima Qian sebagai murid luar berubah menjadi keheningan yang membunuh.
+
+### Shen Qingyuan
+
+Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi dan bukan sekutu tetap; nasibnya adalah mati dalam pengkhianatan/perang sekte di era wuxia.
+
+## 10. Alur Awal Terkunci (Bab 1–100)
+
+Ringkas, versi rinci ada di roadmap:
+
+1. Qian yang yatim bekerja di Tambang Besi Beishan menggantikan orang tuanya.
+2. Kesepakatan **tebusan nyawa**: menjadi murid luar Sekte Lingjian atau mati.
+3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
+4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
+5. Luo Tian iri dan memfitnahnya mencuri manual/bijih. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
+6. Di **±Bab 100**, dantian Qian dihancurkan sebagai hukuman.
+7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan di pelarian itu ia bertemu Xie San.
+
+## 11. Xie San / Devan
+
+- **Nama samaran di dunia fana:** Xie San (Tiongkok).
+- **Nama asli dari Saptaloka:** **Devan** (Sanskrit).
+- **Siapa dia:** Kultivator jatuh buronan dari Saptaloka yang kultivasinya hancur sebagian. Buronannya terkait misteri segel Saptaloka (*usulan bible: ia melarikan diri setelah membantu/meretakkan segel antar-lapis, dan Saptaloka memburunya karena ia tahu asal-usul susunan tujuh langit*).
+- **Kondisi mental:** Rusak setelah jatuh dari langit. Bicara dan perilakunya tidak menentu; ia bisa brilian sesaat lalu hilang akal.
+- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan (±Bab 100).
+- **Peran sesudah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Karena itu Qian tetap berjalan sendirian.
+- **Ajaran:** **Napas xianxia yang terdegradasi**, disesuaikan agar tubuh wuxia Qian yang dantiannya hancur bisa bangkit dan mendaki jianghu lagi.
+- **Fungsi jangka panjang:** Suara dan ingatan ajarannya menemani Qian sampai puncak wuxia, lalu menjadi benih transisi ke Saptaloka. Kebenaran Devan adalah salah satu misteri utama yang ditutup di Langit Ketujuh.
+
+## 12. Format Penulisan
+
+- 2000–3000 kata per bab.
+- Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
+- Pertarungan selalu punya harga yang terlihat.
+- Xianxia tidak menghapus wuxia dari tubuh Qian: pengalaman jianghu dan pedangnya tetap menjadi dasar cara ia bertarung di langit.
+
+## 13. Larangan Konsistensi
+
+- Dilarang memakai Shaolin/Wudang/Emei sebagai sekte jadi dalam dunia fana.
+- Dilarang menjadikan tambang sebagai penjelasan semua kemampuan/identitas Qian sampai akhir novel.
+- Dilarang memberi Qian guru sakti di Bab 1.
+- Dilarang menjadikan pedang sebagai artefak terpilih yang memilih tuannya secara mistis; pedangnya adalah alat dan jalan yang ia rebut sendiri.
+- Dilarang menyelesaikan misteri Langit Ketujuh dengan cliffhanger terbuka — ending tertutup.
