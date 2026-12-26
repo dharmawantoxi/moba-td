@@ -18,7 +18,7 @@ Busana hariannya adalah satu setelan yang diwariskan: kemeja rami abu-abu kebesa
 
 ### Chen Qian dewasa, nanti
 
-Rupa anak itu tidak hilang; ia mengeras. Bahu yang tadinya kurus melebar oleh tahun-tahun jianghu. Mata yang diam menjadi mata yang menilai untuk membunuh. Bekas hukuman di perutnya — tempat dantiannya dihancurkan — menjadi bagian tubuh yang tidak pernah ia tunjukkan kepada siapa pun. Pedang Eksekusi yang ia bawa kabur menjadi lebih akrab dengannya daripada kemeja warisan ayahnya. Tetapi siapa pun yang pernah melihat Qian kecil di mulut Shaft Tujuh akan mengenali pria dewasa itu dari satu hal: cara ia berdiri miring, selalu menyisakan jalan keluar di belakangnya.
+Rupa anak itu tidak hilang; ia mengeras menjadi ketampanan seorang pendekar. Bahu yang tadinya kurus melebar oleh tahun-tahun jianghu. Wajah tampan yang dulu tertutup debu tambang menjadi bersih dan tegas — rahang mengencang, tulang pipi menonjol, mata gelap itu kini menilai untuk membunuh. Orang yang bertemu Chen Qian dewasa untuk pertama kali jarang langsung percaya bahwa pemuda tampan dan tenang itu pernah menjadi anak tambang berkemeja kebesaran dengan dua keping kayu di lehernya. Bekas hukuman di perutnya — tempat dantiannya dihancurkan — menjadi bagian tubuh yang tidak pernah ia tunjukkan kepada siapa pun. Pedang Eksekusi yang ia bawa kabur menjadi lebih akrab dengannya daripada kemeja warisan ayahnya. Tetapi siapa pun yang pernah melihat Qian kecil di mulut Shaft Tujuh akan mengenali pria dewasa itu dari satu hal: cara ia berdiri miring, selalu menyisakan jalan keluar di belakangnya.
 
 ---
 
