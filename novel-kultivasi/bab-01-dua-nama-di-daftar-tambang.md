@@ -66,6 +66,8 @@ Setiap pukulan menggetarkan tulangnya sampai ke gigi. Debu beterbangan. Matanya 
 
 Qian bekerja dengan ritme yang ia ciptakan sendiri: satu pukulan, satu tarikan napas, lalu satu kedipan untuk membersihkan mata. Ritme itu membuatnya tidak panik di tempat sempit. Anak lain biasanya menangis setelah setengah jam di irisan tipis, tetapi Qian sudah enam bulan bekerja di sana dan tidak menangis lagi. Ia hanya menghitung pukulan sampai keranjangnya cukup penuh.
 
+Pada pukulan yang keseratus, Qian mendengar bunyi retak kecil di atas kepalanya. Bunyi itu berhenti terlalu cepat. Debu tipis turun ke wajahnya. Qian menahan napas dan tidak bergerak selama tiga hitungan. Tidak ada batu jatuh. Ia menghembuskan napas pelan, lalu memukul lagi. Keranjangnya masih belum penuh, dan lonceng makan siang belum berbunyi.
+
 Enam bulan lalu, penyangga tua di Shaft Tujuh patah saat shift malam, ketika ayah Qian sedang mengisi gerobak di ujung lorong. Ayahnya lelaki bertangan besar yang selalu menunduk karena terbiasa berjalan di lorong rendah. Ibunya berlari membawa air untuk suaminya. Ibu Qian perempuan kecil yang tegak, dengan rambut selalu disanggul rapat memakai jepit kayu. Ia tahu peraturan tambang melarang istri masuk saat shift malam, tetapi ia tetap masuk dan mati bersama suaminya dalam runtuhan yang sama.
 
 Juru tulis menulis kematian mereka sebagai kecelakaan biasa. Tambang menyebutnya nasib buruk.
@@ -110,7 +112,7 @@ Mandor Hu Biao berdiri di samping timbangan besar dengan tubuh kekar; lengan dan
 
 Qian menyeret keranjang pertamanya ke timbangan. Di dalamnya ada bijih merah cokelat.
 
-Hu Biao menatap jarum timbangan. Lalu ia menatap Qian lagi.
+Hu Biao menatap jarum timbangan sampai jarum itu berhenti melewati garis kuota. Lalu ia menatap Qian lagi.
 
 "Lebih tiga jin dari kuota irisan tipis."
 

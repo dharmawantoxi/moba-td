@@ -196,6 +196,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 14. **Bab 1-5 dihaluskan dengan gaya mengalir seperti Harry Potter.** Atas keputusan penulis, Bab 1-5 diperbaiki lagi setelah revisi bahasa langsung: kalimat dengan orang yang sama digabung bila jelas, kata ganti dipakai bila rujukannya jelas, dan rincian tempat dibuat lebih konkret. Bahasa tetap satu arti dan tidak memakai kiasan sulit. Alur, fakta, nama, urutan jurus, dan akhir tiap bab tidak berubah. Jumlah kata sesudah penghalusan: Bab 1 = 2229, Bab 2 = 2010, Bab 3 = 2005, Bab 4 = 2013, Bab 5 = 2047.
 
+15. **Bab 1-6, penambahan aksi dan ketegangan.** Atas masukan penulis bahwa Bab 1-6 terasa kurang aksi, membosankan, dan kurang membuat penasaran, ditambahkan bahaya dan akibat langsung tanpa mengubah alur kunci: bunyi retak di irisan tipis Bab 1; serat kayu pedang yang menggores tangan Qian pada Bab 2; risiko dicatat terlambat dan bunyi engsel aula pada Bab 3; Guo Ping dan Qian hampir kehilangan pijakan saat ujian Bab 4; latihan ketukan sarung pedang tanpa aba-aba pada Bab 5; bunyi tapak kuda jauh dan batas gerbang Tieyuan ditutup saat matahari terbenam pada Bab 6. Luo Tian tetap tidak memperhatikan Qian secara pribadi sebelum turnamen. Jumlah kata sesudah revisi: Bab 1 = 2288, Bab 2 = 2065, Bab 3 = 2076, Bab 4 = 2064, Bab 5 = 2119, Bab 6 = 2112.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

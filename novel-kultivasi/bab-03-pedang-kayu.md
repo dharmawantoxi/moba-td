@@ -124,7 +124,7 @@ Murid luar lain yang lewat hanya diam; tidak ada yang mau ikut campur dengan sen
 
 He Yong mendengus. Ia berjalan pergi dengan ember setengah kosongnya.
 
-Guo Ping membantu Qian membersihkan tanah itu. Ia berbisik, "Kau terlalu sabar."
+Guo Ping membantu Qian membersihkan tanah itu. Fang Lie sedang mencatat tugas di dekat dapur. Jika air itu tidak dibersihkan sebelum bel makan malam, nama Qian akan dicatat terlambat membersihkan halaman. Qian menyapu lebih cepat sampai air keruh mengalir masuk ke parit di tepi jalan. Ia berbisik, "Kau terlalu sabar."
 
 Qian menggeleng kecil. "Aku hanya memilih waktu."
 
@@ -230,7 +230,9 @@ Tetapi gerakan Qian lurus.
 
 Bayangan Qian bergerak di batu halaman. Tusuk. Tebas. Kembali.
 
-Tiba-tiba, dari belakangnya, terdengar suara.
+Qian berhenti ketika engsel pintu aula pedang berbunyi di kejauhan. Ia menurunkan pedang kayunya dan menunggu. Pintu aula tetap tertutup, dan tidak ada langkah yang mendekat. Barulah Qian mengangkat pedangnya lagi.
+
+Tidak lama kemudian, dari belakangnya, terdengar suara.
 
 "Gerakanmu sekarang benar."
 

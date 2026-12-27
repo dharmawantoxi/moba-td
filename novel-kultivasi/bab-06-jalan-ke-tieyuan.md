@@ -96,7 +96,9 @@ Pengemudi gerobak pertama menghentikan kuda sebelum batang pohon itu. Gerobak ke
 
 Cheng Yu menoleh kepada Qian dan Guo Ping. “Jangan menghunus pedang,” katanya. “Mereka bekerja, bukan perampok. Tetap dekat gerobak dan lihat jalan.”
 
-Keduanya mengangguk. Ketiga lelaki itu kemudian mengikat batang pohon dengan tali dan menariknya bersama-sama ke tepi jalan. Pengemudi gerobak pertama turun dan membantu menarik cabang pohon sampai jalan cukup untuk satu gerobak.
+Keduanya mengangguk. Pada saat itu debu naik di jalan jauh di belakang pohon yang jatuh. Bunyi tapak kuda terdengar sebentar, lalu hilang di balik tikungan. Guo Ping menoleh cepat ke arah bunyi itu. Tangannya bergerak ke gagang pedang latihannya. Qian menekan lonceng kecil di sabuknya dengan ibu jari, siap membunyikannya jika Cheng Yu mengeluarkan pedang aslinya. Cheng Yu tidak menghunus pedang. Ia hanya menatap jalan jauh itu sampai debu berhenti naik.
+
+Ketiga lelaki itu kemudian mengikat batang pohon dengan tali dan menariknya bersama-sama ke tepi jalan. Pengemudi gerobak pertama turun dan membantu menarik cabang pohon sampai jalan cukup untuk satu gerobak.
 
 Kuda berjalan pelan melewati batang pohon. Qian berjalan di depan dan mengawasi roda kiri. Roda itu berputar melewati cabang tanpa menabrak. Guo Ping berjalan di sisi kanan sambil sesekali melambai kepada ketiga lelaki itu. Tangan kanannya tetap dekat gagang pedang latihannya.
 
@@ -175,6 +177,8 @@ Qian dan Guo Ping berdiri di samping gerobak pertama. Pedang besi latihan mereka
 Lelaki penerima bijih menoleh kepada Cheng Yu. “Pengawalan selesai,” katanya. “Bijih sudah diterima gudang tempa. Kalian boleh kembali ke sekte.”
 
 “Kami makan dahulu,” jawab Cheng Yu. “Kami kembali sebelum sore.”
+
+Lelaki penerima bijih menatap langit di atas atap gudang. “Gerbang kota ditutup saat matahari terbenam,” katanya. “Jika kalian terlambat di jalan pulang, penjaga gerbang tidak akan membuka pintu sampai pagi.” Cheng Yu mengangguk. “Kami makan dengan cepat. Kami kembali sebelum gerbang ditutup.”
 
 Lelaki penerima bijih kemudian melihat pasak roda pada gerobak pertama. “Anak ini yang memeriksa roda sebelum berangkat?” tanyanya.
 

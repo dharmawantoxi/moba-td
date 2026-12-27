@@ -179,6 +179,8 @@ Kakinya salah posisi. Fang Zheng mengetuk pergelangan kaki Qian dengan tongkat k
 
 Qian memperbaiki kakinya dan mengulang gerakan itu: tusuk lurus, tebas diagonal, kembali ke tengah. Kali ini gerakannya benar.
 
+Pada ulangan berikutnya, sebatang serat kayu kecil mencuat dari tepi pedang Qian. Serat itu menggores telapak tangannya ketika ia menggenggam gagang. Darah tipis muncul di kulit yang kapalan. Qian menurunkan pedang itu. Fang Zheng menghampirinya dan memeriksa gagang pedang dengan jarinya.
+
 Fang Zheng berhenti di depan Qian. Ia menatap Qian cukup lama.
 
 Fang Zheng berkata, "Kau pernah melihat jurus ini sebelumnya."
@@ -213,7 +215,7 @@ Enam bulan lalu, pedang adalah barang yang dilarang ia sentuh. Sekarang pedang k
 
 Qian tetap berlatih.
 
-Ia berlatih sampai Fang Zheng muncul di ujung halaman dengan lampu minyak di tangannya.
+Ia berlatih sampai Fang Zheng muncul di ujung halaman dengan lampu minyak di tangannya. Qian baru menyadari keberadaan instruktur itu ketika cahaya lampu minyak bergerak di ujung halaman.
 
 "Ke barak," kata Fang Zheng. "Murid yang memaksakan diri di malam pertama biasanya sakit di minggu pertama."
 

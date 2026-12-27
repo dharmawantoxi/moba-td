@@ -117,6 +117,8 @@ Qian menjawab pelan, "Jatuh saat berlatih lebih baik daripada jatuh saat ujian."
 
 Guo Ping mengangguk. Ia berlatih lagi.
 
+Fang Zheng kemudian mengambil tongkat kayu pendek dari rak. Ia berjalan di antara barisan dan mengetuk sarung pedang dua murid secara bergantian tanpa memberi aba-aba. Murid yang diketuk harus segera mengangkat pedang latihan ke posisi bertahan. Qian mendengar ketukan pada sarung pedangnya dan langsung mengangkat pedang ke depan dada. Gerakannya cepat, tetapi ia menahan langkahnya agar tebasan sampingnya tidak terlihat terlalu lebar. Fang Zheng menatap Qian sebentar, lalu berpindah ke murid berikutnya.
+
 ---
 
 Pada makan siang, Qian dan Guo Ping duduk di bawah pohon dekat dapur.

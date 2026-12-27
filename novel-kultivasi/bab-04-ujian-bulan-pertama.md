@@ -78,7 +78,7 @@ Napas bersama gerakan.
 
 Guo Ping memperbaiki kakinya. Ia mengulang tebasan miring itu dari awal. Kali ini gerakannya benar.
 
-Lalu ia kembali ke posisi tengah.
+Lalu ia kembali ke posisi tengah. Tumit kanannya tergelincir pada debu halaman, tetapi Guo Ping menurunkan tubuhnya dan menahan keseimbangan dengan pedang kayu. Lututnya menekuk dalam, lalu ia berdiri lagi di posisi tengah.
 
 Selesai.
 
@@ -179,6 +179,8 @@ Gerakannya benar.
 Lalu Qian menebas miring.
 
 Kakinya bergerak bersama tangannya, tubuhnya tetap tegak, dan pedang bengkok di tangannya tidak terlihat bengkok sama sekali saat ia bergerak.
+
+Pada tebasan miring, debu di bawah sepatu Qian bergeser. Kaki kirinya hampir kehilangan pijakan, tetapi Qian menurunkan pusat tubuhnya dan menyelesaikan tebasan tanpa berhenti.
 
 Lalu Qian kembali ke posisi tengah.
 
