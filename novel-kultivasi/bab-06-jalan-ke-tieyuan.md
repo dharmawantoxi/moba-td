@@ -24,6 +24,8 @@ Qian berdiri di samping roda kiri. Pasak besi yang tadi longgar sudah dipukul ku
 
 Guo Ping memungut batu-batu kecil itu dan meletakkannya di tepi jalan. Setelah jalan bersih, pengemudi naik lagi dan kuda berjalan.
 
+Belum jauh, kaki belakang kuda terpeleset pada batu yang basah oleh embun. Kuda itu menyentak tali, dan gerobak miring ke arah parit di sisi kiri. Bijih dalam gerobak bergeser dengan bunyi keras. Roda kanan gerobak bergerak mendekati tepi parit. Qian mengangkat kedua tangan. “Berhenti!” katanya kepada pengemudi pertama. “Tarik tali ke kanan! Jangan biarkan kuda melangkah lagi!” Pengemudi menarik tali dengan kuat. Kuda berhenti dengan napas kasar. Guo Ping berlari ke roda kanan dan menahan roda itu dengan batu besar yang ia temukan di tepi jalan. Cheng Yu menunggang kuda mendekati gerobak. “Jangan ada yang bergerak,” katanya. “Pengemudi, turun pelan-pelan. Qian, Guo Ping, tetap di tempat.”
+
 Tidak lama kemudian, gerobak melewati mulut Tambang Besi Beishan. Buruh-buruh masuk dengan obor kecil, sekop pendek, dan keranjang bambu di punggung. Seorang buruh tua menoleh kepada Qian, tetapi ia tidak berhenti dan tidak berbicara.
 
 Cheng Yu menunggang kuda di samping Qian. “Terus berjalan,” katanya. “Hari ini kita tidak berhenti untuk berbicara dengan buruh tambang. Tugas kita mengantar bijih ke Tieyuan.”

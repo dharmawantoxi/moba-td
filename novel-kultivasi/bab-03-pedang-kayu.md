@@ -80,6 +80,8 @@ Qian tidak menjawab. Ia terus berlari sampai gerbang sekte terlihat lagi.
 
 Qian berhenti di dekat gerbang dengan kedua tangan bertumpu pada lutut, napas pendek dan peluh turun dari dahinya. Guo Ping berhenti di sampingnya dengan cara yang sama, dan keduanya menunggu napas mereka kembali teratur. Setelah itu mereka berjalan masuk ke halaman latihan, tempat Fang Zheng sudah menunggu dengan tongkat kayunya.
 
+Pada putaran terakhir, Fang Zheng berdiri di gerbang dengan tongkat kayunya. “Dua murid paling lambat berlari dua kali lagi,” katanya. Guo Ping tertinggal tiga langkah di belakang Qian. Napas Guo Ping pendek dan langkahnya tidak teratur. Qian dapat berlari lebih cepat dan aman dari dua nama terakhir, tetapi ia memperlambat langkahnya sampai sejajar dengan Guo Ping. “Ikuti napasku,” kata Qian. “Tarik napas saat kaki kiri menyentuh tanah. Hembus napas saat kaki kanan.” Guo Ping mengikuti hitungan itu. Keduanya masih lambat, tetapi nama mereka tidak menjadi dua yang paling lambat karena dua murid lain berhenti berjalan di tanjakan. Fang Zheng mencatat nama murid yang berhenti itu, bukan nama Qian dan Guo Ping.
+
 Embun masih menempel pada batu halaman. Telapak tangan Qian perih, tetapi ia menggenggam pedang kayunya seperti biasa dan menunggu perintah berikutnya.
 
 ---

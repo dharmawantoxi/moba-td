@@ -198,6 +198,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 15. **Bab 1-6, penambahan aksi dan ketegangan.** Atas masukan penulis bahwa Bab 1-6 terasa kurang aksi, membosankan, dan kurang membuat penasaran, ditambahkan bahaya dan akibat langsung tanpa mengubah alur kunci: bunyi retak di irisan tipis Bab 1; serat kayu pedang yang menggores tangan Qian pada Bab 2; risiko dicatat terlambat dan bunyi engsel aula pada Bab 3; Guo Ping dan Qian hampir kehilangan pijakan saat ujian Bab 4; latihan ketukan sarung pedang tanpa aba-aba pada Bab 5; bunyi tapak kuda jauh dan batas gerbang Tieyuan ditutup saat matahari terbenam pada Bab 6. Luo Tian tetap tidak memperhatikan Qian secara pribadi sebelum turnamen. Jumlah kata sesudah revisi: Bab 1 = 2288, Bab 2 = 2065, Bab 3 = 2076, Bab 4 = 2064, Bab 5 = 2119, Bab 6 = 2112.
 
+16. **Bab 1-6, konflik besar tiap bab.** Penulis menyatakan tambahan aksi sebelumnya masih kurang dan tidak menarik. Karena itu ditambahkan konflik yang lebih besar dengan bahaya nyata, batas waktu, dan akibat langsung: batu jatuh menutup jalan keluar irisan tipis Bab 1; tugas malam sebelum lonceng fajar Bab 2; Qian memilih memperlambat lari agar Guo Ping tidak menjadi dua murid paling lambat Bab 3; pedang bengkok Qian retak setelah rangkaian ujian Bab 4; tongkat kayu Fang Zheng dilempar ke kaki Guo Ping dan Qian menahannya Bab 5; kuda terpeleset dan gerobak miring ke parit pada Bab 6. Alur kunci tetap sama dan Luo Tian tetap belum memperhatikan Qian secara pribadi. Jumlah kata sesudah revisi: Bab 1 = 2426, Bab 2 = 2170, Bab 3 = 2187, Bab 4 = 2131, Bab 5 = 2222, Bab 6 = 2218.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

@@ -68,6 +68,8 @@ Qian bekerja dengan ritme yang ia ciptakan sendiri: satu pukulan, satu tarikan n
 
 Pada pukulan yang keseratus, Qian mendengar bunyi retak kecil di atas kepalanya. Bunyi itu berhenti terlalu cepat. Debu tipis turun ke wajahnya. Qian menahan napas dan tidak bergerak selama tiga hitungan. Tidak ada batu jatuh. Ia menghembuskan napas pelan, lalu memukul lagi. Keranjangnya masih belum penuh, dan lonceng makan siang belum berbunyi.
 
+Detik berikutnya, tiga batu kecil jatuh di belakang Qian. Batunya tidak besar, tetapi cukup untuk menutup separuh jalan keluar dari irisan tipis. Debu tebal naik dalam sekejap. Qian menutup mulut dengan lengan bajunya dan meraba dinding dengan tangan kiri. Batu-batu itu masih bergerak pelan. Jika ia mendorong dengan keras, batu di atasnya bisa ikut turun. Qian tidak mendorong. Ia mengambil pecahan batu satu per satu dengan ujung pahat pendek. Tangannya tergores pada batu yang tajam. Darah tipis membasahi jari telunjuknya. Ia mengabaikan rasa perih itu dan terus membersihkan jalan keluar. Setelah celah cukup untuk dilewati, Qian menghembuskan napas. Ia lalu memukul bijih lagi, kali ini lebih pelan agar bunyi palunya tidak mengguncang batu di atas kepalanya.
+
 Enam bulan lalu, penyangga tua di Shaft Tujuh patah saat shift malam, ketika ayah Qian sedang mengisi gerobak di ujung lorong. Ayahnya lelaki bertangan besar yang selalu menunduk karena terbiasa berjalan di lorong rendah. Ibunya berlari membawa air untuk suaminya. Ibu Qian perempuan kecil yang tegak, dengan rambut selalu disanggul rapat memakai jepit kayu. Ia tahu peraturan tambang melarang istri masuk saat shift malam, tetapi ia tetap masuk dan mati bersama suaminya dalam runtuhan yang sama.
 
 Juru tulis menulis kematian mereka sebagai kecelakaan biasa. Tambang menyebutnya nasib buruk.
@@ -159,6 +161,8 @@ Mata Yan Qingshan bergerak pelan melintasi wajah buruh-buruh. Lalu mata itu berh
 Qian adalah anak kurus yang tampan, memakai kemeja kebesaran dengan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang, tetapi jika debu hitam itu dicuci, wajahnya akan bersih dan tampan.
 
 "Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu kesempatan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
+
+Yan Qingshan menutup gulungan kertas itu separuh. “Jawab sebelum lonceng ketiga,” katanya. “Jika kau menolak, namamu kembali ke daftar buruh malam ini.”
 
 Lonceng menara berbunyi lagi. Bunyi itu bunyi panggilan resmi sekte.
 

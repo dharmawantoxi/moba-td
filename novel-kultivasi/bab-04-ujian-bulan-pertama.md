@@ -186,6 +186,8 @@ Lalu Qian kembali ke posisi tengah.
 
 Ia berhenti di sana.
 
+Saat pedang berhenti di posisi tengah, Qian mendengar bunyi retak kecil dari gagang kayu. Serat pedang bengkok itu terbuka sebesar rambut di dekat ibu jarinya. Darah tipis dari goresan lama di telapak tangannya muncul lagi. Fang Zheng mengangkat tongkat kayunya setengah jalan. Qian tidak bergerak. Ia menahan napas, menurunkan pedang sangat pelan, dan meletakkannya di tanah tanpa membuat gerakan tambahan. Halaman tetap senyap. Fang Zheng menurunkan tongkatnya.
+
 Tusuk.
 Tebas.
 Kembali.
