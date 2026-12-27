@@ -10,6 +10,8 @@ Guo Ping bangun di ranjang sebelah. Ia juga meraih pedang besi latihannya.
 
 "Berat sekali," kata Guo Ping.
 
+Qian menggenggam gagang kain hitamnya lebih kuat. Pergelangan tangannya bergetar. Jika pedang besi latihan itu jatuh dari tangannya di halaman, Fang Zheng akan mencatatnya sebagai tangan yang belum aman memegang besi.
+
 Qian mengangguk. "Kemarin sore kita hanya menggenggamnya. Hari ini kita menggunakannya."
 
 Ranjang He Yong di ujung barak sudah kosong dan tidak ada yang tidur di sana lagi. Tidak ada yang berbicara tentang He Yong pada pagi itu; semua murid luar yang lulus hanya bersiap untuk latihan pertama dengan pedang besi.
@@ -283,6 +285,8 @@ Qian berdiri lagi. "Saya pernah menarik gerobak seperti ini."
 Cheng Yu menunggang kudanya mendekat. Ia melihat palu di tangan pengemudi. Ia tidak mengatakan apa-apa.
 
 Lalu pintu gerbang tambang dibuka dan gerobak pertama mulai bergerak menuruni jalan lereng. Perjalanan ke Tieyuan dimulai. Di dalam gerobak, bijih besi Beishan tertumpuk dan berkilau merah cokelat dalam cahaya pagi. Qian berjalan di depan gerobak dengan tangan dekat gagang pedang latihannya. Sekarang ia berjalan di depan gerobak itu untuk mengawalnya, bukan untuk menariknya.
+
+Cheng Yu menunggang kuda melewati sisi kiri gerobak. Ia menatap pasak roda yang baru diperbaiki, lalu menatap Qian tanpa berbicara. Qian belum tahu catatan kecil tentang pasak roda itu akan dibaca di markas sekte keesokan harinya.
 
 ---
 

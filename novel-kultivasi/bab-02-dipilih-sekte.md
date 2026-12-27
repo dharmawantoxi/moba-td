@@ -35,7 +35,7 @@ Kelima, jika Qian melanggar peraturan berat atau gagal ujian murid luar, sekte b
 
 Qian mengangguk.
 
-Tuan Zhou mencelupkan ibu jari Qian ke tinta hitam, lalu Qian menekan ibu jarinya pada kertas perjanjian. Cap itu muncul dengan jelas di atas kertas. Dengan cap itu, Qian bukan lagi buruh tambang.
+Tuan Zhou mencelupkan ibu jari Qian ke tinta hitam. Tangan Qian gemetar. Setetes tinta jatuh ke sudut kertas perjanjian dan membuat noda hitam kecil. Tuan Zhou tidak mengelap noda itu. “Cap tetap berlaku,” katanya. Lalu Qian menekan ibu jarinya pada kertas perjanjian. Cap itu muncul dengan jelas di atas kertas. Dengan cap itu, Qian bukan lagi buruh tambang.
 
 ---
 
@@ -240,6 +240,8 @@ Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu 
 Qian menurunkan pandangannya ke pedang kayu di tangannya.
 
 Ia hanya tahu satu hal: dalam satu bulan, semua murid luar harus lulus ujian Jurus Pertama Pedang Lingjian. Jika gagal, murid itu akan dikirim kembali ke tambang, bukan tambang biasa, melainkan shaft terdalam. Qian memegang pedang kayunya erat-erat. Ia harus berlatih setiap hari sampai ujian tiba dan tidak boleh gagal, karena ia memikirkan shaft terdalam itu, debu hitamnya, lorong sempitnya, dan ayah ibunya yang mati di sana. Apa pun yang terjadi, ia harus lulus.
+
+Qian menatap pedang kayunya. Serat kecil di tepi pedang itu terasa kasar di bawah ibu jarinya. Besok serat itu bisa patah saat ia menebas.
 
 ---
 

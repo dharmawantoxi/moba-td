@@ -16,7 +16,7 @@ Tusuk lurus.
 Tebas miring.
 Kembali ke tengah.
 
-Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai.
+Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai. Pada hari keempat, perih itu berubah menjadi lepuh kecil di bawah ibu jari. Qian tidak melapor kepada Fang Zheng. Jika instruktur melihat lepuh itu, Qian takut dicatat sebagai murid yang tangannya terlalu lemah untuk pedang latihan.
 
 Tetapi tangan Qian sudah kapalan karena kerja tambang, jadi ia bertahan lebih lama daripada murid luar lain yang tangannya masih halus. Fang Zheng memperhatikan hal itu.
 
@@ -281,6 +281,8 @@ Esok hari Qian akan tahu hasilnya. Jika Qian lulus, Qian tetap di sekte. Jika Qi
 Qian menatap pedang kayunya yang melengkung itu. Ia tidak takut pada pedang itu. Ia takut pada kata yang akan diucapkan Fang Zheng pagi ini.
 
 Qian menarik napas pelan. Ia menggenggam pedang kayunya dengan benar. Ia telah berlatih sebulan penuh untuk pagi ini. Ia tidak mau kembali ke tambang. Ia harus lulus ujian ini.
+
+Di seberang halaman, He Yong mengangkat pedang lurus Qian ke cahaya bulan yang tersisa. “Besok pedang ini yang mengantarku lulus,” katanya cukup keras untuk didengar Qian. Qian tidak menjawab. Ia hanya menatap lutut kiri He Yong di bawah cahaya itu.
 
 ---
 

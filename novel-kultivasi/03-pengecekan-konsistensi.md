@@ -203,6 +203,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 17. **Bab 7 ditulis dengan aksi dan batas waktu.** Bab 7 menyambung langsung dari warung depan gudang tempa Bab 6. Ketegangan dibatasi gerbang Tieyuan yang ditutup saat matahari terbenam: anak kecil hampir tertabrak gerobak di pasar, pasak roda gerobak kedua longgar lagi di jalan ladang, dan gerobak kedua hanya masuk sebelum pintu gerbang tertutup. Bunyi tapak kuda jauh pada Bab 6 dibayar sebagai patroli penjaga kota pada Bab 7. Qian tetap tidak menghunus pedang latihan. Pada akhir Bab 7, Fang Lie memerintahkan Qian menghadap Fang Zheng sebelum latihan berikutnya. Jumlah kata Bab 7 = 2006.
 
+18. **Bab 1-7 dirombak strukturnya.** Atas keputusan penulis, setiap bab sekarang wajib mempunyai masalah sejak awal, bahaya yang naik, pilihan Qian dengan harga, aksi fisik, dan pertanyaan belum terjawab di akhir. Perubahan dipakai pada Bab 1-7 tanpa mengubah alur kunci: nama Qian sudah tertulis pada kertas promosi Bab 1; tangan Qian gemetar dan tinta menetes saat cap ibu jari Bab 2; lepuh telapak tangan Qian dan ancaman He Yong dengan pedang lurus pada akhir Bab 3; aturan gagal langsung Bab 4; risiko pedang besi jatuh dari tangan dan catatan Cheng Yu tentang pasak roda pada Bab 5; telapak Guo Ping tergores saat menahan roda Bab 6; bayangan gerbang dan dua pertanyaan Fang Zheng untuk laporan Bab 8 pada Bab 7. Luo Tian tetap belum memperhatikan Qian secara pribadi dan Xie San tetap belum muncul. Jumlah kata sesudah rombakan: Bab 1 = 2459, Bab 2 = 2219, Bab 3 = 2263, Bab 4 = 2185, Bab 5 = 2289, Bab 6 = 2262, Bab 7 = 2053.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

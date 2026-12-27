@@ -164,6 +164,8 @@ Qian adalah anak kurus yang tampan, memakai kemeja kebesaran dengan dua keping k
 
 Yan Qingshan menutup gulungan kertas itu separuh. “Jawab sebelum lonceng ketiga,” katanya. “Jika kau menolak, namamu kembali ke daftar buruh malam ini.”
 
+Qian menatap gulungan kertas di tangan Yan Qingshan. Di ujung kertas itu, namanya sudah tertulis sebelum ia menjawab. Ada kotak kosong di bawah namanya. Kotak itu hanya cukup untuk satu cap ibu jari.
+
 Lonceng menara berbunyi lagi. Bunyi itu bunyi panggilan resmi sekte.
 
 Qian menatap pedang murid-murid sekte. Ia menatap Mandor Hu yang menyingkir memberi jalan. Ia menatap dua keping kayu di dadanya.

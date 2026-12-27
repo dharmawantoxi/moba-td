@@ -24,7 +24,7 @@ Qian berdiri di samping roda kiri. Pasak besi yang tadi longgar sudah dipukul ku
 
 Guo Ping memungut batu-batu kecil itu dan meletakkannya di tepi jalan. Setelah jalan bersih, pengemudi naik lagi dan kuda berjalan.
 
-Belum jauh, kaki belakang kuda terpeleset pada batu yang basah oleh embun. Kuda itu menyentak tali, dan gerobak miring ke arah parit di sisi kiri. Bijih dalam gerobak bergeser dengan bunyi keras. Roda kanan gerobak bergerak mendekati tepi parit. Qian mengangkat kedua tangan. “Berhenti!” katanya kepada pengemudi pertama. “Tarik tali ke kanan! Jangan biarkan kuda melangkah lagi!” Pengemudi menarik tali dengan kuat. Kuda berhenti dengan napas kasar. Guo Ping berlari ke roda kanan dan menahan roda itu dengan batu besar yang ia temukan di tepi jalan. Cheng Yu menunggang kuda mendekati gerobak. “Jangan ada yang bergerak,” katanya. “Pengemudi, turun pelan-pelan. Qian, Guo Ping, tetap di tempat.”
+Belum jauh, kaki belakang kuda terpeleset pada batu yang basah oleh embun. Kuda itu menyentak tali, dan gerobak miring ke arah parit di sisi kiri. Bijih dalam gerobak bergeser dengan bunyi keras. Roda kanan gerobak bergerak mendekati tepi parit. Qian mengangkat kedua tangan. “Berhenti!” katanya kepada pengemudi pertama. “Tarik tali ke kanan! Jangan biarkan kuda melangkah lagi!” Pengemudi menarik tali dengan kuat. Kuda berhenti dengan napas kasar. Guo Ping berlari ke roda kanan dan menahan roda itu dengan batu besar yang ia temukan di tepi jalan. Telapak tangan Guo Ping tergores pada batu itu. Ia mengisap darah tipis di jempolnya, lalu kembali menahan roda dengan kedua tangan. Cheng Yu menunggang kuda mendekati gerobak. “Jangan ada yang bergerak,” katanya. “Pengemudi, turun pelan-pelan. Qian, Guo Ping, tetap di tempat.”
 
 Tidak lama kemudian, gerobak melewati mulut Tambang Besi Beishan. Buruh-buruh masuk dengan obor kecil, sekop pendek, dan keranjang bambu di punggung. Seorang buruh tua menoleh kepada Qian, tetapi ia tidak berhenti dan tidak berbicara.
 
@@ -199,6 +199,8 @@ Guo Ping tersenyum dan menoleh kepada Qian. “Kita sudah selesai mengantar biji
 Cheng Yu turun dari kuda dan mengikat kudanya pada tiang kayu di depan gudang. “Makan di warung depan,” katanya. “Jangan pergi jauh dari gudang. Kita kembali ke sekte setelah makan.”
 
 Qian dan Guo Ping mengangguk. Keduanya mengikuti Cheng Yu berjalan ke warung depan.
+
+Di atas tembok kota, matahari sudah berada di atas menara gerbang. Qian menghitung sisa cahaya sore di jalan pulang. Cahaya itu tidak banyak.
 
 ---
 

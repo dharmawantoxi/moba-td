@@ -8,6 +8,8 @@ Cheng Yu duduk di meja paling dekat jalan. Ia memesan nasi, sup daging, dan teh 
 
 “Makan sekarang,” kata Cheng Yu. “Sepuluh menit lagi kita berangkat.”
 
+Di luar warung, bayangan menara gerbang memanjang di jalan. Guo Ping menghitung cahaya sore itu tanpa berkata-kata. Setiap bayangan yang bertambah panjang berarti waktu mereka di Tieyuan semakin sedikit.
+
 Guo Ping menatap matahari di atas atap gudang. Matahari sudah berpindah ke barat. Cahayanya mengenai tembok kota dari samping.
 
 “Gerbang kota masih jauh dari sini?” tanya Guo Ping.
@@ -198,7 +200,7 @@ Fang Lie mengangguk. Ia lalu menoleh kepada Qian.
 
 Qian menunduk. “Saya hanya melakukan tugas, Pengurus.”
 
-Fang Lie melipat kertas tugas itu. “Besok sebelum latihan Jurus Kedua, menghadap Fang Zheng,” katanya. “Instruktur ingin mendengar laporan jalan dari mulutmu sendiri.”
+Fang Lie melipat kertas tugas itu. “Besok sebelum latihan Jurus Kedua, menghadap Fang Zheng,” katanya. “Instruktur ingin mendengar laporan jalan dari mulutmu sendiri. Ia bertanya dua hal: mengapa pasak roda itu longgar, dan mengapa pedang latihanmu tidak pernah terhunus sepanjang jalan.”
 
 Guo Ping menoleh kepada Qian. Wajahnya terlihat lelah, tetapi matanya terbuka lebar.
 

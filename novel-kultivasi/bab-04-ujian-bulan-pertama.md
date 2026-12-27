@@ -2,7 +2,7 @@
 
 ---
 
-Murid yang gagal pertama berjalan keluar halaman latihan tanpa menoleh lagi, dengan bahu yang turun. Fang Lie mencatat namanya di kertas daftar, lalu Fang Zheng memanggil nama berikutnya. Ujian berjalan satu per satu. Murid kedua melakukan jurus dengan gerakan keras; pedang kayunya berayun terlalu jauh sampai kakinya keluar dari halaman latihan.
+Murid yang gagal pertama berjalan keluar halaman latihan tanpa menoleh lagi, dengan bahu yang turun. Fang Lie mencatat namanya di kertas daftar, lalu Fang Zheng memanggil nama berikutnya. Ujian berjalan satu per satu. Fang Zheng tidak memberi kesempatan kedua. Murid yang menjatuhkan pedang, kehilangan urutan, atau berhenti di tengah gerakan langsung dinyatakan gagal dan harus keluar dari halaman hari itu juga. Murid kedua melakukan jurus dengan gerakan keras; pedang kayunya berayun terlalu jauh sampai kakinya keluar dari halaman latihan.
 
 Fang Zheng mengangkat tongkatnya.
 
@@ -312,7 +312,7 @@ Fang Zheng sudah memperingatkan mereka bahwa pedang besi bisa melukai orang yang
 
 Di luar barak, bulan naik di atas Pegunungan Beishan. Ujian bulan pertama selesai. Latihan Qian belum selesai.
 
-Besok pagi Qian akan berlatih dengan pedang besi lagi. Qian harus lulus ujian berikutnya agar tetap di sekte. Qian tidak akan menyia-nyiakan latihan besok.
+Besok pagi Qian akan berlatih dengan pedang besi lagi. Qian harus lulus ujian berikutnya agar tetap di sekte. Qian tidak akan menyia-nyiakan latihan besok. Pedang besi di samping tikarnya berkilat dalam gelap. Qian belum tahu Jurus Kedua akan membuat Fang Zheng menguji kecepatan tangannya di depan semua murid yang lulus.
 
 ---
 
