@@ -207,6 +207,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 19. **Bab 1-7, bahaya nyata menggantikan masalah receh.** Penulis menyatakan masalah pada revisi sebelumnya terlalu receh dan tidak berbahaya. Karena itu tekanan diganti menjadi akibat hidup dan mati yang sesuai tahap awal: udara tipis dan jalan keluar tertutup batu di irisan tipis Bab 1; cap ibu jari mengunci Qian dan gagal berarti shaft terdalam Bab 2; lereng lari yang bisa membuat murid jatuh dan patah tulang serta genggaman meleset yang berarti gagal Bab 3; murid gagal langsung diantar murid dalam ke mulut tambang dan pedang retak yang bisa melukai mata Qian Bab 4; pedang besi ditarik jika jatuh dari tangan dan roda lepas yang menimpa pengawal Bab 5; gerobak masuk parit dan menimpa kaki pengawal Bab 6; anak pasar tertabrak yang menahan gerobak, gerbang tertutup yang memaksa bermalam di jalan sepi, dan roda lepas yang menggulingkan gerobak Bab 7. Jumlah kata sesudah revisi: Bab 1 = 2563, Bab 2 = 2289, Bab 3 = 2283, Bab 4 = 2240, Bab 5 = 2328, Bab 6 = 2286, Bab 7 = 2130.
 
+20. **Bab 6-7 diperbaiki menjadi bahaya langsung.** Penulis menolak dua contoh bahaya sebelumnya karena masih lemah. Bab 6 diperbaiki: gerobak yang meluncur di jalan curam dapat jatuh ke dasar jurang dan menimpa pengemudi, kuda, dan pengawal di sisi roda. Bab 7 diperbaiki: bahaya gerbang bukan bermalam di jalan, melainkan pintu kayu yang turun menimpa kuda dan pengemudi jika gerobak kedua terlambat di ambang gerbang, ditambah bahaya roda keluar jalur di turunan terakhir menuju markas dalam cahaya hampir gelap. Jumlah kata sesudah revisi: Bab 6 = 2329, Bab 7 = 2245.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

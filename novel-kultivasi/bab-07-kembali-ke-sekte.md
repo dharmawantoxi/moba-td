@@ -80,7 +80,7 @@ Cheng Yu menyerahkan kertas tugas dari saku jubahnya. Penjaga gerbang kedua memb
 
 “Cepat,” kata penjaga itu. “Pintu gerbang ditutup sebentar lagi.”
 
-Jika gerbang tertutup, gerobak kosong harus bermalam di jalan ladang. Patroli kota tidak mengawal orang sipil setelah gelap, dan jalan itu sepi tanpa lampu.
+Jika pintu kayu itu turun saat gerobak kedua masih berada di ambang gerbang, kayu berat itu akan menimpa kuda dan pengemudi. Setelah pintu tertutup, kertas tugas tidak bisa diserahkan ke markas sebelum lonceng fajar, dan pengawalan akan dicatat gagal oleh Fang Lie.
 
 Pengemudi gerobak pertama memukul punggung kuda dengan tali. Kuda berjalan masuk ke bawah menara gerbang. Gerobak kedua mengikuti dari belakang.
 
@@ -185,6 +185,8 @@ Matahari hilang di belakang Pegunungan Beishan. Langit menjadi ungu tua. Bintang
 Qian melihat jalan bercabang di depan. Cabang kiri menuju mulut Tambang Besi Beishan. Cabang kanan menuju markas Sekte Lingjian di kaki gunung. Pada pagi hari mereka berangkat dari tambang. Sekarang mereka kembali ke cabang kanan.
 
 Pengemudi gerobak pertama menarik tali kuda ke kanan. Kuda berbelok. Gerobak pertama mengikuti. Gerobak kedua mengikuti dari belakang.
+
+Di turunan terakhir sebelum cabang markas, kuda gerobak pertama menginjak batu lepas di tepi jalan. Kaki kuda itu miring ke arah jurang. Gerobak kosong berayun ke kiri, dan roda kirinya keluar dari jalur batu yang keras. Qian berteriak, “Berhenti!” Pengemudi menarik tali kuda sekuat tenaga. Guo Ping menahan roda kiri dengan batu besar dari tepi jalan. Batu itu retak, tetapi roda berhenti sebelum tepi jurang. Dalam cahaya yang hampir gelap, Qian melihat batu di bawah roda pecah menjadi dua. Jika batu penahan itu tidak ada, gerobak kosong itu akan jatuh ke dasar jurang bersama kuda dan pengemudi.
 
 Tidak lama kemudian, tembok rendah markas sekte terlihat dalam cahaya terakhir. Lampu minyak menyala di menara gerbang sekte. Dua murid dalam berdiri di dekat gerbang dengan pedang asli di pinggang.
 
