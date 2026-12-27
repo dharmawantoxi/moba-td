@@ -11,14 +11,15 @@ Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah di
 | Judul | *Langit Kedua* |
 | Skala | 3000+ bab, target ±3400 bab |
 | Panjang bab | 2000–3000 kata per bab |
-| Nada | Dark & brutal realistis |
+| Genre | Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik |
+| Nada | Dark & brutal realistis, berdarah, tanpa pertolongan murah |
 | Transisi genre | Wuxia ±1000 bab → xianxia Saptaloka |
 | Fase wuxia | Tiongkok klasik **fiktif** (bukan Shaolin/Wudang asli) |
 | Fase xianxia | Sanskrit penuh, **buatan** untuk Saptaloka |
 | Dunia atas | 7 Langit bertingkat, pembagian bab per Langit **fleksibel** |
 | Tokoh utama | Chen Qian, mulai umur 12 tahun |
 | Sifat | Anti-hero, dibentuk oleh keadaan; garis moral terkikis saat naik ke langit |
-| Pendamping | Mayoritas sendirian; guru datang-pergi, romance tipis |
+| Pendamping | Mayoritas sendirian; guru datang-pergi; romance tragis hanya saat Qian dewasa |
 | Senjata sejati | Selalu pedang (wuxia & xianxia), tetapi mahir senjata lain/tangan kosong |
 | Ending | Tertutup di Langit Ketujuh |
 
@@ -33,6 +34,10 @@ Judul *Langit Kedua* adalah pertanyaan yang digantung sampai akhir: jika ada Lan
 ## 3. Nada & Aturan Dark Brutal
 
 - Kemenangan selalu berbayar: luka, kehilangan, keretakan meridian/dantian, nama baik, atau orang yang ditinggalkan.
+- Novel ini tragedi berdarah. Luka robek, darah, tulang patah, cacat permanen, dan kematian ditunjukkan langsung bila relevan. Gore bukan hiasan; setiap luka mengubah kemampuan tokoh.
+- Tidak ada pertolongan yang murah. Makanan, obat, simpati, dan perlindungan selalu mempunyai harga, utang, atau akibat politik.
+- Intrik adalah mesin cerita. Catatan sekte, utang tambang, laporan pengawas, saksi palsu, dan pujian resmi dipakai untuk mengendalikan hidup orang.
+- Romance bersifat tragis: muncul saat Qian dewasa, sering berakhir dengan kematian, pengorbanan, atau pengkhianatan, dan menjadi bahan bakar revenge serta erosi moral Qian. Tidak ada romance anak-anak.
 - Membunuh adalah peristiwa berat, bukan efek suara. Chen Qian membunuh sebagai anti-hero bentukan keadaan, bukan sebagai pendekar suci dan bukan sebagai penjahat kartun.
 - Tidak ada kekuatan gratis dan tidak ada guru kuat yang memberi kultivasi cuma-cuma. Xie San/Devan rusak mental, datang-pergi, dan ajarannya hanya membuka jalan; Qian yang berjalan.
 - Garis moral Qian **terkikis** seiring naik Saptaloka: di fana ia masih punya batas, di langit batas itu makin diuji dan makin mahal.
@@ -103,7 +108,7 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 - **Mulai cerita:** 12 tahun, yatim. Orang tuanya sudah meninggal dalam runtuhan tambang **sebelum cerita dimulai**; Qian bekerja di Tambang Besi Beishan menggantikan mereka.
 - **Bakat:** Setelah resmi menjadi murid Sekte Lingjian, Qian ternyata berbakat dan cepat terkenal di sekte maupun jianghu. Bakatnya bukan cheat bawaan langit, melainkan daya adaptasi dan daya tahan dari masa kecilnya yang keras — tetapi referensi tambang berhenti di masa awal itu dan tidak dipakai untuk setiap bab.
 - **Sifat:** Anti-hero yang dibentuk keadaan. Di awal ia masih anak yang bertahan hidup; jianghu, pengkhianatan sekte, dan pendakian Saptaloka membentuknya menjadi semakin pragmatis dan garis moralnya terkikis.
-- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era; romance hanya tipis dan tidak menjadi motor plot.
+- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era. Romance tragis muncul saat ia dewasa dan menjadi salah satu luka yang membentuk revenge serta kejatuhan moralnya.
 - **Umur:** Fase wuxia membawanya tumbuh dewasa selama ±1000 bab; umur tepat saat transisi ke xianxia **tidak dikunci** dan mengikuti alur. Setelah menembus xianxia, tubuh fisiknya berhenti menua dan tetap terlihat muda meski berabad melintas di Saptaloka.
 - **Senjata:** **Pedang selalu menjadi senjata sejatinya**, di wuxia maupun xianxia. Namun ia tetap mahir memakai senjata lain apa adanya dan bertarung tangan kosong — pedang adalah identitas, bukan satu-satunya ketergantungan.
 
@@ -125,6 +130,18 @@ Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekal
 
 Urutan emosi Luo Tian harus bertahap: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkan. Qian sendiri tidak merebut apa pun secara jahat dan tidak bersalah. Fitnah Luo Tian berhasil karena latar belakang tambang Qian membuat tidak ada yang berani membelanya.
 
+### Pengawas Tambang — Musuh Awal (Bab 1–20)
+
+Musuh langsung Qian pada awal cerita bukan Luo Tian, melainkan orang-orang yang memegang tambang dan buku tambang:
+
+1. **Hu Biao** — mandor timbangan. Ia menekan batang timbangan dengan ibu jarinya untuk mengurangi berat keranjang setiap buruh sebesar dua jin. Ia menghukum dengan cambuk pendek dan ingatan. Pada hari Qian dipilih, ibu jari itu hampir membuat jatah makan Qian dipotong, dan Qian melihatnya dengan jelas.
+2. **Yan Qingshan** — pengawas sekte di tambang. Ia tersenyum datar dan membawa kertas. Nama Qian sudah tertulis di kertas seleksi sebelum penimbangan hari itu. Suratnya kepada Fang Lie menyebut alasan Qian dipilih dengan terang-terangan: badan kuat, tidak pernah kurang setoran, dan tidak punya keluarga yang bisa menolak tugas. Sekte membutuhkan tenaga pengawal bijih, bukan murid halaman yang bersih.
+3. **Tuan Zhou** — juru tulis tambang. Ia tidak berteriak dan tidak memukul. Senjatanya adalah buku besar: utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian, dengan bunga dua keping per bulan jika Qian dikembalikan ke shaft terdalam. Dua keping kayu nama orang tua Qian disimpan di laci terkuncinya sejak Bab 2.
+
+Pola penipuan timbangan yang sama muncul lagi di gudang tempa Tieyuan pada Bab 6, dilakukan penerima bijih dengan ibu jari yang sama. Qian menolak menandatangani kertas serah yang kurang 40 jin dan memaksa penimbangan ulang. Sejak itu namanya dicatat di gudang sebagai pengawal yang merepotkan dan akan pertama ditanyai jika bijih kurang pada tugas berikutnya.
+
+Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, buku Tuan Zhou, ibu jari penerima gudang, catatan Cheng Yu — adalah benih revenge yang baru meledak sesudah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama sesudah pengkhianatan besar menimpanya.
+
 ### Pemimpin Sekte Lingjian
 
 Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Kesempatan promosi yang dulu diberikan kepadanya sebagai murid luar berubah menjadi keheningan yang membunuh.
@@ -138,7 +155,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 Ringkas, versi rinci ada di roadmap:
 
 1. Qian yang yatim bekerja di Tambang Besi Beishan menggantikan orang tuanya.
-2. Promosi karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian ditawari menjadi murid luar dengan kewajiban layanan sepuluh tahun sebagai jalan keluar dari daftar buruh tambang.
+2. Promosi gelap karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Tetapi promosi itu bukan hadiah bersih. Kertas seleksinya sudah ditulis sebelum penimbangan hari itu; sekte membutuhkan badan baru untuk tambang dan pengawalan bijih dari kuota yang wajib dipenuhi tambang. Alasan Qian dipilih disebut terang-terangan dalam surat Yan Qingshan: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian. Di daftar sekte ia diklasifikasikan sebagai Cadangan Tambang dan aset pengawal bijih, dan tidak boleh naik ke aula dalam sebelum hutangnya lunas. Qian tidak mencuri apa pun; ia dipilih karena kerjanya, lalu ditahan oleh hutang dan klasifikasinya.
 3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
 4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
 5. Dendam Luo Tian tumbuh berlapis sesudah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
@@ -159,6 +176,13 @@ Ringkas, versi rinci ada di roadmap:
 ## 12. Format Penulisan
 
 - 2000–3000 kata per bab.
+- Bahasa jelas tetapi mengalir, dengan tata bahasa dan gaya penulisan seperti novel Harry Potter: kalimat pendek boleh ada untuk kejutan, kalimat lebih panjang boleh ada untuk menggambarkan tempat dan gerakan.
+- Nama tokoh tidak diulang pada setiap kalimat. Kata ganti seperti "ia" dan "dia" boleh dipakai jika orangnya sudah jelas dari kalimat sebelumnya.
+- Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
+- Kemunculan pertama setiap tokoh bernama wajib dijelaskan di dalam prosa babnya sendiri: ciri visual khas dan sifat/cara bertindaknya dari `02-rupa-tokoh.md`. Panduan rupa adalah acuan penulis, bukan pengganti deskripsi di bab. Kemunculan berikutnya cukup membawa satu ciri khas yang berulang (pakaian, bekas luka, kebiasaan) agar pembaca mengenali tokohnya tanpa membuka dokumen lain.
+- Dilarang kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
+- Alasan ucapan dan tindakan tokoh tetap ditulis langsung.
+- Setiap bab wajib mempunyai bahaya nyata, harga atau kehilangan, aksi fisik, dan intrik atau pertanyaan yang belum terjawab. Adegan harian yang tidak mengubah nasib tokoh harus dipotong atau diberi tekanan.
 - Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
 - Pertarungan selalu punya harga yang terlihat.
 - Xianxia tidak menghapus wuxia dari tubuh Qian: pengalaman jianghu dan pedangnya tetap menjadi dasar cara ia bertarung di langit.
