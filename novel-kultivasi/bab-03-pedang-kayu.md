@@ -16,7 +16,7 @@ Tusuk lurus.
 Tebas miring.
 Kembali ke tengah.
 
-Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai. Pada hari keempat, perih itu berubah menjadi lepuh kecil di bawah ibu jari. Qian tidak melapor kepada Fang Zheng. Jika instruktur melihat lepuh itu, Qian takut dicatat sebagai murid yang tangannya terlalu lemah untuk pedang latihan.
+Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai. Pada hari keempat, perih itu berubah menjadi lepuh kecil di bawah ibu jari. Qian tidak melapor kepada Fang Zheng. Jika genggamannya meleset saat ujian, Fang Zheng akan menyatakan gagal. Gagal berarti dikirim ke shaft terdalam hari itu juga.
 
 Tetapi tangan Qian sudah kapalan karena kerja tambang, jadi ia bertahan lebih lama daripada murid luar lain yang tangannya masih halus. Fang Zheng memperhatikan hal itu.
 
@@ -66,7 +66,7 @@ Guo Ping tidak menjawab; ia hanya berlatih lagi dengan serius. Sejak hari itu me
 
 Setiap pagi sebelum latihan pedang, murid luar juga berlari.
 
-Mereka berlari mengelilingi tembok luar sekte, lalu naik ke jalan setapak di lereng belakang markas yang berbatu dan licin oleh embun. Murid yang lambat akan diminta berlari dua kali. Qian tidak cepat di awal karena kakinya pendek dan langkahnya kecil, tetapi ia tidak berhenti. Dengan napas pendek dan langkah kecil yang teratur, ia tetap berlari pelan ketika murid lain mulai berjalan karena lelah.
+Mereka berlari mengelilingi tembok luar sekte, lalu naik ke jalan setapak di lereng belakang markas yang berbatu, licin oleh embun, dan di sisi kirinya lereng turun ke parit batu. Sekali terpeleset saat lelah, murid bisa jatuh dan patah tulang. Murid yang lambat akan diminta berlari dua kali. Qian tidak cepat di awal karena kakinya pendek dan langkahnya kecil, tetapi ia tidak berhenti. Dengan napas pendek dan langkah kecil yang teratur, ia tetap berlari pelan ketika murid lain mulai berjalan karena lelah.
 
 Guo Ping berlari di sampingnya.
 

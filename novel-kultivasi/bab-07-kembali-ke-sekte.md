@@ -54,6 +54,8 @@ Ibu anak itu keluar dari gang dan menarik tangan anaknya. “Maaf,” katanya ke
 
 Pengemudi mengangguk. “Tidak apa-apa. Lain kali jangan berlari ke jalan gerobak.”
 
+Jika kuda itu menabrak anak tadi, penjaga pasar akan menahan gerobak dan pengemudi di tempat. Gerbang kota bisa tertutup sebelum mereka selesai menjelaskan.
+
 Ibu itu membawa anaknya masuk kembali ke gang. Gerobak pertama berjalan lagi.
 
 Cheng Yu menunggang kuda di sisi kiri jalan. Ia melihat Guo Ping menurunkan tangannya.
@@ -77,6 +79,8 @@ Qian melihat menara gerbang di depan. Penjaga gerbang pertama sudah memegang tal
 Cheng Yu menyerahkan kertas tugas dari saku jubahnya. Penjaga gerbang kedua membaca kertas itu. Ia melihat cap ibu jari pengemudi. Ia melihat nama Cheng Yu, Qian, dan Guo Ping pada papan catatannya.
 
 “Cepat,” kata penjaga itu. “Pintu gerbang ditutup sebentar lagi.”
+
+Jika gerbang tertutup, gerobak kosong harus bermalam di jalan ladang. Patroli kota tidak mengawal orang sipil setelah gelap, dan jalan itu sepi tanpa lampu.
 
 Pengemudi gerobak pertama memukul punggung kuda dengan tali. Kuda berjalan masuk ke bawah menara gerbang. Gerobak kedua mengikuti dari belakang.
 
@@ -115,6 +119,8 @@ Pengemudi kedua mengambil palu kecil dari bawah bangkunya. Ia memukul pasak itu 
 Ia menekan pasak itu lagi dengan telapak tangan. Pasak itu tidak bergerak.
 
 “Sudah kuat,” katanya.
+
+Qian menekan pasak itu dengan tumit sepatunya. Pasak itu tidak bergerak. Jika pasak itu lepas di turunan ke markas, roda kiri akan keluar dan gerobak kosong bisa terguling ke parit.
 
 Qian berjalan mendekati gerobak kedua dan melihat pasak itu. “Baik,” katanya. “Jangan biarkan bunyi tok itu berulang. Jika terdengar lagi, berhenti sebelum tikungan.”
 

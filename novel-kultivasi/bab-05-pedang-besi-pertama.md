@@ -10,7 +10,7 @@ Guo Ping bangun di ranjang sebelah. Ia juga meraih pedang besi latihannya.
 
 "Berat sekali," kata Guo Ping.
 
-Qian menggenggam gagang kain hitamnya lebih kuat. Pergelangan tangannya bergetar. Jika pedang besi latihan itu jatuh dari tangannya di halaman, Fang Zheng akan mencatatnya sebagai tangan yang belum aman memegang besi.
+Qian menggenggam gagang kain hitamnya lebih kuat. Pergelangan tangannya bergetar. Jika pedang besi latihan itu jatuh dari tangannya di halaman, Fang Zheng akan menarik pedang besi itu dan melarang Qian berlatih sampai ujian naik tingkat. Tanpa latihan besi, Qian tidak akan siap. Tidak siap berarti gagal.
 
 Qian mengangguk. "Kemarin sore kita hanya menggenggamnya. Hari ini kita menggunakannya."
 
@@ -275,6 +275,8 @@ Guo Ping menahan senyum di samping Qian.
 Sebelum gerobak bergerak, Qian berjalan mengelilingi gerobak pertamanya sekali. Ia melihat roda kiri, tali pengikat bijih, dan pasak besi yang menahan roda. Pasak roda kiri agak longgar; ketika Qian berjongkok dan menekannya dengan telapak tangan, pasak itu bergerak sedikit.
 
 "Pasangnya lagi," kata Qian kepada pengemudi gerobak. "Jalan turun dari Beishan curam. Roda ini bisa lepas di tikungan."
+
+Jika roda kiri lepas di turunan, gerobak akan miring dan menimpa pengawal di depan. Qian dan Guo Ping berjalan tepat di jalur roda itu.
 
 Pengemudi gerobak itu adalah lelaki paruh baya dari tambang. Ia menatap Qian sebentar. Lalu ia mengambil palu kecil dari bawah bangkunya dan memukul pasak itu sampai kuat kembali.
 

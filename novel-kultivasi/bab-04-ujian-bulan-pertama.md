@@ -2,7 +2,7 @@
 
 ---
 
-Murid yang gagal pertama berjalan keluar halaman latihan tanpa menoleh lagi, dengan bahu yang turun. Fang Lie mencatat namanya di kertas daftar, lalu Fang Zheng memanggil nama berikutnya. Ujian berjalan satu per satu. Fang Zheng tidak memberi kesempatan kedua. Murid yang menjatuhkan pedang, kehilangan urutan, atau berhenti di tengah gerakan langsung dinyatakan gagal dan harus keluar dari halaman hari itu juga. Murid kedua melakukan jurus dengan gerakan keras; pedang kayunya berayun terlalu jauh sampai kakinya keluar dari halaman latihan.
+Murid yang gagal pertama berjalan keluar halaman latihan tanpa menoleh lagi, dengan bahu yang turun. Fang Lie mencatat namanya di kertas daftar, lalu Fang Zheng memanggil nama berikutnya. Ujian berjalan satu per satu. Fang Zheng tidak memberi kesempatan kedua. Murid yang menjatuhkan pedang, kehilangan urutan, atau berhenti di tengah gerakan langsung dinyatakan gagal dan harus keluar dari halaman hari itu juga. Di luar gerbang latihan, dua murid dalam sudah menunggu dengan pakaian buruh dan pedang asli. Tugas mereka mengantar murid gagal ke mulut tambang sebelum makan siang. Murid kedua melakukan jurus dengan gerakan keras; pedang kayunya berayun terlalu jauh sampai kakinya keluar dari halaman latihan.
 
 Fang Zheng mengangkat tongkatnya.
 
@@ -186,7 +186,7 @@ Lalu Qian kembali ke posisi tengah.
 
 Ia berhenti di sana.
 
-Saat pedang berhenti di posisi tengah, Qian mendengar bunyi retak kecil dari gagang kayu. Serat pedang bengkok itu terbuka sebesar rambut di dekat ibu jarinya. Darah tipis dari goresan lama di telapak tangannya muncul lagi. Fang Zheng mengangkat tongkat kayunya setengah jalan. Qian tidak bergerak. Ia menahan napas, menurunkan pedang sangat pelan, dan meletakkannya di tanah tanpa membuat gerakan tambahan. Halaman tetap senyap. Fang Zheng menurunkan tongkatnya.
+Saat pedang berhenti di posisi tengah, Qian mendengar bunyi retak kecil dari gagang kayu. Serat pedang bengkok itu terbuka sebesar rambut di dekat ibu jarinya. Darah tipis dari goresan lama di telapak tangannya muncul lagi. Fang Zheng mengangkat tongkat kayunya setengah jalan. Qian tidak bergerak. Ia menahan napas, menurunkan pedang sangat pelan, dan meletakkannya di tanah tanpa membuat gerakan tambahan. Halaman tetap senyap. Fang Zheng menurunkan tongkatnya. Qian tahu pilihannya sekarang sempit. Jika ia meminta pedang lain, ujian dicatat tidak selesai dan ia gagal. Jika ia melanjutkan, serat kayu yang retak bisa patah dan melukai matanya.
 
 Tusuk.
 Tebas.
