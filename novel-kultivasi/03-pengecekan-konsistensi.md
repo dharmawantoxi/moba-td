@@ -55,6 +55,7 @@ Qian berlatih Jurus Pertama Pedang Lingjian selama satu bulan. Ia lulus ujian bu
 | Bab 2 | Hari yang sama dengan akhir Bab 1, dilanjutkan malam pertama di sekte |
 | Bab 3 | Hari ke-1 sampai hari ke-28 latihan murid luar |
 | Bab 4 | Pagi setelah malam ke-28, yaitu ujian satu bulan pertama |
+| Bab 5 | Hari-hari sesudah ujian Bab 4 selama sekitar dua minggu latihan pedang besi, diakhiri pagi keberangkatan mengawal gerobak bijih dari Beishan ke Tieyuan |
 | Umur tepat Qian saat transisi ke xianxia nanti | Belum dikunci. Ikuti cerita. |
 | Sesudah xianxia | Tubuh Qian berhenti menua secara fisik dan tetap terlihat muda |
 
@@ -101,18 +102,18 @@ Catatan: Fang Lie dan Fang Zheng adalah dua orang berbeda. Hubungan keluarga mer
 
 ## 4. Keadaan Terakhir Tokoh dan Benda
 
-Keadaan ini berlaku pada akhir Bab 4. Bab baru harus mulai dari keadaan ini.
+Keadaan ini berlaku pada akhir Bab 5. Bab baru harus mulai dari keadaan ini.
 
 | Tokoh / benda | Keadaan terakhir | Catatan anti-kontradiksi |
 |---|---|---|
-| Chen Qian | Murid luar yang baru lulus ujian bulan pertama. Umur sekitar 12-13 tahun. Memegang pedang besi latihan. | Wajah tampan, tubuh kurus, dua keping kayu orang tuanya sudah tidak dipakai sejak Bab 2. Belum punya pedang pribadi. Pedang Eksekusi baru menjadi miliknya di sekitar Bab 100. |
+| Chen Qian | Murid luar yang lulus ujian bulan pertama, berlatih Jurus Kedua dengan pedang besi latihan, dan mulai tugas mengawal gerobak bijih ke Tieyuan pada akhir Bab 5. Umur sekitar 12-13 tahun. | Wajah tampan, tubuh kurus, dua keping kayu orang tuanya sudah tidak dipakai sejak Bab 2. Saat Cheng Yu menonton, Qian sengaja tidak menunjukkan seluruh kemampuannya. Belum punya pedang pribadi. Pedang Eksekusi baru menjadi miliknya di sekitar Bab 100. |
 | Dua keping kayu Chen Shou dan Liu Mei | Disimpan Tuan Zhou di laci mejanya sejak Bab 2 | Qian tidak lagi menggantungkannya di leher sejak Bab 2. |
-| Guo Ping | Murid luar, lulus ujian Bab 4 dengan gerakan benar tetapi kaki masih lambat | Umur 15 tahun. Teman latihan Qian. Bukan anggota tim tetap selamanya. |
+| Guo Ping | Murid luar yang lulus ujian Bab 4, berlatih Jurus Kedua, dan ikut mengawal gerobak bijih ke Tieyuan bersama Qian pada akhir Bab 5 | Umur 15 tahun. Teman latihan Qian. Bukan anggota tim tetap selamanya. |
 | He Yong | Gagal ujian Bab 4 dan dikirim kembali ke tambang | Umur 17 tahun. Lutut kiri lemah. Jangan munculkan lagi di sekte tanpa penjelasan kembali yang masuk akal. |
 | Fang Zheng | Instruktur murid luar | Berjenggot pendek beruban, membawa tongkat kayu. Mengajar Jurus Pertama dan napas awal. |
 | Fang Lie | Pengurus halaman dan pencatat ujian | Rahang keras, alis tebal. Bukan instruktur pedang. |
 | Luo Tian | Murid dalam, putra pemimpin sekte. Menonton ujian dari tangga aula | Umur awal dua puluhan. Tampan, bersih, arogan. Belum pernah bertarung melawan Qian secara langsung sampai saat yang direncanakan. |
-| Murid dalam di samping Luo Tian pada Bab 4 | Belum bernama. Ia diperintah Luo Tian: "Awasi dia." | Jangan beri nama atau rupa orang ini di bab nanti tanpa menambahkan rupanya ke `02-rupa-tokoh.md`. |
+| Cheng Yu | Murid dalam kepercayaan Luo Tian. Ia menonton ujian Bab 4 dari samping Luo Tian, lalu mengawasi latihan Qian pada Bab 5 dan menjadi penanggung jawab pengawalan gerobak di Bab 5 | Nama dan rupa lengkap ada di `02-rupa-tokoh.md`. Tinggi kurus, wajah panjang, pita hitam, jubah biru tua dengan sulaman perak tipis, pedang polos tanpa giok. |
 | Hu Biao | Mandor di Tambang Besi Beishan | Luka bakar di pipi kiri, sebagian alis kiri hilang. |
 | Yan Qingshan | Pengawas urusan dalam tambang dari sekte | Berpakaian biru bersih tanpa debu tambang. Dialah yang mengumumkan promosi Qian di Bab 1. |
 | Tuan Zhou | Juru tulis tambang | Kacamata retak di sudut kiri, jari berinta. Dialah yang mencoret nama keluarga Chen di Bab 2. |
@@ -139,6 +140,7 @@ Keadaan ini berlaku pada akhir Bab 4. Bab baru harus mulai dari keadaan ini.
 | Istilah | Makna dalam cerita | Catatan |
 |---|---|---|
 | Jurus Pertama Pedang Lingjian | Tusuk lurus, tebas miring, kembali ke tengah | Urutan gerakannya tidak boleh dibalik |
+| Jurus Kedua Pedang Lingjian | Tebas Samping: langkah kaki kanan setengah langkah, tebas mendatar dari kanan ke kiri setinggi pinggang, putar tubuh seperempat ke kiri, pedang kembali bertahan di depan dada dengan mata pedang menghadap keluar | Napas: tarik saat melangkah, hembus saat menebas, tahan sebentar saat bertahan. Diperkenalkan Fang Zheng pada Bab 5. |
 | Urutan kaki Guo Ping | Kaki kiri melangkah lebih dulu | Kesalahan awal Guo Ping adalah kaki kanan duluan |
 | Latihan napas Fang Zheng | Tarik napas saat menusuk, hembus napas saat pedang kembali | Ini latihan awal. Bukan sihir dan bukan kekuatan kultivasi langit. |
 | Lapis 1-9 wuxia | Lian Ti, Tong Jin, Duan Gu, Xue Yong, Nei Xi, Tong Mai, Hua Jin, Yin Jin, Dian Feng | Nama lengkap ada di bible. Jangan ganti nama lapis tanpa mengubah bible. |
@@ -178,6 +180,7 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 4. **Bab 2, ingatan Qian tentang latihan murid sekte.** Kalimat "Enam bulan lalu, dari halaman tambang" diperjelas menjadi selama enam bulan bekerja di tambang, supaya tidak terbaca sebagai satu kejadian enam bulan lalu.
 5. **Bab 4, kalimat penolakan Fang Zheng kepada He Yong.** Kalimat puitis "Ujian melihat tubuh yang sebenarnya, bukan tubuh yang kau harapkan" diperjelas menjadi ujian menilai kemampuan tubuh sekarang, bukan kemampuan yang diinginkan, karena kalimat lama sulit dimengerti pembaca.
 6. **Semua bab, penyederhanaan kalimat.** Atas permintaan penulis, kalimat puitis atau tidak jelas di Bab 1-4 diganti dengan kalimat langsung yang maknanya jelas. Contohnya: "jalan keluar" diganti dengan "kesempatan keluar dari tambang"; ajaran napas Fang Zheng di Bab 3 ditulis sebagai urutan kaki, napas, lalu tangan; peringatan Luo Tian di Bab 4 ditulis langsung sebagai jangan biarkan Qian sombong. Alur dan fakta cerita tidak berubah.
+7. **Bab 5, pemeriksaan pertama dengan sistem ini.** Umur, jurus, pedang, dan tugas Qian disambung dari akhir Bab 4. Murid dalam pendamping Luo Tian yang belum bernama pada Bab 4 diberi nama Cheng Yu pada Bab 5 dan rupanya ditambahkan ke `02-rupa-tokoh.md`. Jurus Kedua didefinisikan urutannya pada Bab 5 dan dicatat di Bagian 5. Hasil cek Bab 5: lulus, tanpa perubahan alur.
 
 Hal yang diperiksa dan dinyatakan aman:
 
@@ -203,6 +206,7 @@ Bagian ini mencatat janji cerita yang belum dibayar. Bab baru tidak boleh melupa
 | Luo Tian menyuruh murid dalamnya mengawasi Qian | Bab 4 | Bab-bab berikutnya boleh memunculkan akibatnya secara pelan |
 | He Yong dikirim kembali ke tambang | Bab 4 | Jangan munculkan lagi tanpa alasan kembali yang jelas |
 | Ujian tingkat berikutnya tiga bulan lagi | Bab 4 | Sekitar akhir bulan ketiga latihan sesudah Bab 4 |
+| Tugas mengawal gerobak bijih ke Tieyuan | Bab 5 | Perjalanan ke Tieyuan dibuka sebagai Bab 6 |
 | Qian berlatih dengan pedang besi | Bab 4 | Gerakan kedua dan seterusnya mengikuti urutan latihan sekte |
 | Turnamen Tujuh Sekte melawan Shen Qingyuan | Direncanakan di bible | Bab sekitar 76-95 sesuai roadmap |
 | Akses manual sebagai hadiah turnamen, lalu fitnah Luo Tian | Direncanakan di bible | Bab sekitar 96-100 sesuai roadmap |
