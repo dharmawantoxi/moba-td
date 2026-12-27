@@ -56,6 +56,7 @@ Qian berlatih Jurus Pertama Pedang Lingjian selama satu bulan. Ia lulus ujian bu
 | Bab 3 | Hari ke-1 sampai hari ke-28 latihan murid luar |
 | Bab 4 | Pagi setelah malam ke-28, yaitu ujian satu bulan pertama |
 | Bab 5 | Hari-hari sesudah ujian Bab 4 selama sekitar dua minggu latihan pedang besi, diakhiri pagi keberangkatan mengawal gerobak bijih dari Beishan ke Tieyuan |
+| Bab 6 | Hari yang sama dengan pagi keberangkatan Bab 5, dari Beishan ke Tieyuan sampai bijih diserahkan di gudang tempa Tieyuan |
 | Umur tepat Qian saat transisi ke xianxia nanti | Belum dikunci. Ikuti cerita. |
 | Sesudah xianxia | Tubuh Qian berhenti menua secara fisik dan tetap terlihat muda |
 
@@ -102,18 +103,18 @@ Catatan: Fang Lie dan Fang Zheng adalah dua orang berbeda. Hubungan keluarga mer
 
 ## 4. Keadaan Terakhir Tokoh dan Benda
 
-Keadaan ini berlaku pada akhir Bab 5. Bab baru harus mulai dari keadaan ini.
+Keadaan ini berlaku pada akhir Bab 6. Bab baru harus mulai dari keadaan ini.
 
 | Tokoh / benda | Keadaan terakhir | Catatan anti-kontradiksi |
 |---|---|---|
-| Chen Qian | Murid luar yang lulus ujian bulan pertama, berlatih Jurus Kedua dengan pedang besi latihan, dan mulai tugas mengawal gerobak bijih ke Tieyuan pada akhir Bab 5. Umur sekitar 12-13 tahun. | Wajah tampan, tubuh kurus, dua keping kayu orang tuanya sudah tidak dipakai sejak Bab 2. Saat Cheng Yu menonton, Qian sengaja tidak menunjukkan seluruh kemampuannya. Belum punya pedang pribadi. Pedang Eksekusi baru menjadi miliknya di sekitar Bab 100. |
+| Chen Qian | Murid luar yang lulus ujian bulan pertama. Pada Bab 6, Qian mengawal gerobak pertama dari Beishan ke Tieyuan dan menyerahkan bijih di gudang tempa Tieyuan. Pada akhir Bab 6, Qian berjalan ke warung depan bersama Cheng Yu dan Guo Ping sebelum makan dan kembali ke sekte | Umur 12 tahun. Wajah tampan, tubuh kurus, dua keping kayu orang tuanya sudah tidak dipakai sejak Bab 2. Saat Cheng Yu menonton latihan, Qian sengaja tidak menunjukkan seluruh kemampuannya. Di jalan, Qian tidak menghunus pedang besi latihan. Belum punya pedang pribadi. Pedang Eksekusi baru menjadi miliknya di sekitar Bab 100. |
 | Dua keping kayu Chen Shou dan Liu Mei | Disimpan Tuan Zhou di laci mejanya sejak Bab 2 | Qian tidak lagi menggantungkannya di leher sejak Bab 2. |
-| Guo Ping | Murid luar yang lulus ujian Bab 4, berlatih Jurus Kedua, dan ikut mengawal gerobak bijih ke Tieyuan bersama Qian pada akhir Bab 5 | Umur 15 tahun. Teman latihan Qian. Bukan anggota tim tetap selamanya. |
+| Guo Ping | Murid luar yang lulus ujian Bab 4. Pada Bab 6, Guo Ping mengawal gerobak pertama bersama Qian dari Beishan ke Tieyuan dan menyerahkan bijih di gudang tempa Tieyuan | Umur 15 tahun. Teman latihan Qian. Pada Bab 6, Guo Ping tetap dekat gerobak dan tidak menghunus pedang besi latihan. Bukan anggota tim tetap selamanya. |
 | He Yong | Gagal ujian Bab 4 dan dikirim kembali ke tambang | Umur 17 tahun. Lutut kiri lemah. Jangan munculkan lagi di sekte tanpa penjelasan kembali yang masuk akal. |
 | Fang Zheng | Instruktur murid luar | Berjenggot pendek beruban, membawa tongkat kayu. Mengajar Jurus Pertama dan napas awal. |
 | Fang Lie | Pengurus halaman dan pencatat ujian | Rahang keras, alis tebal. Bukan instruktur pedang. |
 | Luo Tian | Murid dalam, putra pemimpin sekte. Sampai akhir Bab 5 ia belum memperhatikan Qian secara pribadi dan tidak pernah memerintahkan Cheng Yu mengawasi Qian | Umur awal dua puluhan. Tampan, bersih, arogan. Belum pernah bertarung melawan Qian secara langsung sampai saat yang direncanakan. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. |
-| Cheng Yu | Murid dalam yang bertugas bergiliran mengawasi latihan murid luar dan pengawalan gerobak. Ia mendampingi pemeriksaan ujian Bab 4 dan menjadi penanggung jawab pengawalan pada Bab 5 | Bukan mata-mata pribadi Luo Tian. Luo Tian tidak pernah memerintahkan Cheng Yu mengawasi Qian sebelum Turnamen Tujuh Sekte. Nama dan rupa lengkap ada di `02-rupa-tokoh.md`. Tinggi kurus, wajah panjang, pita hitam, jubah biru tua dengan sulaman perak tipis, pedang polos tanpa giok. |
+| Cheng Yu | Murid dalam penanggung jawab pengawalan gerobak bijih pada Bab 5-6. Ia mengawasi perjalanan dari Beishan ke Tieyuan, mendaftarkan pengawal di gerbang Tieyuan, dan menyerahkan bijih di gudang tempa | Bukan mata-mata pribadi Luo Tian. Luo Tian tidak pernah memerintahkan Cheng Yu mengawasi Qian sebelum Turnamen Tujuh Sekte. Nama dan rupa lengkap ada di `02-rupa-tokoh.md`. Tinggi kurus, wajah panjang, pita hitam, jubah biru tua dengan sulaman perak tipis, pedang polos tanpa giok. |
 | Hu Biao | Mandor di Tambang Besi Beishan | Luka bakar di pipi kiri, sebagian alis kiri hilang. |
 | Yan Qingshan | Pengawas urusan dalam tambang dari sekte | Berpakaian biru bersih tanpa debu tambang. Dialah yang mengumumkan promosi Qian di Bab 1. |
 | Tuan Zhou | Juru tulis tambang | Kacamata retak di sudut kiri, jari berinta. Dialah yang mencoret nama keluarga Chen di Bab 2. |
@@ -189,6 +190,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 8. **Bab 2-5, pacing Luo Tian diperlambat total.** Atas keputusan penulis, Luo Tian tidak lagi memperhatikan Qian secara pribadi pada Bab 2-5 dan tidak lagi memerintahkan Cheng Yu mengawasi Qian. Di Bab 2 ia hanya lewat memeriksa halaman. Di Bab 3 ia memeriksa semua murid luar baru, bukan Qian saja. Di Bab 4 ia pergi sebelum Qian maju ujian. Di Bab 5 Cheng Yu hadir karena tugas bergilir murid dalam mengawasi latihan luar dan pengawalan gerobak, bukan sebagai mata-mata Luo Tian. Perhatian pribadi Luo Tian baru boleh muncul menjelang Turnamen Tujuh Sekte.
 
+12. **Bab 6, gaya bahasa langsung.** Bab 6 ditulis dengan aturan baru: kalimat pendek, satu kalimat satu arti, alasan ditulis langsung, dan tidak ada kiasan atau maksud tersembunyi. Kata "menonjol" tidak dipakai. Perintah Cheng Yu ditulis sebagai tindakan yang harus dilakukan: tetap dekat gerobak, jangan menunjukkan kemampuan pedang, jangan pergi jauh sendiri. Hasil cek Bab 6: lulus. Qian tidak menghunus pedang latihan di jalan. Luo Tian tidak muncul dan tidak memperhatikan Qian.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.
@@ -213,7 +216,7 @@ Bagian ini mencatat janji cerita yang belum dibayar. Bab baru tidak boleh melupa
 | Luo Tian belum memperhatikan Qian secara pribadi | Bab 2-5 (revisi lambat total) | Perhatian pribadi baru boleh muncul menjelang atau sesudah Turnamen Tujuh Sekte, sekitar Bab 76 ke atas |
 | He Yong dikirim kembali ke tambang | Bab 4 | Jangan munculkan lagi tanpa alasan kembali yang jelas |
 | Ujian tingkat berikutnya tiga bulan lagi | Bab 4 | Sekitar akhir bulan ketiga latihan sesudah Bab 4 |
-| Tugas mengawal gerobak bijih ke Tieyuan | Bab 5 | Perjalanan ke Tieyuan dibuka sebagai Bab 6 |
+| Pengawalan gerobak bijih ke Tieyuan selesai di gudang tempa | Bab 5-6 | Perjalanan kembali ke Sekte Lingjian dibuka sebagai Bab 7; Qian, Guo Ping, dan Cheng Yu masih di Tieyuan pada akhir Bab 6 |
 | Qian berlatih dengan pedang besi | Bab 4 | Gerakan kedua dan seterusnya mengikuti urutan latihan sekte |
 | Turnamen Tujuh Sekte melawan Shen Qingyuan | Direncanakan di bible | Bab sekitar 76-95 sesuai roadmap |
 | Akses manual sebagai hadiah turnamen, lalu fitnah Luo Tian | Direncanakan di bible | Bab sekitar 96-100 sesuai roadmap |
