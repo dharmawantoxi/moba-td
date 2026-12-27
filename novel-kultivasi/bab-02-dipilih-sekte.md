@@ -217,7 +217,7 @@ Satu. Dua. Tiga. Kembali.
 
 Fang Zheng mengulanginya tiga kali. Murid-murid luar menonton dengan serius.
 
-Qian juga menonton. Ia sudah pernah melihat gerakan serupa dari jauh. Enam bulan lalu, dari halaman tambang, ia melihat murid sekte berlatih di halaman atas. Ia tidak mendekat. Ia hanya melihat dan mengingat.
+Qian juga menonton. Ia sudah pernah melihat gerakan serupa dari jauh. Selama enam bulan bekerja di tambang, dari halaman tambang ia melihat murid sekte berlatih di halaman atas. Ia tidak mendekat. Ia hanya melihat dan mengingat.
 
 Sekarang instruktur itu melakukan gerakan yang sama di depannya.
 

@@ -436,7 +436,7 @@ Qian memejamkan mata.
 
 Ia memikirkan pedang besi di samping tikarnya.
 
-Ia memikirkan ujian berikutnya tiga bulan lagi.
+Ia memikirkan ujian tingkat berikutnya tiga bulan lagi. Ujian Jurus Pertama untuk murid baru diadakan setiap bulan. Ujian naik tingkat setelah lulus diadakan tiga bulan sekali.
 
 Ia memikirkan Luo Tian yang menatapnya dari tangga aula.
 

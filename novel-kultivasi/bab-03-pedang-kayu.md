@@ -104,7 +104,9 @@ Masalah pertama datang dari He Yong.
 
 He Yong adalah murid luar senior. Umurnya tujuh belas tahun. Tubuhnya tinggi kurus. Wajahnya panjang. Matanya sempit dan selalu terlihat mengantuk, padahal ia selalu memperhatikan semua orang.
 
-He Yong sudah satu tahun menjadi murid luar. Ia gagal ujian dua kali. Karena itu ia boleh tinggal di sekte, tetapi ia tidak boleh naik menjadi murid dalam. Ia menjadi senior yang suka menindas murid baru.
+He Yong sudah satu tahun menjadi murid luar. Ia gagal ujian dua kali. Setelah kegagalan kedua, lutut kirinya dirawat selama berbulan-bulan. Karena itu ia tidak ikut ujian-ujian sesudahnya. Sekte menahannya untuk pekerjaan halaman. Ujian bulan ini adalah ujian terakhir yang boleh ia ikuti.
+
+Karena itu ia tidak boleh naik menjadi murid dalam. Ia menjadi senior yang suka menindas murid baru.
 
 Pada hari ketujuh, He Yong mengambil pedang kayu Qian setelah latihan.
 
@@ -232,7 +234,7 @@ Itu saja sudah cukup.
 
 ---
 
-Tiga minggu berlalu.
+Delapan belas hari berlalu.
 
 Latihan menjadi lebih berat setiap hari.
 
