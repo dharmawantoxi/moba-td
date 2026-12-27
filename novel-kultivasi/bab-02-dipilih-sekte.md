@@ -55,7 +55,7 @@ Qian melepaskan tali di lehernya. Ia menyerahkan dua keping kayu itu kepada Tuan
 
 Tuan Zhou meletakkan kedua keping kayu itu ke dalam laci mejanya.
 
-Leher Qian terasa ringan. Tetapi dada Qian terasa kosong.
+Leher Qian tidak lagi berat. Tetapi Qian merasa sedih.
 
 Selama enam bulan, dua keping kayu itu selalu tergantung di lehernya setiap pagi.
 
@@ -125,7 +125,7 @@ Dahinya bersih dan lebar. Alisnya tebal dan lurus. Matanya gelap dan jernih. Hid
 
 Fang Lie juga melihat wajah Qian.
 
-"Sayang," kata Fang Lie. "Wajah seperti itu biasanya mendatangkan masalah. Orang akan mengira kau lebih pintar daripada keadaanmu."
+"Sayang," kata Fang Lie. "Wajah seperti itu mudah menarik perhatian orang. Orang akan mengira kau bukan anak tambang biasa."
 
 Qian tidak menjawab.
 
@@ -293,7 +293,7 @@ Pada sore hari berikutnya, dari tangga aula pedang, ada seorang pemuda yang meno
 
 Pemuda itu memakai jubah biru tua yang sangat bersih. Sulaman perak menghiasi kerah dan mansetnya. Rambutnya disanggul rapi dengan mahkota giok pucat. Di pinggangnya tergantung pedang dengan gagang berukir giok.
 
-Wajahnya tampan dan bersih. Senyumnya tipis dan sopan. Ia terlihat seperti orang yang tidak pernah kekurangan apa pun dalam hidupnya.
+Wajahnya tampan dan bersih. Senyumnya tipis dan sopan. Ia terlihat seperti orang kaya yang tidak pernah kekurangan apa pun dalam hidupnya.
 
 Fang Zheng berbisik kepada Qian tanpa menoleh.
 
@@ -305,11 +305,11 @@ Luo Tian juga menatap kembali kepada murid-murid luar. Matanya bergerak pelan sa
 
 Lalu Luo Tian tersenyum kecil.
 
-Senyum itu tidak hangat. Senyum itu seperti senyum orang yang baru saja melihat sesuatu yang menarik untuk dimainkan.
+Senyum itu tipis dan dingin. Qian merasa Luo Tian sedang menilai dirinya.
 
 Lalu Luo Tian berbalik dan berjalan masuk ke aula pedang. Murid-murid dalam yang mengikutinya segera membuka jalan untuknya.
 
-Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu lama. Putra pemimpin sekte tidak suka dilihat seperti itu."
+Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu lama. Putra pemimpin sekte tidak suka dipandang terlalu lama oleh murid luar."
 
 Qian menurunkan pandangannya ke pedang kayu di tangannya.
 

@@ -177,6 +177,7 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 3. **Bab 4, jadwal ujian.** Teks lama menulis "ujian berikutnya tiga bulan lagi" tanpa membedakannya dari ujian bulanan. Diperbaiki menjadi ujian tingkat berikutnya tiga bulan sekali, sedangkan ujian Jurus Pertama murid baru diadakan setiap bulan.
 4. **Bab 2, ingatan Qian tentang latihan murid sekte.** Kalimat "Enam bulan lalu, dari halaman tambang" diperjelas menjadi selama enam bulan bekerja di tambang, supaya tidak terbaca sebagai satu kejadian enam bulan lalu.
 5. **Bab 4, kalimat penolakan Fang Zheng kepada He Yong.** Kalimat puitis "Ujian melihat tubuh yang sebenarnya, bukan tubuh yang kau harapkan" diperjelas menjadi ujian menilai kemampuan tubuh sekarang, bukan kemampuan yang diinginkan, karena kalimat lama sulit dimengerti pembaca.
+6. **Semua bab, penyederhanaan kalimat.** Atas permintaan penulis, kalimat puitis atau tidak jelas di Bab 1-4 diganti dengan kalimat langsung yang maknanya jelas. Contohnya: "jalan keluar" diganti dengan "kesempatan keluar dari tambang"; ajaran napas Fang Zheng di Bab 3 ditulis sebagai urutan kaki, napas, lalu tangan; peringatan Luo Tian di Bab 4 ditulis langsung sebagai jangan biarkan Qian sombong. Alur dan fakta cerita tidak berubah.
 
 Hal yang diperiksa dan dinyatakan aman:
 

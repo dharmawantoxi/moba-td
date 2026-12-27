@@ -94,7 +94,7 @@ Guo Ping berlari di sampingnya.
 
 "Aku tidak perlu cepat," jawab Qian. "Aku hanya perlu tidak berhenti sebelum yang lain."
 
-Guo Ping tertawa kecil di sela napasnya. "Itu cara anak tambang menang. Pelan, tetapi tidak berhenti."
+Guo Ping tertawa kecil di sela napasnya. "Anak tambang menang dengan cara pelan tetapi tidak berhenti."
 
 Qian tidak menjawab. Ia terus berlari sampai gerbang sekte terlihat lagi.
 
@@ -240,7 +240,7 @@ Latihan menjadi lebih berat setiap hari.
 
 Fang Zheng mulai mengajarkan napas bersama gerakan pedang. Murid luar harus menarik napas panjang saat menusuk. Mereka harus menghembuskan napas saat pedang kembali ke tengah.
 
-"Pedang bukan hanya tangan," kata Fang Zheng. "Pedang mengikuti napas. Napas mengikuti kaki. Kaki mengikuti kemauanmu untuk hidup."
+"Gerakan pedang dimulai dari kaki dan napas," kata Fang Zheng. "Kaki harus kuat dulu. Napas harus teratur. Tangan mengikuti keduanya."
 
 Qian mendengarkan kata-kata itu dengan serius.
 
@@ -274,7 +274,7 @@ Fang Zheng berdiri di belakang Qian cukup lama keesokan paginya.
 
 "Saya hanya mengulang," jawab Qian.
 
-"Mengulang adalah latihan orang yang tidak berbakat," kata Fang Zheng. "Kau mengulang seperti orang yang ingin hidup dari pedang ini."
+"Orang berbakat mengerti dengan cepat," kata Fang Zheng. "Kau mengulang berkali-kali karena kau sangat ingin berhasil dengan pedang ini."
 
 Qian tidak menjawab.
 
@@ -316,7 +316,7 @@ Tidak ada instruktur. Tidak ada murid dalam. Hanya dua anak murid luar dengan pe
 
 Tetapi malam itu, untuk pertama kali, Qian merasa pedang kayu di tangannya bukan lagi sekadar alat latihan.
 
-Pedang itu adalah jalan keluarnya dari tambang.
+Pedang itu memberi Qian kesempatan keluar dari tambang.
 
 ---
 
@@ -348,7 +348,7 @@ Pedang itu hanya pedang kayu latihan.
 
 Tetapi esok hari Qian akan tahu satu hal.
 
-Apakah pedang kayu ini akan menjadi jalan keluarnya dari tambang.
+Apakah pedang kayu ini akan memberi Qian kesempatan keluar dari tambang.
 
 Atau hanya jalan memutar yang membawanya kembali ke shaft yang sama.
 

@@ -122,7 +122,7 @@ Ia berjalan kembali ke barisan dengan langkah cepat. Sampai di samping Qian, ia 
 
 Qian mengangguk. "Aku sudah tahu."
 
-Guo Ping tertawa kecil. Tawa itu terdengar seperti orang yang baru saja selamat dari jatuh ke jurang.
+Guo Ping tertawa kecil karena ia lega telah lulus.
 
 ---
 
@@ -286,7 +286,7 @@ Luo Tian berkata pelan kepadanya, "Anak tambang itu."
 
 Murid dalam itu menoleh kepada Qian.
 
-"Awasi dia," kata Luo Tian. "Jangan sampai dia merasa sudah menjadi apa-apa hanya karena lulus ujian kayu."
+"Awasi dia," kata Luo Tian. "Jangan biarkan dia sombong hanya karena lulus ujian pedang kayu."
 
 Murid dalam itu membungkuk.
 
@@ -332,7 +332,7 @@ Qian menatap bilahnya yang tumpul. Untuk sesaat, ia lupa pada tambang. Ia lupa p
 
 Ia hanya melihat pedang besi di tangannya.
 
-Guo Ping juga menerima pedang besi. Ia mengangkatnya dengan dua tangan seperti memegang bayi.
+Guo Ping juga menerima pedang besi. Ia mengangkatnya dengan dua tangan dengan sangat hati-hati.
 
 "Kita lulus," kata Guo Ping.
 
@@ -344,7 +344,7 @@ Sore harinya, Fang Zheng mengumpulkan dua belas murid yang lulus di halaman lati
 
 Ia menyuruh mereka memegang pedang besi latihan mereka dengan dua tangan.
 
-"Pedang kayu memaafkan jari yang bodoh," kata Fang Zheng. "Pedang besi tidak."
+"Pedang kayu tidak melukai jari seburuk pedang besi," kata Fang Zheng. "Pedang besi bisa melukai jari yang salah memegang."
 
 Fang Zheng berjalan di antara murid-murid. Ia menunjukkan cara menggenggam gagang kain hitam itu. Ibu jari tidak boleh terlalu tinggi. Jari kelingking tidak boleh lepas. Pergelangan tangan tidak boleh menekuk ke dalam.
 
@@ -384,7 +384,7 @@ Mereka makan dalam diam cukup lama.
 
 Tidak ada perayaan besar. Hanya dua anak murid luar yang masih hidup di sekte setelah ujian pertama.
 
-Bagi Qian, itu sudah terasa seperti kemenangan yang besar.
+Bagi Qian, lulus ujian itu adalah hal yang besar.
 
 ---
 
@@ -430,7 +430,7 @@ Qian berbaring dan menatap langit-langit barak.
 
 Besok, latihan pedang besi akan dimulai.
 
-Fang Zheng sudah memperingatkan mereka. Besi tidak memaafkan kesalahan kecil. Pedang kayu hanya memukul kaki dengan tongkat. Pedang besi bisa memotong jari yang salah posisi.
+Fang Zheng sudah memperingatkan mereka. Pedang besi bisa melukai orang yang salah memegangnya. Pedang kayu hanya memukul kaki dengan tongkat. Pedang besi bisa memotong jari yang salah posisi.
 
 Qian memejamkan mata.
 
@@ -444,7 +444,7 @@ Lalu Qian tertidur dengan tangan masih dekat pedang besinya.
 
 Di luar barak, bulan naik di atas Pegunungan Beishan. Ujian bulan pertama selesai. Jalan pedang Qian baru saja dimulai.
 
-Besok pagi, pedang besi itu akan menunggu di tangannya lagi, dingin dan berat seperti janji yang belum selesai. Ia tidak akan menyia-nyiakan kesempatan ini.
+Besok pagi, pedang besi itu akan menunggu di tangannya lagi. Pedang itu dingin dan berat. Pedang itu adalah kesempatan Qian untuk keluar dari tambang. Ia tidak akan menyia-nyiakan kesempatan ini.
 
 ---
 
