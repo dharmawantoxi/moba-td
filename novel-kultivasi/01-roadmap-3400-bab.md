@@ -52,6 +52,8 @@ Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada ar
 - Xie San (Devan) mengajari Qian **napas xianxia terdegradasi** untuk bangkit dengan dantian yang hancur.
 - Xie San datang-pergi tak menentu; Qian berlatih sendirian di antara pertemuan-pertemuan ganjil itu.
 - Qian berkelana sebagai pendekar tanpa sekte: mengawal karavan, melawan bajak laut jalanan, menolong/mengkhianati orang demi bertahan hidup sebagai anti-hero.
+- Revenge menjadi mesin tragis wuxia: Qian memburu Luo Tian dan jaringan sekte yang menghancurkannya, tetapi setiap langkah balas dendam mengikis kemanusiaannya.
+- Romance tragis muncul saat Qian dewasa, bukan sebagai penyelamat, melainkan sebagai luka yang dapat berakhir dengan kematian, pengorbanan, atau pengkhianatan.
 - Ia tetap menjadikan pedang sebagai senjata sejatinya, tetapi mahir memakai apa pun yang ada di tangan dan tangan kosong.
 - Reputasinya tumbuh dari nama turnamen menjadi legenda jianghu yang tidak jelas berpihak.
 - **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.

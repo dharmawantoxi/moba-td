@@ -209,6 +209,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 20. **Bab 6-7 diperbaiki menjadi bahaya langsung.** Penulis menolak dua contoh bahaya sebelumnya karena masih lemah. Bab 6 diperbaiki: gerobak yang meluncur di jalan curam dapat jatuh ke dasar jurang dan menimpa pengemudi, kuda, dan pengawal di sisi roda. Bab 7 diperbaiki: bahaya gerbang bukan bermalam di jalan, melainkan pintu kayu yang turun menimpa kuda dan pengemudi jika gerobak kedua terlambat di ambang gerbang, ditambah bahaya roda keluar jalur di turunan terakhir menuju markas dalam cahaya hampir gelap. Jumlah kata sesudah revisi: Bab 6 = 2329, Bab 7 = 2245.
 
+21. **Genre kekerasan dikunci dan Bab 1-7 digelapkan.** Atas keputusan penulis, novel terlalu ramah dan genre resmi dikunci menjadi tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, dan intrik. Bible dan README diperbarui: tidak ada pertolongan murah, luka mengubah kemampuan tokoh, catatan dan saksi palsu menjadi alat intrik, dan romance tragis hanya muncul saat Qian dewasa. Bab 1-7 diperberat dengan mayat buruh remuk, batuk darah shaft terdalam, darah dari genggaman yang tidak dibalut, luka sobek tali ember, murid gagal yang diseret ke mulut tambang, memar lengan Qian, jari pengemudi terjepit batu, catatan penerima bijih yang menjadi ancaman, pergelangan anak pasar tergores kuku kuda, dan tulang kering Qian tergores batu. Alur kunci tidak berubah. Jumlah kata sesudah revisi: Bab 1 = 2585, Bab 2 = 2328, Bab 3 = 2321, Bab 4 = 2268, Bab 5 = 2378, Bab 6 = 2375, Bab 7 = 2288.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

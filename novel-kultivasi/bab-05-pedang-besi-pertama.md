@@ -121,7 +121,7 @@ Guo Ping mengangguk. Ia berlatih lagi.
 
 Fang Zheng kemudian mengambil tongkat kayu pendek dari rak. Ia berjalan di antara barisan dan mengetuk sarung pedang dua murid secara bergantian tanpa memberi aba-aba. Murid yang diketuk harus segera mengangkat pedang latihan ke posisi bertahan. Qian mendengar ketukan pada sarung pedangnya dan langsung mengangkat pedang ke depan dada. Gerakannya cepat, tetapi ia menahan langkahnya agar tebasan sampingnya tidak terlihat terlalu lebar. Fang Zheng menatap Qian sebentar, lalu berpindah ke murid berikutnya.
 
-Pada giliran Guo Ping, Fang Zheng melempar tongkat kayu pendek itu ke arah kaki Guo Ping dari jarak tiga langkah. Guo Ping panik dan mengangkat pedang besinya terlalu tinggi. Tongkat itu akan mengenai betisnya. Qian melangkah ke samping dan menahan tongkat itu dengan bilah datar pedang latihannya. Benturan kayu dan besi berbunyi keras. Lengan Qian bergetar, tetapi tongkat itu jatuh ke tanah. Fang Zheng mengambil tongkat itu. “Tugas pengawal bukan hanya menyerang,” katanya. “Kadang kau harus melindungi teman di sampingmu.” Guo Ping menatap lengan Qian. “Maaf,” katanya pelan. “Aku hampir terkena.” Qian menggeleng. “Lain kali lihat gerakan kakiku. Jika aku mundur, kau mundur.”
+Pada giliran Guo Ping, Fang Zheng melempar tongkat kayu pendek itu ke arah kaki Guo Ping dari jarak tiga langkah. Guo Ping panik dan mengangkat pedang besinya terlalu tinggi. Tongkat itu akan mengenai betisnya. Qian melangkah ke samping dan menahan tongkat itu dengan bilah datar pedang latihannya. Benturan kayu dan besi berbunyi keras. Lengan Qian bergetar, tetapi tongkat itu jatuh ke tanah. Benturan itu meninggalkan memar ungu di lengan Qian. Ia tetap menggenggam pedang latihannya karena jika ia menjatuhkannya, Fang Zheng akan mencatat tangannya belum aman. Fang Zheng mengambil tongkat itu. “Tugas pengawal bukan hanya menyerang,” katanya. “Kadang kau harus melindungi teman di sampingmu.” Guo Ping menatap lengan Qian. “Maaf,” katanya pelan. “Aku hampir terkena.” Qian menggeleng. “Lain kali lihat gerakan kakiku. Jika aku mundur, kau mundur.”
 
 ---
 
@@ -163,7 +163,7 @@ Qian menatap pedang besinya yang bersandar di pohon.
 
 Qian mengambil keputusan. Jika Cheng Yu menonton, Qian akan melakukan gerakan dengan benar. Tetapi Qian tidak akan menunjukkan gerakan paling cepat dan paling tepat yang ia bisa.
 
-Qian tidak mau murid dalam iri kepadanya. Qian tidak mau murid dalam mengganggunya.
+Qian tidak mau murid dalam iri kepadanya. Qian tidak mau murid dalam mengganggunya. Ia tahu catatan murid dalam menentukan tugas, makanan tambahan, dan hukuman. Nama yang terlalu sering dipuji dalam catatan itu akan dipanggil untuk tugas yang lebih berbahaya.
 
 Guo Ping memakan nasinya lagi. "Kalau kau menahan kemampuanmu, bukankah kau bisa gagal ujian tiga bulan nanti?"
 

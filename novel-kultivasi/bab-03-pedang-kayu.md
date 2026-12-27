@@ -16,7 +16,7 @@ Tusuk lurus.
 Tebas miring.
 Kembali ke tengah.
 
-Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai. Pada hari keempat, perih itu berubah menjadi lepuh kecil di bawah ibu jari. Qian tidak melapor kepada Fang Zheng. Jika genggamannya meleset saat ujian, Fang Zheng akan menyatakan gagal. Gagal berarti dikirim ke shaft terdalam hari itu juga.
+Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai. Pada hari keempat, perih itu berubah menjadi lepuh kecil di bawah ibu jari. Qian tidak melapor kepada Fang Zheng. Jika genggamannya meleset saat ujian, Fang Zheng akan menyatakan gagal. Gagal berarti dikirim ke shaft terdalam hari itu juga. Qian pernah mendengar dua murid gagal bulan lalu batuk darah di barak sebelum diantar turun ke tambang.
 
 Tetapi tangan Qian sudah kapalan karena kerja tambang, jadi ia bertahan lebih lama daripada murid luar lain yang tangannya masih halus. Fang Zheng memperhatikan hal itu.
 
@@ -120,7 +120,7 @@ Pada sore hari yang sama, giliran Qian dan He Yong memikul air dari sumur belaka
 
 He Yong menoleh dengan wajah mengantuknya. "Hati-hati. Anak baru memang selalu menghalangi jalan."
 
-Murid luar lain yang lewat hanya diam; tidak ada yang mau ikut campur dengan senior. Qian menatap tumpahan air di tanah, lalu menatap kaki kiri He Yong yang tidak menahan berat tubuhnya dengan baik. Ia tidak marah. Ia hanya mengambil sapu lidi dan membersihkan air itu.
+Murid luar lain yang lewat hanya diam; tidak ada yang mau ikut campur dengan senior. Qian menatap tumpahan air di tanah, lalu menatap kaki kiri He Yong yang tidak menahan berat tubuhnya dengan baik. Ia tidak marah. Ia hanya mengambil sapu lidi dan membersihkan air itu. Tali ember meninggalkan luka sobek di telapak tangan Qian. Darah bercampur dengan air keruh di tanah, tetapi Qian tidak berhenti menyapu.
 
 "Maaf, Senior," kata Qian pelan.
 

@@ -35,7 +35,7 @@ Kelima, jika Qian melanggar peraturan berat atau gagal ujian murid luar, sekte b
 
 Qian mengangguk.
 
-Tuan Zhou mencelupkan ibu jari Qian ke tinta hitam. Tangan Qian gemetar. Setetes tinta jatuh ke sudut kertas perjanjian dan membuat noda hitam kecil. Tuan Zhou tidak mengelap noda itu. “Cap tetap berlaku,” katanya. Lalu Qian menekan ibu jarinya pada kertas perjanjian. Cap itu muncul dengan jelas di atas kertas. Dengan cap itu, Qian bukan lagi buruh tambang. Ia juga tidak bisa mundur. Tuan Zhou sudah mencoret namanya dari daftar buruh, dan perjanjian itu menulis akibat gagal dengan jelas: dikirim ke shaft terdalam pada hari yang sama. Udara di shaft terdalam sangat tipis. Buruh yang bekerja di sana hanya bertahan beberapa bulan sebelum paru-parunya rusak.
+Tuan Zhou mencelupkan ibu jari Qian ke tinta hitam. Tangan Qian gemetar. Setetes tinta jatuh ke sudut kertas perjanjian dan membuat noda hitam kecil. Tuan Zhou tidak mengelap noda itu. “Cap tetap berlaku,” katanya. Lalu Qian menekan ibu jarinya pada kertas perjanjian. Cap itu muncul dengan jelas di atas kertas. Dengan cap itu, Qian bukan lagi buruh tambang. Ia juga tidak bisa mundur. Tuan Zhou sudah mencoret namanya dari daftar buruh, dan perjanjian itu menulis akibat gagal dengan jelas: dikirim ke shaft terdalam pada hari yang sama. Udara di shaft terdalam sangat tipis. Buruh yang bekerja di sana hanya bertahan beberapa bulan sebelum paru-parunya rusak. Qian pernah melihat buruh shaft terdalam batuk darah ke kain lapnya sebelum namanya dicoret dari daftar.
 
 ---
 
@@ -181,7 +181,7 @@ Kakinya salah posisi. Fang Zheng mengetuk pergelangan kaki Qian dengan tongkat k
 
 Qian memperbaiki kakinya dan mengulang gerakan itu: tusuk lurus, tebas diagonal, kembali ke tengah. Kali ini gerakannya benar.
 
-Pada ulangan berikutnya, sebatang serat kayu kecil mencuat dari tepi pedang Qian. Serat itu menggores telapak tangannya ketika ia menggenggam gagang. Darah tipis muncul di kulit yang kapalan. Qian menurunkan pedang itu. Fang Zheng menghampirinya dan memeriksa gagang pedang dengan jarinya.
+Pada ulangan berikutnya, sebatang serat kayu kecil mencuat dari tepi pedang Qian. Serat itu menggores telapak tangannya ketika ia menggenggam gagang. Darah tipis muncul di kulit yang kapalan dan menetes ke gagang kayu. Fang Zheng melihat darah itu, tetapi ia tidak menghentikan latihan. “Balut nanti,” katanya. “Ujian tidak menunggu tanganmu sembuh.” Qian menurunkan pedang itu. Fang Zheng menghampirinya dan memeriksa gagang pedang dengan jarinya.
 
 Fang Zheng berhenti di depan Qian. Ia menatap Qian cukup lama.
 

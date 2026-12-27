@@ -54,7 +54,7 @@ Ibu anak itu keluar dari gang dan menarik tangan anaknya. “Maaf,” katanya ke
 
 Pengemudi mengangguk. “Tidak apa-apa. Lain kali jangan berlari ke jalan gerobak.”
 
-Jika kuda itu menabrak anak tadi, penjaga pasar akan menahan gerobak dan pengemudi di tempat. Gerbang kota bisa tertutup sebelum mereka selesai menjelaskan.
+Jika kuda itu menabrak anak tadi, penjaga pasar akan menahan gerobak dan pengemudi di tempat. Gerbang kota bisa tertutup sebelum mereka selesai menjelaskan. Anak kecil itu jatuh terduduk. Pergelangan kakinya tergores kuku kuda dan berdarah tipis. Ibunya menggendongnya masuk gang tanpa menunggu maaf kedua.
 
 Ibu itu membawa anaknya masuk kembali ke gang. Gerobak pertama berjalan lagi.
 
@@ -186,7 +186,7 @@ Qian melihat jalan bercabang di depan. Cabang kiri menuju mulut Tambang Besi Bei
 
 Pengemudi gerobak pertama menarik tali kuda ke kanan. Kuda berbelok. Gerobak pertama mengikuti. Gerobak kedua mengikuti dari belakang.
 
-Di turunan terakhir sebelum cabang markas, kuda gerobak pertama menginjak batu lepas di tepi jalan. Kaki kuda itu miring ke arah jurang. Gerobak kosong berayun ke kiri, dan roda kirinya keluar dari jalur batu yang keras. Qian berteriak, “Berhenti!” Pengemudi menarik tali kuda sekuat tenaga. Guo Ping menahan roda kiri dengan batu besar dari tepi jalan. Batu itu retak, tetapi roda berhenti sebelum tepi jurang. Dalam cahaya yang hampir gelap, Qian melihat batu di bawah roda pecah menjadi dua. Jika batu penahan itu tidak ada, gerobak kosong itu akan jatuh ke dasar jurang bersama kuda dan pengemudi.
+Di turunan terakhir sebelum cabang markas, kuda gerobak pertama menginjak batu lepas di tepi jalan. Kaki kuda itu miring ke arah jurang. Gerobak kosong berayun ke kiri, dan roda kirinya keluar dari jalur batu yang keras. Qian berteriak, “Berhenti!” Pengemudi menarik tali kuda sekuat tenaga. Guo Ping menahan roda kiri dengan batu besar dari tepi jalan. Batu itu retak, tetapi roda berhenti sebelum tepi jurang. Dalam cahaya yang hampir gelap, Qian melihat batu di bawah roda pecah menjadi dua. Pecahan batu itu menggores tulang kering Qian melalui kain celananya. Darah tipis mengalir, tetapi Qian tidak meninggalkan roda sampai gerobak benar-benar berhenti. Jika batu penahan itu tidak ada, gerobak kosong itu akan jatuh ke dasar jurang bersama kuda dan pengemudi.
 
 Tidak lama kemudian, tembok rendah markas sekte terlihat dalam cahaya terakhir. Lampu minyak menyala di menara gerbang sekte. Dua murid dalam berdiri di dekat gerbang dengan pedang asli di pinggang.
 

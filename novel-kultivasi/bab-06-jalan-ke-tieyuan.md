@@ -26,6 +26,8 @@ Guo Ping memungut batu-batu kecil itu dan meletakkannya di tepi jalan. Setelah j
 
 Belum jauh, kaki belakang kuda terpeleset pada batu yang basah oleh embun. Kuda itu menyentak tali, dan gerobak yang berat itu mulai meluncur turun pada jalan yang curam. Bijih dalam gerobak bergeser ke sisi kiri dengan bunyi keras. Roda kanan gerobak bergerak mendekati tepi jurang berbatu di sisi jalan. Qian mengangkat kedua tangan. “Berhenti!” katanya kepada pengemudi pertama. “Tarik tali ke kanan! Jangan biarkan kuda melangkah lagi!” Pengemudi menarik tali dengan kuat. Kuda berhenti dengan napas kasar. Guo Ping berlari ke roda kanan dan menahan roda itu dengan batu besar yang ia temukan di tepi jalan. Telapak tangan Guo Ping tergores pada batu itu. Ia mengisap darah tipis di jempolnya, lalu kembali menahan roda dengan kedua tangan. Batu penahan itu hanya menahan roda selama beberapa napas. Jika batu itu pecah atau tergelincir, gerobak akan jatuh ke dasar jurang. Pengemudi, kuda, bijih, dan siapa pun yang berada di sisi roda akan tertimpa beban yang tidak bisa mereka tahan. Qian tetap berdiri di depan roda karena jika ia mundur, tidak ada orang yang menahan gerobak itu. Cheng Yu menunggang kuda mendekati gerobak. “Jangan ada yang bergerak,” katanya. “Pengemudi, turun pelan-pelan. Qian, Guo Ping, tetap di tempat.”
 
+Pengemudi itu turun dengan tangan kanan berdarah. Jari-jarinya terjepit batu penahan ketika roda berhenti mendadak. Darah mengalir di antara jarinya, tetapi ia membalut jarinya dengan kain lap dari bangku dan kembali memegang tali dengan tangan kiri.
+
 Tidak lama kemudian, gerobak melewati mulut Tambang Besi Beishan. Buruh-buruh masuk dengan obor kecil, sekop pendek, dan keranjang bambu di punggung. Seorang buruh tua menoleh kepada Qian, tetapi ia tidak berhenti dan tidak berbicara.
 
 Cheng Yu menunggang kuda di samping Qian. “Terus berjalan,” katanya. “Hari ini kita tidak berhenti untuk berbicara dengan buruh tambang. Tugas kita mengantar bijih ke Tieyuan.”
@@ -186,7 +188,7 @@ Lelaki penerima bijih kemudian melihat pasak roda pada gerobak pertama. “Anak 
 
 “Benar,” jawab pengemudi gerobak pertama. “Ia menemukan pasak longgar di halaman tambang. Pasak itu dipukul kuat sebelum gerobak bergerak.”
 
-Lelaki penerima bijih mengangguk kepada Qian. “Kau bekerja rapi. Kau memperhatikan roda dan tidak meninggalkan gerobak.”
+Lelaki penerima bijih mengangguk kepada Qian. “Kau bekerja rapi. Karena catatan rapi, namamu akan ditulis pada kertas tugas berikutnya. Jika bijih kurang, namamu yang pertama ditanyai.”
 
 Qian menunduk. “Terima kasih.”
 

@@ -11,14 +11,15 @@ Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah di
 | Judul | *Langit Kedua* |
 | Skala | 3000+ bab, target ±3400 bab |
 | Panjang bab | 2000–3000 kata per bab |
-| Nada | Dark & brutal realistis |
+| Genre | Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik |
+| Nada | Dark & brutal realistis, berdarah, tanpa pertolongan murah |
 | Transisi genre | Wuxia ±1000 bab → xianxia Saptaloka |
 | Fase wuxia | Tiongkok klasik **fiktif** (bukan Shaolin/Wudang asli) |
 | Fase xianxia | Sanskrit penuh, **buatan** untuk Saptaloka |
 | Dunia atas | 7 Langit bertingkat, pembagian bab per Langit **fleksibel** |
 | Tokoh utama | Chen Qian, mulai umur 12 tahun |
 | Sifat | Anti-hero, dibentuk oleh keadaan; garis moral terkikis saat naik ke langit |
-| Pendamping | Mayoritas sendirian; guru datang-pergi, romance tipis |
+| Pendamping | Mayoritas sendirian; guru datang-pergi; romance tragis hanya saat Qian dewasa |
 | Senjata sejati | Selalu pedang (wuxia & xianxia), tetapi mahir senjata lain/tangan kosong |
 | Ending | Tertutup di Langit Ketujuh |
 
@@ -33,6 +34,10 @@ Judul *Langit Kedua* adalah pertanyaan yang digantung sampai akhir: jika ada Lan
 ## 3. Nada & Aturan Dark Brutal
 
 - Kemenangan selalu berbayar: luka, kehilangan, keretakan meridian/dantian, nama baik, atau orang yang ditinggalkan.
+- Novel ini tragedi berdarah. Luka robek, darah, tulang patah, cacat permanen, dan kematian ditunjukkan langsung bila relevan. Gore bukan hiasan; setiap luka mengubah kemampuan tokoh.
+- Tidak ada pertolongan yang murah. Makanan, obat, simpati, dan perlindungan selalu mempunyai harga, utang, atau akibat politik.
+- Intrik adalah mesin cerita. Catatan sekte, utang tambang, laporan pengawas, saksi palsu, dan pujian resmi dipakai untuk mengendalikan hidup orang.
+- Romance bersifat tragis: muncul saat Qian dewasa, sering berakhir dengan kematian, pengorbanan, atau pengkhianatan, dan menjadi bahan bakar revenge serta erosi moral Qian. Tidak ada romance anak-anak.
 - Membunuh adalah peristiwa berat, bukan efek suara. Chen Qian membunuh sebagai anti-hero bentukan keadaan, bukan sebagai pendekar suci dan bukan sebagai penjahat kartun.
 - Tidak ada kekuatan gratis dan tidak ada guru kuat yang memberi kultivasi cuma-cuma. Xie San/Devan rusak mental, datang-pergi, dan ajarannya hanya membuka jalan; Qian yang berjalan.
 - Garis moral Qian **terkikis** seiring naik Saptaloka: di fana ia masih punya batas, di langit batas itu makin diuji dan makin mahal.
@@ -103,7 +108,7 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 - **Mulai cerita:** 12 tahun, yatim. Orang tuanya sudah meninggal dalam runtuhan tambang **sebelum cerita dimulai**; Qian bekerja di Tambang Besi Beishan menggantikan mereka.
 - **Bakat:** Setelah resmi menjadi murid Sekte Lingjian, Qian ternyata berbakat dan cepat terkenal di sekte maupun jianghu. Bakatnya bukan cheat bawaan langit, melainkan daya adaptasi dan daya tahan dari masa kecilnya yang keras — tetapi referensi tambang berhenti di masa awal itu dan tidak dipakai untuk setiap bab.
 - **Sifat:** Anti-hero yang dibentuk keadaan. Di awal ia masih anak yang bertahan hidup; jianghu, pengkhianatan sekte, dan pendakian Saptaloka membentuknya menjadi semakin pragmatis dan garis moralnya terkikis.
-- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era; romance hanya tipis dan tidak menjadi motor plot.
+- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era. Romance tragis muncul saat ia dewasa dan menjadi salah satu luka yang membentuk revenge serta kejatuhan moralnya.
 - **Umur:** Fase wuxia membawanya tumbuh dewasa selama ±1000 bab; umur tepat saat transisi ke xianxia **tidak dikunci** dan mengikuti alur. Setelah menembus xianxia, tubuh fisiknya berhenti menua dan tetap terlihat muda meski berabad melintas di Saptaloka.
 - **Senjata:** **Pedang selalu menjadi senjata sejatinya**, di wuxia maupun xianxia. Namun ia tetap mahir memakai senjata lain apa adanya dan bertarung tangan kosong — pedang adalah identitas, bukan satu-satunya ketergantungan.
 
@@ -164,6 +169,7 @@ Ringkas, versi rinci ada di roadmap:
 - Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
 - Dilarang kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
 - Alasan ucapan dan tindakan tokoh tetap ditulis langsung.
+- Setiap bab wajib mempunyai bahaya nyata, harga atau kehilangan, aksi fisik, dan intrik atau pertanyaan yang belum terjawab. Adegan harian yang tidak mengubah nasib tokoh harus dipotong atau diberi tekanan.
 - Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
 - Pertarungan selalu punya harga yang terlihat.
 - Xianxia tidak menghapus wuxia dari tubuh Qian: pengalaman jianghu dan pedangnya tetap menjadi dasar cara ia bertarung di langit.
