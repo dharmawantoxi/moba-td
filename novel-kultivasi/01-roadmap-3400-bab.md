@@ -22,19 +22,23 @@ Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan 
 
 - Qian berlatih pedang formal Lingjian dan ternyata berbakat; ia cepat terkenal di dalam sekte.
 - Gaya pedangnya tidak sopan seperti murid sekte pada umumnya — ia pragmatis, hemat tenaga, dan tidak bertarung untuk gaya.
-- Luo Tian, putra pemimpin sekte, mulai memperhatikan Qian sebagai ancaman status.
+- Luo Tian belum memperhatikan Qian secara pribadi pada era ini. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte.
 - Nama Qian mulai dikenal pendekar luar sekte di Tieyuan dan sekitar Beishan.
 
 ### Era 3: Turnamen Tujuh Sekte (Bab 76–95)
 
 - Turnamen besar antar tujuh sekte di Zhongyuan.
 - Qian menyingkirkan lawan demi lawan dan mengalahkan **Shen Qingyuan** — pendekar muda terkenal dari klan pedang — di final.
-- Kemenangan itu membuat malu Luo Tian di depan jianghu dan membuat nama Qian meledak.
-- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte.
+- Kemenangan itu membuat malu Luo Tian di depan jianghu, membuat nama Qian meledak, dan untuk pertama kalinya menarik perhatian pribadi Luo Tian kepada Qian.
+- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte. Manual itu adalah manual yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan mendapatkan pengakuan ayahnya.
+- Sesudah turnamen, perbandingan para tetua dan tekanan suksesi dari ayah Luo Tian membuat Qian terlihat sebagai ancaman pengganti pewaris.
+- Kejadian berulang sesudah turnamen memperdalam rasa malu Luo Tian: pujian, tugas penting, dan kepercayaan yang semula diharapkan Luo Tian beralih kepada Qian.
 
 ### Era 4: Fitnah & Dantian Hancur (Bab 96–100)
 
-- Luo Tian iri dan memfitnah Qian mencuri manual/bijih sekte.
+- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen.
+- Luo Tian masuk ruang dalam perpustakaan dan mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya. Luo Tian membunuh tetua itu.
+- Luo Tian memakai catatan akses sah Qian dan saksi palsu orang-orangnya. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte.
 - Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
 - Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
 - Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.

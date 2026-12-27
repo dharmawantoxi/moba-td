@@ -189,7 +189,7 @@ Tetapi tahun ini, hanya satu nama yang jelas paling baik catatannya. Nama itu ad
 
 Qian tidak punya keluarga lagi. Ayah dan ibunya sudah mati. Tidak ada orang yang bisa menolak untuknya. Karena itu Yan Qingshan datang sendiri hari ini untuk memberikan kesempatan itu kepada Qian.
 
-Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya jalan keluar dari tambang selain mati.
+Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya cara keluar dari tambang selain mati.
 
 Yan Qingshan melanjutkan, "Menurut catatan Tuan Zhou dan laporan Mandor Hu, Chen Qian adalah anak tambang dengan hasil kerja irisan tipis terbaik di Shaft Tujuh. Karena kerja baik itu, Sekte Lingjian memberi dia kesempatan menjadi murid luar. Ia harus melayani sekte selama sepuluh tahun tanpa upah. Jika ia menolak, ia tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas."
 
@@ -197,7 +197,7 @@ Mata Yan Qingshan bergerak pelan melintasi wajah buruh-buruh. Lalu mata itu berh
 
 Qian adalah anak kurus yang tampan. Ia memakai kemeja kebesaran dan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang. Tetapi jika wajah itu dibersihkan, wajah itu sama sekali tidak pantas berada di barisan buruh.
 
-"Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu jalan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
+"Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu kesempatan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
 
 Lonceng menara berbunyi lagi. Bunyi itu bunyi panggilan resmi sekte.
 
@@ -207,11 +207,11 @@ Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, kerja kerasnya 
 
 Qian mengerti satu hal. Pilihan yang diberikan kepadanya memang pilihan. Tetapi pilihan itu tidak sepenuhnya bebas.
 
-Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat jalan keluar dari gunung ini.
+Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat kesempatan keluar dari gunung ini.
 
 Tetapi kesempatan itu datang dengan harga. Ia harus bekerja untuk sekte selama sepuluh tahun tanpa upah. Sekte juga mendapat untung. Sekte mendapat pekerja murah yang sudah tahu jalan shaft dan kuat bekerja di tempat sempit.
 
-Jadi promosi itu baik bagi Qian karena membuka jalan keluar hidupnya. Promosi itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
+Jadi promosi itu baik bagi Qian karena memberi dia kesempatan keluar dari tambang. Promosi itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
 
 Kerja baik Qian membuka pintu. Tetapi pintu itu tetap milik Sekte Lingjian.
 

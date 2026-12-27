@@ -115,7 +115,15 @@ Pedang sejati pertama Chen Qian adalah **Pedang Eksekusi Sekte Lingjian** — pe
 
 ### Luo Tian
 
-Putra pemimpin Sekte Lingjian. Karena iri setelah Qian memenangkan Turnamen Tujuh Sekte dan mendapat akses manual/harta sekte sebagai hadiah, Luo Tian memfitnah Qian mencuri manual/bijih sekte. Latar belakang tambang Qian membuat tidak ada yang membelanya.
+Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekali tidak memperhatikan Qian secara pribadi dan tidak pernah memerintahkan siapa pun mengawasi Qian. Dendam Luo Tian tidak muncul tiba-tiba karena kemenangan Qian. Dendam itu tumbuh berlapis dan masuk akal hanya dari sudut pandang Luo Tian yang keliru:
+
+1. **Harga diri tersentuh.** Qian memenangkan Turnamen Tujuh Sekte dan mengalahkan Shen Qingyuan, pendekar muda terkenal yang didukung dan dibanggakan Luo Tian. Nama Qian meledak di hadapan para sekte, dan Luo Tian terlihat kalah bersaing di depan jianghu.
+2. **Manual yang diinginkan direbut lebih dulu.** Hadiah kemenangan adalah akses sah kepada manual/harta sekte yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan memperoleh pengakuan ayahnya. Dari sudut pandang Luo Tian, Qian mengambil tempat yang seharusnya menjadi miliknya.
+3. **Tekanan suksesi ayahnya.** Para tetua mulai membandingkan Qian dengan Luo Tian. Pemimpin sekte menekan Luo Tian di balik layar untuk membuktikan diri sebagai pewaris. Setiap pujian kepada Qian terasa seperti teguran kepada Luo Tian.
+4. **Kejadian berulang sesudah turnamen.** Qian menerima tugas, pujian, dan kepercayaan yang semula diharapkan Luo Tian. Rasa malu itu berulang, bukan hanya satu kekalahan.
+5. **Fitnah berat sebagai jalan menyingkirkan.** Luo Tian masuk ruang dalam perpustakaan untuk mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya, lalu Luo Tian membunuh tetua itu. Luo Tian memakai catatan akses sah Qian untuk mengalihkan tuduhan. Orang-orangnya bersaksi palsu bahwa Qian yang keluar dari ruang dalam. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte. Itu bukan ledakan emosi sesaat, melainkan cara terakhir Luo Tian menyingkirkan ancaman yang terus tumbuh. Tuduhan ini berat karena hukumannya berat: dantian Qian dihancurkan.
+
+Urutan emosi Luo Tian harus bertahap: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkan. Qian sendiri tidak merebut apa pun secara jahat dan tidak bersalah. Fitnah Luo Tian berhasil karena latar belakang tambang Qian membuat tidak ada yang berani membelanya.
 
 ### Pemimpin Sekte Lingjian
 
@@ -133,7 +141,7 @@ Ringkas, versi rinci ada di roadmap:
 2. Promosi karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian ditawari menjadi murid luar dengan kewajiban layanan sepuluh tahun sebagai jalan keluar dari daftar buruh tambang.
 3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
 4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
-5. Luo Tian iri dan memfitnahnya mencuri manual/bijih. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
+5. Dendam Luo Tian tumbuh berlapis sesudah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
 6. Di **±Bab 100**, dantian Qian dihancurkan sebagai hukuman.
 7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan di pelarian itu ia bertemu Xie San.
 

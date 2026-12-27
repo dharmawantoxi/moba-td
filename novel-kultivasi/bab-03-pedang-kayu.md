@@ -94,7 +94,7 @@ Guo Ping berlari di sampingnya.
 
 "Aku tidak perlu cepat," jawab Qian. "Aku hanya perlu tidak berhenti sebelum yang lain."
 
-Guo Ping tertawa kecil di sela napasnya. "Itu cara anak tambang menang. Pelan, tetapi tidak berhenti."
+Guo Ping tertawa kecil di sela napasnya. "Anak tambang menang dengan cara pelan tetapi tidak berhenti."
 
 Qian tidak menjawab. Ia terus berlari sampai gerbang sekte terlihat lagi.
 
@@ -104,7 +104,9 @@ Masalah pertama datang dari He Yong.
 
 He Yong adalah murid luar senior. Umurnya tujuh belas tahun. Tubuhnya tinggi kurus. Wajahnya panjang. Matanya sempit dan selalu terlihat mengantuk, padahal ia selalu memperhatikan semua orang.
 
-He Yong sudah satu tahun menjadi murid luar. Ia gagal ujian dua kali. Karena itu ia boleh tinggal di sekte, tetapi ia tidak boleh naik menjadi murid dalam. Ia menjadi senior yang suka menindas murid baru.
+He Yong sudah satu tahun menjadi murid luar. Ia gagal ujian dua kali. Setelah kegagalan kedua, lutut kirinya dirawat selama berbulan-bulan. Karena itu ia tidak ikut ujian-ujian sesudahnya. Sekte menahannya untuk pekerjaan halaman. Ujian bulan ini adalah ujian terakhir yang boleh ia ikuti.
+
+Karena itu ia tidak boleh naik menjadi murid dalam. Ia menjadi senior yang suka menindas murid baru.
 
 Pada hari ketujuh, He Yong mengambil pedang kayu Qian setelah latihan.
 
@@ -170,11 +172,9 @@ Qian bukan anak yang suka membalas dendam dengan cepat. Ia adalah anak yang menu
 
 ---
 
-Pada hari kesepuluh, Luo Tian datang lagi ke halaman latihan.
+Pada hari kesepuluh, Luo Tian datang ke halaman latihan untuk memeriksa murid luar baru.
 
-Kali ini ia tidak hanya menonton dari tangga aula.
-
-Luo Tian turun ke halaman. Murid dalam yang mengikutinya berhenti di ujung halaman. Fang Zheng membungkuk hormat.
+Luo Tian turun ke halaman. Seorang murid dalam mengikutinya dan berhenti di ujung halaman. Fang Zheng membungkuk hormat.
 
 Luo Tian berjalan pelan mengelilingi barisan murid luar.
 
@@ -182,27 +182,15 @@ Jubah biru tuanya bersih. Sulaman perak di kerahnya berkilau dalam cahaya pagi. 
 
 Semua murid luar menundukkan kepala saat Luo Tian lewat.
 
-Qian juga menunduk. Tetapi ia tidak menundukkan wajahnya sepenuhnya. Ia melihat ujung sepatu kain Luo Tian yang bersih.
+Qian juga menunduk.
 
-Luo Tian berhenti di depan Qian.
+Luo Tian berbicara kepada semua murid luar. Ia tidak berbicara kepada Qian saja.
 
-"Wajahmu terlalu bagus untuk anak tambang," kata Luo Tian.
-
-Suaranya tenang. Tidak kasar. Bahkan terdengar sopan.
-
-Qian menjawab pelan, "Terima kasih, Tuan Muda."
-
-Luo Tian tersenyum tipis.
-
-"Kau memenangkan tempat di sini karena kerja baik. Itu bagus. Tetapi kerja baik tambang bukan pedang. Ujian bulan ini akan membuktikan mana murid luar yang benar-benar pantas memakai seragam sekte."
+"Ujian bulan ini menentukan siapa yang tetap di sekte," kata Luo Tian dengan suara tenang. "Yang gagal kembali ke tambang hari itu juga. Yang lulus melanjutkan latihan. Itu saja."
 
 Lalu Luo Tian berjalan pergi.
 
-Tidak ada ancaman keras. Tidak ada penghinaan langsung.
-
-Tetapi Qian mengerti maksudnya. Luo Tian tidak menyukainya. Putra pemimpin sekte itu sudah menganggap Qian sebagai anak tambang yang beruntung dan terlalu menonjol.
-
-Guo Ping berbisik setelah Luo Tian pergi, "Ia sengaja memperingatkanmu."
+Guo Ping berbisik setelah Luo Tian pergi, "Ia datang memeriksa kita."
 
 "Aku tahu," jawab Qian.
 
@@ -232,13 +220,13 @@ Itu saja sudah cukup.
 
 ---
 
-Tiga minggu berlalu.
+Delapan belas hari berlalu.
 
 Latihan menjadi lebih berat setiap hari.
 
 Fang Zheng mulai mengajarkan napas bersama gerakan pedang. Murid luar harus menarik napas panjang saat menusuk. Mereka harus menghembuskan napas saat pedang kembali ke tengah.
 
-"Pedang bukan hanya tangan," kata Fang Zheng. "Pedang mengikuti napas. Napas mengikuti kaki. Kaki mengikuti kemauanmu untuk hidup."
+"Gerakan pedang dimulai dari kaki dan napas," kata Fang Zheng. "Kaki harus kuat dulu. Napas harus teratur. Tangan mengikuti keduanya."
 
 Qian mendengarkan kata-kata itu dengan serius.
 
@@ -272,7 +260,7 @@ Fang Zheng berdiri di belakang Qian cukup lama keesokan paginya.
 
 "Saya hanya mengulang," jawab Qian.
 
-"Mengulang adalah latihan orang yang tidak berbakat," kata Fang Zheng. "Kau mengulang seperti orang yang ingin hidup dari pedang ini."
+"Orang berbakat mengerti dengan cepat," kata Fang Zheng. "Kau mengulang berkali-kali karena kau sangat ingin berhasil dengan pedang ini."
 
 Qian tidak menjawab.
 
@@ -314,7 +302,7 @@ Tidak ada instruktur. Tidak ada murid dalam. Hanya dua anak murid luar dengan pe
 
 Tetapi malam itu, untuk pertama kali, Qian merasa pedang kayu di tangannya bukan lagi sekadar alat latihan.
 
-Pedang itu adalah jalan keluarnya dari tambang.
+Pedang itu memberi Qian kesempatan keluar dari tambang.
 
 ---
 
@@ -346,11 +334,13 @@ Pedang itu hanya pedang kayu latihan.
 
 Tetapi esok hari Qian akan tahu satu hal.
 
-Apakah pedang kayu ini akan menjadi jalan keluarnya dari tambang.
+Apakah pedang kayu ini akan memberi Qian kesempatan keluar dari tambang.
 
 Atau hanya jalan memutar yang membawanya kembali ke shaft yang sama.
 
 Qian menatap pedang kayunya yang melengkung itu. Ia tidak takut pada pedang itu. Ia takut pada kata yang akan diucapkan Fang Zheng pagi ini.
+
+Qian menarik napas pelan. Ia menggenggam pedang kayunya dengan benar. Ia telah berlatih sebulan penuh untuk pagi ini. Ia tidak mau kembali ke tambang. Ia harus lulus ujian ini.
 
 ---
 

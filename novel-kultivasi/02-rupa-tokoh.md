@@ -142,3 +142,9 @@ Fang Zheng adalah instruktur latihan murid luar. Ia lebih tua daripada Fang Lie.
 **Murid luar senior bertubuh tinggi kurus yang matanya sempit dan selalu mengantuk.**
 
 He Yong berumur tujuh belas tahun dan sudah setahun menjadi murid luar. Tubuhnya tinggi dan kurus, wajahnya panjang, dan matanya sempit sehingga ia terlihat selalu mengantuk, padahal ia selalu memperhatikan semua orang. Rambutnya diikat asal-asalan. Pakaian murid luarnya yang abu-abu kebiruan selalu sedikit kusut. Ia gagal ujian murid luar dua kali, karena itu ia tidak bisa naik dan menjadi senior yang menindas murid baru. Kaki kirinya mempunyai luka lama di lutut; ia jarang menumpu berat di sana saat berbalik.
+
+## 15. Cheng Yu
+
+**Murid dalam sekte yang tinggi kurus, berwajah panjang, dan selalu menonton tanpa berbicara.**
+
+Cheng Yu adalah murid dalam Sekte Lingjian yang dipercaya Luo Tian. Ia lebih tua daripada murid luar, bertubuh tinggi dan kurus. Wajahnya panjang, tulang pipinya jelas, dan dagunya tajam. Rambut hitamnya disanggul dengan pita hitam. Matanya tajam dan bergerak pelan dari satu orang ke orang lain, ia melihat orang satu per satu. Jubah murid dalamnya biru tua, tetapi sulaman perak di kerahnya lebih tipis daripada jubah Luo Tian. Pedang di pinggangnya polos dan tidak berhiaskan giok. Ia jarang berbicara. Cheng Yu mengawasi murid luar secara bergiliran karena tugas murid dalam, bukan karena perintah pribadi Luo Tian. Luo Tian tidak pernah memerintahkan Cheng Yu mengawasi Chen Qian sebelum Turnamen Tujuh Sekte.
