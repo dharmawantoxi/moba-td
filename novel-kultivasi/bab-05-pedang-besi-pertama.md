@@ -161,17 +161,17 @@ Jubahnya biru tua seperti murid dalam lain. Tetapi sulaman perak di kerahnya leb
 
 Ia tidak berlatih hari ini. Ia hanya berdiri di bawah pilar dan menonton murid luar berlatih.
 
-"Itu Cheng Yu," kata Guo Ping. "Murid dalam kepercayaan Luo Tian. Kemarin dia berdiri di samping Luo Tian saat ujian."
+"Itu Cheng Yu," kata Guo Ping. "Murid dalam yang bertugas mengawasi latihan murid luar minggu ini. Kemarin dia juga bertugas mendampingi pemeriksaan ujian."
 
 Qian menatap Cheng Yu.
 
-Cheng Yu juga sedang menatap ke arah kelompok murid luar. Matanya bergerak dari satu orang ke orang lain. Lalu matanya berhenti pada Qian.
+Cheng Yu sedang menatap ke arah kelompok murid luar. Matanya bergerak dari satu orang ke orang lain. Ia menonton semua murid luar tanpa berhenti pada satu orang saja.
 
-Qian tidak menunduk kali ini. Ia menatap balik dengan tenang.
+Qian menatap Cheng Yu sebentar. Lalu Qian kembali makan.
 
-Cheng Yu tidak tersenyum. Ia hanya mencatat sesuatu di kepalanya. Lalu ia berjalan masuk ke aula pedang.
+Cheng Yu berjalan masuk ke aula pedang setelah mencatat daftar tugas di kepalanya.
 
-Guo Ping berkata pelan, "Luo Tian benar-benar menyuruh orang mengawasimu."
+Guo Ping berkata pelan, "Dia memang bertugas mengawasimu minggu ini. Bukan hanya kamu. Semua murid luar yang lulus diawasi bergiliran."
 
 Qian memakan nasinya. "Aku tahu."
 
@@ -185,7 +185,7 @@ Tetapi dalam hati, Qian membuat keputusan kecil.
 
 Jika Cheng Yu menonton, Qian tidak akan menunjukkan seluruh kemampuannya. Ia akan berlatih dengan bersih, tetapi tidak lebih bersih daripada murid luar lain yang baik.
 
-Ia tidak mau memberi Luo Tian alasan baru untuk mengawasinya.
+Ia tidak mau terlalu menonjol di depan murid dalam mana pun.
 
 Guo Ping memakan nasinya lagi. "Kalau kau menahan kemampuanmu, bukankah kau bisa gagal ujian tiga bulan nanti?"
 
@@ -319,7 +319,7 @@ Qian dan Guo Ping berdiri di depan gerobak pertama. Pedang besi latihan mereka t
 
 Di kejauhan, Cheng Yu menunggang kuda hitam kecil. Ia memakai jubah murid dalam yang sama. Pedang aslinya tergantung di pinggangnya.
 
-Cheng Yu menatap kedua gerobak. Lalu ia menatap Qian.
+Cheng Yu menatap kedua gerobak. Lalu ia menatap Qian dan Guo Ping.
 
 Ia berkata cukup keras agar semua orang mendengar, "Jalan ke Tieyuan jauh. Jangan membuat masalah. Jangan menonjol."
 

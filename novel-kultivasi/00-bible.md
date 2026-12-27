@@ -115,7 +115,7 @@ Pedang sejati pertama Chen Qian adalah **Pedang Eksekusi Sekte Lingjian** — pe
 
 ### Luo Tian
 
-Putra pemimpin Sekte Lingjian. Karena iri setelah Qian memenangkan Turnamen Tujuh Sekte dan mendapat akses manual/harta sekte sebagai hadiah, Luo Tian memfitnah Qian mencuri manual/bijih sekte. Latar belakang tambang Qian membuat tidak ada yang membelanya.
+Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekali tidak memperhatikan Qian secara pribadi dan tidak pernah memerintahkan siapa pun mengawasi Qian. Perhatian pribadinya baru muncul menjelang dan sesudah turnamen, ketika Qian memenangkan turnamen dan mendapat akses manual/harta sekte sebagai hadiah. Karena iri atas kemenangan dan hadiah itu, Luo Tian memfitnah Qian mencuri manual/bijih sekte. Latar belakang tambang Qian membuat tidak ada yang membelanya.
 
 ### Pemimpin Sekte Lingjian
 

@@ -112,8 +112,8 @@ Keadaan ini berlaku pada akhir Bab 5. Bab baru harus mulai dari keadaan ini.
 | He Yong | Gagal ujian Bab 4 dan dikirim kembali ke tambang | Umur 17 tahun. Lutut kiri lemah. Jangan munculkan lagi di sekte tanpa penjelasan kembali yang masuk akal. |
 | Fang Zheng | Instruktur murid luar | Berjenggot pendek beruban, membawa tongkat kayu. Mengajar Jurus Pertama dan napas awal. |
 | Fang Lie | Pengurus halaman dan pencatat ujian | Rahang keras, alis tebal. Bukan instruktur pedang. |
-| Luo Tian | Murid dalam, putra pemimpin sekte. Menonton ujian dari tangga aula | Umur awal dua puluhan. Tampan, bersih, arogan. Belum pernah bertarung melawan Qian secara langsung sampai saat yang direncanakan. |
-| Cheng Yu | Murid dalam kepercayaan Luo Tian. Ia menonton ujian Bab 4 dari samping Luo Tian, lalu mengawasi latihan Qian pada Bab 5 dan menjadi penanggung jawab pengawalan gerobak di Bab 5 | Nama dan rupa lengkap ada di `02-rupa-tokoh.md`. Tinggi kurus, wajah panjang, pita hitam, jubah biru tua dengan sulaman perak tipis, pedang polos tanpa giok. |
+| Luo Tian | Murid dalam, putra pemimpin sekte. Sampai akhir Bab 5 ia belum memperhatikan Qian secara pribadi dan tidak pernah memerintahkan Cheng Yu mengawasi Qian | Umur awal dua puluhan. Tampan, bersih, arogan. Belum pernah bertarung melawan Qian secara langsung sampai saat yang direncanakan. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. |
+| Cheng Yu | Murid dalam yang bertugas bergiliran mengawasi latihan murid luar dan pengawalan gerobak. Ia mendampingi pemeriksaan ujian Bab 4 dan menjadi penanggung jawab pengawalan pada Bab 5 | Bukan mata-mata pribadi Luo Tian. Luo Tian tidak pernah memerintahkan Cheng Yu mengawasi Qian sebelum Turnamen Tujuh Sekte. Nama dan rupa lengkap ada di `02-rupa-tokoh.md`. Tinggi kurus, wajah panjang, pita hitam, jubah biru tua dengan sulaman perak tipis, pedang polos tanpa giok. |
 | Hu Biao | Mandor di Tambang Besi Beishan | Luka bakar di pipi kiri, sebagian alis kiri hilang. |
 | Yan Qingshan | Pengawas urusan dalam tambang dari sekte | Berpakaian biru bersih tanpa debu tambang. Dialah yang mengumumkan promosi Qian di Bab 1. |
 | Tuan Zhou | Juru tulis tambang | Kacamata retak di sudut kiri, jari berinta. Dialah yang mencoret nama keluarga Chen di Bab 2. |
@@ -181,6 +181,7 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 5. **Bab 4, kalimat penolakan Fang Zheng kepada He Yong.** Kalimat puitis "Ujian melihat tubuh yang sebenarnya, bukan tubuh yang kau harapkan" diperjelas menjadi ujian menilai kemampuan tubuh sekarang, bukan kemampuan yang diinginkan, karena kalimat lama sulit dimengerti pembaca.
 6. **Semua bab, penyederhanaan kalimat.** Atas permintaan penulis, kalimat puitis atau tidak jelas di Bab 1-4 diganti dengan kalimat langsung yang maknanya jelas. Contohnya: "jalan keluar" diganti dengan "kesempatan keluar dari tambang"; ajaran napas Fang Zheng di Bab 3 ditulis sebagai urutan kaki, napas, lalu tangan; peringatan Luo Tian di Bab 4 ditulis langsung sebagai jangan biarkan Qian sombong. Alur dan fakta cerita tidak berubah.
 7. **Bab 5, pemeriksaan pertama dengan sistem ini.** Umur, jurus, pedang, dan tugas Qian disambung dari akhir Bab 4. Murid dalam pendamping Luo Tian yang belum bernama pada Bab 4 diberi nama Cheng Yu pada Bab 5 dan rupanya ditambahkan ke `02-rupa-tokoh.md`. Jurus Kedua didefinisikan urutannya pada Bab 5 dan dicatat di Bagian 5. Hasil cek Bab 5: lulus, tanpa perubahan alur.
+8. **Bab 2-5, pacing Luo Tian diperlambat total.** Atas keputusan penulis, Luo Tian tidak lagi memperhatikan Qian secara pribadi pada Bab 2-5 dan tidak lagi memerintahkan Cheng Yu mengawasi Qian. Di Bab 2 ia hanya lewat memeriksa halaman. Di Bab 3 ia memeriksa semua murid luar baru, bukan Qian saja. Di Bab 4 ia pergi sebelum Qian maju ujian. Di Bab 5 Cheng Yu hadir karena tugas bergilir murid dalam mengawasi latihan luar dan pengawalan gerobak, bukan sebagai mata-mata Luo Tian. Perhatian pribadi Luo Tian baru boleh muncul menjelang Turnamen Tujuh Sekte.
 
 Hal yang diperiksa dan dinyatakan aman:
 
@@ -203,7 +204,7 @@ Bagian ini mencatat janji cerita yang belum dibayar. Bab baru tidak boleh melupa
 
 | Kait | Dibuka di | Belum boleh diselesaikan sebelum |
 |---|---|---|
-| Luo Tian menyuruh murid dalamnya mengawasi Qian | Bab 4 | Bab-bab berikutnya boleh memunculkan akibatnya secara pelan |
+| Luo Tian belum memperhatikan Qian secara pribadi | Bab 2-5 (revisi lambat total) | Perhatian pribadi baru boleh muncul menjelang atau sesudah Turnamen Tujuh Sekte, sekitar Bab 76 ke atas |
 | He Yong dikirim kembali ke tambang | Bab 4 | Jangan munculkan lagi tanpa alasan kembali yang jelas |
 | Ujian tingkat berikutnya tiga bulan lagi | Bab 4 | Sekitar akhir bulan ketiga latihan sesudah Bab 4 |
 | Tugas mengawal gerobak bijih ke Tieyuan | Bab 5 | Perjalanan ke Tieyuan dibuka sebagai Bab 6 |

@@ -172,11 +172,9 @@ Qian bukan anak yang suka membalas dendam dengan cepat. Ia adalah anak yang menu
 
 ---
 
-Pada hari kesepuluh, Luo Tian datang lagi ke halaman latihan.
+Pada hari kesepuluh, Luo Tian datang ke halaman latihan untuk memeriksa murid luar baru.
 
-Kali ini ia tidak hanya menonton dari tangga aula.
-
-Luo Tian turun ke halaman. Murid dalam yang mengikutinya berhenti di ujung halaman. Fang Zheng membungkuk hormat.
+Luo Tian turun ke halaman. Seorang murid dalam mengikutinya dan berhenti di ujung halaman. Fang Zheng membungkuk hormat.
 
 Luo Tian berjalan pelan mengelilingi barisan murid luar.
 
@@ -184,27 +182,15 @@ Jubah biru tuanya bersih. Sulaman perak di kerahnya berkilau dalam cahaya pagi. 
 
 Semua murid luar menundukkan kepala saat Luo Tian lewat.
 
-Qian juga menunduk. Tetapi ia tidak menundukkan wajahnya sepenuhnya. Ia melihat ujung sepatu kain Luo Tian yang bersih.
+Qian juga menunduk.
 
-Luo Tian berhenti di depan Qian.
+Luo Tian berbicara kepada semua murid luar. Ia tidak berbicara kepada Qian saja.
 
-"Wajahmu terlalu bagus untuk anak tambang," kata Luo Tian.
-
-Suaranya tenang. Tidak kasar. Bahkan terdengar sopan.
-
-Qian menjawab pelan, "Terima kasih, Tuan Muda."
-
-Luo Tian tersenyum tipis.
-
-"Kau memenangkan tempat di sini karena kerja baik. Itu bagus. Tetapi kerja baik tambang bukan pedang. Ujian bulan ini akan membuktikan mana murid luar yang benar-benar pantas memakai seragam sekte."
+"Ujian bulan ini menentukan siapa yang tetap di sekte," kata Luo Tian dengan suara tenang. "Yang gagal kembali ke tambang hari itu juga. Yang lulus melanjutkan latihan. Itu saja."
 
 Lalu Luo Tian berjalan pergi.
 
-Tidak ada ancaman keras. Tidak ada penghinaan langsung.
-
-Tetapi Qian mengerti maksudnya. Luo Tian tidak menyukainya. Putra pemimpin sekte itu sudah menganggap Qian sebagai anak tambang yang beruntung dan terlalu menonjol.
-
-Guo Ping berbisik setelah Luo Tian pergi, "Ia sengaja memperingatkanmu."
+Guo Ping berbisik setelah Luo Tian pergi, "Ia datang memeriksa kita."
 
 "Aku tahu," jawab Qian.
 
@@ -353,6 +339,8 @@ Apakah pedang kayu ini akan memberi Qian kesempatan keluar dari tambang.
 Atau hanya jalan memutar yang membawanya kembali ke shaft yang sama.
 
 Qian menatap pedang kayunya yang melengkung itu. Ia tidak takut pada pedang itu. Ia takut pada kata yang akan diucapkan Fang Zheng pagi ini.
+
+Qian menarik napas pelan. Ia menggenggam pedang kayunya dengan benar. Ia telah berlatih sebulan penuh untuk pagi ini. Ia tidak mau kembali ke tambang. Ia harus lulus ujian ini.
 
 ---
 

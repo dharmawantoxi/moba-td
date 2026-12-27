@@ -169,7 +169,7 @@ Guo Ping mengangguk. "Hati-hati. Di sini, anak tambang yang menonjol tidak disuk
 
 Qian mendengarkan. Ia tidak menjawab.
 
-Guo Ping melanjutkan, "Murid dalam tidak suka murid luar yang terlihat lebih berbakat daripada mereka. Apalagi anak pemimpin sekte. Luo Tian tidak suka ditandingi siapa pun."
+Guo Ping melanjutkan, "Murid dalam tidak suka murid luar yang terlihat lebih berbakat daripada mereka. Apalagi murid luar yang terlalu menonjol. Murid dalam biasanya tidak suka."
 
 Qian menatap Guo Ping.
 
@@ -289,7 +289,7 @@ Qian menunduk. "Baik, Instruktur."
 
 Ia mengembalikan pedang kayu itu ke rak. Lalu ia berjalan ke barak dengan langkah lelah.
 
-Pada sore hari berikutnya, dari tangga aula pedang, ada seorang pemuda yang menonton latihan murid luar.
+Pada sore hari berikutnya, seorang pemuda berjubah biru tua berjalan melintasi ujung halaman latihan.
 
 Pemuda itu memakai jubah biru tua yang sangat bersih. Sulaman perak menghiasi kerah dan mansetnya. Rambutnya disanggul rapi dengan mahkota giok pucat. Di pinggangnya tergantung pedang dengan gagang berukir giok.
 
@@ -297,27 +297,19 @@ Wajahnya tampan dan bersih. Senyumnya tipis dan sopan. Ia terlihat seperti orang
 
 Fang Zheng berbisik kepada Qian tanpa menoleh.
 
-"Itu Luo Tian. Putra Pemimpin Sekte."
+"Itu Luo Tian. Putra Pemimpin Sekte. Ia hanya lewat untuk memeriksa halaman."
 
-Qian menatap pemuda di tangga itu.
+Qian menoleh sebentar. Pemuda itu berjalan terus tanpa berhenti. Ia tidak menatap murid luar mana pun secara khusus. Ia berbicara dengan seorang murid dalam di sampingnya, lalu masuk ke aula pedang.
 
-Luo Tian juga menatap kembali kepada murid-murid luar. Matanya bergerak pelan sampai berhenti pada Qian.
-
-Lalu Luo Tian tersenyum kecil.
-
-Senyum itu tipis dan dingin. Qian merasa Luo Tian sedang menilai dirinya.
-
-Lalu Luo Tian berbalik dan berjalan masuk ke aula pedang. Murid-murid dalam yang mengikutinya segera membuka jalan untuknya.
-
-Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu lama. Putra pemimpin sekte tidak suka dipandang terlalu lama oleh murid luar."
+Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu lama. Itu putra pemimpin sekte."
 
 Qian menurunkan pandangannya ke pedang kayu di tangannya.
-
-Ia belum tahu apa yang baru saja dimulai.
 
 Ia hanya tahu satu hal. Dalam satu bulan, semua murid luar harus lulus ujian Jurus Pertama Pedang Lingjian.
 
 Jika gagal, murid itu akan dikirim kembali ke tambang. Bukan ke tambang biasa. Ke shaft terdalam.
+
+Qian memegang pedang kayunya. Ia harus berlatih setiap hari sampai ujian tiba. Ia tidak boleh gagal.
 
 Qian memikirkan shaft terdalam itu. Ia memikirkan debu hitam. Ia memikirkan lorong sempit. Ia memikirkan ayah dan ibunya.
 

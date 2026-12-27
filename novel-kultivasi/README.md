@@ -29,10 +29,10 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: alur rinci Bab 1–100, era wuxia 1000 bab, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Bab 1 — Dua Nama di Daftar Tambang (2258 kata) |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
-| [`bab-02-dipilih-sekte.md`](./bab-02-dipilih-sekte.md) | Bab 2 — Dipilih Sekte (2025 kata) |
-| [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (2041 kata) |
-| [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2043 kata) |
-| [`bab-05-pedang-besi-pertama.md`](./bab-05-pedang-besi-pertama.md) | Bab 5 — Pedang Besi Pertama (2020 kata) |
+| [`bab-02-dipilih-sekte.md`](./bab-02-dipilih-sekte.md) | Bab 2 — Dipilih Sekte (2005 kata) |
+| [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (2000 kata) |
+| [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2022 kata) |
+| [`bab-05-pedang-besi-pertama.md`](./bab-05-pedang-besi-pertama.md) | Bab 5 — Pedang Besi Pertama (2037 kata) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 
 ## Aturan penting proyek

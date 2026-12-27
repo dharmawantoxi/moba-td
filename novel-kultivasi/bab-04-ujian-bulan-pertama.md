@@ -276,23 +276,13 @@ Qian menunduk hormat.
 
 ---
 
-Dari tangga aula pedang, Luo Tian masih menonton.
+Dari tangga aula pedang, Luo Tian menonton ujian sebentar pada awal ujian.
 
-Ia berdiri di tempat yang sama sejak ujian dimulai. Jubah biru tuanya tetap bersih. Senyum tipisnya sudah hilang.
+Ia berdiri di tangga aula bersama seorang murid dalam yang bertugas mendampingi pemeriksaan pagi itu. Jubah biru tuanya tetap bersih.
 
-Di samping Luo Tian berdiri seorang murid dalam dengan pedang asli di pinggang.
+Qian dipanggil maju cukup lama setelah itu. Sebelum nama Qian dipanggil, Luo Tian sudah pergi dari tangga aula. Ia tidak melihat penampilan Qian sama sekali.
 
-Luo Tian berkata pelan kepadanya, "Anak tambang itu."
-
-Murid dalam itu menoleh kepada Qian.
-
-"Awasi dia," kata Luo Tian. "Jangan biarkan dia sombong hanya karena lulus ujian pedang kayu."
-
-Murid dalam itu membungkuk.
-
-Qian tidak mendengar kata-kata itu. Tetapi ia melihat Luo Tian menatapnya lebih lama daripada menatap murid lain.
-
-Qian menurunkan pandangannya ke pedang kayunya.
+Qian tidak tahu Luo Tian sudah pergi. Ia hanya fokus kepada pedang kayunya.
 
 ---
 
@@ -438,7 +428,7 @@ Ia memikirkan pedang besi di samping tikarnya.
 
 Ia memikirkan ujian tingkat berikutnya tiga bulan lagi. Ujian Jurus Pertama untuk murid baru diadakan setiap bulan. Ujian naik tingkat setelah lulus diadakan tiga bulan sekali.
 
-Ia memikirkan Luo Tian yang menatapnya dari tangga aula.
+Ia memikirkan murid dalam yang menonton ujian dari tangga aula pada pagi hari.
 
 Lalu Qian tertidur dengan tangan masih dekat pedang besinya.
 
