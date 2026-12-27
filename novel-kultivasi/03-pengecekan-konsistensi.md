@@ -192,6 +192,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 12. **Bab 6, gaya bahasa langsung.** Bab 6 ditulis dengan aturan baru: kalimat pendek, satu kalimat satu arti, alasan ditulis langsung, dan tidak ada kiasan atau maksud tersembunyi. Kata "menonjol" tidak dipakai. Perintah Cheng Yu ditulis sebagai tindakan yang harus dilakukan: tetap dekat gerobak, jangan menunjukkan kemampuan pedang, jangan pergi jauh sendiri. Hasil cek Bab 6: lulus. Qian tidak menghunus pedang latihan di jalan. Luo Tian tidak muncul dan tidak memperhatikan Qian.
 
+13. **Bab 6 ditulis ulang dengan gaya mengalir seperti Harry Potter.** Atas keputusan penulis, gaya penulisan resmi novel adalah jelas tetapi mengalir: panjang kalimat berbeda-beda, nama tidak diulang terus jika orangnya sudah jelas, cerita bergerak lewat tindakan dan dialog, dan rincian tempat dibuat konkret lewat suara, bau, cahaya, pakaian, dan benda. Larangan tetap berlaku untuk kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi. Bab 6 ditulis ulang dengan gaya ini dan jumlah katanya menjadi 2001. Alur dan fakta Bab 6 tidak berubah. Bab 1-5 sudah jelas, tetapi masih perlu dihaluskan bertahap dengan gaya yang sama.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

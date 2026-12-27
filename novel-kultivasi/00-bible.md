@@ -159,9 +159,11 @@ Ringkas, versi rinci ada di roadmap:
 ## 12. Format Penulisan
 
 - 2000–3000 kata per bab.
-- Kalimat pendek. Satu kalimat hanya satu arti.
-- Dilarang kiasan, perumpamaan, dan maksud tersembunyi yang mengharuskan pembaca menebak.
-- Alasan ucapan dan tindakan tokoh ditulis langsung.
+- Bahasa jelas tetapi mengalir, dengan tata bahasa dan gaya penulisan seperti novel Harry Potter: kalimat pendek boleh ada untuk kejutan, kalimat lebih panjang boleh ada untuk menggambarkan tempat dan gerakan.
+- Nama tokoh tidak diulang pada setiap kalimat. Kata ganti seperti "ia" dan "dia" boleh dipakai jika orangnya sudah jelas dari kalimat sebelumnya.
+- Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
+- Dilarang kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
+- Alasan ucapan dan tindakan tokoh tetap ditulis langsung.
 - Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
 - Pertarungan selalu punya harga yang terlihat.
 - Xianxia tidak menghapus wuxia dari tubuh Qian: pengalaman jianghu dan pedangnya tetap menjadi dasar cara ia bertarung di langit.
