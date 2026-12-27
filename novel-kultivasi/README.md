@@ -31,7 +31,7 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`bab-02-dipilih-sekte.md`](./bab-02-dipilih-sekte.md) | Bab 2 — Dipilih Sekte (2026 kata) |
 | [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (2038 kata) |
-| [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2024 kata) |
+| [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2037 kata) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 
 ## Aturan penting proyek

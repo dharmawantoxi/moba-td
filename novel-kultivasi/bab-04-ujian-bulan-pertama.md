@@ -168,7 +168,7 @@ Fang Zheng mengangkat tongkat kayunya.
 
 He Yong mengangkat wajah. "Instruktur, lututku—"
 
-"Ujian melihat tubuh yang sebenarnya," potong Fang Zheng. "Bukan tubuh yang kau harapkan. Turunkan pedangmu."
+"Ujian ini menilai kemampuan tubuhmu yang sekarang," potong Fang Zheng. "Bukan kemampuan yang kau inginkan. Lututmu lemah sekarang, dan gerakanmu gagal sekarang. Karena itu kau gagal. Turunkan pedangmu."
 
 He Yong diam cukup lama.
 

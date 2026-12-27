@@ -176,6 +176,7 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 2. **Bab 3, status He Yong.** Teks lama menyebut He Yong setahun menjadi murid luar dan gagal dua kali, tanpa penjelasan mengapa ia tidak ikut ujian lain. Ditambah penjelasan: lutut kirinya dirawat berbulan-bulan, ia tidak ikut ujian sesudahnya, sekte menahannya untuk pekerjaan halaman, dan Bab 4 adalah ujian terakhirnya.
 3. **Bab 4, jadwal ujian.** Teks lama menulis "ujian berikutnya tiga bulan lagi" tanpa membedakannya dari ujian bulanan. Diperbaiki menjadi ujian tingkat berikutnya tiga bulan sekali, sedangkan ujian Jurus Pertama murid baru diadakan setiap bulan.
 4. **Bab 2, ingatan Qian tentang latihan murid sekte.** Kalimat "Enam bulan lalu, dari halaman tambang" diperjelas menjadi selama enam bulan bekerja di tambang, supaya tidak terbaca sebagai satu kejadian enam bulan lalu.
+5. **Bab 4, kalimat penolakan Fang Zheng kepada He Yong.** Kalimat puitis "Ujian melihat tubuh yang sebenarnya, bukan tubuh yang kau harapkan" diperjelas menjadi ujian menilai kemampuan tubuh sekarang, bukan kemampuan yang diinginkan, karena kalimat lama sulit dimengerti pembaca.
 
 Hal yang diperiksa dan dinyatakan aman:
 
