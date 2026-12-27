@@ -8,7 +8,7 @@ Chen Qian membuka mata. Ia berumur dua belas tahun. Ia tidur di barak buruh yang
 
 Barak itu dingin. Tikarnya tipis. Debu hitam menempel di lidahnya.
 
-Qian tidak langsung berdiri. Ia mendengar buruh lain bernapas dan batuk. Sebagian buruh akan mati hari ini di dalam tambang. Sebagian akan pulang malam nanti. Qian tidak tahu siapa yang akan mati dan siapa yang akan pulang.
+Qian tidak langsung berdiri. Ia mendengar buruh lain bernapas dan batuk. Qian tidak tahu siapa yang akan mati di tambang hari ini. Qian juga tidak tahu siapa yang akan pulang pada malam nanti.
 
 Setiap hari jumlahnya berbeda. Ada hari tidak ada yang mati. Ada hari tiga orang mati di shaft yang sama.
 
@@ -43,7 +43,7 @@ Enam bulan lalu, Tuan Zhou menahan dua keping kayu milik orang tua Qian selama s
 
 Tuan Zhou berkata, "Keluarga Chen masih punya utang. Selama utang itu belum lunas, keluarga Chen harus tetap bekerja. Kau anak satu-satunya, bukan?"
 
-Waktu itu Qian masih berumur sebelas tahun. Ia mengangguk. Ia tidak terlalu paham. Ia hanya tahu Tuan Zhou memegang daftar makanan. Anak yang membuat Tuan Zhou kesal akan mendapat bubur yang lebih encer.
+Waktu itu Qian masih berumur sebelas tahun. Ia mengangguk. Ia belum mengerti semua ucapan Tuan Zhou. Ia hanya mengerti bagian ini: Tuan Zhou memegang daftar makanan. Anak yang membuat Tuan Zhou kesal akan mendapat bubur yang lebih encer.
 
 Pagi ini, Tuan Zhou tidak mengangkat wajah dari bukunya.
 
@@ -103,13 +103,13 @@ Makanan Qian adalah bubur encer dan sepotong ubi rebus. Ubi itu lebih kecil dari
 
 Qian membelah ubi itu menjadi dua. Separuh ia makan sekarang. Separuh lagi ia sembunyikan di dalam lipatan kemejanya. Separuh itu akan ia makan malam nanti.
 
-Di sampingnya duduk Pak Geng. Pak Geng adalah buruh tua yang sudah bekerja di Beishan selama tiga puluh tahun. Punggungnya bungkuk. Kulit tangannya keras dan retak seperti akar kayu. Jenggot tipisnya putih dan selalu tercukur miring karena tangannya gemetar.
+Di sampingnya duduk Pak Geng. Pak Geng adalah buruh tua yang sudah bekerja di Beishan selama tiga puluh tahun. Punggungnya bungkuk. Kulit tangannya keras dan retak-retak. Jenggot tipisnya putih dan selalu tercukur miring karena tangannya gemetar.
 
 Pak Geng batuk keras. Dahak hitam keluar dari mulutnya. Anak Pak Geng mati tahun lalu di Shaft Lima. Sekarang tidak ada keluarga Pak Geng yang bisa menggantikan namanya. Karena itu Pak Geng selalu datang paling pagi dan pulang paling akhir.
 
 Pak Geng berbisik, "Qian, kau mau tukar ubimu dengan ini?"
 
-Ia menawarkan sepotong roti kering yang keras seperti batu. Separuh roti itu sudah dimakan semut.
+Ia menawarkan sepotong roti kering yang sangat keras. Separuh roti itu sudah dimakan semut.
 
 Perut Qian sakit karena lapar. Ia menatap roti itu. Ia juga menatap separuh ubi yang ia sembunyikan.
 
@@ -117,13 +117,13 @@ Qian menggeleng.
 
 "Maaf, Pak," katanya. "Punyaku sendiri tidak cukup."
 
-Itu tidak sepenuhnya bohong. Separuh ubi yang ia sembunyikan memang untuk malam nanti. Ia tidak mau memberikannya kepada Pak Geng.
+Ucapan Qian benar. Separuh ubi itu memang untuk malam nanti. Qian tidak mau memberikan separuh itu kepada Pak Geng.
 
 Pak Geng mengangguk pelan. Ia memakan rotinya sendiri.
 
-Qian tidak merasa bangga. Ia juga tidak merasa bersalah terlalu lama. Di tambang, orang hanya bisa berbagi makanan jika perutnya sudah kenyang. Perut Qian tidak pernah kenyang.
+Qian tidak merasa bangga. Qian merasa bersalah sebentar, lalu berhenti memikirkan Pak Geng. Di tambang, buruh hanya membagi makanan jika perutnya sudah kenyang. Perut Qian tidak pernah kenyang.
 
-Keadaan tambang mengajarkan Qian satu hal. Anak yang terlalu baik hati akan cepat mati. Bukan karena orang jahat. Tetapi karena badannya sendiri tidak punya tenaga yang tersisa.
+Qian belajar hal ini dari tambang: anak yang membagi makanannya saat perutnya kosong akan kehabisan tenaga. Ia bisa jatuh sakit atau mati.
 
 ---
 
@@ -167,17 +167,17 @@ Dari jalan lereng, rombongan Sekte Lingjian turun. Mereka menunggang kuda hitam 
 
 Orang-orang itu adalah murid sekte. Wajah mereka bersih. Pakaian mereka rapi. Tangan mereka tidak kapalan oleh palu tambang. Pedang mereka tergantung di pinggang dan berkilau.
 
-Qian menatap pedang-pedang itu. Ia tidak pernah menyentuh pedang sebelumnya. Ia hanya pernah melihat murid sekte berlatih dari jauh, di halaman atas tambang. Dari tempat buruh berdiri, pedang itu terlihat ringan. Gerakannya cepat dan bersih. Tidak ada debu batu. Tidak ada bunyi palu tambang.
+Qian menatap pedang-pedang itu. Ia tidak pernah menyentuh pedang sebelumnya. Ia hanya pernah melihat murid sekte berlatih dari jauh, di halaman atas tambang. Gerakan pedang itu cepat dan benar. Tidak ada debu batu di halaman itu. Tidak ada bunyi palu tambang.
 
 Qian pernah ingin bertanya kepada seorang murid bagaimana rasanya memegang pedang. Mandor yang mendengarnya langsung memukul telapak tangannya dengan tongkat kayu. Sejak hari itu Qian tidak pernah bertanya lagi. Ia hanya melihat dari jauh dan mengingat gerakan itu diam-diam.
 
-Di Beishan, buruh tambang dilarang memegang pedang sekte. Hukumannya adalah potongan jari. Pedang adalah barang milik dunia lain. Dunia orang yang boleh makan nasi putih. Dunia orang yang namanya tidak perlu digantikan oleh anaknya sendiri.
+Di Beishan, buruh tambang dilarang memegang pedang sekte. Hukumannya adalah potongan jari. Buruh tambang hanya boleh memegang palu tambang, pahat pendek, dan kapak tambang. Pedang hanya boleh dipegang murid sekte.
 
 Rombongan itu berhenti di halaman penimbangan.
 
 Seorang pengelola sekte turun dari kuda. Namanya Yan Qingshan. Ia pengawas urusan dalam Tambang Besi Beishan. Umurnya akhir empat puluhan. Wajahnya lonjong dan pucat bersih. Jenggot tipisnya rapi. Rambutnya disanggul biru tua dengan tusuk kayu sederhana.
 
-Jubah Yan Qingshan biru dan bersih. Tidak ada debu tambang di bajunya. Sepatu kainnya berkilau karena baru. Tangannya halus dan tidak kapalan. Ia tidak terlihat seperti orang yang bekerja di gunung.
+Jubah Yan Qingshan biru dan bersih. Tidak ada debu tambang di bajunya. Sepatu kainnya berkilau karena baru. Tangannya halus dan tidak kapalan. Qian melihat perbedaan itu. Yan Qingshan tidak bekerja di tambang.
 
 Yan Qingshan membuka gulungan kertas. Ia membaca tanpa ekspresi. Lalu ia mengangkat mata kepada buruh-buruh yang berlutut setengah hati.
 
@@ -195,7 +195,7 @@ Yan Qingshan melanjutkan, "Menurut catatan Tuan Zhou dan laporan Mandor Hu, Chen
 
 Mata Yan Qingshan bergerak pelan melintasi wajah buruh-buruh. Lalu mata itu berhenti pada Qian.
 
-Qian adalah anak kurus yang tampan. Ia memakai kemeja kebesaran dan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang. Tetapi jika wajah itu dibersihkan, wajah itu sama sekali tidak pantas berada di barisan buruh.
+Qian adalah anak kurus yang tampan. Ia memakai kemeja kebesaran dan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang. Jika debu hitam itu dicuci, wajah Qian akan bersih dan tampan.
 
 "Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu kesempatan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
 
@@ -205,7 +205,7 @@ Qian menatap pedang murid-murid sekte. Ia menatap Mandor Hu yang menyingkir memb
 
 Pada hari itu, Qian berumur dua belas tahun. Pada hari itu juga, kerja kerasnya selama enam bulan akhirnya dilihat orang.
 
-Qian mengerti satu hal. Pilihan yang diberikan kepadanya memang pilihan. Tetapi pilihan itu tidak sepenuhnya bebas.
+Qian mengerti akibat kedua pilihan itu. Ia boleh memilih. Tetapi setiap pilihan mempunyai akibat.
 
 Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas. Di sekte, ia akan keluar dari daftar buruh tambang. Ia akan makan dari dapur sekte. Ia akan belajar pedang. Ia mendapat kesempatan keluar dari gunung ini.
 
@@ -213,7 +213,7 @@ Tetapi kesempatan itu datang dengan harga. Ia harus bekerja untuk sekte selama s
 
 Jadi promosi itu baik bagi Qian karena memberi dia kesempatan keluar dari tambang. Promosi itu juga baik bagi sekte karena memberi mereka tenaga kerja murah.
 
-Kerja baik Qian membuka pintu. Tetapi pintu itu tetap milik Sekte Lingjian.
+Kerja baik Qian membuat Sekte Lingjian memilihnya. Sekte Lingjian tetap menentukan syaratnya.
 
 ---
 

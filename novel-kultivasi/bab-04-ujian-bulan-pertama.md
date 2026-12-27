@@ -4,7 +4,7 @@
 
 Murid yang gagal pertama berjalan keluar halaman latihan.
 
-Ia tidak menoleh lagi. Punggungnya kecil. Bahunya turun.
+Ia tidak menoleh lagi. Ia berjalan keluar dengan bahu turun.
 
 Fang Lie mencatat namanya di kertas daftar. Lalu Fang Zheng memanggil nama berikutnya.
 
@@ -44,7 +44,7 @@ Lalu tongkat Fang Zheng terangkat, atau turun.
 
 Seorang murid yang tidur di barak sebelah Qian dipanggil setelah itu.
 
-Namanya tidak perlu diingat siapa pun di halaman itu. Ia melangkah ke tengah dengan sangat cepat. Pedang kayunya menusuk terlalu awal sebelum kakinya siap.
+Murid itu melangkah ke tengah dengan sangat cepat. Pedang kayunya menusuk terlalu awal sebelum kakinya siap.
 
 Tusuknya miring.
 
@@ -60,7 +60,7 @@ Murid itu menunduk dalam. Ia menyerahkan pedang kayunya dengan tangan gemetar.
 
 Setelah itu, seorang murid yang lebih tua maju.
 
-Ia melakukan jurus dengan gerakan yang bersih tetapi lambat. Setiap langkahnya berat. Setiap tusukannya pendek.
+Ia melakukan jurus dengan gerakan yang benar tetapi lambat. Setiap langkahnya berat. Setiap tusukannya pendek.
 
 Fang Zheng menurunkan tongkatnya.
 
@@ -68,7 +68,7 @@ Fang Zheng menurunkan tongkatnya.
 
 Murid tua itu menghela napas panjang. Wajahnya yang keras terlihat lega untuk pertama kali sejak ujian dimulai.
 
-Halaman latihan belajar dari mereka. Cepat tidak selalu lulus. Tenang tidak selalu gagal.
+Murid luar melihat dua hasil itu. Murid yang cepat bisa gagal. Murid yang lambat bisa lulus jika gerakannya benar.
 
 Guo Ping dipanggil di tengah daftar.
 
@@ -134,17 +134,17 @@ Ia berjalan ke tengah halaman. Pedang kayu lurus yang dulu milik Qian tergantung
 
 He Yong melirik Qian sekilas.
 
-Senyumnya tipis. Mata sempitnya terlihat mengantuk seperti biasa.
+Senyumnya tipis. Matanya tetap sempit seperti biasa.
 
 Fang Zheng berkata, "Mulai."
 
 He Yong menusuk lurus.
 
-Pedangnya cepat. Tusukannya tajam.
+Pedangnya cepat. Tusukannya lurus dan cepat.
 
 Lalu ia menebas miring.
 
-Gerakan itu juga benar. Setengah halaman mengira He Yong akan lulus dengan mudah.
+Gerakan itu juga benar. Banyak murid mengira He Yong akan lulus dengan mudah.
 
 Tetapi langkah terakhir adalah kembali ke tengah.
 
@@ -184,15 +184,11 @@ Ia berjalan keluar halaman latihan dengan pincang kecil. Tidak ada murid yang be
 
 Qian menatap punggung He Yong. Lalu Qian menatap pedang lurus di tanah.
 
-Qian tidak merasa senang. Ia hanya merasa dingin di perutnya.
+Qian tidak senang. Qian merasa takut karena ia bisa gagal seperti He Yong.
 
 He Yong adalah orang yang merebut pedang kayunya. He Yong juga selalu mengganggunya.
 
-Tetapi melihat He Yong dikirim kembali ke tambang membuat Qian mengerti satu hal dengan jelas.
-
-Ujian ini bukan permainan.
-
-Gagal berarti kembali.
+Qian melihat He Yong dikirim kembali ke tambang. Qian mengerti akibat gagal. Gagal berarti kembali ke tambang hari itu juga.
 
 ---
 
@@ -212,7 +208,7 @@ Qian berdiri.
 
 Guo Ping menepuk punggung Qian pelan. Tangannya masih gemetar karena ujiannya sendiri baru selesai.
 
-"Jangan pikirkan Luo Tian," bisik Guo Ping. "Lakukan seperti semalam."
+"Lakukan urutan yang kita latih semalam," bisik Guo Ping.
 
 Qian mengangguk.
 
@@ -240,7 +236,7 @@ Fang Zheng berkata, "Mulai."
 
 Qian menusuk lurus.
 
-Gerakannya bersih.
+Gerakannya benar.
 
 Lalu Qian menebas miring.
 
@@ -266,7 +262,7 @@ Fang Zheng menurunkan tongkatnya ke samping tubuh.
 
 Ia berhenti sejenak. Lalu ia berkata lagi dengan suara yang lebih jelas.
 
-"Paling bersih di antara murid luar bulan ini."
+"Kesalahanmu paling sedikit di antara murid luar bulan ini."
 
 Beberapa murid luar menoleh kepada Qian. Guo Ping langsung tersenyum lebar.
 
@@ -306,7 +302,7 @@ Di rak itu sekarang ada pedang besi latihan.
 
 Pedang besi itu berbeda dengan pedang kayu.
 
-Bilahnya dingin. Beratnya lebih seimbang. Matanya tumpul untuk latihan, tetapi tetap terbuat dari besi. Pegangannya dibungkus kain hitam agar tidak licin oleh peluh.
+Bilahnya dingin. Beratnya lebih seimbang. Tepi bilahnya tumpul untuk latihan, tetapi tetap terbuat dari besi. Pegangannya dibungkus kain hitam agar tidak licin oleh peluh.
 
 Fang Lie menyerahkan satu pedang besi latihan kepada setiap murid yang lulus.
 
@@ -316,7 +312,7 @@ Qian menerima pedang besi latihannya dengan dua tangan.
 
 Pedang itu dingin di telapak tangannya.
 
-Beratnya terasa jujur. Tidak melengkung. Tidak miring.
+Berat pedang itu seimbang. Pedang itu tidak melengkung. Pedang itu tidak miring.
 
 Qian menatap bilahnya yang tumpul. Untuk sesaat, ia lupa pada tambang. Ia lupa pada barak. Ia lupa pada pendaftaran murid luar.
 
@@ -342,7 +338,7 @@ Guo Ping menggenggam pedangnya terlalu keras. Buku-buku jarinya memutih.
 
 Fang Zheng mengetuk punggung tangan Guo Ping dengan tongkat kayu.
 
-"Kendurkan," kata Fang Zheng. "Pedang bukan palu tambang. Kalau kau menggenggam terlalu keras, tanganmu akan kaku sebelum lawanmu bergerak."
+"Kendurkan tanganmu," kata Fang Zheng. "Kalau kau menggenggam terlalu keras, tanganmu akan kaku sebelum lawanmu bergerak."
 
 Guo Ping membuka jarinya sedikit. Pedang besinya menjadi lebih seimbang di tangannya.
 
@@ -352,7 +348,7 @@ Qian menggenggam pedangnya dengan cara yang ia pelajari hari itu. Jari-jarinya t
 
 Fang Zheng mengangguk sekali.
 
-"Cukup," kata Fang Zheng. "Ingat rasa genggaman ini. Besok kita mulai gerakan kedua. Pedang besi akan ikut. Kalau tanganmu salah, darahmu yang membayar."
+"Cukup," kata Fang Zheng. "Ingat cara menggenggam ini. Besok kita mulai Jurus Kedua. Jika posisi tanganmu salah, pedang besi bisa memotong jarimu."
 
 Qian menunduk. "Baik, Instruktur."
 
@@ -372,9 +368,9 @@ Qian menatap tangannya sendiri. Telapak tangannya masih kapalan. Bekas tali tamb
 
 Mereka makan dalam diam cukup lama.
 
-Tidak ada perayaan besar. Hanya dua anak murid luar yang masih hidup di sekte setelah ujian pertama.
+Tidak ada perayaan. Qian dan Guo Ping makan bersama setelah lulus ujian pertama.
 
-Bagi Qian, lulus ujian itu adalah hal yang besar.
+Qian senang karena ia tidak dikirim kembali ke tambang hari itu.
 
 ---
 
@@ -432,9 +428,9 @@ Ia memikirkan murid dalam yang menonton ujian dari tangga aula pada pagi hari.
 
 Lalu Qian tertidur dengan tangan masih dekat pedang besinya.
 
-Di luar barak, bulan naik di atas Pegunungan Beishan. Ujian bulan pertama selesai. Jalan pedang Qian baru saja dimulai.
+Di luar barak, bulan naik di atas Pegunungan Beishan. Ujian bulan pertama selesai. Latihan Qian belum selesai.
 
-Besok pagi, pedang besi itu akan menunggu di tangannya lagi. Pedang itu dingin dan berat. Pedang itu adalah kesempatan Qian untuk keluar dari tambang. Ia tidak akan menyia-nyiakan kesempatan ini.
+Besok pagi Qian akan berlatih dengan pedang besi lagi. Qian harus lulus ujian berikutnya agar tetap di sekte. Qian tidak akan menyia-nyiakan latihan besok.
 
 ---
 

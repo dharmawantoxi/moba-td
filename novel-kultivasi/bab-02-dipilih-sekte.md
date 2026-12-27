@@ -55,7 +55,7 @@ Qian melepaskan tali di lehernya. Ia menyerahkan dua keping kayu itu kepada Tuan
 
 Tuan Zhou meletakkan kedua keping kayu itu ke dalam laci mejanya.
 
-Leher Qian tidak lagi berat. Tetapi Qian merasa sedih.
+Tali keping kayu sudah tidak ada di leher Qian. Qian merasa sedih karena keping itu benda orang tuanya yang terakhir ia pegang setiap pagi.
 
 Selama enam bulan, dua keping kayu itu selalu tergantung di lehernya setiap pagi.
 
@@ -77,11 +77,11 @@ Pak Geng menunggu di depan barak. Punggungnya bungkuk. Ia batuk dua kali sebelum
 
 Qian mengangguk.
 
-Pak Geng menatap Qian cukup lama. Lalu ia berkata, "Hidup. Itu saja yang penting. Jangan mati hanya karena ingin terlihat baik."
+Pak Geng menatap Qian cukup lama. Lalu ia berkata, "Tetaplah hidup. Itu yang paling penting. Jangan lakukan hal berbahaya hanya untuk terlihat baik."
 
 Qian mengangguk lagi.
 
-"Berhati-hatilah dengan orang yang bersih," kata Pak Geng. "Di gunung ini, orang yang paling bersih biasanya yang memegang daftar hukuman."
+"Berhati-hatilah dengan pengurus sekte," kata Pak Geng. "Pengurus sekte memegang daftar hukuman. Mereka bisa mengirimmu kembali ke tambang jika kau melanggar aturan."
 
 Lalu Pak Geng kembali masuk ke barak. Ia berjalan pelan dengan langkah menyeret.
 
@@ -91,7 +91,7 @@ Qian tidak tahu kapan ia akan melihat Pak Geng lagi. Mungkin tidak pernah lagi.
 
 Kuda hitam Yan Qingshan membawa Qian menuruni jalan lereng.
 
-Perjalanan dari tambang ke markas Sekte Lingjian tidak jauh. Markas sekte berada di kaki Pegunungan Beishan, dekat Kota Tieyuan. Dari jauh, markas itu terlihat seperti desa besar yang dikelilingi tembok batu rendah.
+Perjalanan dari tambang ke markas Sekte Lingjian tidak jauh. Markas sekte berada di kaki Pegunungan Beishan, dekat Kota Tieyuan. Dari jauh, markas itu besar. Tembok batu rendah mengelilingi markas itu.
 
 Gerbang sekte terbuka. Di dalamnya ada halaman latihan yang luas. Ada aula pedang dengan atap genting biru. Ada dapur besar. Ada barak murid yang rapi. Ada rak senjata dari kayu.
 
@@ -109,7 +109,7 @@ Fang Lie menatap Qian dari atas sampai bawah.
 
 "Benar," jawab Qian.
 
-"Bagus. Kau jujur. Anak yang berbohong di hari pertama biasanya berbohong selamanya."
+"Bagus. Kau menjawab dengan benar. Aku akan mencatat jawabanmu."
 
 Fang Lie memberi Qian satu ember air dan kain lap.
 
@@ -121,11 +121,11 @@ Airnya segera berubah hitam.
 
 Qian menatap bayangannya di permukaan air. Untuk pertama kali setelah berbulan-bulan, ia melihat wajahnya sendiri dengan jelas.
 
-Dahinya bersih dan lebar. Alisnya tebal dan lurus. Matanya gelap dan jernih. Hidungnya mancung. Wajah itu tampan. Wajah itu sama sekali tidak terlihat seperti wajah buruh tambang yang baru turun dari shaft.
+Dahinya bersih dan lebar. Alisnya tebal dan lurus. Matanya gelap dan jernih. Hidungnya mancung. Wajah itu tampan. Debu tambang sudah hilang dari wajah Qian.
 
 Fang Lie juga melihat wajah Qian.
 
-"Sayang," kata Fang Lie. "Wajah seperti itu mudah menarik perhatian orang. Orang akan mengira kau bukan anak tambang biasa."
+Fang Lie berkata, "Wajahmu tampan. Karena itu orang akan memperhatikanmu. Mereka akan mengira kau bukan anak tambang biasa."
 
 Qian tidak menjawab.
 
@@ -139,7 +139,7 @@ Makan malam Qian makan di dapur belakang bersama murid luar lain.
 
 Makanannya adalah nasi putih dan sup sayur dengan potongan daging kecil. Porsinya tidak besar. Tetapi nasi itu panas dan bersih.
 
-Qian makan perlahan. Ia tidak percaya makanan itu untuknya. Ia selalu menunggu ada orang yang mengatakan ia salah duduk.
+Qian makan perlahan. Ia belum yakin makanan itu untuknya. Ia menunggu ada orang yang menyuruhnya pindah dari tempat duduk itu.
 
 Tidak ada yang mengatakan apa-apa.
 
@@ -165,17 +165,17 @@ Guo Ping menatap wajah Qian cukup lama. Lalu ia berkata pelan, "Kau anak tambang
 
 "Benar."
 
-Guo Ping mengangguk. "Hati-hati. Di sini, anak tambang yang menonjol tidak disukai. Kau sudah tampan. Kau sudah masuk perhatian karena kasusmu. Kalau kau juga terlalu cepat dalam latihan, orang akan iri."
+Guo Ping mengangguk. "Hati-hati. Di sekte ini, murid dalam tidak suka murid luar yang berlatih lebih cepat daripada mereka. Orang sudah memperhatikanmu karena kau anak tambang yang baru diangkat menjadi murid luar. Kalau latihanmu juga lebih cepat, mereka akan iri dan mengganggumu."
 
 Qian mendengarkan. Ia tidak menjawab.
 
-Guo Ping melanjutkan, "Murid dalam tidak suka murid luar yang terlihat lebih berbakat daripada mereka. Apalagi murid luar yang terlalu menonjol. Murid dalam biasanya tidak suka."
+Guo Ping melanjutkan, "Karena itu jangan menunjukkan seluruh kemampuanmu di depan murid dalam. Lakukan gerakan dengan benar. Jangan berlatih lebih cepat daripada murid dalam."
 
 Qian menatap Guo Ping.
 
 "Kenapa kau memberitahuku ini?" tanya Qian.
 
-Guo Ping mengangkat bahu. "Karena ranjang kita bersebelahan. Kalau kau bermasalah, aku juga bisa kena. Lagipula wajahmu mengingatkan aku pada adikku di rumah."
+Guo Ping mengangkat bahu. "Karena ranjang kita bersebelahan. Orang akan sering melihat kita bersama. Kalau kau melanggar aturan, aku juga akan ditanyai. Wajahmu juga mengingatkanku pada adikku di rumah."
 
 Setelah makan, Fang Lie membagi tugas malam.
 
@@ -189,7 +189,7 @@ Tangannya yang kapalan memegang sapu lidi. Punggungnya sakit. Kakinya lelah.
 
 Tetapi itu bukan kerja tambang. Tidak ada debu hitam di udara. Tidak ada langit-langit batu di atas kepalanya. Ia bisa melihat bintang.
 
-Bintang-bintang itu terlihat asing. Enam bulan terakhir, Qian hanya melihat langit sebentar setiap pagi dan setiap sore.
+Selama enam bulan di tambang, Qian hanya melihat langit sebentar setiap pagi dan setiap sore. Sekarang ia melihat langit malam dari halaman sekte.
 
 ---
 
@@ -221,7 +221,7 @@ Qian juga menonton. Ia sudah pernah melihat gerakan serupa dari jauh. Selama ena
 
 Sekarang instruktur itu melakukan gerakan yang sama di depannya.
 
-Fang Zheng berkata, "Sekarang giliran kalian."
+Fang Zheng berkata, "Sekarang giliran kalian. Ambil pedang kayu."
 
 Semua murid luar mengambil pedang kayu. Qian juga mengambil satu.
 
@@ -241,15 +241,15 @@ Tusuk lurus.
 Tebas diagonal.
 Kembali ke tengah.
 
-Kali ini gerakannya bersih.
+Kali ini gerakannya benar.
 
 Fang Zheng berhenti di depan Qian. Ia menatap Qian cukup lama.
 
-"Kau pernah melihat jurus ini sebelumnya," kata Fang Zheng. Bukan pertanyaan. Pernyataan.
+Fang Zheng berkata, "Kau pernah melihat jurus ini sebelumnya."
 
-"Dari tambang," jawab Qian. "Dari jauh."
+"Benar, Instruktur," jawab Qian. "Saya melihatnya dari tambang. Saya melihatnya dari jauh."
 
-Fang Zheng mengangguk sekali. "Murid luar yang bisa mengingat dengan melihat biasanya berbakat atau sangat berhati-hati. Kita lihat mana yang lebih kuat padamu."
+Fang Zheng mengangguk sekali. "Kau mengingat gerakan yang pernah kau lihat. Sekarang lakukan gerakan itu dengan benar di halaman ini."
 
 Semua murid luar melanjutkan latihan sampai matahari naik.
 
@@ -293,7 +293,7 @@ Pada sore hari berikutnya, seorang pemuda berjubah biru tua berjalan melintasi u
 
 Pemuda itu memakai jubah biru tua yang sangat bersih. Sulaman perak menghiasi kerah dan mansetnya. Rambutnya disanggul rapi dengan mahkota giok pucat. Di pinggangnya tergantung pedang dengan gagang berukir giok.
 
-Wajahnya tampan dan bersih. Senyumnya tipis dan sopan. Ia terlihat seperti orang kaya yang tidak pernah kekurangan apa pun dalam hidupnya.
+Wajahnya tampan dan bersih. Jubahnya bersih. Pedangnya mahal dan berukir giok.
 
 Fang Zheng berbisik kepada Qian tanpa menoleh.
 

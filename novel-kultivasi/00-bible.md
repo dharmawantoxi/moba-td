@@ -159,6 +159,9 @@ Ringkas, versi rinci ada di roadmap:
 ## 12. Format Penulisan
 
 - 2000–3000 kata per bab.
+- Kalimat pendek. Satu kalimat hanya satu arti.
+- Dilarang kiasan, perumpamaan, dan maksud tersembunyi yang mengharuskan pembaca menebak.
+- Alasan ucapan dan tindakan tokoh ditulis langsung.
 - Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
 - Pertarungan selalu punya harga yang terlihat.
 - Xianxia tidak menghapus wuxia dari tubuh Qian: pengalaman jianghu dan pedangnya tetap menjadi dasar cara ia bertarung di langit.

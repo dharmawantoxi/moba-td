@@ -30,7 +30,7 @@ Tidak ada yang berbicara tentang He Yong pada pagi itu. Semua murid luar yang lu
 
 Halaman latihan masih dingin saat dua belas murid yang lulus berbaris.
 
-Fang Zheng berjalan di depan mereka dengan tongkat kayunya. Ia tidak membawa papan tulis. Ia hanya membawa aturan yang sama seperti kemarin sore.
+Fang Zheng berjalan di depan mereka dengan tongkat kayunya. Ia tidak membawa papan tulis. Ia memberi aturan genggam pedang yang sama seperti kemarin sore.
 
 "Pedang kayu hanya memukul tanganmu," kata Fang Zheng. "Pedang besi latihan ini tumpul. Tetapi pedang ini tetap bisa melukai jarimu jika kau salah menggenggam."
 
@@ -52,7 +52,7 @@ Guo Ping melakukan gerakan yang sama di barisan sebelah. Pedang besinya miring k
 
 Fang Zheng mengetuk pergelangan tangan Guo Ping dengan tongkat kayu.
 
-"Kendurkan bahumu," kata Fang Zheng. "Pedang besi mengikuti badan. Badan tidak mengikuti pedang."
+"Turunkan bahumu," kata Fang Zheng. "Gerakkan tubuhmu bersama pedang. Jangan mengangkat bahu saat menebas."
 
 Guo Ping mengangguk. Ia mengulang gerakan itu dengan lebih pelan.
 
@@ -110,7 +110,7 @@ Dua belas murid mengangkat pedang besi mereka.
 
 Qian melangkah dengan kaki kanan. Ia menebas mendatar dari kanan ke kiri. Ia memutar tubuh ke kiri. Pedangnya kembali bertahan di depan dada.
 
-Gerakan pertamanya sedikit kaku. Bahunya terlalu tinggi.
+Gerakan pertamanya belum benar. Bahunya terlalu tinggi.
 
 Fang Zheng mengetuk bahu Qian dengan ujung tongkatnya.
 
@@ -123,7 +123,7 @@ Tebas samping.
 Putar ke kiri.
 Bertahan di depan dada.
 
-Kali ini gerakannya bersih.
+Kali ini gerakannya benar.
 
 Guo Ping melakukan gerakan yang sama. Ia melangkah benar. Ia menebas benar. Tetapi saat memutar tubuh, kakinya tersandung sepatunya sendiri.
 
@@ -169,9 +169,9 @@ Cheng Yu sedang menatap ke arah kelompok murid luar. Matanya bergerak dari satu 
 
 Qian menatap Cheng Yu sebentar. Lalu Qian kembali makan.
 
-Cheng Yu berjalan masuk ke aula pedang setelah mencatat daftar tugas di kepalanya.
+Cheng Yu mengingat daftar tugas murid dalam. Lalu ia berjalan masuk ke aula pedang.
 
-Guo Ping berkata pelan, "Dia memang bertugas mengawasimu minggu ini. Bukan hanya kamu. Semua murid luar yang lulus diawasi bergiliran."
+Guo Ping berkata pelan, "Cheng Yu bertugas mengawasi semua murid luar minggu ini. Ia tidak hanya mengawasi kamu. Semua murid luar yang lulus diawasi bergiliran."
 
 Qian memakan nasinya. "Aku tahu."
 
@@ -181,11 +181,9 @@ Qian menatap pedang besinya yang bersandar di pohon.
 
 "Tidak ada," kata Qian. "Aku berlatih seperti biasa."
 
-Tetapi dalam hati, Qian membuat keputusan kecil.
+Qian mengambil keputusan. Jika Cheng Yu menonton, Qian akan melakukan gerakan dengan benar. Tetapi Qian tidak akan menunjukkan gerakan paling cepat dan paling tepat yang ia bisa.
 
-Jika Cheng Yu menonton, Qian tidak akan menunjukkan seluruh kemampuannya. Ia akan berlatih dengan bersih, tetapi tidak lebih bersih daripada murid luar lain yang baik.
-
-Ia tidak mau terlalu menonjol di depan murid dalam mana pun.
+Qian tidak mau murid dalam iri kepadanya. Qian tidak mau murid dalam mengganggunya.
 
 Guo Ping memakan nasinya lagi. "Kalau kau menahan kemampuanmu, bukankah kau bisa gagal ujian tiga bulan nanti?"
 
@@ -193,9 +191,9 @@ Qian menggeleng. "Aku hanya menahan diri saat Cheng Yu menonton. Saat tidak ada 
 
 "Berbohong dengan gerakan?" tanya Guo Ping.
 
-"Bukan berbohong," kata Qian. "Aku hanya tidak menunjukkan semua yang aku bisa. Seperti anak tambang yang menyembunyikan ubi terakhirnya. Kalau semua orang tahu kau punya lebih, semua orang akan meminta lebih."
+"Bukan berbohong," kata Qian. "Aku hanya tidak menunjukkan semua kemampuanku saat Cheng Yu menonton. Jika semua orang tahu aku bisa lebih cepat, mereka akan meminta aku melakukan lebih banyak. Aku tidak mau itu."
 
-Guo Ping terdiam. Ia mengerti maksud Qian karena ia juga anak orang biasa.
+Guo Ping terdiam. Guo Ping mengerti alasan Qian. Guo Ping juga tidak mau menarik perhatian murid dalam.
 
 "Di sekte juga sama," kata Guo Ping pelan.
 
@@ -231,7 +229,7 @@ Qian mengangguk. "Baik, Instruktur."
 
 Fang Zheng menatap Qian cukup lama.
 
-"Kau akan bertemu orang tambang lagi besok," kata Fang Zheng. "Jangan kembali menjadi anak tambang hanya karena kau melihat gerobak bijih."
+"Kau akan bertemu orang tambang lagi besok," kata Fang Zheng. "Ingat: kau sekarang murid luar. Tugasmu mengawal gerobak, bukan bekerja di tambang."
 
 Qian menunduk. "Baik."
 
@@ -281,11 +279,9 @@ Bertahan di depan dada.
 
 Saat Cheng Yu menonton pada siang hari, Qian sengaja membuat gerakannya biasa saja. Bahunya sedikit tinggi. Putarannya sedikit lambat.
 
-Sekarang, tidak ada yang menonton.
+Sekarang tidak ada yang menonton. Qian melakukan Jurus Kedua dengan seluruh kemampuannya.
 
-Qian melakukan Jurus Kedua dengan seluruh kemampuannya.
-
-Langkahnya bersih. Tebasannya lebar. Putarannya tepat. Pedang besinya kembali bertahan di depan dada tanpa bunyi bergetar sama sekali.
+Langkahnya benar. Tebasannya lebar. Putarannya tepat. Pedang besinya kembali bertahan di depan dada tanpa bunyi bergetar sama sekali.
 
 Guo Ping muncul di ujung halaman dengan membawa dua mangkuk air.
 
@@ -321,7 +317,7 @@ Di kejauhan, Cheng Yu menunggang kuda hitam kecil. Ia memakai jubah murid dalam 
 
 Cheng Yu menatap kedua gerobak. Lalu ia menatap Qian dan Guo Ping.
 
-Ia berkata cukup keras agar semua orang mendengar, "Jalan ke Tieyuan jauh. Jangan membuat masalah. Jangan menonjol."
+Ia berkata cukup keras agar semua orang mendengar, "Jalan ke Tieyuan jauh. Tetap dekat gerobak. Jangan menunjukkan kemampuan pedangmu. Jangan pergi jauh sendiri."
 
 Qian menunduk hormat. "Baik, Kakak Cheng."
 
@@ -339,7 +335,7 @@ Qian berjongkok dan menekan pasak itu dengan telapak tangannya. Pasak itu berger
 
 Pengemudi gerobak itu adalah lelaki paruh baya dari tambang. Ia menatap Qian sebentar. Lalu ia mengambil palu kecil dari bawah bangkunya dan memukul pasak itu sampai kuat kembali.
 
-"Anak tambang memang tahu hal-hal seperti ini," kata pengemudi itu.
+"Kau benar. Pasak itu hampir lepas," kata pengemudi itu.
 
 Qian berdiri lagi. "Saya pernah menarik gerobak seperti ini."
 
