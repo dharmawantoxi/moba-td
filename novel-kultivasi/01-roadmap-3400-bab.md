@@ -36,7 +36,9 @@ Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan 
 
 ### Era 4: Fitnah & Dantian Hancur (Bab 96–100)
 
-- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen. Fitnah pencurian manual/bijih adalah cara terakhir Luo Tian menyingkirkan Qian sebagai ancaman.
+- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen.
+- Luo Tian masuk ruang dalam perpustakaan dan mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya. Luo Tian membunuh tetua itu.
+- Luo Tian memakai catatan akses sah Qian dan saksi palsu orang-orangnya. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte.
 - Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
 - Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
 - Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
