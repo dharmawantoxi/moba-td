@@ -4,7 +4,7 @@ Pedang besi latihan itu hampir terlepas dari tangan Qian pada latihan pertamanya
 
 Itu terjadi pada hari ketiga setelah ujian bulan pertama, di halaman latihan belakang ketika Fang Zheng melakukan latihan yang tidak pernah diumumkan sebelumnya.
 
-Baru tujuh belas murid baru yang lulus berada di halaman itu. Dua belas di antaranya adalah kelompok Qian. Sisanya adalah murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula. Embun masih menempel di rumput halaman. Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanannya dan pedang besi latihan di tangan kirinya. Ia tampak seperti sedang menunggu sesuatu.
+Baru tujuh belas murid baru yang lulus berada di halaman itu. Dua belas di antaranya adalah kelompok Qian. Sisanya adalah murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula. Embun masih menempel di rumput halaman. Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanannya dan pedang besi latihan di tangan kirinya. Ia tampak seperti sedang menunggu sesuatu. Fang Zheng tidak pernah berteriak. Tongkat di tangannya yang kurus namun kuat itu bergerak lebih dulu daripada suaranya, dan setiap murid luar belajar mendengarkan gerakan tongkat itu sebelum mendengarkan perintahnya.
 
 Lalu ia melempar tongkat kayunya sendiri ke arah kaki Guo Ping.
 

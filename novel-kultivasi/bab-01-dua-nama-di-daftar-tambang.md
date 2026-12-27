@@ -10,6 +10,10 @@ Sekarang Qian mendengar bunyi ketiga.
 
 Ia tidak berteriak. Ia menekan telapak tangan ke tanah dan merasakan getarannya naik ke lengan. Debu kehitaman turun pelan dari atap. Di dada kirinya dua keping kayu nama orang tuanya bergoyang dan berbunyi tok, tok, pelan sekali.
 
+Chen Qian terlihat lebih kecil daripada anak dua belas tahun pada umumnya. Tubuhnya kurus seperti ranting yang dipaksa memikul batu — bukan kurus lemah, melainkan kurus yang ototnya terbentuk dari kerja sebelum sempat terbentuk dari makanan. Bahunya belum lebar, tetapi garis lengannya keras dan berserabut, pergelangan tangannya mungil namun uratnya menonjol setiap kali ia mengangkat palu. Tangannya lebih tua daripada dirinya: telapak kapalan, buku-buku jarinya pecah oleh debu besi, dan kuku-kukunya pendek hitam karena tidak pernah cukup bersih sejak ia ingat. Kemeja rami abu-abu kebesaran warisan ayahnya digulung tiga kali sampai siku; celananya ditambal di lutut dengan kain berwarna sedikit berbeda; sendal jeraminya diikat kawat tipis di satu sisi.
+
+Wajahnya tampan dengan ketampanan yang tajam, bukan manis. Debu besi menempel di kulitnya dan kurang tidur membayangi matanya, tetapi tulang wajahnya tidak bisa menyembunyikan itu: dahi bersih dan lebar, alis hitam lurus agak tebal, mata gelap berbentuk panjang dengan sorot jernih yang jarang dimiliki anak seusianya, hidung mancung dengan garis tegas, dan bibir yang bentuknya jelas meski jarang membentuk senyum. Debu tambang hanya menutupinya untuk sementara. Matanya gelap dan sangat diam; ia tidak menatap wajah orang yang berbicara kepadanya, melainkan tangan orang itu, posisi berdirinya, dan jalan keluar di belakang orang itu, seolah setiap percakapan adalah perhitungan risiko. Bibirnya jarang terbuka untuk hal yang tidak perlu, dan ketika ia tersenyum — sangat jarang — senyum itu datang terlambat dan hanya di sudut mulut.
+
 “Timur,” kata Qian kepada dirinya sendiri. “Jangan menoleh ke belakang. Lihat atapnya.”
 
 Atap irisan tipis itu bukan atap yang sesungguhnya. Yang menahan gunung di atas tempat itu hanyalah tiga batang kayu tua yang ditanam miring ke dinding batu. Dua di antaranya sudah menghitam oleh lembab. Batang yang ketiga, yang tepat di atas kepala Qian, baru saja retak dari tengah sampai ujung.
@@ -60,9 +64,9 @@ Qian batuk. Batuknya mengeluarkan dahak kehitaman ke tanah. Ia menunduk, menghir
 
 Batunya bergeser satu jengkal.
 
-Satu jengkal itu cukup untuk membuat celah setinggi siku orang dewasa. Qian mengikat tali keranjangnya lebih erat, mendorong keranjang itu masuk celah lebih dulu, lalu merangkak menyusul dengan perut menempel pada batu-batu tajam. Kaos warisan ayahnya yang kebesaran robek di punggung. Kulit punggungnya tergores di beberapa tempat. Darah dari telapak tangannya menetes ke tanah shaft utama ketika ia akhirnya keluar dan jatuh terduduk di lantai batu yang dingin.
+Satu jengkal itu cukup untuk membuat celah setinggi siku orang dewasa. Qian mengikat tali keranjangnya lebih erat, mendorong keranjang itu masuk celah lebih dulu, lalu merangkak menyusul dengan perut menempel pada batu-batu tajam. Kemeja warisan ayahnya yang kebesaran robek di punggung. Kulit punggungnya tergores di beberapa tempat. Darah dari telapak tangannya menetes ke tanah shaft utama ketika ia akhirnya keluar dan jatuh terduduk di lantai batu yang dingin.
 
-Pak Geng sudah menunggunya dengan ember air di tangan. Lelaki tua itu tidak bertanya apakah Qian terluka. Ia hanya menuangkan sedikit air ke luka Qian supaya debu hitamnya hilang, lalu membalut telapak tangan anak itu dengan kain lap yang sudah hitam.
+Pak Geng sudah menunggunya dengan ember air di tangan. Pak Geng sudah bekerja di Beishan selama tiga puluh tahun dan tubuhnya adalah catatan tahun-tahun itu: ia kurus keriput, punggungnya membungkuk permanen, dan langkahnya menyeret. Kulit wajah dan tangannya mengeras seperti akar kayu yang lama terendam air, retak-retak di buku jari, dan selalu berdebu abu-abu meski baru dibasuh. Jenggot tipis putihnya tidak pernah panjang; ia mencukur dirinya sendiri dengan pisau tambang satu kali sepekan, dan hasilnya selalu miring karena tangannya gemetar. Anak lelakinya mati di Shaft Lima bertahun-tahun lalu. Pak Geng tidak punya siapa pun yang menggantikannya, jadi setiap fajar ia datang lebih awal daripada mandor dan berbicara lebih sering dengan anggukan daripada kata-kata. Lelaki tua itu tidak bertanya apakah Qian terluka. Ia hanya menuangkan sedikit air ke luka Qian supaya debu hitamnya hilang, lalu membalut telapak tangan anak itu dengan kain lap yang sudah hitam.
 
 “Di atas, Yan Qingshan sudah datang,” kata Pak Geng pelan. “Orang sekte itu membawa kertas baru. Hu Biao terlihat senang pagi ini. Itu tidak pernah pertanda baik untuk kita.”
 
@@ -70,7 +74,9 @@ Qian menatap tangannya yang dibalut. Darah sudah merembes melalui kain lap. Ia m
 
 Halaman timbangan Tambang Besi Beishan adalah tanah lapang yang dikelilingi pagar kayu setinggi dada orang dewasa. Di tengahnya berdiri timbangan besar dari besi dan kayu. Di belakang timbangan itu ada meja Tuan Zhou dengan buku besar terbuka, botol tinta, dan kuas tulis. Di samping meja itu berdiri Hu Biao dengan rompi kulit cokelatnya, cambuk pendek menggantung di sabuknya, dan luka bakar di pipi kirinya yang mengilap pucat di bawah matahari pagi.
 
-Hu Biao adalah mandor timbangan. Pekerjaannya mencatat berat keranjang setiap buruh dan menentukan apakah buruh itu mendapat jatah makan penuh, separuh, atau tidak sama sekali besok pagi.
+Di belakang meja itu duduk Tuan Zhou. Tubuhnya kecil dan agak bungkuk oleh belasan tahun duduk di meja kayu sempit; bahu kanannya miring karena sisi itu selalu bekerja dengan pena. Usianya akhir lima puluhan. Rambutnya menipis dan selalu disisir ke belakang dengan minyak tipis, membuat kepalanya mengilap di bawah lampu minyak. Wajahnya pucat oleh ruangan tertutup, pipinya cekung, dan tinta hitam menempel permanen di jari tengah dan telunjuk tangan kanannya. Suaranya datar dan lelah; ia tidak mengancam dan tidak menolong, hanya mencoret garis. Di tambang, mencoret garis di buku Tuan Zhou berarti makanan seseorang berubah besok pagi.
+
+Hu Biao adalah mandor timbangan. Pekerjaannya mencatat berat keranjang setiap buruh dan menentukan apakah buruh itu mendapat jatah makan penuh, separuh, atau tidak sama sekali besok pagi. Hu Biao tidak banyak bicara dan tidak pernah berteriak tanpa perhitungan. Kekuatannya adalah ingatan: ia ingat wajah setiap buruh, berat keranjang setiap anak, dan siapa yang kemarin kurang dua jin. Berdiri di samping timbangan dengan tangan terlipat dan kepala sedikit miring karena luka bakarnya, ia terlihat seperti patung batu penimbangan itu sendiri — benda tambang yang tidak bisa dibujuk.
 
 Qian meletakkan keranjangnya di atas timbangan.
 
@@ -100,7 +106,7 @@ Hu Biao menoleh. Hanya satu alisnya yang terangkat, karena alis kirinya sebagian
 
 Hu Biao mengangkat cambuk pendeknya. Qian tidak mundur. Ia tahu mundur sekarang tidak akan mengubah apa pun, karena Hu Biao menghukum anak yang terlihat takut dengan cara yang sama seperti ia menghukum anak yang berani: lebih berat.
 
-Namun sebelum cambuk itu turun, seorang lelaki berusia akhir empat puluhan turun dari kuda di gerbang halaman. Jubah birunya bersih tanpa setetes pun debu besi. Sanggul rambutnya biru tua. Di tangannya ada gulungan kertas daftar dan tongkat pengawas pendek. Dua murid sekte mengikutinya dengan pedang berkilau di pinggang.
+Namun sebelum cambuk itu turun, seorang lelaki berusia akhir empat puluhan turun dari kuda di gerbang halaman. Tubuhnya ramping dan posturnya tegak terlatih. Wajahnya lonjong, kulitnya pucat bersih tidak seperti orang yang bekerja di kaki gunung, dan jenggot tipisnya terpelihara rapi di dagu. Rambutnya disanggul biru tua dengan tusuk kayu sederhana. Tidak ada setetes pun debu besi di jubah birunya yang bersih, tidak ada kapalan di tangannya yang halus, dan sepatu kainnya berkilau karena baru. Seluruh penampilannya adalah pernyataan diam bahwa ia datang dari dunia di atas tambang dan akan kembali ke sana sebelum senja. Cara berbicaranya datar, terukur, dan tanpa emosi berlebihan; ia membaca hukuman seperti membaca laporan cuaca. Di tangannya ada gulungan kertas daftar dan tongkat pengawas pendek, bukan pedang. Dua murid sekte mengikutinya dengan pakaian biru serupa, semuanya bersih, semuanya bersenjata pedang berkilau — sebuah barisan yang membuat ratusan buruh kotor di halaman tambang tampak seperti bayangan.
 
 Lelaki itu adalah Yan Qingshan, pengawas urusan dalam tambang dari Sekte Lingjian.
 

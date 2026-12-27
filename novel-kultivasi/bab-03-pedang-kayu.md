@@ -36,7 +36,7 @@ Tugas air murid luar adalah mengambil dua ember penuh air dari sumur bawah dan m
 
 Qian membawa dua ember itu dengan bahu kirinya. Bahu kanannya masih lebih kuat karena telapak tangan kanannya masih robek. Tali ember yang kasar menggali bahunya dan meninggalkan luka lecet berdarah yang bercampur keringat.
 
-He Yong sudah menunggu di tengah jalan setapak itu.
+He Yong sudah menunggu di tengah jalan setapak itu. Qian pertama-tama tidak menatap wajahnya. Matanya bergerak ke tangan kanan He Yong, lalu ke posisi kaki senior itu di jalan, lalu ke turunan jurang di belakang punggung He Yong — kebiasaan yang sudah terbentuk selama enam bulan di tambang, ketika melihat tangan mandor dan jalan keluar lebih penting daripada mendengarkan kata-kata.
 
 He Yong berumur tujuh belas tahun dan sudah setahun menjadi murid luar. Tubuh tinggi kurusnya menghalangi separuh jalan. Wajahnya panjang. Matanya sempit sehingga ia terlihat selalu mengantuk, padahal ia selalu memperhatikan semua orang. Rambutnya diikat asal-asalan. Pakaian abu-abu kebiruannya kusut, dan lutut kirinya mempunyai luka lama yang membuatnya jarang menumpu berat di kaki itu saat berbalik.
 

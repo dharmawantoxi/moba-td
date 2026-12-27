@@ -6,7 +6,7 @@ Halaman tambang masih gelap. Lampu minyak penjaga menyala di menara gerbang dan 
 
 Setiap gerobak bijih memuat lebih dari seribu jin bijih. Setiap gerobak ditarik dua kuda tambang yang kurus tetapi terlatih berjalan di jalan gunung. Setiap roda gerobak ditahan pada porosnya oleh satu pasak roda dari kayu keras, pen pendek yang menusuk lubang poros supaya roda tidak terlepas.
 
-Qian meraba keempat pasak roda gerobak pertama dengan jari-jarinya sendiri, satu per satu, dalam kegelapan pagi itu.
+Qian meraba keempat pasak roda gerobak pertama dengan jari-jarinya sendiri, satu per satu, dalam kegelapan pagi itu. Matanya memeriksa tangan pengemudi dan celah roda lebih dulu — kebiasaan memperhatikan tangan orang sejak di tambang.
 
 Pasak roda kiri depan: kencang. Pasak roda kanan depan: kencang. Pasak roda kiri belakang: agak longgar, tetapi masih menahan ketika digoyang. Pasak roda kanan belakang: kencang.
 

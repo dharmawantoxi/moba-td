@@ -179,6 +179,7 @@ Ringkas, versi rinci ada di roadmap:
 - Bahasa jelas tetapi mengalir, dengan tata bahasa dan gaya penulisan seperti novel Harry Potter: kalimat pendek boleh ada untuk kejutan, kalimat lebih panjang boleh ada untuk menggambarkan tempat dan gerakan.
 - Nama tokoh tidak diulang pada setiap kalimat. Kata ganti seperti "ia" dan "dia" boleh dipakai jika orangnya sudah jelas dari kalimat sebelumnya.
 - Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
+- Kemunculan pertama setiap tokoh bernama wajib dijelaskan di dalam prosa babnya sendiri: ciri visual khas dan sifat/cara bertindaknya dari `02-rupa-tokoh.md`. Panduan rupa adalah acuan penulis, bukan pengganti deskripsi di bab. Kemunculan berikutnya cukup membawa satu ciri khas yang berulang (pakaian, bekas luka, kebiasaan) agar pembaca mengenali tokohnya tanpa membuka dokumen lain.
 - Dilarang kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
 - Alasan ucapan dan tindakan tokoh tetap ditulis langsung.
 - Setiap bab wajib mempunyai bahaya nyata, harga atau kehilangan, aksi fisik, dan intrik atau pertanyaan yang belum terjawab. Adegan harian yang tidak mengubah nasib tokoh harus dipotong atau diberi tekanan.

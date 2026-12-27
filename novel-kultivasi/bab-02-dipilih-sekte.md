@@ -40,6 +40,8 @@ Qian menanggalkan dua keping kayu nama orang tuanya dari lehernya.
 
 Kedua keping kayu itu tergantung pada tali rami yang sudah tua. Di keping yang satu tertulis nama ayahnya, Chen Shou. Di keping yang lain tertulis nama ibunya, Liu Mei. Keduanya mati enam bulan lalu dalam runtuhan di Shaft Tujuh, dan sejak itu Qian menggantung keping-keping itu di lehernya supaya ia tidak lupa untuk siapa ia bekerja.
 
+Dalam ingatan Qian, ayahnya adalah lelaki yang tangannya lebih besar daripada wajahnya. Bahu ayahnya lebar oleh kerja tambang seumur hidup; kepalanya selalu tertunduk saat berjalan di dalam rumah kontrakan mereka yang sempit, bukan karena sedih, tetapi karena terbiasa menunduk di lorong rendah shaft. Suaranya rendah dan jarang meninggi. Ayahnya mengajari Qian ritme memukul pahat dengan mengetukkan sendok ke mangkuk makan — satu ketukan untuk memecah batu, satu ketukan untuk bernapas. Kemeja abu-abu kebesaran yang sekarang dipakai Qian adalah kemeja ayahnya, dan setiap kali lengan yang terlalu panjang itu digulung tiga kali, Qian seperti mengulang gerakan ayahnya tanpa sadar. Ibunya, Liu Mei, diingat Qian sebagai perempuan yang lebih kecil dan lebih tegak daripada kebanyakan istri buruh. Rambut hitamnya selalu disanggul rapat dengan jepit kayu. Tangannya ramping tetapi kuat; ia bisa memikul dua ember air melewati jalan tambang tanpa menumpahkannya. Ia adalah orang yang melanggar peraturan shift malam untuk membawakan air kepada suaminya — pelanggaran kecil yang membunuhnya bersama runtuhan itu. Dalam ingatan Qian, ibunya tidak menangis saat pamit bekerja; ia hanya merapikan kerah kemeja suaminya, mengambil embernya, dan berjalan ke mulut shaft seperti orang yang melakukan hal yang paling biasa di dunia.
+
 Tuan Zhou mengambil keping-keping itu dari tangan Qian dan memasukkannya ke laci terkunci di mejanya.
 
 “Aturan murid luar,” kata Tuan Zhou. “Buruh tambang membawa tanda nama keluarga. Murid sekte membawa nama sekte. Mulai hari ini kau tidak membawa dua nama mati itu. Kau membawa nama Sekte Lingjian.”
@@ -80,7 +82,7 @@ Qian tidak menjawab. Ia membalut lagi telapak tangannya dengan perban bersih yan
 
 Markas Sekte Lingjian berdiri di punggung bukit di atas Kota Tieyuan. Dari jauh, atap-atapnya berwarna biru tua dan tembok halamannya rendah. Ketika gerobak memasuki halaman murid luar, Qian melihat puluhan anak lelaki dan perempuan seusianya sedang berlatih di tanah lapang. Beberapa memegang pedang kayu. Beberapa membawa ember. Beberapa menyapu halaman dengan sapu lidi. Semuanya memakai pakaian abu-abu kebiruan yang sama.
 
-Seorang anak lelaki berbahu lebar menghampiri gerobak itu sebelum Qian turun sepenuhnya.
+Seorang anak lelaki berbahu lebar menghampiri gerobak itu sebelum Qian turun sepenuhnya. Ia lebih besar daripada Qian, bahunya lebar dan lengannya kuat oleh kerja ladang, bukan kerja tambang. Wajahnya bulat dengan pipi yang masih muda, alisnya tidak tebal, dan matanya jernih seperti anak desa yang belum banyak berbohong. Rambut hitamnya dipotong pendek dan selalu terlihat terburu-buru. Pakaian murid luarnya sama seperti pakaian Qian, tetapi di tubuhnya pakaian itu terlihat lebih pas karena badannya lebih besar. Ia berbicara langsung dan memperingatkan dengan cara yang sama langsungnya, tanpa basa-basi.
 
 “Baru?” tanya anak itu. “Namaku Guo Ping. Aku dari Tieyuan. Umurku lima belas. Kau Qian?”
 
@@ -92,7 +94,9 @@ Guo Ping menatap balutan berdarah di tangan Qian. “Tanganmu kenapa?”
 
 Guo Ping mengangguk seperti itu jawaban yang cukup. “Lupakan tambangnya. Di sini kau murid luar. Hari ini juga kau lapor ke Fang Lie di aula belakang. Dia pengurus halaman. Dia bukan guru pedang. Dia yang menentukan siapa makan duluan, siapa kerja pagi, dan siapa namanya dicatat terlambat. Jangan bohong padanya pada hari pertama. Dia menilai orang dari kejujuran hari pertama.”
 
-Belum sempat Qian menjawab, seorang murid dalam berambut disanggul giok pucat lewat di tangga aula dengan dua pengikut. Jubah biru tuanya bersih dan sulaman peraknya berkilau. Ia tidak melihat ke arah gerobak murid luar sama sekali. Ia hanya lewat menuju aula dalam seperti orang yang berjalan dari satu ruangan milik keluarganya ke ruangan lain.
+Belum sempat Qian menjawab, Luo Tian lewat di tangga aula dengan dua pengikut.
+
+Luo Tian adalah putra Pemimpin Sekte Lingjian, dan penampilannya meneriakkan hal itu bahkan sebelum ia berbicara. Usianya baru awal dua puluhan. Rambut hitamnya disanggul rapi ditusuk mahkota giok pucat; keningnya lebar dan mulus; alisnya tebal dan selalu sedikit terangkat dengan cara yang membuat setiap orang terlihat seperti sedang meminta izin kepadanya. Wajahnya tampan dengan cara yang membuat orang iri lebih mudah daripada kagum — dagu tegas, rahang bersih tanpa setetes pun jenggot, kulit yang tidak pernah mengenal debu besi karena tangannya hanya memegang pedang latihan yang terawat. Jubah biru tuanya tidak ada tambalan, tidak ada noda, tidak ada lipatan yang salah; sulaman perak di kerah dan mansetnya berkilau. Di pinggangnya tergantung pedang dengan gagang berukir giok, pedang yang lebih mirip perhiasan pusaka daripada senjata kerja. Yang paling tidak menyenangkan padanya bukanlah ketampanannya, melainkan senyumnya: senyum sopan yang tipis dan terkontrol, muncul bahkan ketika ia menghina, seolah ia tidak pernah perlu meninggikan suara karena dunia sudah setuju selalu berpihak kepadanya. Gerakannya lambat dan pasti. Ia tidak pernah bergegas, tidak pernah menunduk untuk mengambil barang, dan tidak pernah terlihat terkejut. Ia tidak melihat ke arah gerobak murid luar sama sekali. Ia hanya lewat menuju aula dalam seperti orang yang berjalan dari satu ruangan milik keluarganya ke ruangan lain.
 
 Guo Ping mengikuti pandangan Qian dan tertawa pendek. “Itu Luo Tian. Putra Pemimpin Sekte. Jangan menghalangi jalannya. Dia tidak membunuh murid luar. Dia bahkan tidak melihat mereka.”
 
@@ -100,7 +104,7 @@ Qian mencatat itu juga: Luo Tian lewat tanpa melihat. Bukan karena Luo Tian baik
 
 Fang Lie sudah menunggu di aula belakang.
 
-Ia adalah lelaki pertengahan umur dengan sanggul hitam yang rapi, jubah abu-abu yang selalu bersih, sabuk kain cokelat terikat kencang, rahang keras, dan alis tebal. Di meja di depannya ada buku daftar murid luar, timbangan beras, dan mangkuk-mangkuk kosong yang bertumpuk.
+Ia adalah lelaki pertengahan umur dengan sanggul hitam yang rapi, jubah abu-abu yang selalu bersih, sabuk kain cokelat terikat kencang, rahang keras, dan alis tebal. Ia bukan guru pedang. Ia adalah orang yang memastikan semua murid luar makan, bekerja, dan tidak kabur; anak yang berbohong di hari pertama akan selalu ia awasi sesudahnya. Di meja di depannya ada buku daftar murid luar, timbangan beras, dan mangkuk-mangkuk kosong yang bertumpuk.
 
 Fang Lie menatap balutan tangan Qian. “Luka tambang atau luka malas?”
 
@@ -120,7 +124,7 @@ Fang Lie menulis lagi di bukunya. Kali ini ia menulis lebih lama.
 
 Setelah itu latihan pertama dimulai di halaman belakang bersama Fang Zheng.
 
-Fang Zheng lebih tua daripada Fang Lie. Jenggot pendeknya sudah beruban. Matanya tajam dan tenang. Ia membawa tongkat kayu di tangan kanannya dan pedang kayu lurus di tangan kirinya. Ia memperagakan Jurus Pertama Pedang Lingjian sekali tanpa bicara: tusuk lurus ke depan, tebas miring ke kanan bawah, lalu kembali ke tengah dengan mata pedang menghadap keluar.
+Fang Zheng lebih tua daripada Fang Lie. Jenggot pendeknya sudah beruban. Matanya tajam dan tenang. Ia membawa tongkat kayu di tangan kanannya dan pedang kayu lurus di tangan kirinya. Ia memperagakan Jurus Pertama Pedang Lingjian sekali tanpa bicara: tusuk lurus ke depan, tebas miring ke kanan bawah, lalu kembali ke tengah dengan mata pedang menghadap keluar. Gerakannya sendiri lambat, bersih, dan tepat — ia memperagakan jurus itu seolah pedang kayunya pedang asli. Murid luar menghormatinya bukan karena takut, melainkan karena ia tidak pernah mengajarkan sesuatu yang tidak bisa ia lakukan sendiri. Ia tidak berteriak dan tidak memuji berlebihan.
 
 “Jurus Pertama,” kata Fang Zheng. “Tusuk lurus. Tebas miring. Kembali ke tengah. Itu saja urutannya. Tidak ada jurus kedua sampai kau lulus ujian bulan pertama. Tidak ada tenaga dalam. Tidak ada langkah ringan. Yang ada hanya kaki, napas, dan tangan yang tidak bergetar.”
 
