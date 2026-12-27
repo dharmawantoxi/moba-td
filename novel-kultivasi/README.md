@@ -34,6 +34,7 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2131 kata) |
 | [`bab-05-pedang-besi-pertama.md`](./bab-05-pedang-besi-pertama.md) | Bab 5 — Pedang Besi Pertama (2222 kata) |
 | [`bab-06-jalan-ke-tieyuan.md`](./bab-06-jalan-ke-tieyuan.md) | Bab 6 — Jalan ke Tieyuan (2218 kata) |
+| [`bab-07-kembali-ke-sekte.md`](./bab-07-kembali-ke-sekte.md) | Bab 7 — Kembali ke Sekte (2006 kata) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 
 ## Aturan penting proyek
