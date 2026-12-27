@@ -30,11 +30,13 @@ Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan 
 - Turnamen besar antar tujuh sekte di Zhongyuan.
 - Qian menyingkirkan lawan demi lawan dan mengalahkan **Shen Qingyuan** — pendekar muda terkenal dari klan pedang — di final.
 - Kemenangan itu membuat malu Luo Tian di depan jianghu, membuat nama Qian meledak, dan untuk pertama kalinya menarik perhatian pribadi Luo Tian kepada Qian.
-- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte.
+- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte. Manual itu adalah manual yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan mendapatkan pengakuan ayahnya.
+- Sesudah turnamen, perbandingan para tetua dan tekanan suksesi dari ayah Luo Tian membuat Qian terlihat sebagai ancaman pengganti pewaris.
+- Kejadian berulang sesudah turnamen memperdalam rasa malu Luo Tian: pujian, tugas penting, dan kepercayaan yang semula diharapkan Luo Tian beralih kepada Qian.
 
 ### Era 4: Fitnah & Dantian Hancur (Bab 96–100)
 
-- Luo Tian iri dan memfitnah Qian mencuri manual/bijih sekte.
+- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen. Fitnah pencurian manual/bijih adalah cara terakhir Luo Tian menyingkirkan Qian sebagai ancaman.
 - Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
 - Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
 - Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
