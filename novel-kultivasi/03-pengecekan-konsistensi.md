@@ -194,6 +194,8 @@ Hasil: cerita Bab 1-4 secara besar sudah konsisten. Tiga hal kecil diperbaiki la
 
 13. **Bab 6 ditulis ulang dengan gaya mengalir seperti Harry Potter.** Atas keputusan penulis, gaya penulisan resmi novel adalah jelas tetapi mengalir: panjang kalimat berbeda-beda, nama tidak diulang terus jika orangnya sudah jelas, cerita bergerak lewat tindakan dan dialog, dan rincian tempat dibuat konkret lewat suara, bau, cahaya, pakaian, dan benda. Larangan tetap berlaku untuk kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi. Bab 6 ditulis ulang dengan gaya ini dan jumlah katanya menjadi 2001. Alur dan fakta Bab 6 tidak berubah. Bab 1-5 sudah jelas, tetapi masih perlu dihaluskan bertahap dengan gaya yang sama.
 
+14. **Bab 1-5 dihaluskan dengan gaya mengalir seperti Harry Potter.** Atas keputusan penulis, Bab 1-5 diperbaiki lagi setelah revisi bahasa langsung: kalimat dengan orang yang sama digabung bila jelas, kata ganti dipakai bila rujukannya jelas, dan rincian tempat dibuat lebih konkret. Bahasa tetap satu arti dan tidak memakai kiasan sulit. Alur, fakta, nama, urutan jurus, dan akhir tiap bab tidak berubah. Jumlah kata sesudah penghalusan: Bab 1 = 2229, Bab 2 = 2010, Bab 3 = 2005, Bab 4 = 2013, Bab 5 = 2047.
+
 Hal yang diperiksa dan dinyatakan aman:
 
 - Umur Qian tetap 12 tahun di awal dan konsisten di semua bab.

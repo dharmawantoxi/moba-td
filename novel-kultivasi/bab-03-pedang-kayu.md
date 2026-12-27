@@ -6,13 +6,7 @@ Hari-hari berikutnya berjalan dengan cara yang sama.
 
 Setiap pagi, murid luar bangun sebelum matahari terbit. Mereka berlari mengelilingi halaman latihan. Mereka berdiri dalam kuda-kuda. Mereka mengangkat pedang kayu ke atas kepala. Mereka menahannya sampai lengan mereka gemetar.
 
-Setelah latihan pagi, murid luar menyapu halaman. Mereka memikul air. Mereka mengelap lantai aula pedang. Mereka mencuci pakaian latihan.
-
-Siang hari, mereka berlatih lagi.
-
-Sore hari, mereka bekerja lagi.
-
-Malam hari, mereka tidur di barak.
+Setelah latihan pagi, murid luar menyapu halaman, memikul air, mengelap lantai aula pedang, dan mencuci pakaian latihan. Siang hari mereka berlatih lagi, sore hari bekerja lagi, dan malam hari tidur di barak.
 
 Setiap hari kegiatannya sama. Hanya rasa sakit di lengan dan kaki mereka yang bertambah.
 
@@ -24,9 +18,7 @@ Kembali ke tengah.
 
 Pedang kayunya berat. Pegangannya kasar. Telapak tangan Qian perih setiap kali latihan selesai.
 
-Tetapi tangan Qian sudah kapalan karena kerja tambang. Karena itu ia bertahan lebih lama daripada murid luar lain yang tangannya masih halus.
-
-Fang Zheng memperhatikan hal itu.
+Tetapi tangan Qian sudah kapalan karena kerja tambang, jadi ia bertahan lebih lama daripada murid luar lain yang tangannya masih halus. Fang Zheng memperhatikan hal itu.
 
 "Kuda-kudamu kuat," kata Fang Zheng pada hari ketiga. "Kakimu masih salah."
 
@@ -58,7 +50,7 @@ Setiap kali Fang Zheng membalikkan badan, Guo Ping menghela napas panjang.
 
 "Kakiku selalu ketinggalan. Tanganku bergerak. Kakiku tidak ikut."
 
-Qian menatap kaki Guo Ping. Lalu Qian menatap kakinya sendiri.
+Qian menatap kaki Guo Ping, lalu menatap kakinya sendiri.
 
 "Kau berlari dengan kaki kanan dulu," kata Qian. "Jurus ini dimulai dengan kaki kiri."
 
@@ -70,23 +62,11 @@ Guo Ping tersenyum. "Kau melihat kesalahan orang dengan cepat."
 
 Qian mengangkat bahu. "Di tambang, anak kecil harus cepat melihat. Kalau tidak, ia tidak tahu kapan batu akan jatuh."
 
-Guo Ping tidak menjawab. Ia hanya berlatih lagi dengan serius.
-
-Mereka berdua menjadi teman latihan sejak hari itu.
-
-Pada siang hari, Guo Ping berbagi lauknya dengan Qian. Pada malam hari, Qian mengingatkan Guo Ping tentang urutan gerakan sebelum tidur.
-
-Tidak ada janji persaudaraan. Tidak ada sumpah. Mereka hanya saling membantu karena mereka tidur di barak yang sama dan berlatih di halaman yang sama.
-
-Bagi anak tambang dan anak ladang, itu sudah cukup disebut teman.
+Guo Ping tidak menjawab; ia hanya berlatih lagi dengan serius. Sejak hari itu mereka menjadi teman latihan: siang hari Guo Ping berbagi lauknya dengan Qian, dan malam hari Qian mengingatkan Guo Ping tentang urutan gerakan sebelum tidur. Tidak ada janji persaudaraan dan tidak ada sumpah. Mereka hanya saling membantu karena tidur di barak yang sama dan berlatih di halaman yang sama, dan bagi anak tambang dan anak ladang, itu sudah cukup disebut teman.
 
 Setiap pagi sebelum latihan pedang, murid luar juga berlari.
 
-Mereka berlari mengelilingi tembok luar sekte. Lalu mereka naik ke jalan setapak di lereng belakang markas. Jalan itu berbatu dan licin oleh embun. Murid yang lambat akan diminta berlari dua kali.
-
-Qian tidak cepat di awal. Kakinya pendek. Langkahnya kecil.
-
-Tetapi Qian tidak berhenti. Ia berlari dengan napas pendek dan langkah kecil yang teratur. Ketika murid lain mulai berjalan karena lelah, Qian masih berlari pelan.
+Mereka berlari mengelilingi tembok luar sekte, lalu naik ke jalan setapak di lereng belakang markas yang berbatu dan licin oleh embun. Murid yang lambat akan diminta berlari dua kali. Qian tidak cepat di awal karena kakinya pendek dan langkahnya kecil, tetapi ia tidak berhenti. Dengan napas pendek dan langkah kecil yang teratur, ia tetap berlari pelan ketika murid lain mulai berjalan karena lelah.
 
 Guo Ping berlari di sampingnya.
 
@@ -98,21 +78,15 @@ Guo Ping tertawa kecil di sela napasnya. "Anak tambang menang dengan cara pelan 
 
 Qian tidak menjawab. Ia terus berlari sampai gerbang sekte terlihat lagi.
 
-Qian berhenti di dekat gerbang. Ia berdiri dengan kedua tangan bertumpu pada lutut. Napasnya pendek. Peluh turun dari dahinya.
+Qian berhenti di dekat gerbang dengan kedua tangan bertumpu pada lutut, napas pendek dan peluh turun dari dahinya. Guo Ping berhenti di sampingnya dengan cara yang sama, dan keduanya menunggu napas mereka kembali teratur. Setelah itu mereka berjalan masuk ke halaman latihan, tempat Fang Zheng sudah menunggu dengan tongkat kayunya.
 
-Guo Ping berhenti di samping Qian. Guo Ping juga bertumpu pada lutut. Keduanya menunggu napas mereka kembali teratur.
-
-Setelah napas mereka teratur, keduanya berjalan masuk ke halaman latihan. Fang Zheng sudah menunggu di tengah halaman dengan tongkat kayunya.
+Embun masih menempel pada batu halaman. Telapak tangan Qian perih, tetapi ia menggenggam pedang kayunya seperti biasa dan menunggu perintah berikutnya.
 
 ---
 
 Masalah pertama datang dari He Yong.
 
-He Yong adalah murid luar senior. Umurnya tujuh belas tahun. Tubuhnya tinggi kurus. Wajahnya panjang. Matanya sempit. Ia sering memperhatikan murid lain diam-diam.
-
-He Yong sudah satu tahun menjadi murid luar. Ia gagal ujian dua kali. Setelah kegagalan kedua, lutut kirinya dirawat selama berbulan-bulan. Karena itu ia tidak ikut ujian-ujian sesudahnya. Sekte menahannya untuk pekerjaan halaman. Ujian bulan ini adalah ujian terakhir yang boleh ia ikuti.
-
-Karena itu ia tidak boleh naik menjadi murid dalam. Ia menjadi senior yang suka menindas murid baru.
+He Yong adalah murid luar senior berusia tujuh belas tahun, bertubuh tinggi kurus dan berwajah panjang. Matanya sempit, dan ia sering memperhatikan murid lain diam-diam. Ia sudah satu tahun menjadi murid luar dan gagal ujian dua kali. Setelah kegagalan kedua, lutut kirinya dirawat berbulan-bulan, jadi ia tidak ikut ujian sesudahnya dan sekte menahannya untuk pekerjaan halaman. Ujian bulan ini adalah ujian terakhir yang boleh ia ikuti, dan karena ia tidak lulus, ia tidak boleh naik menjadi murid dalam. Karena itu ia menjadi senior yang suka menindas murid baru.
 
 Pada hari ketujuh, He Yong mengambil pedang kayu Qian setelah latihan.
 
@@ -124,13 +98,7 @@ Pedang kayu Qian memang yang paling lurus. Qian memilihnya dari rak pada pagi ha
 
 He Yong mengambil pedang itu di depan semua murid luar.
 
-Qian bisa saja berteriak. Qian bisa saja merebutnya kembali.
-
-Tetapi Qian tidak melakukan apa pun. Ia hanya menunduk dan mengambil pedang kayu lain dari rak.
-
-Pedang lain itu melengkung sedikit. Ujungnya miring.
-
-Qian berlatih dengan pedang itu seharian.
+Qian bisa saja berteriak atau merebut pedangnya kembali, tetapi ia tidak melakukan apa pun. Ia hanya menunduk dan mengambil pedang kayu lain dari rak. Pedang lain itu melengkung sedikit dengan ujung miring, dan Qian berlatih dengannya seharian.
 
 Guo Ping berbisik, "Kau membiarkannya begitu saja?"
 
@@ -146,21 +114,11 @@ Qian mengingat hal itu karena ujian Jurus Pertama mengharuskan murid kembali ke 
 
 Qian tidak melaporkan He Yong kepada Fang Lie. Qian tidak berkelahi dengan He Yong. Qian hanya menyimpan pengamatan itu untuk ujian.
 
-Pada sore hari yang sama, giliran Qian dan He Yong memikul air dari sumur belakang ke dapur.
-
-Ember Qian penuh. Ember He Yong setengah kosong. He Yong sengaja berjalan lebih cepat.
-
-Ketika melewati tikungan sempit dekat rak senjata, He Yong tiba-tiba berhenti mendadak.
-
-Qian hampir menabraknya. Air di ember Qian tumpah ke tanah.
+Pada sore hari yang sama, giliran Qian dan He Yong memikul air dari sumur belakang ke dapur. Ember Qian penuh, sedangkan ember He Yong setengah kosong karena He Yong sengaja berjalan lebih cepat. Ketika melewati tikungan sempit dekat rak senjata, He Yong tiba-tiba berhenti mendadak sehingga Qian hampir menabraknya dan air di ember Qian tumpah ke tanah.
 
 He Yong menoleh dengan wajah mengantuknya. "Hati-hati. Anak baru memang selalu menghalangi jalan."
 
-Murid luar lain yang lewat hanya diam. Tidak ada yang mau ikut campur dengan senior.
-
-Qian menatap tumpahan air di tanah. Lalu ia menatap kaki kiri He Yong yang tidak menahan berat tubuhnya dengan baik.
-
-Qian tidak marah. Ia hanya mengambil sapu lidi dan membersihkan air itu.
+Murid luar lain yang lewat hanya diam; tidak ada yang mau ikut campur dengan senior. Qian menatap tumpahan air di tanah, lalu menatap kaki kiri He Yong yang tidak menahan berat tubuhnya dengan baik. Ia tidak marah. Ia hanya mengambil sapu lidi dan membersihkan air itu.
 
 "Maaf, Senior," kata Qian pelan.
 
@@ -170,9 +128,7 @@ Guo Ping membantu Qian membersihkan tanah itu. Ia berbisik, "Kau terlalu sabar."
 
 Qian menggeleng kecil. "Aku hanya memilih waktu."
 
-Malam itu, Qian tidak bisa tidur nyenyak. Ia memikirkan pedangnya yang diambil. Ia memikirkan kaki kiri He Yong. Ia memikirkan ujian satu bulan.
-
-Qian tidak membalas He Yong pada hari itu. Qian menunggu sampai hari ujian.
+Malam itu Qian tidak bisa tidur nyenyak karena ia memikirkan pedangnya yang diambil, kaki kiri He Yong, dan ujian satu bulan. Ia tidak membalas He Yong pada hari itu; ia menunggu sampai hari ujian.
 
 ---
 
@@ -182,7 +138,7 @@ Luo Tian turun ke halaman. Seorang murid dalam mengikutinya dan berhenti di ujun
 
 Luo Tian berjalan pelan mengelilingi barisan murid luar.
 
-Jubah biru tuanya bersih. Sulaman perak di kerahnya berkilau dalam cahaya pagi. Mahkota giok pucat ada di rambutnya. Pedang berukir giok tergantung di pinggangnya. Ia tidak membawa pedang kayu. Ia tidak perlu berlatih dengan murid luar.
+Jubah biru tuanya bersih, sulaman perak di kerahnya berkilau dalam cahaya pagi, dan mahkota giok pucat ada di rambutnya. Pedang berukir giok tergantung di pinggangnya. Ia tidak membawa pedang kayu karena ia tidak perlu berlatih dengan murid luar.
 
 Semua murid luar menundukkan kepala saat Luo Tian lewat.
 
@@ -198,13 +154,7 @@ Guo Ping berbisik setelah Luo Tian pergi, "Ia datang memeriksa kita."
 
 "Aku tahu," jawab Qian.
 
-Pada makan siang itu, Qian dan Guo Ping duduk di bawah pohon dekat dapur.
-
-Makanan mereka adalah nasi dan sayur rebus. Guo Ping makan dengan cepat. Porsinya sudah habis, tetapi perutnya masih berbunyi.
-
-Qian menatap nasi di mangkuknya. Ia membelah lauknya menjadi dua.
-
-Separuh lauk itu ia letakkan di mangkuk Guo Ping.
+Pada makan siang itu Qian dan Guo Ping duduk di bawah pohon dekat dapur dengan nasi dan sayur rebus. Guo Ping makan dengan cepat sampai porsinya habis, tetapi perutnya masih berbunyi. Qian menatap nasinya, membelah lauknya menjadi dua, dan meletakkan separuhnya di mangkuk Guo Ping.
 
 Guo Ping terkejut. "Kau yakin?"
 
@@ -226,15 +176,13 @@ Delapan belas hari berlalu.
 
 Latihan menjadi lebih berat setiap hari.
 
-Fang Zheng mulai mengajarkan napas bersama gerakan pedang. Murid luar harus menarik napas panjang saat menusuk. Mereka harus menghembuskan napas saat pedang kembali ke tengah.
+Fang Zheng mulai mengajarkan napas bersama gerakan pedang: murid luar harus menarik napas panjang saat menusuk dan menghembuskan napas saat pedang kembali ke tengah.
 
 "Gerakan pedang dimulai dari kaki dan napas," kata Fang Zheng. "Kaki harus kuat dulu. Napas harus teratur. Tangan mengikuti keduanya."
 
 Qian mendengarkan kata-kata itu dengan serius.
 
-Ia mencoba mengatur napasnya. Pada awalnya napasnya kacau. Pedang kayunya bergerak terlalu cepat. Kakinya salah posisi.
-
-Tetapi setelah berulang kali, napas Qian mengikuti gerakan pedangnya.
+Ia mencoba mengatur napasnya, tetapi pada awalnya napasnya kacau, pedang kayunya bergerak terlalu cepat, dan kakinya salah posisi. Setelah berulang kali, napas Qian mengikuti gerakan pedangnya.
 
 Tarik napas. Tusuk.
 Hembus napas. Tebas.
@@ -302,33 +250,25 @@ Mereka berlatih bersama sampai tengah malam.
 
 Tidak ada instruktur. Tidak ada murid dalam. Hanya dua anak murid luar dengan pedang kayu yang murah.
 
-Tetapi malam itu Qian berlatih dengan sungguh-sungguh. Hasil ujian besok menentukan apakah Qian tetap di sekte atau kembali ke tambang.
+Tetapi malam itu Qian berlatih dengan sungguh-sungguh karena hasil ujian besok menentukan apakah ia tetap di sekte atau kembali ke tambang.
 
 ---
 
 Keesokan paginya, halaman latihan dipenuhi murid luar.
 
-Semua orang sudah bangun lebih awal. Tidak ada yang berbicara banyak.
-
-Fang Zheng berdiri di tengah halaman dengan tongkat kayunya. Fang Lie berdiri di sampingnya dengan segulung kertas daftar ujian.
+Semua orang sudah bangun lebih awal dan tidak banyak berbicara. Fang Zheng berdiri di tengah halaman dengan tongkat kayunya, sementara Fang Lie berdiri di sampingnya dengan segulung kertas daftar ujian.
 
 "Ujian Jurus Pertama dimulai sekarang," kata Fang Zheng. "Satu per satu. Yang gagal akan dikirim kembali ke tambang hari ini juga."
 
 Nama pertama dipanggil.
 
-Murid itu berjalan ke tengah halaman dengan lutut gemetar. Ia melakukan Jurus Pertama. Tusuknya terlalu pendek. Tebasannya miring ke tanah.
+Murid itu berjalan ke tengah halaman dengan lutut gemetar dan melakukan Jurus Pertama; tusuknya terlalu pendek dan tebasannya miring ke tanah.
 
 Fang Zheng mengangkat tongkat kayunya.
 
 "Gagal," kata Fang Zheng. "Kembali ke tambang hari ini."
 
-Murid itu menunduk. Ia menyerahkan pedang kayunya kepada Fang Lie. Lalu ia berjalan keluar halaman latihan tanpa menoleh lagi.
-
-Halaman menjadi sangat senyap.
-
-Qian menggenggam pedang kayunya.
-
-Ia menatap pedang itu. Pedang itu melengkung sedikit. Ujungnya miring. Pegangannya kasar.
+Murid itu menunduk, menyerahkan pedang kayunya kepada Fang Lie, lalu berjalan keluar halaman latihan tanpa menoleh lagi. Halaman menjadi sangat senyap. Qian menggenggam pedang kayunya; pedang itu melengkung sedikit, ujungnya miring, dan pegangannya kasar.
 
 Pedang itu hanya pedang kayu latihan.
 

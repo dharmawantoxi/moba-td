@@ -2,15 +2,7 @@
 
 ---
 
-Pagi harinya, pedang besi latihan Qian masih ada di samping tikarnya.
-
-Qian membuka matanya sebelum lonceng barak berbunyi. Ia meraih pedang itu.
-
-Pedang itu dingin. Pedang itu berat di tangannya.
-
-Semalam, Qian tidur dengan pedang kayu di tangannya selama sebulan. Sekarang pedang kayu itu sudah kembali ke rak senjata.
-
-Di tangannya sekarang ada pedang besi.
+Pagi harinya pedang besi latihan Qian masih ada di samping tikarnya. Qian membuka matanya sebelum lonceng barak berbunyi dan meraih pedang itu; pedang itu dingin dan berat di tangannya. Semalam ia tidur dengan pedang kayu di tangannya selama sebulan, tetapi sekarang pedang kayu itu sudah kembali ke rak senjata, dan yang ada di tangannya adalah pedang besi.
 
 Qian duduk dan memegang gagang kain hitamnya. Ia mengusap bilah tumpul pedang itu dengan telapak tangan yang kapalan.
 
@@ -20,17 +12,13 @@ Guo Ping bangun di ranjang sebelah. Ia juga meraih pedang besi latihannya.
 
 Qian mengangguk. "Kemarin sore kita hanya menggenggamnya. Hari ini kita menggunakannya."
 
-Ranjang He Yong di ujung barak sudah kosong.
-
-Tidak ada yang tidur di sana lagi.
-
-Tidak ada yang berbicara tentang He Yong pada pagi itu. Semua murid luar yang lulus hanya bersiap untuk latihan pertama dengan pedang besi.
+Ranjang He Yong di ujung barak sudah kosong dan tidak ada yang tidur di sana lagi. Tidak ada yang berbicara tentang He Yong pada pagi itu; semua murid luar yang lulus hanya bersiap untuk latihan pertama dengan pedang besi.
 
 ---
 
 Halaman latihan masih dingin saat dua belas murid yang lulus berbaris.
 
-Fang Zheng berjalan di depan mereka dengan tongkat kayunya. Ia tidak membawa papan tulis. Ia memberi aturan genggam pedang yang sama seperti kemarin sore.
+Fang Zheng berjalan di depan mereka dengan tongkat kayunya. Ia tidak membawa papan tulis; ia hanya memberi aturan genggam pedang yang sama seperti kemarin sore.
 
 "Pedang kayu hanya memukul tanganmu," kata Fang Zheng. "Pedang besi latihan ini tumpul. Tetapi pedang ini tetap bisa melukai jarimu jika kau salah menggenggam."
 
@@ -46,7 +34,7 @@ Tusuk lurus.
 Tebas miring.
 Kembali ke tengah.
 
-Gerakannya lebih lambat daripada memakai pedang kayu. Bahu kanannya cepat panas. Pergelangan tangannya bergetar pada tusukan ketiga.
+Gerakannya lebih lambat daripada memakai pedang kayu, bahu kanannya cepat panas, dan pergelangan tangannya bergetar pada tusukan ketiga.
 
 Guo Ping melakukan gerakan yang sama di barisan sebelah. Pedang besinya miring ke bawah setiap kali ia kembali ke tengah.
 
@@ -56,9 +44,7 @@ Fang Zheng mengetuk pergelangan tangan Guo Ping dengan tongkat kayu.
 
 Guo Ping mengangguk. Ia mengulang gerakan itu dengan lebih pelan.
 
-Kali ini pedangnya tidak miring lagi.
-
-Qian memperhatikan Guo Ping. Guo Ping belajar lebih lambat daripada Qian. Tetapi Guo Ping tidak pernah berhenti sebelum instruktur menyuruh berhenti.
+Kali ini pedangnya tidak miring lagi. Qian memperhatikan Guo Ping, yang belajar lebih lambat darinya tetapi tidak pernah berhenti sebelum instruktur menyuruh berhenti.
 
 Fang Zheng berkata, "Murid yang lambat tetapi benar lebih aman daripada murid yang cepat tetapi salah."
 
@@ -70,7 +56,7 @@ Pada ulangan pertama, bahunya masih terlalu tinggi.
 Pada ulangan kedua, kakinya masih salah.
 Pada ulangan ketiga, gerakannya menjadi benar.
 
-Fang Zheng tidak memuji Guo Ping dengan kata-kata besar. Ia hanya mengetuk tanah dengan tongkatnya sekali.
+Fang Zheng tidak memuji Guo Ping dengan kata-kata besar; ia hanya mengetuk tanah dengan tongkatnya sekali.
 
 "Itu," kata Fang Zheng. "Ulangi sepuluh kali lagi."
 
@@ -78,21 +64,13 @@ Guo Ping mengulanginya sepuluh kali.
 
 Qian juga mengulanginya sepuluh kali.
 
-Keringat turun di dahi mereka. Pedang besi latihan terasa semakin berat setiap kali mereka mengangkatnya.
-
-Tetapi tidak ada yang berhenti sebelum aba-aba berhenti diberikan.
+Keringat turun di dahi mereka, dan pedang besi latihan terasa semakin berat setiap kali mereka mengangkatnya. Tetapi tidak ada yang berhenti sebelum aba-aba berhenti diberikan.
 
 Setelah Jurus Pertama selesai, Fang Zheng memperagakan Jurus Kedua.
 
 "Jurus Kedua Pedang Lingjian disebut Tebas Samping," kata Fang Zheng.
 
-Ia melangkah maju dengan kaki kanan setengah langkah.
-
-Lalu ia menebas mendatar dari kanan ke kiri. Pedang besinya bergerak setinggi pinggang.
-
-Lalu ia memutar tubuh seperempat putaran ke kiri.
-
-Terakhir, ia mengembalikan pedang ke posisi bertahan di depan dada. Mata pedang menghadap keluar.
+Ia melangkah maju dengan kaki kanan setengah langkah, lalu menebas mendatar dari kanan ke kiri setinggi pinggang. Kemudian ia memutar tubuh seperempat putaran ke kiri dan mengembalikan pedang ke posisi bertahan di depan dada, dengan mata pedang menghadap keluar.
 
 Fang Zheng mengulanginya tiga kali.
 
@@ -100,9 +78,7 @@ Fang Zheng mengulanginya tiga kali.
 
 Semua murid luar menonton dengan serius.
 
-Qian menonton kaki Fang Zheng. Ia menonton putaran tubuh instruktur itu. Ia menonton pedang besi yang berhenti tepat di depan dada.
-
-Ia sudah melihat gerakan ini dari jauh di masa tambang. Tetapi gerakan itu terlihat berbeda sekarang. Sekarang ia berdiri di halaman yang sama dengan instruktur itu.
+Qian menonton kaki Fang Zheng, putaran tubuh instruktur itu, dan pedang besi yang berhenti tepat di depan dada. Ia sudah melihat gerakan ini dari jauh pada masa tambang, tetapi gerakan itu terlihat berbeda sekarang karena ia berdiri di halaman yang sama dengan instruktur itu.
 
 Fang Zheng berkata, "Sekarang giliran kalian."
 
@@ -125,13 +101,13 @@ Bertahan di depan dada.
 
 Kali ini gerakannya benar.
 
-Guo Ping melakukan gerakan yang sama. Ia melangkah benar. Ia menebas benar. Tetapi saat memutar tubuh, kakinya tersandung sepatunya sendiri.
+Guo Ping melakukan gerakan yang sama: ia melangkah benar dan menebas benar, tetapi saat memutar tubuh kakinya tersandung sepatunya sendiri.
 
 Fang Zheng menahan bahu Guo Ping sebelum Guo Ping jatuh.
 
 "Putaran dimulai dari pinggang," kata Fang Zheng. "Bukan dari kaki yang kau seret."
 
-Guo Ping mengulang lagi. Ia berputar lebih pelan. Kali ini ia tidak tersandung.
+Guo Ping mengulang lagi dengan putaran lebih pelan, dan kali ini ia tidak tersandung.
 
 Qian menatap Guo Ping.
 
@@ -155,9 +131,7 @@ Qian menoleh.
 
 Di bawah pilar aula pedang berdiri seorang murid dalam.
 
-Lelaki itu tinggi dan kurus. Wajahnya panjang. Rambut hitamnya disanggul dengan pita hitam. Matanya tajam. Ia melihat murid-murid luar satu per satu.
-
-Jubahnya biru tua seperti murid dalam lain. Tetapi sulaman perak di kerahnya lebih tipis daripada jubah Luo Tian. Pedang di pinggangnya polos. Tidak ada ukiran giok. Tidak ada perhiasan.
+Lelaki itu tinggi dan kurus, berwajah panjang, dengan rambut hitam disanggul pita hitam dan mata tajam yang melihat murid-murid luar satu per satu. Jubah biru tuanya seperti murid dalam lain, tetapi sulaman perak di kerahnya lebih tipis daripada jubah Luo Tian. Pedang di pinggangnya polos, tanpa ukiran giok dan tanpa perhiasan.
 
 Ia tidak berlatih hari ini. Ia hanya berdiri di bawah pilar dan menonton murid luar berlatih.
 
@@ -203,11 +177,7 @@ Guo Ping terdiam. Guo Ping mengerti alasan Qian. Guo Ping juga tidak mau menarik
 
 Sore harinya, Fang Zheng melatih formasi menjaga.
 
-Murid luar yang lulus dibagi menjadi pasangan.
-
-Satu orang berjalan di depan. Satu orang berjalan di belakang.
-
-Mereka berlatih berjalan mengelilingi halaman dengan pedang besi latihan di pinggang. Sarung pedangnya terbuat dari kayu tipis. Pedang itu tidak boleh terhunus kecuali ada perintah.
+Murid luar yang lulus dibagi menjadi pasangan, dengan satu orang berjalan di depan dan satu orang berjalan di belakang. Mereka berlatih berjalan mengelilingi halaman dengan pedang besi latihan di pinggang; sarung pedangnya terbuat dari kayu tipis, dan pedang itu tidak boleh terhunus kecuali ada perintah.
 
 Fang Lie datang membawa gulungan kertas daftar tugas.
 
@@ -221,7 +191,7 @@ Fang Lie membuka kertasnya.
 
 Semua murid luar menoleh kepada Qian.
 
-Cheng Yu sudah berdiri di ujung halaman. Ia tidak memberi komentar.
+Cheng Yu sudah berdiri di ujung halaman dan tidak memberi komentar.
 
 Fang Zheng berkata, "Ini bukan ujian pedang. Ini tugas menjaga. Jalan dari Beishan ke Tieyuan aman pada siang hari. Tetapi perampok jalanan masih ada. Kalau ada yang mencoba mengambil gerobak, jangan melawan sendirian. Beri tanda dengan lonceng kecil. Tunggu bantuan dari pos jaga."
 
@@ -239,36 +209,15 @@ Setelah pengumuman itu, murid luar berlatih formasi menjaga sepanjang sore.
 
 Fang Lie meletakkan dua gerobak latihan kosong di tengah halaman.
 
-Pasangan pertama berjalan di depan gerobak. Pasangan kedua berjalan di belakang gerobak.
+Pasangan pertama berjalan di depan gerobak dan pasangan kedua berjalan di belakang gerobak. Aturannya sederhana: orang di depan melihat jalan ke depan, orang di belakang melihat jalan di belakang, tidak ada yang boleh berjalan berdampingan sambil mengobrol, dan pedang tidak boleh terhunus kecuali ada perintah. Qian berjalan di depan gerobak pertama dengan Guo Ping di sampingnya setengah langkah di belakang. "Terlalu dekat denganku," kata Qian pelan. "Kalau ada orang datang dari kanan, kau melihat kanan. Aku melihat depan." Guo Ping menggeser posisinya. "Seperti ini?" "Ya," jawab Qian. Mereka berjalan mengelilingi halaman tiga kali dengan cara itu.
 
-Aturannya sederhana.
-
-Orang di depan harus melihat jalan ke depan.
-Orang di belakang harus melihat jalan di belakang.
-Tidak ada yang boleh berjalan berdampingan dan mengobrol.
-Pedang tidak boleh terhunus kecuali ada perintah.
-
-Qian berjalan di depan gerobak pertama. Guo Ping berjalan di sampingnya setengah langkah di belakang.
-
-"Terlalu dekat denganku," kata Qian pelan. "Kalau ada orang datang dari kanan, kau yang melihat kanan. Aku melihat depan."
-
-Guo Ping menggeser posisinya. "Seperti ini?"
-
-"Ya," kata Qian.
-
-Mereka berjalan mengelilingi halaman tiga kali dengan cara itu.
-
-Pada putaran ketiga, Fang Zheng berdiri di ujung halaman dan melempar batu kecil ke semak di kanan jalan latihan.
-
-Guo Ping langsung menoleh ke kanan. Tangannya bergerak ke pedang latihannya.
+Pada putaran ketiga, Fang Zheng berdiri di ujung halaman dan melempar batu kecil ke semak di kanan jalan latihan. Guo Ping langsung menoleh ke kanan, dan tangannya bergerak ke pedang latihannya.
 
 Fang Zheng mengangguk sekali. "Bagus. Itu yang menjaga harus lakukan. Lihat dulu. Jangan langsung menghunus pedang."
 
 Guo Ping menghela napas lega.
 
-Pada malam hari, Qian kembali berlatih sendiri di halaman yang kosong.
-
-Bulan naik di atas aula pedang. Rak senjata sudah ditutup. Hanya ada bunyi air di parit.
+Pada malam hari Qian kembali berlatih sendiri di halaman yang kosong. Bulan naik di atas aula pedang, rak senjata sudah ditutup, dan hanya ada bunyi air di parit.
 
 Qian melakukan Jurus Kedua sekali lagi.
 
@@ -309,13 +258,7 @@ Lalu Qian kembali berlatih sendiri sampai Fang Zheng menyuruhnya kembali ke bara
 
 ---
 
-Keesokan paginya, sebelum matahari terbit, gerobak-gerobak bijih sudah menunggu di halaman tambang.
-
-Qian dan Guo Ping berdiri di depan gerobak pertama. Pedang besi latihan mereka tergantung di pinggang dengan sarung kayu tipis.
-
-Di kejauhan, Cheng Yu menunggang kuda hitam kecil. Ia memakai jubah murid dalam yang sama. Pedang aslinya tergantung di pinggangnya.
-
-Cheng Yu menatap kedua gerobak. Lalu ia menatap Qian dan Guo Ping.
+Keesokan paginya, sebelum matahari terbit, gerobak-gerobak bijih sudah menunggu di halaman tambang. Qian dan Guo Ping berdiri di depan gerobak pertama dengan pedang besi latihan tergantung di pinggang dalam sarung kayu tipis. Di kejauhan Cheng Yu menunggang kuda hitam kecil dengan jubah murid dalam yang sama dan pedang asli tergantung di pinggangnya. Cheng Yu menatap kedua gerobak, lalu menatap Qian dan Guo Ping.
 
 Ia berkata cukup keras agar semua orang mendengar, "Jalan ke Tieyuan jauh. Tetap dekat gerobak. Jangan menunjukkan kemampuan pedangmu. Jangan pergi jauh sendiri."
 
@@ -323,13 +266,7 @@ Qian menunduk hormat. "Baik, Kakak Cheng."
 
 Guo Ping menahan senyum di samping Qian.
 
-Sebelum gerobak bergerak, Qian berjalan mengelilingi gerobak pertamanya sekali.
-
-Ia melihat roda kiri. Ia melihat tali pengikat bijih. Ia melihat pasak besi yang menahan roda.
-
-Pasak roda kiri agak longgar.
-
-Qian berjongkok dan menekan pasak itu dengan telapak tangannya. Pasak itu bergerak sedikit.
+Sebelum gerobak bergerak, Qian berjalan mengelilingi gerobak pertamanya sekali. Ia melihat roda kiri, tali pengikat bijih, dan pasak besi yang menahan roda. Pasak roda kiri agak longgar; ketika Qian berjongkok dan menekannya dengan telapak tangan, pasak itu bergerak sedikit.
 
 "Pasangnya lagi," kata Qian kepada pengemudi gerobak. "Jalan turun dari Beishan curam. Roda ini bisa lepas di tikungan."
 
@@ -341,17 +278,7 @@ Qian berdiri lagi. "Saya pernah menarik gerobak seperti ini."
 
 Cheng Yu menunggang kudanya mendekat. Ia melihat palu di tangan pengemudi. Ia tidak mengatakan apa-apa.
 
-Lalu pintu gerbang tambang dibuka. Gerobak pertama mulai bergerak menuruni jalan lereng.
-
-Perjalanan ke Tieyuan dimulai.
-
-Di dalam gerobak, bijih besi Beishan menggunung dan berkilau merah cokelat dalam cahaya pagi.
-
-Qian berjalan di depan gerobak dengan tangan dekat gagang pedang latihannya.
-
-Sekarang Qian berjalan di depan gerobak itu. Ia tidak menarik gerobak itu.
-
-Sekarang ia mengawalnya.
+Lalu pintu gerbang tambang dibuka dan gerobak pertama mulai bergerak menuruni jalan lereng. Perjalanan ke Tieyuan dimulai. Di dalam gerobak, bijih besi Beishan tertumpuk dan berkilau merah cokelat dalam cahaya pagi. Qian berjalan di depan gerobak dengan tangan dekat gagang pedang latihannya. Sekarang ia berjalan di depan gerobak itu untuk mengawalnya, bukan untuk menariknya.
 
 ---
 
