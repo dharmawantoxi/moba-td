@@ -444,6 +444,8 @@ Lalu Qian tertidur dengan tangan masih dekat pedang besinya.
 
 Di luar barak, bulan naik di atas Pegunungan Beishan. Ujian bulan pertama selesai. Jalan pedang Qian baru saja dimulai.
 
+Besok pagi, pedang besi itu akan menunggu di tangannya lagi.
+
 ---
 
 *Bersambung — Bab 5: Pedang Besi Pertama*
