@@ -12,9 +12,10 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan Tambang Besi Beishan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
 
-- Kehidupan buruh tambang dan status yatim yang tidak punya pelindung.
-- Promosi karena kerja terbaik: Qian ditawari menjadi murid luar dengan kewajiban layanan sepuluh tahun. Jika menolak, ia tetap menjadi buruh tambang.
-- Transisi dari buruh tambang menjadi murid formal dengan aturan sekte yang kejam.
+- Kehidupan buruh tambang dan status yatim yang tidak punya pelindung. Musuh awalnya adalah pengawas tambang: Hu Biao yang menipu timbangan dengan ibu jarinya, Yan Qingshan yang membawa kertas seleksi yang namanya sudah tertulis sebelum penimbangan, dan Tuan Zhou yang memindahkan utang keluarga Chen (180 keping perunggu) menjadi utang pribadi Qian.
+- Promosi gelap karena kerja terbaik: Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Alasan sekte memilihnya ditulis terang-terangan oleh Yan Qingshan: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Di daftar sekte Qian diklasifikasikan sebagai Cadangan Tambang dan aset pengawal bijih. Jika menolak atau gagal, ia kembali ke shaft terdalam dengan bunga utang dua keping per bulan.
+- Transisi dari buruh tambang menjadi murid formal dengan aturan sekte yang kejam, sambil menyimpan daftar nama orang yang menipunya sebagai benih revenge pelan.
+- Pada Bab 6 pola penipuan timbangan yang sama muncul di gudang Tieyuan: penerima bijih mengurangi catatan sebesar 40 jin dengan ibu jari di batang timbangan. Qian menolak tanda tangan dan memaksa penimbangan ulang, lalu dicatat sebagai pengawal yang merepotkan.
 
 *Tambang hanya panggung awal era ini. Begitu Qian resmi menjadi murid Lingjian, cerita segera bergerak ke latihan, sekte, dan jianghu.*
 
@@ -22,7 +23,7 @@ Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan 
 
 - Qian berlatih pedang formal Lingjian dan ternyata berbakat; ia cepat terkenal di dalam sekte.
 - Gaya pedangnya tidak sopan seperti murid sekte pada umumnya — ia pragmatis, hemat tenaga, dan tidak bertarung untuk gaya.
-- Luo Tian belum memperhatikan Qian secara pribadi pada era ini. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte.
+- Luo Tian belum memperhatikan Qian secara pribadi pada era ini (di Bab 2 ia hanya lewat tanpa melihat gerobak murid luar; di Bab 4 ia pergi dari halaman sebelum ujian pertama dimulai). Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. Catatan murid dalam seperti Cheng Yu tetap bergiliran dan administratif, tetapi catatan tentang Qian menumpuk: memperlambat gerakan ketika diawasi, memeriksa pasak roda sendiri, pengawal yang merepotkan.
 - Nama Qian mulai dikenal pendekar luar sekte di Tieyuan dan sekitar Beishan.
 
 ### Era 3: Turnamen Tujuh Sekte (Bab 76–95)

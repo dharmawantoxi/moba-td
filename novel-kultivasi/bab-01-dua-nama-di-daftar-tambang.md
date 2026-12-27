@@ -1,177 +1,157 @@
 # Bab 1 — Dua Nama di Daftar Tambang
 
----
+Kayu penyangga di atas kepala Chen Qian berbunyi retak.
 
-Lonceng tambang berbunyi sebelum matahari terbit.
+Bunyi itu kecil. Di dalam Shaft Tujuh, bunyi kecil pun terdengar jelas karena lorongnya sempit dan udara di dalamnya tipis. Qian sedang berlutut di irisan tipis, lapisan bijih besi yang hanya setinggi lutut orang dewasa. Dari luar, shaft adalah lorong tegak yang turun dari permukaan ke perut gunung. Irisan tipis adalah lorong sampingnya yang paling rendah, tempat bijih diambil dengan palu pendek karena tidak ada ruang untuk berdiri.
 
-Chen Qian, yang berumur dua belas tahun, membuka matanya di barak buruh yang penuh dengan puluhan orang. Di dalamnya dingin, tikarnya tipis, dan debu hitam menempel di lidahnya.
+Qian sudah dua kali mendengar bunyi yang sama pada bulan lalu. Pertama kali, penyangga itu hanya melengkung. Kedua kali, batu seukuran kepalan jatuh dan mengenai bahu seorang buruh bernama Darma. Bahu Darma remuk. Ia dibawa keluar dengan lengan tergantung tidak wajar, dan tiga hari kemudian namanya dicoret dari daftar makan karena tidak bisa bekerja lagi.
 
-Qian tidak langsung berdiri karena ia mendengar buruh lain bernapas dan batuk di sekelilingnya. Ia tidak tahu siapa yang akan mati di tambang hari ini dan siapa yang akan pulang pada malam nanti. Jumlahnya berbeda setiap hari: ada hari yang tidak ada yang mati, dan ada hari tiga orang mati di shaft yang sama; dua mayatnya dibawa keluar dengan dada remuk dan darah menghitam di debu lorong.
+Sekarang Qian mendengar bunyi ketiga.
 
-Di luar barak, Pegunungan Beishan masih gelap dan kabut menutupi lereng gunung. Di mulut Tambang Besi Beishan, obor sudah menyala. Tambang itu dijaga pagar bambu dan menara kayu, dan di atas menara berkibar panji biru tua Sekte Lingjian, pemilik tambang itu.
+Ia tidak berteriak. Ia menekan telapak tangan ke tanah dan merasakan getarannya naik ke lengan. Debu kehitaman turun pelan dari atap. Di dada kirinya dua keping kayu nama orang tuanya bergoyang dan berbunyi tok, tok, pelan sekali.
 
-Qian berdiri dan mengikat sandal jeraminya yang putus di satu sisi dengan kawat agar tidak lepas. Kemeja ramnya kebesaran karena kemeja itu dulu milik ayahnya, jadi ia menggulung lengan bajunya sampai tiga kali.
+“Timur,” kata Qian kepada dirinya sendiri. “Jangan menoleh ke belakang. Lihat atapnya.”
 
-Di lehernya tergantung dua keping kayu: yang pertama bertuliskan **Chen Shou**, nama ayahnya, dan yang kedua bertuliskan **Liu Mei**, nama ibunya.
+Atap irisan tipis itu bukan atap yang sesungguhnya. Yang menahan gunung di atas tempat itu hanyalah tiga batang kayu tua yang ditanam miring ke dinding batu. Dua di antaranya sudah menghitam oleh lembab. Batang yang ketiga, yang tepat di atas kepala Qian, baru saja retak dari tengah sampai ujung.
 
-Dua keping kayu itu adalah tanda kerja buruh. Setiap pagi, Qian harus menunjukkan kedua keping itu kepada juru catat. Juru catat lalu mencoret dua garis di buku tambang.
+Qian menggeser keranjangnya dengan lutut. Keranjang itu masih kurang tiga jin dari setoran hari ini. Tiga jin terdengar sedikit. Di tambang, tiga jin yang kurang berarti jatah makan Qian dipotong separuh besok pagi. Tiga jin yang lebih berarti Tuan Zhou menuliskan namanya dengan tinta merah di kolom buruh rajin, dan tinta merah itu penting karena daftar buruh rajin adalah satu-satunya daftar yang dilihat Sekte Lingjian ketika mereka datang memilih murid luar setiap tiga bulan.
 
-Ayah dan ibu Qian sudah mati enam bulan lalu dalam runtuhan di Shaft Tujuh. Nama mereka sudah dicoret dari daftar orang mati, tetapi keping kayu mereka tidak ikut dikubur. Keluarga Chen masih punya utang paku dan beras di kios tambang, dan karena utang itu belum lunas, salah satu anggota keluarga harus tetap bekerja. Qian adalah anak satu-satunya, jadi ia yang menggantikan ayah dan ibunya.
+Qian mengayunkan palu pendeknya.
 
-Qian tampan, dengan alis tebal dan lurus, mata gelap dan jernih, hidung mancung, dan bibir yang jelas bentuknya. Rambutnya hitam, tetapi potongannya tidak rapi karena ia memotong rambutnya sendiri dengan pisau tambang. Debu hitam menempel di wajah dan tangannya, jadi ketampanannya tidak langsung terlihat. Tubuhnya kurus, dan tangannya kasar serta kapalan karena bekerja setiap hari.
+Puk. Puk. Puk.
 
-Qian berjalan ke meja juru catat.
+Batu bijih pecah menjadi keping-keping hitam. Setiap pukulan menggetarkan pergelangan tangannya sampai ke siku. Telapak tangannya sudah kapalan sejak umur sepuluh tahun, tetapi kapalan itu bukan pelindung. Debu besi masuk ke sela-sela kulit yang pecah dan membuat luka kecil yang tidak pernah benar-benar sembuh. Darah tipis dari luka di telapak kanannya bercampur dengan debu hitam pada bijih di keranjangnya.
 
-Juru tulis tambang itu bernama Tuan Zhou, lelaki kecil yang sudah tua dengan punggung bungkuk dan rambut tipis yang selalu disisir ke belakang. Jari tengah dan jari telunjuknya hitam karena tinta, kacamatanya retak di sudut kiri, dan setiap kali membaca ia mendorong kacamatanya dengan jari yang hitam itu.
+Dari ujung lorong, suara gerobak kecil Pak Geng bergeser mendekat. Pak Geng batuk dua kali. Batuknya hitam dan berat, bunyi yang sudah didengar Qian setiap pagi selama enam bulan sejak ia bekerja menggantikan orang tuanya yang mati dalam runtuhan di shaft yang sama.
 
-Enam bulan lalu, Tuan Zhou menahan dua keping kayu milik orang tua Qian selama satu minggu, lalu menyerahkan keping itu kepada Qian.
+“Qian,” kata Pak Geng dari balik tikungan. “Hu Biao sedang di timbangan. Dia baru memotong jatah dua anak Shaft Lima karena keranjang mereka kurang. Dia bilang wajahnya hari ini seperti batu.”
 
-Tuan Zhou berkata, "Keluarga Chen masih punya utang. Selama utang itu belum lunas, keluarga Chen harus tetap bekerja. Kau anak satu-satunya, bukan?"
+“Terima kasih, Pak,” jawab Qian.
 
-Waktu itu Qian masih berumur sebelas tahun. Ia mengangguk, meskipun ia belum mengerti semua ucapan Tuan Zhou. Ia hanya mengerti bagian yang penting: Tuan Zhou memegang daftar makanan, dan anak yang membuat Tuan Zhou kesal akan mendapat bubur yang lebih encer.
+Ia tidak mengatakan kalimat itu karena sopan. Ia mengatakannya karena Pak Geng baru saja memberinya informasi yang bisa menyelamatkan makanannya besok: mandor Hu Biao sedang marah di tempat penimbangan. Qian harus membawa keranjang yang beratnya jelas lebih dari setoran, bukan pas-pasan, supaya pemotongan apa pun dari Hu tidak bisa membuat Qian kurang.
 
-Pagi ini, Tuan Zhou tidak mengangkat wajah dari bukunya.
+Qian mengisi keranjangnya sampai gunungan bijihnya menyentuh bibir keranjang anyaman. Beratnya pasti lebih tiga jin. Ia mengikat tali keranjang ke punggungnya dan mulai merangkak keluar.
 
-"Chen Qian," katanya. "Shaft Tujuh. Ujung barat. Irisan tipis yang kemarin macet. Mandor Hu bilang hanya kau yang muat."
+Atap di depannya runtuh sebagian ketika ia baru melewati batang penyangga kedua.
 
-Qian menaruh dua keping kayunya. Tuan Zhou mencoret dua garis.
+Batu-batu kecil turun lebih dulu, menghujani bahu dan punggungnya. Lalu sebuah batu sebesar tempurung kelapa jatuh tepat di belakang tumitnya dan berguling ke mulut lorong. Bunyinya memantul. Di belakang Qian, seluruh lorong samping itu tertutup oleh longsoran batu dan sebatang kayu penyangga yang patah.
 
-Irisan tipis adalah celah batu yang sempit; orang dewasa tidak bisa masuk, tetapi anak kecil bisa. Di celah itu ada bijih besi yang bagus, dan udara di sana paling cepat habis.
+Qian berhenti. Ia berbalik dengan lutut masih menempel di tanah.
 
-Qian sudah tahu tempat itu.
+Jalan pulang tertutup.
 
-Shaft Tujuh adalah tempat ayah dan ibunya mati.
+Udara di irisan tipis itu berubah rasa. Yang tadinya bau besi dan keringat sekarang menjadi bau debu dan kayu busuk. Setiap tarikan napas terasa lebih pendek daripada tarikan sebelumnya. Qian pernah bekerja di sini cukup lama untuk tahu artinya: udara bersih dari shaft utama tidak lagi mengalir masuk. Jika longsoran itu menyumbat lorong sampai ke shaft utama, udara di kantong kecil tempatnya berada akan habis pelan-pelan. Ia tidak akan mati kerasukan. Ia akan mati mengantuk, dengan debu hitam menutupi wajahnya, seperti tiga buruh yang ditemukan mati di Shaft Lima tahun lalu dengan dada remuk dan darah menghitam di debu lorong.
 
----
+Ia meraba longsoran itu dengan tangan kanan.
 
-Matahari belum terbit. Buruh-buruh mulai masuk tambang.
+Tangannya menemukan batu yang tajam. Tepi batu itu membalikkan kulit telapaknya sampai dagingnya terbuka. Darah mengalir dari luka itu ke pergelangan tangannya. Qian tidak menarik tangannya. Ia menggenggam batu yang sama dan menggesernya, sedikit demi sedikit, ke sisi kiri lorong. Batu itu beratnya hampir sama dengan tubuh Qian sendiri.
 
-Gerbong lori berjalan di rel sempit. Bunyinya berderit. Setiap buruh membawa obor kecil, sekop pendek, dan keranjang bambu.
+“Geser, geser,” gumam Pak Geng di seberang longsoran. Suara lelaki tua itu terdengar tercekik oleh debu. “Qian, kau baik-baik saja?”
 
-Qian membawa palu kecil, pahat pendek, dan kapak tambang. Semua alat itu milik Sekte Lingjian: dipinjamkan setiap pagi dan harus dikembalikan setiap sore. Buruh yang menghilangkan alat akan dipotong makanannya selama tujuh hari, dan jika alatnya mahal, jarinya bisa dipotong. Qian tidak pernah menghilangkan alat.
+“Baik, Pak. Tolong jangan masuk. Tunggu di shaft utama. Kalau atap ini turun lagi, Bapak ikut tertutup.”
 
-Ia berjalan turun ke Shaft Tujuh pada tangga tambang yang curam dan licin. Sambil berpegangan pada tali tambang, sandalnya tergelincir dua kali. Dinding batu hitam semakin dekat, dan udara bergerak pelan dari celah-celah batu. Debu masuk ke hidung dan mulut Qian. Anak tambang yang baru biasanya langsung batuk, tetapi Qian sudah terbiasa dan menahan batuknya karena mandor tidak suka buruh yang terlihat malas.
+Qian menggeser batu kedua. Kuku telunjuk kanannya terangkat dari dagingnya ketika kukunya tersangkut di celah batu. Ia mendengar bunyi kecil, seperti kuku ayam dicabut. Rasa sakitnya naik ke matanya dan membuat pandangan di depannya berair. Ia tetap menggeser.
 
-Di ujung barat Shaft Tujuh, ada irisan tipis. Celah itu hanya muat untuk badan anak kecil.
+Batu ketiga tidak mau bergerak. Batu itu tersangkut di batang kayu yang patah. Qian memasukkan palu pendeknya ke celah antara batu dan kayu, lalu mendorong dengan kedua lutut. Kayu itu berderit. Atap di atasnya mengeluarkan suara debu yang runtuh.
 
-Qian berbaring miring. Ia merayap masuk dengan perut menempel pada batu dingin. Jarak dari dadanya ke langit-langit celah hanya sejengkal.
+Lalu ia mendengar suara yang lebih buruk daripada bunyi retak kayu: suara napasnya sendiri yang berhenti sebentar karena debu memenuhi tenggorokannya.
 
-Di dalam celah ada bijih besi berwarna cokelat kemerahan. Sekte menyebutnya bijih urat-dalam. Harganya mahal. Segenggam bijih itu bisa membeli beras untuk satu keluarga selama satu bulan di Kota Tieyuan.
+Qian batuk. Batuknya mengeluarkan dahak kehitaman ke tanah. Ia menunduk, menghirup udara yang masih bisa dihirup di dekat tanah, dan mendorong lagi dengan seluruh berat badannya.
 
-Qian memukul pahat dengan palu kecil.
+Batunya bergeser satu jengkal.
 
-Satu. Dua. Tiga.
+Satu jengkal itu cukup untuk membuat celah setinggi siku orang dewasa. Qian mengikat tali keranjangnya lebih erat, mendorong keranjang itu masuk celah lebih dulu, lalu merangkak menyusul dengan perut menempel pada batu-batu tajam. Kaos warisan ayahnya yang kebesaran robek di punggung. Kulit punggungnya tergores di beberapa tempat. Darah dari telapak tangannya menetes ke tanah shaft utama ketika ia akhirnya keluar dan jatuh terduduk di lantai batu yang dingin.
 
-Setiap pukulan menggetarkan tulangnya sampai ke gigi. Debu beterbangan. Matanya perih. Qian tidak punya kacamata pelindung. Di tambang, kacamata hanya dipakai juru tulis.
+Pak Geng sudah menunggunya dengan ember air di tangan. Lelaki tua itu tidak bertanya apakah Qian terluka. Ia hanya menuangkan sedikit air ke luka Qian supaya debu hitamnya hilang, lalu membalut telapak tangan anak itu dengan kain lap yang sudah hitam.
 
-Qian bekerja dengan ritme yang ia ciptakan sendiri: satu pukulan, satu tarikan napas, lalu satu kedipan untuk membersihkan mata. Ritme itu membuatnya tidak panik di tempat sempit. Anak lain biasanya menangis setelah setengah jam di irisan tipis, tetapi Qian sudah enam bulan bekerja di sana dan tidak menangis lagi. Ia hanya menghitung pukulan sampai keranjangnya cukup penuh.
+“Di atas, Yan Qingshan sudah datang,” kata Pak Geng pelan. “Orang sekte itu membawa kertas baru. Hu Biao terlihat senang pagi ini. Itu tidak pernah pertanda baik untuk kita.”
 
-Pada pukulan yang keseratus, Qian mendengar bunyi retak kecil di atas kepalanya. Bunyi itu berhenti terlalu cepat. Debu tipis turun ke wajahnya. Qian menahan napas dan tidak bergerak selama tiga hitungan. Tidak ada batu jatuh. Ia menghembuskan napas pelan, lalu memukul lagi. Keranjangnya masih belum penuh, dan lonceng makan siang belum berbunyi.
+Qian menatap tangannya yang dibalut. Darah sudah merembes melalui kain lap. Ia menggendong keranjangnya dan berjalan ke halaman timbangan.
 
-Detik berikutnya, tiga batu kecil jatuh di belakang Qian. Batunya tidak besar, tetapi cukup untuk menutup separuh jalan keluar dari irisan tipis. Debu tebal naik dalam sekejap. Qian menutup mulut dengan lengan bajunya dan meraba dinding dengan tangan kiri. Batu-batu itu masih bergerak pelan. Jika ia mendorong dengan keras, batu di atasnya bisa ikut turun. Qian tidak mendorong. Ia mengambil pecahan batu satu per satu dengan ujung pahat pendek. Tangannya tergores pada batu yang tajam. Darah tipis membasahi jari telunjuknya dan bercampur dengan debu hitam pada bijih di keranjangnya. Ia mengabaikan rasa perih itu dan terus membersihkan jalan keluar. Setelah celah cukup untuk dilewati, Qian menghembuskan napas. Ia lalu memukul bijih lagi, kali ini lebih pelan agar bunyi palunya tidak mengguncang batu di atas kepalanya. Napas Qian menjadi lebih pendek. Udara di celah itu terasa lebih tipis daripada pagi tadi. Jika ia tinggal terlalu lama, ia bisa pingsan di tempat sempit dan tidak ada orang dewasa yang bisa masuk untuk menolongnya. Jika ia keluar sekarang, keranjangnya hanya terisi setengah dan catatan kerjanya yang paling baik akan rusak hari ini. Qian memilih membersihkan jalan keluar dulu, mengambil bijih yang sudah longgar, lalu keluar sebelum bunyi retak kedua terdengar.
+Halaman timbangan Tambang Besi Beishan adalah tanah lapang yang dikelilingi pagar kayu setinggi dada orang dewasa. Di tengahnya berdiri timbangan besar dari besi dan kayu. Di belakang timbangan itu ada meja Tuan Zhou dengan buku besar terbuka, botol tinta, dan kuas tulis. Di samping meja itu berdiri Hu Biao dengan rompi kulit cokelatnya, cambuk pendek menggantung di sabuknya, dan luka bakar di pipi kirinya yang mengilap pucat di bawah matahari pagi.
 
-Enam bulan lalu, penyangga tua di Shaft Tujuh patah saat shift malam, ketika ayah Qian sedang mengisi gerobak di ujung lorong. Ayahnya lelaki bertangan besar yang selalu menunduk karena terbiasa berjalan di lorong rendah. Ibunya berlari membawa air untuk suaminya. Ibu Qian perempuan kecil yang tegak, dengan rambut selalu disanggul rapat memakai jepit kayu. Ia tahu peraturan tambang melarang istri masuk saat shift malam, tetapi ia tetap masuk dan mati bersama suaminya dalam runtuhan yang sama.
+Hu Biao adalah mandor timbangan. Pekerjaannya mencatat berat keranjang setiap buruh dan menentukan apakah buruh itu mendapat jatah makan penuh, separuh, atau tidak sama sekali besok pagi.
 
-Juru tulis menulis kematian mereka sebagai kecelakaan biasa. Tambang menyebutnya nasib buruk.
+Qian meletakkan keranjangnya di atas timbangan.
 
-Qian hanya tahu kedua orang tuanya tidak pulang malam itu.
+Hu Biao melihat berat yang ditunjukkan jarum timbangan. Lalu ia meletakkan ibu jarinya di atas batang timbangan dan menekannya ke bawah dengan gerakan kecil yang tidak terlihat oleh buruh mana pun yang tidak sedang memperhatikan tangannya.
 
----
+Qian sedang memperhatikan tangannya.
 
-Pada siang hari, buruh berhenti bekerja sebentar. Mereka makan di mulut shaft. Mandor mengawasi mereka.
+Ia sudah memperhatikan ibu jari Hu Biao selama tiga bulan karena tiga bulan itu adalah waktu ketika namanya selalu berada di urutan pertama kolom buruh rajin. Ia tahu persis berapa tekanan ibu jari itu mengurangi berat keranjang: dua jin. Selalu dua jin. Hu Biao memotong dua jin dari keranjang setiap buruh yang ditimbangnya pada hari pertama setiap bulan, ketika jatah makan bulan itu dihitung ulang.
 
-Makanan Qian adalah bubur encer dan sepotong ubi rebus. Ubi itu lebih kecil dari kepalannya.
+Hari ini adalah hari pertama bulan baru.
 
-Qian membelah ubi itu menjadi dua. Separuh ia makan sekarang. Separuh lagi ia sembunyikan di dalam lipatan kemejanya. Separuh itu akan ia makan malam nanti.
+“Chen Qian, irisan tipis Shaft Tujuh,” kata Hu Biao tanpa menoleh. “Beratnya kurang dua jin. Jatah besok separuh.”
 
-Di sampingnya duduk Pak Geng, buruh tua yang sudah bekerja di Beishan selama tiga puluh tahun. Punggungnya bungkuk, kulit tangannya keras dan retak-retak, dan jenggot tipisnya yang putih selalu tercukur miring karena tangannya gemetar. Pak Geng batuk keras sampai dahak hitam keluar dari mulutnya. Anaknya mati tahun lalu di Shaft Lima, dan sekarang tidak ada keluarga Pak Geng yang bisa menggantikan namanya, jadi ia selalu datang paling pagi dan pulang paling akhir.
+Buruh-buruh di belakang Qian bergeser. Beberapa menunduk. Tidak ada yang berbicara. Qian berumur dua belas tahun. Hu Biao berumur akhir tiga puluhan, bertubuh kekar, dan pernah mematahkan pergelangan tangan seorang buruh yang berani menuduhnya memotong timbangan di depan umum. Buruh itu sekarang bekerja dengan tangan kiri saja dan tidak pernah menuduh siapa pun lagi.
 
-Pak Geng berbisik, "Qian, kau mau tukar ubimu dengan ini?"
+Qian menatap jarum timbangan. Jarum itu menunjukkan angka yang sama dengan tulisan di papan setoran: berat keranjang Qian dikurangi dua jin.
 
-Ia menawarkan sepotong roti kering yang sangat keras. Separuh roti itu sudah dimakan semut.
+“Berat keranjang saya lebih tiga jin dari setoran, Mandor,” kata Qian. Suaranya datar. “Jarumnya tadi menunjukkan lebih tiga jin sebelum ibu jari Mandor menekan batangnya.”
 
-Perut Qian sakit karena lapar. Ia menatap roti itu. Ia juga menatap separuh ubi yang ia sembunyikan.
+Halaman itu menjadi sangat sunyi. Hanya bunyi ayam di kandang belakang yang terdengar.
 
-Qian menggeleng.
+Hu Biao menoleh. Hanya satu alisnya yang terangkat, karena alis kirinya sebagian hilang oleh luka bakar. Matanya yang sipit karena luka itu menatap Qian lama sekali.
 
-"Maaf, Pak," katanya. "Punyaku sendiri tidak cukup."
+“Kau menuduhku?” tanya Hu Biao.
 
-Ucapan Qian benar. Separuh ubi itu memang untuk malam nanti. Qian tidak mau memberikan separuh itu kepada Pak Geng.
+“Saya menyebutkan apa yang saya lihat,” jawab Qian. “Berat keranjang saya lebih tiga jin. Saya minta dicatat apa adanya.”
 
-Pak Geng mengangguk pelan. Ia memakan rotinya sendiri.
+Hu Biao mengangkat cambuk pendeknya. Qian tidak mundur. Ia tahu mundur sekarang tidak akan mengubah apa pun, karena Hu Biao menghukum anak yang terlihat takut dengan cara yang sama seperti ia menghukum anak yang berani: lebih berat.
 
-Qian tidak merasa bangga. Qian merasa bersalah sebentar, lalu berhenti memikirkan Pak Geng. Di tambang, buruh hanya membagi makanan jika perutnya sudah kenyang. Perut Qian tidak pernah kenyang.
+Namun sebelum cambuk itu turun, seorang lelaki berusia akhir empat puluhan turun dari kuda di gerbang halaman. Jubah birunya bersih tanpa setetes pun debu besi. Sanggul rambutnya biru tua. Di tangannya ada gulungan kertas daftar dan tongkat pengawas pendek. Dua murid sekte mengikutinya dengan pedang berkilau di pinggang.
 
-Qian belajar hal ini dari tambang: anak yang membagi makanannya saat perutnya kosong akan kehabisan tenaga. Ia bisa jatuh sakit atau mati.
+Lelaki itu adalah Yan Qingshan, pengawas urusan dalam tambang dari Sekte Lingjian.
 
----
+Halaman timbangan yang tadinya sunyi sekarang terdiam sepenuhnya. Hu Biao menurunkan cambuknya. Ia menunduk dalam kepada Yan Qingshan.
 
-Pada sore hari, semua buruh harus menimbang bijihnya. Bijih yang kurang dari kuota akan mengurangi makanan buruh itu. Bijih yang melebihi kuota akan dicatat baik oleh juru tulis di buku catatan kerja.
+“Tuan Yan,” kata Hu Biao. “Anak ini menuduh timbangan.”
 
-Mandor Hu Biao berdiri di samping timbangan besar dengan tubuh kekar; lengan dan bahunya besar karena kerja tambang. Ia memakai rompi kulit cokelat, dan di sabuknya tergantung cincin kunci serta cambuk pendek. Pipi kiri Hu Biao mempunyai luka bakar lama yang menarik kulit wajahnya sampai ke rahang. Sebagian alis kirinya hilang dan mata kirinya menyipit; hanya alis kanannya yang terangkat saat ia menatap orang. Hu Biao tidak banyak bicara dan tidak berteriak tanpa alasan. Ia lebih sering diam sambil menghitung dan mengingat wajah semua buruh. Karena ingatannya kuat, buruh lebih takut kepadanya daripada kepada mandor yang berteriak-teriak.
+Yan Qingshan tidak melihat Hu Biao. Ia membuka kertas daftarnya dan membaca satu nama dengan suara datar.
 
-"Chen Qian. Keranjangmu," kata Hu Biao.
+“Chen Qian.”
 
-Qian menyeret keranjang pertamanya ke timbangan. Di dalamnya ada bijih merah cokelat.
+Qian melangkah maju satu langkah. “Saya, Tuan.”
 
-Hu Biao menatap jarum timbangan sampai jarum itu berhenti melewati garis kuota. Lalu ia menatap Qian lagi.
+Yan Qingshan menatap Qian dari ujung rambut sampai ujung kaki. Tatapan itu berhenti lama pada luka di telapak tangan Qian yang dibalut kain lap hitam dan sudah basah darah lagi.
 
-"Lebih tiga jin dari kuota irisan tipis."
+“Catatan kerja terbaik di Shaft Tujuh selama tiga bulan terakhir adalah milikmu,” kata Yan Qingshan. “Keranjangmu selalu lebih dari setoran. Tidak pernah kurang. Tidak pernah terlambat. Sekte Lingjian membutuhkan murid luar baru dari tambang. Kau dipilih.”
 
-Halaman mendadak senyap. Buruh lain menoleh kepada Qian. Seorang anak berumur dua belas tahun baru saja melewati kuota celah tersulit di Shaft Tujuh.
+Di belakang Qian, Pak Geng mengeluarkan napas yang ditahannya sejak tadi.
 
-"Bagaimana bisa?" tanya Hu Biao.
+Yan Qingshan membentangkan kertas itu di atas meja Tuan Zhou. Qian melihat nama itu tertulis di baris pertama kolom murid luar yang dipilih: Chen Qian, Shaft Tujuh. Tinta di nama itu sudah kering. Bukan tinta yang baru dituangkan pagi ini.
 
-Qian menunduk. "Saya tidak mengobrol siang tadi, Mandor. Saya kembali ke celah itu setelah makan. Saya bekerja terus sampai keranjang penuh."
+Nama Qian sudah tertulis sebelum keranjangnya ditimbang hari ini.
 
-Hu Biao terdiam sejenak. Lalu ia mengangguk sekali.
+Qian melihat itu. Hu Biao juga melihat itu, karena Hu Biao berdiri tepat di samping meja.
 
-Tuan Zhou membuka buku catatan kerja. Ia membalik halaman dengan jarinya yang hitam oleh tinta.
+“Kertas ini sudah ditulis sebelum penimbangan hari ini, Tuan,” kata Qian pelan. “Seleksi berdasarkan catatan tiga bulan, bukan berat hari ini?”
 
-"Sudah tiga bulan," kata Tuan Zhou. "Anak ini selalu paling banyak hasilnya di irisan tipis. Tidak pernah hilang alat. Tidak pernah terlambat. Tidak pernah dihukum."
+Yan Qingshan menatapnya dengan wajah yang tidak berubah sama sekali. “Seleksi selesai sebelum penimbangan. Catatan tiga bulanmu sudah cukup. Hu Biao, catat berat keranjang anak ini apa adanya. Lebih tiga jin. Jangan kurangi.”
 
-Hu Biao berkata pelan, "Benar. Anak ini bekerja baik."
+Hu Biao menunduk. “Baik, Tuan Yan.”
 
-Tetapi lonceng kecil di menara tambang berbunyi dua kali.
+Tuan Zhou menulis angka itu dengan kuasnya. Tangan kurusnya yang penuh tinta bergerak cepat. Di buku besar itu, Qian melihat di bawah namanya ada satu baris tulisan kecil yang belum ia mengerti: utang keluarga Chen dipindahkan kepada Chen Qian secara pribadi sejak hari ini.
 
-Bunyi itu bukan bunyi pulang kerja. Bunyi itu adalah panggilan.
+Qian menunjuk baris itu. “Tuan Zhou, utang apa itu?”
 
-Semua buruh menoleh ke gerbang atas tambang.
+Tuan Zhou mendorong kacamatanya yang retak ke atas hidungnya dengan jari berinta. “Utang tambang keluarga Chen. Utang orang tuamu. Sejak kau menggantikan mereka bekerja, utang itu berhenti bertambah karena kau membayarnya dengan kerja. Sekarang kau keluar dari daftar buruh. Utangnya pindah namamu secara pribadi.”
 
-Dari jalan lereng, rombongan Sekte Lingjian turun menunggang kuda hitam yang bersih; kaki kuda itu tidak berdebu tambang. Mereka memakai pakaian biru tua, dan panji Sekte Lingjian berkibar di depan mereka. Wajah mereka bersih, pakaian mereka rapi, tangan mereka tidak kapalan oleh palu tambang, dan pedang mereka tergantung di pinggang sambil berkilau.
+“Berapa?” tanya Qian.
 
-Qian menatap pedang-pedang itu. Ia tidak pernah menyentuh pedang sebelumnya; ia hanya pernah melihat murid sekte berlatih dari jauh di halaman atas tambang. Gerakan pedang itu cepat dan benar, tanpa debu batu dan tanpa bunyi palu tambang. Qian pernah ingin bertanya kepada seorang murid bagaimana rasanya memegang pedang, tetapi mandor yang mendengarnya langsung memukul telapak tangannya dengan tongkat kayu. Sejak hari itu Qian tidak pernah bertanya lagi; ia hanya melihat dari jauh dan mengingat gerakan itu diam-diam.
+“Seratus delapan puluh keping perunggu,” jawab Tuan Zhou. “Akan dipotong dari hasil kerja wajibmu. Sepuluh tahun.”
 
-Di Beishan, buruh tambang dilarang memegang pedang sekte. Hukumannya adalah potongan jari. Buruh tambang hanya boleh memegang palu tambang, pahat pendek, dan kapak tambang. Pedang hanya boleh dipegang murid sekte.
+Qian tidak menjawab. Ia melihat kembali ke kertas seleksi itu. Nama yang sudah tertulis sebelum penimbangan. Utang yang sudah dipindahkan sebelum ia setuju. Promosi yang disebut hadiah, tetapi kertasnya sudah disiapkan seperti jerat yang sudah diikat sebelum burungnya masuk.
 
-Rombongan itu berhenti di halaman penimbangan.
+Yan Qingshan menyerahkan kertas itu kepada Hu Biao, bukan kepada Qian.
 
-Seorang pengelola sekte turun dari kuda. Namanya Yan Qingshan, pengawas urusan dalam Tambang Besi Beishan yang umurnya akhir empat puluhan. Wajahnya lonjong dan pucat bersih, jenggot tipisnya rapi, dan rambutnya disanggul biru tua dengan tusuk kayu sederhana. Jubah birunya biru dan bersih, tanpa debu tambang, sepatu kainnya berkilau karena baru, dan tangannya halus serta tidak kapalan. Qian melihat perbedaan itu: Yan Qingshan tidak bekerja di tambang. Yan Qingshan membuka gulungan kertas dan membaca tanpa ekspresi, lalu mengangkat matanya kepada buruh-buruh yang berlutut setengah hati.
+“Hu Biao,” kata Yan. “Anak ini berangkat ke markas sekte sore ini. Siapkan daftar anak-anak yang menggantikan tempatnya di irisan tipis. Shaft Tujuh tidak boleh kosong satu hari pun.”
 
-"Setiap tahun," katanya dengan suara keras, "Sekte Lingjian memberi kesempatan kepada sejumlah kecil anak tambang untuk menjadi murid luar. Mereka yang terpilih akan keluar dari daftar buruh. Mereka akan belajar pedang. Mereka akan makan dari dapur sekte."
+“Baik, Tuan,” jawab Hu Biao.
 
-Yan Qingshan memang sudah membawa daftar anak tambang untuk tahun ini sejak pagi karena sekte membutuhkan anak-anak itu. Anak tambang sudah tahu jalan shaft dan kuat bekerja di tempat sempit. Mereka juga murah bagi sekte, karena sekte tidak perlu membayar mereka selama sepuluh tahun. Tetapi tahun ini hanya satu nama yang catatannya jelas paling baik: nama Qian. Tuan Zhou sudah menunjukkan catatan kerja Qian selama tiga bulan, dan Mandor Hu juga sudah membenarkannya di depan semua orang. Qian tidak punya keluarga lagi karena ayah dan ibunya sudah mati, dan tidak ada orang yang bisa menolak untuknya. Karena itu Yan Qingshan datang sendiri hari ini untuk memberikan kesempatan itu kepada Qian.
+Qian menatap ibu jari Hu Biao yang sekarang terlipat rapi di sisi tubuhnya, tidak lagi menekan timbangan mana pun. Qian mengingat gerakan ibu jari itu. Ia mengingat cambuk yang hampir turun ke punggungnya. Ia mengingat nama-namanya sendiri yang ditulis sebelum ia dipilih.
 
-Kerumunan berbisik. Bagi buruh Beishan, menjadi murid luar sekte adalah satu-satunya cara keluar dari tambang selain mati.
+Ia tidak mengatakan apa-apa lagi.
 
-Yan Qingshan melanjutkan, "Menurut catatan Tuan Zhou dan laporan Mandor Hu, Chen Qian adalah anak tambang dengan hasil kerja irisan tipis terbaik di Shaft Tujuh. Karena kerja baik itu, Sekte Lingjian memberi dia kesempatan menjadi murid luar. Ia harus melayani sekte selama sepuluh tahun tanpa upah. Jika ia menolak, ia tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas."
-
-Mata Yan Qingshan bergerak pelan melintasi wajah buruh-buruh. Lalu mata itu berhenti pada Qian.
-
-Qian adalah anak kurus yang tampan, memakai kemeja kebesaran dengan dua keping kayu di lehernya. Wajahnya kotor oleh debu tambang, tetapi jika debu hitam itu dicuci, wajahnya akan bersih dan tampan.
-
-"Chen Qian," kata Yan Qingshan. "Dua nama di lehermu itu harusnya sudah mati. Sekte memberimu kesempatan keluar dari tambang. Sekarang pilih. Mau menerima, atau menolak?"
-
-Yan Qingshan menutup gulungan kertas itu separuh. “Jawab sebelum lonceng ketiga,” katanya. “Jika kau menolak, namamu kembali ke daftar buruh malam ini.”
-
-Qian menatap gulungan kertas di tangan Yan Qingshan. Di ujung kertas itu, namanya sudah tertulis sebelum ia menjawab. Ada kotak kosong di bawah namanya. Kotak itu hanya cukup untuk satu cap ibu jari. Jika ia menolak, Tuan Zhou akan mencoret kotak itu dan menulis namanya kembali di daftar buruh. Besok pagi Qian harus masuk Shaft Tujuh lagi, shaft yang sama tempat ayah dan ibunya mati.
-
-Lonceng menara berbunyi lagi. Bunyi itu bunyi panggilan resmi sekte.
-
-Qian menatap pedang murid-murid sekte. Ia menatap Mandor Hu yang menyingkir memberi jalan. Ia menatap dua keping kayu di dadanya.
-
-Pada hari itu Qian berumur dua belas tahun, dan kerja kerasnya selama enam bulan akhirnya dilihat orang. Qian mengerti akibat kedua pilihan itu: ia boleh memilih, tetapi setiap pilihan mempunyai akibat. Bagi Qian, menjadi murid luar adalah kesempatan hidup. Itu jauh lebih baik daripada tetap menjadi buruh tambang menggantikan orang tuanya sampai utang keluarganya lunas, karena di sekte ia akan keluar dari daftar buruh tambang, makan dari dapur sekte, belajar pedang, dan mendapat kesempatan keluar dari gunung ini. Tetapi kesempatan itu datang dengan harga: Qian harus bekerja untuk sekte selama sepuluh tahun tanpa upah. Sekte juga mendapat untung, karena mendapat pekerja murah yang sudah tahu jalan shaft dan kuat bekerja di tempat sempit. Jadi promosi itu baik bagi Qian karena memberi dia kesempatan keluar dari tambang, dan baik juga bagi sekte karena memberi mereka tenaga kerja murah. Kerja baik Qian membuat Sekte Lingjian memilihnya, tetapi Sekte Lingjian tetap menentukan syaratnya.
-
----
-
-*Bersambung — Bab 2: Dipilih Sekte*
+Ia hanya berdiri di halaman tambang dengan telapak tangan berdarah, menatap kertas yang sudah menulis namanya sebelum hari ini dimulai, dan bertanya dalam hati siapa di Sekte Lingjian yang sebenarnya membutuhkan seorang anak tambang berumur dua belas tahun cukup kuat untuk diturunkan ke irisan tipis, cukup rajin untuk tidak pernah kurang setoran, dan cukup sendirian untuk tidak punya siapa pun yang bisa menolak atas namanya.

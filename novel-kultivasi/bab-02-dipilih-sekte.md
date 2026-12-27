@@ -1,248 +1,157 @@
 # Bab 2 — Dipilih Sekte
 
----
+Tuan Zhou tidak mengizinkan Qian menandatangani kertas promosinya dengan tangan yang berdarah.
 
-Lonceng panggilan resmi sekte masih berbunyi di menara tambang.
+Bukan karena Tuan Zhou peduli pada luka Qian. Tuan Zhou membalut telapak tangan Qian dengan kain bersih karena tinta cap ibu jari yang bercampur darah akan mengotori buku besarnya, dan buku besar yang kotor membuat Sekte Lingjian menolak membayar jatah makan tambang bulan itu.
 
-Yan Qingshan menunggu jawaban Qian.
+“Balut dulu,” kata Tuan Zhou. “Cap yang rapi. Kalau capmu buram, catatan hutangmu tidak sah di mata sekte, dan kau tetap buruh tambang. Kalau catatan hutangnya sah, kau murid luar. Pilih yang bersih.”
 
-Semua buruh diam. Mandor Hu Biao berdiri di samping timbangan. Tuan Zhou memegang buku besar tambang.
+Qian duduk di kursi kayu di depan meja Tuan Zhou. Di atas meja itu terbentang perjanjian murid luar Sekte Lingjian. Kertasnya tebal dan lebih bersih daripada kertas daftar makan tambang. Di paling bawah perjanjian itu ada satu kotak kosong untuk cap ibu jari.
 
-Qian menatap dua keping kayu di lehernya.
+Yan Qingshan berdiri di samping meja dengan tangan terlipat di belakang punggung. Dua murid sekte berdiri di dekat pintu dengan pedang di pinggang. Hu Biao tidak ada di ruangan itu. Qian bisa mendengar suara cambuk Hu Biao memukul udara dari halaman timbangan ketika mandor itu menggiring buruh-buruh Shaft Lima masuk ke lorong mereka.
 
-Satu keping untuk ayahnya.
-Satu keping untuk ibunya.
+Tuan Zhou membaca perjanjian itu dengan suara datar, kata demi kata, supaya tidak ada alasan di kemudian hari bahwa Qian tidak diberi tahu.
 
-Lalu Qian berkata, "Saya pilih menjadi murid luar."
+“Pertama. Chen Qian diterima sebagai murid luar Sekte Lingjian mulai hari ini. Kedua. Murid luar bekerja untuk sekte selama sepuluh tahun tanpa upah. Makanan, tempat tidur, dan latihan disediakan sekte. Ketiga. Utang keluarga Chen sebesar seratus delapan puluh keping perunggu dipindahkan menjadi utang pribadi Chen Qian dan dipotong dari hasil kerja wajib sesudah sepuluh tahun selesai. Keempat. Jika murid luar gagal ujian, melarikan diri, atau menolak tugas, ia dikembalikan ke Tambang Besi Beishan pada hari yang sama. Di tambang, ia ditempatkan di shaft terdalam dan utangnya bertambah dengan bunga tambang.”
 
-Suara Qian pelan. Tetapi Yan Qingshan mendengarnya dengan jelas.
+Qian menatap Tuan Zhou. “Bunga tambang itu berapa per bulan?”
 
-Yan membuka gulungan kertas kedua. Ia membentangkan kertas itu di atas meja penimbangan.
+“Dua keping perunggu,” jawab Tuan Zhou. “Ditulis di buku besar. Anak yang dikembalikan ke shaft terdalam hanya bertahan beberapa bulan sebelum paru-parunya rusak oleh udara tipis di sana. Utangnya tidak akan pernah lunas. Tubuhnya yang akan habis duluan.”
 
-"Ini perjanjian murid luar," kata Yan. "Baca. Atau dengarkan saya bacakan."
+Ruangan itu berbau tinta, kertas tua, dan keringat Qian sendiri. Di luar, matahari sudah tinggi. Qian bisa mendengar bunyi tempa dari bengkel tambang dan teriakan mandor yang jauh.
 
-Qian tidak bisa membaca huruf dengan baik. Ia hanya bisa mengenali beberapa huruf di papan tambang. Jadi Qian mendengarkan.
+“Kalau saya tidak mencap, saya tetap di irisan tipis Shaft Tujuh?” tanya Qian.
 
-Yan membacakan isi kertas itu dengan suara datar.
+“Ya,” jawab Yan Qingshan. “Dan Hu Biao yang mengaturmu di sana, seperti pagi ini.”
 
-Pertama, Qian diangkat menjadi murid luar Sekte Lingjian mulai malam ini karena catatan kerjanya yang baik.
-Kedua, Qian melayani sekte selama sepuluh tahun.
-Ketiga, Qian tidak mendapat upah selama sepuluh tahun.
-Keempat, Qian harus mematuhi semua peraturan sekte.
-Kelima, jika Qian melanggar peraturan berat atau gagal ujian murid luar, sekte boleh membatalkan posisinya dan mengirimnya kembali ke tambang.
+Qian mengerti kalimat itu dengan sangat jelas. Yan Qingshan tidak mengancam dengan kata-kata besar. Ia hanya menyebutkan nama mandor yang baru saja hampir mencambuk Qian di halaman timbangan, padahal Qian benar tentang berat keranjangnya sendiri.
 
-"Apakah kau setuju?" tanya Yan.
+Qian mengangkat ibu jari kanannya. Kuku telunjuknya yang terangkat dari daging masih berdenyut. Telapak tangannya yang dibalut kain bersih mulai basah lagi dari dalam.
 
-Qian mengangguk.
+Ia menekan ibu jarinya ke bantalan tinta merah yang disodorkan Tuan Zhou, lalu menekan cap itu ke kotak kosong di perjanjian. Capnya miring sedikit karena tangannya gemetar bukan karena takut, melainkan karena luka di telapaknya berdenyut setiap kali ia menggenggam apa pun. Tinta merah itu bercampur dengan darah yang merembes melalui balutan kain dan membuat tepi capnya kabur.
 
-Tuan Zhou mencelupkan ibu jari Qian ke tinta hitam. Tangan Qian gemetar. Setetes tinta jatuh ke sudut kertas perjanjian dan membuat noda hitam kecil. Tuan Zhou tidak mengelap noda itu. “Cap tetap berlaku,” katanya. Lalu Qian menekan ibu jarinya pada kertas perjanjian. Cap itu muncul dengan jelas di atas kertas. Dengan cap itu, Qian bukan lagi buruh tambang. Ia juga tidak bisa mundur. Tuan Zhou sudah mencoret namanya dari daftar buruh, dan perjanjian itu menulis akibat gagal dengan jelas: dikirim ke shaft terdalam pada hari yang sama. Udara di shaft terdalam sangat tipis. Buruh yang bekerja di sana hanya bertahan beberapa bulan sebelum paru-parunya rusak. Qian pernah melihat buruh shaft terdalam batuk darah ke kain lapnya sebelum namanya dicoret dari daftar.
+Tuan Zhou menatap cap yang kabur itu cukup lama untuk membuat Qian berpikir perjanjian itu akan ditolak.
 
----
+Lalu Yan Qingshan berkata, “Cukup. Namanya terbaca.”
 
-Tuan Zhou membuka buku besar tambang.
+Tuan Zhou menulis tanggal di samping cap itu. Ia mencoret nama keluarga Chen dari daftar buruh tambang dengan dua garis lurus tinta hitam. Coretan itu terlihat seperti dua bekas luka di halaman buku besar.
 
-Ia mencari halaman keluarga Chen, lalu mencoret nama Chen Shou dan Liu Mei. Terakhir, ia menulis nama Chen Qian di bawah garis yang sama dan mencoret nama Qian juga dari daftar buruh tambang. Tiga coretan tinta hitam itu menutup halaman keluarga Chen. Qian melepaskan tali di lehernya dan menyerahkan kedua keping kayu itu kepada Tuan Zhou, yang meletakkannya ke dalam laci mejanya.
+Qian menanggalkan dua keping kayu nama orang tuanya dari lehernya.
 
-Tali keping kayu sudah tidak ada di leher Qian, dan Qian merasa sedih karena benda itu benda orang tuanya yang terakhir ia pegang setiap pagi. Selama enam bulan keping itu selalu tergantung di lehernya; sekarang keping itu sudah tidak bersamanya. Mandor Hu Biao mengambil kapak tambang dan palu kecil dari tangan Qian karena alat-alat itu milik sekte dan harus dikembalikan kepada sekte.
+Kedua keping kayu itu tergantung pada tali rami yang sudah tua. Di keping yang satu tertulis nama ayahnya, Chen Shou. Di keping yang lain tertulis nama ibunya, Liu Mei. Keduanya mati enam bulan lalu dalam runtuhan di Shaft Tujuh, dan sejak itu Qian menggantung keping-keping itu di lehernya supaya ia tidak lupa untuk siapa ia bekerja.
 
-Qian kembali ke barak buruh untuk mengambil barangnya.
+Tuan Zhou mengambil keping-keping itu dari tangan Qian dan memasukkannya ke laci terkunci di mejanya.
 
-Barangnya hanya sedikit: satu kemeja rami abu-abu kebesaran, satu celana tambal, dan satu tikar tipis yang sudah robek di sudutnya. Tikar itu ditinggalkannya karena tikar itu milik barak, bukan miliknya. Ia hanya mengambil kemeja cadangan yang sudah tipis dan sebuah kain lap kecil. Pak Geng menunggu di depan barak dengan punggung bungkuk dan batuk dua kali sebelum berbicara.
+“Aturan murid luar,” kata Tuan Zhou. “Buruh tambang membawa tanda nama keluarga. Murid sekte membawa nama sekte. Mulai hari ini kau tidak membawa dua nama mati itu. Kau membawa nama Sekte Lingjian.”
 
-"Jadi kau pergi?" tanya Pak Geng.
+Qian menatap laci yang terkunci itu.
 
-Qian mengangguk.
+“Suatu hari saya akan mengambilnya kembali,” kata Qian.
 
-Pak Geng menatap Qian cukup lama. Lalu ia berkata, "Tetaplah hidup. Itu yang paling penting. Jangan lakukan hal berbahaya hanya untuk terlihat baik."
+Tuan Zhou tidak menjawab. Ia sudah membuka halaman buku besar yang lain dan menulis daftar barang yang harus dikembalikan Qian ke tambang: palu pendek, pahat, keranjang anyaman, dan sendal jerami cadangan. Qian menyerahkan semuanya kepada Hu Biao di gudang alat sebelum matahari bergeser ke tengah langit.
 
-Qian mengangguk lagi.
+Hu Biao menerima palu Qian dengan tangan yang sama yang pagi tadi menekan timbangan. Mandor itu membolak-balik palu itu dan berkata, “Palu yang bagus. Sayang kau naik kelas. Irisan tipis akan kehilangan buruh terbaiknya. Kuotasinya akan dibagi ke anak-anak lain mulai besok. Kalau mereka kurang, itu salahmu.”
 
-"Berhati-hatilah dengan pengurus sekte," kata Pak Geng. "Pengurus sekte memegang daftar hukuman. Mereka bisa mengirimmu kembali ke tambang jika kau melanggar aturan."
+Qian tidak menjawab. Ia sudah mengingat kalimat itu juga.
 
-Lalu Pak Geng kembali masuk ke barak. Ia berjalan pelan dengan langkah menyeret.
+Di gerbang tambang, gerobak murid luar Sekte Lingjian menunggu dengan dua kuda kurus dan seorang pengemudi tua yang tidak banyak bicara. Qian naik ke bangku penumpang dengan pakaian yang sama: kemeja rami abu-abu kebesaran warisan ayahnya, celana bertambal di lutut, dan sendal jerami yang diikat kawat tipis. Dua keping kayu di lehernya sudah tidak ada. Tali rami yang tadinya menggantungkan keping-keping itu masih melingkar kosong di lehernya, dan Qian belum membuangnya.
 
-Qian tidak tahu kapan ia akan melihat Pak Geng lagi. Mungkin tidak pernah lagi.
+Gerobak itu melewati mulut Shaft Tujuh ketika keluar dari halaman tambang.
 
----
+Liang kayu penahan mulut shaft itu masih miring dari runtuhan pagi tadi. Di sampingnya ada dua salib kayu baru untuk buruh yang mati bulan lalu. Qian tidak menoleh ke salib-salib itu. Ia menatap laci terkunci di kantor Tuan Zhou yang semakin jauh di belakang gerobak, sampai laci itu hilang oleh tikungan jalan tanah.
 
-Kuda hitam Yan Qingshan membawa Qian menuruni jalan lereng.
+Jalan dari Tambang Besi Beishan ke markas Sekte Lingjian menempuh lereng gunung selama setengah hari. Di separuh perjalanan, pengemudi itu menghentikan gerobak di sebuah sumur batu untuk memberi minum kuda-kudanya.
 
-Perjalanan dari tambang ke markas Sekte Lingjian tidak jauh. Markas sekte berada di kaki Pegunungan Beishan, dekat Kota Tieyuan. Dari jauh markas itu besar, dikelilingi tembok batu rendah. Di dalam gerbang yang terbuka ada halaman latihan yang luas, aula pedang beratap genting biru, dapur besar, barak murid yang rapi, dan rak senjata dari kayu. Semua tempat itu bersih, dan Qian merasa kemejanya semakin terlihat kotor setiap langkah yang ia ambil.
+Qian mencuci tangannya di sumur itu.
 
-Di belakang gerbang, Yan menyerahkan Qian kepada seorang pengurus halaman bernama Fang Lie.
+Ia membasuh darah dan debu hitam dari telapak tangan, leher, dan wajahnya dengan air gunung yang dingin sampai giginya ngilu. Kain balutan di telapaknya jatuh ke air dan hanyut pelan. Luka di telapaknya terbuka lagi dan air sumur itu berubah merah muda di sekitar jarinya.
 
-Fang Lie adalah lelaki pertengahan umur berahang keras dan beralis tebal, dengan rambut disanggul hitam. Ia memakai jubah abu-abu sekte dan sabuk kain cokelat; tangannya kurus tetapi kuat. Ia bukan murid, melainkan pengurus yang mengatur murid luar setiap hari.
+Ketika Qian selesai membasuh wajahnya lalu menatap bayangannya sendiri di permukaan air sumur yang tenang, ia terkejut setengah detik.
 
-Fang Lie menatap Qian dari atas sampai bawah.
+Di bawah debu tambang yang sudah hilang, wajahnya bukan wajah anak tambang yang biasa dilihatnya di ember air barak. Dahi yang bersih dan lebar. Alis hitam lurus yang agak tebal. Mata gelap berbentuk panjang dengan sorot yang terlalu jernih untuk anak dua belas tahun. Hidung mancung dengan garis tegas. Bibir yang bentuknya jelas meski jarang membentuk senyum.
 
-"Kau anak tambang yang hasil keranjangnya paling berat di Shaft Tujuh?" tanya Fang Lie.
+Chen Qian tampan. Ia selalu tampan, bahkan ketika debu besi menutupi wajahnya selama enam bulan. Debu itu hanya menyembunyikan apa yang sekarang terlihat di air sumur: seorang anak kurus berkemeja kebesaran yang wajahnya terlalu bagus untuk mulut shaft, dan justru karena itu terlihat lebih berbahaya di mata orang yang tahu dari mana ia datang.
 
-"Benar," jawab Qian.
+Pengemudi tua itu menatapnya lebih lama daripada biasanya, lalu mengalihkan pandangan.
 
-"Bagus. Kau menjawab dengan benar. Aku akan mencatat jawabanmu."
+“Tidak kusangka anak tambang bisa seperti itu,” gumam pengemudi itu.
 
-Fang Lie memberi Qian satu ember air dan kain lap.
+Qian tidak menjawab. Ia membalut lagi telapak tangannya dengan perban bersih yang diberikan pengemudi itu kepadanya, dan naik kembali ke gerobak.
 
-"Cuci wajahmu. Cuci tanganmu. Cuci debumu. Murid luar tidak boleh masuk aula pedang dengan debu tambang di tubuhnya."
+Markas Sekte Lingjian berdiri di punggung bukit di atas Kota Tieyuan. Dari jauh, atap-atapnya berwarna biru tua dan tembok halamannya rendah. Ketika gerobak memasuki halaman murid luar, Qian melihat puluhan anak lelaki dan perempuan seusianya sedang berlatih di tanah lapang. Beberapa memegang pedang kayu. Beberapa membawa ember. Beberapa menyapu halaman dengan sapu lidi. Semuanya memakai pakaian abu-abu kebiruan yang sama.
 
-Qian mencuci wajahnya di ember itu, dan airnya segera berubah hitam. Ia menatap bayangannya di permukaan air; untuk pertama kali setelah berbulan-bulan, ia melihat wajahnya sendiri dengan jelas. Dahinya bersih dan lebar, alisnya tebal dan lurus, matanya gelap dan jernih, dan hidungnya mancung. Wajah itu tampan, dan debu tambang sudah hilang darinya.
+Seorang anak lelaki berbahu lebar menghampiri gerobak itu sebelum Qian turun sepenuhnya.
 
-Fang Lie juga melihat wajah Qian.
+“Baru?” tanya anak itu. “Namaku Guo Ping. Aku dari Tieyuan. Umurku lima belas. Kau Qian?”
 
-Fang Lie berkata, "Wajahmu tampan. Karena itu orang akan memperhatikanmu. Mereka akan mengira kau bukan anak tambang biasa."
+“Ya,” jawab Qian.
 
-Qian tidak menjawab.
+Guo Ping menatap balutan berdarah di tangan Qian. “Tanganmu kenapa?”
 
-Fang Lie memberi Qian pakaian murid luar berwarna abu-abu kebiruan yang masih terlalu besar, jadi Qian mengikat pinggangnya dengan tali kain supaya tidak melorot. Ia juga mendapat sepasang sepatu kain tipis yang lebih baik daripada sandal jeraminya.
+“Tertimpa batu di tambang pagi ini.”
 
----
+Guo Ping mengangguk seperti itu jawaban yang cukup. “Lupakan tambangnya. Di sini kau murid luar. Hari ini juga kau lapor ke Fang Lie di aula belakang. Dia pengurus halaman. Dia bukan guru pedang. Dia yang menentukan siapa makan duluan, siapa kerja pagi, dan siapa namanya dicatat terlambat. Jangan bohong padanya pada hari pertama. Dia menilai orang dari kejujuran hari pertama.”
 
-Pada malam itu Qian makan di dapur belakang bersama murid luar lain. Makanannya nasi putih dan sup sayur dengan potongan daging kecil. Porsinya tidak besar, tetapi nasi itu panas dan bersih. Qian makan perlahan karena ia belum yakin makanan itu untuknya; ia menunggu ada orang yang menyuruhnya pindah dari tempat duduk itu.
+Belum sempat Qian menjawab, seorang murid dalam berambut disanggul giok pucat lewat di tangga aula dengan dua pengikut. Jubah biru tuanya bersih dan sulaman peraknya berkilau. Ia tidak melihat ke arah gerobak murid luar sama sekali. Ia hanya lewat menuju aula dalam seperti orang yang berjalan dari satu ruangan milik keluarganya ke ruangan lain.
 
-Tidak ada yang mengatakan apa-apa.
+Guo Ping mengikuti pandangan Qian dan tertawa pendek. “Itu Luo Tian. Putra Pemimpin Sekte. Jangan menghalangi jalannya. Dia tidak membunuh murid luar. Dia bahkan tidak melihat mereka.”
 
-Murid luar lain duduk dalam kelompok kecil. Mereka berbicara tentang latihan besok. Mereka berbicara tentang ujian satu bulan. Mereka berbicara tentang siapa yang akan dikirim kembali ke tambang.
+Qian mencatat itu juga: Luo Tian lewat tanpa melihat. Bukan karena Luo Tian baik. Karena murid luar tambang tidak cukup penting untuk dilihat.
 
-Qian mendengarkan. Ia tidak berbicara.
+Fang Lie sudah menunggu di aula belakang.
 
-Ia menghabiskan nasi itu sampai perutnya sakit. Enam bulan di tambang, ia tidak pernah makan nasi putih sepuas ini.
+Ia adalah lelaki pertengahan umur dengan sanggul hitam yang rapi, jubah abu-abu yang selalu bersih, sabuk kain cokelat terikat kencang, rahang keras, dan alis tebal. Di meja di depannya ada buku daftar murid luar, timbangan beras, dan mangkuk-mangkuk kosong yang bertumpuk.
 
-Setelah makan, Fang Lie menunjukkan barak murid luar kepada Qian.
+Fang Lie menatap balutan tangan Qian. “Luka tambang atau luka malas?”
 
-Barak itu lebih bersih daripada barak tambang: dindingnya kayu, lantainya disapu, dan ada barisan ranjang kayu sederhana dengan tikar dan selimut tipis. Qian mendapat ranjang paling ujung, dekat jendela. Di ranjang sebelah tidur anak berusia lima belas tahun dari Tieyuan yang lebih besar dari Qian, dengan bahu lebar dan tangan kapalan karena bekerja di ladang, bukan karena bekerja di tambang.
+“Luka tambang,” jawab Qian. “Batu runtuh di irisan tipis pagi ini. Kuku saya terangkat. Telapak saya robek.”
 
-"Namaku Guo Ping," kata anak itu.
+Fang Lie membuka buku daftarnya dan menulis sesuatu. “Makanmu hari ini separuh. Tangan yang robek tidak boleh memegang mangkuk penuh di hari pertama. Besok kau nilai sendiri apakah tanganmu mau bekerja dengan pedang kayu.”
 
-"Chen Qian," jawab Qian.
+Di meja Fang Lie, di samping timbangan beras, ada sepotong kue beras yang sudah diletakkan di atas piring kecil. Kue itu tidak ada pemiliknya. Qian melihat kue itu. Perutnya kosong sejak pagi karena jatah makannya besok dipotong Hu Biao sebelum promosi itu menyelamatkannya dari pemotongan tersebut hari ini.
 
-Guo Ping menatap wajah Qian cukup lama. Lalu ia berkata pelan, "Kau anak tambang yang dipromosikan karena kerja terbaik itu?"
+Fang Lie mengikuti pandangan Qian ke kue beras itu.
 
-"Benar."
+“Kue itu untuk buruh halaman yang membersihkan aula pagi ini,” kata Fang Lie. “Kalau kau mengambilnya, aku mencatat tanganmu dan perutmu sama-sama tidak jujur. Kalau kau membiarkannya, aku mencatat sebaliknya.”
 
-Guo Ping mengangguk. "Hati-hati. Di sekte ini, murid dalam tidak suka murid luar yang berlatih lebih cepat daripada mereka. Orang sudah memperhatikanmu karena kau anak tambang yang baru diangkat menjadi murid luar. Kalau latihanmu juga lebih cepat, mereka akan iri dan mengganggumu."
+Qian mengalihkan pandangan dari kue itu. “Biarkan saja, Pak.”
 
-Qian mendengarkan. Ia tidak menjawab.
+Fang Lie menulis lagi di bukunya. Kali ini ia menulis lebih lama.
 
-Guo Ping melanjutkan, "Karena itu jangan menunjukkan seluruh kemampuanmu di depan murid dalam. Lakukan gerakan dengan benar. Jangan berlatih lebih cepat daripada murid dalam."
+Setelah itu latihan pertama dimulai di halaman belakang bersama Fang Zheng.
 
-Qian menatap Guo Ping.
+Fang Zheng lebih tua daripada Fang Lie. Jenggot pendeknya sudah beruban. Matanya tajam dan tenang. Ia membawa tongkat kayu di tangan kanannya dan pedang kayu lurus di tangan kirinya. Ia memperagakan Jurus Pertama Pedang Lingjian sekali tanpa bicara: tusuk lurus ke depan, tebas miring ke kanan bawah, lalu kembali ke tengah dengan mata pedang menghadap keluar.
 
-"Kenapa kau memberitahuku ini?" tanya Qian.
+“Jurus Pertama,” kata Fang Zheng. “Tusuk lurus. Tebas miring. Kembali ke tengah. Itu saja urutannya. Tidak ada jurus kedua sampai kau lulus ujian bulan pertama. Tidak ada tenaga dalam. Tidak ada langkah ringan. Yang ada hanya kaki, napas, dan tangan yang tidak bergetar.”
 
-Guo Ping mengangkat bahu. "Karena ranjang kita bersebelahan. Orang akan sering melihat kita bersama. Kalau kau melanggar aturan, aku juga akan ditanyai. Wajahmu juga mengingatkanku pada adikku di rumah."
+Qian menerima pedang kayu lurus dari tangannya.
 
-Setelah makan, Fang Lie membagi tugas malam.
+Pedang itu lebih ringan daripada palu tambangnya, tetapi gagang kayunya kasar dan kayunya sudah tua. Serat kayu di dekat gagang pedang itu menonjol keluar seperti duri halus.
 
-Qian mendapat tugas menyapu halaman latihan, memikul dua ember air untuk dibuang ke parit, dan mengelap lantai aula pedang setelah latihan selesai. Semua murid luar mendapat tugas yang sama; tidak ada tugas khusus untuk Qian. Ia bekerja sampai bulan naik, dengan tangan kapalan memegang sapu lidi, punggung sakit, dan kaki lelah. Tetapi itu bukan kerja tambang: tidak ada debu hitam di udara, tidak ada langit-langit batu di atas kepalanya, dan ia bisa melihat bintang. Selama enam bulan di tambang Qian hanya melihat langit sebentar setiap pagi dan sore; sekarang ia melihat langit malam dari halaman sekte.
+Qian menusuk lurus untuk pertama kali.
 
-Fang Lie kemudian memeriksa halaman sebelum tidur. Daun kering masih menumpuk di sudut aula pedang. “Selesaikan sebelum lonceng fajar,” katanya kepada Qian. “Jika belum selesai, kau berlari dua putaran tambahan sebelum latihan.” Qian mengambil sapu lidinya lagi. Guo Ping membantunya tanpa disuruh. Keduanya menyapu daun ke satu tumpukan, lalu memikul dua ember air terakhir ke parit. Di jalan gelap dekat parit, sepatu Qian terpeleset pada batu basah. Ember di bahunya miring, dan airnya tumpah ke lengan bajunya. Qian menahan ember itu dengan kedua tangan dan tidak menjatuhkannya. Di bawah kakinya ada tangga batu yang menurun ke parit. Jika ia terpeleset sekali lagi, kakinya bisa patah dan latihan besok selesai untuknya. Setelah ember terakhir diletakkan, lonceng fajar berbunyi dari menara. Fang Lie melihat halaman yang bersih dan hanya mengangguk.
+Serat kayu yang menonjol itu masuk ke luka terbuka di telapak tangannya dan merobeknya lebih lebar. Darah segar mengalir dari luka itu ke gagang pedang dan menetes ke tanah halaman latihan.
 
-Di dalam barak, murid luar lain berbisik dan tertawa pelan. Qian mendengar suara-suara itu dari halaman. Ia tetap berdiri sebentar dengan sapu di tangan, lalu melanjutkan pekerjaannya sampai halaman bersih.
+Qian menggenggam gagang itu lebih kuat supaya pedangnya tidak jatuh. Jika pedang kayu jatuh dari tangan murid luar pada hari pertama, Fang Zheng mencatat tangan itu belum layak memegang senjata selama sebulan penuh.
 
----
+Fang Zheng melihat darah menetes. Ia tidak menghentikan latihan.
 
-Latihan pertama dimulai sebelum fajar berikutnya.
+“Balut nanti,” kata Fang Zheng. “Ujian tidak menunggu tanganmu sembuh. Genggam yang benar, darahmu sendiri yang mengingatkannya.”
 
-Halaman latihan masih dingin. Kabut tipis menutupi batu-batu halaman.
+Qian menyelesaikan tusukan pertamanya dengan tangan berdarah. Di seberang halaman, Guo Ping sedang meniru gerakan yang sama dengan kaki kanan lebih dulu dan langsung diketuk tongkat Fang Zheng.
 
-Sekitar dua puluh murid luar berdiri dalam barisan dengan umur berbeda-beda; ada yang lebih tua dari Qian dan ada yang seusia dengannya.
+Malam itu, ketika Qian membentangkan tikar tipisnya di barak murid luar, Fang Lie menempelkan selembar kertas daftar baru di papan dekat pintu barak. Daftar itu berisi nama-nama murid luar baru dan tugas mereka besok pagi.
 
-Seorang instruktur bernama Fang Zheng berjalan di depan barisan.
+Nama Qian ada di baris paling bawah daftar itu.
 
-Fang Zheng adalah lelaki yang lebih tua, berjenggot pendek beruban dan memegang tongkat kayu untuk mengetuk kaki murid yang salah posisi. Ia tidak berteriak; ia hanya mengetuk, dan murid itu segera memperbaiki kakinya.
+Di samping nama Qian, Fang Lie telah menulis tiga kata dengan kuas kecilnya: Cadangan Tambang.
 
-Fang Zheng memegang pedang kayu.
+Qian menatap tiga kata itu lama sekali. Ia bertanya kepada Guo Ping yang tidur di tikar sebelahnya, “Cadangan tambang itu artinya apa?”
 
-"Ini pedang latihan," katanya. "Pedang asli hanya diberikan kepada murid dalam. Murid luar yang tidak lulus ujian satu bulan akan dikembalikan ke tambang."
+Guo Ping membuka mata setengah. “Artinya kau bisa dipanggil balik ke tambang kapan saja sekte butuh badan. Bukan tugas halaman. Bukan tugas aula. Tugas tambang.”
 
-Barisan mendadak senyap.
+Qian menatap balutan berdarah di telapak tangannya dan tiga kata di papan daftar itu.
 
-Fang Zheng memperagakan Jurus Pertama Pedang Lingjian.
+Promosi itu bukan jalan keluar dari tambang.
 
-Gerakannya sederhana. Pedang kayu menusuk lurus ke depan. Lalu pedang itu terangkat menebas miring ke arah diagonal. Lalu pedang itu kembali ke posisi tengah.
-
-Satu. Dua. Tiga. Kembali.
-
-Fang Zheng mengulanginya tiga kali. Murid-murid luar menonton dengan serius.
-
-Qian juga menonton. Ia sudah pernah melihat gerakan serupa dari jauh. Selama enam bulan bekerja di tambang, dari halaman tambang ia melihat murid sekte berlatih di halaman atas. Ia tidak mendekat. Ia hanya melihat dan mengingat.
-
-Sekarang instruktur itu melakukan gerakan yang sama di depannya.
-
-Fang Zheng berkata, "Sekarang giliran kalian. Ambil pedang kayu."
-
-Semua murid luar mengambil pedang kayu. Qian juga mengambil satu.
-
-Pedang kayu itu lebih berat dari yang Qian bayangkan. Ujungnya tumpul, pegangan kayunya kasar, dan tangan Qian yang kapalan terasa perih memegangnya. Qian melakukan gerakan pertama: tusuk lurus. Lalu tebas diagonal. Lalu kembali ke tengah.
-
-Kakinya salah posisi. Fang Zheng mengetuk pergelangan kaki Qian dengan tongkat kayu.
-
-"Perbaiki," kata Fang Zheng.
-
-Qian memperbaiki kakinya dan mengulang gerakan itu: tusuk lurus, tebas diagonal, kembali ke tengah. Kali ini gerakannya benar.
-
-Pada ulangan berikutnya, sebatang serat kayu kecil mencuat dari tepi pedang Qian. Serat itu menggores telapak tangannya ketika ia menggenggam gagang. Darah tipis muncul di kulit yang kapalan dan menetes ke gagang kayu. Fang Zheng melihat darah itu, tetapi ia tidak menghentikan latihan. “Balut nanti,” katanya. “Ujian tidak menunggu tanganmu sembuh.” Qian menurunkan pedang itu. Fang Zheng menghampirinya dan memeriksa gagang pedang dengan jarinya.
-
-Fang Zheng berhenti di depan Qian. Ia menatap Qian cukup lama.
-
-Fang Zheng berkata, "Kau pernah melihat jurus ini sebelumnya."
-
-"Benar, Instruktur," jawab Qian. "Saya melihatnya dari tambang. Saya melihatnya dari jauh."
-
-Fang Zheng mengangguk sekali. "Kau mengingat gerakan yang pernah kau lihat. Sekarang lakukan gerakan itu dengan benar di halaman ini."
-
-Semua murid luar melanjutkan latihan sampai matahari naik.
-
-Qian mengulang gerakan yang sama lebih dari seratus kali. Bahu kanannya panas. Telapak tangannya perih. Tetapi ia tidak berhenti.
-
-Setelah latihan selesai, murid luar kembali ke barak untuk makan malam ringan.
-
-Qian tidak langsung tidur. Ia mengambil pedang kayunya dan berjalan kembali ke halaman latihan yang sudah kosong. Bulan baru naik di halaman yang sepi itu; hanya ada bunyi air di parit. Qian berdiri di tengah halaman dan melakukan Jurus Pertama sekali lagi.
-
-Tusuk lurus.
-Tebas miring.
-Kembali ke tengah.
-
-Kakinya masih salah. Ia mengulang lagi.
-
-Tusuk lurus.
-Tebas miring.
-Kembali ke tengah.
-
-Peluh turun di punggungnya. Bahunya sakit. Telapak tangannya perih oleh pegangan kayu yang kasar.
-
-Tetapi Qian terus berlatih.
-
-Enam bulan lalu, pedang adalah barang yang dilarang ia sentuh. Sekarang pedang kayu itu ada di tangannya. Pedang itu bukan miliknya. Pedang itu tetap harus dikembalikan ke rak senjata setiap malam.
-
-Qian tetap berlatih.
-
-Ia berlatih sampai Fang Zheng muncul di ujung halaman dengan lampu minyak di tangannya. Qian baru menyadari keberadaan instruktur itu ketika cahaya lampu minyak bergerak di ujung halaman.
-
-"Ke barak," kata Fang Zheng. "Murid yang memaksakan diri di malam pertama biasanya sakit di minggu pertama."
-
-Qian menunduk. "Baik, Instruktur."
-
-Ia mengembalikan pedang kayu itu ke rak. Lalu ia berjalan ke barak dengan langkah lelah.
-
-Pada sore hari berikutnya, seorang pemuda berjubah biru tua berjalan melintasi ujung halaman latihan.
-
-Pemuda itu memakai jubah biru tua yang sangat bersih, dengan sulaman perak di kerah dan mansetnya. Rambutnya disanggul rapi dengan mahkota giok pucat, dan di pinggangnya tergantung pedang mahal bergagang berukir giok. Wajahnya tampan dan bersih.
-
-Fang Zheng berbisik kepada Qian tanpa menoleh.
-
-"Itu Luo Tian. Putra Pemimpin Sekte. Ia hanya lewat untuk memeriksa halaman."
-
-Qian menoleh sebentar. Pemuda itu berjalan terus tanpa berhenti. Ia tidak menatap murid luar mana pun secara khusus. Ia berbicara dengan seorang murid dalam di sampingnya, lalu masuk ke aula pedang.
-
-Guo Ping berdiri di samping Qian. Ia berbisik pelan, "Jangan menatapnya terlalu lama. Itu putra pemimpin sekte."
-
-Qian menurunkan pandangannya ke pedang kayu di tangannya.
-
-Ia hanya tahu satu hal: dalam satu bulan, semua murid luar harus lulus ujian Jurus Pertama Pedang Lingjian. Jika gagal, murid itu akan dikirim kembali ke tambang, bukan tambang biasa, melainkan shaft terdalam. Qian memegang pedang kayunya erat-erat. Ia harus berlatih setiap hari sampai ujian tiba dan tidak boleh gagal, karena ia memikirkan shaft terdalam itu, debu hitamnya, lorong sempitnya, dan ayah ibunya yang mati di sana. Apa pun yang terjadi, ia harus lulus.
-
-Qian menatap pedang kayunya. Serat kecil di tepi pedang itu terasa kasar di bawah ibu jarinya. Besok serat itu bisa patah saat ia menebas.
-
----
-
-*Bersambung — Bab 3: Pedang Kayu*
+Promosi itu adalah cara sekte menyimpan badannya di tempat yang lebih dekat untuk dipakai lagi.
