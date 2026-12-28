@@ -1,12 +1,12 @@
 # Bab 2 — Dipilih Sekte
 
-Tuan Zhou tidak mengizinkan Qian menandatangani kertas promosinya dengan tangan yang berdarah.
+Tuan Zhou tidak membiarkan Qian membubuhkan cap ibu jari sebelum telapak tangannya dibalut.
 
-Bukan karena Tuan Zhou peduli pada luka Qian. Tuan Zhou membalut telapak tangan Qian dengan kain bersih karena tinta cap ibu jari yang bercampur darah akan mengotori buku besarnya, dan buku besar yang kotor membuat Sekte Lingjian menolak membayar jatah makan tambang bulan itu.
+Ia tidak melakukannya karena peduli pada luka Qian. Tinta cap yang bercampur darah bisa mengotori buku besar, dan catatan yang kotor dapat menjadi alasan bagi Sekte Lingjian untuk menolak pembayaran jatah makan tambang.
 
-“Balut dulu,” kata Tuan Zhou. “Capnya harus rapi. Kalau cap jempolmu buram, catatan utangmu tidak sah di mata sekte dan kamu tetap jadi buruh tambang. Kalau capnya jelas, kamu resmi jadi murid luar. Jadi pilih yang bersih.”
+“Balut dulu. Capnya harus terbaca. Kalau cap ibu jarimu buram, perjanjian ini bisa ditolak dan kamu tetap menjadi buruh tambang. Kalau jelas, kamu resmi menjadi murid luar.”
 
-Qian duduk di kursi kayu di depan meja Tuan Zhou. Di atas meja itu terbentang perjanjian murid luar Sekte Lingjian. Kertasnya tebal dan lebih bersih daripada kertas daftar makan tambang. Di paling bawah perjanjian itu ada satu kotak kosong untuk cap ibu jari.
+Qian duduk di kursi kayu di depan meja. Perjanjian murid luar Sekte Lingjian terbentang di hadapannya. Kertasnya tebal, jauh lebih bersih daripada lembar daftar makan tambang. Sebuah kotak kosong di bagian bawah disediakan untuk cap ibu jari.
 
 Yan Qingshan berdiri di samping meja dengan tangan terlipat di belakang punggung. Dua murid sekte berdiri di dekat pintu dengan pedang di pinggang. Hu Biao tidak ada di ruangan itu. Qian bisa mendengar suara cambuk Hu Biao memukul udara dari halaman timbangan ketika mandor itu menggiring buruh-buruh Shaft Lima masuk ke lorong mereka.
 
@@ -20,7 +20,7 @@ Qian menatap Tuan Zhou. “Bunga tambang itu berapa per bulan?”
 
 Ruangan itu berbau tinta, kertas tua, dan keringat Qian sendiri. Di luar, matahari sudah tinggi. Qian bisa mendengar bunyi tempa dari bengkel tambang dan teriakan mandor yang jauh.
 
-“Kalau saya tidak mencap, saya tetap di irisan tipis Shaft Tujuh?” tanya Qian.
+“Kalau saya tidak mencap, saya tetap di lorong cabang bawah di Shaft Tujuh?” tanya Qian.
 
 “Ya,” jawab Yan Qingshan. “Dan Hu Biao yang mengaturmu di sana, seperti pagi ini.”
 
@@ -36,27 +36,27 @@ Lalu Yan Qingshan berkata, “Cukup. Namanya terbaca.”
 
 Tuan Zhou menulis tanggal di samping cap itu. Ia mencoret nama keluarga Chen dari daftar buruh tambang dengan dua garis lurus tinta hitam. 
 
-Qian menanggalkan dua keping kayu nama orang tuanya dari lehernya.
+Qian melepaskan dua keping kayu bertuliskan nama orang tuanya dari leher.
 
 Kedua keping kayu itu tergantung pada tali rami yang sudah tua. Di keping yang satu tertulis nama ayahnya, Chen Shou. Di keping yang lain tertulis nama ibunya, Liu Mei. Keduanya mati enam bulan lalu dalam runtuhan di Shaft Tujuh, dan sejak itu Qian menggantung keping-keping itu di lehernya supaya ia tidak lupa untuk siapa ia bekerja.
 
 Dalam ingatan Qian, ayahnya lelaki bertangan besar. Bahu ayahnya lebar oleh kerja tambang seumur hidup; kepalanya selalu tertunduk saat berjalan di dalam rumah kontrakan mereka yang sempit, bukan karena sedih, tetapi karena terbiasa menunduk di lorong rendah shaft. Suaranya rendah dan jarang meninggi. Ayahnya mengajari Qian ritme memukul pahat dengan mengetukkan sendok ke mangkuk makan — satu ketukan untuk memecah batu, satu ketukan untuk bernapas. Kemeja abu-abu kebesaran yang sekarang dipakai Qian adalah kemeja ayahnya, dan setiap kali lengan yang terlalu panjang itu digulung tiga kali, Qian mengulang gerakan ayahnya tanpa sadar. Ibunya, Liu Mei, diingat Qian sebagai perempuan yang lebih kecil dan lebih tegak daripada kebanyakan istri buruh. Rambut hitamnya selalu disanggul rapat dengan jepit kayu. Tangannya ramping tetapi kuat; ia bisa memikul dua ember air melewati jalan tambang tanpa menumpahkannya. Ia adalah orang yang melanggar peraturan shift malam untuk membawakan air kepada suaminya — pelanggaran kecil yang membunuhnya bersama runtuhan itu. Dalam ingatan Qian, ibunya tidak menangis saat pamit bekerja; ia hanya merapikan kerah kemeja suaminya, mengambil embernya, dan berjalan ke mulut shaft.
 
-Tuan Zhou mengambil keping-keping itu dari tangan Qian dan memasukkannya ke laci terkunci di mejanya.
+Tuan Zhou mengambil kedua keping itu, lalu menyimpannya di dalam laci meja yang terkunci.
 
-“Ini aturan murid luar,” kata Tuan Zhou. “Buruh tambang membawa tanda nama keluarga, sedangkan murid sekte membawa nama sekte. Mulai hari ini kamu tidak lagi membawa dua nama orang mati itu; kamu membawa nama Sekte Lingjian.”
+“Itu aturan murid luar. Buruh tambang membawa tanda nama keluarga, sedangkan murid sekte membawa nama sekte. Mulai hari ini, kamu tidak boleh lagi membawa tanda nama orang tuamu.”
 
 Qian menatap laci yang terkunci itu.
 
 “Suatu hari saya akan mengambilnya kembali,” kata Qian.
 
-Tuan Zhou tidak menjawab. Ia sudah membuka halaman buku besar yang lain dan menulis daftar barang yang harus dikembalikan Qian ke tambang: palu pendek, pahat, keranjang anyaman, dan sendal jerami cadangan. Qian menyerahkan semuanya kepada Hu Biao di gudang alat sebelum matahari bergeser ke tengah langit.
+Tuan Zhou tidak menjawab. Ia sudah membuka halaman buku besar yang lain dan menulis daftar barang yang harus dikembalikan Qian ke tambang: palu pendek, pahat, keranjang anyaman, dan sandal jerami cadangan. Qian menyerahkan semuanya kepada Hu Biao di gudang alat sebelum matahari bergeser ke tengah langit.
 
-Hu Biao menerima palu Qian dengan tangan yang sama yang pagi tadi menekan timbangan. Mandor itu membolak-balik palu itu dan berkata, “Palu yang bagus. Sayang kamu naik kelas. Irisan tipis akan kehilangan buruh terbaiknya, jadi kuotanya dibagi ke anak-anak lain mulai besok. Kalau mereka sampai kurang setoran, itu salahmu.”
+Hu Biao menerima palu Qian dengan tangan yang sama yang pagi tadi menekan timbangan. Mandor itu membolak-balik palu itu dan berkata, “Palu yang bagus. Sayang kamu naik kelas. Lorong cabang bawah akan kehilangan buruh terbaiknya, jadi kuotanya dibagi ke anak-anak lain mulai besok. Kalau mereka sampai kurang setoran, itu salahmu.”
 
-Qian tidak menjawab. Ia sudah mengingat kalimat itu juga.
+Qian tidak menjawab. Ia mengingat ancaman itu.
 
-Di gerbang tambang, gerobak murid luar Sekte Lingjian menunggu dengan dua kuda kurus dan seorang pengemudi tua yang tidak banyak bicara. Qian naik ke bangku penumpang dengan pakaian yang sama: kemeja rami abu-abu kebesaran warisan ayahnya, celana bertambal di lutut, dan sendal jerami yang diikat kawat tipis. Dua keping kayu di lehernya sudah tidak ada. Tali rami yang tadinya menggantungkan keping-keping itu masih melingkar kosong di lehernya, dan Qian belum membuangnya.
+Di gerbang tambang, gerobak murid luar Sekte Lingjian menunggu dengan dua kuda kurus dan seorang pengemudi tua yang tidak banyak bicara. Qian naik ke bangku penumpang dengan pakaian yang sama: kemeja rami abu-abu kebesaran warisan ayahnya, celana bertambal di lutut, dan sandal jerami yang diikat kawat tipis. Dua keping kayu di lehernya sudah tidak ada. Tali rami yang tadinya menggantungkan keping-keping itu masih melingkar kosong di lehernya, dan Qian belum membuangnya.
 
 Gerobak itu melewati mulut Shaft Tujuh ketika keluar dari halaman tambang.
 
@@ -108,7 +108,7 @@ Ia lelaki pertengahan umur dengan sanggul hitam yang rapi, jubah abu-abu yang se
 
 Fang Lie menatap balutan tangan Qian. “Luka tambang atau luka malas?”
 
-“Luka tambang,” jawab Qian. “Batu runtuh di irisan tipis pagi ini. Kuku saya terangkat. Telapak saya robek.”
+“Luka tambang,” jawab Qian. “Batu runtuh di lorong cabang bawah pagi ini. Kuku saya terangkat. Telapak saya robek.”
 
 Fang Lie membuka buku daftarnya dan menulis sesuatu. “Makanmu hari ini separuh. Tangan yang robek tidak boleh memegang mangkuk penuh di hari pertama. Besok kamu nilai sendiri apakah tanganmu mau bekerja dengan pedang kayu.”
 
@@ -156,4 +156,4 @@ Guo Ping membuka mata setengah. “Artinya, kapan pun sekte membutuhkan orang, k
 
 Qian menatap balutan berdarah di telapak tangannya, lalu membaca lagi tiga kata di papan daftar itu.
 
-Promosi ini bukan jalan keluar dari tambang. Sekte hanya memindahkannya ke markas supaya kalau sewaktu-waktu mereka butuh tenaga untuk tambang atau pengawalan bijih, Qian bisa langsung disuruh kembali — tanpa perlu berdebat dengan keluarganya, karena ia memang tidak punya siapa-siapa untuk itu.
+Penerimaan ini belum membebaskannya dari tambang. Sekte hanya memindahkannya ke markas agar dapat memanggilnya kembali kapan pun membutuhkan tenaga untuk bekerja di tambang atau mengawal bijih. Tidak ada keluarga yang bisa mengajukan keberatan atas namanya.
