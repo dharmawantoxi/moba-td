@@ -64,7 +64,7 @@ Fang Zheng memperagakan Jurus Kedua satu kali dengan lambat, tanpa tongkat dan t
 
 Qian mengulang urutan itu dalam hati sampai setiap gerakan dan pergantian napasnya dapat diingat.
 
-Ia mempraktikkan gerakan itu dengan pedang kayunya sendiri di sudut halaman ketika murid-murid lain berlatih dengan pedang besinya masing-masing. Pedang kayu bengkok cadangan dari rak senjata itu melengkung lagi ketika menebas, tetapi Qian tidak peduli. Yang penting baginya bukan pedang kayunya hari ini. Yang penting adalah kakinya mengingat urutan Jurus Kedua sebelum Cheng Yu selesai menulis catatannya di sisi halaman.
+Ia mempraktikkan gerakan itu dengan pedang besi latihannya sendiri di sudut halaman ketika murid-murid lain berlatih. Berat pedang itu membuat tebasan mendatarnya lebih lambat daripada gerakan tangan kosong yang diperagakan Fang Zheng, tetapi Qian menjaga arah bilah dan posisi kakinya. Ia mengulang urutan gerakan sampai dapat menyelesaikannya tanpa melihat murid lain.
 
 Cheng Yu menulis. Penanya bergerak pelan di atas kertas daftar yang tergantung di papan kayu kecil di tangannya. Setiap beberapa menit, ia menoleh ke arah kelompok latihan dan menulis lagi.
 
