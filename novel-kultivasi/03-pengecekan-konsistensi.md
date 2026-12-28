@@ -285,3 +285,6 @@ Hasil cek: lulus / diperbaiki
 ```
 
 Jika hasil cek adalah "diperbaiki", tulis perbaikan apa yang dilakukan di log audit Bagian 7.
+
+
+30. **Kontradiksi kesinambungan Bab 2–4 diperbaiki.** Pedang kayu yang diterima Qian pada latihan pertamanya di Bab 2 kini ditetapkan sebagai pedang bengkok, sesuai latihan dua puluh hari pertama yang dijelaskan di Bab 3. Pada hari kedua puluh, Fang Zheng baru membagikan pedang lurus; ketika He Yong mengambilnya, Qian kembali memakai pedang bengkok yang sama, bukan pedang cadangan yang tidak pernah diperkenalkan. Rentang lari pagi Bab 3 diselaraskan menjadi dua puluh hari, sehingga kejadian hari kedua puluh dan ujian delapan hari kemudian tepat jatuh pada hari kedua puluh delapan. Mekanika tugas air diperjelas: Qian memakai pikulan bambu di bahu kiri, menstabilkannya dengan tangan kiri, dan tidak mengandalkan telapak kanan yang terluka; tangan kiri juga disebut langsung ketika ia menarik Guo Ping. Lokasi pedang lurus saat diambil kembali pada Bab 4 disamakan dengan Bab 3, yaitu sisi tikar Qian. Riwayat He Yong diperjelas: dua kegagalan ujiannya terjadi sebelum cedera lutut, lalu ia menjalani perawatan berbulan-bulan dan dibatasi pada pekerjaan halaman. Fakta utama, hasil ujian, serta urutan kejadian tidak diubah.
