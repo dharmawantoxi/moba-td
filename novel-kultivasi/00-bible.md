@@ -87,7 +87,7 @@ Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaika
 | 8 | Yin Jin | Tenaga tersembunyi — tenaga dipadatkan & dikendalikan |
 | 9 | Dian Feng | Puncak — wuxia tertinggi manusia fana |
 
-Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan di ±Bab 100 pada kisaran masa akhir Lapis 4–5; jalan bangkitnya sesudah itu adalah inti era jianghu yang panjang.
+Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan di ±Bab 100 pada kisaran masa akhir Lapis 4–5; jalan bangkitnya setelah itu adalah inti era jianghu yang panjang.
 
 ## 7. Sistem Xianxia — Tahap Sanskrit Buatan
 
@@ -125,7 +125,7 @@ Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekal
 1. **Harga diri tersentuh.** Qian memenangkan Turnamen Tujuh Sekte dan mengalahkan Shen Qingyuan, pendekar muda terkenal yang didukung dan dibanggakan Luo Tian. Nama Qian meledak di hadapan para sekte, dan Luo Tian terlihat kalah bersaing di depan jianghu.
 2. **Manual yang diinginkan direbut lebih dulu.** Hadiah kemenangan adalah akses sah kepada manual/harta sekte yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan memperoleh pengakuan ayahnya. Dari sudut pandang Luo Tian, Qian mengambil tempat yang seharusnya menjadi miliknya.
 3. **Tekanan suksesi ayahnya.** Para tetua mulai membandingkan Qian dengan Luo Tian. Pemimpin sekte menekan Luo Tian di balik layar untuk membuktikan diri sebagai pewaris. Setiap pujian kepada Qian terasa seperti teguran kepada Luo Tian.
-4. **Kejadian berulang sesudah turnamen.** Qian menerima tugas, pujian, dan kepercayaan yang semula diharapkan Luo Tian. Rasa malu itu berulang, bukan hanya satu kekalahan.
+4. **Kejadian berulang setelah turnamen.** Qian menerima tugas, pujian, dan kepercayaan yang semula diharapkan Luo Tian. Rasa malu itu berulang, bukan hanya satu kekalahan.
 5. **Fitnah berat sebagai jalan menyingkirkan.** Luo Tian masuk ruang dalam perpustakaan untuk mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya, lalu Luo Tian membunuh tetua itu. Luo Tian memakai catatan akses sah Qian untuk mengalihkan tuduhan. Orang-orangnya bersaksi palsu bahwa Qian yang keluar dari ruang dalam. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte. Itu bukan ledakan emosi sesaat, melainkan cara terakhir Luo Tian menyingkirkan ancaman yang terus tumbuh. Tuduhan ini berat karena hukumannya berat: dantian Qian dihancurkan.
 
 Urutan emosi Luo Tian harus bertahap: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkan. Qian sendiri tidak merebut apa pun secara jahat dan tidak bersalah. Fitnah Luo Tian berhasil karena latar belakang tambang Qian membuat tidak ada yang berani membelanya.
@@ -140,7 +140,7 @@ Musuh langsung Qian pada awal cerita bukan Luo Tian, melainkan orang-orang yang 
 
 Pola penipuan timbangan yang sama muncul lagi di gudang tempa Tieyuan pada Bab 6, dilakukan penerima bijih dengan ibu jari yang sama. Qian menolak menandatangani kertas serah yang kurang 40 jin dan memaksa penimbangan ulang. Sejak itu namanya dicatat di gudang sebagai pengawal yang merepotkan dan akan pertama ditanyai jika bijih kurang pada tugas berikutnya.
 
-Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, buku Tuan Zhou, ibu jari penerima gudang, catatan Cheng Yu — adalah benih revenge yang baru meledak sesudah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama sesudah pengkhianatan besar menimpanya.
+Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, buku Tuan Zhou, ibu jari penerima gudang, catatan Cheng Yu — adalah benih revenge yang baru meledak setelah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama setelah pengkhianatan besar menimpanya.
 
 ### Pemimpin Sekte Lingjian
 
@@ -158,7 +158,7 @@ Ringkas, versi rinci ada di roadmap:
 2. Promosi gelap karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Tetapi promosi itu bukan hadiah bersih. Kertas seleksinya sudah ditulis sebelum penimbangan hari itu; sekte membutuhkan badan baru untuk tambang dan pengawalan bijih dari kuota yang wajib dipenuhi tambang. Alasan Qian dipilih disebut terang-terangan dalam surat Yan Qingshan: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian. Di daftar sekte ia diklasifikasikan sebagai Cadangan Tambang dan aset pengawal bijih, dan tidak boleh naik ke aula dalam sebelum hutangnya lunas. Qian tidak mencuri apa pun; ia dipilih karena kerjanya, lalu ditahan oleh hutang dan klasifikasinya.
 3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
 4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
-5. Dendam Luo Tian tumbuh berlapis sesudah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
+5. Dendam Luo Tian tumbuh berlapis setelah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
 6. Di **±Bab 100**, dantian Qian dihancurkan sebagai hukuman.
 7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan di pelarian itu ia bertemu Xie San.
 
@@ -169,18 +169,19 @@ Ringkas, versi rinci ada di roadmap:
 - **Siapa dia:** Kultivator jatuh buronan dari Saptaloka yang kultivasinya hancur sebagian. Buronannya terkait misteri segel Saptaloka (*usulan bible: ia melarikan diri setelah membantu/meretakkan segel antar-lapis, dan Saptaloka memburunya karena ia tahu asal-usul susunan tujuh langit*).
 - **Kondisi mental:** Rusak setelah jatuh dari langit. Bicara dan perilakunya tidak menentu; ia bisa brilian sesaat lalu hilang akal.
 - **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan (±Bab 100).
-- **Peran sesudah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Karena itu Qian tetap berjalan sendirian.
+- **Peran setelah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Karena itu Qian tetap berjalan sendirian.
 - **Ajaran:** **Napas xianxia yang terdegradasi**, disesuaikan agar tubuh wuxia Qian yang dantiannya hancur bisa bangkit dan mendaki jianghu lagi.
 - **Fungsi jangka panjang:** Suara dan ingatan ajarannya menemani Qian sampai puncak wuxia, lalu menjadi benih transisi ke Saptaloka. Kebenaran Devan adalah salah satu misteri utama yang ditutup di Langit Ketujuh.
 
 ## 12. Format Penulisan
 
 - 2000–3000 kata per bab.
-- Bahasa jelas tetapi mengalir, dengan tata bahasa dan gaya penulisan seperti novel Harry Potter: kalimat pendek boleh ada untuk kejutan, kalimat lebih panjang boleh ada untuk menggambarkan tempat dan gerakan.
+- Bahasa Indonesia resmi (baku) yang tetap mengalir dan natural: seluruh prosa dan dialog memakai kata dan kalimat baku — tidak, sudah, hanya, akan, untuk, melainkan, tetapi — tanpa slang atau singkatan lisan seperti "nggak", "cuma", "bakal", dan "buat". Kata ganti orang pertama adalah "saya" dan orang kedua adalah "kamu" (kepada atasan tetap memakai sebutan Pak/Tuan); hindari "aku", "kau", dan imbuhan lisan. Bahasa resmi di sini bukan bahasa kaku tahun 1970-an: kalimat tetap utuh dan beragam panjangnya, tanpa telegram, tanpa kata arkais, dan tanpa kiasan. Kalimat pendek hanya untuk perintah, teriakan, dan catatan tertulis.
 - Nama tokoh tidak diulang pada setiap kalimat. Kata ganti seperti "ia" dan "dia" boleh dipakai jika orangnya sudah jelas dari kalimat sebelumnya.
 - Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
 - Kemunculan pertama setiap tokoh bernama wajib dijelaskan di dalam prosa babnya sendiri: ciri visual khas dan sifat/cara bertindaknya dari `02-rupa-tokoh.md`. Panduan rupa adalah acuan penulis, bukan pengganti deskripsi di bab. Kemunculan berikutnya cukup membawa satu ciri khas yang berulang (pakaian, bekas luka, kebiasaan) agar pembaca mengenali tokohnya tanpa membuka dokumen lain.
-- Dilarang kiasan sulit, perumpamaan yang membingungkan, dan maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
+- Tanpa kiasan sama sekali di seluruh prosa dan dialog: dilarang metafora, simile/perumpamaan, dan idiom figuratif (misalnya "keputusan yang dibayar kaki"). Rupa, bunyi, gerak, perasaan, dan akibat harus dijelaskan harfiah dan langsung. Perbandingan harfiah tentang kejadian nyata yang sama (misalnya "seperti pagi ini" atau "seperti yang baru saja diajarkan Qian") boleh dipakai, tetapi perbandingan dengan benda, makhluk, atau gambaran lain harus diganti dengan penjelasan langsung.
+- Dilarang maksud tersembunyi yang mengharuskan pembaca menebak siapa, di mana, atau mengapa.
 - Alasan ucapan dan tindakan tokoh tetap ditulis langsung.
 - Setiap bab wajib mempunyai bahaya nyata, harga atau kehilangan, aksi fisik, dan intrik atau pertanyaan yang belum terjawab. Adegan harian yang tidak mengubah nasib tokoh harus dipotong atau diberi tekanan.
 - Setiap bab berakhir dengan kaitan ke bab berikut (konflik, ancaman, penemuan, atau keputusan).
