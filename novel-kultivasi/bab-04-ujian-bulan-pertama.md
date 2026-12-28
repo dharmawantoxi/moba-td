@@ -62,7 +62,7 @@ Ketika namanya dipanggil pada urutan keenam belas, Qian maju ke tengah halaman.
 
 Guo Ping sudah lulus pada urutan kesebelas dengan kaki kirinya yang sekarang melangkah lebih dulu tanpa diingatkan lagi. Anak itu terlihat di sisi halaman dengan bahu masih naik-turun karena napas yang belum teratur, dan ia mengacungkan jempol kepada Qian dengan gerakan kecil yang hampir tidak terlihat.
 
-Qian mengangkat pedang kayu lurusnya. Pedang itu bukan pedang bengkok cadangan yang dipakainya selama delapan hari terakhir. Pedang lurus ini adalah pedang yang sama yang diambil He Yong darinya pada hari-hari sebelumnya, dilempar He Yong ke tikarnya semalam, dan diambil kembali Qian dari dekat tikar He Yong tengah malam tadi tanpa suara.
+Qian mengangkat pedang kayu lurusnya. Pedang itu bukan pedang kayu bengkok yang dipakainya selama dua puluh hari pertama dan kembali dipakainya selama delapan hari terakhir. Pedang lurus ini adalah pedang yang sama yang diambil He Yong darinya pada hari kedua puluh, dilempar He Yong ke sisi tikarnya, lalu diambil kembali Qian dari sisi tikarnya sendiri tengah malam tadi tanpa suara.
 
 Qian menusuk lurus.
 
