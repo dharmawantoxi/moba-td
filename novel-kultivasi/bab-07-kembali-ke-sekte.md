@@ -40,7 +40,7 @@ Seorang anak kecil berusia sekitar tujuh tahun berlari keluar dari gang sempit s
 
 Pengemudi menarik tali kuda dengan kuat sampai kuda itu berhenti mendadak, hanya selangkah di depan anak kecil itu. Anak itu membelalakkan mata, lalu berlari kembali ke gang.
 
-Ibu anak itu keluar dari gang dan menarik tangan anaknya. “Maaf,” katanya kepada pengemudi. “Dia tidak melihat.”
+Ibu anak itu menyusul dari dalam gang dan meraih tangannya. “Maaf,” katanya kepada pengemudi. “Dia tidak melihat.”
 
 Pengemudi itu mengangguk. “Tidak apa-apa. Lain kali jangan lari ke jalan yang dipakai gerobak.”
 
