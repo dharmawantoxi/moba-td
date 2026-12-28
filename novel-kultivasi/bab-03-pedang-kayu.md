@@ -2,7 +2,7 @@
 
 Lari pagi murid luar Sekte Lingjian berlangsung di lereng curam di belakang barak. Jalurnya berupa tanah berbatu yang menanjak dan berbelok di tepi parit. Rumput pendek tumbuh di sela batu dan masih basah oleh embun pagi. Parit di sisi kiri jalur itu cukup dalam; dasar parit dipenuhi batu runtuh, sebagian sebesar kepalan tangan dan sebagian hampir sebesar kepala manusia. Fang Zheng pernah menunjukkan tulang kering seorang murid luar yang patah setelah tergelincir di tikungan tersebut. Tulangnya tidak pernah pulih dengan benar. Murid itu kini berjalan pincang dan hanya diberi tugas menyapu halaman.
 
-Setiap pagi selama dua puluh delapan hari pertama, Qian berlari di lereng itu bersama Guo Ping dan delapan belas murid luar baru lainnya.
+Selama dua puluh hari pertama, Qian berlari di lereng itu setiap pagi bersama Guo Ping dan delapan belas murid luar baru lainnya.
 
 Guo Ping selalu memulai langkah dengan kaki kanan. Kaki kirinya kemudian bergerak terlalu lebar, membuat bahunya miring ke kiri dan kecepatannya berkurang. Kesalahan itu terulang setiap pagi.
 
@@ -16,9 +16,9 @@ Qian lambat karena tubuhnya lebih kecil daripada kebanyakan murid lain. Telapak 
 
 Pada pagi kedua puluh, Qian memutuskan untuk memperlambat langkahnya di tikungan parit supaya Guo Ping tidak jatuh. Akibatnya, Qian sendiri yang berada di paling belakang pada lari pagi itu.
 
-Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan yang sehat dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
+Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan kirinya dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
 
-“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
+“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku tidak akan kuat mengangkatmu keluar dari parit seorang diri dengan tangan kananku yang masih luka ini.”
 
 Guo Ping mengubah urutan langkahnya: kiri, kanan, kiri, kanan. Pada sepuluh langkah pertama, ia beberapa kali hampir kembali ke kebiasaan lama. Setelah seratus langkah, gerakannya mulai teratur. Pada akhir lari pagi itu, Guo Ping tidak lagi menjadi murid paling lambat. Qian berada sendirian di belakang rombongan. Kedua kakinya gemetar dan dadanya terasa sakit setiap kali ia menarik napas dalam udara pegunungan yang dingin.
 
@@ -30,7 +30,7 @@ Siang itu, tugas halaman membawa Qian ke tempat yang lebih berbahaya daripada le
 
 Tugas air mengharuskan murid luar mengambil dua ember penuh dari sumur bawah dan membawanya ke dapur melalui jalan setapak di tepi tebing belakang markas. Jalur itu hanya cukup untuk dua orang berjalan berpapasan dengan susah payah. Dinding batu berada di sisi kanan, sedangkan sisi kiri terbuka ke lereng curam yang berakhir di jurang kecil berisi semak berduri dan batu tajam. Air yang tumpah akan membuat permukaan jalan licin dan membahayakan siapa pun yang melintas.
 
-Qian membawa dua ember itu dengan bahu kirinya. Bahu kanannya masih lebih kuat karena telapak tangan kanannya masih robek. Tali ember yang kasar menggali bahunya dan meninggalkan luka lecet berdarah yang bercampur keringat.
+Qian membawa dua ember dengan pikulan bambu yang bertumpu pada bahu kirinya. Ia menahan bagian depan pikulan dengan tangan kiri agar tidak bergeser, sedangkan tangan kanannya dibiarkan terbuka karena telapak tangannya masih robek. Tali penggantung ember bergesekan dengan bahunya dan meninggalkan luka lecet yang bercampur keringat.
 
 He Yong sudah menunggu di tengah jalan setapak itu. Qian tidak langsung menatap wajahnya. Ia memeriksa tangan kanan He Yong, posisi kedua kakinya, lalu jalur turun menuju jurang di belakang senior itu. Kebiasaan tersebut terbentuk selama enam bulan bekerja di tambang. Sebelum mendengarkan ucapan mandor, Qian selalu memastikan posisi tangan orang itu dan letak jalan keluar.
 
@@ -84,7 +84,7 @@ Qian berbalik cepat. He Yong sudah memegang pedang lurus itu dengan tangan kanan
 
 Qian tidak mengambil pedang itu. Di halaman latihan, ada enam murid luar lain yang menonton. Jika Qian merebut pedang itu dengan paksa, catatannya hari itu akan berbunyi berkelahi dengan senior sebelum ujian. Jika Qian diam, pedangnya hilang sampai ujian.
 
-Ia memilih diam. Ia mengambil pedang kayu bengkok cadangan dari rak senjata dan berlatih dengannya sampai senja. Pedang bengkok itu melengkung setiap kali menusuk, dan setiap lengkungan itu mengirim getaran yang membuka lagi luka di telapak tangannya. Pada tusukan kelima puluh, getaran itu cukup kuat untuk membuat darahnya menetes lagi dari balutan kain.
+Ia memilih diam. Ia mengambil kembali pedang kayu bengkok yang dipakainya selama dua puluh hari pertama, lalu berlatih dengannya sampai senja. Pedang bengkok itu melengkung setiap kali menusuk, dan setiap lengkungan itu mengirim getaran yang membuka lagi luka di telapak tangannya. Pada tusukan kelima puluh, getaran itu cukup kuat untuk membuat darahnya menetes lagi dari balutan kain.
 
 Pada hari kedua puluh, delapan hari sebelum ujian, Qian mendengar namanya disebut di aula belakang.
 
