@@ -124,11 +124,11 @@ Fang Lie menulis lagi di bukunya. Kali ini ia menulis lebih lama.
 
 Setelah itu latihan pertama dimulai di halaman belakang bersama Fang Zheng.
 
-Fang Zheng lebih tua daripada Fang Lie, berjenggot pendek yang sudah beruban dan bermata tenang dan selalu memperhatikan. Di tangan kanannya ada tongkat kayu, dan di tangan kirinya ada pedang kayu lurus. Ia memperagakan Jurus Pertama Pedang Lingjian sekali tanpa bicara: tusuk lurus ke depan, tebas miring ke kanan bawah, lalu kembali ke tengah dengan mata pedang menghadap keluar. Gerakannya sendiri lambat, bersih, dan tepat — ia memperagakan jurus itu dengan gerakan penuh tanpa mengurangi satu langkah pun. Murid luar menghormatinya bukan karena takut, melainkan karena ia tidak pernah mengajarkan sesuatu yang tidak bisa ia lakukan sendiri. Ia juga tidak berteriak dan tidak memuji berlebihan.
+Fang Zheng lebih tua daripada Fang Lie, berjenggot pendek yang sudah beruban dan bermata tenang dan selalu memperhatikan. Di tangan kanannya ada tongkat kayu, dan di tangan kirinya ada pedang kayu bengkok. Ia memperagakan Jurus Pertama Pedang Lingjian sekali tanpa bicara: tusuk lurus ke depan, tebas miring ke kanan bawah, lalu kembali ke tengah dengan mata pedang menghadap keluar. Gerakannya sendiri lambat, bersih, dan tepat — ia memperagakan jurus itu dengan gerakan penuh tanpa mengurangi satu langkah pun. Murid luar menghormatinya bukan karena takut, melainkan karena ia tidak pernah mengajarkan sesuatu yang tidak bisa ia lakukan sendiri. Ia juga tidak berteriak dan tidak memuji berlebihan.
 
 “Ini Jurus Pertama,” kata Fang Zheng. “Tusuk lurus, tebas miring, lalu kembali ke tengah — itu saja urutannya. Jurus kedua belum boleh dipelajari sebelum kamu lulus ujian bulan pertama, dan di tahap ini belum ada tenaga dalam atau langkah ringan. Yang dilatih hanya kaki, napas, dan tangan supaya tidak bergetar.”
 
-Qian menerima pedang kayu lurus dari tangannya.
+Qian menerima pedang kayu bengkok dari tangannya.
 
 Pedang itu lebih ringan daripada palu tambangnya, tetapi gagang kayunya kasar dan kayunya sudah tua. Serat kayu di dekat gagang pedang itu menonjol keluar dan mudah menusuk kulit.
 
