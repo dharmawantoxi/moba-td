@@ -134,7 +134,7 @@ Keadaan ini berlaku pada akhir Bab 7. Bab baru harus mulai dari keadaan ini.
 | Benda | Keadaan terakhir | Catatan |
 |---|---|---|
 | Pedang kayu lurus pertama Qian | Diambil He Yong pada Bab 3, dilemparkan ke tikar Qian, diambil kembali Qian tengah malam sebelum ujian. Retak di ganggangnya saat ujian Bab 4 dan serpihannya hampir mengenai mata Qian. Pedang retak itu diambil Fang Zheng, diperiksa, dan dikembalikan ke pengurus gudang senjata dengan perintah memeriksa rak sendiri. Bukan pedang pusaka |
-| Pedang kayu bengkok Qian | Dipakai Qian selama delapan hari terakhir Bab 3 sesudah pedang lurusnya diambil He Yong. Dikembalikan ke rak senjata sebelum ujian Bab 4. Bukan pedang sejati Qian |
+| Pedang kayu bengkok Qian | Diterima pada latihan pertama Bab 2 dan dipakai selama dua puluh hari pertama. Setelah He Yong mengambil pedang lurus pada hari kedua puluh, Qian kembali memakai pedang bengkok yang sama selama delapan hari terakhir sebelum ujian. Dikembalikan ke rak senjata sebelum ujian Bab 4. Bukan pedang sejati Qian |
 | Pedang besi latihan Qian | Diterima sesudah lulus ujian Bab 4, disimpan di samping tikar Qian. Berat, sarung kain kasar, cap kecil Sekte Lingjian di ujung ganggang. Jika pedang ini jatuh dari tangan Qian saat latihan, Fang Zheng mencabutnya sampai ujian naik tingkat berikutnya (Bab 5). Bukan pedang asli murid dalam dan bukan Pedang Eksekusi |
 | Pedang besi latihan Guo Ping | Dipegang Guo Ping sejak lulus ujian Bab 4 | Guo Ping lulus, jadi ia juga berlatih dengan pedang besi. |
 | Kapak dan palu tambang Qian | Dikembalikan kepada Mandor Hu pada Bab 2 | Qian tidak lagi membawa alat tambang setelah menjadi murid luar. |
