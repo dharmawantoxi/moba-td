@@ -14,7 +14,7 @@ Chen Qian terlihat lebih kecil daripada anak dua belas tahun pada umumnya. Tubuh
 
 Wajahnya tampan dengan ketampanan yang tajam, bukan manis. Debu besi menempel di kulitnya dan kurang tidur membayangi matanya, tetapi tulang wajahnya tidak bisa menyembunyikan itu: dahi bersih dan lebar, alis hitam lurus agak tebal, mata gelap berbentuk panjang dengan sorot jernih yang jarang dimiliki anak seusianya, hidung mancung dengan garis tegas, dan bibir yang bentuknya jelas meski jarang membentuk senyum. Debu tambang hanya menutupinya untuk sementara. Matanya gelap dan sangat diam; ia tidak menatap wajah orang yang berbicara kepadanya, melainkan tangan orang itu, posisi berdirinya, dan jalan keluar di belakang orang itu, seolah setiap percakapan adalah perhitungan risiko. Bibirnya jarang terbuka untuk hal yang tidak perlu, dan ketika ia tersenyum — sangat jarang — senyum itu datang terlambat dan hanya di sudut mulut.
 
-“Timur,” kata Qian kepada dirinya sendiri. “Jangan menoleh ke belakang. Lihat atapnya.”
+“Ke timur,” gumam Qian pada dirinya sendiri. “Jangan menoleh ke belakang. Lihat atapnya.”
 
 Atap irisan tipis itu bukan atap yang sesungguhnya. Yang menahan gunung di atas tempat itu hanyalah tiga batang kayu tua yang ditanam miring ke dinding batu. Dua di antaranya sudah menghitam oleh lembab. Batang yang ketiga, yang tepat di atas kepala Qian, baru saja retak dari tengah sampai ujung.
 
@@ -88,9 +88,9 @@ Ia sudah memperhatikan ibu jari Hu Biao selama tiga bulan karena tiga bulan itu 
 
 Hari ini adalah hari pertama bulan baru.
 
-“Chen Qian, irisan tipis Shaft Tujuh,” kata Hu Biao tanpa menoleh. “Beratnya kurang dua jin. Jatah besok separuh.”
+“Chen Qian, irisan tipis Shaft Tujuh,” kata Hu Biao tanpa menoleh. “Beratnya kurang dua jin. Jatah makanmu besok aku potong setengah.”
 
-Buruh-buruh di belakang Qian bergeser. Beberapa menunduk. Tidak ada yang berbicara. Qian berumur dua belas tahun. Hu Biao berumur akhir tiga puluhan, bertubuh kekar, dan pernah mematahkan pergelangan tangan seorang buruh yang berani menuduhnya memotong timbangan di depan umum. Buruh itu sekarang bekerja dengan tangan kiri saja dan tidak pernah menuduh siapa pun lagi.
+Buruh-buruh di belakang Qian bergeser dan beberapa menunduk; tidak ada yang berani bicara. Qian baru dua belas tahun, sedangkan Hu Biao sudah akhir tiga puluhan, bertubuh kekar, dan pernah mematahkan pergelangan tangan seorang buruh yang berani menuduhnya memotong timbangan di depan umum. Buruh itu sekarang hanya bisa bekerja dengan tangan kiri dan tidak pernah menuduh siapa pun lagi.
 
 Qian menatap jarum timbangan. Jarum itu menunjukkan angka yang sama dengan tulisan di papan setoran: berat keranjang Qian dikurangi dua jin.
 
@@ -102,7 +102,7 @@ Hu Biao menoleh. Hanya satu alisnya yang terangkat, karena alis kirinya sebagian
 
 “Kau menuduhku?” tanya Hu Biao.
 
-“Saya menyebutkan apa yang saya lihat,” jawab Qian. “Berat keranjang saya lebih tiga jin. Saya minta dicatat apa adanya.”
+“Saya hanya menyebutkan apa yang saya lihat,” jawab Qian. “Berat keranjang saya lebih tiga jin dari setoran, jadi tolong dicatat apa adanya.”
 
 Hu Biao mengangkat cambuk pendeknya. Qian tidak mundur. Ia tahu mundur sekarang tidak akan mengubah apa pun, karena Hu Biao menghukum anak yang terlihat takut dengan cara yang sama seperti ia menghukum anak yang berani: lebih berat.
 
@@ -122,7 +122,7 @@ Qian melangkah maju satu langkah. “Saya, Tuan.”
 
 Yan Qingshan menatap Qian dari ujung rambut sampai ujung kaki. Tatapan itu berhenti lama pada luka di telapak tangan Qian yang dibalut kain lap hitam dan sudah basah darah lagi.
 
-“Catatan kerja terbaik di Shaft Tujuh selama tiga bulan terakhir adalah milikmu,” kata Yan Qingshan. “Keranjangmu selalu lebih dari setoran. Tidak pernah kurang. Tidak pernah terlambat. Sekte Lingjian membutuhkan murid luar baru dari tambang. Kau dipilih.”
+“Catatan kerja terbaik di Shaft Tujuh selama tiga bulan terakhir itu milikmu,” kata Yan Qingshan. “Keranjangmu selalu lebih dari setoran — tidak pernah kurang dan tidak pernah terlambat. Sekte Lingjian memang sedang butuh murid luar baru dari tambang, jadi kamu yang dipilih.”
 
 Di belakang Qian, Pak Geng mengeluarkan napas yang ditahannya sejak tadi.
 
@@ -134,7 +134,7 @@ Qian melihat itu. Hu Biao juga melihat itu, karena Hu Biao berdiri tepat di samp
 
 “Kertas ini sudah ditulis sebelum penimbangan hari ini, Tuan,” kata Qian pelan. “Seleksi berdasarkan catatan tiga bulan, bukan berat hari ini?”
 
-Yan Qingshan menatapnya dengan wajah yang tidak berubah sama sekali. “Seleksi selesai sebelum penimbangan. Catatan tiga bulanmu sudah cukup. Hu Biao, catat berat keranjang anak ini apa adanya. Lebih tiga jin. Jangan kurangi.”
+Yan Qingshan menatapnya tanpa mengubah ekspresi wajah sama sekali. “Seleksinya sudah selesai sebelum penimbangan; catatan tiga bulanmu sudah lebih dari cukup. Hu Biao, catat berat keranjang anak ini apa adanya — lebih tiga jin. Jangan dikurangi.”
 
 Hu Biao menunduk. “Baik, Tuan Yan.”
 
@@ -142,17 +142,17 @@ Tuan Zhou menulis angka itu dengan kuasnya. Tangan kurusnya yang penuh tinta ber
 
 Qian menunjuk baris itu. “Tuan Zhou, utang apa itu?”
 
-Tuan Zhou mendorong kacamatanya yang retak ke atas hidungnya dengan jari berinta. “Utang tambang keluarga Chen. Utang orang tuamu. Sejak kau menggantikan mereka bekerja, utang itu berhenti bertambah karena kau membayarnya dengan kerja. Sekarang kau keluar dari daftar buruh. Utangnya pindah namamu secara pribadi.”
+Tuan Zhou mendorong kacamatanya yang retak ke atas hidungnya dengan jari berinta. “Ini utang tambang keluarga Chen, utang orang tuamu. Sejak kamu menggantikan mereka bekerja, utang itu berhenti bertambah karena kamu membayarnya dengan kerja. Sekarang kamu sudah keluar dari daftar buruh, jadi utangnya pindah ke namamu secara pribadi.”
 
 “Berapa?” tanya Qian.
 
-“Seratus delapan puluh keping perunggu,” jawab Tuan Zhou. “Akan dipotong dari hasil kerja wajibmu. Sepuluh tahun.”
+“Seratus delapan puluh keping perunggu,” jawab Tuan Zhou. “Uang itu akan dipotong dari hasil kerja wajibmu selama sepuluh tahun.”
 
 Qian tidak menjawab. Ia melihat kembali ke kertas seleksi itu. Nama yang sudah tertulis sebelum penimbangan. Utang yang sudah dipindahkan sebelum ia setuju. Promosi yang disebut hadiah, tetapi kertasnya sudah disiapkan seperti jerat yang sudah diikat sebelum burungnya masuk.
 
 Yan Qingshan menyerahkan kertas itu kepada Hu Biao, bukan kepada Qian.
 
-“Hu Biao,” kata Yan. “Anak ini berangkat ke markas sekte sore ini. Siapkan daftar anak-anak yang menggantikan tempatnya di irisan tipis. Shaft Tujuh tidak boleh kosong satu hari pun.”
+“Hu Biao,” kata Yan. “Anak ini berangkat ke markas sekte sore ini juga. Siapkan daftar anak yang akan menggantikan tempatnya di irisan tipis — Shaft Tujuh tidak boleh kosong sehari pun.”
 
 “Baik, Tuan,” jawab Hu Biao.
 
