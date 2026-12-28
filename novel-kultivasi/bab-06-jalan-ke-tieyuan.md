@@ -20,7 +20,7 @@ Guo Ping berdiri di samping gerobak kedua dengan pedang besi latihan terjepit di
 
 “Dengan mata,” jawab Guo Ping jujur. “Pasaknya terlihat masuk semua.”
 
-Qian berlutut di dekat roda kiri depan gerobak kedua. Ia meraba pasak roda itu dengan telapak tangannya yang masih mempunyai bekas luka robek dari tambang, yang sudah sembuh menjadi garis putih panjang melintasi dagingnya. Pasak itu longgar. Ia bisa menggoyangkannya dengan satu tangan, dan bunyi di dalam lubang porosnya sama persis dengan bunyi pasak gerobak latihan di halaman belakang sekte yang sudah diperingatkan Fang Zheng dua minggu lalu.
+Qian berlutut di dekat roda kiri depan gerobak kedua. Ia meraba pasak roda itu dengan telapak tangannya yang masih mempunyai bekas luka robek dari tambang, yang sudah menutup dan memucat menjadi garis putih muda melintasi telapak tangannya; kulit baru di sekitarnya masih terasa sensitif. Pasak itu longgar. Ia bisa menggoyangkannya dengan satu tangan, dan bunyi di dalam lubang porosnya sama persis dengan bunyi pasak gerobak latihan di halaman belakang sekte yang sudah diperingatkan Fang Zheng beberapa hari sebelumnya.
 
 Qian memukul pasak itu masuk dengan palunya sampai kencang.
 
