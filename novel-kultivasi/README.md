@@ -31,7 +31,7 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Bab 1 — Dua Nama di Daftar Tambang (2742 kata) |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`bab-02-dipilih-sekte.md`](./bab-02-dipilih-sekte.md) | Bab 2 — Dipilih Sekte (2602 kata) |
-| [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (2194 kata) |
+| [`bab-03-pedang-kayu.md`](./bab-03-pedang-kayu.md) | Bab 3 — Pedang Kayu (2197 kata) |
 | [`bab-04-ujian-bulan-pertama.md`](./bab-04-ujian-bulan-pertama.md) | Bab 4 — Ujian Bulan Pertama (2175 kata) |
 | [`bab-05-pedang-besi-pertama.md`](./bab-05-pedang-besi-pertama.md) | Bab 5 — Pedang Besi Pertama (2243 kata) |
 | [`bab-06-jalan-ke-tieyuan.md`](./bab-06-jalan-ke-tieyuan.md) | Bab 6 — Jalan ke Tieyuan (2981 kata) |

@@ -20,7 +20,7 @@ Pada pagi kedua puluh, Qian memutuskan untuk memperlambat langkahnya di tikungan
 
 Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan yang sehat dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
 
-“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku nggak akan bisa mengangkatmu dari dasar parit dengan tangan robek ini.”
+“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
 
 Guo Ping mengubah langkahnya: kiri, kanan, kiri, kanan. Sepuluh langkah pertama terasa janggal dan tidak alami, tetapi setelah seratus langkah, langkah itu mulai terasa benar. Pada akhir lari pagi itu dia bukan lagi murid paling lambat; Qian yang sekarang sendirian di paling belakang, dengan kedua kaki gemetar dan paru-paru yang sakit karena udara dingin pegunungan menusuk setiap kali ia menarik napas.
 
