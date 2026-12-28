@@ -4,7 +4,7 @@ Pedang besi latihan itu hampir terlepas dari tangan Qian pada latihan pertamanya
 
 Itu terjadi pada hari ketiga setelah ujian bulan pertama, di halaman latihan belakang ketika Fang Zheng melakukan latihan yang tidak pernah diumumkan sebelumnya.
 
-Ada tujuh belas murid baru yang lulus berkumpul di halaman itu, dua belas di antaranya adalah kelompok Qian dan sisanya murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula dan embun masih menempel di rumput halaman ketika Fang Zheng berdiri di tengah-tengah mereka dengan tongkat kayu di tangan kanan dan pedang besi latihan di tangan kiri, tampak seperti sedang menunggu sesuatu. Fang Zheng memang tidak pernah berteriak; tongkat di tangannya yang kurus namun kuat itu selalu bergerak lebih dulu daripada suaranya, dan setiap murid luar belajar mendengarkan gerakan tongkat itu sebelum mendengarkan perintahnya.
+Ada tujuh belas murid baru yang lulus berkumpul di halaman itu, dua belas di antaranya kelompok Qian dan sisanya murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula dan embun masih menempel di rumput halaman ketika Fang Zheng berdiri di tengah-tengah mereka dengan tongkat kayu di tangan kanan dan pedang besi latihan di tangan kiri, tampak seperti sedang menunggu sesuatu. Fang Zheng memang tidak pernah berteriak; tongkat di tangannya yang kurus namun kuat itu selalu bergerak lebih dulu daripada suaranya, dan setiap murid luar belajar mendengarkan gerakan tongkat itu sebelum mendengarkan perintahnya.
 
 Lalu ia melempar tongkat kayunya sendiri ke arah kaki Guo Ping.
 
@@ -24,7 +24,7 @@ Benturan itu keras. Lengan kanan Qian bergetar sampai ke bahu. Memar ungu muncul
 
 Qian tetap memegang pedang besi latihannya dengan kedua tangan. Jika pedang itu jatuh dari tangannya hari ini, Fang Zheng akan mencabut pedang besi latihan itu dari daftar perlengkapannya dan mengembalikannya ke gudang senjata sampai ujian naik tingkat berikutnya tiga bulan lagi. Tanpa pedang besi latihan, Qian tidak bisa ikut latihan Jurus Kedua. Tanpa Jurus Kedua, ia tidak bisa ikut ujian naik tingkat. Tanpa lulus ujian naik tingkat, ia tetap murid luar cadangan tambang selamanya, dan surat Yan Qingshan yang menyebutnya aset pengawal bijih akan menjadi kenyataan yang tidak bisa diubah lagi.
 
-“Bagus,” kata Fang Zheng. “Kau menahan tongkat itu. Sekarang turunkan pedangmu dan jelaskan kepada semua orang di halaman ini apa yang baru saja kau lakukan dengan kakimu.”
+“Bagus,” kata Fang Zheng. “Kamu menahan tongkat itu. Sekarang turunkan pedangmu dan jelaskan ke semua orang di halaman ini apa yang barusan dilakukan kakimu.”
 
 Qian menunduk menatap kakinya sendiri. Kaki kirinya sudah melangkah setengah langkah ke kanan tanpa ia sadari. Tubuhnya sudah bergerak ke sisi yang benar sebelum matanya melihat tongkat itu. Kaki kirinya yang lebih dulu, seperti yang selalu diperintahkan Fang Zheng sejak hari pertama.
 
@@ -36,7 +36,7 @@ Qian memperhatikan pola latihan itu dengan saksama. Tongkat Fang Zheng selalu da
 
 Pada hari kesembilan setelah ujian, murid dalam itu datang.
 
-Ia adalah Cheng Yu.
+Namanya Cheng Yu.
 
 Cheng Yu baru awal dua puluhan, bertubuh tinggi kurus dengan wajah panjang, tulang pipi yang jelas, dan dagu yang tajam. Rambut hitamnya disanggul dengan pita hitam, dan matanya yang tajam bergerak pelan dari satu orang ke orang lain seolah sedang menghitung jumlah orang yang hidup di halaman itu. Jubah murid dalamnya biru tua dengan sulaman perak yang lebih tipis daripada jubah Luo Tian, dan pedang di pinggangnya polos tanpa giok sama sekali.
 
@@ -68,7 +68,7 @@ Ia mempraktikkan gerakan itu dengan pedang kayunya sendiri di sudut halaman keti
 
 Cheng Yu menulis. Penanya bergerak pelan di atas kertas daftar yang tergantung di papan kayu kecil di tangannya. Setiap beberapa menit, ia menoleh ke arah kelompok latihan dan menulis lagi.
 
-Qian membuat dirinya terlihat biasa. Tidak terlalu lambat. Tidak terlalu cepat. Seorang murid tambang berumur dua belas tahun yang belajar pedang besi untuk pertama kali dan masih canggung, seperti yang diharapkan dari orang yang baru tiga bulan lalu memegang palu tambang, bukan pedang.
+Qian membuat dirinya terlihat biasa saja — tidak terlalu lambat dan tidak terlalu cepat. Seorang murid tambang berumur dua belas tahun yang belajar pedang besi untuk pertama kali dan masih canggung, seperti yang diharapkan dari orang yang baru tiga bulan lalu memegang palu tambang, bukan pedang.
 
 Tetapi ketika Cheng Yu berjalan melewati barisan murid luar untuk memeriksa genggaman pedang besi masing-masing, Qian melihat isi papan kayu kecil di tangan murid dalam itu dari jarak dekat untuk pertama kalinya.
 
@@ -76,7 +76,7 @@ Di papan itu ada daftar nama dua belas murid yang lulus ujian bulan pertama, den
 
 Di samping nama Chen Qian tertulis tiga baris tulisan kecil yang sama dengan tulisan Fang Lie di buku lulus, tetapi sekarang ditulis oleh murid dalam:
 
-Cadangan Tambang. Aset Pengawal Bijih. Jangan naikkan sebelum hutang lunas.
+Cadangan Tambang, aset pengawal bijih — jangan dinaikkan sebelum utangnya lunas.
 
 Di baris paling bawah catatan Cheng Yu tentang Qian, ada satu kalimat tambahan yang baru saja ditulis hari ini juga:
 
@@ -88,11 +88,11 @@ Cheng Yu melanjutkan pemeriksaannya ke murid berikutnya tanpa mengatakan apa pun
 
 Sore itu, latihan Jurus Kedua dilanjutkan dengan gerobak latihan tua di halaman belakang.
 
-Gerobak itu adalah gerobak bijih tambang yang sudah tidak dipakai mengangkut, dengan dua roda kayu besar, satu pasak roda dari kayu keras yang menahan roda kiri, dan satu rem tangan dari besi yang berkarat. Fang Zheng menyuruh murid-murid luar yang lulus berdiri di sekeliling gerobak itu.
+Gerobak itu gerobak bijih tambang lama yang sudah tidak dipakai mengangkut lagi, dengan dua roda kayu besar, satu pasak roda dari kayu keras yang menahan roda kiri, dan satu rem tangan dari besi yang berkarat. Fang Zheng menyuruh murid-murid luar yang lulus berdiri di sekeliling gerobak itu.
 
-“Pasak roda adalah pen pendek dari kayu keras yang menusuk poros roda supaya roda tidak terlepas dari porosnya,” kata Fang Zheng sambil mengetuk pasak roda kiri gerobak itu dengan tongkatnya. “Kalau pasak itu longgar, roda akan berjalan keluar dari porosnya sedikit demi sedikit setiap kali gerobak bergerak. Pada turunan curam, roda itu akan terlepas sepenuhnya. Gerobak bijih yang beratnya lebih dari seribu jin akan miring dan menimpa siapa pun yang berdiri di sisi roda itu. Di jalan tambang kalian akan jadi pengawal gerobak bijih. Kalian akan memeriksa pasak roda sebelum gerobak bergerak dan setelah gerobak berhenti. Setiap kali. Tanpa kecuali.”
+“Pasak roda itu pen pendek dari kayu keras yang menusuk poros supaya rodanya tidak bisa terlepas,” kata Fang Zheng sambil mengetuk pasak roda kiri gerobak itu dengan tongkatnya. “Kalau pasak itu longgar, roda akan berjalan keluar dari porosnya sedikit demi sedikit setiap kali gerobak bergerak. Pada turunan curam, roda itu akan terlepas sepenuhnya. Gerobak bijih yang beratnya lebih dari seribu jin akan miring dan menimpa siapa pun yang berdiri di sisi roda itu. Di jalan tambang kalian akan jadi pengawal gerobak bijih. Kalian akan memeriksa pasak roda sebelum gerobak bergerak dan memeriksanya lagi setelah gerobak berhenti — setiap kali berhenti, tanpa kecuali.”
 
-Qian berlutut di dekat roda kiri gerobak latihan itu. Ia meraba pasak roda dengan jari-jarinya. Pasak itu longgar. Ia bisa menggoyangkannya dengan satu tangan, dan bunyinya di dalam lubang poros adalah bunyi kayu yang sudah aus dimakan gesekan rodanya sendiri selama bertahun-tahun.
+Qian berlutut di dekat roda kiri gerobak latihan itu. Ia meraba pasak roda dengan jari-jarinya. Pasak itu longgar. Ia bisa menggoyangkannya dengan satu tangan, dan dari lubang porosnya terdengar bunyi kayu yang sudah aus dimakan gesekan rodanya sendiri bertahun-tahun.
 
 “Pasak ini longgar, Pak,” kata Qian.
 

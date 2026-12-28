@@ -12,7 +12,7 @@ Fang Zheng berlari di depan mereka sambil membawa tongkat kayu. Setiap kali kaki
 
 “Dua murid paling lambat lari lagi setelah sarapan,” kata Fang Zheng pada pagi kesepuluh. “Aku akan menemani kalian naik-turun lereng ini sampai kaki kalian hafal mana yang harus duluan.”
 
-Qian dan Guo Ping adalah dua murid paling lambat itu.
+Qian dan Guo Ping menjadi dua murid paling lambat dari rombongan itu.
 
 Qian lambat karena kakinya pendek dan telapak tangannya yang robek tiga minggu lalu masih membuka kembali setiap kali ia menggenggam tali ember di tugas halaman. Guo Ping lambat karena langkahnya yang salah. Mereka berlari berdua di belakang rombongan, terengah-engah, dengan embun gunung membasahi celana mereka sampai lutut.
 
@@ -32,7 +32,7 @@ Qian tidak membela diri. Membela diri kepada Fang Zheng hanya akan menambah satu
 
 Siang itu, tugas halaman membawa Qian ke tempat yang lebih berbahaya daripada lereng lari.
 
-Tugas air murid luar adalah mengambil dua ember penuh air dari sumur bawah dan membawanya naik ke dapur melalui jalan setapak di tepi tebing belakang markas. Jalan itu sempit. Di sisi kanannya adalah dinding batu tebing. Di sisi kirinya tidak ada pagar sama sekali, hanya kemiringan batu yang turun seratus langkah ke jurang kecil yang dipenuhi semak berduri dan batu tajam. Ember yang tumpah di jalan itu bukan hanya air yang hilang. Air yang tumpah membuat batu jalan menjadi licin selama satu jam penuh.
+Tugas air untuk murid luar artinya mengambil dua ember penuh air dari sumur bawah dan membawanya naik ke dapur melalui jalan setapak di tepi tebing belakang markas. Jalan itu sempit. Di sisi kanannya adalah dinding batu tebing. Di sisi kirinya tidak ada pagar sama sekali, hanya kemiringan batu yang turun seratus langkah ke jurang kecil yang dipenuhi semak berduri dan batu tajam. Ember yang tumpah di jalan itu bukan hanya air yang hilang. Air yang tumpah membuat batu jalan menjadi licin selama satu jam penuh.
 
 Qian membawa dua ember itu dengan bahu kirinya. Bahu kanannya masih lebih kuat karena telapak tangan kanannya masih robek. Tali ember yang kasar menggali bahunya dan meninggalkan luka lecet berdarah yang bercampur keringat.
 
@@ -40,7 +40,7 @@ He Yong sudah menunggu di tengah jalan setapak itu. Qian pertama-tama tidak mena
 
 He Yong berumur tujuh belas tahun dan sudah setahun menjadi murid luar. Tubuhnya tinggi kurus sampai bisa menghalangi separuh jalan, wajahnya panjang, dan matanya sempit sehingga ia terlihat selalu mengantuk — padahal ia selalu memperhatikan semua orang. Rambutnya diikat asal-asalan, pakaian abu-abu kebiruannya kusut, dan lutut kirinya punya luka lama yang membuatnya jarang menumpu berat di kaki itu saat berbalik.
 
-He Yong adalah murid luar senior yang sudah gagal ujian Jurus Pertama dua kali.
+He Yong murid luar senior yang sudah gagal ujian Jurus Pertama dua kali.
 
 “Anak tambang,” kata He Yong. “Embermu menumpahkan air ke kakiku pagi tadi di sumur.”
 
@@ -70,11 +70,11 @@ Qian menerima catatan itu tanpa membela diri. Ia sudah belajar dari Hu Biao bahw
 
 Sore itu, di halaman belakang, Fang Zheng membagi pedang kayu lurus kepada murid-murid luar yang sudah berlatih dua puluh hari.
 
-Pedang lurus itu terbuat dari kayu keras yang masih muda. Matanya lurus. Ganggangnya halus. Dibandingkan pedang kayu bengkok yang dipakai Qian selama dua puluh hari pertama, pedang lurus itu terasa seperti pisau dapur dibandingkan tongkat pemukul. Qian menggenggamnya dan merasakan perbedaannya langsung di telapak tangan yang robek. Pedang lurus itu tidak bergetar aneh ketika menusuk. Tusukannya masuk ke udara dengan garis yang bersih.
+Pedang lurus itu terbuat dari kayu keras yang masih muda, dengan mata yang lurus dan ganggang yang halus. Dibandingkan pedang kayu bengkok yang dipakai Qian selama dua puluh hari pertama, pedang ini terasa jauh lebih enak dipakai — seperti perbedaan antara pisau dapur dan tongkat pemukul. Qian menggenggamnya dan langsung merasakan perbedaannya di telapak tangan yang robek. Pedang lurus itu juga tidak bergetar aneh ketika menusuk; tusukannya masuk ke udara dengan garis yang bersih.
 
 Pada tusukan ketiga, He Yong berdiri di belakang Qian.
 
-“Kau pikir pedang bagus memilih pemiliknya?” tanya He Yong pelan, hanya cukup untuk didengar Qian.
+“Kamu pikir pedang bagus memilih pemiliknya?” tanya He Yong pelan, hanya cukup untuk didengar Qian.
 
 Qian tidak menjawab. Ia menusuk lagi — tusuk lurus, tebas miring, kembali ke tengah.
 
@@ -92,9 +92,9 @@ Ia memilih diam. Ia mengambil pedang kayu bengkok cadangan dari rak senjata dan 
 
 Delapan hari sebelum ujian, Qian mendengar namanya disebut di aula belakang.
 
-Ia sedang menyapu halaman belakang ketika dua suara terdengar dari pintu aula yang terbuka setengah. Suara pertama adalah suara Fang Lie. Suara kedua adalah suara pelayan dalam yang membawa surat dari tambang.
+Ia sedang menyapu halaman belakang ketika dua suara terdengar dari pintu aula yang terbuka setengah: suara Fang Lie, dan suara seorang pelayan dalam yang membawa surat dari tambang.
 
-“Pengawas Yan Qingshan mengirim daftar murid luar dari tambang pagi ini,” kata pelayan dalam itu. “Ada satu nama yang perlu kau ketahui sebelum ujian bulan pertama. Chen Qian, Shaft Tujuh. Catatan tambangnya: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Tuan Yan menulis: tempatkan sebagai cadangan tambang. Jangan beri tugas halaman bersih. Jangan naikkan ke aula dalam sebelum hutangnya lunas. Sekte membutuhkan tenaga pengawal bijih lebih banyak daripada murid halaman.”
+“Pengawas Yan Qingshan mengirim daftar murid luar dari tambang pagi ini,” kata pelayan dalam itu. “Ada satu nama yang perlu diketahui sebelum ujian bulan pertama: Chen Qian dari Shaft Tujuh. Catatan tambangnya bilang badannya kuat, tidak pernah kurang setoran, dan tidak punya keluarga yang bisa menolak tugas. Tuan Yan menulis supaya Qian ditempatkan sebagai cadangan tambang, jangan diberi tugas halaman bersih, dan jangan dinaikkan ke aula dalam sebelum hutangnya lunas, karena sekte lebih butuh tenaga pengawal bijih daripada murid halaman.”
 
 Fang Lie tidak langsung menjawab. Ia terdengar seperti sedang menulis.
 

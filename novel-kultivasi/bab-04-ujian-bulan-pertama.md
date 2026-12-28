@@ -16,7 +16,7 @@ Guo Ping berdiri dua langkah di sebelah kiri Qian. Anak berbahu lebar itu memega
 
 “Jangan gumam keras-keras,” kata Qian pelan. “Fang Zheng itu mencatat siapa yang masih harus mengingatkan kakinya sendiri.”
 
-Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan ujian di tangan kiri. Fang Lie duduk di meja kecil di sisi halaman dengan buku daftar murid luar terbuka dan kuas tinta di tangannya. Dua murid dalam berdiri di gerbang halaman dengan pedang asli di pinggang. Mereka bukan penguji. Mereka adalah pengantar murid gagal ke tambang. Tugas mereka hari ini hanya itu.
+Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan ujian di tangan kiri, sedangkan Fang Lie duduk di meja kecil di sisi halaman dengan buku daftar murid luar yang terbuka dan kuas tinta di tangannya. Dua murid dalam berdiri di gerbang halaman dengan pedang asli di pinggang. Mereka bukan penguji; tugas mereka hari ini cuma mengantar murid yang gagal ke tambang.
 
 Di tangga aula dalam, Luo Tian turun perlahan dengan jubah biru tua dan sulaman perak di kerahnya. Mahkota giok pucat di sanggulnya berkilau dalam cahaya pagi yang masih pucat. Rambut hitamnya rapi tanpa sehelai pun longgar, dagunya tegas dan bersih tanpa jenggot, dan kulitnya tidak pernah mengenal debu besi. Senyum tipisnya tetap sopan dan terkontrol ketika ia menatap halaman latihan, seolah halaman itu miliknya dan orang-orang di dalamnya hanya sedang menunggu izinnya berbicara. Pedang bergagang giok di pinggangnya bergerak pelan mengikuti langkahnya yang lambat dan pasti; ia tidak bergegas dan tidak menunduk. Ia berhenti sebentar di tangga atas dan menatap halaman latihan seperti orang yang menonton hujan dari jendela. Lalu ia berjalan melewati sisi halaman menuju aula dalam dan menghilang di balik pintu sebelum nama pertama murid luar dipanggil untuk ujian.
 
@@ -44,7 +44,7 @@ Pada saat kakinya berputar, lutut kirinya yang lemah menekuk ke arah yang salah.
 
 He Yong tetap berlutut di tanah dengan satu tangan menekan lututnya yang berdarah dan wajahnya yang pucat karena menahan sakit yang sudah berbulan-bulan tidak pernah benar-benar hilang.
 
-Fang Zheng menatap murid itu lama sekali. “He Yong. Kaki kirimu tidak bisa menahan putaran terakhir. Ujian menilai tubuhmu sekarang, bukan tubuh yang kau harapkan. Gagal.”
+Fang Zheng menatap murid itu lama sekali. “He Yong, kaki kirimu tidak sanggup menahan putaran terakhir. Ujian ini menilai keadaan tubuhmu sekarang, bukan tubuh yang kamu harapkan. Kamu gagal.”
 
 Dua murid dalam bergerak dari gerbang.
 
@@ -66,7 +66,7 @@ Qian mengangkat pedang kayu lurusnya. Pedang itu bukan pedang bengkok cadangan y
 
 Qian menusuk lurus.
 
-Kaki kiri. Napas masuk saat melangkah. Pedang mencapai titik terjauh dengan garis yang bersih. Tidak ada getaran lengkung dari pedang bengkok. Di ujung tusukan itu, Qian mendengar bunyi yang sangat kecil dari ganggang kayunya: bunyi retak rambut di dalam kayu.
+Kaki kiri Qian melangkah lebih dulu, napas masuk saat melangkah, dan pedang mencapai titik terjauh dengan garis yang bersih tanpa getaran lengkung seperti pada pedang bengkok. Di ujung tusukan itu, Qian mendengar bunyi yang sangat kecil dari ganggang kayunya: bunyi retak rambut di dalam kayu.
 
 Pedang lurusnya retak.
 
@@ -100,7 +100,7 @@ Di bawah tulisan itu, Fang Lie menulis satu baris lagi yang tidak dibaca keras-k
 
 Baris itu berbunyi: salinan hasil ujian dikirim ke kantor tambang malam ini atas perintah Pengawas Yan Qingshan.
 
-Qian membaca baris itu dari tempatnya berdiri di belakang barisan murid yang lulus. Ia melihat pedang besi latihan yang baru diterimanya dari tangan Fang Lie. Pedang itu berat. Sarung kainnya kasar. Di ujung ganggangnya ada cap kecil Sekte Lingjian yang dingin di telapak tangan Qian yang masih berdarah.
+Qian membaca baris itu dari tempatnya berdiri di belakang barisan murid yang lulus. Ia melihat pedang besi latihan yang baru diterimanya dari tangan Fang Lie. Pedang itu berat dan sarung kainnya kasar, dengan cap kecil Sekte Lingjian di ujung ganggangnya yang terasa dingin di telapak tangan Qian yang masih berdarah.
 
 Malam itu, ketika Qian duduk makan nasi separuh tambahan dengan pedang besi latihan baru di samping tikarnya, ia melihat halaman pertama buku daftar murid luar yang dibiarkan terbuka oleh Fang Lie di aula belakang sebelum pintu ditutup.
 

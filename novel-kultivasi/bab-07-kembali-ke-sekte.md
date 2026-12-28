@@ -50,11 +50,11 @@ Ibu itu membawa anaknya masuk kembali ke gang. Gerobak pertama berjalan lagi.
 
 Cheng Yu menunggang kuda di sisi kiri jalan. Ia melihat Guo Ping menurunkan tangannya.
 
-“Kau melihat anak itu sebelum kuda melangkah,” katanya kepada Guo Ping.
+“Kamu melihat anak itu sebelum kuda melangkah,” katanya kepada Guo Ping.
 
 “Aku melihat bayangannya di tepi gang,” jawab Guo Ping. “Gerakannya cepat.”
 
-“Bagus,” kata Cheng Yu. “Tugas pengawal adalah melihat bahaya sebelum gerobak menabrak.”
+“Bagus,” kata Cheng Yu. “Tugas pengawal itu melihat bahaya sebelum gerobak menabrak.”
 
 Guo Ping menghela napas. Tangannya masih memegang gagang pedang latihannya, tetapi pedang itu tetap berada dalam sarung kayu tipis.
 
@@ -186,11 +186,11 @@ Cheng Yu turun dari kuda dan menyerahkan kertas tugas kepada Fang Lie. Fang Lie 
 
 Fang Lie mengangguk. Ia lalu menoleh kepada Qian.
 
-“Penerima bijih menulis catatan kecil di bawah cap ibu jari pengemudi,” kata Fang Lie. “Ia menulis bahwa kau menolak menandatangani kertas serah yang kurang empat puluh jin, memaksa penimbangan ulang di depan murid dalam, dan namamu akan pertama ditanyai jika bijih kurang pada tugas berikutnya. Cheng Yu menulis hal yang sama di papan catatannya: pengawal yang merepotkan.”
+“Penerima bijih menulis catatan kecil di bawah cap ibu jari pengemudi,” kata Fang Lie. “Ia menulis bahwa kamu menolak menandatangani kertas serah yang kurang empat puluh jin, memaksa penimbangan ulang di depan murid dalam, dan namamu akan pertama ditanyai jika bijih kurang pada tugas berikutnya. Cheng Yu menulis hal yang sama di papan catatannya: pengawal yang merepotkan.”
 
 Qian menunduk. “Saya hanya melakukan tugas, Pengurus.”
 
-Fang Lie melipat kertas tugas itu. “Besok sebelum latihan Jurus Kedua, menghadap Fang Zheng,” katanya. “Instruktur ingin mendengar laporan jalan dari mulutmu sendiri. Ia bertanya tiga hal: mengapa pasak roda itu longgar, mengapa pedang latihanmu tidak pernah terhunus sepanjang jalan, dan mengapa kau menolak menandatangani kertas serah empat puluh jin itu di depan penerima gudang.”
+Fang Lie melipat kertas tugas itu. “Besok sebelum latihan Jurus Kedua, menghadap Fang Zheng,” katanya. “Instruktur ingin mendengar laporan jalan dari mulutmu sendiri. Ia bertanya tiga hal: mengapa pasak roda itu longgar, mengapa pedang latihanmu tidak pernah terhunus sepanjang jalan, dan mengapa kamu menolak menandatangani kertas serah empat puluh jin itu di depan penerima gudang.”
 
 Guo Ping menoleh kepada Qian. Wajahnya terlihat lelah, tetapi matanya terbuka lebar.
 
