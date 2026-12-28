@@ -4,7 +4,7 @@ Pedang besi latihan itu hampir terlepas dari tangan Qian pada latihan pertamanya
 
 Itu terjadi pada hari ketiga setelah ujian bulan pertama, di halaman latihan belakang ketika Fang Zheng melakukan latihan yang tidak pernah diumumkan sebelumnya.
 
-Ada tujuh belas murid baru yang lulus berkumpul di halaman itu, dua belas di antaranya kelompok Qian dan sisanya murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula dan embun masih menempel di rumput halaman ketika Fang Zheng berdiri di tengah-tengah mereka dengan tongkat kayu di tangan kanan dan pedang besi latihan di tangan kiri, tampak seperti sedang menunggu sesuatu. Fang Zheng memang tidak pernah berteriak; tongkat di tangannya yang kurus namun kuat itu selalu bergerak lebih dulu daripada suaranya, dan setiap murid luar belajar mendengarkan gerakan tongkat itu sebelum mendengarkan perintahnya.
+Ada tujuh belas murid baru yang lulus berkumpul di halaman itu, dua belas di antaranya kelompok Qian dan sisanya murid luar yang sudah lebih lama di sekte. Matahari baru naik setinggi atap aula dan embun masih menempel di rumput halaman ketika Fang Zheng berdiri di tengah-tengah mereka dengan tongkat kayu di tangan kanan dan pedang besi latihan di tangan kiri, tampak sedang menunggu sesuatu. Fang Zheng memang tidak pernah berteriak; tongkat di tangannya yang kurus namun kuat itu selalu bergerak lebih dulu daripada suaranya, dan setiap murid luar belajar mendengarkan gerakan tongkat itu sebelum mendengarkan perintahnya.
 
 Lalu ia melempar tongkat kayunya sendiri ke arah kaki Guo Ping.
 
@@ -20,7 +20,7 @@ Lalu Fang Zheng melempar tongkat kedua dari pinggangnya, yang selama ini tidak t
 
 Qian tidak melihat tongkat itu datang. Ia hanya mendengar bunyi angin kecil di dekat telinganya dan merasakan gerakan refleks tubuhnya sendiri lebih dulu daripada pikirannya bergerak. Pedang besi latihannya terangkat ke kanan. Mata pedang itu yang tumpul mengenai tongkat yang berputar itu di udara.
 
-Benturan itu keras. Lengan kanan Qian bergetar sampai ke bahu. Memar ungu muncul di pergelangan tangannya dalam hitungan napas, dan urat di lengan bawahnya menonjol seperti tali yang ditarik terlalu kencang. Tongkat kayu Fang Zheng jatuh ke tanah dan terbelah menjadi dua di sepanjang seratnya.
+Benturan itu keras. Lengan kanan Qian bergetar sampai ke bahu. Memar ungu muncul di pergelangan tangannya dalam hitungan napas, dan urat di lengan bawahnya menonjol dan terasa tegang. Tongkat kayu Fang Zheng jatuh ke tanah dan terbelah menjadi dua di sepanjang seratnya.
 
 Qian tetap memegang pedang besi latihannya dengan kedua tangan. Jika pedang itu jatuh dari tangannya hari ini, Fang Zheng akan mencabut pedang besi latihan itu dari daftar perlengkapannya dan mengembalikannya ke gudang senjata sampai ujian naik tingkat berikutnya tiga bulan lagi. Tanpa pedang besi latihan, Qian tidak bisa ikut latihan Jurus Kedua. Tanpa Jurus Kedua, ia tidak bisa ikut ujian naik tingkat. Tanpa lulus ujian naik tingkat, ia tetap murid luar cadangan tambang selamanya, dan surat Yan Qingshan yang menyebutnya aset pengawal bijih akan menjadi kenyataan yang tidak bisa diubah lagi.
 
@@ -38,7 +38,7 @@ Pada hari kesembilan setelah ujian, murid dalam itu datang.
 
 Namanya Cheng Yu.
 
-Cheng Yu baru awal dua puluhan, bertubuh tinggi kurus dengan wajah panjang, tulang pipi yang jelas, dan dagu yang tajam. Rambut hitamnya disanggul dengan pita hitam, dan matanya yang tajam bergerak pelan dari satu orang ke orang lain seolah sedang menghitung jumlah orang yang hidup di halaman itu. Jubah murid dalamnya biru tua dengan sulaman perak yang lebih tipis daripada jubah Luo Tian, dan pedang di pinggangnya polos tanpa giok sama sekali.
+Cheng Yu baru awal dua puluhan, bertubuh tinggi kurus dengan wajah panjang, tulang pipi yang jelas, dan dagu yang tajam. Rambut hitamnya disanggul dengan pita hitam, dan matanya bergerak pelan dari satu orang ke orang lain. Jubah murid dalamnya biru tua dengan sulaman perak yang lebih tipis daripada jubah Luo Tian, dan pedang di pinggangnya polos tanpa giok sama sekali.
 
 Cheng Yu tidak datang karena Luo Tian menyuruhnya. Ia datang karena tugas bergilir murid dalam mengawasi latihan murid luar setiap sembilan hari, dan hari ini adalah giliran Cheng Yu. Fang Lie menyebutkan itu dengan datar ketika Cheng Yu turun dari tangga aula.
 
@@ -108,12 +108,12 @@ Qian membaca namanya sendiri di baris pertama daftar tugas itu bersama Guo Ping 
 
 Pengawalan bijih Beishan–Tieyuan, berangkat besok saat lonceng fajar. Penanggung jawab: Cheng Yu. Pedang besi latihan wajib dibawa dan tidak boleh dihunus di jalan tanpa perintah penanggung jawab.
 
-Di bawah daftar itu, Fang Lie sudah menulis satu catatan kecil untuk Qian saja, seperti sudah ditulis untuknya sejak hari pertama di sekte:
+Di bawah daftar itu, Fang Lie sudah menulis satu catatan kecil khusus untuk Qian di bawah daftar itu:
 
 Chen Qian memeriksa pasak roda sendiri. Jangan beri pengawal lain untuk menggantikannya.
 
 Qian menatap catatan kecil itu lama sekali di bawah lampu minyak barak. Anak-anak murid luar lain sudah membaringkan diri di tikar masing-masing. Guo Ping mendengkur dengan goresan pipi kirinya yang sudah kering tetapi masih terlihat jelas dalam cahaya lampu minyak.
 
-Qian membentangkan pedang besi latihannya di sisi tikarnya, sarung kainnya yang kasar bergesekan dengan tikar jerami yang tipis. Di luar jendela kecil barak, jalan turun menuju Tambang Besi Beishan terlihat dalam cahaya bulan yang pucat. Di ujung jalan itu, di mulut shaft tambang, lampu minyak penjaga tambang menyala sepanjang malam seperti mata yang tidak pernah benar-benar tidur.
+Qian membentangkan pedang besi latihannya di sisi tikarnya, sarung kainnya yang kasar bergesekan dengan tikar jerami yang tipis. Di luar jendela kecil barak, jalan turun menuju Tambang Besi Beishan terlihat dalam cahaya bulan yang pucat. Di ujung jalan itu, di mulut shaft tambang, lampu minyak penjaga tambang menyala sepanjang malam.
 
 Besok pagi, Qian akan berjalan kembali ke tambang itu sebagai pengawal gerobak bijih, bukan sebagai buruh irisan tipis. Hu Biao akan menimbang ulang bijih gerobak yang ia kawal. Yan Qingshan akan membaca catatan Cheng Yu tentang murid yang memperlambat gerakannya ketika diawasi. Dan pasak roda yang longgar di gerobak latihan halaman belakang sudah mengajarkan Qian apa yang akan terjadi pada gerobak pertamanya besok jika ia tidak memeriksa setiap pasak dengan tangannya sendiri sebelum lonceng fajar berbunyi.

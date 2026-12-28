@@ -16,15 +16,13 @@ Qian dan Guo Ping menjadi dua murid paling lambat dari rombongan itu.
 
 Qian lambat karena kakinya pendek dan telapak tangannya yang robek tiga minggu lalu masih membuka kembali setiap kali ia menggenggam tali ember di tugas halaman. Guo Ping lambat karena langkahnya yang salah. Mereka berlari berdua di belakang rombongan, terengah-engah, dengan embun gunung membasahi celana mereka sampai lutut.
 
-Pada pagi kedua puluh, Qian membuat keputusan yang akan dibayar oleh kakinya sendiri.
-
-Ia memperlambat larinya di tikungan parit.
+Pada pagi kedua puluh, Qian memutuskan untuk memperlambat langkahnya di tikungan parit supaya Guo Ping tidak jatuh. Akibatnya, Qian sendiri yang berada di paling belakang pada lari pagi itu.
 
 Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan yang sehat dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
 
 “Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku nggak akan bisa mengangkatmu dari dasar parit dengan tangan robek ini.”
 
-Guo Ping mengubah langkahnya: kiri, kanan, kiri, kanan. Sepuluh langkah pertama terasa janggal seperti menari, tetapi setelah seratus langkah, langkah itu mulai terasa benar. Pada akhir lari pagi itu dia bukan lagi murid paling lambat; Qian yang sekarang sendirian di paling belakang, dengan kedua kaki gemetar dan paru-paru terbakar udara dingin pegunungan.
+Guo Ping mengubah langkahnya: kiri, kanan, kiri, kanan. Sepuluh langkah pertama terasa janggal dan tidak alami, tetapi setelah seratus langkah, langkah itu mulai terasa benar. Pada akhir lari pagi itu dia bukan lagi murid paling lambat; Qian yang sekarang sendirian di paling belakang, dengan kedua kaki gemetar dan paru-paru yang sakit karena udara dingin pegunungan menusuk setiap kali ia menarik napas.
 
 Fang Zheng mencatat itu di buku kecilnya. “Qian,” katanya. “Paling belakang lagi.”
 
@@ -46,7 +44,7 @@ He Yong murid luar senior yang sudah gagal ujian Jurus Pertama dua kali.
 
 “Ember saya tidak menumpahkan apa pun ke kaki siapa pun,” jawab Qian. “Jalan ini sempit. Minggir sedikit, saya lewat.”
 
-He Yong tidak minggir. Ia menginjakkan kaki kanannya ke tengah jalan dan menendang tali ember kiri Qian dengan gerakan kecil yang terlihat seperti tidak sengaja.
+He Yong tidak minggir. Ia menginjakkan kaki kanannya ke tengah jalan dan menendang tali ember kiri Qian dengan gerakan kecil supaya terlihat tidak disengaja.
 
 Ember kiri Qian miring sampai separuh airnya tumpah ke jalan setapak, dan batu jalan itu langsung licin karenanya.
 
@@ -70,7 +68,7 @@ Qian menerima catatan itu tanpa membela diri. Ia sudah belajar dari Hu Biao bahw
 
 Sore itu, di halaman belakang, Fang Zheng membagi pedang kayu lurus kepada murid-murid luar yang sudah berlatih dua puluh hari.
 
-Pedang lurus itu terbuat dari kayu keras yang masih muda, dengan mata yang lurus dan ganggang yang halus. Dibandingkan pedang kayu bengkok yang dipakai Qian selama dua puluh hari pertama, pedang ini terasa jauh lebih enak dipakai — seperti perbedaan antara pisau dapur dan tongkat pemukul. Qian menggenggamnya dan langsung merasakan perbedaannya di telapak tangan yang robek. Pedang lurus itu juga tidak bergetar aneh ketika menusuk; tusukannya masuk ke udara dengan garis yang bersih.
+Pedang lurus itu terbuat dari kayu keras yang masih muda, dengan mata yang lurus dan ganggang yang halus. Dibandingkan pedang kayu bengkok yang dipakai Qian selama dua puluh hari pertama, pedang ini terasa jauh lebih enak dipakai. Qian menggenggamnya dan langsung merasakan perbedaannya di telapak tangan yang robek. Pedang lurus itu juga tidak bergetar aneh ketika menusuk; tusukannya masuk ke udara dengan garis yang bersih.
 
 Pada tusukan ketiga, He Yong berdiri di belakang Qian.
 
@@ -80,9 +78,9 @@ Qian tidak menjawab. Ia menusuk lagi — tusuk lurus, tebas miring, kembali ke t
 
 Pedang lurus itu diambil dari tangan Qian ketika ia berbalik untuk mengambil embernya di tepi halaman.
 
-Qian berbalik cepat. He Yong sudah memegang pedang lurus itu dengan tangan kanannya dan menatapnya seperti menatap benda yang baru saja ia beli di pasar.
+Qian berbalik cepat. He Yong sudah memegang pedang lurus itu dengan tangan kanannya dan menatap pedang itu dari ujung ke pangkalnya.
 
-“Senior yang gagal ujian dua kali tidak pantas memegang pedang lurus,” kata Qian. Suaranya tetap datar, tetapi hatinya berdetak keras karena pedang itu adalah satu-satunya pedang kayu di barak yang tidak melengkung ketika menusuk, dan ujian bulan pertama tinggal delapan hari lagi.
+“Senior yang gagal ujian dua kali tidak pantas memegang pedang lurus,” kata Qian. Suaranya tetap datar, tetapi jantungnya berdegup keras karena pedang itu adalah satu-satunya pedang kayu di barak yang tidak melengkung ketika menusuk, dan ujian bulan pertama tinggal delapan hari lagi.
 
 “Kamu benar,” kata He Yong sambil mengibas-ngibaskan pedang itu. “Senior yang sudah gagal dua kali memang nggak pantas pegang apa-apa. Tapi anak tambang juga nggak pantas. Pedang ini kubawa sampai ujian. Kalau kamu mau pakai pedang lurus di ujian nanti, ambil sendiri dari tanganku. Lapor saja sekalian — Fang Lie itu sangat suka mencatat nama anak yang mengadu.”
 
@@ -96,13 +94,13 @@ Ia sedang menyapu halaman belakang ketika dua suara terdengar dari pintu aula ya
 
 “Pengawas Yan Qingshan mengirim daftar murid luar dari tambang pagi ini,” kata pelayan dalam itu. “Ada satu nama yang perlu diketahui sebelum ujian bulan pertama: Chen Qian dari Shaft Tujuh. Catatan tambangnya bilang badannya kuat, tidak pernah kurang setoran, dan tidak punya keluarga yang bisa menolak tugas. Tuan Yan menulis supaya Qian ditempatkan sebagai cadangan tambang, jangan diberi tugas halaman bersih, dan jangan dinaikkan ke aula dalam sebelum hutangnya lunas, karena sekte lebih butuh tenaga pengawal bijih daripada murid halaman.”
 
-Fang Lie tidak langsung menjawab. Ia terdengar seperti sedang menulis.
+Fang Lie tidak langsung menjawab. Dari balik pintu terdengar bunyi kuas di atas kertas.
 
 Qian berhenti menyapu. Sapu lidi itu diam di tangannya. Di halaman belakang yang sepi itu, ia mendengar bunyi kuas Fang Lie di atas kertas dan bunyi pena pelayan dalam menutup surat.
 
 Surat dari Yan Qingshan itu sudah sampai ke markas sekte sebelum Qian sendiri tahu apa arti Cadangan Tambang di papan daftar barak. Surat itu ditulis oleh pengawas yang sama yang namanya sudah tertulis di kertas seleksi sebelum penimbangan Bab 1, dan surat itu menyebut dengan jelas alasan Qian dipilih: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas.
 
-Qian melanjutkan menyapu. Sapu lidi itu bergerak lagi di tanah halaman, pelan dan teratur, sama seperti sebelum ia mendengar namanya dibicarakan sebagai benda oleh orang-orang yang tidak melihatnya.
+Qian melanjutkan menyapu. Sapu lidi itu bergerak lagi di tanah halaman, pelan dan teratur seperti sebelum ia mendengar percakapan di aula itu.
 
 Ketika sapu itu berhenti, telapak tangan Qian yang robek sudah basah darah lagi dari genggaman sapu. Ia tidak membalutnya. Ia menyimpannya di balik punggungnya ketika Fang Lie keluar dari aula belakang.
 

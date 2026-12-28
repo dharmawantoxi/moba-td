@@ -48,7 +48,7 @@ Pada tikungan ketiga dari tambang, kuda kanan gerobak pertama menginjak batu lep
 
 Kaki kuda itu miring ke arah jurang.
 
-Gerobak yang beratnya lebih dari seribu jin bijih itu meloncat kecil ke kiri, lalu mulai meluncur turun mengikuti kemiringan jalan pada tikungan itu. Bijih di dalam bak gerobak bergeser ke sisi kiri dengan bunyi keras seperti runtuhan kecil. Roda kanan gerobak itu bergerak mendekati tepi jurang berbatu di sisi jalan.
+Gerobak yang beratnya lebih dari seribu jin bijih itu meloncat kecil ke kiri, lalu mulai meluncur turun mengikuti kemiringan jalan pada tikungan itu. Bijih di dalam bak gerobak bergeser ke sisi kiri dengan bunyi keras. Roda kanan gerobak itu bergerak mendekati tepi jurang berbatu di sisi jalan.
 
 Qian berteriak, “Berhenti! Tarik kiri! Batu penahan!”
 
@@ -96,7 +96,7 @@ Lelaki penerima bijih di gudang itu berusia lima puluhan, lengannya sebesar paha
 
 “Serahkan,” katanya. “Kami timbang di sini seperti biasa.”
 
-Bijih gerobak pertama dituang ke atas timbangan halaman oleh dua buruh gudang dengan sekop besi. Bijih itu hitam, berat, dan berbunyi seperti hujan batu ketika dituang. Jarum timbangan raksasa itu bergerak naik dan berhenti pada angka yang ditulis penerima bijih di kertas serahnya dengan kuas yang lebih besar daripada kuas Tuan Zhou.
+Bijih gerobak pertama dituang ke atas timbangan halaman oleh dua buruh gudang dengan sekop besi. Bijih itu hitam, berat, dan berbunyi keras ketika dituang. Jarum timbangan raksasa itu bergerak naik dan berhenti pada angka yang ditulis penerima bijih di kertas serahnya dengan kuas yang lebih besar daripada kuas Tuan Zhou.
 
 Lelaki penerima bijih itu menatap angka di timbangan. Lalu ia meletakkan ibu jarinya di atas batang timbangan dan menekannya ke bawah dengan gerakan kecil yang sama persis dengan gerakan ibu jari Hu Biao di halaman tambang, gerakan yang sudah dilihat Qian setiap hari selama tiga bulan catatan kerja terbaiknya.
 
@@ -128,7 +128,7 @@ Cheng Yu menandatangani kertas serah yang benar itu. Qian dan Guo Ping menyaksik
 
 Setelah kedua gerobak kosong, pengemudi gerobak pertama membalut ulang jari-jarinya yang berdarah dengan kain yang lebih bersih dan menatap Qian dengan mata yang tidak lagi meminta maaf atas apa pun.
 
-“Kamu anak tambang yang berani menatap tangan mandor,” kata pengemudi itu. “Di jalan besok-besoknya, tangan mandor ingat wajah seperti itu.”
+“Kamu anak tambang yang berani menatap tangan mandor,” kata pengemudi itu. “Di jalan pada hari-hari berikutnya, mandor akan mengingat wajah orang yang berani menatap tangan mereka.”
 
 Qian tidak menjawab. Ia berjalan ke sisi gerobak pertama dan memeriksa pasak roda kiri belakangnya sekali lagi dengan tangannya sendiri. Pasak itu masih kencang.
 
@@ -142,7 +142,7 @@ Hari sudah jauh siang ketika rombongan itu selesai di gudang tempa. Matahari sud
 
 Warung makan depan gudang tempa itu kecil, dengan tiga meja kayu dan bau sup daging yang kuat. Qian duduk dengan Guo Ping dan kedua pengemudi gerobak. Telapak tangan kanan Guo Ping yang tergores batu di jalan pagi ini sudah dibalut kain oleh pengemudi gerobak pertama. Jari-jari pengemudi gerobak pertama yang kukunya terangkat masih berdarah melalui balutan kain lamanya.
 
-Qian memesan sup yang sama untuk dirinya dan tidak memesan apa pun untuk Guo Ping, karena Guo Ping sudah mengatakan sejak pagi bahwa perutnya penuh oleh sarapan barak sekte. Keduanya makan dalam diam. Dari jalan depan warung, mereka bisa mendengar bunyi tapak kuda jauh bergerak pelan dari arah gerbang kota menuju pasar, bunyi yang terdengar seperti patroli kota yang sedang naik jaga, tetapi Qian tidak berhenti makan untuk menoleh ke jalan itu.
+Qian memesan sup yang sama untuk dirinya dan tidak memesan apa pun untuk Guo Ping, karena Guo Ping sudah mengatakan sejak pagi bahwa perutnya penuh oleh sarapan barak sekte. Keduanya makan dalam diam. Dari jalan depan warung, mereka bisa mendengar bunyi tapak kuda jauh bergerak pelan dari arah gerbang kota menuju pasar dengan bunyi yang teratur, tetapi Qian tidak berhenti makan untuk menoleh ke jalan itu.
 
 Setelah makan, Cheng Yu berdiri dan mengambil papan catatannya.
 
@@ -156,4 +156,4 @@ Pasak itu, yang pagi tadi longgar, dipukul masuk di jalan, lalu longgar lagi set
 
 Bunyinya bunyi kayu aus yang bergoyang di dalam lubang poros yang makin besar setiap kali roda itu berputar.
 
-Di jalan di luar gudang tempa, bunyi tapak kuda patroli kota itu semakin dekat, lalu berhenti di persimpangan pasar, seolah rombongan berkuda itu menunggu sesuatu di sana sebelum melanjutkan patrolinya ke gerbang kota.
+Di jalan di luar gudang tempa, bunyi tapak kuda patroli kota itu semakin dekat, lalu berhenti di persimpangan pasar sebelum melanjutkan patrolinya ke gerbang kota.
