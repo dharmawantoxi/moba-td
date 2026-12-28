@@ -68,7 +68,7 @@ Ia mempraktikkan gerakan itu dengan pedang besi latihannya sendiri di sudut hala
 
 Cheng Yu menulis. Penanya bergerak pelan di atas kertas daftar yang tergantung di papan kayu kecil di tangannya. Setiap beberapa menit, ia menoleh ke arah kelompok latihan dan menulis lagi.
 
-Qian membuat dirinya terlihat biasa saja — tidak terlalu lambat dan tidak terlalu cepat. Seorang murid tambang berumur dua belas tahun yang belajar pedang besi untuk pertama kali dan masih canggung, seperti yang diharapkan dari orang yang baru tiga bulan lalu memegang palu tambang, bukan pedang.
+Qian membuat dirinya terlihat biasa saja — tidak terlalu lambat dan tidak terlalu cepat. Seorang murid tambang berumur dua belas tahun yang belajar pedang besi untuk pertama kali dan masih canggung, seperti yang wajar bagi seseorang yang selama enam bulan terakhir bekerja dengan palu tambang, bukan pedang.
 
 Tetapi ketika Cheng Yu berjalan melewati barisan murid luar untuk memeriksa genggaman pedang besi masing-masing, Qian melihat isi papan kayu kecil di tangan murid dalam itu dari jarak dekat untuk pertama kalinya.
 
