@@ -195,3 +195,20 @@ Ringkas, versi rinci ada di roadmap:
 - Dilarang memberi Qian guru sakti di Bab 1.
 - Dilarang menjadikan pedang sebagai artefak terpilih yang memilih tuannya secara mistis; pedangnya adalah alat dan jalan yang ia rebut sendiri.
 - Dilarang menyelesaikan misteri Langit Ketujuh dengan cliffhanger terbuka — ending tertutup.
+
+
+## 14. Klarifikasi Kesinambungan Bab 1–7
+
+Ketentuan berikut mengunci penyelesaian kontradiksi awal dan menjadi acuan bagi bab selanjutnya:
+
+1. **Masa kerja Qian:** Qian telah bekerja di Tambang Besi Beishan selama enam bulan sampai Bab 1. Catatan kerja terbaiknya merujuk pada tiga bulan terakhir dari masa kerja tersebut. Jangan menyebutnya baru bekerja tiga bulan.
+2. **Jumlah peserta ujian Bab 4:** Ada 20 peserta, terdiri dari 19 murid luar baru (termasuk Qian dan Guo Ping) serta He Yong sebagai satu murid luar senior. Hasil tetap 12 lulus dan 8 gagal.
+3. **Riwayat He Yong:** Dua kegagalan sebelumnya adalah penilaian latihan Jurus Pertama, bukan ujian kelayakan resmi yang menentukan status murid luar. Setelah kegagalan kedua, lutut kirinya cedera dan ia menjalani perawatan selama berbulan-bulan. Bab 4 merupakan kesempatan terakhirnya dalam ujian kelayakan resmi. Kegagalan ujian kelayakan resmi, kabur, atau menolak tugas tetap menyebabkan murid dikembalikan ke Tambang Besi Beishan pada hari yang sama.
+4. **Status Cadangan Tambang:** Ujian naik tingkat hanya menentukan kemajuan latihan dan akses ke jurus berikutnya. Kelulusan tidak menghapus klasifikasi Cadangan Tambang. Qian tidak dapat dipindahkan ke aula dalam sebelum utang keluarga Chen lunas; utangnya tetap 180 keping perunggu.
+5. **Luka telapak tangan kanan Qian:** Luka tetap terbuka dan mengganggu genggaman sampai ujian Bab 4. Selama dua minggu berikutnya luka menutup, tetapi kulit baru masih sensitif. Pada Bab 6 bekasnya telah memucat menjadi garis putih muda; jangan menggambarkan pemulihan sebagai hilangnya seluruh keterbatasan.
+6. **Waktu latihan pasak:** Cheng Yu datang pada hari kesembilan setelah ujian. Pelajaran pemeriksaan pasak gerobak terjadi beberapa hari sebelum keberangkatan pada hari kelima belas, bukan dua minggu sebelumnya.
+7. **Asal Guo Ping:** Guo Ping berasal dari Tieyuan, tepatnya sebuah kampung di luar kota. Rumah keluarganya berada di salah satu jalan cabang di sekitar Tieyuan, bukan di dalam pusat kota.
+8. **Kertas tugas pengawalan:** Hanya ada satu kertas tugas resmi yang dibawa dalam perjalanan pulang. Cheng Yu menyerahkannya kepada pengemudi pertama untuk disimpan; pengemudi mengembalikannya kepada Cheng Yu di gerbang kota; Cheng Yu menyerahkannya kepada penjaga gerbang dan kemudian kepada Fang Lie di markas.
+9. **Insiden anak di pasar:** Anak kecil berhasil menghindari kuda dan tidak terluka. Jangan menambahkan adegan jatuh atau luka setelah ia sudah berlari kembali ke gang.
+10. **Perlengkapan perjalanan:** Tidak ada lonceng kecil pada sabuk Qian. Ia memberi isyarat dengan tangan kepada Guo Ping ketika melihat penunggang yang mendekat.
+11. **Pasak roda gerobak kedua:** Lubang poros kayu telah aus dan melebar. Pasak dapat terasa kencang sesaat setelah dipukul, lalu kembali longgar akibat getaran jalan. Setiap pemeriksaan dan pengencangan berikutnya harus mengikuti kondisi aus tersebut.
