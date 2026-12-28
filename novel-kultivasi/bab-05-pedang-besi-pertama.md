@@ -22,7 +22,7 @@ Qian tidak melihat tongkat itu datang. Ia hanya mendengar bunyi angin kecil di d
 
 Benturan itu keras. Lengan kanan Qian bergetar sampai ke bahu. Memar ungu muncul di pergelangan tangannya dalam hitungan napas, dan urat di lengan bawahnya menonjol dan terasa tegang. Tongkat kayu Fang Zheng jatuh ke tanah dan terbelah menjadi dua di sepanjang seratnya.
 
-Qian tetap memegang pedang besi latihannya dengan kedua tangan. Jika pedang itu jatuh dari tangannya hari ini, Fang Zheng akan mencabut pedang besi latihan itu dari daftar perlengkapannya dan mengembalikannya ke gudang senjata sampai ujian naik tingkat berikutnya tiga bulan lagi. Tanpa pedang besi latihan, Qian tidak bisa ikut latihan Jurus Kedua. Tanpa Jurus Kedua, ia tidak bisa ikut ujian naik tingkat. Tanpa lulus ujian naik tingkat, ia tetap murid luar cadangan tambang selamanya, dan surat Yan Qingshan yang menyebutnya aset pengawal bijih akan menjadi kenyataan yang tidak bisa diubah lagi.
+Qian tetap memegang pedang besi latihannya dengan kedua tangan. Jika pedang itu jatuh dari tangannya hari ini, Fang Zheng akan mencabut pedang besi latihan itu dari daftar perlengkapannya dan mengembalikannya ke gudang senjata sampai ujian naik tingkat berikutnya tiga bulan lagi. Tanpa pedang besi latihan, Qian tidak bisa ikut latihan Jurus Kedua. Tanpa Jurus Kedua, ia tidak bisa ikut ujian naik tingkat. Jika tidak lulus ujian naik tingkat, ia tidak dapat mempelajari jurus berikutnya dan tetap menjadi murid luar yang tercatat sebagai Cadangan Tambang. Kelulusan ujian itu pun tidak otomatis menghapus klasifikasi tersebut; selama utang keluarga Chen belum lunas, ia tetap tidak dapat dipindahkan ke aula dalam dan masih dapat diperintahkan kembali ke tambang.
 
 “Bagus,” kata Fang Zheng. “Kamu menahan tongkat itu. Sekarang turunkan pedangmu dan jelaskan ke semua orang di halaman ini apa yang barusan dilakukan kakimu.”
 
@@ -102,7 +102,7 @@ Cheng Yu mencatat itu juga di papan kayunya. Penanya bergerak lagi.
 
 Qian berdiri dengan lutut kotor oleh debu halaman dan tangannya yang masih sakit karena pedang besi latihan hari itu. Ia menatap gerobak latihan tua itu dan membayangkan gerobak yang sama dengan muatan bijih penuhnya di jalan curam menuju Tieyuan, dengan pasak roda yang longgar, di bawah tanggung jawab seorang anak tambang berumur dua belas tahun yang namanya sudah tertulis sebagai aset pengawal bijih sebelum ia pernah melihat jalan itu.
 
-Pada malam hari keempat belas setelah ujian bulan pertama, Fang Lie mengumumkan tugas berikutnya di papan barak.
+Selama dua minggu setelah ujian, luka di telapak tangan kanan Qian akhirnya menutup. Kulit baru di atasnya masih tipis dan terasa sakit jika ditekan, sehingga ia belum dapat menggenggam pedang dengan kekuatan penuh. Bekas luka itu tetap membatasi gerakan tangannya.\n\nPada malam hari keempat belas setelah ujian bulan pertama, Fang Lie mengumumkan tugas berikutnya di papan barak.
 
 Qian membaca namanya sendiri di baris pertama daftar tugas itu bersama Guo Ping di baris kedua. Di samping nama mereka berdua tertulis tugas yang sama dengan huruf yang sama besarnya:
 
