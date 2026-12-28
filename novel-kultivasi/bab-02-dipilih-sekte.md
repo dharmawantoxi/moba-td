@@ -12,7 +12,7 @@ Yan Qingshan berdiri di samping meja dengan tangan terlipat di belakang punggung
 
 Tuan Zhou membaca perjanjian itu dengan suara datar, kata demi kata, supaya tidak ada alasan di kemudian hari bahwa Qian tidak diberi tahu.
 
-“Pertama, Chen Qian diterima sebagai murid luar Sekte Lingjian mulai hari ini. Kedua, murid luar bekerja untuk sekte selama sepuluh tahun tanpa upah, dan sebagai gantinya sekte menyediakan makanan, tempat tidur, serta latihan. Ketiga, utang keluarga Chen sebesar seratus delapan puluh keping perunggu dipindahkan menjadi utang pribadi Chen Qian dan akan dipotong dari hasil kerja wajib setelah sepuluh tahun selesai. Keempat, kalau murid luar gagal ujian, kabur, atau menolak tugas, dia dikembalikan ke Tambang Besi Beishan pada hari yang sama, ditempatkan di shaft terdalam, dan utangnya terus bertambah karena bunga tambang.”
+“Pertama, Chen Qian diterima sebagai murid luar Sekte Lingjian mulai hari ini. Kedua, murid luar bekerja untuk sekte selama sepuluh tahun tanpa upah, dan sebagai gantinya sekte menyediakan makanan, tempat tidur, serta latihan. Ketiga, utang keluarga Chen sebesar seratus delapan puluh keping perunggu dipindahkan menjadi utang pribadi Chen Qian dan akan dipotong dari hasil kerja wajib setelah sepuluh tahun selesai. Keempat, kalau murid luar gagal ujian kelayakan resmi, kabur, atau menolak tugas, dia dikembalikan ke Tambang Besi Beishan pada hari yang sama, ditempatkan di shaft terdalam, dan utangnya terus bertambah karena bunga tambang.”
 
 Qian menatap Tuan Zhou. “Bunga tambang itu berapa per bulan?”
 
