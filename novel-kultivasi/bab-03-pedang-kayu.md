@@ -1,8 +1,6 @@
 # Bab 3 — Pedang Kayu
 
-Lari pagi murid luar Sekte Lingjian dimulai di lereng curam di belakang barak.
-
-Lereng latihan berada di belakang barak, dengan jalur tanah berbatu yang menanjak dan berbelok di tepi parit. Rumput pendek tumbuh di sela batu dan masih basah oleh embun pagi. Parit di sisi kiri jalur itu cukup dalam; dasar parit dipenuhi batu runtuh, sebagian sebesar kepalan tangan dan sebagian hampir sebesar kepala manusia. Fang Zheng pernah menunjukkan tulang kering seorang murid luar yang patah setelah tergelincir di tikungan tersebut. Tulangnya tidak pernah pulih dengan benar. Murid itu kini berjalan pincang dan hanya diberi tugas menyapu halaman.
+Lari pagi murid luar Sekte Lingjian berlangsung di lereng curam di belakang barak. Jalurnya berupa tanah berbatu yang menanjak dan berbelok di tepi parit. Rumput pendek tumbuh di sela batu dan masih basah oleh embun pagi. Parit di sisi kiri jalur itu cukup dalam; dasar parit dipenuhi batu runtuh, sebagian sebesar kepalan tangan dan sebagian hampir sebesar kepala manusia. Fang Zheng pernah menunjukkan tulang kering seorang murid luar yang patah setelah tergelincir di tikungan tersebut. Tulangnya tidak pernah pulih dengan benar. Murid itu kini berjalan pincang dan hanya diberi tugas menyapu halaman.
 
 Setiap pagi selama dua puluh delapan hari pertama, Qian berlari di lereng itu bersama Guo Ping dan delapan belas murid luar baru lainnya.
 
@@ -20,7 +18,7 @@ Pada pagi kedua puluh, Qian memutuskan untuk memperlambat langkahnya di tikungan
 
 Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan yang sehat dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
 
-“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Saya tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
+“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
 
 Guo Ping mengubah urutan langkahnya: kiri, kanan, kiri, kanan. Pada sepuluh langkah pertama, ia beberapa kali hampir kembali ke kebiasaan lama. Setelah seratus langkah, gerakannya mulai teratur. Pada akhir lari pagi itu, Guo Ping tidak lagi menjadi murid paling lambat. Qian berada sendirian di belakang rombongan. Kedua kakinya gemetar dan dadanya terasa sakit setiap kali ia menarik napas dalam udara pegunungan yang dingin.
 
@@ -42,7 +40,7 @@ He Yong adalah murid luar senior yang sudah dua kali gagal dalam ujian Jurus Per
 
 “Anak tambang,” kata He Yong. “Embermu menumpahkan air ke kakiku pagi tadi di sumur.”
 
-“Ember saya tidak menumpahkan apa pun ke kaki siapa pun,” jawab Qian. “Jalan ini sempit. Minggir sedikit, saya lewat.”
+“Ember saya tidak menumpahkan apa pun ke kaki siapa pun,” jawab Qian. “Jalan ini sempit. Tolong beri saya jalan.”
 
 He Yong tidak minggir. Ia menginjakkan kaki kanannya ke tengah jalan dan menendang tali ember kiri Qian dengan gerakan kecil supaya terlihat tidak disengaja.
 
@@ -82,7 +80,7 @@ Qian berbalik cepat. He Yong sudah memegang pedang lurus itu dengan tangan kanan
 
 “Senior yang gagal ujian dua kali tidak pantas memegang pedang lurus,” kata Qian. Suaranya tetap datar, tetapi jantungnya berdegup keras karena pedang itu adalah satu-satunya pedang kayu di barak yang tidak melengkung ketika menusuk, dan ujian bulan pertama tinggal delapan hari lagi.
 
-“Kamu benar,” kata He Yong sambil mengibas-ngibaskan pedang itu. “Senior yang sudah gagal dua kali memang tidak pantas memegang apa pun. Namun, anak tambang juga tidak pantas. Pedang ini saya bawa sampai ujian. Apabila kamu ingin memakai pedang lurus pada ujian nanti, ambillah sendiri dari tangan saya. Laporkan saja sekalian — Fang Lie itu sangat suka mencatat nama anak yang mengadu.”
+“Kamu benar,” kata He Yong sambil mengibas-ngibaskan pedang itu. “Senior yang sudah gagal dua kali memang tidak pantas memegang apa pun. Namun, anak tambang juga tidak pantas. Pedang ini akan kubawa sampai ujian. Kalau kamu ingin memakainya saat ujian nanti, ambillah sendiri dari tanganku. Laporkan saja sekalian—Fang Lie sangat suka mencatat nama anak yang mengadu.”
 
 Qian tidak mengambil pedang itu. Di halaman latihan, ada enam murid luar lain yang menonton. Jika Qian merebut pedang itu dengan paksa, catatannya hari itu akan berbunyi berkelahi dengan senior sebelum ujian. Jika Qian diam, pedangnya hilang sampai ujian.
 
@@ -114,7 +112,7 @@ Lalu He Yong masuk ke barak dengan pedang kayu lurus Qian tersampir di bahunya.
 
 Ia melempar pedang itu ke tikar Qian dari jarak tiga langkah. Pedang itu jatuh di sisi tikar Qian. Ujung kayunya tertahan di celah lantai tanah yang padat.
 
-“Anak tambang,” kata He Yong pelan supaya tidak membangunkan seluruh barak. “Ujianmu tinggal delapan hari lagi. Pedang lurus ini jadi milikku sampai kamu berhasil mengambilnya kembali. Kalau kamu mengadu ke Fang Lie soal ember di tebing kemarin, pedang ini akan saya patahkan menjadi dua di depan matamu, lalu kamu mengikuti ujian dengan memakai pedang bengkok melengkung itu sampai tanganmu berdarah di halaman ujian. Pilihlah satu: tetap diam dan ambil kembali pedangmu besok, atau mengadu dan lihat sendiri apa yang akan terjadi pada jarimu.”
+“Anak tambang,” kata He Yong pelan supaya tidak membangunkan seluruh barak. “Ujianmu tinggal delapan hari lagi. Pedang lurus ini jadi milikku sampai kamu berhasil mengambilnya kembali. Kalau kamu mengadu kepada Fang Lie soal kejadian di tebing kemarin, pedang ini akan kupatahkan menjadi dua di depan matamu. Setelah itu, kamu harus mengikuti ujian dengan pedang bengkok sampai tanganmu berdarah di halaman ujian. Pilih: tetap diam dan ambil kembali pedangmu besok, atau mengadu dan lihat sendiri apa yang akan terjadi pada jarimu.”
 
 Qian tidak segera mengambil pedang itu. He Yong masih berdiri di lorong barak, menunggu Qian bergerak atau menjawab ancamannya. Qian tetap duduk dengan tangan terbalut kain dan tidak mengalihkan pandangan dari pedang tersebut.
 
