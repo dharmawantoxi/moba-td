@@ -72,7 +72,7 @@ Qian membuat dirinya terlihat biasa saja — tidak terlalu lambat dan tidak terl
 
 Tetapi ketika Cheng Yu berjalan melewati barisan murid luar untuk memeriksa genggaman pedang besi masing-masing, Qian melihat isi papan kayu kecil di tangan murid dalam itu dari jarak dekat untuk pertama kalinya.
 
-Di papan itu ada daftar nama dua belas murid yang lulus ujian bulan pertama, dengan satu kolom catatan di samping setiap nama. Di samping nama Guo Ping tertulis: kuat, berani, cocok penjaga gerbang. Di samping nama Sari tertulis: ringan, cepat sembuh, cocok utusan. Di samping nama-nama lain tertulis tugas-tugas yang belum dibacakan kepada siapa pun.
+Di papan itu ada daftar nama dua belas murid yang lulus ujian bulan pertama, dengan satu kolom catatan di samping setiap nama. Di samping nama Guo Ping tertulis: kuat, berani, cocok penjaga gerbang. Di samping nama murid perempuan yang terkena tongkat Fang Zheng tertulis: ringan, cepat sembuh, cocok utusan. Di samping nama-nama lain tertulis tugas-tugas yang belum dibacakan kepada siapa pun.
 
 Di samping nama Chen Qian tertulis tiga baris tulisan kecil yang sama dengan tulisan Fang Lie di buku lulus, tetapi sekarang ditulis oleh murid dalam:
 
