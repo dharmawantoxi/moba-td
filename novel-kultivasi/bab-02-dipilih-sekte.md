@@ -154,8 +154,6 @@ Qian menatap tiga kata itu lama sekali. Ia bertanya kepada Guo Ping yang tidur d
 
 Guo Ping membuka mata setengah. “Artinya kapan pun sekte butuh orang, kamu bisa disuruh balik ke tambang — bukan buat tugas halaman atau tugas di aula, tapi buat kerja di tambang.”
 
-Qian menatap balutan berdarah di telapak tangannya dan tiga kata di papan daftar itu.
+Qian menatap balutan berdarah di telapak tangannya, lalu membaca lagi tiga kata di papan daftar itu.
 
-Promosi itu bukan jalan keluar dari tambang.
-
-Promosi itu adalah cara sekte menyimpan badannya di tempat yang lebih dekat untuk dipakai lagi.
+Promosi ini bukan jalan keluar dari tambang. Sekte cuma memindahkannya ke markas supaya kalau sewaktu-waktu mereka butuh tenaga untuk tambang atau pengawalan bijih, Qian bisa langsung disuruh kembali — tanpa perlu berdebat dengan keluarganya, karena ia memang tidak punya siapa-siapa untuk itu.
