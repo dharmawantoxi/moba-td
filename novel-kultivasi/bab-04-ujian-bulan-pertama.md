@@ -2,7 +2,7 @@
 
 Lonceng fajar belum berbunyi ketika dua murid dalam menutup gerbang belakang halaman latihan. Mereka berdiri di kedua sisi pintu dengan pedang asli di pinggang. Di belakang mereka, jalan batu menurun menuju mulut tambang. Pagi itu, siapa pun yang gagal dalam ujian akan dibawa melewati gerbang tersebut sebelum makan siang.
 
-Papan ujian telah dipasang di depan aula dalam. Dua puluh nama murid luar baru tertulis di sana, termasuk nama Chen Qian dan Guo Ping. Di bawah daftar itu tercantum aturan yang berlaku untuk semua peserta: setiap murid harus menyelesaikan tiga gerakan Jurus Pertama tanpa bantuan. Murid yang gagal akan dicoret dari daftar murid luar dan dikembalikan ke tambang pada hari yang sama. Tidak ada ujian ulang bulan itu.
+Papan ujian telah dipasang di depan aula dalam. Dua puluh nama peserta tertulis di sana: sembilan belas murid luar baru, termasuk Chen Qian dan Guo Ping, serta He Yong, murid luar senior yang mendapat kesempatan terakhir setelah masa perawatan. Di bawah daftar itu tercantum aturan yang berlaku untuk semua peserta: setiap murid harus menyelesaikan tiga gerakan Jurus Pertama tanpa bantuan. Murid yang gagal akan dicoret dari daftar murid luar dan dikembalikan ke tambang pada hari yang sama. Tidak ada ujian ulang bulan itu.
 
 Fang Zheng membacakan aturan tersebut sekali lagi di hadapan para murid. Instruktur berusia lanjut itu berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan di tangan kiri. Janggut pendeknya telah memutih di beberapa bagian. Ia tidak meninggikan suara, tetapi setiap murid dapat mendengar ucapannya.
 
@@ -46,7 +46,7 @@ Ketika giliran ketujuh tiba, He Yong maju ke tengah halaman.
 
 Tubuhnya tinggi dan kurus. Wajahnya tampak lebih tua daripada sebagian besar murid luar baru, dan matanya yang sempit menunjukkan bahwa ia sedang menahan rasa tidak nyaman. Lutut kirinya masih kaku ketika ia berjalan. Ia membawa pedang kayu lurus miliknya sendiri, bukan pedang yang pernah ia ambil dari Qian.
 
-He Yong telah gagal dalam dua ujian sebelumnya. Kegagalan kedua terjadi sebelum lutut kirinya cedera. Setelah itu, tabib sekte merawatnya selama berbulan-bulan. Selama masa perawatan, ia tidak diizinkan mengikuti latihan berat dan hanya diberi pekerjaan halaman. Tabib akhirnya mengizinkannya kembali mengikuti ujian, tetapi belum menyatakan lututnya pulih sepenuhnya. Ujian pagi itu menjadi kesempatan terakhirnya untuk tetap menjadi murid luar.
+He Yong telah gagal dalam dua penilaian latihan Jurus Pertama sebelumnya. Keduanya bukan ujian kelayakan resmi. Kegagalan kedua terjadi sebelum lutut kirinya cedera. Setelah itu, tabib sekte merawatnya selama berbulan-bulan. Selama masa perawatan, ia tidak diizinkan mengikuti latihan berat dan hanya diberi pekerjaan halaman. Tabib akhirnya mengizinkannya kembali mengikuti ujian, tetapi belum menyatakan lututnya pulih sepenuhnya. Ujian pagi itu menjadi kesempatan terakhirnya untuk tetap menjadi murid luar.
 
 He Yong berdiri pada posisi awal. Ia menarik napas, melangkahkan kaki kiri, lalu menusuk lurus. Arah pedangnya tepat. Ketika ia melakukan tebasan miring, tongkat Fang Zheng mengetuk betis kanannya karena langkah itu terlalu panjang. He Yong memperpendek langkah dan menyelesaikan tebasan tanpa menjatuhkan pedang.
 
