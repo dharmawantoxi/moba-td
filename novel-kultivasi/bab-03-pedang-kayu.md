@@ -2,7 +2,7 @@
 
 Lari pagi murid luar Sekte Lingjian berlangsung di lereng curam di belakang barak. Jalurnya berupa tanah berbatu yang menanjak dan berbelok di tepi parit. Rumput pendek tumbuh di sela batu dan masih basah oleh embun pagi. Parit di sisi kiri jalur itu cukup dalam; dasar parit dipenuhi batu runtuh, sebagian sebesar kepalan tangan dan sebagian hampir sebesar kepala manusia. Fang Zheng pernah menunjukkan tulang kering seorang murid luar yang patah setelah tergelincir di tikungan tersebut. Tulangnya tidak pernah pulih dengan benar. Murid itu kini berjalan pincang dan hanya diberi tugas menyapu halaman.
 
-Selama dua puluh hari pertama, Qian berlari di lereng itu setiap pagi bersama Guo Ping dan delapan belas murid luar baru lainnya.
+Selama dua puluh hari pertama, Qian berlari di lereng itu setiap pagi bersama Guo Ping dan tujuh belas murid luar baru lainnya.
 
 Guo Ping selalu memulai langkah dengan kaki kanan. Kaki kirinya kemudian bergerak terlalu lebar, membuat bahunya miring ke kiri dan kecepatannya berkurang. Kesalahan itu terulang setiap pagi.
 
@@ -36,7 +36,7 @@ He Yong sudah menunggu di tengah jalan setapak itu. Qian tidak langsung menatap 
 
 He Yong berumur tujuh belas tahun dan telah menjadi murid luar selama setahun. Tubuhnya tinggi dan kurus, wajahnya panjang, serta matanya sempit. Rambutnya diikat asal-asalan dan pakaian abu-abu kebiruannya kusut. Luka lama pada lutut kiri membuatnya jarang menumpukan seluruh berat tubuh pada kaki itu ketika berbalik.
 
-He Yong adalah murid luar senior yang sudah dua kali gagal dalam ujian Jurus Pertama.
+He Yong adalah murid luar senior yang sudah dua kali gagal dalam penilaian latihan Jurus Pertama. Kedua penilaian itu bukan ujian kelayakan resmi yang menentukan status murid luar. Setelah kegagalan kedua, lutut kirinya cedera dan ia menjalani perawatan selama berbulan-bulan.
 
 “Anak tambang,” kata He Yong. “Embermu menumpahkan air ke kakiku pagi tadi di sumur.”
 
