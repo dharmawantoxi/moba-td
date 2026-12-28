@@ -6,7 +6,7 @@ Bunyinya kecil, nyaris tenggelam oleh denting palu dan gesekan keranjang di loro
 
 Ia menghentikan palunya.
 
-Debu hitam turun dari celah atap. Tiga batang kayu menyangga irisan tipis tempatnya bekerja. Dua batang sudah lapuk dimakan lembap. Batang ketiga, tepat di atas punggungnya, terbelah dari tengah.
+Debu hitam turun dari celah atap. Tiga batang kayu menyangga lorong cabang bawah tempatnya bekerja. Dua batang sudah lapuk dimakan lembap. Batang ketiga, tepat di atas punggungnya, terbelah dari tengah.
 
 Qian menempelkan telapak tangan ke tanah. Getaran merambat sampai ke siku.
 
@@ -194,7 +194,7 @@ Jawaban itu tidak memberi jalan keluar. Qian memandang halaman buku yang terbuka
 
 Yan Qingshan mendengar percakapan itu, tetapi tidak ikut campur. Ia berdiri di sisi meja sambil menggulung tali pengikat kertas. Dua murid yang mengikutinya menjaga jarak dari para buruh, seolah debu tambang dapat menempel hanya karena mereka berdiri terlalu dekat.
 
-Yan Qingshan menggulung kembali daftar seleksi. “Kamu berangkat ke markas sore ini. Hu Biao, siapkan pengganti untuk irisan tipis Shaft Tujuh. Tambang tidak boleh kehilangan tenaga kerja.”
+Yan Qingshan menggulung kembali daftar seleksi. “Kamu berangkat ke markas sore ini. Hu Biao, siapkan pengganti untuk lorong cabang bawah di Shaft Tujuh. Tambang tidak boleh kehilangan tenaga kerja.”
 
 “Baik, Tuan.”
 
