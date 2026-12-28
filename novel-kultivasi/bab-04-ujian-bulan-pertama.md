@@ -6,7 +6,7 @@ Di papan itu tertulis tiga hal dengan tinta hitam yang masih basah: dua puluh na
 
 “Yang lulus akan lanjut latihan Jurus Kedua, sedangkan yang gagal hari ini juga diantar murid dalam ke mulut tambang sebelum makan siang. Tidak ada hari tambahan dan tidak ada pengulangan bulan ini — nama yang gagal langsung dicoret dari daftar murid luar pada hari yang sama.”
 
-Dua puluh murid luar baru berdiri di halaman latihan dengan pedang kayu masing-masing. Embun gunung masih menempel di rumput. Napas mereka terlihat putih di udara dingin. Di barisan paling belakang, Qian berdiri dengan pedang kayu lurus yang akhirnya dikembalikan He Yong kepadanya pada tengah malam tadi, setelah Qian menunggu sampai seluruh barak tidur dan mengambil pedang itu dari dekat tikar He Yong tanpa membangunkan pemiliknya.
+Dua puluh murid luar baru berdiri di halaman latihan dengan pedang kayu masing-masing. Embun gunung masih menempel di rumput. Napas mereka terlihat putih di udara dingin. Di barisan paling belakang, Qian berdiri dengan pedang kayu lurus yang akhirnya dikembalikan He Yong kepadanya pada tengah malam tadi, setelah Qian menunggu sampai seluruh barak tidur dan mengambil pedang itu dari sisi tikarnya sendiri tanpa membangunkan He Yong.
 
 Pedang lurus itu sekarang berada di tangan kanan Qian. Pedang itu terasa dingin dan jujur. Telapak tangan Qian yang dibalut kain perban curian menempel pada ganggang kayunya. Di balik kain perban itu, lepuh-lepuh di tepi lukanya sudah penuh cairan dan berdenyut setiap kali ia menggenggam lebih kuat.
 
@@ -30,7 +30,7 @@ Setiap nama yang gagal dicatat, dua murid dalam di gerbang bergerak satu langkah
 
 Ketika giliran He Yong tiba pada urutan ketujuh, halaman latihan menjadi lebih sunyi daripada sebelumnya.
 
-He Yong maju dengan pedang kayu lurusnya sendiri. Ia sudah gagal ujian ini dua kali pada dua bulan sebelumnya. Pada bulan ketiga ini, lutut kirinya yang lemah sudah dirawat berbulan-bulan oleh tabib sekte, dan Sekte Lingjian menahannya untuk pekerjaan halaman selama masa perawatan itu. Hari ini adalah ujian terakhirnya. Jika ia gagal lagi, ia keluar dari daftar murid luar hari ini juga, tanpa ujian berikutnya.
+He Yong maju dengan pedang kayu lurusnya sendiri. Ia sudah gagal ujian ini dua kali pada dua bulan sebelumnya, sebelum lutut kirinya cedera. Cedera itu muncul setelah kegagalan kedua dan telah dirawat berbulan-bulan oleh tabib sekte. Selama masa perawatan, Sekte Lingjian membatasinya pada pekerjaan halaman dan melarangnya mengikuti latihan berat. Hari ini adalah kesempatan terakhirnya. Jika ia gagal lagi, ia keluar dari daftar murid luar hari ini juga, tanpa ujian berikutnya.
 
 He Yong menusuk lurus dengan kaki kanan lebih dulu.
 
