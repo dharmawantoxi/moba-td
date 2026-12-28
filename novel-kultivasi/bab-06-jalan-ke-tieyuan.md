@@ -12,7 +12,7 @@ Ia mengambil palu pendek dari sabuknya. Dengan sisi palu yang rata, ia mengetuk 
 
 Di dekat gerobak kedua, Guo Ping baru selesai memeriksa roda. Pedang besi latihannya tergantung di pinggang, tertutup sarung kain kasar.
 
-“Pasak gerobakku semuanya kencang,” katanya. “Saya sudah melihat semuanya.”
+“Pasak gerobakku semuanya kencang,” katanya. “Aku sudah memeriksa semuanya.”
 
 Qian menoleh. “Kamu hanya melihatnya?”
 
