@@ -22,6 +22,12 @@ Setorannya masih kurang tiga jin.
 
 Tiga jin berarti jatah makan besok dipotong separuh. Di tambang, selisih sekecil itu cukup untuk membuat seseorang kelaparan. Qian tidak sanggup kehilangan jatah lagi. Sejak kedua orang tuanya tewas tertimbun runtuhan di shaft yang sama, enam bulan lalu, ia bekerja menggantikan mereka untuk membayar utang keluarga.
 
+Dua keping kayu kecil tergantung pada tali rami di lehernya. Pada satu keping terukir nama Chen Shou, pada keping lainnya Liu Mei. Itulah satu-satunya benda milik orang tuanya yang masih ia simpan. Ketika runtuhan terjadi, tubuh mereka baru ditemukan setelah dua hari penggalian. Sejak itu, tidak ada lagi orang yang menunggu Qian pulang atau menyiapkan makanan untuknya.
+
+Utang keluarga bermula dari biaya perawatan dan peralatan kerja yang dahulu diberikan pihak tambang kepada ayahnya. Angkanya dicatat dalam buku besar Tuan Zhou. Qian tidak pernah melihat rincian perhitungannya, tetapi ia tahu jumlahnya terus menjadi alasan untuk menahannya di Beishan. Selama enam bulan, setiap keranjang bijih yang ia angkut mengurangi sedikit utang itu—atau setidaknya demikian yang dikatakan kepadanya.
+
+Ia tidak tahu berapa banyak yang sudah dibayar. Tuan Zhou tidak pernah menunjukkan jumlah yang berkurang. Qian hanya tahu bahwa jika setoran hariannya kurang, jatah makan dipotong; jika ia sakit, hari kerja tetap dihitung sebagai hari yang harus diganti. Tidak ada ruang untuk beristirahat. Di tambang, orang yang tidak sanggup bekerja akan segera digantikan.
+
 Ia mengangkat palu pendek.
 
 Puk. Puk. Puk.
@@ -77,6 +83,22 @@ Qian memandang balutan di tangannya. Darah mulai merembes melalui kain.
 Pak Geng tidak membantah.
 
 Qian mengangkat keranjangnya dan berjalan menuju halaman timbangan.
+
+Di lorong utama, para buruh lain bergerak dalam barisan kecil. Ada yang mendorong gerobak, ada yang memanggul keranjang, dan ada yang menopang rekan kerja yang terlalu lemah untuk berjalan sendiri. Tidak seorang pun berhenti untuk membicarakan runtuhan tadi. Mereka hanya menoleh sekilas pada debu di rambut Qian, lalu kembali mengurus setoran masing-masing.
+
+Pak Geng berjalan di sampingnya sampai mulut shaft. Lelaki tua itu melirik tali rami di leher Qian, tetapi tidak menyentuh dua keping kayu yang tergantung di sana.
+
+“Orang tuamu dulu bekerja di bagian ini,” katanya.
+
+Qian mengangguk.
+
+“Jangan terlalu lama menunduk di bawah penyangga yang retak. Kalau kayunya sudah berbunyi, tinggalkan tempat itu.”
+
+“Saya tahu.”
+
+Pak Geng menghela napas. “Mengetahui tidak selalu membuat orang bisa pergi.”
+
+Qian tidak menjawab. Ia tahu Pak Geng sedang membicarakan dirinya sendiri, juga semua buruh yang tetap turun ke shaft meskipun tahu penyangganya rapuh. Mereka tidak punya pilihan lain yang bisa memberi makan keluarga. Qian bahkan tidak punya keluarga lagi, tetapi utang itu tetap menahannya.
 
 ***
 
@@ -159,6 +181,18 @@ Qian memandang angka di buku besar. Seratus delapan puluh keping perunggu. Ia ta
 “Apakah saya boleh menolak?”
 
 Tuan Zhou tidak menjawab. Ia hanya mencelupkan kuas ke dalam tinta.
+
+Qian menunggu beberapa saat. “Kalau saya menolak, apakah utang keluarga tetap menjadi tanggungan saya?”
+
+“Utang tidak hilang hanya karena pekerjaanmu berubah,” jawab Tuan Zhou. “Nama yang tercatat sebagai penanggung harus membayar.”
+
+“Kalau saya tidak menerima pilihan ini?”
+
+Tuan Zhou mengangkat mata dari buku. Tatapannya tidak marah dan tidak pula iba. “Kamu sudah tidak tercatat sebagai buruh harian setelah nama itu dimasukkan ke daftar sekte. Urusan penempatan bukan wewenang saya.”
+
+Jawaban itu tidak memberi jalan keluar. Qian memandang halaman buku yang terbuka. Di sana ada angka, nama, dan garis-garis yang menentukan jatah makan serta tempat kerja seseorang. Tidak ada kolom untuk menuliskan keberatan.
+
+Yan Qingshan mendengar percakapan itu, tetapi tidak ikut campur. Ia berdiri di sisi meja sambil menggulung tali pengikat kertas. Dua murid yang mengikutinya menjaga jarak dari para buruh, seolah debu tambang dapat menempel hanya karena mereka berdiri terlalu dekat.
 
 Yan Qingshan menggulung kembali daftar seleksi. “Kamu berangkat ke markas sore ini. Hu Biao, siapkan pengganti untuk irisan tipis Shaft Tujuh. Tambang tidak boleh kehilangan tenaga kerja.”
 
