@@ -88,7 +88,7 @@ Ia sudah memperhatikan ibu jari Hu Biao selama tiga bulan karena selama tiga bul
 
 Hari ini hari pertama bulan baru.
 
-“Chen Qian, irisan tipis Shaft Tujuh,” kata Hu Biao tanpa menoleh. “Beratnya kurang dua jin. Jatah makanmu besok aku potong setengah.”
+“Chen Qian, irisan tipis Shaft Tujuh,” kata Hu Biao tanpa menoleh. “Beratnya kurang dua jin. Jatah makanmu besok saya potong setengah.”
 
 Buruh-buruh di belakang Qian bergeser dan beberapa menunduk; tidak ada yang berani bicara. Qian baru dua belas tahun, sedangkan Hu Biao sudah akhir tiga puluhan, bertubuh kekar, dan pernah mematahkan pergelangan tangan seorang buruh yang berani menuduhnya memotong timbangan di depan umum. Buruh itu sekarang hanya bisa bekerja dengan tangan kiri dan tidak pernah menuduh siapa pun lagi.
 

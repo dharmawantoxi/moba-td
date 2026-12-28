@@ -14,7 +14,7 @@ Qian mengeluarkan palu pendek dari sabuknya dan memukul pasak roda kiri belakang
 
 Guo Ping berdiri di samping gerobak kedua dengan pedang besi latihan terjepit di pinggangnya dan sarung kainnya yang kasar menempel pada celana latihannya. Anak berbahu lebar itu baru saja meraba pasak roda gerobak keduanya dengan cara yang sama, tetapi lebih cepat dan lebih kasar daripada Qian.
 
-“Pasak gerobakku semuanya kencang,” kata Guo Ping. “Dengar bunyinya? Sudah kuperiksa semua. Fang Zheng pasti bangga padaku besok kalau ada yang memeriksa catatanku.”
+“Pasak gerobakku semuanya kencang,” kata Guo Ping. “Dengar bunyinya? Semuanya sudah saya periksa. Fang Zheng pasti bangga padaku besok kalau ada yang memeriksa catatanku.”
 
 “Kamu memeriksa dengan mata atau dengan tangan?” tanya Qian.
 

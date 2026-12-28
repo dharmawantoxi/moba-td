@@ -40,7 +40,7 @@ Seorang anak kecil berusia sekitar tujuh tahun berlari keluar dari gang sempit s
 
 Pengemudi menarik tali kuda dengan kuat sampai kuda itu berhenti mendadak, hanya selangkah di depan anak kecil itu. Anak itu membelalakkan mata, lalu berlari kembali ke gang.
 
-Ibu anak itu keluar dari gang dan menarik tangan anaknya. “Maaf,” katanya kepada pengemudi. “Dia nggak melihat.”
+Ibu anak itu keluar dari gang dan menarik tangan anaknya. “Maaf,” katanya kepada pengemudi. “Dia tidak melihat.”
 
 Pengemudi itu mengangguk. “Tidak apa-apa. Lain kali jangan lari ke jalan yang dipakai gerobak.”
 
@@ -52,7 +52,7 @@ Cheng Yu menunggang kuda di sisi kiri jalan. Ia melihat Guo Ping menurunkan tang
 
 “Kamu melihat anak itu sebelum kuda melangkah,” katanya kepada Guo Ping.
 
-“Aku melihat bayangannya di tepi gang,” jawab Guo Ping. “Gerakannya cepat.”
+“Saya melihat bayangannya di tepi gang,” jawab Guo Ping. “Gerakannya cepat.”
 
 “Bagus,” kata Cheng Yu. “Tugas pengawal itu melihat bahaya sebelum gerobak menabrak.”
 
@@ -126,9 +126,9 @@ Qian menoleh ke arah yang ditunjuk Guo Ping. Jalan ke kampung itu bercabang ke k
 
 “Kita tidak belok ke sana,” kata Qian. “Cheng Yu sudah mengatakan tugas kita selesai setelah sampai ke sekte.”
 
-“Aku tahu,” jawab Guo Ping. “Aku hanya melihat asap dapurnya.”
+“Saya tahu,” jawab Guo Ping. “Saya hanya melihat asap dapurnya.”
 
-Cheng Yu menunggang kuda di depan mereka. “Kalian berdua boleh melihat,” katanya, “tapi bukan berhenti.”
+Cheng Yu menunggang kuda di depan mereka. “Kalian berdua boleh melihat,” katanya, “tetapi bukan berhenti.”
 
 Guo Ping mengangguk. Ia terus berjalan di sisi kanan gerobak pertama.
 
@@ -154,7 +154,7 @@ Penunggang pertama itu mengangguk. “Jalan ke Beishan masih aman sampai tanjaka
 
 Ketiga penunggang itu melewati gerobak dengan pelan. Kuda mereka berjalan ke arah Tieyuan. Debu dari tapak kuda mereka turun perlahan di jalan.
 
-Guo Ping menghela napas panjang. “Aku kira mereka perampok.”
+Guo Ping menghela napas panjang. “Saya kira mereka perampok.”
 
 “Bunyi tapak kudanya teratur,” kata Qian. “Perampok tidak berjalan teratur seperti patroli.”
 

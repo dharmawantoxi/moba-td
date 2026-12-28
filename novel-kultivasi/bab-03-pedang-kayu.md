@@ -10,7 +10,7 @@ Guo Ping berlari dengan kaki kanan lebih dulu. Itu kesalahan yang sama setiap pa
 
 Fang Zheng berlari di depan mereka sambil membawa tongkat kayu. Setiap kali kaki kanan Guo Ping melangkah lebih dulu, tongkat itu mengetuk betis Guo Ping satu kali. Anak berbahu lebar itu menggerutu, memperbaiki langkahnya selama sepuluh langkah, lalu kembali ke kaki kanan lebih dulu.
 
-“Dua murid paling lambat lari lagi setelah sarapan,” kata Fang Zheng pada pagi kesepuluh. “Aku akan menemani kalian naik-turun lereng ini sampai kaki kalian hafal mana yang harus duluan.”
+“Dua murid paling lambat lari lagi setelah sarapan,” kata Fang Zheng pada pagi kesepuluh. “Saya akan menemani kalian naik-turun lereng ini sampai kaki kalian hafal mana yang harus duluan.”
 
 Qian dan Guo Ping menjadi dua murid paling lambat dari rombongan itu.
 
@@ -20,7 +20,7 @@ Pada pagi kedua puluh, Qian memutuskan untuk memperlambat langkahnya di tikungan
 
 Guo Ping hampir tergelincir di tikungan itu karena langkah kanannya yang selalu duluan membuat bahunya miring ke arah parit. Qian meraih kerah baju Guo Ping dengan tangan yang sehat dan menarik anak itu kembali ke tengah jalur. Kuku telunjuk Qian yang pernah terangkat di tambang sudah tumbuh kembali setengah, tetapi masih sakit ketika menekan kerah baju yang kasar.
 
-“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Aku tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
+“Ganti langkahmu,” kata Qian sambil berlari pelan di samping Guo Ping. “Kiri dulu, selalu kiri dulu. Kalau kananmu yang duluan lagi di tikungan ini, kamu bisa jatuh ke parit dan patah tulang. Saya tidak akan kuat mengangkatmu keluar dari parit dengan tangan kananku yang masih luka ini.”
 
 Guo Ping mengubah langkahnya: kiri, kanan, kiri, kanan. Sepuluh langkah pertama terasa janggal dan tidak alami, tetapi setelah seratus langkah, langkah itu mulai terasa benar. Pada akhir lari pagi itu dia bukan lagi murid paling lambat; Qian yang sekarang sendirian di paling belakang, dengan kedua kaki gemetar dan paru-paru yang sakit karena udara dingin pegunungan menusuk setiap kali ia menarik napas.
 
@@ -52,7 +52,7 @@ Qian mundur selangkah untuk menjaga keseimbangan, tetapi tumitnya tergelincir di
 
 Darah dari luka di telapak tangannya mengalir ke dinding batu dan ke air tumpah di tanah.
 
-He Yong tertawa pendek. “Hati-hati, anak tambang. Tambangmu sudah nggak ada di sini. Kalau kamu jatuh, jatuhnya ke batu, bukan ke debu.”
+He Yong tertawa pendek. “Berhati-hatilah, anak tambang. Tambangmu sudah tidak ada di sini. Apabila kamu jatuh, yang akan kamu kenai adalah batu, bukan debu.”
 
 Qian naik kembali ke jalan dengan lutut berdarah dan celana robek. Pergelangan kakinya terkilir ringan dan berdenyut setiap kali menumpu berat. Ia meletakkan kedua embernya di tanah. Air yang tersisa di ember kiri tinggal separuh.
 
@@ -82,7 +82,7 @@ Qian berbalik cepat. He Yong sudah memegang pedang lurus itu dengan tangan kanan
 
 “Senior yang gagal ujian dua kali tidak pantas memegang pedang lurus,” kata Qian. Suaranya tetap datar, tetapi jantungnya berdegup keras karena pedang itu adalah satu-satunya pedang kayu di barak yang tidak melengkung ketika menusuk, dan ujian bulan pertama tinggal delapan hari lagi.
 
-“Kamu benar,” kata He Yong sambil mengibas-ngibaskan pedang itu. “Senior yang sudah gagal dua kali memang nggak pantas pegang apa-apa. Tapi anak tambang juga nggak pantas. Pedang ini kubawa sampai ujian. Kalau kamu mau pakai pedang lurus di ujian nanti, ambil sendiri dari tanganku. Lapor saja sekalian — Fang Lie itu sangat suka mencatat nama anak yang mengadu.”
+“Kamu benar,” kata He Yong sambil mengibas-ngibaskan pedang itu. “Senior yang sudah gagal dua kali memang tidak pantas memegang apa pun. Namun, anak tambang juga tidak pantas. Pedang ini saya bawa sampai ujian. Apabila kamu ingin memakai pedang lurus pada ujian nanti, ambillah sendiri dari tangan saya. Laporkan saja sekalian — Fang Lie itu sangat suka mencatat nama anak yang mengadu.”
 
 Qian tidak mengambil pedang itu. Di halaman latihan, ada enam murid luar lain yang menonton. Jika Qian merebut pedang itu dengan paksa, catatannya hari itu akan berbunyi berkelahi dengan senior sebelum ujian. Jika Qian diam, pedangnya hilang sampai ujian.
 
@@ -114,7 +114,7 @@ Lalu He Yong masuk ke barak dengan pedang kayu lurus Qian tersampir di bahunya.
 
 Ia melempar pedang itu ke tikar Qian dari jarak tiga langkah. Pedang itu menancap di tanah dekat kaki Qian dengan mata kayunya menghadap ke atas.
 
-“Anak tambang,” kata He Yong pelan supaya tidak membangunkan seluruh barak. “Ujianmu tinggal delapan hari lagi. Pedang lurus ini jadi milikku sampai kamu berhasil mengambilnya kembali. Kalau kamu mengadu ke Fang Lie soal ember di tebing kemarin, pedang ini akan kupatahkan jadi dua di depan matamu, lalu kamu ujian pakai pedang bengkok melengkung itu sampai tanganmu berdarah di halaman ujian. Pilih saja: diam dan ambil pedangmu besok, atau mengadu dan lihat sendiri apa yang terjadi pada jarimu.”
+“Anak tambang,” kata He Yong pelan supaya tidak membangunkan seluruh barak. “Ujianmu tinggal delapan hari lagi. Pedang lurus ini jadi milikku sampai kamu berhasil mengambilnya kembali. Kalau kamu mengadu ke Fang Lie soal ember di tebing kemarin, pedang ini akan saya patahkan menjadi dua di depan matamu, lalu kamu mengikuti ujian dengan memakai pedang bengkok melengkung itu sampai tanganmu berdarah di halaman ujian. Pilihlah satu: tetap diam dan ambil kembali pedangmu besok, atau mengadu dan lihat sendiri apa yang akan terjadi pada jarimu.”
 
 Qian menatap pedang lurusnya yang menancap di tanah dekat kakinya. Ia tidak mengambilnya malam itu. He Yong masih berdiri di lorong barak dengan lutut kirinya yang lemah dan tangannya yang kosong sekarang, menunggu Qian bergerak lebih dulu.
 

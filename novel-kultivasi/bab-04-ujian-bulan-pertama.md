@@ -16,7 +16,7 @@ Guo Ping berdiri dua langkah di sebelah kiri Qian. Anak berbahu lebar itu memega
 
 “Jangan gumam keras-keras,” kata Qian pelan. “Fang Zheng itu mencatat siapa yang masih harus mengingatkan kakinya sendiri.”
 
-Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan ujian di tangan kiri, sedangkan Fang Lie duduk di meja kecil di sisi halaman dengan buku daftar murid luar yang terbuka dan kuas tinta di tangannya. Dua murid dalam berdiri di gerbang halaman dengan pedang asli di pinggang. Mereka bukan penguji; tugas mereka hari ini cuma mengantar murid yang gagal ke tambang.
+Fang Zheng berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan ujian di tangan kiri, sedangkan Fang Lie duduk di meja kecil di sisi halaman dengan buku daftar murid luar yang terbuka dan kuas tinta di tangannya. Dua murid dalam berdiri di gerbang halaman dengan pedang asli di pinggang. Mereka bukan penguji; tugas mereka hari ini hanya mengantar murid yang gagal ke tambang.
 
 Di tangga aula dalam, Luo Tian turun perlahan dengan jubah biru tua dan sulaman perak di kerahnya. Mahkota giok pucat di sanggulnya berkilau dalam cahaya pagi yang masih pucat. Rambut hitamnya rapi tanpa sehelai pun longgar, dagunya tegas dan bersih tanpa jenggot, dan kulitnya tidak pernah mengenal debu besi. Senyum tipisnya tetap sopan dan terkontrol ketika ia menatap halaman latihan. Pedang bergagang giok di pinggangnya bergerak pelan mengikuti langkahnya yang lambat dan pasti; ia tidak bergegas dan tidak menunduk. Ia berhenti sebentar di tangga atas dan menatap halaman latihan itu tanpa berkata apa pun. Lalu ia berjalan melewati sisi halaman menuju aula dalam dan menghilang di balik pintu sebelum nama pertama murid luar dipanggil untuk ujian.
 
@@ -82,13 +82,13 @@ Fang Zheng tidak memanggil gagal.
 
 Di tengah halaman itu, Fang Zheng mengangkat tongkat kayunya dan menunjuk pedang yang retak di tangan Qian.
 
-“Pedangmu retak,” kata Fang Zheng dengan suara yang terdengar ke seluruh halaman. “Tapi kamu berhenti dengan kendali penuh: mata pedang kamu turunkan ke tanah, bukan kamu ayunkan ke wajahmu sendiri atau ke penguji. Itu sudah benar. Sekarang selesaikan urutannya dan kembali ke tengah — pedang yang retak pun harus kembali ke tengah dengan benar.”
+“Pedangmu retak,” kata Fang Zheng dengan suara yang terdengar ke seluruh halaman. “Tetapi kamu berhenti dengan kendali penuh: mata pedang kamu turunkan ke tanah, bukan kamu ayunkan ke wajahmu sendiri atau ke penguji. Itu sudah benar. Sekarang selesaikan urutannya dan kembali ke tengah — pedang yang retak pun harus kembali ke tengah dengan benar.”
 
 Qian mengangkat pedang retaknya kembali ke posisi bertahan di depan dada dengan mata pedang yang sekarang hanya tinggal separuh panjangnya menghadap keluar. Tangannya yang berdarah menetes ke ganggang kayu dan ke tanah halaman. Ia bernapas masuk saat mengangkat pedang itu, lalu menghembuskannya pelan saat pedang mencapai posisi tengah.
 
 Tusuk lurus, tebas miring, kembali ke tengah — urutan itu selesai dengan pedang yang retak dan tangan yang berdarah.
 
-Fang Zheng menatap Qian lama sekali. “Lulus. Kesalahan terbesarmu hari ini cuma karena kamu dapat pedang retak dari rak, dan itu bukan salahmu. Pedang itu diletakkan di rak oleh pengurus gudang senjata — catat itu, Fang Lie.”
+Fang Zheng menatap Qian lama sekali. “Lulus. Kesalahan terbesarmu hari ini hanya karena kamu mendapat pedang yang retak dari rak, dan itu bukan salahmu. Pedang itu diletakkan di rak oleh pengurus gudang senjata — catat itu, Fang Lie.”
 
 Fang Lie menulis. Kuasnya bergerak lama di buku daftar.
 
