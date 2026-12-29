@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: DRAF AWAL** — Bab 1 menjadi satu-satunya bab yang dipertahankan. Bab 2–9 beserta catatan kesinambungan versi sebelumnya telah dihapus; kelanjutan cerita akan dirancang ulang dari Bab 1.
+  > **Status: DRAF AWAL** — Bab 1 menjadi satu-satunya bab yang dipertahankan. Bab 2–9 beserta catatan kesinambungan versi sebelumnya telah dihapus; kelanjutan cerita akan dirancang ulang dari Bab 1.
 
 ---
 
