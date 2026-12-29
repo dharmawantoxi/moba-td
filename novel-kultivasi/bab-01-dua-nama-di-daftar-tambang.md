@@ -126,7 +126,7 @@ Qian memperhatikan gulungan yang dibawa Yan. Namanya tertulis di baris pertama. 
 
 “Apakah saya melakukan kesalahan?” tanyanya.
 
-“Kamu terpilih menjadi murid luar Sekte Lingjian.”
+“Kamu dipilih untuk masuk Sekte Lingjian sebagai murid luar bersyarat.”
 
 Para buruh mulai berbisik. Beberapa orang memandang Qian dengan iri, yang lain tampak tidak percaya. Menjadi murid sekte berarti meninggalkan kerja paksa di tambang dan memperoleh kesempatan mempelajari ilmu bela diri.
 
@@ -134,11 +134,11 @@ Qian pernah melihat murid Lingjian berlatih di jalan pegunungan. Mereka bergerak
 
 “Apakah saya akan belajar pedang?” tanyanya.
 
-Yan menggulung sedikit daftar. “Kamu akan menjalani latihan dasar bersama murid luar lain. Penempatan dan tugas ditentukan sekte.”
+Yan menggulung sedikit daftar. “Sekte membutuhkan calon pengawal untuk rombongan pengangkut bijih. Kamu akan mendapat tempat tinggal, makan, perlengkapan latihan, dan pelatihan bela diri dasar. Setelah instruktur menilai kemampuanmu cukup, kamu akan menerima penugasan pengawalan sesuai kebutuhan sekte.”
 
 “Apakah saya harus membayar biaya masuk?”
 
-“Tidak. Kamu akan menjalani masa pelayanan sepuluh tahun tanpa upah.”
+“Tidak ada biaya masuk. Sebagai gantinya, setelah kamu dinilai mampu, kamu wajib menjalankan tugas pengawalan bijih yang diberikan sekte. Tugas itu diberikan berdasarkan kebutuhan dan kemampuanmu, bukan ikatan kerja sepuluh tahun.”
 
 Qian menatap daftar itu. “Mengapa saya dipilih?”
 
@@ -156,7 +156,7 @@ Qian memandangnya. “Saya sudah bekerja enam bulan untuk membayarnya.”
 
 “Berapa yang sudah dibayar?”
 
-Tuan Zhou membalik halaman, tetapi tidak menunjukkan buku itu. “Utang tersebut akan dipindahkan menjadi tanggungan pribadimu. Selama masa pelayanan, kamu tetap wajib membayar sesuai ketentuan sekte.”
+Tuan Zhou membalik halaman, tetapi tidak menunjukkan buku itu. “Utang tersebut akan dipindahkan menjadi tanggungan pribadimu. Kamu tetap wajib melunasinya menurut ketentuan sekte. Status muridmu tidak menghapus utang itu.”
 
 “Jika saya menjadi murid, apakah utang itu akan dihapus?”
 
@@ -166,7 +166,7 @@ Qian memandang Yan. “Kalau saya menolak?”
 
 Yan menutup gulungan. “Namamu sudah dimasukkan dalam daftar calon murid luar. Keputusan penempatan berada di tangan sekte. Kamu boleh menyampaikan keberatan setelah tiba di markas.”
 
-Qian mengerti bahwa ia tidak sedang ditawari pilihan yang bebas. Jika menolak, utang tetap ada. Jika menerima, ia akan meninggalkan tambang tetapi bekerja sepuluh tahun tanpa upah. Setidaknya di sekte ia dapat belajar pedang.
+Qian mengerti bahwa tawaran itu tetap menguntungkan sekte. Mereka membutuhkan pengawal baru dan telah memilihnya sebelum meminta persetujuannya. Jika menolak, utang keluarga tetap tercatat atas namanya dan ia harus kembali menghadapi kehidupan tambang. Jika menerima, ia memperoleh tempat tinggal serta kesempatan belajar bela diri, tetapi kelak harus menjalankan tugas pengawalan bijih. Ia belum tahu seberapa berat tugas itu. Namun, kesempatan mempelajari pedang cukup berharga untuk dipertimbangkan.
 
 Ia memandang dua murid yang berdiri di belakang Yan. Keduanya membawa pedang bersarung hitam. Salah seorang memiliki bekas luka memanjang di dagu. Murid itu memegang gagang pedang dengan tangan kiri, sementara tangan kanannya dibiarkan bebas. Qian memperhatikan posisi kakinya. Kaki kiri berada sedikit di depan, lutut tidak terkunci, dan berat tubuh tersebar seimbang.
 
