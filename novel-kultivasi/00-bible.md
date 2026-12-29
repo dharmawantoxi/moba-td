@@ -11,17 +11,17 @@ Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah di
 | Judul | *Langit Kedua* |
 | Skala | 3000+ bab, target ±3400 bab |
 | Panjang bab | 2000–3000 kata per bab |
-| Genre | Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik |
-| Nada | Dark & brutal realistis, berdarah, tanpa pertolongan murah |
-| Transisi genre | Wuxia ±1000 bab → xianxia Saptaloka |
-| Fase wuxia | Tiongkok klasik **fiktif** (bukan Shaolin/Wudang asli) |
-| Fase xianxia | Sanskrit penuh, **buatan** untuk Saptaloka |
-| Dunia atas | 7 Langit bertingkat, pembagian bab per Langit **fleksibel** |
-| Tokoh utama | Chen Qian, mulai umur 12 tahun |
-| Sifat | Anti-hero, dibentuk oleh keadaan; garis moral terkikis saat naik ke langit |
-| Pendamping | Mayoritas sendirian; guru datang-pergi; romance tragis hanya saat Qian dewasa |
-| Senjata sejati | Selalu pedang (wuxia & xianxia), tetapi mahir senjata lain/tangan kosong |
-| Ending | Tertutup di Langit Ketujuh |
+| Genre | Tragedi martial arts fantasy, revenge, antihero, cultivation, intrik, dan romance tragis saat Qian dewasa |
+| Nada | Gelap, keras, dan berdarah; kekerasan memiliki sebab-akibat dan konsekuensi |
+| Transisi genre | Wuxia sekitar 1500 bab → xianxia Saptaloka |
+| Fase wuxia | Tiongkok klasik fiktif |
+| Fase xianxia | Sanskrit buatan untuk Saptaloka |
+| Dunia atas | Tujuh Langit, pembagian bab fleksibel |
+| Tokoh utama | Chen Qian, mulai usia 14 tahun |
+| Sifat | Antihero pragmatis yang dibentuk pengalaman; garis moral terus diuji |
+| Pendamping | Mayoritas perjalanan sendiri; guru datang-pergi; romance hanya saat Qian dewasa |
+| Senjata sejati | Pedang; tetap mahir senjata lain dan tangan kosong |
+| Akhir | Tertutup di Langit Ketujuh |
 
 ## 2. Premis
 
@@ -54,6 +54,33 @@ Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte uta
 - **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
 - **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
 - **Turnamen Tujuh Sekte** — turnamen pedang besar antar-sekte di Zhongyuan; kemenangan Qian di sini membuatnya terkenal.
+
+## 4A. Sekte Lingjian
+
+Sekte Lingjian adalah sekte bela diri aliran pedang dan salah satu kekuatan besar tingkat regional di Zhongyuan. Pengaruhnya kuat di wilayah tempat markasnya berdiri dan namanya dikenal lebih luas di Jianghu, tetapi Lingjian bukan sekte terkuat di seluruh Kekaisaran Dacheng. Dunia Jianghu jauh lebih luas daripada Lingjian.
+
+Ilmu pedang Lingjian menekankan ketepatan, kecepatan, pengendalian tenaga dalam, pijakan, serta kemampuan membaca gerakan lawan.
+
+### Struktur organisasi
+
+- **Pemimpin Sekte:** pemegang otoritas tertinggi dan pengambil keputusan utama.
+- **Dewan Tetua:** para pendekar senior yang mengawasi kebijakan, disiplin, pendidikan, dan urusan penting.
+- **Balai Pengajaran:** pendidikan bela diri, pengujian, dan pembinaan murid.
+- **Balai Disiplin:** penegakan aturan dan hukuman.
+- **Balai Urusan Dalam:** administrasi, aset, sumber daya, pekerja, serta urusan internal.
+- **Balai Tugas:** misi, pengawalan, dan tugas di luar markas.
+- **Murid dalam dan murid luar:** anggota resmi yang diterima melalui jalur pendidikan sekte.
+- **Pekerja, pelayan, dan budak:** tenaga kerja yang tidak otomatis memiliki hak atau status sebagai murid.
+
+Budak bukan tingkatan murid. Mereka berada di luar jalur pendidikan bela diri resmi. Sistem ini memungkinkan penyalahgunaan kekuasaan, tetapi tidak berarti setiap anggota Lingjian jahat. Di dalam sekte terdapat orang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang benar-benar baik.
+
+### Gu Shouyuan
+
+Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia bukan Pemimpin Sekte dan bukan pendekar terkuat Lingjian. Ia dihormati karena kemampuan bela diri, ketegasan, ketenangan, dan integritasnya.
+
+Kewenangannya mencakup menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan memberikan suara dalam Dewan Tetua. Pengaruhnya cukup kuat untuk memperjuangkan pembebasan Qian, tetapi tidak mutlak sehingga ia tidak dapat menghapus seluruh keburukan sistem sekte sendirian.
+
+Gu Shouyuan menemukan bakat Qian setelah menyaksikan dan menguji pemahamannya terhadap prinsip gerakan. Ia memperjuangkan perubahan status Qian dari budak menjadi orang bebas dan penerimaannya sebagai murid luar melalui prosedur resmi. Qian menghormatinya, tetapi kepercayaan di antara mereka berkembang perlahan.
 
 ## 5. Dunia Fase Xianxia — Saptaloka
 
@@ -105,62 +132,56 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 
 ## 8. Chen Qian
 
-- **Mulai cerita:** 12 tahun, yatim. Orang tuanya sudah meninggal dalam runtuhan tambang **sebelum cerita dimulai**; Qian bekerja di Tambang Besi Beishan menggantikan mereka.
-- **Bakat:** Setelah diterima dengan status murid luar bersyarat, Qian menjalani latihan bela diri karena Lingjian membutuhkan calon pengawal bijih yang mampu melindungi diri dan rombongan. Bakatnya baru terlihat melalui latihan dan pertarungan: daya adaptasi, ketekunan, kemampuan mengamati, dan kemajuan teknik yang nyata. Ia kelak berkembang jauh melampaui tujuan awal perekrutannya. Pengalaman tambang membentuk fondasi awal, tetapi bukan sumber semua kemampuannya.
-- **Sifat:** Anti-hero yang dibentuk keadaan. Di awal ia masih anak yang bertahan hidup; jianghu, pengkhianatan sekte, dan pendakian Saptaloka membentuknya menjadi semakin pragmatis dan garis moralnya terkikis.
-- **Jalan:** Sendirian. Tidak memimpin tim tetap. Teman, rival, dan musuh datang dan pergi per era. Romance tragis muncul saat ia dewasa dan menjadi salah satu luka yang membentuk revenge serta kejatuhan moralnya.
-- **Umur:** Fase wuxia membawanya tumbuh dewasa selama ±1000 bab; umur tepat saat transisi ke xianxia **tidak dikunci** dan mengikuti alur. Setelah menembus xianxia, tubuh fisiknya berhenti menua dan tetap terlihat muda meski berabad melintas di Saptaloka.
-- **Senjata:** **Pedang selalu menjadi senjata sejatinya**, di wuxia maupun xianxia. Namun ia tetap mahir memakai senjata lain apa adanya dan bertarung tangan kosong — pedang adalah identitas, bukan satu-satunya ketergantungan.
+- **Mulai cerita:** Berusia 14 tahun. Ketika berusia sekitar empat tahun, ia dijual sebagai budak dan dibeli oleh Sekte Lingjian. Ia tidak mengingat keluarga, orang tua, atau asal-usulnya; seluruh ingatan hidupnya adalah kehidupan sebagai budak. Jangan menambahkan pembantaian keluarga, dendam atas pembunuhan orang tua, atau tuduhan pengkhianatan keluarga.
+- **Status awal:** Budak Sekte Lingjian, bukan murid luar. Ia tidak memiliki hak mengikuti pendidikan bela diri resmi dan tidak dapat meninggalkan sekte dengan aman karena tidak memiliki uang, kekuatan, tempat berlindung, atau perlindungan. Ia tidak terikat segel gaib atau rantai mistis.
+- **Status akhir Era 1:** Dibebaskan secara resmi oleh Sekte Lingjian melalui perjuangan Gu Shouyuan dan diterima sebagai murid luar pada Bab 35.
+- **Bakat khas:** Memahami prinsip bela diri melalui pengamatan, kemudian mengadaptasi dan pada perkembangan selanjutnya menciptakan teknik sendiri. Ia memperhatikan pijakan, keseimbangan, perpindahan berat tubuh, pinggang, arah serangan, urutan gerak, napas, dan aliran tenaga. Ia bukan peniru sempurna dan tidak menguasai teknik hanya dengan sekali melihat.
+- **Batas bakat:** Pengamatan yang tidak lengkap dapat menghasilkan kesimpulan keliru; memahami prinsip tidak berarti tubuh sanggup mengeksekusi; kekuatan dan kendali tenaga dalam membatasi teknik; teknik yang menyembunyikan prinsipnya sulit dibaca; penciptaan teknik membutuhkan percobaan, kegagalan, dan pengujian dalam pertarungan.
+- **Dasar bela diri:** Diperoleh dari pekerja tua yang pernah menjadi pengikut perguruan kecil. Ia mengajarkan pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal terhadap tenaga. Pekerja tua bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris.
+- **Sifat:** Antihero pragmatis, sulit percaya, tidak merasa wajib menyelamatkan semua orang, dan bersedia memakai tipu daya, penyergapan, atau cara keras jika diperlukan. Ia tetap memiliki pertimbangan, ikatan, kelemahan, dan sisi manusiawi.
+- **Motivasi:** Pada awal cerita ia hanya ingin bertahan hidup dan memperoleh kebebasan. Keinginan menjadi pendekar terkuat tumbuh kemudian setelah mengalami kerasnya Jianghu; jangan menanamkan ambisi itu sebagai cita-cita matang sejak Bab 1.
+- **Jalan:** Umumnya berjalan sendiri. Teman, rival, dan musuh datang-pergi. Romance tragis hanya setelah dewasa.
+- **Senjata:** Pedang selalu menjadi senjata sejatinya di wuxia maupun xianxia, tetapi ia juga dapat menggunakan senjata lain dan bertarung tangan kosong.
 
 ### Pedang Eksekusi
 
-Pedang sejati pertama Chen Qian adalah **Pedang Eksekusi Sekte Lingjian** — pedang yang dipakai dalam hukuman atas dirinya sendiri saat dantiannya dihancurkan. Ia kabur membawa pedang itu dan menjadikannya pedangnya. Luka pengkhianatan itu adalah asal-usul senjata terpentingnya.
+Pedang sejati pertama Chen Qian tetap Pedang Eksekusi Sekte Lingjian, yang kelak digunakan dalam hukuman penghancuran dantiannya sekitar Bab 100. Qian membawanya saat melarikan diri setelah hukuman tersebut. Peristiwa ini terjadi jauh setelah Era 1.
 
-## 9. Antagonis Awal
+## 9. Antagonis dan Konflik Utama
+
+### Konflik Era 1 — Sistem Perbudakan Lingjian
+
+Musuh langsung Qian pada masa awal adalah orang-orang yang menyalahgunakan kedudukan untuk menindas budak dan pekerja. Nama pengawas utama belum dikunci dan tidak boleh otomatis memakai Hu Biao, Yan Qingshan, atau Tuan Zhou dari rancangan tambang lama. Kebencian Qian kepada Lingjian berasal dari perlakuan kejam yang dialaminya sebagai budak, bukan dari pembantaian keluarganya atau fitnah politik.
+
+Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan adalah tokoh baik yang memperjuangkan kebebasan Qian, tetapi keberadaannya tidak menghapus tanggung jawab institusi atas sistem perbudakan.
+
+### Gu Shouyuan
+
+Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia menemukan bakat Qian melalui pengamatan dan pengujian, lalu memperjuangkan pembebasannya secara resmi.
 
 ### Luo Tian
 
-Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekali tidak memperhatikan Qian secara pribadi dan tidak pernah memerintahkan siapa pun mengawasi Qian. Dendam Luo Tian tidak muncul tiba-tiba karena kemenangan Qian. Dendam itu tumbuh berlapis dan masuk akal hanya dari sudut pandang Luo Tian yang keliru:
+Putra Pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian tidak memperhatikan Qian secara pribadi dan tidak memerintahkan orang mengawasinya. Dendam Luo Tian baru tumbuh setelah Qian memenangkan turnamen dan mengalahkan Shen Qingyuan di final, memperoleh hadiah/manual yang diinginkan Luo Tian, serta mulai dibandingkan dan dipuji oleh para tetua.
 
-1. **Harga diri tersentuh.** Qian memenangkan Turnamen Tujuh Sekte dan mengalahkan Shen Qingyuan, pendekar muda terkenal yang didukung dan dibanggakan Luo Tian. Nama Qian meledak di hadapan para sekte, dan Luo Tian terlihat kalah bersaing di depan jianghu.
-2. **Manual yang diinginkan direbut lebih dulu.** Hadiah kemenangan adalah akses sah kepada manual/harta sekte yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan memperoleh pengakuan ayahnya. Dari sudut pandang Luo Tian, Qian mengambil tempat yang seharusnya menjadi miliknya.
-3. **Tekanan suksesi ayahnya.** Para tetua mulai membandingkan Qian dengan Luo Tian. Pemimpin sekte menekan Luo Tian di balik layar untuk membuktikan diri sebagai pewaris. Setiap pujian kepada Qian terasa seperti teguran kepada Luo Tian.
-4. **Kejadian berulang setelah turnamen.** Qian menerima tugas, pujian, dan kepercayaan yang semula diharapkan Luo Tian. Rasa malu itu berulang, bukan hanya satu kekalahan.
-5. **Fitnah berat sebagai jalan menyingkirkan.** Luo Tian masuk ruang dalam perpustakaan untuk mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya, lalu Luo Tian membunuh tetua itu. Luo Tian memakai catatan akses sah Qian untuk mengalihkan tuduhan. Orang-orangnya bersaksi palsu bahwa Qian yang keluar dari ruang dalam. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte. Itu bukan ledakan emosi sesaat, melainkan cara terakhir Luo Tian menyingkirkan ancaman yang terus tumbuh. Tuduhan ini berat karena hukumannya berat: dantian Qian dihancurkan.
+Luo Tian kemudian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Sekitar Bab 100, dantian Qian dihancurkan sebagai hukuman. Pemimpin sekte mengorbankan Qian demi putranya.
 
-Urutan emosi Luo Tian harus bertahap: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkan. Qian sendiri tidak merebut apa pun secara jahat dan tidak bersalah. Fitnah Luo Tian berhasil karena latar belakang tambang Qian membuat tidak ada yang berani membelanya.
-
-### Pengawas Tambang — Musuh Awal (bab-bab awal)
-
-Musuh langsung Qian pada awal cerita bukan Luo Tian, melainkan orang-orang yang memegang tambang dan buku tambang:
-
-1. **Hu Biao** — mandor timbangan. Ia menekan batang timbangan dengan ibu jarinya untuk mengurangi berat keranjang setiap buruh sebesar dua jin. Ia menghukum dengan cambuk pendek dan ingatan. Pada hari Qian dipilih, ibu jari itu hampir membuat jatah makan Qian dipotong, dan Qian melihatnya dengan jelas.
-2. **Yan Qingshan** — pengawas sekte di tambang. Ia tersenyum datar dan membawa kertas. Nama Qian sudah tertulis di kertas seleksi sebelum penimbangan hari itu. Suratnya kepada Fang Lie menyebut alasan Qian dipilih dengan terang-terangan: badan kuat, tidak pernah kurang setoran, dan tidak punya keluarga yang bisa menolak tugas. Sekte membutuhkan tenaga pengawal bijih, bukan murid halaman yang bersih.
-3. **Tuan Zhou** — juru tulis tambang. Ia tidak berteriak dan tidak memukul. Senjatanya adalah buku besar: utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian, dengan bunga dua keping per bulan jika Qian dikembalikan ke shaft terdalam. Dua keping kayu nama orang tua Qian tetap berada bersama Qian.
-
-
-
-Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, dan buku Tuan Zhou — adalah benih revenge yang baru meledak setelah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama setelah pengkhianatan besar menimpanya.
-
-### Pemimpin Sekte Lingjian
-
-Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Status murid luar bersyarat yang dahulu diberikan kepada Qian sebagai bagian dari perekrutan tenaga pengawal bijih tidak memberinya perlindungan ketika pemimpin sekte memutuskan untuk mengorbankannya.
+Urutan emosi Luo Tian: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkannya. Jangan membuatnya memantau Qian sejak Era 1.
 
 ### Shen Qingyuan
 
-Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi dan bukan sekutu tetap; nasibnya adalah mati dalam pengkhianatan/perang sekte di era wuxia.
+Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi atau sekutu tetap; nasibnya kelak berakhir dalam pengkhianatan atau perang sekte.
 
 ## 10. Alur Besar Terkunci
 
-Garis besar perjalanan utama. Rangkaian bab awal setelah Bab 1 belum ditetapkan kembali:
+1. **Era 1, Bab 1–35:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar bela diri dari pekerja tua, mengembangkan kemampuan memahami prinsip gerakan melalui pengamatan, diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada Bab 35.
+2. **Era 2, Bab 36–75:** Qian berkembang sebagai murid luar, menguasai teknik pedang Lingjian, memperdalam tenaga dalam, dan menghadapi persaingan serta konflik yang membuka dunia Jianghu lebih luas.
+3. **Era 3, Bab 76–95:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh hadiah berupa akses manual/harta yang diinginkan Luo Tian.
+4. **Era 4, Bab 96–150:** Dendam Luo Tian tumbuh setelah turnamen. Ia membunuh Tetua Penjaga Manual ketika mencuri Manual Inti, lalu memfitnah Qian. Pemimpin sekte mengorbankan Qian. Dantian Qian dihancurkan sekitar Bab 100.
+5. Qian melarikan diri dalam keadaan terluka dengan Pedang Eksekusi bekas hukumannya. Dalam pelarian ia bertemu Xie San.
+6. **Era 5–7:** Pengembaraan dan kebangkitan di Jianghu, pendakian sembilan lapis wuxia, puncak wuxia sekitar Bab 1500, kemudian transisi ke Saptaloka.
+7. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
-1. Qian yang yatim bekerja di Tambang Besi Beishan menggantikan orang tuanya.
-2. Perekrutan gelap untuk pengawalan bijih: catatan kerja Qian di Shaft Tujuh termasuk yang terbaik, dan ia menunjukkan ketenangan, pengamatan, serta keberanian saat menghadapi runtuhan. Sekte Lingjian membutuhkan calon pengawal untuk melindungi rombongan pengangkut bijih dan jalur dagangnya. Qian dipilih bukan karena sekte melihatnya sebagai pendekar istimewa, melainkan karena tubuhnya kuat, ia memahami lingkungan tambang, setoran kerjanya dapat diandalkan, dan ia tidak memiliki keluarga yang bisa menolak penugasan. Nama Qian sudah tertulis dalam kertas seleksi sebelum penimbangan hari itu. Ia diterima dengan status **murid luar bersyarat**: memperoleh tempat tinggal, makan, perlengkapan latihan, dan pelatihan bela diri dasar; sebagai imbalannya, setelah dinilai mampu, ia wajib menjalankan penugasan pengawalan bijih yang diberikan sekte. Penugasan itu berbasis tugas dan kebutuhan, bukan masa kerja sepuluh tahun tanpa upah. Klasifikasi **Cadangan Tambang** adalah penempatan tugas/perekrutan, bukan larangan mutlak untuk berkembang atau menjadi murid dalam. Peralihan menjadi murid dalam ditentukan oleh kemampuan, penguasaan teknik, dan ujian yang berlaku bagi murid lain, bukan masa tunggu sepuluh tahun atau pelunasan utang. Utang keluarga Chen sebesar 180 keping perunggu tetap dipindahkan menjadi tanggungan pribadi Qian dan harus diselesaikan menurut ketentuan yang wajar, tetapi utang itu tidak otomatis membekukan status maupun perkembangan bela dirinya. Qian tidak mencuri apa pun; sekte memanfaatkan kebutuhan hidupnya untuk merekrut tenaga yang dibutuhkan.
-3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
-4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
-5. Dendam Luo Tian tumbuh berlapis setelah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
-6. Pada fase pengkhianatan besar di sekitar **Bab 100**, dantian Qian dihancurkan sebagai hukuman.
-7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan dalam pelarian itu ia bertemu Xie San.
+Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
 ## 11. Xie San / Devan
 
