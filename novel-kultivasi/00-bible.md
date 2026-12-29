@@ -226,3 +226,14 @@ Bab 1–9 versi sebelumnya dinyatakan sebagai draf lama dan harus ditulis ulang.
 ## 16. Prinsip Martial Arts Fantasy — Prioritas Kreatif
 
 **Langit Kedua adalah novel martial arts fantasy, bukan realisme historis atau kisah bela diri realistis.** Realisme hanya alat untuk menjaga sebab-akibat dan konsistensi, bukan batas bagi imajinasi. Dunia harus menghadirkan keajaiban khas genre: tenaga dalam yang nyata dan berkembang, jurus dengan efek luar biasa, teknik rahasia, gerakan melampaui kemampuan manusia biasa, ahli bela diri legendaris, pusaka, wilayah berbahaya, serta fenomena supernatural yang sesuai tingkat dunia. Pertarungan boleh spektakuler dan berskala besar; kekuatan Chen Qian boleh melampaui batas manusia seiring perkembangan kultivasinya. Jangan mengecilkan efek jurus, kemampuan, atau dunia hanya demi kesan realistis. Tetap jaga aturan internal, tahapan kekuatan, harga penggunaan kemampuan, dan konsekuensi agar fantasi terasa meyakinkan di dalam dunianya sendiri. **Fantasi adalah daya tarik utama; konsistensi mendukung fantasi, bukan membunuhnya.**
+
+## 16. Penegasan Martial Arts Fantasy
+
+*Langit Kedua* adalah novel **martial arts fantasy**, bukan kisah realis tentang pekerja biasa yang kebetulan belajar pedang. Realisme hanya menjaga sebab-akibat dan konsistensi dunia; realisme tidak boleh membatasi daya imajinasi cerita.
+
+- Tenaga dalam, meridian, qinggong, jurus tingkat tinggi, teknik rahasia, formasi, pusaka, fenomena supernatural, dan kemampuan melampaui batas manusia biasa harus hadir nyata dalam dunia cerita.
+- Pertarungan harus memperlihatkan keunggulan teknik, kecepatan, kekuatan, jangkauan tenaga, strategi, serta perbedaan tingkat kultivasi. Adegan besar boleh spektakuler dan memiliki skala luar biasa sesuai tingkat pelakunya.
+- Dunia harus terasa luas dan ajaib: sekte besar, pendekar legendaris, wilayah berbahaya, harta langka, teknik terlarang, dan misteri dunia menjadi bagian penting perjalanan.
+- Chen Qian tidak boleh dibatasi pada kemampuan manusia biasa demi kesan realistis. Potensinya dapat berkembang luar biasa, tetapi tetap memiliki tahapan, harga, risiko, dan kesinambungan.
+- Konsekuensi fisik dan kehilangan tetap penting, tetapi tidak boleh menjadi alasan untuk mengerdilkan fantasi. Luka membatasi tindakan sesuai kondisinya; luka bukan larangan permanen untuk menghadirkan pertarungan dan keajaiban.
+- Setiap bab harus mempertahankan rasa takjub khas martial arts fantasy. Jangan mengganti inti cerita dengan administrasi, rutinitas, atau realisme sehari-hari.
