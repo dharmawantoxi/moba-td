@@ -130,7 +130,7 @@ Qian dibawa ke bangunan tabib. Tabib berjubah hijau tua yang memeriksanya pada m
 
 “Aliran nadinya tidak putus,” kata tabib. “Namun jaringan yang baru tumbuh kembali robek. Anak ini belum memiliki qi sendiri. Saya tidak dapat membiarkan tenaga dalam masuk terlalu kuat.”
 
-Ia mengambil tiga jarum perak pendek dari kotak batu. Ujung jarum memantulkan cahaya tungku. Tabib menusukkan jarum pada tiga titik di sekitar pergelangan, bukan pada luka. Setelah itu ia mengeluarkan serbuk hijau dari tabung giok dan mencampurnya dengan setetes cairan keemasan. Ramuan tersebut mengeluarkan aroma tajam dan membentuk uap tipis.
+Ia mengambil tiga Jarum Nadi, jarum perak pendek dari kotak batu. Ujung jarum memantulkan cahaya tungku. Tabib menusukkan jarum pada tiga titik di sekitar pergelangan, bukan pada luka. Setelah itu ia mengeluarkan serbuk hijau dari tabung giok dan mencampurnya dengan setetes cairan keemasan. Ramuan tersebut mengeluarkan aroma tajam dan membentuk uap tipis.
 
 “Serbuk Akar Nadi. Campuran ini membantu ramuan masuk ke jaringan yang terluka. Saya akan mengalirkan sedikit tenaga untuk menuntun khasiatnya. Rasanya akan panas.”
 
