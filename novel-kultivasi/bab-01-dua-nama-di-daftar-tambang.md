@@ -238,4 +238,4 @@ Ia belum tahu bahwa ujian pertamanya bukan menguasai jurus, melainkan bertahan k
 
 ---
 
-*Bersambung — Bab 2: Dipilih Sekte*
+*Bersambung*
