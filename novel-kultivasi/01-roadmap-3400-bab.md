@@ -8,23 +8,35 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 ## Bagian I — Wuxia (±1000 bab)
 
-### Era 1: Tambang & Promosi (Bab 1–35)
+### Arah Utama Bagian I
 
-Chen Qian berumur 12 tahun di awal. Orang tuanya sudah meninggal dalam runtuhan Tambang Besi Beishan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
+Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pekerja tambang yang sesekali berlatih pedang. Sejak awal, pembaca harus melihat bahwa dunia ini dihuni pendekar yang mampu melampaui batas manusia biasa melalui tenaga dalam, pembukaan meridian, jurus, qinggong, teknik rahasia, formasi, ramuan spiritual, dan senjata istimewa. Skala kemampuan meningkat bertahap, tetapi keajaiban bela diri harus selalu hadir sebagai daya tarik utama.
 
-- Kehidupan buruh tambang dan status yatim yang tidak punya pelindung. Musuh awalnya adalah pengawas tambang: Hu Biao yang menipu timbangan dengan ibu jarinya, Yan Qingshan yang membawa kertas seleksi yang namanya sudah tertulis sebelum penimbangan, dan Tuan Zhou yang memindahkan utang keluarga Chen (180 keping perunggu) menjadi utang pribadi Qian.
-- Promosi gelap karena kerja terbaik: Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Alasan sekte memilihnya ditulis terang-terangan oleh Yan Qingshan: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Di daftar sekte Qian diklasifikasikan sebagai Cadangan Tambang dan aset pengawal bijih. Jika menolak atau gagal, ia kembali ke shaft terdalam dengan bunga utang dua keping per bulan.
-- Transisi dari buruh tambang menjadi murid formal dengan aturan sekte yang kejam, sambil menyimpan daftar nama orang yang menipunya sebagai benih revenge pelan.
-- Pada Bab 6 pola penipuan timbangan yang sama muncul di gudang Tieyuan: penerima bijih mengurangi catatan sebesar 40 jin dengan ibu jari di batang timbangan. Qian menolak tanda tangan dan memaksa penimbangan ulang, lalu dicatat sebagai pengawal yang merepotkan.
+### Era 1: Tambang, Gerbang Sekte & Fondasi Bela Diri (Bab 1–35)
 
-*Tambang hanya panggung awal era ini. Begitu Qian resmi menjadi murid Lingjian, cerita segera bergerak ke latihan, sekte, dan jianghu.*
+Chen Qian berumur 12 tahun di awal. Orang tuanya telah meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
 
-### Era 2: Naik Nama (Bab 36–75)
+- Tambang menjadi panggung pembuka yang memperlihatkan kerasnya kehidupan Qian, bukan pusat konflik berkepanjangan. Hu Biao, Yan Qingshan, Tuan Zhou, dan utang keluarga Chen sebesar 180 keping perunggu membentuk tekanan awal yang mendorong Qian memasuki Sekte Lingjian.
+- Adegan-adegan awal wajib memperlihatkan skala dunia bela diri: pendekar yang membelah batu dengan tenaga dalam, tebasan jarak jauh, formasi sekte, murid yang melampaui kemampuan fisik biasa, serta keberadaan teknik dan tingkatan kultivasi. Keajaiban ini tidak hanya menjadi hiasan; ia membangkitkan tujuan dan rasa ingin tahu Qian.
+- Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Alasan Yan Qingshan tetap kejam dan pragmatis: tubuh kuat, setoran kerja tidak pernah kurang, serta tidak memiliki keluarga yang dapat menolak penugasan. Status Cadangan Tambang dan utang tetap menjadi belenggu sosial, tetapi tidak boleh menghapus kesempatan Qian untuk belajar dan berkembang sebagai pendekar.
+- Setelah tiba di Lingjian, fokus segera beralih ke pemeriksaan tubuh, latihan dasar, penguasaan pedang, pengenalan tenaga dalam dan meridian, persaingan antarmurid, guru, serta rahasia sekte. Ujian dan latihan harus menjadi rangkaian perkembangan kemampuan, bukan sekadar rutinitas.
+- Luka telapak tangan kanan Qian ditangani dalam sistem dunia fantasi oleh tabib yang memahami nadi dan tenaga dalam. Ramuan spiritual, salep ajaib, pil, jarum nadi, atau teknik penyaluran qi dapat digunakan sesuai kemampuan tabib dan kelangkaan bahan. Pemulihan boleh bertahap, tetapi jangan memakai pola pengobatan modern atau menjadikan luka sebagai alasan untuk terus meniadakan perkembangan bela diri.
+- Konflik tambang dan tugas pengawalan boleh muncul sebagai pemicu intrik, ujian watak, atau kesempatan memperlihatkan teknik bertarung. Penipuan timbangan dan selisih 40 jin tidak boleh menjadi poros utama beberapa bab berturut-turut. Jika tugas pengawalan dipertahankan, ancaman, penyergapan, duel, penggunaan jurus, dan pilihan taktis harus lebih menonjol daripada prosedur penimbangan atau surat laporan.
+- Qian mulai membangun fondasi: kekuatan tubuh, kuda-kuda, langkah, pengendalian napas, dasar pedang, dan pemahaman awal tentang tenaga dalam. Ia belum boleh memperoleh kekuatan tinggi secara instan. Kekaguman terhadap pendekar kuat harus berkembang menjadi latihan keras, kegagalan, kemenangan kecil, dan kemajuan yang terasa.
+- Benih balas dendam terhadap orang-orang yang mengeksploitasinya tetap ada, tetapi tidak boleh membuat cerita berhenti pada urusan administrasi atau pembukuan.
 
-- Qian berlatih pedang formal Lingjian dan ternyata berbakat; ia cepat terkenal di dalam sekte.
-- Gaya pedangnya tidak sopan seperti murid sekte pada umumnya — ia pragmatis, hemat tenaga, dan tidak bertarung untuk gaya.
-- Luo Tian belum memperhatikan Qian secara pribadi pada era ini (di Bab 2 ia hanya lewat tanpa melihat gerobak murid luar; di Bab 4 ia pergi dari halaman sebelum ujian pertama dimulai). Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. Catatan murid dalam seperti Cheng Yu tetap bergiliran dan administratif, tetapi catatan tentang Qian menumpuk: memperlambat gerakan ketika diawasi, memeriksa pasak roda sendiri, pengawal yang merepotkan.
-- Nama Qian mulai dikenal pendekar luar sekte di Tieyuan dan sekitar Beishan.
+*Tambang adalah panggung awal yang singkat. Setelah Qian masuk Lingjian, pusat cerita adalah perjalanan seorang anak menjadi pendekar dalam dunia yang penuh tenaga dalam, jurus, persaingan, bahaya, dan keajaiban.*
+
+### Era 2: Naik Nama & Persaingan Sekte (Bab 36–75)
+
+- Qian mulai menguasai teknik pedang Lingjian, memperdalam tenaga dalam, dan mengembangkan gaya bertarung pragmatis yang berbeda dari murid lain. Bakatnya terlihat melalui hasil latihan dan pertarungan, bukan hanya penilaian orang.
+- Perkembangan kemampuan harus diperlihatkan secara konkret: peningkatan kecepatan, kekuatan tebasan, kendali tenaga dalam, ketepatan langkah, daya tahan, serta kemampuan membaca dan mematahkan jurus lawan.
+- Persaingan antarmurid, duel resmi maupun tidak resmi, misi berbahaya, perebutan sumber daya kultivasi, dan konflik antarkelompok menjadi mesin utama cerita. Intrik sekte hadir untuk memperbesar taruhan pertarungan, bukan menggantikan pertarungan.
+- Dunia di luar halaman latihan mulai terbuka: pendekar dari sekte lain, perguruan kecil, klan bela diri, wilayah terlarang, binatang buas, peninggalan pendekar, dan teknik yang diperebutkan.
+- Tabib, pil, ramuan spiritual, tempat kultivasi, serta sumber daya langka menjadi bagian wajar dari ekosistem dunia bela diri. Akses terhadapnya dapat menciptakan konflik, tetapi tidak boleh berubah menjadi rutinitas medis modern.
+- Gaya pedang Qian pragmatis, hemat tenaga, dan tidak mengejar keindahan gerak. Ia tetap harus berkembang dalam teknik, strategi, dan penguasaan tenaga; pragmatis bukan berarti selalu menang dengan cara sederhana atau tanpa keajaiban.
+- Luo Tian belum memperhatikan Qian secara pribadi pada era ini. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. Catatan tentang Qian boleh menjadi benih pengawasan, tetapi jangan mengembalikan fokus ke daftar laporan atau tugas administratif.
+- Nama Qian mulai dikenal pendekar luar sekte di Tieyuan dan sekitar Beishan karena kemampuan serta hasil pertarungannya.
 
 ### Era 3: Turnamen Tujuh Sekte (Bab 76–95)
 
@@ -91,6 +103,20 @@ Prinsip: setiap Langit adalah dunia dengan aturan, musuh, dan misterinya sendiri
 | Saptama-loka + epilog | ±400 | Final tertutup: asal Saptaloka, kejahatan Devan, dan pilihan akhir Qian menyelesaikan cerita |
 
 Jumlah bab per Langit boleh bergeser ratusan bab mengikuti kebutuhan cerita, asalkan total tetap melewati 3000 bab dan urutan lapis tidak dibalik.
+
+
+
+## Prinsip Pengembangan Fantasi dan Pertarungan
+
+Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
+
+1. **Pertarungan adalah salah satu penggerak utama cerita.** Konflik besar harus berujung pada benturan kepentingan, teknik, kekuatan, strategi, atau konsekuensi yang terasa. Jangan mengganti ketegangan bela diri dengan rangkaian rapat, laporan, pemeriksaan, atau prosedur.
+2. **Tunjukkan, jangan hanya sebutkan, tingkatan kekuatan.** Setiap tahap kultivasi perlu memiliki kemampuan khas yang dapat dilihat pembaca melalui gerakan, jangkauan tenaga, daya hancur, kecepatan, pertahanan, dan kendali energi.
+3. **Fantasi berkembang dalam skala.** Awal cerita dapat menampilkan tebasan yang membelah batu; tahap berikutnya dapat menghadirkan tebasan lintas jurang, qinggong di atas atap atau tebing, benturan tenaga dalam, formasi, pusaka, dan fenomena yang semakin dahsyat. Jangan membatasi skala hanya demi realisme.
+4. **Sistem tabib adalah bagian dari dunia kultivasi.** Penyembuhan menggunakan pemahaman nadi dan meridian, tenaga dalam, ramuan spiritual, pil, bahan ajaib, jarum nadi, atau teknik rahasia. Tidak ada pola dokter modern dan resep rutin sebagai sistem utama. Pemulihan dapat memiliki harga, batas, dan tahapan, tetapi harus tetap fantastis.
+5. **Cedera bukan penjara naratif.** Cedera memberi konsekuensi dan memengaruhi pilihan, tetapi tidak boleh terus-menerus dipakai untuk menunda latihan atau meniadakan adegan bela diri. Perkenalkan metode pemulihan sesuai dunia dan jangan mengulang keterbatasan yang sama tanpa perkembangan.
+6. **Sumber daya dan intrik harus melayani perjalanan pendekar.** Tambang, utang, tugas, politik sekte, dan administrasi hanya dipertahankan sejauh mendorong perkembangan karakter, konflik, misteri, atau pertarungan.
+7. **Jangan memberi kekuatan tanpa proses, tetapi jangan mengecilkan potensi.** Chen Qian dapat tumbuh menjadi sosok yang melampaui batas manusia. Perkembangan harus memiliki tahapan, harga, dan kesinambungan; bukan batas realistis yang mematikan imajinasi.
 
 ## Garis Misteri Utama
 
