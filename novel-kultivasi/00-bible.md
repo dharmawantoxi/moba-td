@@ -130,17 +130,17 @@ Putra pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian sama sekal
 
 Urutan emosi Luo Tian harus bertahap: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkan. Qian sendiri tidak merebut apa pun secara jahat dan tidak bersalah. Fitnah Luo Tian berhasil karena latar belakang tambang Qian membuat tidak ada yang berani membelanya.
 
-### Pengawas Tambang — Musuh Awal (Bab 1–20)
+### Pengawas Tambang — Musuh Awal (bab-bab awal)
 
 Musuh langsung Qian pada awal cerita bukan Luo Tian, melainkan orang-orang yang memegang tambang dan buku tambang:
 
 1. **Hu Biao** — mandor timbangan. Ia menekan batang timbangan dengan ibu jarinya untuk mengurangi berat keranjang setiap buruh sebesar dua jin. Ia menghukum dengan cambuk pendek dan ingatan. Pada hari Qian dipilih, ibu jari itu hampir membuat jatah makan Qian dipotong, dan Qian melihatnya dengan jelas.
 2. **Yan Qingshan** — pengawas sekte di tambang. Ia tersenyum datar dan membawa kertas. Nama Qian sudah tertulis di kertas seleksi sebelum penimbangan hari itu. Suratnya kepada Fang Lie menyebut alasan Qian dipilih dengan terang-terangan: badan kuat, tidak pernah kurang setoran, dan tidak punya keluarga yang bisa menolak tugas. Sekte membutuhkan tenaga pengawal bijih, bukan murid halaman yang bersih.
-3. **Tuan Zhou** — juru tulis tambang. Ia tidak berteriak dan tidak memukul. Senjatanya adalah buku besar: utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian, dengan bunga dua keping per bulan jika Qian dikembalikan ke shaft terdalam. Dua keping kayu nama orang tua Qian disimpan di laci terkuncinya sejak Bab 2.
+3. **Tuan Zhou** — juru tulis tambang. Ia tidak berteriak dan tidak memukul. Senjatanya adalah buku besar: utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian, dengan bunga dua keping per bulan jika Qian dikembalikan ke shaft terdalam. Dua keping kayu nama orang tua Qian tetap berada bersama Qian.
 
-Pola penipuan timbangan yang sama muncul lagi di gudang tempa Tieyuan pada Bab 6, dilakukan penerima bijih dengan ibu jari yang sama. Qian menolak menandatangani kertas serah yang kurang 40 jin dan memaksa penimbangan ulang. Sejak itu namanya dicatat di gudang sebagai pengawal yang merepotkan dan akan pertama ditanyai jika bijih kurang pada tugas berikutnya.
 
-Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, buku Tuan Zhou, ibu jari penerima gudang, catatan Cheng Yu — adalah benih revenge yang baru meledak setelah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama setelah pengkhianatan besar menimpanya.
+
+Qian tidak membalas pada tahap ini. Ia bertahan, bekerja, naik, dan mengingat nama serta gerakan tangan setiap orang yang menipunya. Daftar ingatan itu — ibu jari Hu Biao, kertas Yan Qingshan, dan buku Tuan Zhou — adalah benih revenge yang baru meledak setelah dantiannya dihancurkan pada ±Bab 100. Mesin cerita awal adalah **revenge pelan**: bertahan hidup dan naik kelas secara diam-diam, lalu menagih utang lama setelah pengkhianatan besar menimpanya.
 
 ### Pemimpin Sekte Lingjian
 
@@ -150,17 +150,17 @@ Kejam dan diam. Ia tidak membela Qian — ia mengorbankannya demi putranya. Kese
 
 Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi dan bukan sekutu tetap; nasibnya adalah mati dalam pengkhianatan/perang sekte di era wuxia.
 
-## 10. Alur Awal Terkunci (Bab 1–100)
+## 10. Alur Besar Terkunci
 
-Ringkas, versi rinci ada di roadmap:
+Garis besar perjalanan utama. Rangkaian bab awal setelah Bab 1 belum ditetapkan kembali:
 
 1. Qian yang yatim bekerja di Tambang Besi Beishan menggantikan orang tuanya.
 2. Promosi gelap karena kerja terbaik: karena catatan kerjanya paling baik di irisan tipis Shaft Tujuh, Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Tetapi promosi itu bukan hadiah bersih. Kertas seleksinya sudah ditulis sebelum penimbangan hari itu; sekte membutuhkan badan baru untuk tambang dan pengawalan bijih dari kuota yang wajib dipenuhi tambang. Alasan Qian dipilih disebut terang-terangan dalam surat Yan Qingshan: badan kuat, tidak pernah kurang setoran, tidak punya keluarga yang bisa menolak tugas. Utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi utang pribadi Qian. Di daftar sekte ia diklasifikasikan sebagai Cadangan Tambang dan aset pengawal bijih, dan tidak boleh naik ke aula dalam sebelum hutangnya lunas. Qian tidak mencuri apa pun; ia dipilih karena kerjanya, lalu ditahan oleh hutang dan klasifikasinya.
 3. Ia berbakat, belajar pedang formal Lingjian, dan namanya naik di sekte serta jianghu.
 4. Ia memenangkan **Turnamen Tujuh Sekte**, mengalahkan Shen Qingyuan di final, dan diberi akses manual/harta sekte sebagai hadiah.
 5. Dendam Luo Tian tumbuh berlapis setelah kemenangan turnamen: harga diri tersentuh, manual yang diinginkannya didapat Qian lebih dulu, ayahnya menekan dan membandingkannya, lalu kejadian berulang membuat Qian terlihat sebagai ancaman. Luo Tian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu memfitnah Qian membunuh tetua itu, mencuri Manual Inti, dan mengkhianati sekte. Karena latar belakang tambangnya, tidak ada yang membelanya. Pemimpin sekte diam dan mengorbankannya demi putranya.
-6. Di **±Bab 100**, dantian Qian dihancurkan sebagai hukuman.
-7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan di pelarian itu ia bertemu Xie San.
+6. Pada fase pengkhianatan besar di sekitar **Bab 100**, dantian Qian dihancurkan sebagai hukuman.
+7. Qian kabur dalam keadaan terluka, membawa Pedang Eksekusi bekas hukumannya, dan dalam pelarian itu ia bertemu Xie San.
 
 ## 11. Xie San / Devan
 
@@ -195,32 +195,6 @@ Ringkas, versi rinci ada di roadmap:
 - Dilarang memberi Qian guru sakti di Bab 1.
 - Dilarang menjadikan pedang sebagai artefak terpilih yang memilih tuannya secara mistis; pedangnya adalah alat dan jalan yang ia rebut sendiri.
 - Dilarang menyelesaikan misteri Langit Ketujuh dengan cliffhanger terbuka — ending tertutup.
-
-
-## 14. Klarifikasi Kesinambungan Bab 1–8
-
-Ketentuan berikut mengunci penyelesaian kontradiksi awal dan menjadi acuan bagi bab selanjutnya:
-
-1. **Masa kerja Qian:** Qian telah bekerja di Tambang Besi Beishan selama enam bulan sampai Bab 1. Catatan kerja terbaiknya merujuk pada tiga bulan terakhir dari masa kerja tersebut. Jangan menyebutnya baru bekerja tiga bulan.
-2. **Jumlah peserta ujian Bab 4:** Ada 20 peserta, terdiri dari 19 murid luar baru (termasuk Qian dan Guo Ping) serta He Yong sebagai satu murid luar senior. Hasil tetap 12 lulus dan 8 gagal.
-3. **Riwayat He Yong:** Dua kegagalan sebelumnya adalah penilaian latihan Jurus Pertama, bukan ujian kelayakan resmi yang menentukan status murid luar. Setelah kegagalan kedua, lutut kirinya cedera dan ia menjalani perawatan selama berbulan-bulan. Bab 4 merupakan kesempatan terakhirnya dalam ujian kelayakan resmi. Kegagalan ujian kelayakan resmi, kabur, atau menolak tugas tetap menyebabkan murid dikembalikan ke Tambang Besi Beishan pada hari yang sama.
-4. **Status Cadangan Tambang:** Ujian naik tingkat hanya menentukan kemajuan latihan dan akses ke jurus berikutnya. Kelulusan tidak menghapus klasifikasi Cadangan Tambang. Qian tidak dapat dipindahkan ke aula dalam sebelum utang keluarga Chen lunas; utangnya tetap 180 keping perunggu.
-5. **Luka telapak tangan kanan Qian:** Luka tetap terbuka dan mengganggu genggaman sampai ujian Bab 4. Selama dua minggu berikutnya luka menutup, tetapi kulit baru masih sensitif. Pada Bab 6 bekasnya telah memucat menjadi garis putih muda; jangan menggambarkan pemulihan sebagai hilangnya seluruh keterbatasan.
-6. **Waktu latihan pasak:** Cheng Yu datang pada hari kesembilan setelah ujian. Pelajaran pemeriksaan pasak gerobak terjadi beberapa hari sebelum keberangkatan pada hari kelima belas, bukan dua minggu sebelumnya.
-7. **Asal Guo Ping:** Guo Ping berasal dari Tieyuan, tepatnya sebuah kampung di luar kota. Rumah keluarganya berada di salah satu jalan cabang di sekitar Tieyuan, bukan di dalam pusat kota.
-8. **Kertas tugas pengawalan:** Hanya ada satu kertas tugas resmi yang dibawa dalam perjalanan pulang. Cheng Yu menyerahkannya kepada pengemudi pertama untuk disimpan; pengemudi mengembalikannya kepada Cheng Yu di gerbang kota; Cheng Yu menyerahkannya kepada penjaga gerbang dan kemudian kepada Fang Lie di markas.
-9. **Insiden anak di pasar:** Anak kecil berhasil menghindari kuda dan tidak terluka. Jangan menambahkan adegan jatuh atau luka setelah ia sudah berlari kembali ke gang.
-10. **Perlengkapan perjalanan:** Tidak ada lonceng kecil pada sabuk Qian. Ia memberi isyarat dengan tangan kepada Guo Ping ketika melihat penunggang yang mendekat.
-11. **Pasak roda gerobak kedua:** Lubang poros kayu telah aus dan melebar. Pasak dapat terasa kencang sesaat setelah dipukul, lalu kembali longgar akibat getaran jalan. Setiap pemeriksaan dan pengencangan berikutnya harus mengikuti kondisi aus tersebut.
-
-12. **Laporan perjalanan dan keberatan gudang (Bab 8):** Qian telah menghadap Fang Zheng sebelum latihan. Ia menjelaskan tiga pokok: pasak gerobak kedua kembali longgar karena lubang poros aus; ia tidak menghunus pedang karena tidak ada serangan dan ia mematuhi instruksi Cheng Yu; serta ia meminta penimbangan ulang setelah melihat perubahan angka pada timbangan sebesar 40 jin. Fang Zheng menegaskan bahwa laporan harus memisahkan pengamatan langsung dari dugaan. Qian seharusnya mencatat kerusakan poros secara tertulis kepada penanggung jawab, bukan hanya memperingatkan pengemudi. Karena luka tulang kering kanan masih terbuka, Qian tidak mengikuti latihan Jurus Kedua penuh pada Bab 8; telapak tangan kanannya tetap sensitif. Penerima bijih telah mengirim keberatan resmi dan meminta pemeriksaan pengiriman berikutnya dilakukan dengan kehadiran Qian. Keberatan ini belum menjadi hukuman atau perubahan status Qian.
-
-13. **Pemeriksaan keberatan gudang (Bab 9):** Bagian penerimaan gudang Tieyuan mengirim surat keberatan yang menuduh Qian mengganggu penimbangan, menyentuh batang pengatur, dan mengancam petugas. Qian membantah telah menyentuh alat atau mengancam siapa pun; ia mengakui sempat menahan lengan jubah Cheng Yu sebelum kertas serah ditandatangani. Ia memberikan keterangan tertulis, memeriksa isi catatan, lalu membubuhkan cap ibu jari kiri. Fang Lie meminta keterangan tambahan Cheng Yu dan dapat meminta keterangan saksi lain. Sampai pemeriksaan selesai, Qian tidak boleh memeriksa timbangan atau menandatangani catatan pengiriman. Ini pembatasan tugas sementara, bukan hukuman; status Cadangan Tambang dan utang 180 keping perunggu tidak berubah. Catatan awal gudang meminta Qian hadir pada pemeriksaan berikutnya, sedangkan surat keberatan formal meminta Qian tidak dilibatkan tanpa pengawasan. Pertentangan dokumen ini harus diperiksa pada bab berikutnya dan tidak boleh dianggap selesai tanpa bukti. Luka tulang kering kanan Qian masih belum pulih; telapak tangan kanannya masih sensitif.
-
-
-## 15. Arah Penulisan Ulang Bab 1–9
-
-Bab 1–9 versi sebelumnya dinyatakan sebagai draf lama dan harus ditulis ulang. Peristiwa yang masih sesuai boleh dipertahankan, tetapi susunan adegan, konflik, dan penekanan harus dibangun kembali agar martial arts menjadi pusat cerita. Bab 1 versi baru menegaskan awal perjalanan Qian menuju Sekte Lingjian, luka tangan kanan akibat runtuhan, pengalaman menyaksikan kecurangan Hu Biao, serta motivasi belajar pedang. Bab 2–9 wajib melanjutkan perkembangan latihan dan kemampuan bertarung secara aktif; jangan mengulang rangkaian panjang urusan pengiriman bijih, surat keberatan, dan pemeriksaan administrasi sebagai konflik utama.
 
 
 ## 16. Prinsip Martial Arts Fantasy — Prioritas Kreatif
