@@ -1,155 +1,187 @@
 # Bab 4 — Ujian Bulan Pertama
 
-Lonceng fajar belum berbunyi ketika dua murid dalam menutup gerbang belakang halaman latihan. Mereka berdiri di kedua sisi pintu dengan pedang asli di pinggang. Di belakang mereka, jalan batu menurun menuju mulut tambang. Pagi itu, siapa pun yang gagal dalam ujian akan dibawa melewati gerbang tersebut sebelum makan siang.
+Lonceng pertama berbunyi ketika langit di atas halaman Sekte Lingjian masih kelabu. Dua puluh peserta telah berkumpul di pelataran batu. Sembilan belas di antaranya merupakan murid baru yang menjalani latihan dasar selama dua puluh hari, sedangkan satu peserta lain adalah He Yong, murid luar berusia tujuh belas tahun yang memperoleh kesempatan terakhir setelah menjalani perawatan atas cedera lutut kirinya.
 
-Papan ujian telah dipasang di depan aula dalam. Dua puluh nama peserta tertulis di sana: sembilan belas murid luar baru, termasuk Chen Qian dan Guo Ping, serta He Yong, murid luar senior yang mendapat kesempatan terakhir setelah masa perawatan. Di bawah daftar itu tercantum aturan yang berlaku untuk semua peserta: setiap murid harus menyelesaikan tiga gerakan Jurus Pertama tanpa bantuan. Murid yang gagal akan dicoret dari daftar murid luar dan dikembalikan ke tambang pada hari yang sama. Tidak ada ujian ulang bulan itu.
+Di sisi utara pelataran berdiri tiga tiang batu setinggi dada orang dewasa. Masing-masing memiliki lingkaran merah yang dilukis pada bagian tengah. Di belakangnya terdapat enam bilah bambu yang digantung pada tali tipis. Angin pagi menggerakkan bilah-bilah itu hingga saling bersentuhan dan menghasilkan bunyi berulang.
 
-Fang Zheng membacakan aturan tersebut sekali lagi di hadapan para murid. Instruktur berusia lanjut itu berdiri di tengah halaman dengan tongkat kayu di tangan kanan dan buku catatan di tangan kiri. Janggut pendeknya telah memutih di beberapa bagian. Ia tidak meninggikan suara, tetapi setiap murid dapat mendengar ucapannya.
+Fang Zheng berdiri di depan tiang batu. Instruktur itu telah melewati empat puluh tahun. Janggut pendeknya mulai beruban, matanya tajam dan tenang, sedangkan jubah latihan abu-abunya tidak memiliki hiasan. Sebatang tongkat kayu berada di tangan kanannya. Ia tidak berteriak untuk membuat para murid memperhatikannya.
 
-“Yang dinilai adalah langkah, napas, arah pedang, dan kendali tangan. Kalian harus menusuk lurus, menebas miring ke kanan bawah, lalu kembali ke posisi tengah. Kesalahan yang membahayakan diri sendiri atau orang lain akan dihitung sebagai kegagalan.”
+“Ujian hari ini terdiri dari tiga bagian,” katanya. “Pertama, kalian memperagakan tiga gerakan Jurus Pertama. Kedua, kalian harus mengenai sasaran tanpa menyentuh bilah bambu di sekelilingnya. Ketiga, kalian menghadapi serangan yang saya berikan. Kalian tidak harus menang. Kalian harus menjaga posisi, membaca arah serangan, dan menyelesaikan gerakan tanpa kehilangan kendali.”
 
-Fang Lie duduk di meja kecil di sisi halaman. Buku daftar murid luar terbuka di hadapannya, dengan kuas dan tinta di sebelah kanan. Tugasnya mencatat hasil setiap peserta. Dua murid dalam di gerbang bertugas membawa murid yang gagal ke jalan tambang.
+Beberapa peserta saling memandang. Mereka telah mengetahui bahwa ujian akan menentukan siapa yang tetap menjadi murid luar, tetapi tidak semua menduga akan ada serangan langsung dari instruktur.
 
-Qian berdiri di barisan paling belakang. Pedang kayu lurus berada di tangan kanannya. Ia mengambilnya kembali dari sisi tikarnya pada tengah malam, setelah memastikan seluruh penghuni barak tertidur. He Yong telah melemparkan pedang itu ke sisi tikar Qian pada malam sebelumnya, tetapi Qian tidak berani mengambilnya ketika senior itu masih terjaga.
+Fang Zheng mengangkat tongkatnya. Ia mengayunkannya satu kali ke arah tiang batu terdekat. Ujung tongkat berhenti beberapa jari dari permukaan batu. Tidak ada benturan, tetapi lingkaran merah pada tiang itu terbelah oleh garis tipis yang muncul tepat di tengahnya. Garis tersebut memanjang ke bawah, lalu berhenti sebelum mencapai dasar tiang.
 
-Telapak tangan kanannya masih dibalut kain perban yang ia dapatkan tanpa izin dari ruang persediaan. Luka lama belum menutup. Lepuh baru muncul di sekitar bagian yang robek, dan beberapa di antaranya telah terisi cairan. Setiap kali jari-jarinya menekan gagang kayu, rasa sakit menjalar sampai pergelangan tangan. Ia tetap menggenggam pedang karena menjatuhkannya sebelum ujian dimulai dapat membuat Fang Zheng mencatat bahwa tangannya belum mampu memegang senjata.
+Para murid terdiam. Mereka dapat melihat bahwa tongkat itu tidak menyentuh batu.
 
-Guo Ping berdiri dua langkah di sebelah kirinya. Anak berusia lima belas tahun itu bertubuh lebih besar daripada Qian, dengan bahu lebar dan wajah bulat. Ia menggerakkan kaki kiri beberapa kali untuk memastikan urutan langkahnya tidak kembali tertukar.
+“Tenaga dan ketepatan harus berada pada satu arah,” ujar Fang Zheng. “Saya tidak meminta kalian melakukan hal yang belum sanggup kalian lakukan. Kalian baru mempelajari dasar. Jangan meniru kekuatan orang yang sudah berlatih puluhan tahun.”
 
-“Kiri dulu, kanan menyusul,” gumam Guo Ping.
+Ia menurunkan tongkat. “Dua belas orang akan lulus. Delapan lainnya dikembalikan ke penugasan semula. Hasil ujian tidak dapat ditawar.”
 
-“Jangan terburu-buru,” kata Qian. “Kamu sudah bisa melakukannya sejak latihan kemarin.”
+Fang Lie duduk di meja pencatatan di sisi pelataran. Lelaki pertengahan umur itu mengenakan jubah abu-abu sekte yang rapi dan sabuk kain cokelat yang terikat kencang. Rahangnya keras, alisnya tebal, dan rambut hitamnya tersanggul. Ia bukan pengajar pedang; tugasnya mencatat hasil serta memastikan keputusan ujian dilaksanakan.
 
-Guo Ping mengangguk. Ia tidak menjawab lagi dan kembali memperhatikan halaman.
+Di belakang meja, dua murid dalam berjaga dengan pedang asli di pinggang. Mereka tidak ikut campur selama ujian berlangsung, tetapi akan mengawal peserta yang gagal keluar dari halaman.
 
-Di tangga aula dalam, Luo Tian turun dengan jubah biru tua bersulam perak di bagian kerah. Mahkota giok pucat terpasang pada sanggul rambut hitamnya. Wajahnya bersih, dagunya tegas, dan tidak ada debu tambang pada pakaian maupun sepatunya. Senyum tipisnya tetap terjaga ketika ia melihat halaman latihan. Pedang bergagang giok tergantung di pinggangnya.
+Qian berdiri di barisan belakang. Tubuhnya masih kurus dan lebih kecil daripada sebagian besar peserta. Kemeja murid luar berwarna abu-abu kebiruan menggantikan pakaian tambang yang dahulu dikenakannya. Dua keping kayu bertuliskan nama orang tuanya masih tergantung pada tali rami di balik kerah. Matanya yang gelap memperhatikan tangan Fang Zheng, posisi kaki para peserta, dan jarak antara tiang batu.
 
-Ia berhenti sebentar di anak tangga paling bawah, kemudian berjalan melewati sisi halaman menuju aula dalam. Ia tidak bertanya tentang ujian dan tidak memanggil satu pun murid. Qian tidak mendapat perhatian darinya. Luo Tian bahkan tidak menoleh ke barisan murid luar yang berdiri menunggu giliran.
+Telapak tangan kanannya masih dibalut. Perawatan Daun Nadi dan penyaluran tenaga tabib telah menutup sebagian luka, tetapi kulit di sekitar pangkal ibu jari belum pulih sepenuhnya. Ia dapat menggenggam pedang, namun tekanan yang terlalu kuat masih menimbulkan rasa panas pada telapak. Tabib telah memperingatkan bahwa ramuan pemulih tidak akan bekerja baik jika ia terus memaksa luka yang sama.
 
-Fang Zheng menunggu sampai pintu aula dalam tertutup. Setelah itu, ia menyebut nama peserta pertama.
+Guo Ping berdiri di sebelahnya. Anak lima belas tahun itu memiliki bahu lebar, lengan kuat, wajah bulat, dan rambut hitam pendek yang tampak selalu dipotong terburu-buru. Ia menarik napas panjang sambil memegang pedang kayu.
 
-Ujian dimulai.
+“Bagian kedua membuatku lebih gugup daripada bagian pertama,” bisiknya.
 
-Murid pertama maju dengan pedang kayu di kedua tangan. Ia melangkah menggunakan kaki kanan, padahal latihan mengharuskan kaki kiri bergerak lebih dulu. Tongkat Fang Zheng mengetuk betisnya. Anak itu memperbaiki langkah, tetapi kehilangan keseimbangan ketika melakukan tebasan miring. Ujung pedangnya menyentuh tanah sebelum ia berhasil kembali ke posisi tengah.
+“Jangan mengejar sasaran terlalu cepat,” jawab Qian. “Perhatikan bilah bambu sebelum menggerakkan pedang.”
 
-“Gagal,” kata Fang Zheng.
+Guo Ping mengangguk. Ia kembali menatap tiang batu.
 
-Fang Lie mencoret nama itu. Salah satu murid dalam di gerbang bergerak mendekati peserta tersebut dan menunggu di sampingnya.
+Nama pertama dipanggil. Peserta itu maju dan menyelesaikan tusukan lurus, tebasan miring, serta gerakan kembali ke tengah. Pada bagian kedua, ujung pedangnya mengenai salah satu bilah bambu. Bunyi bambu terdengar jelas. Pada bagian ketiga, ia terlambat mengangkat senjata ketika tongkat Fang Zheng bergerak ke arah bahunya.
 
-Murid kedua lulus. Langkahnya benar dan arah pedangnya tepat, meskipun napasnya terputus-putus ketika kembali ke posisi tengah. Murid ketiga gagal setelah pedang kayunya terlepas dari tangan saat tusukan kedua. Ia memandang Fang Zheng dan mencoba mengambil senjatanya, tetapi instruktur itu sudah menyatakan hasilnya.
+“Gagal,” kata instruktur itu.
 
-Nama anak tersebut dicoret. Ia berdiri di sisi halaman dengan kedua tangan gemetar. Murid dalam yang bertugas mengawalnya tidak membiarkan ia kembali ke barisan.
+Fang Lie mencoret nama peserta tersebut. Kedua murid dalam mengantarnya ke sisi barat pelataran. Anak itu tidak dibawa pergi sebelum seluruh ujian selesai, tetapi ia tidak boleh kembali ke barisan peserta.
 
-Satu demi satu peserta maju. Sebagian gagal karena memulai langkah dengan kaki yang salah. Sebagian lain kehilangan keseimbangan ketika mengubah arah pedang. Ada pula yang mampu menyelesaikan ketiga gerakan, tetapi mengayunkan senjata terlalu lebar sehingga ujung kayunya mengarah ke peserta lain. Fang Zheng tidak memberi nilai berdasarkan kecepatan. Ia memeriksa apakah setiap murid dapat mengendalikan gerakannya dari awal sampai akhir.
+Peserta kedua berhasil mengenai lingkaran merah tanpa menyentuh bambu. Ia juga mampu menahan serangan tongkat Fang Zheng dengan memiringkan pedang. Ia dinyatakan lulus.
 
-Ketika giliran ketujuh tiba, He Yong maju ke tengah halaman.
+Ujian berlangsung satu demi satu. Ada yang gagal karena langkahnya terlalu lebar. Ada yang mampu mengenai sasaran, tetapi tidak dapat menghentikan pedang sebelum menyentuh bilah bambu. Seorang peserta mengangkat pedang terlalu tinggi ketika tongkat Fang Zheng mengarah ke pergelangan tangannya. Instruktur itu menghentikan tongkat beberapa jari dari kulitnya.
 
-Tubuhnya tinggi dan kurus. Wajahnya tampak lebih tua daripada sebagian besar murid luar baru, dan matanya yang sempit menunjukkan bahwa ia sedang menahan rasa tidak nyaman. Lutut kirinya masih kaku ketika ia berjalan. Ia membawa pedang kayu lurus miliknya sendiri, bukan pedang yang pernah ia ambil dari Qian.
+“Jika tongkat itu pedang lawan, tanganmu sudah terluka,” katanya.
 
-He Yong telah gagal dalam dua penilaian latihan Jurus Pertama sebelumnya. Keduanya bukan ujian kelayakan resmi. Kegagalan kedua terjadi sebelum lutut kirinya cedera. Setelah itu, tabib sekte merawatnya selama berbulan-bulan. Selama masa perawatan, ia tidak diizinkan mengikuti latihan berat dan hanya diberi pekerjaan halaman. Tabib akhirnya mengizinkannya kembali mengikuti ujian, tetapi belum menyatakan lututnya pulih sepenuhnya. Ujian pagi itu menjadi kesempatan terakhirnya untuk tetap menjadi murid luar.
+Peserta tersebut mencoba mengulang gerakan, tetapi Fang Zheng menolak. “Ujian hanya satu kali.”
 
-He Yong berdiri pada posisi awal. Ia menarik napas, melangkahkan kaki kiri, lalu menusuk lurus. Arah pedangnya tepat. Ketika ia melakukan tebasan miring, tongkat Fang Zheng mengetuk betis kanannya karena langkah itu terlalu panjang. He Yong memperpendek langkah dan menyelesaikan tebasan tanpa menjatuhkan pedang.
+Ketika giliran ketujuh tiba, He Yong maju. Tubuhnya tinggi dan kurus, wajahnya panjang, dan matanya yang sempit membuatnya tampak selalu mengantuk. Rambutnya diikat asal-asalan. Pakaian murid luar abu-abu kebiruannya sedikit kusut. Saat berjalan, ia mengurangi beban pada kaki kiri karena lututnya belum dapat menekuk dengan leluasa.
 
-“Lanjutkan,” kata Fang Zheng.
+Ia telah gagal dua kali dalam penilaian Jurus Pertama sebelumnya. Kegagalan kedua terjadi sebelum cedera lututnya. Setelah itu, tabib sekte merawatnya selama berbulan-bulan dan melarangnya mengikuti latihan berat. Kesempatan hari ini merupakan ujian terakhirnya untuk tetap menjadi murid luar.
 
-He Yong kembali ke posisi tengah. Untuk gerakan terakhir, ia harus memutar kaki dan mengembalikan pedang ke depan dada. Ia mulai berputar, tetapi lutut kirinya tidak mampu menahan berat tubuh. Sendi itu menekuk ke dalam. Tubuhnya miring dan pedang kayunya terlepas dari genggaman.
+He Yong memulai dengan tusukan lurus. Ujung pedangnya bergerak tepat ke sasaran. Ia melanjutkan tebasan miring dan kembali ke tengah. Pada bagian kedua, ia mengarahkan pedang ke lingkaran merah. Bilah bambu di sisi kanan bergetar ketika ujung pedangnya lewat, tetapi tidak tersentuh.
 
-Lutut kirinya menghantam batu halaman. Kulit di bagian depan lutut robek, dan darah segera merembes melalui kain celananya. He Yong menekan luka itu dengan telapak tangan. Napasnya pendek-pendek. Ia mencoba berdiri, tetapi kaki kirinya tidak dapat menahan berat tubuh.
+Fang Zheng mengangguk kecil. “Bagian terakhir.”
 
-Fang Zheng mendekat dua langkah. Ia memeriksa posisi lutut He Yong sebelum menyatakan hasil.
+He Yong mengangkat pedang. Fang Zheng menyerang dari sisi kiri dengan tongkat kayu. He Yong memiringkan bilahnya untuk menahan tongkat, kemudian menggeser kaki kanan ke belakang. Gerakannya tepat sampai ia harus memutar tubuh untuk menghindari serangan susulan.
 
-“Kamu tidak mampu menyelesaikan putaran terakhir tanpa kehilangan keseimbangan. Saya tidak dapat meluluskanmu dengan kondisi itu. Kamu gagal.”
+Lutut kirinya gagal menahan putaran. Kakinya bergeser ke dalam. Ia berusaha memindahkan berat tubuh ke kanan, tetapi gerakan itu terlambat. Tongkat Fang Zheng berhenti di depan dadanya. Pedang kayu He Yong terlepas dan jatuh ke batu.
 
-He Yong mengangkat wajah. “Pak, berikan saya satu hari lagi. Saya masih bisa mencoba setelah lutut ini dibalut.”
+He Yong jatuh dengan lutut kiri lebih dahulu. Wajahnya menegang. Ia menekan bagian lutut yang pernah cedera dan mencoba berdiri, tetapi kakinya tidak sanggup menahan berat tubuh.
 
-“Ujian ini menilai kemampuanmu sekarang. Saya tidak akan mengubah hasil karena kamu meminta waktu tambahan.”
+“Kamu kehilangan tumpuan dan menjatuhkan senjata,” kata Fang Zheng. “Kamu gagal.”
 
-Dua murid dalam segera mendekat. Murid yang lebih tua menarik lengan He Yong dan membantunya berdiri. He Yong berusaha menumpu pada kaki kanan, tetapi lutut kirinya tertekuk lagi. Murid itu akhirnya memegang bagian belakang kerah bajunya agar ia tidak jatuh.
+“Pak, saya masih dapat melanjutkan.”
 
-He Yong menoleh ke arah barisan. Pandangannya berhenti sebentar pada Qian. Ia tidak mengatakan apa-apa. Qian juga tidak menjawab tatapan itu. Ia melihat darah yang menetes dari lutut He Yong ke batu halaman, kemudian mengalihkan pandangan ketika kedua murid dalam membawanya menuju gerbang belakang.
+“Kamu tidak dapat berdiri dengan stabil. Saya tidak akan mengubah hasil hanya karena kamu meminta kesempatan.”
 
-Pintu kayu dibuka. He Yong dibawa ke jalan tambang dengan langkah pincang. Ia tidak lagi memiliki tempat di barak murid luar. Pedang kayunya tertinggal di halaman sampai seorang petugas mengambilnya.
+He Yong mengangkat wajah. Matanya bergerak ke arah barisan murid baru. Pandangannya berhenti sesaat pada Qian. Ia tidak mengucapkan ancaman, tetapi rahangnya mengeras.
 
-Ujian berlanjut. Beberapa peserta lain gagal. Seorang anak perempuan berusia tiga belas tahun meminta izin untuk mengulang tebasan yang salah, tetapi Fang Zheng menolak. Ia kemudian dibawa menuju gerbang. Seorang anak lelaki yang pedangnya terlepas dari tangan tidak berusaha membantah. Ia berjalan sendiri setelah namanya dicoret, sementara murid dalam mengikuti dari belakang.
+Dua murid dalam membantunya berdiri. Ketika lutut kirinya kembali tertekuk, salah satu dari mereka menopang tubuhnya. He Yong dibawa ke sisi barat pelataran untuk menunggu keputusan pemulangan bersama peserta lain yang gagal.
 
-Qian menghitung peserta yang telah maju. Setiap nama yang dicoret membuat jumlah orang dalam barisan berkurang. Ia tidak dapat memastikan berapa banyak yang akan lulus, tetapi ia tahu bahwa kegagalan berarti kembali ke tambang. Di sana, utang keluarga Chen masih tercatat atas namanya. Hu Biao masih menjadi mandor timbangan, dan Tuan Zhou masih menyimpan catatan utang itu.
+Ujian berlanjut. Jumlah peserta yang tersisa semakin sedikit. Guo Ping mendapat giliran pada urutan kesebelas. Ia menyelesaikan tiga gerakan pertama tanpa kesalahan. Ketika menyerang sasaran, tebasannya terlalu lebar dan hampir mengenai bilah bambu. Ia segera mengubah sudut pergelangan, mengembalikan ujung pedang ke lingkaran merah, lalu berhenti sebelum menyentuh tali.
 
-Ketika nama Guo Ping dipanggil pada urutan kesebelas, anak itu maju dengan pedang kayu lurus. Ia memulai gerakan menggunakan kaki kiri. Tusukan pertamanya tepat. Tebasan miringnya sedikit terlalu lebar, tetapi ia segera memperbaiki arah pedang sebelum kembali ke posisi tengah.
+Pada bagian terakhir, tongkat Fang Zheng mengarah ke bahu kanannya. Guo Ping mengangkat pedang terlalu tinggi, tetapi ia segera menurunkan siku dan menggeser kaki kiri. Tongkat itu mengenai sisi datar pedangnya.
 
 “Lulus,” kata Fang Zheng.
 
-Guo Ping mengembuskan napas panjang. Ia mundur ke sisi halaman dan menatap Qian. Tangannya sempat terangkat, tetapi ia menurunkannya lagi ketika melihat Qian masih menunggu giliran.
+Guo Ping mundur. Ia mengembuskan napas panjang, kemudian menatap Qian. Tidak ada sorakan. Ia hanya mengangguk sekali sebelum berdiri di sisi peserta yang lulus.
 
-Nama Qian dipanggil pada urutan keenam belas.
+Qian menghitung nama yang telah dipanggil. Ia tidak mengetahui hasil akhir, tetapi delapan peserta sudah dicoret. Jika gagal, ia akan kembali ke tambang dengan utang keluarga Chen sebesar 180 keping perunggu tetap tercatat atas namanya. Ia tidak ingin kembali berada di bawah perintah Hu Biao dan Tuan Zhou. Namun ia juga tahu bahwa rasa takut tidak akan memperbaiki gerakannya.
 
-Ia maju ke tengah halaman. Telapak tangan kanannya berdenyut di balik balutan kain. Ia menempatkan kaki kiri di depan, lalu mengangkat pedang kayu lurus setinggi dada.
+Nama Chen Qian dipanggil pada urutan keenam belas.
 
-Pedang itu bukan pedang bengkok yang ia gunakan selama dua puluh hari pertama dan delapan hari terakhir. Pedang lurus tersebut dibagikan Fang Zheng pada hari kedua puluh. He Yong mengambilnya pada hari yang sama, kemudian melemparkannya ke sisi tikar Qian pada malam sebelum ujian. Qian mengambilnya kembali ketika barak sudah sepi.
+Ia maju ke tengah pelataran. Pedang kayu lurus berada di tangan kanannya. Gagangnya memiliki retakan kecil dekat pangkal, tetapi ia belum mengetahui seberapa dalam kerusakannya. Pedang itu sempat direbut He Yong dan dikembalikan ke sisi tikarnya pada malam sebelum ujian. Qian mengambilnya kembali setelah barak sepi.
 
 “Mulai,” kata Fang Zheng.
 
-Qian melangkah dengan kaki kiri dan menusuk lurus. Gerakannya sesuai latihan. Ia menjaga siku kanan agar tidak terbuka terlalu lebar, meskipun tekanan gagang pada telapak tangannya membuat jari-jarinya bergetar.
+Qian menempatkan kaki kiri di depan. Ia menarik napas, menurunkan bahu, lalu menusuk lurus. Ujung pedang bergerak menuju sasaran tanpa menyimpang. Ia menariknya kembali dan melakukan tebasan miring ke kanan bawah. Gerakan ketiga mengembalikan pedang ke tengah.
 
-Saat pedang mencapai titik terjauh, terdengar bunyi retak dari bagian gagang.
+“Bagian kedua.”
 
-Qian merasakan kayu bergerak di dalam genggamannya. Ia tidak menghentikan tusukan secara mendadak. Ia menarik pedang kembali secukupnya, lalu memulai tebasan miring. Pada saat arah pedang berubah, bagian gagang yang retak terbelah lebih lebar. Sebilah serpihan kayu terlepas dari sisi gagang dan meluncur ke arah wajahnya.
+Qian mengarahkan ujung pedang ke lingkaran merah pada tiang pertama. Ia mengingat jarak bilah bambu dan menahan pergelangan agar tidak mengayun terlalu lebar. Ujung kayu mengenai bagian tengah lingkaran. Tidak satu pun bilah bambu tersentuh.
 
-Qian menundukkan kepala. Serpihan itu melewati sisi telinga kirinya dan jatuh di belakangnya. Ia segera menghentikan gerakan berikutnya. Ujung pedang diarahkan ke tanah, sementara tangan kanannya tetap menggenggam bagian gagang yang belum terbelah.
+Fang Zheng mengangkat tongkat.
 
-“Berhenti,” perintah Fang Zheng.
+Serangan pertama datang dari arah bahu kanan. Qian menggeser kaki kiri dan memiringkan pedang. Tongkat itu mengenai sisi bilah kayu. Benturannya membuat telapak tangan kanannya terasa panas. Ia tidak mundur terlalu jauh. Ia mengembalikan ujung pedang ke tengah sesuai latihan.
 
-Qian tidak bergerak. Darah mulai keluar dari sela jari tangan kanannya. Lepuh di bawah balutan kain telah pecah, dan serpihan kecil dari gagang menggores kulit di antara ibu jari dan telunjuknya.
+Serangan kedua bergerak ke arah pergelangan. Qian menurunkan siku dan memutar pinggang. Pedangnya menahan tongkat, tetapi bunyi retak terdengar dari gagang.
 
-Fang Zheng mendekat. Ia mengambil pedang dari tangan Qian dengan hati-hati, lalu memeriksa bagian gagangnya. Retakan memanjang dari pangkal gagang menuju sisi tempat telapak tangan menggenggam. Kayu di bagian dalam sudah menghitam dan rapuh. Kerusakan itu bukan akibat satu tusukan Qian.
+Qian merasakan kayu di telapak tangannya bergeser.
 
-“Pedang ini sudah rusak sebelum ujian,” kata Fang Zheng.
+“Jangan berhenti di tengah gerakan,” kata Fang Zheng.
 
-Ia menyerahkan pedang tersebut kepada Fang Lie agar dicatat sebagai barang bermasalah. Setelah itu, ia meminta Qian mengulang rangkaian gerakan menggunakan pedang kayu pengganti dari rak pemeriksaan. Pedang pengganti itu telah diperiksa sebelum ujian dimulai.
+Qian meneruskan gerakan kembali ke tengah. Retakan pada gagang melebar. Serpihan kayu terlepas dan menggores kulit di antara ibu jari dan telunjuknya. Darah segera muncul. Ia menghentikan pedang dengan ujung mengarah ke tanah, tidak membiarkan senjata patah itu bergerak ke arah instruktur.
 
-“Ulangi dari awal. Jangan mengejar kecepatan. Pastikan tanganmu tetap terkendali.”
+“Berhenti.”
 
-Qian menerima pedang pengganti dengan tangan kiri lebih dahulu, kemudian memindahkannya ke tangan kanan. Ia merasakan darah di telapak tangannya, tetapi genggamannya masih dapat dipertahankan. Ia kembali ke posisi awal.
+Fang Zheng mengambil pedang dari tangannya. Ia memeriksa retakan pada gagang, lalu menekan bagian kayu yang pecah. Serat di dalamnya telah lapuk dan menghitam.
 
-Tusukan pertama dilakukan dengan kaki kiri. Tebasan miring diarahkan ke kanan bawah. Ia mengembalikan pedang ke tengah dengan ujung menghadap keluar. Kali ini tidak ada bagian kayu yang terlepas. Ketiga gerakan selesai tanpa kehilangan keseimbangan.
+“Pedang ini rusak sebelum digunakan,” katanya.
 
-Fang Zheng memperhatikan kaki dan tangan Qian sebelum mengangguk.
+Fang Lie mendekat untuk memeriksa. Ia melihat bagian gagang dan mencatat kerusakan tersebut. “Pedang pengganti tersedia.”
 
-“Lulus. Gerakanmu benar. Kerusakan pedang pertama bukan kesalahanmu.”
+Fang Zheng mengambil pedang kayu lain dari rak pemeriksaan. Ia menyerahkannya kepada Qian. “Lanjutkan bagian terakhir. Jangan memaksakan genggaman tanganmu.”
 
-Fang Lie mencatat hasil itu. Ia juga menulis bahwa pedang kayu lurus yang digunakan Qian sebelum penggantian mengalami kerusakan pada gagang. Qian melihat kuas Fang Lie berhenti sejenak di atas kertas sebelum melanjutkan tulisan.
+Qian menerima pedang pengganti. Ia menyesuaikan posisi ibu jari agar tekanan tidak tepat mengenai luka lama. Darah masih keluar dari goresan baru, tetapi ia dapat menggenggam senjata dengan cukup kuat.
 
-Dua puluh peserta menyelesaikan ujian menjelang tengah hari. Dua belas nama masuk ke daftar lulus, sedangkan delapan nama dicoret. He Yong termasuk di antara delapan murid yang gagal. Ketujuh murid gagal lainnya dibawa ke gerbang belakang bersama peserta yang lebih dahulu dicoret. Tidak ada yang diberi kesempatan mengulang ujian.
+Fang Zheng kembali mengangkat tongkat.
 
-Fang Lie menempelkan daftar kelulusan di bawah papan ujian. Dua belas murid yang lulus menerima satu pedang besi latihan, satu sarung kain, dan tambahan setengah mangkuk nasi untuk makan malam. Pedang besi itu belum digunakan untuk bertarung. Murid-murid yang lulus hanya diperbolehkan memakainya untuk mempelajari Jurus Kedua setelah instruktur memberikan izin.
+Kali ini serangan datang dari kiri. Qian tidak mencoba menahan seluruh tenaga tongkat. Ia memiringkan pedang, membiarkan benturan bergeser ke sisi bilah, lalu mengubah posisi kaki. Serangan berikutnya mengarah ke pinggang. Ia mundur setengah langkah dan mengembalikan pedang ke tengah.
 
-Ketika Qian menerima pedang besi latihan, ia harus menggunakan kedua tangan untuk mengangkatnya. Beratnya jauh melebihi pedang kayu. Sarung kain yang diberikan bersamanya kasar dan belum pernah dipakai. Cap Sekte Lingjian terukir kecil pada pangkal gagang.
+Tongkat Fang Zheng berhenti di depan dadanya.
 
-Fang Lie menuliskan nama Qian pada daftar penerima. Di sampingnya terdapat satu baris yang tidak dibacakan kepada para murid: salinan hasil ujian harus dikirim ke kantor tambang malam itu atas perintah Pengawas Yan Qingshan.
+“Cukup.”
 
-Qian sempat membaca baris tersebut sebelum Fang Lie menutup buku. Ia tidak bertanya. Ia sudah mengetahui bahwa klasifikasi Cadangan Tambang tetap melekat pada namanya, bahkan setelah ia lulus ujian.
+Qian menurunkan pedang.
 
-Sore itu, Fang Zheng memanggil pengurus gudang senjata untuk memeriksa pedang kayu yang rusak. Pengurus tersebut seorang lelaki tua kurus dengan kuku hitam karena tinta dan debu gudang. Ia memeriksa gagang pedang, mengikis sedikit bagian kayu yang rapuh, lalu menundukkan kepala.
+“Kamu tidak mengalahkan saya,” kata Fang Zheng. “Namun kamu membaca arah serangan, menjaga jarak, dan tidak kehilangan kendali setelah pedangmu rusak. Itu yang dinilai.”
 
-“Pedang ini seharusnya sudah dibuang minggu lalu, Pak. Retakannya sudah ada sebelum diletakkan di rak. Persediaan pedang kayu sedang kurang karena jumlah murid baru bertambah.”
+“Apakah saya lulus, Guru?”
 
-“Catat siapa yang mengembalikannya ke rak,” kata Fang Zheng. “Pedang rusak tidak boleh diberikan kepada murid. Mulai ujian berikutnya, saya akan memeriksa rak sebelum peserta mengambil senjata.”
+Fang Zheng memperhatikan posisi kakinya sekali lagi. “Lulus.”
 
-Pengurus gudang membawa pedang itu pergi. Fang Zheng tetap berdiri di halaman sampai petugas tersebut menghilang di balik pintu gudang.
+Fang Lie mencatat hasilnya. Qian mundur ke sisi halaman. Ia menekan telapak tangan kanannya dengan kain bersih yang diberikan petugas. Luka lama kembali terbuka sedikit, tetapi ia masih dapat menggerakkan jari-jarinya.
 
-Malam tiba. Qian duduk di sisi tikarnya dengan pedang besi latihan terletak di dekat lutut. Ia membersihkan darah dari telapak tangan menggunakan air secukupnya, lalu membalut kembali luka yang terbuka. Kain baru tidak tersedia untuk semua murid. Ia harus memakai sisa kain yang masih bersih dari balutan sebelumnya.
+Menjelang tengah hari, seluruh peserta menyelesaikan ujian. Dua belas nama tercatat lulus dan delapan nama gagal. He Yong termasuk di antara peserta yang gagal. Tidak ada perubahan hasil dan tidak ada ujian ulang.
 
-Tambahan nasi malam itu hanya setengah mangkuk. Qian memakannya perlahan karena tangannya sakit ketika memegang sumpit. Setelah selesai, ia melihat daftar murid luar yang masih terbuka di meja aula belakang. Fang Lie belum menutup buku tersebut.
+Sebelum daftar ditempelkan, Fang Zheng meminta semua peserta berdiri menghadap tiang batu. Ia mengambil pedang kayu dan memperagakan satu rangkaian Jurus Pertama dengan kecepatan penuh. Tusukan, tebasan, dan gerakan kembali ke tengah berlangsung dalam satu alur. Ujung pedangnya berhenti tepat di depan lingkaran merah. Enam bilah bambu di sekeliling sasaran terputus hampir bersamaan, sedangkan tiang batu tidak retak.
 
-Di bawah nama Chen Qian tercantum hasil ujian dan klasifikasi yang sama dengan catatan pada hari pertama ia tiba di sekte:
+Para murid melihat potongan bambu jatuh ke tanah. Mereka juga melihat bahwa pedang kayu di tangan Fang Zheng tidak meninggalkan bekas kerusakan.
 
-**Lulus — Cadangan Tambang dan aset pengawal bijih. Tidak boleh dipindahkan ke aula dalam sebelum utang lunas.**
+“Ini hasil dari latihan bertahun-tahun,” katanya. “Kalian baru menyelesaikan dasar. Jangan mengira lulus hari ini berarti kalian sudah menjadi pendekar. Mulai besok, kesalahan kalian akan dihukum dengan latihan yang lebih berat.”
 
-Qian membaca kalimat itu dua kali. Kelulusan memberinya hak mempelajari Jurus Kedua dan menerima pedang besi latihan, tetapi tidak menghapus utang keluarga Chen. Sekte tetap mencatatnya sebagai tenaga yang dapat dikirim kembali ke tambang kapan saja.
+Fang Lie menempelkan daftar kelulusan. Dua belas murid yang lulus menerima pedang besi latihan, sarung kain, dan izin mengikuti pelajaran Jurus Kedua setelah instruktur menetapkan jadwal. Pedang itu belum menjadi senjata untuk pertarungan sungguhan, tetapi bobotnya jauh lebih besar daripada pedang kayu.
 
-Di luar barak, jalan batu menuju tambang tampak dari jendela kecil. Delapan murid yang gagal telah dibawa turun. Pagi berikutnya, mereka akan kembali berada di bawah perintah pengawas tambang. Qian tidak tahu apakah mereka akan ditempatkan di bagian yang sama atau dipisahkan, tetapi ia tahu bahwa nama mereka telah dihapus dari daftar murid luar.
+Qian mengangkat pedang besi latihan dengan kedua tangan. Permukaannya kusam dan tidak tajam. Cap Sekte Lingjian terukir pada pangkal gagang. Ia mencoba menggenggamnya dengan tangan kanan, tetapi berat senjata menekan luka di telapak. Ia mengubah posisi dan menopangnya dengan tangan kiri.
 
-Ia meletakkan pedang besi latihan di sisi tikar. Telapak tangan kanannya masih mengeluarkan darah dari luka yang terbuka saat ujian. Ia belum mengetahui kapan luka itu akan pulih, sementara latihan berikutnya menuntut genggaman yang lebih kuat.
+Fang Zheng melihatnya. “Bawa ke tabib setelah pembagian selesai. Jangan gunakan untuk latihan sampai tanganmu diperiksa.”
 
-Sebelum menutup buku daftar, Fang Lie menambahkan satu catatan lain pada halaman Qian. Salinan hasil ujian akan dikirim kepada Yan Qingshan malam itu. Qian melihat tulisan tersebut dari pintu aula, lalu kembali ke barak tanpa bertanya.
+“Baik, Guru.”
 
-Jika pengawas tambang menerima kabar bahwa ia lulus, apakah Yan Qingshan akan membiarkannya berlatih di sekte, atau segera memanggilnya kembali untuk mengawal bijih?
+Guo Ping berdiri di samping Qian sambil memegang pedang besinya sendiri. Wajahnya masih menunjukkan ketegangan, tetapi ia tersenyum kecil setelah melihat kedua belas nama yang lulus.
+
+“Besok kita mulai Jurus Kedua?” tanyanya.
+
+“Jika Guru mengizinkan,” jawab Qian.
+
+Di sisi barat halaman, delapan peserta yang gagal dikumpulkan oleh dua murid dalam. He Yong berdiri dengan bantuan tongkat. Lutut kirinya dibalut kain yang telah diberi ramuan tabib. Sebelum dibawa melewati gerbang belakang, ia menoleh ke arah Qian. Tatapannya tidak lagi sekadar kesal. Ia melihat pedang besi di tangan Qian dan kemudian memandang telapak tangan anak itu.
+
+Qian tidak membalas tatapan tersebut. Ia belum memiliki kemampuan untuk menghadapi He Yong dalam pertarungan sungguhan. Namun ia juga tidak akan melupakan ancaman yang pernah diucapkan senior itu.
+
+Sore harinya, Qian menemui tabib. Tabib berjubah hijau memeriksa aliran nadi pada pergelangan tangannya dengan dua jari. Ia menyalurkan tenaga dalam tipis. Cahaya kehijauan muncul sesaat di bawah kulit, lalu berkumpul di sekitar luka.
+
+“Luka lama belum sepenuhnya pulih. Goresan baru tidak dalam, tetapi gagang pedang telah menekan bagian yang masih lemah,” kata tabib.
+
+Ia mengambil Serbuk Akar Nadi dan mencampurnya dengan cairan bening dari botol giok. Setelah menghangatkan campuran itu dengan telapak tangan, ia mengoleskannya pada luka. Rasa panas menyebar dari pangkal ibu jari hingga pergelangan. Tabib kemudian menancapkan dua Jarum Nadi pada titik di sisi pergelangan dan menyalurkan tenaga dalam selama beberapa tarikan napas.
+
+“Ramuan ini akan membantu menutup jaringan yang terbuka. Namun tanganmu belum boleh menerima beban penuh. Kamu dapat mempelajari gerakan kaki dan membaca arah pedang. Untuk latihan dengan senjata, tunggu sampai saya memeriksanya kembali.”
+
+Qian memandang pedang besi yang dibawanya. “Berapa lama?”
+
+“Jangan menghitung hari. Jika aliran nadimu stabil dan luka tidak terbuka lagi, kamu akan mulai menggunakannya secara bertahap.”
+
+Qian menerima balutan baru. Ia tidak menyukai penundaan itu, tetapi ia tahu memaksakan tangan hanya akan membuatnya kehilangan lebih banyak waktu.
+
+Ketika kembali ke barak, daftar kelulusan masih terpasang di papan. Di samping nama Qian tercantum status yang tidak berubah: Cadangan Tambang dan aset pengawal bijih. Utang keluarga Chen sebesar 180 keping perunggu juga belum dihapus.
+
+Kelulusan hari ini memberinya hak mempelajari Jurus Kedua. Namun ada satu hal yang belum ia ketahui. Pada bagian bawah daftar penerima pedang besi, Fang Lie menambahkan catatan bahwa dua belas murid yang lulus akan mengikuti pemeriksaan kemampuan baru tiga hari kemudian.
+
+Qian meletakkan pedang besi di sisi tikarnya. Ia belum dapat menggunakannya dengan benar, tetapi untuk pertama kalinya ia memiliki senjata yang akan menemaninya dalam latihan berikutnya.
+
+Tiga hari lagi, Fang Zheng akan menguji mereka dengan cara yang berbeda. Qian tidak tahu serangan seperti apa yang akan datang. Ia hanya tahu bahwa latihan dasar yang baru saja diselesaikannya belum cukup untuk melindungi dirinya.
+
+*Bersambung — Bab 5: Pedang Besi Pertama*
