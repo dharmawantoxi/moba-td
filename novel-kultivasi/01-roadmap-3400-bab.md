@@ -12,104 +12,75 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pekerja tambang yang sesekali berlatih pedang. Sejak awal, pembaca harus melihat bahwa dunia ini dihuni pendekar yang mampu melampaui batas manusia biasa melalui tenaga dalam, pembukaan meridian, jurus, qinggong, teknik rahasia, formasi, ramuan spiritual, dan senjata istimewa. Skala kemampuan meningkat bertahap, tetapi keajaiban bela diri harus selalu hadir sebagai daya tarik utama.
 
-### Era 1: Gerbang Menuju Jianghu (Bab 1–35)
+### Era 1: Budak di Bawah Pedang Lingjian (Bab 1–35)
 
-Bab 1 adalah satu-satunya bab awal yang saat ini dipertahankan. Bab 2–35 dirancang ulang: Qian tetap terikat dengan Lingjian, tetapi sejak awal bergerak keluar dari lingkungan sekte dan mengenal Jianghu regional. Lingjian adalah titik asal dan salah satu kekuatan di dunia ini, bukan pusat seluruh konflik.
+Era 1 telah dikunci. Cerita dibuka ketika Chen Qian berusia 14 tahun. Ia dibeli Sekte Lingjian sebagai budak ketika berusia sekitar empat tahun. Ia tidak mengingat keluarga, orang tua, atau asal-usulnya; seluruh ingatan hidupnya adalah kehidupan sebagai budak. Tidak ada pembantaian keluarga, fitnah pengkhianatan keluarga, atau dendam karena pembunuhan orang tua. Kebencian Qian kepada Lingjian tumbuh semata-mata dari perlakuan kejam dan tidak manusiawi yang dialaminya sebagai budak.
 
-**Arah karakter dan motivasi Qian**
-- Chen Qian memulai cerita pada usia dua belas tahun dan belum memiliki ambisi menjadi pendekar terkuat. Pada awalnya ia hanya berusaha bertahan hidup, memahami dunia baru, dan menghadapi ikatan serta kewajiban yang membatasi hidupnya.
-- Keinginan menjadi pendekar terkuat tumbuh setelah Qian mengalami kerasnya Jianghu: menyaksikan ketidakadilan, menghadapi pendekar yang jauh lebih kuat, mengalami kekalahan dan pengkhianatan, serta memahami bahwa orang lemah mudah ditindas. Jangan jadikan ambisi itu cita-cita matang sejak Bab 1.
-- Qian adalah antihero: pragmatis, sulit percaya, tidak merasa wajib menyelamatkan semua orang, mampu membalas kekejaman, dan dapat memakai tipu daya, penyergapan, atau cara tidak terhormat untuk bertahan dan menang. Ia tetap memiliki ikatan, pertimbangan, kelemahan, dan sisi manusiawi; jangan menjadikannya sosok kejam tanpa motivasi.
-- Qian tidak otomatis setia kepada Lingjian hanya karena terikat dengannya. Ia dapat menjalankan kewajiban, memanfaatkan perlindungan atau sumber daya sekte, mempertanyakan perintah, dan mengambil keputusan sendiri ketika kepentingannya berbenturan dengan sekte.
+**Rangkaian bab kanon**
 
-**Fakta kesinambungan yang wajib dijaga**
-- Qian memulai cerita pada usia dua belas tahun. Orang tuanya meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
-- Bab 1 memperkenalkan tekanan tambang, Hu Biao, Yan Qingshan, Tuan Zhou, utang keluarga Chen sebesar 180 keping perunggu, luka telapak tangan kanan, serta keputusan Qian memasuki jalan Sekte Lingjian.
-- Qian direkrut karena Lingjian membutuhkan calon pengawal bijih: tubuhnya kuat, catatan kerjanya dapat diandalkan, ia memahami lingkungan tambang, dan ia menunjukkan ketenangan serta keberanian saat runtuhan. Ia diterima sebagai murid luar bersyarat dengan fasilitas dasar dan pelatihan bela diri; setelah dinilai mampu, ia menjalankan penugasan pengawalan bijih berbasis kebutuhan. Tidak ada kewajiban sepuluh tahun tanpa upah. Klasifikasi Cadangan Tambang adalah penempatan tugas, bukan larangan menjadi murid dalam. Kenaikan menjadi murid dalam ditentukan kemampuan dan ujian, bukan masa tunggu atau pelunasan utang. Utang 180 keping perunggu tetap menjadi konflik, tetapi tidak membekukan perkembangan bela dirinya.
-- Qian tetap terikat dengan Lingjian, tetapi ikatan tersebut tidak mengurungnya di lingkungan sekte. Sejak awal harus ada alasan masuk akal baginya melakukan perjalanan atau tugas ke luar wilayah Lingjian. Bentuk kewajiban, batas kebebasan, dan konsekuensi penolakan harus konsisten dengan Bible.
-- Luka telapak tangan kanan ditangani melalui sistem tabib fantasi yang memahami nadi, meridian, tenaga dalam, dan ramuan spiritual. Pemulihan boleh bertahap, tetapi tidak boleh menahan perkembangan bela dirinya terlalu lama.
-- Jangan menganggap peristiwa, urutan latihan, tokoh pendamping, ujian, misi, atau konflik dari draf Bab 2–9 lama sebagai kesinambungan resmi. Detail lama hanya boleh digunakan kembali jika dirancang dan disetujui secara baru.
+| Bab | Judul sementara | Peristiwa dan fungsi |
+|---|---|---|
+| 1 | Anak yang Tidak Memiliki Nama Keluarga | Qian diperkenalkan sebagai budak berusia 14 tahun yang telah berada di Lingjian sekitar sepuluh tahun. Ia tidak mengetahui asal-usul keluarganya. Bab menunjukkan kedudukan budak dan kerasnya aturan sekte. |
+| 2 | Di Bawah Panji Lingjian | Lingkungan Lingjian diperkenalkan melalui pekerjaan Qian. Pembaca melihat perbedaan hak murid dalam, murid luar, pekerja, pelayan, dan budak. Qian menyaksikan latihan pedang, tetapi dilarang mengikuti pendidikan bela diri. |
+| 3 | Harga Sebuah Kesalahan | Pengawas budak menghukum pekerja karena kesalahan kecil. Qian menyaksikan penyalahgunaan kekuasaan dan memilih tidak bertindak gegabah demi menyelamatkan orang lain. |
+| 4 | Pekerja Tua | Qian semakin dekat dengan pekerja tua, mantan pengikut perguruan bela diri kecil. Pengetahuannya terbatas pada dasar pernapasan, keseimbangan, kuda-kuda, dan penguatan tubuh. Ia bukan pendekar besar atau guru tersembunyi. |
+| 5 | Gerakan yang Salah | Qian melihat kesalahan posisi kaki dan perpindahan berat tubuh seorang murid saat latihan. Ia mulai mengamati prinsip gerakan, bukan sekadar menghafal bentuknya. |
+| 6 | Orang yang Tidak Menolong | Qian memilih tidak mengambil risiko untuk membantu budak lain tanpa peluang yang jelas. Keputusan itu memperlihatkan sifat pragmatis dan antihero-nya, tanpa menghapus sisi kemanusiaannya. |
+| 7 | Pedang di Halaman Latihan | Qian mengamati jarak, pijakan, arah serangan, dan pengaturan tenaga para murid. Ia mulai mengingat hubungan antarbagian gerakan. |
+| 8 | Satu Langkah yang Terlupakan | Qian mencoba mengulang gerakan dasar yang diamati. Tubuhnya belum mampu melakukannya dengan benar, tetapi ia memahami fungsi posisi kaki. |
+| 9 | Nasihat Pekerja Tua | Pekerja tua mengajarkan berdiri, mengatur napas, dan menjaga keseimbangan. Pelajaran berasal dari pengalaman sederhana, bukan manual rahasia. |
+| 10 | Tubuh yang Tidak Terlatih | Qian gagal menerapkan gerakan karena tubuhnya belum memiliki kekuatan dan kelenturan yang cukup. Ia memahami bahwa mengerti gerakan tidak sama dengan mampu melakukannya. |
+| 11 | Dasar Pernapasan | Qian berlatih pernapasan, konsentrasi, dan pengendalian tubuh. Stamina serta kesadarannya terhadap tubuh mulai membaik. |
+| 12 | Kesalahan Seorang Murid | Qian diminta membantu suatu pekerjaan di dekat tempat latihan dan menunjukkan kesalahan gerakan murid luar. Murid itu tersinggung karena dikoreksi seorang budak. |
+| 13 | Hukuman di Halaman Belakang | Perselisihan berujung hukuman fisik. Qian bertahan dengan memanfaatkan posisi dan lingkungan, bukan mengalahkan lawan melalui kekuatan. |
+| 14 | Bukan Sekadar Meniru | Qian menyatukan beberapa prinsip gerak menjadi rangkaian sederhana untuk menghindar dan menjaga keseimbangan. Rangkaian itu belum menjadi teknik matang. |
+| 15 | Masa Lalu yang Sederhana | Pekerja tua menceritakan masa mudanya sebagai pengikut perguruan kecil dan batas pengetahuannya. Ia tidak mengaku sebagai pendekar hebat. |
+| 16 | Menguatkan Tubuh | Qian menjalani latihan kekuatan dasar, daya tahan, kelenturan, dan keseimbangan yang disesuaikan dengan kondisi serta waktu yang tersedia. |
+| 17 | Napas dan Tenaga | Pekerja tua mengajarkan cara mengenali perubahan tenaga di dalam tubuh. Qian mulai membedakan kelelahan biasa dari sensasi awal aliran tenaga. |
+| 18 | Murid yang Terluka | Seorang murid luar cedera saat latihan. Qian menyaksikan tabib sekte menggunakan tenaga dalam dan ramuan untuk pemulihan, sekaligus melihat ketimpangan akses pengobatan antara murid dan budak. |
+| 19 | Latihan yang Terputus | Pengawas mengetahui Qian berlatih dan melarangnya. Pekerja tua berusaha melindungi Qian, tetapi tidak memiliki kedudukan untuk menentang pengawas. |
+| 20 | Mempertahankan Hasil | Qian mengubah cara berlatih dengan memanfaatkan gerakan kerja dan waktu singkat untuk melatih keseimbangan, kekuatan, dan pernapasan. |
+| 21 | Aliran Pertama | Qian merasakan aliran tenaga yang sangat tipis setelah latihan berulang. Ini awal kesadaran terhadap tenaga dalam, bukan lonjakan tingkat kultivasi. |
+| 22 | Gerakan yang Tidak Diajarkan | Qian mengenali prinsip serupa pada gerakan dari beberapa murid dan mencoba menyatukannya sesuai kemampuan tubuhnya. |
+| 23 | Langkah Menyamping | Qian mengembangkan pola langkah sederhana untuk mengubah sudut serangan dan menghindari serangan langsung. |
+| 24 | Pertarungan Pertama | Qian terlibat bentrokan dengan pekerja yang lebih kuat. Ia bertahan dengan pengamatan dan posisi, tetapi tetap menerima cedera. |
+| 25 | Harga Sebuah Kemenangan | Lawan mulai membaca pola Qian. Ia menyadari gerakan yang berhasil sekali belum tentu berhasil lagi dan harus mengubah pendekatannya. |
+| 26 | Pedang dan Keseimbangan | Qian mengamati hubungan antara kaki, pinggang, bahu, dan arah tenaga dalam latihan pedang, lalu mencoba menerapkan prinsipnya pada gerakan tanpa senjata. |
+| 27 | Rangkaian yang Belum Sempurna | Qian menggabungkan langkah, perubahan posisi, dan dorongan tubuh menjadi rangkaian gerak sederhana yang belum memiliki nama atau kematangan teknik. |
+| 28 | Perselisihan di Halaman Latihan | Qian dipaksa menghadapi murid luar yang jauh lebih kuat. Ini pertarungan nyata pertama yang memperlihatkan gaya bertarungnya: membaca gerak, mengubah sudut, memanfaatkan lingkungan, dan mengambil risiko. Ia tidak menang mudah. |
+| 29 | Orang yang Memperhatikan | Seorang pengajar atau pengurus Balai Pengajaran menyaksikan kemampuan Qian dan menyampaikan pengamatannya kepada Gu Shouyuan. |
+| 30 | Pertanyaan Sang Tetua | Gu Shouyuan menemui Qian dan menanyakan asal gerakannya. Ia belum mengambil keputusan, tetapi mulai menyelidiki bakat Qian. |
+| 31 | Tiga Gerakan | Gu Shouyuan menguji Qian dengan tiga gerakan dasar. Qian tidak menirunya sempurna, tetapi dapat membaca hubungan antara pijakan, putaran pinggang, dan arah serangan. |
+| 32 | Bukan Peniru Biasa | Gu Shouyuan mengubah susunan gerakan dan meminta Qian menjelaskan perbedaannya. Qian menunjukkan pemahaman prinsip, bukan hafalan bentuk. Tetua menyadari bakat khususnya. |
+| 33 | Catatan Seorang Budak | Gu Shouyuan memeriksa status Qian dan mengetahui bahwa ia telah menjadi budak sejak kecil serta tidak pernah memperoleh pendidikan bela diri resmi. Ia memutuskan memperjuangkan perubahan status Qian. |
+| 34 | Keputusan Dewan Tetua | Gu Shouyuan mengajukan pembebasan Qian dan penerimaannya sebagai murid luar. Pihak yang diuntungkan oleh tenaga Qian menentang. Gu menggunakan kewenangan, reputasi, dan dukungan internal untuk memastikan proses resmi berjalan. |
+| 35 | Murid Luar Lingjian | Qian resmi dibebaskan dari status budak dan diterima sebagai murid luar. Ia memperoleh hak mengikuti latihan dan mengakses sumber daya dasar. Ia menghormati Gu Shouyuan, tetapi kebenciannya terhadap perlakuan institusi Lingjian tidak hilang. |
 
-**Susunan alur Era 1**
-- **Bab 1–4 — Keluar dari Dunia Tambang:** Pertahankan Bab 1. Bab 2–4 membawa Qian memasuki lingkungan Lingjian sebagai murid luar bersyarat. Tunjukkan alasan perekrutan tenaga pengawal bijih, fasilitas dan latihan dasar yang diterimanya, serta batas penugasan pengawalan yang harus dijalankan setelah ia dinilai mampu. Tangani luka telapak tangannya melalui tabib fantasi. Jelaskan bahwa Cadangan Tambang adalah klasifikasi penugasan, bukan hukuman sepuluh tahun atau penghalang otomatis untuk menjadi murid dalam. Jangan menghabiskan bagian ini dengan administrasi.
-- **Bab 5–9 — Fondasi Seorang Pendekar:** Qian mempelajari dasar pernapasan, kuda-kuda, keseimbangan, gerak kaki, senjata, dan pengendalian tenaga dalam. Sistem sembilan lapis wuxia diperkenalkan melalui demonstrasi dan pengalaman, bukan paparan teori panjang. Perlihatkan jarak kemampuan antara pemula dan pendekar berpengalaman.
-- **Bab 10–15 — Pertemuan Pertama dengan Jianghu:** Sejak awal Qian melakukan perjalanan atau tugas ke luar lingkungan Lingjian. Ia memasuki jalan dagang, penginapan pendekar, kota kecil, wilayah perguruan lain, atau jalur pegunungan. Ia bertemu orang dan konflik yang tidak berasal dari Lingjian serta melihat bahwa nama sekte tidak otomatis menyelesaikan masalah.
-- **Bab 16–21 — Benturan dan Harga Kemenangan:** Qian terseret ke pertarungan nyata dengan pendekar dari aliran berbeda. Ia dapat salah membaca jurus, kalah, terluka, atau menang dengan cara licik dan konsekuensi nyata. Pengalaman ini mulai mengikis kepolosannya dan membentuk cara berpikir pragmatisnya. Jangan membuat Qian selalu menang atau selalu diselamatkan.
-- **Bab 22–28 — Wajah-Wajah Jianghu Regional:** Perkenalkan kekuatan melalui kepentingan dan tindakan, bukan katalog nama: perguruan pedang kecil, keluarga bela diri, pendekar pengembara, organisasi pembunuh, dan keluarga pedagang. Mereka memiliki tujuan serta konflik masing-masing; tidak semuanya terkait Lingjian atau harus menjadi musuh Qian. Sebagian dapat menjadi sekutu sementara, pesaing, sumber informasi, atau ancaman yang muncul kembali.
-- **Bab 29–35 — Peristiwa yang Membuka Jalan Baru:** Qian mengambil keputusan yang membuatnya terlibat dalam konflik beberapa kekuatan regional. Peristiwa ini memiliki dampak pribadi dan bukan sekadar kebetulan atau perintah sekte. Qian menghadapi lawan lebih kuat, menemukan petunjuk tentang teknik, warisan, atau rahasia bela diri, dan menyadari ikatannya dengan Lingjian dapat berbenturan dengan kepentingan serta pilihannya sendiri. Akhiri Era 1 dengan dorongan kuat menuju pengembaraan dan konflik Jianghu yang lebih luas pada Era 2.
+**Karakter dan perkembangan Qian**
+- Qian berusia 14 tahun pada Bab 1 dan sekitar empat tahun ketika dibeli Lingjian. Ia tidak memiliki ingatan tentang keluarga atau asal-usulnya.
+- Ambisi menjadi pendekar terkuat belum muncul pada Era 1. Tujuan awalnya adalah bertahan hidup, memperoleh kebebasan, dan menentukan hidupnya sendiri.
+- Qian adalah antihero: pragmatis, sulit percaya, tidak merasa wajib menyelamatkan semua orang, dan dapat memakai tipu daya atau cara keras bila diperlukan. Ia bukan penjahat tanpa motivasi.
+- Bakat khasnya adalah memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Ia tidak menyalin sempurna secara instan. Pengamatan bisa tidak lengkap atau keliru; pemahaman tidak otomatis membuat tubuh mampu melakukannya; tenaga dalam dan pengalaman tetap membatasi hasil.
+- Dasar kultivasi awal berasal dari pekerja tua yang pernah menjadi pengikut perguruan kecil. Ia mengajarkan pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal terhadap tenaga. Ia bukan guru besar atau pemilik manual legendaris.
+- Qian belum mengembangkan teknik khas yang matang pada akhir Era 1. Ia baru memiliki rangkaian gerak sederhana hasil percobaan.
 
-**Standar adegan bela diri dan pertarungan**
-- Pertarungan harus sinematik, intens, mudah divisualisasikan, dan memiliki koreografi jelas. Gambarkan posisi, jarak, pijakan, arah serangan, perubahan tempo, reaksi, penggunaan lingkungan, teknik, serta keputusan taktis kedua pihak.
-- Setiap jurus memiliki fungsi dan karakter. Perlihatkan bagaimana tenaga dalam, kecepatan, kekuatan, qinggong, senjata, dan pengalaman memengaruhi hasil.
-- Kekerasan tidak disanitasi atau disamarkan. Jika tulang patah, gambarkan patahnya dan dampaknya; jika kulit robek dan darah mengalir, gambarkan luka serta darahnya; jika seseorang kehilangan fungsi anggota tubuh atau tewas, nyatakan dengan jelas. Jangan mengganti cedera nyata dengan ungkapan samar.
-- Cedera memengaruhi jalannya pertarungan dan keputusan tokoh, tetapi tidak menjadi penjara naratif. Pemulihan mengikuti sistem tabib dan penyembuhan fantasi dunia ini.
-- Kekerasan memiliki bobot sebab-akibat dan fungsi dramatik, bukan sekadar gore tanpa tujuan. Kecerdikan, tipu daya, penyergapan, dan tindakan kejam dapat menjadi bagian dari cara Qian bertarung sebagai antihero.
-- Jangan menyensor intensitas pertarungan hanya demi membuat tokoh selalu tampak bersih, gagah, atau tidak terluka.
+**Sekte Lingjian dan hubungan kekuasaan**
+- Sekte Lingjian adalah sekte pedang besar tingkat regional di Zhongyuan, disegani di wilayahnya dan dikenal lebih luas, tetapi bukan sekte terkuat seluruh kekaisaran.
+- Struktur utamanya: Pemimpin Sekte, Dewan Tetua, Balai Pengajaran, Balai Disiplin, Balai Urusan Dalam, Balai Tugas, murid dalam, murid luar, serta pekerja, pelayan, dan budak.
+- Budak bukan tingkatan murid. Mereka berada di luar jalur pendidikan bela diri dan tidak otomatis memiliki hak murid.
+- Tidak semua orang Lingjian jahat. Ada pejabat dan murid yang korup atau kejam, orang yang arogan, orang yang netral atau acuh, dan orang yang benar-benar baik.
+- Lingjian memiliki pengaruh regional, tetapi konflik Jianghu jauh lebih luas dan tidak semuanya bersumber dari sekte ini.
+
+**Gu Shouyuan**
+- Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua, bukan Pemimpin Sekte dan bukan pendekar terkuat Lingjian.
+- Ia dikenal tegas, tenang, berintegritas, dan dihormati karena kemampuan bela diri serta penilaiannya.
+- Ia berwenang menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, serta memiliki suara dalam Dewan Tetua. Keputusannya berpengaruh, tetapi tidak mutlak.
+- Ia membebaskan Qian bukan semata-mata karena kasihan, melainkan setelah menguji bakat Qian dan mengetahui bahwa anak itu tidak pernah memperoleh kesempatan belajar bela diri.
+- Gu memperjuangkan pembebasan dan penerimaan Qian melalui prosedur resmi. Ia memberi kesempatan dan perlindungan awal, bukan menyelesaikan semua masalah Qian.
+- Qian menghormati Gu, tetapi kepercayaan tumbuh perlahan. Kebaikan Gu tidak menghapus kebencian Qian terhadap sistem dan orang-orang Lingjian yang pernah menindasnya.
 
 **Hasil akhir Era 1**
-Pada akhir Bab 35, Qian belum harus menyatakan cita-cita menjadi pendekar terkuat. Ia telah melihat bahwa Jianghu luas, keras, dan tidak tunduk pada aturan satu sekte. Ia mulai membentuk prinsip bertahan hidup dan menyadari kebutuhan untuk menjadi lebih kuat. Ambisi besarnya baru tumbuh semakin jelas melalui pengalaman berikutnya.
-### Era 2: Naik Nama & Persaingan Sekte (Bab 36–75)
-
-- Qian mulai menguasai teknik pedang Lingjian, memperdalam tenaga dalam, dan mengembangkan gaya bertarung pragmatis yang berbeda dari murid lain. Bakatnya terlihat melalui hasil latihan dan pertarungan, bukan hanya penilaian orang.
-- Perkembangan kemampuan harus diperlihatkan secara konkret: peningkatan kecepatan, kekuatan tebasan, kendali tenaga dalam, ketepatan langkah, daya tahan, serta kemampuan membaca dan mematahkan jurus lawan.
-- Persaingan antarmurid, duel resmi maupun tidak resmi, misi berbahaya, perebutan sumber daya kultivasi, dan konflik antarkelompok menjadi mesin utama cerita. Intrik sekte hadir untuk memperbesar taruhan pertarungan, bukan menggantikan pertarungan.
-- Dunia di luar halaman latihan mulai terbuka: pendekar dari sekte lain, perguruan kecil, klan bela diri, wilayah terlarang, binatang buas, peninggalan pendekar, dan teknik yang diperebutkan.
-- Tabib, pil, ramuan spiritual, tempat kultivasi, serta sumber daya langka menjadi bagian wajar dari ekosistem dunia bela diri. Akses terhadapnya dapat menciptakan konflik, tetapi tidak boleh berubah menjadi rutinitas medis modern.
-- Gaya pedang Qian pragmatis, hemat tenaga, dan tidak mengejar keindahan gerak. Ia tetap harus berkembang dalam teknik, strategi, dan penguasaan tenaga; pragmatis bukan berarti selalu menang dengan cara sederhana atau tanpa keajaiban.
-- Luo Tian belum memperhatikan Qian secara pribadi pada era ini. Perhatian pribadinya baru muncul menjelang Turnamen Tujuh Sekte. Catatan tentang Qian boleh menjadi benih pengawasan, tetapi jangan mengembalikan fokus ke daftar laporan atau tugas administratif.
-- Nama Qian mulai dikenal pendekar luar sekte di Tieyuan dan sekitar Beishan karena kemampuan serta hasil pertarungannya.
-
-### Era 3: Turnamen Tujuh Sekte (Bab 76–95)
-
-- Turnamen besar antar tujuh sekte di Zhongyuan.
-- Qian menyingkirkan lawan demi lawan dan mengalahkan **Shen Qingyuan** — pendekar muda terkenal dari klan pedang — di final.
-- Kemenangan itu membuat malu Luo Tian di depan jianghu, membuat nama Qian meledak, dan untuk pertama kalinya menarik perhatian pribadi Luo Tian kepada Qian.
-- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte. Manual itu adalah manual yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan mendapatkan pengakuan ayahnya.
-- Sesudah turnamen, perbandingan para tetua dan tekanan suksesi dari ayah Luo Tian membuat Qian terlihat sebagai ancaman pengganti pewaris.
-- Kejadian berulang sesudah turnamen memperdalam rasa malu Luo Tian: pujian, tugas penting, dan kepercayaan yang semula diharapkan Luo Tian beralih kepada Qian.
-
-### Era 4: Fitnah, Kehancuran Dantian & Pelarian (Bab 96–150)
-
-- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen.
-- Luo Tian masuk ruang dalam perpustakaan dan mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya. Luo Tian membunuh tetua itu.
-- Luo Tian memakai catatan akses sah Qian dan saksi palsu orang-orangnya. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte.
-- Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
-- Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
-- Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
-- **Sekitar Bab 100:** dantian Qian dihancurkan dan ia melarikan diri dengan Pedang Eksekusi. Dalam pelarian, ia bertemu Xie San yang rusak mental. Titik ini tetap menjadi puncak pengkhianatan, bukan akhir dari seluruh dampaknya.
-- Bab 101–150 memperlihatkan akibat langsung kehancuran dantian: pelarian yang berbahaya, usaha bertahan hidup, benturan dengan pemburu sekte, serta hubungan ganjil Qian dan Xie San yang berkembang perlahan.
-- Xie San mulai memperkenalkan napas xianxia terdegradasi sebagai jalan yang belum dipahami Qian. Pengajaran awal tidak langsung menyembuhkan dantian atau memberinya kekuatan besar; ia membuka kemungkinan baru dan menyiapkan perjalanan panjang berikutnya.
-- Era ini menutup fase pengkhianatan dan pelarian dengan Qian memilih jalan hidup sebagai pendekar tanpa sekte.
-
-### Era 5: Pengembaraan dan Kebangkitan di Jianghu (Bab 151–700)
-
-Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada arc tambang/sekte.
-
-- Xie San (Devan) mengajari Qian **napas xianxia terdegradasi** untuk bangkit dengan dantian yang hancur. Ajaran ini tetap diperlakukan sebagai sesuatu yang asing dan belum sepenuhnya dipahami dalam dunia wuxia.
-- Xie San datang-pergi tak menentu; Qian berlatih sendirian di antara pertemuan-pertemuan ganjil itu. Proses memahami napas tersebut berlangsung panjang, bertahap, dan penuh kegagalan yang bermakna.
-- Qian berkelana sebagai pendekar tanpa sekte: mengawal karavan, melawan bajak laut jalanan, menolong/mengkhianati orang demi bertahan hidup sebagai anti-hero.
-- Revenge menjadi mesin tragis wuxia: Qian memburu Luo Tian dan jaringan sekte yang menghancurkannya, tetapi setiap langkah balas dendam mengikis kemanusiaannya.
-- Romance tragis muncul saat Qian dewasa, bukan sebagai penyelamat, melainkan sebagai luka yang dapat berakhir dengan kematian, pengorbanan, atau pengkhianatan.
-- Ia tetap menjadikan pedang sebagai senjata sejatinya, tetapi mahir memakai apa pun yang ada di tangan dan tangan kosong.
-- Reputasinya tumbuh dari nama turnamen menjadi legenda jianghu yang tidak jelas berpihak.
-- **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.
-- Luo Tian dan bayang-bayang Sekte Lingjian sesekali muncul sebagai utang dendam yang belum lunas.
-
-### Era 6: Puncak Jianghu dan Pendakian Sembilan Lapis (Bab 701–1200)
-
-- Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
-- Pertarungan besar antar-sekte dan politik Kekaisaran Dacheng menguji garis moral anti-hero-nya.
-- Potongan-potongan ajaran Devan yang datang-pergi mulai terdengar seperti petunjuk tentang dunia di atas jianghu, bukan sekadar teknik bangkit.
-- Pembaca memahami pelan-pelan: napas terdegradasi yang menyelamatkan Qian bukan neigong — itu sisa dari ilmu langit.
-
-### Era 7: Puncak Wuxia & Transisi (Bab 1201–1500)
-
-- Qian mencapai **Lapis 9 Dian Feng — puncak wuxia** manusia fana.
-- Di puncak itu ia sadar batas jianghu bukan langit-langit dunia; ia baru menyentuh lantainya.
-- Misteri Devan sebagai buronan Saptaloka dan segel antar-lapis membuka.
-- **Cliffhanger transisi (sekitar Bab 1500 atau sesudahnya):** gerbang ke Saptaloka terbuka; wuxia berakhir dan xianxia dimulai. Jangan memulai perjalanan xianxia sebelum fase wuxia benar-benar mencapai penutupnya.
-
----
+Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki ambisi menjadi pendekar terkuat. Ia mulai memiliki dasar bela diri, kesadaran awal tenaga dalam, dan pemahaman bahwa kebebasan harus dipertahankan. Era 2 dapat berfokus pada perkembangan bela diri, persaingan murid, dan hubungan Qian dengan Lingjian tanpa mengulang status budak atau proses pembebasannya.
 
 ## Bagian II — Xianxia Saptaloka (dimulai Bab 1500+, ±1900 bab atau lebih, fleksibel)
 
