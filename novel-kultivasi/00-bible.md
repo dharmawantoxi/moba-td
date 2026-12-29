@@ -221,3 +221,8 @@ Ketentuan berikut mengunci penyelesaian kontradiksi awal dan menjadi acuan bagi 
 ## 15. Arah Penulisan Ulang Bab 1–9
 
 Bab 1–9 versi sebelumnya dinyatakan sebagai draf lama dan harus ditulis ulang. Peristiwa yang masih sesuai boleh dipertahankan, tetapi susunan adegan, konflik, dan penekanan harus dibangun kembali agar martial arts menjadi pusat cerita. Bab 1 versi baru menegaskan awal perjalanan Qian menuju Sekte Lingjian, luka tangan kanan akibat runtuhan, pengalaman menyaksikan kecurangan Hu Biao, serta motivasi belajar pedang. Bab 2–9 wajib melanjutkan perkembangan latihan dan kemampuan bertarung secara aktif; jangan mengulang rangkaian panjang urusan pengiriman bijih, surat keberatan, dan pemeriksaan administrasi sebagai konflik utama.
+
+
+## 16. Prinsip Martial Arts Fantasy — Prioritas Kreatif
+
+**Langit Kedua adalah novel martial arts fantasy, bukan realisme historis atau kisah bela diri realistis.** Realisme hanya alat untuk menjaga sebab-akibat dan konsistensi, bukan batas bagi imajinasi. Dunia harus menghadirkan keajaiban khas genre: tenaga dalam yang nyata dan berkembang, jurus dengan efek luar biasa, teknik rahasia, gerakan melampaui kemampuan manusia biasa, ahli bela diri legendaris, pusaka, wilayah berbahaya, serta fenomena supernatural yang sesuai tingkat dunia. Pertarungan boleh spektakuler dan berskala besar; kekuatan Chen Qian boleh melampaui batas manusia seiring perkembangan kultivasinya. Jangan mengecilkan efek jurus, kemampuan, atau dunia hanya demi kesan realistis. Tetap jaga aturan internal, tahapan kekuatan, harga penggunaan kemampuan, dan konsekuensi agar fantasi terasa meyakinkan di dalam dunianya sendiri. **Fantasi adalah daya tarik utama; konsistensi mendukung fantasi, bukan membunuhnya.**
