@@ -56,7 +56,6 @@ Arah yang tetap berlaku:
 - Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
 - Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
 - Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
-- Qian kabur dalam keadaan terluka dan membawa Pedang Eksekusi itu.
 - **Sekitar Bab 100:** dantian Qian dihancurkan dan ia melarikan diri dengan Pedang Eksekusi. Dalam pelarian, ia bertemu Xie San yang rusak mental. Titik ini tetap menjadi puncak pengkhianatan, bukan akhir dari seluruh dampaknya.
 - Bab 101–150 memperlihatkan akibat langsung kehancuran dantian: pelarian yang berbahaya, usaha bertahan hidup, benturan dengan pemburu sekte, serta hubungan ganjil Qian dan Xie San yang berkembang perlahan.
 - Xie San mulai memperkenalkan napas xianxia terdegradasi sebagai jalan yang belum dipahami Qian. Pengajaran awal tidak langsung menyembuhkan dantian atau memberinya kekuatan besar; ia membuka kemungkinan baru dan menyiapkan perjalanan panjang berikutnya.
