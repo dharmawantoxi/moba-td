@@ -6,7 +6,7 @@ Chen Qian menjatuhkan diri ke sisi dinding. Pecahan batu menghantam bahunya dan 
 
 “Jangan bergerak!” seru Qian.
 
-Ia berumur dua belas tahun. Tubuhnya kurus, bahunya belum lebar, dan lengan bajunya terlalu panjang karena pakaian itu dahulu milik ayahnya. Namun selama enam bulan bekerja di Tambang Besi Beishan, ia belajar mengenali bunyi batu, arah retakan, dan perubahan udara di lorong bawah. Ia tidak memiliki ilmu bela diri. Yang ia miliki hanya kebiasaan mengamati sebelum bertindak dan kemampuan bertahan ketika orang lain mulai panik.
+Ia berumur dua belas tahun. Tubuhnya kurus, bahunya belum lebar, dan lengan bajunya terlalu panjang karena pakaian itu dahulu milik ayahnya. Namun selama enam bulan bekerja di Tambang Besi Beishan, ia belajar mengenali bunyi batu, arah retakan, dan perubahan udara di lorong bawah. Ia belum memiliki ilmu bela diri. Ia hanya pernah melihat murid Sekte Lingjian berlatih dari kejauhan, dan sejak itu ia tahu bahwa kekuatan manusia tidak selalu berhenti pada otot dan palu.
 
 Penyangga utama telah patah. Satu batang kayu miring menekan batu besar di atas lorong. Buruh yang terjebak berada di balik gerobak, sementara jalan keluar tertutup bongkahan yang baru runtuh.
 
@@ -28,7 +28,19 @@ Qian menarik palu dan bergeser. Penyangga patah. Batu besar jatuh, menutup celah
 
 Pak Geng batuk dari balik reruntuhan.
 
-Qian memeriksa lorong. Ada jalan sempit di sisi kanan, tetapi dipenuhi serpihan batu. Ia mengambil dua papan dari gerobak, menyelipkannya di bawah bongkahan kecil, lalu mengungkitnya satu per satu. Pekerjaan itu lambat. Setiap kali batu bergeser, debu turun dari atap.
+Qian memeriksa lorong. Ada jalan sempit di sisi kanan, tetapi dipenuhi serpihan batu. Sebelum ia sempat mendekat, terdengar langkah cepat dari arah mulut lorong. Seorang pemuda berjubah biru menerobos debu dengan pedang terhunus. Usianya belum genap dua puluh tahun. Ikat rambutnya terlepas sebagian, tetapi tangannya tetap tenang ketika mengangkat pedang.
+
+“Menjauh!”
+
+Pemuda itu mengayunkan pedang dari atas ke bawah. Bilahnya tidak menyentuh batu. Namun cahaya putih kebiruan melesat dari ujung pedang, membelah bongkahan yang menutup jalan. Suara ledakannya mengguncang lorong. Dua bagian batu terlempar ke dinding, sementara serpihan kecil menghantam pakaian Qian. Udara di depan bilah pedang bergetar dan debu tersapu ke belakang.
+
+Qian terpaku. Ia pernah melihat murid sekte berlatih, tetapi belum pernah menyaksikan tenaga dalam dilepaskan sejauh itu. Pemuda itu hanya mengayunkan pedang sekali, tetapi batu yang tidak sanggup digerakkan Qian dengan palu telah terbelah.
+
+“Jangan berdiri di jalur runtuhan!” bentak pemuda itu. “Keluarkan orang yang masih hidup!”
+
+Cahaya pada pedangnya padam. Pemuda itu segera berbalik untuk menahan buruh lain yang berusaha masuk. Ia tidak mengangkat semua batu dan tidak menyelamatkan Pak Geng untuk Qian. Celah yang dibukanya hanya cukup untuk satu orang lewat.
+
+Qian mengambil dua papan dari gerobak, menyelipkannya di bawah bongkahan kecil, lalu mengungkitnya satu per satu. Pekerjaan itu tetap sulit. Setiap kali batu bergeser, debu turun dari atap.
 
 Akhirnya terbuka ruang selebar bahu. Qian merangkak masuk dan menemukan Pak Geng terbaring dengan kaki kiri tertindih roda gerobak. Darah mengalir dari pelipis lelaki tua itu.
 
@@ -118,7 +130,7 @@ Qian memperhatikan gulungan yang dibawa Yan. Namanya tertulis di baris pertama. 
 
 Para buruh mulai berbisik. Beberapa orang memandang Qian dengan iri, yang lain tampak tidak percaya. Menjadi murid sekte berarti meninggalkan kerja paksa di tambang dan memperoleh kesempatan mempelajari ilmu bela diri.
 
-Qian pernah melihat murid Lingjian berlatih di jalan pegunungan. Mereka bergerak berpasangan dengan pedang kayu. Langkah mereka teratur, dan setiap tebasan diarahkan ke bagian tubuh tertentu. Ia tidak tahu nama jurus mereka, tetapi sejak saat itu ia ingin memegang pedang dan belajar bertarung tanpa harus mengandalkan palu tambang.
+Qian pernah melihat murid Lingjian berlatih di jalan pegunungan. Mereka bergerak berpasangan dengan pedang kayu. Langkah mereka teratur, dan setiap tebasan diarahkan ke bagian tubuh tertentu. Hari ini ia melihat sesuatu yang jauh melampaui latihan itu: tenaga dalam yang dilepaskan melalui pedang dan mampu membelah batu. Ia tidak tahu nama jurus pemuda tadi, tetapi keinginan untuk memegang pedang dan mempelajari kekuatan semacam itu semakin kuat.
 
 “Apakah saya akan belajar pedang?” tanyanya.
 
@@ -212,7 +224,7 @@ Qian mengangkat tangan kanannya. Balutan putih menutupi telapak yang terluka. Ia
 
 Ia belum memiliki tenaga dalam, belum mengetahui satu pun jurus pedang, dan belum pernah memenangkan pertarungan. Jika ia ingin menjadi pendekar, ia harus memulai dari tubuh yang terluka dan latihan paling dasar.
 
-Menjelang sore, Yan Qingshan mengirim seorang murid untuk membawanya ke markas. Di gerbang tambang, Qian melihat gulungan daftar yang dibawa Yan sebelumnya. Ada dua nama yang tercatat berdekatan: nama Chen Qian di daftar murid luar dan nama keluarganya di buku utang.
+Menjelang sore, Yan Qingshan mengirim seorang murid untuk membawanya ke markas. Di gerbang tambang, Qian melihat gulungan daftar yang dibawa Yan sebelumnya. Ia sempat menoleh ke arah pemuda berjubah biru yang tadi membelah batu. Pemuda itu telah menyarungkan pedangnya dan berbicara singkat dengan Yan Qingshan. Ada dua nama yang tercatat berdekatan: nama Chen Qian di daftar murid luar dan nama keluarganya di buku utang.
 
 Satu nama membawanya menuju latihan pedang.
 
