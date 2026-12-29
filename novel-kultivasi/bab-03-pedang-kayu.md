@@ -1,6 +1,6 @@
 # Bab 3 — Pedang Kayu
 
-Fajar baru menyentuh puncak Pegunungan Beishan ketika sembilan belas murid baru berkumpul di lereng belakang barak. Tanah di jalur latihan masih basah oleh embun. Jalur itu menanjak melewati batu-batu besar, berbelok di tepi parit, lalu berakhir di pelataran sempit yang menghadap lembah. Di beberapa bagian, sisi jalur hanya selebar dua orang berdiri berdampingan. Batu-batu tajam memenuhi dasar parit.
+Cahaya fajar mulai menerangi puncak Pegunungan Beishan ketika sembilan belas murid baru berkumpul di lereng belakang barak. Tanah di jalur latihan masih basah oleh embun. Jalur itu menanjak melewati batu-batu besar, berbelok di tepi parit, lalu berakhir di pelataran sempit yang menghadap lembah. Di beberapa bagian, sisi jalur hanya selebar dua orang berdiri berdampingan. Batu-batu tajam memenuhi dasar parit.
 
 Chen Qian berdiri di barisan paling belakang. Telapak tangan kanannya masih dibalut kain yang diberi ramuan Daun Nadi. Rasa hangat dari ramuan itu belum hilang sepenuhnya. Luka di pangkal ibu jarinya sudah tidak mengeluarkan darah, tetapi kulit baru yang tumbuh masih tipis dan terasa tertarik ketika ia mengepalkan tangan.
 
