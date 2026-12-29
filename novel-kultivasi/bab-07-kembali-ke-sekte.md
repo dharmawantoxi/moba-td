@@ -2,203 +2,187 @@
 
 ---
 
-Warung di depan gudang tempa hanya berjarak dua puluh langkah dari pintu gudang. Uap panas naik dari panci besar di dapur belakang. Baunya bercampur dengan bau besi panas dari bengkel di sebelahnya.
+Mangkuk sup di hadapan Chen Qian masih menyisakan setengah isinya ketika Cheng Yu menutup papan catatan. Mereka telah menghabiskan waktu lebih lama daripada rencana semula di gudang tempa. Penimbangan ulang bijih membuat rombongan tertahan sampai siang lewat, sedangkan gerbang Kota Tieyuan akan ditutup menjelang malam.
 
-Qian meninggalkan mangkuk supnya yang masih setengah penuh di meja. Cheng Yu sudah berdiri dengan papan catatannya di tangan. “Periksa pasak roda kedua gerobak sekali lagi sebelum kita bergerak,” katanya. “Pasak yang pagi ini longgar tidak akan menunggu kita di jalan pulang.”
+“Habiskan jika masih bisa,” kata Cheng Yu. “Setelah ini kita langsung berangkat.”
 
-Di luar warung, bayangan menara gerbang kota memanjang di jalan. Guo Ping menghitung cahaya sore itu tanpa berkata-kata. Matahari sudah berpindah ke barat dan cahayanya mengenai tembok kota dari samping. Setiap bayangan yang bertambah panjang berarti waktu mereka di Tieyuan semakin sedikit, karena penimbangan ulang bijih di gudang tadi sudah memakan siang mereka separuh hari.
+Qian menelan suapan terakhir. Guo Ping duduk di seberangnya. Telapak tangan kanannya masih dibalut kain bersih. Luka akibat batu di jalan gunung pagi tadi berdenyut setiap kali ia menggenggam mangkuk, sehingga ia menggunakan tangan kiri untuk makan.
 
-“Tidak jauh ke gerbang kota,” jawab Cheng Yu ketika Guo Ping bertanya. “Tetapi pasar di jalan gerbang selalu penuh pada sore hari. Jika kita terlambat, pintu kayu gerbang itu turun menimpa siapa pun yang masih berada di ambangnya, dan kertas tugas pulang tidak bisa diserahkan ke Fang Lie sebelum lonceng fajar.”
+“Periksa pasak sekali lagi sebelum gerobak bergerak,” lanjut Cheng Yu. “Terutama pasak kiri depan gerobak kedua. Lubang porosnya sudah aus.”
 
-Guo Ping menelan makanannya yang belum habis. Telapak tangan kanannya yang tergores batu pagi ini masih dibalut kain dan berdenyut setiap kali ia menggenggam apa pun. Qian berjalan lebih dulu kembali ke halaman gudang. Di belakangnya, bunyi tapak kuda patroli kota yang berhenti di persimpangan pasar itu terdengar lagi bergerak pelan ke arah gerbang.
+Qian mengangguk. Ia tidak menganggap pemeriksaan itu berlebihan. Pasak tersebut telah longgar dua kali dalam perjalanan menuju Tieyuan. Pukulan palu hanya membuatnya rapat sementara. Jika terlepas ketika gerobak melaju di turunan, roda dapat keluar dari poros.
 
-Di depan gudang, dua gerobak kosong sudah menunggu. Pengemudi gerobak pertama memegang tali kuda. Pengemudi gerobak kedua memeriksa tali pengikat yang tadi dipakai untuk bijih. Tali itu sekarang digulung dan diikatkan di sisi gerobak.
+Mereka meninggalkan warung dan kembali ke halaman gudang. Matahari telah turun ke arah barat. Para buruh sedang membersihkan halaman, sementara dua gerobak kosong menunggu di dekat pintu keluar. Bau arang dari bengkel tempa masih terasa. Di sisi jalan, pedagang mulai mengangkat keranjang dan menutup lapak.
 
-Cheng Yu menyerahkan kertas tugas yang sudah dicap ibu jari pengemudi kepada pengemudi pertama. “Simpan kertas ini baik-baik,” katanya. “Penjaga gerbang akan memeriksanya lagi nanti.”
+Kedua pengemudi telah menyiapkan kuda. Pengemudi pertama membalut kembali dua jari tangan kanannya yang terluka ketika roda gerobak tergelincir pagi tadi. Dua kuku yang terangkat masih tertutup kain. Ia menggunakan tangan kiri untuk memegang tali kekang.
 
-Pengemudi pertama mengangguk dan menyelipkan kertas itu ke dalam bajunya. Ia akan menyimpannya sampai rombongan tiba di gerbang kota.
+Cheng Yu menyerahkan kertas tugas kepada pengemudi pertama. “Simpan sampai kita tiba di gerbang. Penjaga akan memeriksa cap dan nama rombongan.”
 
-Sebelum naik ke bangku, Qian mengelilingi gerobak pertama seperti yang dilakukannya pagi tadi. Roda kiri dan pasak kayu keras yang menahan roda itu masih kuat, begitu juga roda kanan beserta pasaknya.
+Pengemudi itu menyelipkan kertas tersebut ke balik bajunya.
 
-“Baik,” kata Qian kepada pengemudi pertama. “Kita bisa berjalan.”
+Qian memeriksa gerobak pertama dari depan ke belakang. Ia menggoyangkan setiap pasak dengan tangan kiri, lalu memeriksa bagian sambungan roda. Keempat pasak masih terpasang kuat. Pada gerobak kedua, ia kembali menemukan pasak kiri depan yang mulai bergerak. Pengemudi kedua segera mengambil palu dan mengetuknya sampai masuk.
 
-Pengemudi kedua mengetuk pasak roda kirinya dengan palu kecil; bunyinya keras dan pendek, dan pasak itu tidak bergerak lagi.
+“Lubang porosnya melebar,” kata Qian. “Pukulan ini hanya menahan pasak untuk sementara. Jangan mengabaikan bunyi ketukan dari roda.”
 
-Cheng Yu menunggang kudanya lalu berkata, “Berangkat. Qian, kamu di depan kiri; Guo Ping di kanan. Kalau ada bunyi aneh dari roda, langsung bilang — jangan menunggu sampai rodanya lepas.”
+Pengemudi kedua mengangguk. Ia memeriksa pasak itu sekali lagi sebelum naik ke bangku.
 
-Gerobak pertama mulai bergerak dan gerobak kedua mengikutinya. Kali ini bebannya jauh lebih ringan karena bijihnya sudah diturunkan di gudang, jadi rodanya berputar lebih cepat dan bunyinya terdengar lebih keras di jalan batu dekat bengkel tempa.
+Cheng Yu menaiki kudanya. “Qian, jaga sisi kiri gerobak pertama. Guo Ping di sisi kanan. Saya berada di antara kedua gerobak. Kita harus melewati pasar sebelum gerbang ditutup. Jangan berpencar.”
 
-Qian berjalan di depan gerobak pertama sementara Guo Ping menjaga sisi kanan. Matahari sore menyinari punggung mereka dan bayangan mereka memanjang di jalan.
+Rombongan mulai bergerak. Gerobak kosong melaju lebih mudah daripada ketika membawa bijih. Roda kayunya berputar lebih cepat di jalan batu, sedangkan kuda-kuda tidak lagi menarik beban berat. Qian berjalan di depan sisi kiri gerobak pertama. Guo Ping menjaga sisi kanan dengan tangan kirinya dekat gagang pedang latihan.
 
-Jalan keluar gudang tempa menuju pasar. Orang membawa keranjang, kain, garam, dan kayu bakar. Seorang penjual roti mendorong gerobak kecil dari arah berlawanan. Anak-anak berlari di antara kaki orang dewasa.
+Jalan dari gudang menuju gerbang melewati pasar. Orang-orang masih memenuhi jalur itu. Sebagian pedagang mengangkut barang ke rumah, sementara pembeli terakhir membawa keranjang berisi sayuran dan bahan makanan. Pengemudi pertama memperlambat kuda agar roda gerobak tidak menyenggol orang yang berjalan di tepi jalan.
 
-Pengemudi gerobak pertama menarik tali kuda dan memperlambat gerobak. Kuda berjalan pelan di antara orang-orang.
+Dari sebuah gang sempit, seorang anak keluar sambil membawa kendi. Ia berlari tanpa melihat ke arah gerobak.
 
-Seorang anak kecil berusia sekitar tujuh tahun berlari keluar dari gang sempit sambil membawa kendi, tanpa melihat ke arah gerobak. Guo Ping segera mengangkat tangan kanannya.
+Guo Ping segera mengangkat tangan kirinya. “Berhenti!”
 
-“Berhenti!” katanya kepada pengemudi.
+Pengemudi menarik tali kekang. Kuda berhenti sebelum menyentuh anak itu. Kendi di tangan anak tersebut bergoyang, tetapi tidak jatuh. Anak itu terdiam sesaat, lalu berlari kembali ke gang.
 
-Pengemudi menarik tali kuda dengan kuat sampai kuda itu berhenti mendadak, hanya selangkah di depan anak kecil itu. Anak itu membelalakkan mata, lalu berlari kembali ke gang.
+Seorang perempuan keluar menyusul dan menarik anak itu ke dekat pintu rumah. Ia meminta maaf kepada pengemudi, kemudian membawa anaknya masuk setelah memastikan kendi dan tubuh anak itu tidak terluka. Gerobak baru bergerak kembali setelah jalan di depannya kosong.
 
-Ibu anak itu menyusul dari dalam gang dan meraih tangannya. “Maaf,” katanya kepada pengemudi. “Dia tidak melihat.”
+Cheng Yu melihat Guo Ping. “Kamu melihatnya lebih dahulu.”
 
-Pengemudi itu mengangguk. “Tidak apa-apa. Lain kali jangan lari ke jalan yang dipakai gerobak.”
+“Anak itu keluar dari gang tanpa melihat jalan,” jawab Guo Ping.
 
-Jika kuda itu menabrak anak tadi, penjaga pasar akan menahan gerobak dan pengemudi di tempat. Gerbang kota bisa tertutup sebelum mereka selesai menjelaskan. Namun, anak itu berhasil berlari kembali ke gang tanpa tersentuh kuda. Ibunya menahannya di dekat pintu gang dan memastikan kendi yang dibawanya tidak pecah. Setelah melihat anaknya tidak terluka, ibu itu meminta maaf sekali lagi lalu membawanya masuk. Gerobak pertama berjalan lagi.
+“Pertahankan perhatianmu. Jangan hanya melihat gerobak.”
 
-Cheng Yu menunggang kuda di sisi kiri jalan. Ia melihat Guo Ping menurunkan tangannya.
+Guo Ping mengangguk. Ia kembali berjalan di sisi kanan. Tangan kanannya tetap terbungkus kain dan tidak digunakan untuk menggenggam pedang.
 
-“Kamu melihat anak itu sebelum kuda melangkah,” katanya kepada Guo Ping.
+Semakin dekat ke gerbang, jalan semakin padat. Para pedagang menumpuk keranjang di tepi bangunan. Beberapa orang mengangkat karung dari tengah jalan agar gerobak dapat lewat. Di atas menara, penjaga mulai memeriksa tali penarik pintu kayu.
 
-“Saya melihat bayangannya di tepi gang,” jawab Guo Ping. “Gerakannya cepat.”
+Cheng Yu mempercepat langkah kudanya. “Kertas tugas sudah siap?”
 
-“Bagus,” kata Cheng Yu. “Tugas pengawal itu melihat bahaya sebelum gerobak menabrak.”
+Pengemudi pertama menepuk bagian dalam bajunya. “Sudah.”
 
-Guo Ping menghela napas. Tangannya masih memegang gagang pedang latihannya, tetapi pedang itu tetap berada dalam sarung kayu tipis.
+Penjaga gerbang kedua berdiri di dekat papan catatan. Ketika rombongan mendekat, ia mengangkat tangan agar gerobak pertama berhenti.
 
-Pasar menjadi lebih penuh ketika gerobak mendekati gerbang. Penjual menutup dagangan mereka satu per satu. Keranjang kosong ditumpuk di tepi jalan. Seorang lelaki memindahkan karung garam dari tengah jalan dengan terburu-buru.
+“Kalian kembali ke Beishan?”
 
-Qian melihat menara gerbang di depan. Penjaga gerbang pertama sudah memegang tali penarik pintu kayu. Penjaga gerbang kedua berdiri di dekat papan nama yang tadi pagi dipakai untuk mencatat.
+“Benar,” jawab Cheng Yu. “Kami baru menyelesaikan pengiriman bijih di gudang tempa.”
 
-“Matahari hampir terbenam,” kata penjaga gerbang kedua ketika gerobak pertama mendekati. “Kalian kembali ke Beishan?”
+Pengemudi pertama mengeluarkan kertas tugas dan menyerahkannya kepada Cheng Yu. Cheng Yu lalu memberikan kertas itu kepada penjaga. Penjaga memeriksa cap ibu jari kedua pengemudi, kemudian mencocokkan nama Cheng Yu, Chen Qian, dan Guo Ping dengan catatan keberangkatan pagi tadi.
 
-“Benar,” jawab Cheng Yu. “Kami datang dari gudang tempa, ini kertas tugasnya.”
+“Lewat sekarang. Gerbang segera ditutup.”
 
-Pengemudi pertama mengeluarkan kertas tugas dari balik bajunya dan menyerahkannya kembali kepada Cheng Yu. Cheng Yu lalu menyerahkan kertas itu kepada penjaga gerbang kedua. Penjaga membaca cap ibu jari pengemudi serta memeriksa nama Cheng Yu, Qian, dan Guo Ping di papan catatannya.
+Cheng Yu mengangguk dan memberi isyarat kepada pengemudi pertama untuk maju. Gerobak pertama melewati ambang gerbang. Gerobak kedua menyusul, tetapi roda belakangnya masih berada di luar ketika rantai penarik mulai bergerak.
 
-“Cepat,” kata penjaga itu. “Pintu gerbang ditutup sebentar lagi.”
+“Percepat!” seru Cheng Yu.
 
-Jika pintu kayu itu turun saat gerobak kedua masih berada di ambang gerbang, kayu berat itu akan menimpa kuda dan pengemudi. Setelah pintu tertutup, kertas tugas tidak bisa diserahkan ke markas sebelum lonceng fajar, dan pengawalan akan dicatat gagal oleh Fang Lie.
+Pengemudi kedua menarik tali kekang. Kuda bergerak lebih cepat dan menarik gerobak melewati garis gerbang. Qian menoleh. Pintu kayu turun di belakang gerobak kedua dan menghantam tanah dengan bunyi berat. Rombongan telah berada di luar kota.
 
-Pengemudi gerobak pertama memukul punggung kuda dengan tali. Kuda berjalan masuk ke bawah menara gerbang. Gerobak kedua mengikuti dari belakang.
+Guo Ping melihat kembali ke arah pintu. “Sedikit lagi kita tertahan di dalam.”
 
-Qian menoleh dan melihat pintu kayu gerbang itu mulai turun dengan bunyi rantai besi, sementara gerobak kedua masih berada di luar gerbang.
+“Karena itu kita tidak boleh berhenti tanpa alasan,” kata Cheng Yu. “Sekarang tetap awasi gerobak.”
 
-“Lebih cepat!” kata Cheng Yu kepada pengemudi gerobak kedua.
+Jalan di luar kota melewati ladang dan rumah-rumah petani. Cahaya matahari menyentuh ujung tembok, lalu perlahan hilang di balik atap. Asap dapur naik dari beberapa rumah. Gerobak kosong bergerak lebih cepat, tetapi jalan yang mulai gelap membuat setiap lubang dan batu lepas semakin sulit terlihat.
 
-Pengemudi gerobak kedua berdiri dari bangkunya dan menarik tali kuda dengan kedua tangan. Kuda berlari kecil. Roda gerobak kedua berputar melewati garis gerbang.
+Qian menjaga jarak dari roda. Ia mendengar bunyi ketukan dari gerobak kedua ketika mereka melewati jalan berbatu. Bunyi itu muncul berulang kali dari roda kiri.
 
-Penjaga gerbang pertama menurunkan pintu kayu sampai rapat. Bunyi kayunya keras. Di luar tembok, suara roda dan orang-orang masih terdengar. Di dalam jalan keluar, Qian dan Guo Ping sudah berada di luar kota.
+Ia mengangkat tangan kirinya. “Berhenti. Roda kiri gerobak kedua berbunyi.”
 
-Guo Ping menatap pintu yang tertutup itu dari jalan. “Kita hampir terlambat.”
+Cheng Yu menarik tali kekang. Pengemudi pertama menghentikan kudanya, lalu pengemudi kedua menahan gerobaknya di belakang.
 
-“Kita masuk sebelum pintu tertutup,” jawab Qian. “Itu yang penting.”
+Pengemudi kedua turun dan berjongkok di samping roda. Ia menekan pasak dengan telapak tangan. Pasak itu bergerak sedikit di dalam lubang poros.
 
-Cheng Yu menunggang kuda di depan gerobak pertama. “Kita masih harus sampai ke sekte sebelum gelap,” katanya. “Jalan dari gerbang ke kaki Beishan tidak jauh, tetapi jalan ladang gelap lebih cepat daripada jalan tambang. Tetap dekat gerobak.”
+“Longgar lagi,” katanya.
 
-Matahari menyentuh ujung tembok kota, cahaya sore menjadi merah di ladang, rumah-rumah petani di kejauhan terlihat lebih gelap, dan asap dapur naik dari atap mereka.
+“Periksa lubang porosnya,” ujar Qian.
 
-Gerobak kosong berjalan lebih cepat daripada ketika membawa bijih. Kuda tidak perlu menarik beban berat. Roda berputar dengan bunyi yang lebih ringan. Pengemudi gerobak pertama duduk tegak dan terus melihat jalan.
+Pengemudi itu mengamati sambungan kayu. “Lubangnya sudah aus. Palu tadi hanya membuat pasaknya rapat.”
 
-Pada jalan datar setelah ladang, Qian mendengar bunyi yang berbeda dari gerobak kedua. Bunyinya kecil dan berulang: tok, tok, tok. Bunyi itu datang setiap kali roda kiri gerobak kedua berputar.
+“Benar. Kita tidak bisa memperbaiki kayu itu di jalan. Pukul sampai pasak tertahan, lalu periksa setiap kali kita melewati jalan berbatu.”
 
-Qian mengangkat tangan. “Berhenti!” katanya kepada Cheng Yu. “Ada bunyi aneh dari roda kiri gerobak kedua.”
+Pengemudi mengambil palu dan mengetuk pasak beberapa kali. Setelah itu ia menekannya dengan telapak tangan. Pasak tidak bergerak. Qian memeriksa dari sisi roda dan memastikan tidak ada celah yang terlihat. Ia tidak menganggap perbaikan itu cukup untuk seluruh perjalanan, tetapi mereka tidak memiliki bahan untuk mengganti poros di tempat tersebut.
 
-Cheng Yu menarik tali kudanya sampai kudanya berhenti, dan pengemudi gerobak pertama juga menghentikan kudanya sehingga gerobak kedua berhenti di belakang gerobak pertama.
+Sebelum naik kembali, pengemudi berjanji akan menghentikan gerobak jika bunyi itu muncul lagi. Cheng Yu mencatat pemeriksaan tersebut pada papan kayunya. Rombongan kembali berjalan.
 
-Pengemudi gerobak kedua turun dari bangku dan berjongkok di samping roda kiri. Ia menekan pasak kayu keras dengan telapak tangannya. Pasak itu bergerak sedikit.
+Jalan melewati beberapa rumah dan lahan pertanian. Guo Ping sempat menoleh ke sebuah jalan cabang di sebelah kanan. Di ujung jalan itu terdapat kampung tempat keluarganya tinggal. Asap dapur terlihat dari salah satu rumah.
 
-“Pasak ini longgar lagi,” kata pengemudi kedua. “Jalan batu dekat bengkel membuat pegangannya kendor.”
+“Kampung keluargaku tidak jauh dari sini,” katanya kepada Qian.
 
-“Perbaiki sekarang,” kata Cheng Yu. “Jangan menunggu sampai roda lepas di tanjakan.”
+Qian melihat jalan yang ditunjuknya. “Kita masih harus menyerahkan kertas tugas kepada Fang Lie.”
 
-Pengemudi kedua mengambil palu kecil dari bawah bangkunya dan memukul pasak itu tiga kali — bunyi pukulan pertama keras, kedua lebih pendek, dan ketiga berhenti dengan kuat.
+“Aku tahu.” Guo Ping kembali memandang jalan di depan. “Aku hanya melihat rumah-rumah itu.”
 
-Ia menekan pasak itu lagi dengan telapak tangan. Pasak itu tidak bergerak.
+Cheng Yu mendengar percakapan mereka. “Kalian bisa pulang setelah tugas selesai dan mendapat izin. Sekarang jangan meninggalkan rombongan.”
 
-“Sudah kuat,” katanya.
+Guo Ping tidak menjawab. Ia terus berjalan di sisi gerobak.
 
-Qian menekan pasak itu dengan tumit sepatunya. Pasak itu tidak bergerak. Jika pasak itu lepas di turunan ke markas, roda kiri akan keluar dan gerobak kosong bisa terguling ke parit.
+Mereka mendekati tikungan ketiga dari tambang. Di tempat itu, kuda gerobak pertama terpeleset pada pagi hari dan membuat muatan bijih hampir masuk ke jurang. Batu penahan yang dipasang Qian dan Guo Ping masih berada di belakang jalur roda. Tanah di sekitarnya tergerus oleh bekas roda. Di dekat batu, noda darah pengemudi pertama masih terlihat pada debu jalan.
 
-Qian berjalan mendekati gerobak kedua dan memeriksa pasak itu. “Baik,” katanya. “Jangan biarkan bunyi tok itu terdengar lagi. Kalau muncul lagi, berhenti sebelum tikungan.”
+Cheng Yu memperlambat kudanya. Gerobak pertama melewati tikungan dengan hati-hati, disusul gerobak kedua. Roda kiri gerobak kedua kembali mengeluarkan bunyi ketukan, tetapi kali ini pengemudi segera menghentikan gerobak setelah melewati bagian jalan yang sempit. Ia memeriksa pasak dan mengetuknya kembali sebelum melanjutkan perjalanan.
 
-Pengemudi kedua naik lagi ke bangku. Sebelum bergerak, Qian memeriksa lubang poros di sekitar pasak itu. Kayunya sudah aus dan melebar; pukulan palu hanya membuat pasak kembali rapat untuk sementara. “Lubang porosnya sudah aus. Periksa lagi setelah melewati jalan berbatu,” katanya. Gerobak kedua bergerak mengikuti gerobak pertama.
+Ketika rombongan bergerak lagi, tiga penunggang muncul dari arah Tieyuan. Debu naik dari bawah kaki kuda mereka. Guo Ping menoleh dan tangannya bergerak ke gagang pedang.
 
-Jalan itu melewati ladang yang sama dengan pagi tadi. Para petani sudah pulang, palungan air di tepi jalan sepi, dan sawah-sawah kering di kedua sisi jalan terlihat lebih gelap dalam cahaya yang hampir hilang.
+Qian mengangkat tangan kiri untuk menghentikannya. “Tunggu. Periksa pakaian mereka.”
 
-Guo Ping melihat sebuah rumah jauh di sebelah kanan jalan. Asap tipis naik dari dapurnya.
+Ketiga penunggang itu memakai pelindung dada dengan lambang penjaga Kota Tieyuan. Penunggang di depan mengangkat tangan dan memperlambat kudanya.
 
-“Kampung tempat keluargaku tinggal berada di jalan cabang itu,” kata Guo Ping pelan.
+“Kami sedang berpatroli,” katanya. “Kalian datang dari kota?”
 
-Qian menoleh ke arah yang ditunjuk Guo Ping. Jalan menuju kampung keluarga Guo Ping bercabang ke kanan dan menghilang di antara pohon.
+“Dari gudang tempa,” jawab Cheng Yu. “Kami membawa gerobak kosong kembali ke Sekte Lingjian.”
 
-“Kita tidak belok ke sana,” kata Qian. “Cheng Yu sudah mengatakan tugas kita selesai setelah sampai ke sekte.”
+Penjaga itu memandang gerobak dan para pengawal. “Gerbang sudah ditutup. Jalan menuju Beishan mulai gelap. Berhati-hatilah di tikungan dan tanjakan.”
 
-“Saya tahu,” jawab Guo Ping. “Saya hanya melihat asap dapurnya.”
+“Kami akan berhati-hati.”
 
-Cheng Yu menunggang kuda di depan mereka. “Kalian berdua boleh melihat, tetapi tugas belum selesai. Kita harus kembali ke sekte.”
+Ketiga penjaga melanjutkan perjalanan menuju kota. Guo Ping melepaskan tangannya dari gagang pedang.
 
-Guo Ping mengangguk. Ia terus berjalan di sisi kanan gerobak pertama.
+“Aku mengira mereka perampok,” katanya pelan.
 
-Jalan mendekati tikungan ketiga dari tambang, tempat kuda gerobak pertama terpeleset pagi ini dan gerobak yang beratnya lebih dari seribu jin bijih itu hampir masuk ke jurang. Batu penahan yang diganjalkan Qian dan Guo Ping di belakang roda pagi tadi masih berada di tepi jalan, tertanam di tanah dengan jejak roda yang dalam mengarah ke tepi jurang berbatu. Di dalam cahaya yang hampir gelap, bekas darah pengemudi gerobak pertama pada debu jalan masih terlihat sebagai noda cokelat tua di dekat batu penahan itu.
+Qian tetap melihat ke arah para penunggang sampai mereka menjauh. “Mereka memakai lambang penjaga kota. Kita tidak perlu menghunus pedang sebelum mengetahui siapa yang datang.”
 
-Cheng Yu memperlambat kudanya di tikungan itu. Gerobak pertama mengikuti dengan pelan. Gerobak kedua mengikuti dari belakang dengan roda kirinya berbunyi lebih keras daripada sebelumnya setiap kali berputar di batu jalan.
+Cheng Yu mengangguk. “Jangan membuat keributan tanpa alasan. Pedang latihan bukan alat untuk menakuti setiap orang yang mendekat.”
 
-Setelah tikungan itu, debu naik dari jalan jauh di belakang gerobak. Bunyi tapak kuda terdengar dari arah Tieyuan. Bunyinya lebih teratur daripada bunyi kuda gerobak. Tiga penunggang muncul dari tikungan.
+Jalan mulai menanjak ke kaki Beishan. Kuda-kuda menarik gerobak dengan napas lebih berat. Pengemudi pertama memberi minum kepada kudanya sebelum melanjutkan perjalanan. Cahaya di langit semakin tipis. Lampu minyak di menara Sekte Lingjian mulai terlihat dari kejauhan.
 
-Guo Ping menoleh cepat. Tangannya bergerak ke gagang pedang latihannya.
+Di persimpangan, jalan kiri menuju mulut Tambang Besi Beishan, sedangkan jalan kanan menuju markas sekte. Cheng Yu mengarahkan kudanya ke kanan. Kedua gerobak mengikuti jalur tersebut.
 
-Qian mengangkat tangan kirinya memberi isyarat agar Guo Ping tidak menghunus pedang. “Tunggu dulu,” katanya pelan. “Lihat siapa mereka.”
+Turunan terakhir menuju markas memiliki beberapa batu lepas di sisi jurang. Qian berjalan di depan gerobak pertama dan memeriksa permukaan jalan. Ketika kuda pertama menginjak batu yang bergeser, kaki depannya miring. Pengemudi menarik tali kekang, tetapi gerobak kosong sudah bergerak ke kiri. Roda kiri keluar dari jalur batu yang keras.
 
-Ketiga penunggang itu memakai pakaian penjaga kota. Lambang tembok kota ada pada pelindung dada mereka. Salah satu penunggang mengangkat tangan.
+“Berhenti!”
 
-“Kami patroli jalan sore,” kata penunggang pertama itu. “Pintu kota sudah ditutup. Kalian datang dari gudang tempa?”
+Pengemudi menarik tali dengan kedua tangan. Guo Ping berlari ke sisi roda dan mencari batu untuk menahannya. Ia menemukan batu besar di tepi jalan, lalu mendorongnya ke belakang roda. Batu itu menahan gerobak sesaat, tetapi bagian atasnya retak karena tekanan roda.
 
-“Benar,” jawab Cheng Yu. “Kami murid Sekte Lingjian, dan gerobak kosong ini sedang kembali ke markas sekte.”
+Qian bergerak ke sisi lain untuk memastikan roda tidak bergeser lebih jauh. Ketika batu penahan pecah, salah satu pecahannya terpental dan menggores tulang kering kanannya melalui kain celana. Rasa sakit membuat kakinya menekuk. Darah mulai merembes dari luka, tetapi ia tetap berdiri di dekat roda sampai pengemudi berhasil menghentikan kuda dan gerobak.
 
-Penunggang pertama itu mengangguk. “Jalan ke Beishan masih aman sampai tanjakan tambang. Setelah itu mulai gelap, jadi hati-hati dengan batu di tikungan.”
+Cheng Yu turun dari kuda. Ia memeriksa posisi roda, lalu memerintahkan pengemudi menahan kuda sampai gerobak benar-benar diam. Guo Ping mengambil batu lain dan meletakkannya di belakang roda. Setelah gerobak tidak lagi bergerak, mereka mengarahkan kuda ke bagian jalan yang lebih rata.
 
-“Kami mengerti,” kata Cheng Yu.
+Qian baru mundur setelah roda berada jauh dari tepi jurang. Ia duduk di batu tepi jalan dan menarik ujung celananya. Luka pada tulang keringnya tidak terlalu dalam, tetapi kulitnya terbelah dan darah mengalir ke pergelangan kaki. Ia mengambil kain dari ikat pinggang untuk menekan luka.
 
-Ketiga penunggang itu melewati gerobak dengan pelan. Kuda mereka berjalan ke arah Tieyuan. Debu dari tapak kuda mereka turun perlahan di jalan.
+“Jangan berdiri dulu,” kata Cheng Yu. “Kita periksa sebelum melanjutkan.”
 
-Guo Ping menghela napas panjang. “Saya kira mereka perampok.”
+Qian menekan kain pada tulang keringnya. “Saya masih bisa berjalan.”
 
-“Bunyi tapak kudanya teratur,” kata Qian. “Perampok tidak berjalan teratur seperti patroli.”
+“Kamu akan berjalan setelah darahnya berhenti.”
 
-Cheng Yu menoleh kepada mereka. “Kalian mendengarnya dengan benar. Lain kali perhatikan lambang pada pakaian mereka sebelum mengambil tindakan.”
+Cheng Yu memeriksa luka itu. Ia memastikan tidak ada pecahan batu yang tertinggal, lalu mengikat kain bersih di sekitar tulang kering Qian. Ikatan itu cukup kuat untuk menahan darah, tetapi tidak menekan seluruh kaki.
 
-Jalan mulai mendaki ke kaki Beishan. Kuda gerobak pertama menarik gerobak kosong itu dengan napas kasar, lalu berhenti sebentar agar pengemudi bisa memberinya minum dari kendi yang tergantung di bangku sebelum berjalan lagi.
+Mereka melanjutkan perjalanan dengan kecepatan lebih lambat. Guo Ping berjalan di sisi gerobak pertama dan sesekali melihat ke arah Qian. Telapak tangan kanannya masih dibalut, sedangkan Qian kini harus menjaga luka baru di tulang keringnya. Tidak ada seorang pun yang mengusulkan untuk meninggalkan gerobak. Tugas mereka belum selesai sampai kedua gerobak masuk ke markas dan kertas pengiriman diterima.
 
-Matahari hilang di belakang Pegunungan Beishan, langit berubah ungu tua, dan bintang pertama terlihat di atas menara sekte yang masih jauh.
+Tembok rendah Sekte Lingjian terlihat tidak lama kemudian. Dua murid penjaga berdiri di dekat gerbang dengan pedang asli di pinggang. Lampu minyak menyala di menara. Fang Lie menunggu di dalam gerbang sambil memegang gulungan kertas.
 
-Di depan mereka jalan bercabang: cabang kiri menuju mulut Tambang Besi Beishan, sedangkan cabang kanan menuju markas Sekte Lingjian di kaki gunung. Pagi tadi mereka berangkat dari tambang, dan sekarang mereka kembali melalui cabang kanan.
+Gerobak pertama masuk, lalu gerobak kedua. Cheng Yu turun dari kudanya dan menyerahkan kertas tugas.
 
-Pengemudi gerobak pertama menarik tali kuda ke kanan. Kuda itu berbelok, gerobak pertama mengikutinya, dan gerobak kedua mengikuti dari belakang.
+“Pengawalan selesai,” katanya. “Bijih sudah diterima gudang tempa Tieyuan. Penimbangan ulang dilakukan dan hasil akhirnya sesuai dengan berat yang seharusnya.”
 
-Di turunan terakhir sebelum cabang markas, kuda gerobak pertama menginjak batu lepas di tepi jalan. Kaki kuda itu miring ke arah jurang. Gerobak kosong berayun ke kiri, dan roda kirinya keluar dari jalur batu yang keras. Qian berteriak, “Berhenti!” Pengemudi menarik tali kuda sekuat tenaga. Guo Ping menahan roda kiri dengan batu besar dari tepi jalan. Batu itu retak, tetapi roda berhenti sebelum tepi jurang. Dalam cahaya yang hampir gelap, Qian melihat batu di bawah roda pecah menjadi dua. Pecahan batu itu menggores tulang kering Qian melalui kain celananya. Darah tipis mengalir, tetapi Qian tidak meninggalkan roda sampai gerobak benar-benar berhenti. Jika batu penahan itu tidak ada, gerobak kosong itu akan jatuh ke dasar jurang bersama kuda dan pengemudi.
+Fang Lie membaca catatan itu di bawah cahaya lampu. Ia memeriksa cap ibu jari kedua pengemudi dan nama para pengawal.
 
-Tidak lama kemudian, tembok rendah markas sekte terlihat dalam cahaya terakhir. Lampu minyak menyala di menara gerbang sekte. Dua murid dalam berdiri di dekat gerbang dengan pedang asli di pinggang.
+“Penerima gudang menambahkan catatan tentang Qian,” katanya. “Ia menulis bahwa kamu menolak menandatangani kekurangan empat puluh jin dan meminta penimbangan ulang. Ia juga menulis namamu akan diperiksa lebih dahulu jika ada kekurangan pada pengiriman berikutnya.”
 
-Fang Lie berdiri di dalam gerbang dengan gulungan kertas di tangan. Ia melihat gerobak pertama masuk, lalu gerobak kedua masuk di belakangnya.
+Qian berdiri dengan kaki kanan sedikit ditekuk. “Saya hanya meminta angka yang benar dicatat, Pengurus.”
 
-“Pengawalan selesai?” tanya Fang Lie.
+Fang Lie melipat kertas itu. “Cheng Yu juga mencatat kejadian tersebut. Besok sebelum latihan Jurus Kedua, kamu harus menghadap Fang Zheng. Instruktur ingin mendengar laporan perjalanan langsung darimu. Ia akan menanyakan pemeriksaan pasak, keputusanmu untuk tidak menghunus pedang, dan penolakanmu menandatangani kertas serah.”
 
-“Selesai,” jawab Cheng Yu. “Bijihnya sudah diterima gudang tempa Tieyuan dan kertas tugasnya sudah dicap.”
+Guo Ping menoleh kepada Qian. “Aku ikut?”
 
-Cheng Yu turun dari kuda dan menyerahkan kertas tugas kepada Fang Lie. Fang Lie membaca kertas itu di bawah lampu minyak. Ia melihat cap ibu jari kedua pengemudi. Ia melihat catatan nama pengawal.
+“Tidak,” jawab Fang Lie. “Kamu kembali ke barak dan rawat tanganmu. Qian datang sendiri sebelum latihan dimulai. Bawa pedang besi latihanmu.”
 
-“Berat bijih benar?” tanya Fang Lie.
+Cheng Yu mengikat kudanya di tiang dekat gerbang. “Kalian sudah mendengar perintahnya. Serahkan perlengkapan, bersihkan luka, lalu beristirahat.”
 
-“Benar,” jawab Cheng Yu. “Lelaki penerima bijih menulis kedua angka.”
+Qian memandang kain yang membalut tulang keringnya. Perjalanan pulang telah selesai, tetapi penolakan di gudang tempa sudah masuk ke dalam catatan sekte. Besok, Fang Zheng akan meminta penjelasan. Qian belum tahu apakah instruktur itu hanya ingin memeriksa cara kerjanya atau sedang menilai apakah ia telah membuat masalah bagi sekte.
 
-Fang Lie mengangguk. Ia lalu menoleh kepada Qian.
-
-“Penerima bijih menulis catatan kecil di bawah cap ibu jari pengemudi,” kata Fang Lie. “Ia menulis bahwa kamu menolak menandatangani kertas serah yang kurang empat puluh jin, memaksa penimbangan ulang di depan murid dalam, dan namamu akan pertama ditanyai jika bijih kurang pada tugas berikutnya. Cheng Yu menulis hal yang sama di papan catatannya: pengawal yang merepotkan.”
-
-Qian menunduk. “Saya hanya melakukan tugas, Pengurus.”
-
-Fang Lie melipat kertas tugas itu. “Besok sebelum latihan Jurus Kedua, menghadap Fang Zheng,” katanya. “Instruktur ingin mendengar laporan jalan dari mulutmu sendiri. Ia bertanya tiga hal: mengapa pasak roda itu longgar, mengapa pedang latihanmu tidak pernah terhunus sepanjang jalan, dan mengapa kamu menolak menandatangani kertas serah empat puluh jin itu di depan penerima gudang.”
-
-Guo Ping menoleh kepada Qian. Wajahnya terlihat lelah, tetapi matanya terbuka lebar.
-
-“Besok sebelum fajar?” tanya Guo Ping.
-
-“Sebelum latihan dimulai,” jawab Fang Lie. “Datang ke halaman latihan sebelum lonceng pertama berbunyi, dan bawa pedang besi latihanmu.”
-
-Cheng Yu mengikat kudanya di tiang kayu dekat gerbang, lalu berkata kepada Qian dan Guo Ping, “Kalian dengar itu. Tidur sekarang, dan besok pagi jangan terlambat.”
-
-Qian menatap jalan gelap di belakangnya yang menuju tambang dan Tieyuan. Jalan itu sekarang kosong sepenuhnya, dan pintu gerbang sekte ditutup perlahan di belakang gerobak kosong.
+Gerbang markas ditutup setelah kedua gerobak kosong diparkir. Qian berjalan menuju barak dengan langkah yang lebih pendek untuk mengurangi tekanan pada kaki kanannya.
 
 ---
 
