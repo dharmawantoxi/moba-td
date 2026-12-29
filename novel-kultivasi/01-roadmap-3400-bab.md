@@ -12,22 +12,42 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pekerja tambang yang sesekali berlatih pedang. Sejak awal, pembaca harus melihat bahwa dunia ini dihuni pendekar yang mampu melampaui batas manusia biasa melalui tenaga dalam, pembukaan meridian, jurus, qinggong, teknik rahasia, formasi, ramuan spiritual, dan senjata istimewa. Skala kemampuan meningkat bertahap, tetapi keajaiban bela diri harus selalu hadir sebagai daya tarik utama.
 
-### Era 1: Tambang, Gerbang Sekte & Fondasi Bela Diri (Bab 1–35)
+### Era 1: Gerbang Menuju Jianghu (Bab 1–35)
 
-Bab 1 adalah satu-satunya bab awal yang saat ini dipertahankan sebagai naskah. Rangkaian setelahnya belum dikunci dan harus dirancang ulang sebelum ditulis. Jangan menganggap peristiwa, urutan latihan, tokoh pendamping, ujian, misi, atau konflik dari draf Bab 2–9 lama sebagai kesinambungan resmi.
+Bab 1 adalah satu-satunya bab awal yang saat ini dipertahankan. Bab 2–35 dirancang ulang: Qian tetap terikat dengan Lingjian, tetapi sejak awal bergerak keluar dari lingkungan sekte dan mengenal Jianghu regional. Lingjian adalah titik asal dan salah satu kekuatan di dunia ini, bukan pusat seluruh konflik.
 
-Arah yang tetap berlaku:
-- Chen Qian memulai cerita pada usia dua belas tahun. Orang tuanya meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
+**Arah karakter dan motivasi Qian**
+- Chen Qian memulai cerita pada usia dua belas tahun dan belum memiliki ambisi menjadi pendekar terkuat. Pada awalnya ia hanya berusaha bertahan hidup, memahami dunia baru, dan menghadapi ikatan serta kewajiban yang membatasi hidupnya.
+- Keinginan menjadi pendekar terkuat tumbuh setelah Qian mengalami kerasnya Jianghu: menyaksikan ketidakadilan, menghadapi pendekar yang jauh lebih kuat, mengalami kekalahan dan pengkhianatan, serta memahami bahwa orang lemah mudah ditindas. Jangan jadikan ambisi itu cita-cita matang sejak Bab 1.
+- Qian adalah antihero: pragmatis, sulit percaya, tidak merasa wajib menyelamatkan semua orang, mampu membalas kekejaman, dan dapat memakai tipu daya, penyergapan, atau cara tidak terhormat untuk bertahan dan menang. Ia tetap memiliki ikatan, pertimbangan, kelemahan, dan sisi manusiawi; jangan menjadikannya sosok kejam tanpa motivasi.
+- Qian tidak otomatis setia kepada Lingjian hanya karena terikat dengannya. Ia dapat menjalankan kewajiban, memanfaatkan perlindungan atau sumber daya sekte, mempertanyakan perintah, dan mengambil keputusan sendiri ketika kepentingannya berbenturan dengan sekte.
+
+**Fakta kesinambungan yang wajib dijaga**
+- Qian memulai cerita pada usia dua belas tahun. Orang tuanya meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
 - Bab 1 memperkenalkan tekanan tambang, Hu Biao, Yan Qingshan, Tuan Zhou, utang keluarga Chen sebesar 180 keping perunggu, luka telapak tangan kanan, serta keputusan Qian memasuki jalan Sekte Lingjian.
-- Promosi Qian bukan hadiah bersih. Kewajiban pelayanan sepuluh tahun tanpa upah, utang, dan klasifikasi Cadangan Tambang tetap menjadi fakta dasar yang harus dihormati ketika kelanjutan dirancang.
-- Setelah pembukaan, pusat cerita harus bergerak menuju dunia pendekar: latihan tubuh dan pedang, penguasaan jurus, tenaga dalam, meridian, qinggong, persaingan, guru, lawan, teknik rahasia, dan bahaya nyata.
-- Adegan bela diri harus memperlihatkan kemampuan luar biasa dunia ini. Qian boleh memulai dari dasar, tetapi jangan membuat perkembangan awal berlarut-larut dalam rutinitas atau administrasi.
-- Luka telapak tangan kanan Qian harus ditangani melalui sistem tabib fantasi yang memahami nadi, meridian, tenaga dalam, dan ramuan spiritual. Pemulihan dapat bertahap tanpa menjadi penghalang berkepanjangan bagi perkembangan bela diri.
-- Tokoh baru, hubungan, urutan waktu, ujian, senjata, jurus, serta konflik awal akan ditentukan ulang berdasarkan rancangan baru. Jangan menghidupkan kembali detail dari Bab 2–9 lama tanpa keputusan baru.
-- Konflik tambang dan utang hanya menjadi latar atau pemicu. Pertarungan, perkembangan kemampuan, misteri, serta pilihan berisiko harus menjadi penggerak utama.
+- Promosi Qian bukan hadiah bersih. Kewajiban pelayanan sepuluh tahun tanpa upah, utang, dan klasifikasi Cadangan Tambang tetap menjadi fakta dasar.
+- Qian tetap terikat dengan Lingjian, tetapi ikatan tersebut tidak mengurungnya di lingkungan sekte. Sejak awal harus ada alasan masuk akal baginya melakukan perjalanan atau tugas ke luar wilayah Lingjian. Bentuk kewajiban, batas kebebasan, dan konsekuensi penolakan harus konsisten dengan Bible.
+- Luka telapak tangan kanan ditangani melalui sistem tabib fantasi yang memahami nadi, meridian, tenaga dalam, dan ramuan spiritual. Pemulihan boleh bertahap, tetapi tidak boleh menahan perkembangan bela dirinya terlalu lama.
+- Jangan menganggap peristiwa, urutan latihan, tokoh pendamping, ujian, misi, atau konflik dari draf Bab 2–9 lama sebagai kesinambungan resmi. Detail lama hanya boleh digunakan kembali jika dirancang dan disetujui secara baru.
 
-*Bab 1 dipertahankan sebagai titik awal. Seluruh kelanjutan awal akan dibangun kembali agar martial arts fantasy menjadi inti cerita.*
+**Susunan alur Era 1**
+- **Bab 1–4 — Keluar dari Dunia Tambang:** Pertahankan Bab 1. Bab 2–4 membawa Qian memasuki lingkungan Lingjian, memperlihatkan perbedaan dunia pekerja dan pendekar, menangani luka telapak tangannya dengan metode tabib fantasi, serta menjelaskan ikatan dan kewajibannya terhadap sekte. Jangan menghabiskan bagian ini dengan administrasi.
+- **Bab 5–9 — Fondasi Seorang Pendekar:** Qian mempelajari dasar pernapasan, kuda-kuda, keseimbangan, gerak kaki, senjata, dan pengendalian tenaga dalam. Sistem sembilan lapis wuxia diperkenalkan melalui demonstrasi dan pengalaman, bukan paparan teori panjang. Perlihatkan jarak kemampuan antara pemula dan pendekar berpengalaman.
+- **Bab 10–15 — Pertemuan Pertama dengan Jianghu:** Sejak awal Qian melakukan perjalanan atau tugas ke luar lingkungan Lingjian. Ia memasuki jalan dagang, penginapan pendekar, kota kecil, wilayah perguruan lain, atau jalur pegunungan. Ia bertemu orang dan konflik yang tidak berasal dari Lingjian serta melihat bahwa nama sekte tidak otomatis menyelesaikan masalah.
+- **Bab 16–21 — Benturan dan Harga Kemenangan:** Qian terseret ke pertarungan nyata dengan pendekar dari aliran berbeda. Ia dapat salah membaca jurus, kalah, terluka, atau menang dengan cara licik dan konsekuensi nyata. Pengalaman ini mulai mengikis kepolosannya dan membentuk cara berpikir pragmatisnya. Jangan membuat Qian selalu menang atau selalu diselamatkan.
+- **Bab 22–28 — Wajah-Wajah Jianghu Regional:** Perkenalkan kekuatan melalui kepentingan dan tindakan, bukan katalog nama: perguruan pedang kecil, keluarga bela diri, pendekar pengembara, organisasi pembunuh, dan keluarga pedagang. Mereka memiliki tujuan serta konflik masing-masing; tidak semuanya terkait Lingjian atau harus menjadi musuh Qian. Sebagian dapat menjadi sekutu sementara, pesaing, sumber informasi, atau ancaman yang muncul kembali.
+- **Bab 29–35 — Peristiwa yang Membuka Jalan Baru:** Qian mengambil keputusan yang membuatnya terlibat dalam konflik beberapa kekuatan regional. Peristiwa ini memiliki dampak pribadi dan bukan sekadar kebetulan atau perintah sekte. Qian menghadapi lawan lebih kuat, menemukan petunjuk tentang teknik, warisan, atau rahasia bela diri, dan menyadari ikatannya dengan Lingjian dapat berbenturan dengan kepentingan serta pilihannya sendiri. Akhiri Era 1 dengan dorongan kuat menuju pengembaraan dan konflik Jianghu yang lebih luas pada Era 2.
 
+**Standar adegan bela diri dan pertarungan**
+- Pertarungan harus sinematik, intens, mudah divisualisasikan, dan memiliki koreografi jelas. Gambarkan posisi, jarak, pijakan, arah serangan, perubahan tempo, reaksi, penggunaan lingkungan, teknik, serta keputusan taktis kedua pihak.
+- Setiap jurus memiliki fungsi dan karakter. Perlihatkan bagaimana tenaga dalam, kecepatan, kekuatan, qinggong, senjata, dan pengalaman memengaruhi hasil.
+- Kekerasan tidak disanitasi atau disamarkan. Jika tulang patah, gambarkan patahnya dan dampaknya; jika kulit robek dan darah mengalir, gambarkan luka serta darahnya; jika seseorang kehilangan fungsi anggota tubuh atau tewas, nyatakan dengan jelas. Jangan mengganti cedera nyata dengan ungkapan samar.
+- Cedera memengaruhi jalannya pertarungan dan keputusan tokoh, tetapi tidak menjadi penjara naratif. Pemulihan mengikuti sistem tabib dan penyembuhan fantasi dunia ini.
+- Kekerasan memiliki bobot sebab-akibat dan fungsi dramatik, bukan sekadar gore tanpa tujuan. Kecerdikan, tipu daya, penyergapan, dan tindakan kejam dapat menjadi bagian dari cara Qian bertarung sebagai antihero.
+- Jangan menyensor intensitas pertarungan hanya demi membuat tokoh selalu tampak bersih, gagah, atau tidak terluka.
+
+**Hasil akhir Era 1**
+Pada akhir Bab 35, Qian belum harus menyatakan cita-cita menjadi pendekar terkuat. Ia telah melihat bahwa Jianghu luas, keras, dan tidak tunduk pada aturan satu sekte. Ia mulai membentuk prinsip bertahan hidup dan menyadari kebutuhan untuk menjadi lebih kuat. Ambisi besarnya baru tumbuh semakin jelas melalui pengalaman berikutnya.
 ### Era 2: Naik Nama & Persaingan Sekte (Bab 36–75)
 
 - Qian mulai menguasai teknik pedang Lingjian, memperdalam tenaga dalam, dan mengembangkan gaya bertarung pragmatis yang berbeda dari murid lain. Bakatnya terlihat melalui hasil latihan dan pertarungan, bukan hanya penilaian orang.
@@ -120,6 +140,8 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 5. **Cedera bukan penjara naratif.** Cedera memberi konsekuensi dan memengaruhi pilihan, tetapi tidak boleh terus-menerus dipakai untuk menunda latihan atau meniadakan adegan bela diri. Perkenalkan metode pemulihan sesuai dunia dan jangan mengulang keterbatasan yang sama tanpa perkembangan.
 6. **Sumber daya dan intrik harus melayani perjalanan pendekar.** Tambang, utang, tugas, politik sekte, dan administrasi hanya dipertahankan sejauh mendorong perkembangan karakter, konflik, misteri, atau pertarungan.
 7. **Jangan memberi kekuatan tanpa proses, tetapi jangan mengecilkan potensi.** Chen Qian dapat tumbuh menjadi sosok yang melampaui batas manusia. Perkembangan harus memiliki tahapan, harga, dan kesinambungan; bukan batas realistis yang mematikan imajinasi.
+8. **Antihero Chen Qian.** Qian tidak memulai cerita dengan cita-cita menjadi pendekar terkuat. Ambisi itu tumbuh dari kerasnya Jianghu. Ia pragmatis, tidak wajib menolong semua orang, sulit percaya, dan dapat memakai tipu daya atau kekejaman saat kepentingannya menuntut; tindakannya tetap harus memiliki motivasi, prinsip, dan konsekuensi.
+9. **Pertarungan sinematik tanpa sanitasi.** Setiap pertarungan memiliki koreografi jelas, intensitas, perubahan tempo, taktik, serta dampak fisik dan emosional. Cedera dan kekerasan digambarkan terus terang sesuai kejadian—tulang patah berarti patah, luka terbuka berdarah, dan kematian dinyatakan jelas—tanpa gore kosong atau penghalusan yang menghilangkan bobotnya.
 
 ## Garis Misteri Utama
 
