@@ -14,18 +14,19 @@ Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pe
 
 ### Era 1: Tambang, Gerbang Sekte & Fondasi Bela Diri (Bab 1–35)
 
-Chen Qian berumur 12 tahun di awal. Orang tuanya telah meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
+Bab 1 adalah satu-satunya bab awal yang saat ini dipertahankan sebagai naskah. Rangkaian setelahnya belum dikunci dan harus dirancang ulang sebelum ditulis. Jangan menganggap peristiwa, urutan latihan, tokoh pendamping, ujian, misi, atau konflik dari draf Bab 2–9 lama sebagai kesinambungan resmi.
 
-- Tambang menjadi panggung pembuka yang memperlihatkan kerasnya kehidupan Qian, bukan pusat konflik berkepanjangan. Hu Biao, Yan Qingshan, Tuan Zhou, dan utang keluarga Chen sebesar 180 keping perunggu membentuk tekanan awal yang mendorong Qian memasuki Sekte Lingjian.
-- Adegan-adegan awal wajib memperlihatkan skala dunia bela diri: pendekar yang membelah batu dengan tenaga dalam, tebasan jarak jauh, formasi sekte, murid yang melampaui kemampuan fisik biasa, serta keberadaan teknik dan tingkatan kultivasi. Keajaiban ini tidak hanya menjadi hiasan; ia membangkitkan tujuan dan rasa ingin tahu Qian.
-- Qian dipilih menjadi murid luar dengan kewajiban layanan sepuluh tahun tanpa upah. Alasan Yan Qingshan tetap kejam dan pragmatis: tubuh kuat, setoran kerja tidak pernah kurang, serta tidak memiliki keluarga yang dapat menolak penugasan. Status Cadangan Tambang dan utang tetap menjadi belenggu sosial, tetapi tidak boleh menghapus kesempatan Qian untuk belajar dan berkembang sebagai pendekar.
-- Setelah tiba di Lingjian, fokus segera beralih ke pemeriksaan tubuh, latihan dasar, penguasaan pedang, pengenalan tenaga dalam dan meridian, persaingan antarmurid, guru, serta rahasia sekte. Ujian dan latihan harus menjadi rangkaian perkembangan kemampuan, bukan sekadar rutinitas.
-- Luka telapak tangan kanan Qian ditangani dalam sistem dunia fantasi oleh tabib yang memahami nadi dan tenaga dalam. Ramuan spiritual, salep ajaib, pil, jarum nadi, atau teknik penyaluran qi dapat digunakan sesuai kemampuan tabib dan kelangkaan bahan. Pemulihan boleh bertahap, tetapi jangan memakai pola pengobatan modern atau menjadikan luka sebagai alasan untuk terus meniadakan perkembangan bela diri.
-- Konflik tambang dan tugas pengawalan boleh muncul sebagai pemicu intrik, ujian watak, atau kesempatan memperlihatkan teknik bertarung. Penipuan timbangan dan selisih 40 jin tidak boleh menjadi poros utama beberapa bab berturut-turut. Jika tugas pengawalan dipertahankan, ancaman, penyergapan, duel, penggunaan jurus, dan pilihan taktis harus lebih menonjol daripada prosedur penimbangan atau surat laporan.
-- Qian mulai membangun fondasi: kekuatan tubuh, kuda-kuda, langkah, pengendalian napas, dasar pedang, dan pemahaman awal tentang tenaga dalam. Ia belum boleh memperoleh kekuatan tinggi secara instan. Kekaguman terhadap pendekar kuat harus berkembang menjadi latihan keras, kegagalan, kemenangan kecil, dan kemajuan yang terasa.
-- Benih balas dendam terhadap orang-orang yang mengeksploitasinya tetap ada, tetapi tidak boleh membuat cerita berhenti pada urusan administrasi atau pembukuan.
+Arah yang tetap berlaku:
+- Chen Qian memulai cerita pada usia dua belas tahun. Orang tuanya meninggal dalam runtuhan Tambang Besi Beishan enam bulan sebelum cerita dimulai; Qian bekerja di tambang menggantikan mereka.
+- Bab 1 memperkenalkan tekanan tambang, Hu Biao, Yan Qingshan, Tuan Zhou, utang keluarga Chen sebesar 180 keping perunggu, luka telapak tangan kanan, serta keputusan Qian memasuki jalan Sekte Lingjian.
+- Promosi Qian bukan hadiah bersih. Kewajiban pelayanan sepuluh tahun tanpa upah, utang, dan klasifikasi Cadangan Tambang tetap menjadi fakta dasar yang harus dihormati ketika kelanjutan dirancang.
+- Setelah pembukaan, pusat cerita harus bergerak menuju dunia pendekar: latihan tubuh dan pedang, penguasaan jurus, tenaga dalam, meridian, qinggong, persaingan, guru, lawan, teknik rahasia, dan bahaya nyata.
+- Adegan bela diri harus memperlihatkan kemampuan luar biasa dunia ini. Qian boleh memulai dari dasar, tetapi jangan membuat perkembangan awal berlarut-larut dalam rutinitas atau administrasi.
+- Luka telapak tangan kanan Qian harus ditangani melalui sistem tabib fantasi yang memahami nadi, meridian, tenaga dalam, dan ramuan spiritual. Pemulihan dapat bertahap tanpa menjadi penghalang berkepanjangan bagi perkembangan bela diri.
+- Tokoh baru, hubungan, urutan waktu, ujian, senjata, jurus, serta konflik awal akan ditentukan ulang berdasarkan rancangan baru. Jangan menghidupkan kembali detail dari Bab 2–9 lama tanpa keputusan baru.
+- Konflik tambang dan utang hanya menjadi latar atau pemicu. Pertarungan, perkembangan kemampuan, misteri, serta pilihan berisiko harus menjadi penggerak utama.
 
-*Tambang adalah panggung awal yang singkat. Setelah Qian masuk Lingjian, pusat cerita adalah perjalanan seorang anak menjadi pendekar dalam dunia yang penuh tenaga dalam, jurus, persaingan, bahaya, dan keajaiban.*
+*Bab 1 dipertahankan sebagai titik awal. Seluruh kelanjutan awal akan dibangun kembali agar martial arts fantasy menjadi inti cerita.*
 
 ### Era 2: Naik Nama & Persaingan Sekte (Bab 36–75)
 
