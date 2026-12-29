@@ -50,7 +50,7 @@ Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte uta
 - **Zhongyuan** — daratan jianghu di dunia fana.
 - **Kekaisaran Dacheng** — kerajaan fana, ibu kota **Shengjing**.
 - **Pegunungan Beishan** — wilayah utara tempat Tambang Besi Beishan berada.
-- **Tambang Besi Beishan** — tambang bijih besi milik Sekte Lingjian. **Hanya latar masa kecil Chen Qian, bukan tema semua novel.**
+- **Tambang Besi Beishan** — tambang bijih besi milik Sekte Lingjian. Latar geografis milik Sekte Lingjian; tidak terkait dengan masa kecil Qian dalam kanon baru kecuali kelak ditetapkan melalui rancangan tersendiri.
 - **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
 - **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
 - **Turnamen Tujuh Sekte** — turnamen pedang besar antar-sekte di Zhongyuan; kemenangan Qian di sini membuatnya terkenal.
