@@ -197,7 +197,7 @@ Ringkas, versi rinci ada di roadmap:
 - Dilarang menyelesaikan misteri Langit Ketujuh dengan cliffhanger terbuka — ending tertutup.
 
 
-## 14. Klarifikasi Kesinambungan Bab 1–7
+## 14. Klarifikasi Kesinambungan Bab 1–8
 
 Ketentuan berikut mengunci penyelesaian kontradiksi awal dan menjadi acuan bagi bab selanjutnya:
 
