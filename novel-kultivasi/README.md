@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
-> **Status: DRAF AWAL** — Bab 1 menjadi satu-satunya bab yang dipertahankan. Bab 2–9 beserta catatan kesinambungan versi sebelumnya telah dihapus; kelanjutan cerita akan dirancang ulang dari Bab 1.
+ > **Status: KANON PERANCANGAN** — Era 1 Bab 1–35 telah disetujui. Naskah Bab 1 lama tidak sesuai dengan premis baru dan harus ditulis ulang sebelum dianggap kanon.
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## Logline
 
-Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan orang tuanya, direkrut Sekte Lingjian sebagai murid luar bersyarat untuk dilatih menjadi pengawal bijih. Perekrutan itu gelap: namanya sudah tertulis sebelum penimbangan, sekte memanfaatkan kondisi hidupnya, utang keluarga 180 keping perunggu dipindahkan kepadanya, dan ia ditempatkan dalam klasifikasi Cadangan Tambang. Musuh pertamanya adalah pengawas tambang yang menipu timbangan, memalsukan catatan, dan memperdagangkan badannya. Berbakat dan terkenal setelah memenangkan Turnamen Tujuh Sekte, ia difitnah oleh putra pemimpin sekte, tidak dibela siapa pun, dan dantiannya dihancurkan. Saat kabur dengan Pedang Eksekusi bekas hukumannya, ia bertemu Xie San — nama samaran Tiongkok dari Devan, kultivator jatuh buronan yang rusak mental — lalu mendaki jianghu sendirian sampai ke puncak wuxia, sebelum dunia xianxia Saptaloka terbuka di hadapannya.
+Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. Pada usia empat belas tahun, seluruh ingatannya adalah kehidupan sebagai budak; ia tidak mengetahui keluarga atau asal-usulnya. Ia membenci perlakuan kejam yang dialaminya di Lingjian, tetapi menemukan dasar bela diri dari seorang pekerja tua dan bakat memahami prinsip gerakan melalui pengamatan. Tetua senior Gu Shouyuan menguji bakatnya, memperjuangkan pembebasannya secara resmi, dan menerimanya sebagai murid luar pada akhir Era 1. Setelah berkembang dan memenangkan Turnamen Tujuh Sekte, Qian difitnah oleh Luo Tian, dantiannya dihancurkan, lalu ia melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan.
 
 ## File dalam folder ini
 
@@ -34,13 +34,17 @@ Chen Qian, yatim berumur dua belas tahun yang bekerja di tambang menggantikan or
 
 ## Aturan penting proyek
 
-1. **Tiongkok klasik fiktif, bukan Shaolin/Wudang asli.** Semua nama sekte, kerajaan, dan tempat di fase wuxia adalah ciptaan orisinal bergaya Tiongkok klasik.
-2. **Tambang hanya awal cerita.** Tambang Besi Beishan adalah masa kecil Chen Qian, bukan gimmick untuk semua bab sampai akhir.
-3. **Tidak ada guru di Bab 1.** Xie San/Devan baru bertemu Qian saat pelariannya setelah dantian dihancurkan (±Bab 100), lalu datang-pergi karena mentalnya rusak.
-4. **Pedang adalah senjata sejati Chen Qian** di wuxia maupun xianxia, tetapi ia juga mahir senjata lain dan tangan kosong.
-5. **Chen Qian anti-hero bentukan keadaan.** Garis moralnya terkikis makin ia naik ke langit.
-6. Serial panjang 2000–3000 kata/bab × ±3400 bab berarti proyek jutaan kata — ditulis bertahap per bab, dengan roadmap ini sebagai pemandu agar tidak belok di tengah.
-7. **Perekrutan Qian gelap, bukan hadiah bersih.** Lingjian membutuhkan calon pengawal bijih dan merekrut Qian karena kekuatan tubuh, catatan kerja, pemahaman lingkungan tambang, serta ketenangannya saat menghadapi bahaya. Ia masuk sebagai murid luar bersyarat, memperoleh fasilitas dasar dan latihan, lalu menjalankan penugasan pengawalan setelah dinilai mampu. Tidak ada kewajiban sepuluh tahun tanpa upah. Cadangan Tambang adalah klasifikasi penugasan, bukan larangan menjadi murid dalam; kenaikan ditentukan kemampuan dan ujian. Utang 180 keping perunggu tetap menjadi tanggungan Qian, tetapi tidak membekukan perkembangan bela dirinya. Nama Qian sudah ditulis sebelum penimbangan dan sekte memanfaatkan keadaan hidupnya untuk merekrutnya.
-8. **Revenge pelan.** Pada bab-bab awal musuh langsung Qian adalah pengawas tambang (Hu Biao, Yan Qingshan, Tuan Zhou). Qian bertahan dan naik secara diam-diam sambil mengingat nama penipunya. Revenge besar baru meledak sesudah dantiannya dihancurkan (±Bab 100).
+1. **Era 1 kanon:** Bab 1–35 mengikuti roadmap terbaru. Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, tidak mengingat keluarga atau asal-usulnya, dan dibebaskan secara resmi sebagai murid luar pada Bab 35.
+2. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
+3. **Sekte Lingjian:** sekte pedang besar tingkat regional dengan Pemimpin Sekte, Dewan Tetua, empat balai utama, murid dalam/luar, pekerja, pelayan, dan budak. Tidak semua anggotanya jahat.
+4. **Gu Shouyuan:** tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berpengaruh tetapi tidak mahakuasa; ia memperjuangkan pembebasan Qian melalui prosedur resmi.
+5. **Dasar bela diri Qian:** berasal dari pekerja tua mantan pengikut perguruan kecil, bukan guru tersembunyi.
+6. **Bakat Qian:** memahami prinsip bela diri melalui pengamatan dan mengembangkan teknik sendiri secara bertahap; bukan menyalin sempurna secara instan.
+7. **Ambisi:** Qian belum ingin menjadi pendekar terkuat pada awal cerita. Ambisi itu tumbuh setelah pengalaman Jianghu.
+8. **Jianghu lebih luas daripada Lingjian.** Konflik tidak boleh terus berputar pada satu sekte.
+9. **Xie San/Devan** baru bertemu Qian saat pelariannya setelah dantian dihancurkan sekitar Bab 100.
+10. **Pedang adalah senjata sejati Qian**, tetapi ia juga mampu memakai senjata lain dan tangan kosong.
+11. **Antihero:** Qian pragmatis dan sulit percaya, tetapi bukan penjahat tanpa motivasi.
+12. **Naskah Bab 1 lama perlu ditulis ulang.** Ia masih berisi versi anak tambang yatim dan tidak sesuai dengan kanon Era 1 baru.
 
 *Kultivasi bukan soal seberapa tinggi kau terbang. Kultivasi adalah soal seberapa keras kau menolak jatuh — dan harga apa yang harus kau bayar saat menolak.*
