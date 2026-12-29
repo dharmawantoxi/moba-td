@@ -6,7 +6,7 @@ Total target: **±3400 bab** (2000–3000 kata/bab).
 
 ---
 
-## Bagian I — Wuxia (±1000 bab)
+## Bagian I — Wuxia (±1500 bab)
 
 ### Arah Utama Bagian I
 
@@ -48,7 +48,7 @@ Arah yang tetap berlaku:
 - Sesudah turnamen, perbandingan para tetua dan tekanan suksesi dari ayah Luo Tian membuat Qian terlihat sebagai ancaman pengganti pewaris.
 - Kejadian berulang sesudah turnamen memperdalam rasa malu Luo Tian: pujian, tugas penting, dan kepercayaan yang semula diharapkan Luo Tian beralih kepada Qian.
 
-### Era 4: Fitnah & Dantian Hancur (Bab 96–100)
+### Era 4: Fitnah, Kehancuran Dantian & Pelarian (Bab 96–150)
 
 - Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen.
 - Luo Tian masuk ruang dalam perpustakaan dan mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya. Luo Tian membunuh tetua itu.
@@ -57,14 +57,17 @@ Arah yang tetap berlaku:
 - Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
 - Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
 - Qian kabur dalam keadaan terluka dan membawa Pedang Eksekusi itu.
-- **Cliffhanger Bab 100:** dalam pelarian, Qian bertemu Xie San yang rusak mental.
+- **Sekitar Bab 100:** dantian Qian dihancurkan dan ia melarikan diri dengan Pedang Eksekusi. Dalam pelarian, ia bertemu Xie San yang rusak mental. Titik ini tetap menjadi puncak pengkhianatan, bukan akhir dari seluruh dampaknya.
+- Bab 101–150 memperlihatkan akibat langsung kehancuran dantian: pelarian yang berbahaya, usaha bertahan hidup, benturan dengan pemburu sekte, serta hubungan ganjil Qian dan Xie San yang berkembang perlahan.
+- Xie San mulai memperkenalkan napas xianxia terdegradasi sebagai jalan yang belum dipahami Qian. Pengajaran awal tidak langsung menyembuhkan dantian atau memberinya kekuatan besar; ia membuka kemungkinan baru dan menyiapkan perjalanan panjang berikutnya.
+- Era ini menutup fase pengkhianatan dan pelarian dengan Qian memilih jalan hidup sebagai pendekar tanpa sekte.
 
-### Era 5: Bangkit di Jianghu (Bab 101–500)
+### Era 5: Pengembaraan dan Kebangkitan di Jianghu (Bab 151–700)
 
 Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada arc tambang/sekte.
 
-- Xie San (Devan) mengajari Qian **napas xianxia terdegradasi** untuk bangkit dengan dantian yang hancur.
-- Xie San datang-pergi tak menentu; Qian berlatih sendirian di antara pertemuan-pertemuan ganjil itu.
+- Xie San (Devan) mengajari Qian **napas xianxia terdegradasi** untuk bangkit dengan dantian yang hancur. Ajaran ini tetap diperlakukan sebagai sesuatu yang asing dan belum sepenuhnya dipahami dalam dunia wuxia.
+- Xie San datang-pergi tak menentu; Qian berlatih sendirian di antara pertemuan-pertemuan ganjil itu. Proses memahami napas tersebut berlangsung panjang, bertahap, dan penuh kegagalan yang bermakna.
 - Qian berkelana sebagai pendekar tanpa sekte: mengawal karavan, melawan bajak laut jalanan, menolong/mengkhianati orang demi bertahan hidup sebagai anti-hero.
 - Revenge menjadi mesin tragis wuxia: Qian memburu Luo Tian dan jaringan sekte yang menghancurkannya, tetapi setiap langkah balas dendam mengikis kemanusiaannya.
 - Romance tragis muncul saat Qian dewasa, bukan sebagai penyelamat, melainkan sebagai luka yang dapat berakhir dengan kematian, pengorbanan, atau pengkhianatan.
@@ -73,37 +76,37 @@ Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada ar
 - **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.
 - Luo Tian dan bayang-bayang Sekte Lingjian sesekali muncul sebagai utang dendam yang belum lunas.
 
-### Era 6: Mendaki 9 Lapis (Bab 501–900)
+### Era 6: Puncak Jianghu dan Pendakian Sembilan Lapis (Bab 701–1200)
 
-- Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun.
+- Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
 - Pertarungan besar antar-sekte dan politik Kekaisaran Dacheng menguji garis moral anti-hero-nya.
 - Potongan-potongan ajaran Devan yang datang-pergi mulai terdengar seperti petunjuk tentang dunia di atas jianghu, bukan sekadar teknik bangkit.
 - Pembaca memahami pelan-pelan: napas terdegradasi yang menyelamatkan Qian bukan neigong — itu sisa dari ilmu langit.
 
-### Era 7: Puncak Wuxia & Transisi (Bab 901–1000)
+### Era 7: Puncak Wuxia & Transisi (Bab 1201–1500)
 
 - Qian mencapai **Lapis 9 Dian Feng — puncak wuxia** manusia fana.
 - Di puncak itu ia sadar batas jianghu bukan langit-langit dunia; ia baru menyentuh lantainya.
 - Misteri Devan sebagai buronan Saptaloka dan segel antar-lapis membuka.
-- **Cliffhanger transisi (±Bab 1000):** gerbang ke Saptaloka terbuka; wuxia berakhir dan xianxia dimulai.
+- **Cliffhanger transisi (sekitar Bab 1500 atau sesudahnya):** gerbang ke Saptaloka terbuka; wuxia berakhir dan xianxia dimulai. Jangan memulai perjalanan xianxia sebelum fase wuxia benar-benar mencapai penutupnya.
 
 ---
 
-## Bagian II — Xianxia Saptaloka (±2400 bab, fleksibel)
+## Bagian II — Xianxia Saptaloka (dimulai Bab 1500+, ±1900 bab atau lebih, fleksibel)
 
 Prinsip: setiap Langit adalah dunia dengan aturan, musuh, dan misterinya sendiri. Chen Qian tetap sendiri, tetap anti-hero, dan garis moralnya makin terkikis. Setelah menembus xianxia, tubuhnya berhenti menua secara fisik.
 
 | Langit | Perkiraan bab | Fungsi saga |
 |---|---:|---|
-| Prathama-loka | ±350 | Qian belajar kultivasi Sanskrit buatan dari nol di dunia yang menganggap pendekar fana remeh |
-| Dwitiya-loka | ±400 | Saga inti judul *Langit Kedua*; asal-usul Devan mulai terkuak |
-| Tritiya-loka | ±300 | Misteri kenapa lapis-lapis itu disusun |
-| Caturtha-loka | ±300 | Pemburu Devan dari Saptaloka muncul sebagai ancaman nyata |
-| Pancama-loka | ±300 | Titik kritis anti-hero: harga naik kelas mulai mengorbankan kemanusiaannya |
-| Sastha-loka | ±350 | Segel asal Saptaloka terlihat; konflik semua lapis bertemu |
-| Saptama-loka + epilog | ±400 | Final tertutup: asal Saptaloka, kejahatan Devan, dan pilihan akhir Qian menyelesaikan cerita |
+| Prathama-loka | ±300 | Qian belajar kultivasi Sanskrit buatan dari nol di dunia yang menganggap pendekar fana remeh |
+| Dwitiya-loka | ±350 | Saga inti judul *Langit Kedua*; asal-usul Devan mulai terkuak |
+| Tritiya-loka | ±250 | Misteri kenapa lapis-lapis itu disusun |
+| Caturtha-loka | ±250 | Pemburu Devan dari Saptaloka muncul sebagai ancaman nyata |
+| Pancama-loka | ±250 | Titik kritis anti-hero: harga naik kelas mulai mengorbankan kemanusiaannya |
+| Sastha-loka | ±250 | Segel asal Saptaloka terlihat; konflik semua lapis bertemu |
+| Saptama-loka + epilog | ±300 | Final tertutup: asal Saptaloka, kejahatan Devan, dan pilihan akhir Qian menyelesaikan cerita |
 
-Jumlah bab per Langit boleh bergeser ratusan bab mengikuti kebutuhan cerita, asalkan total tetap melewati 3000 bab dan urutan lapis tidak dibalik.
+Jumlah bab per Langit boleh bergeser ratusan bab mengikuti kebutuhan cerita. Xianxia baru dimulai pada Bab 1500 atau sesudahnya; total keseluruhan tetap ditargetkan sekitar 3400 bab atau lebih, dan urutan tujuh Langit tidak boleh dibalik.
 
 
 
@@ -128,4 +131,4 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 
 ## Catatan Produksi
 
-Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → dantian hancur ±Bab 100 → bertemu Xie San saat pelarian → jianghu panjang → puncak wuxia → Saptaloka → ending tertutup.
+Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → dantian hancur sekitar Bab 100 → bertemu Xie San saat pelarian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup.
