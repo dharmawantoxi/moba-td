@@ -1,72 +1,107 @@
 # Pengecekan Konsistensi Novel: LANGIT KEDUA
 
-Dokumen ini menjadi acuan untuk menjaga kesinambungan naskah yang masih dipertahankan dan setiap bab baru yang akan ditulis.
+Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bible dan roadmap kanon terbaru, premis Era 1 terbaru yang disetujui penulis berlaku.
 
-## 1. Status Naskah
+## 1. Status Kanon dan Naskah
 
-- Bab 1 adalah satu-satunya bab yang saat ini dipertahankan.
-- Bab 2–9 versi lama telah dihapus dan tidak boleh dijadikan sumber kesinambungan.
-- Seluruh rangkaian cerita setelah akhir Bab 1 harus dirancang ulang. Jangan menganggap tokoh, peristiwa, benda, luka, ujian, perjalanan, atau konflik dari Bab 2–9 lama masih berlaku.
-- Bible dan roadmap tetap menjadi acuan untuk keputusan besar dunia dan arah jangka panjang. Detail bab awal yang belum ditetapkan harus diputuskan sebelum ditulis.
+- Era 1 Bab 1–35 telah ditetapkan sebagai kanon rancangan melalui roadmap.
+- Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
+- Bab 2–35 belum ditulis ulang sebagai naskah. Roadmap kanon menjadi panduan penulisan.
+- Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
 
-## 2. Fakta yang Sudah Terlihat di Bab 1
+## 2. Fakta Kanon Era 1
 
-| Unsur | Fakta yang dipertahankan |
+| Unsur | Fakta yang terkunci |
 |---|---|
-| Chen Qian | Berumur 12 tahun, tubuh kurus, bekerja di Tambang Besi Beishan selama enam bulan. |
-| Orang tua Qian | Chen Shou dan Liu Mei meninggal dalam runtuhan tambang enam bulan sebelum cerita dimulai. Dua keping kayu bertuliskan nama mereka berada bersama Qian. |
-| Luka Qian | Telapak tangan kanan terkoyak saat menyelamatkan Pak Geng; bahu terkena cambuk Hu Biao dan punggung terkena pecahan batu saat runtuhan. Kondisi pemulihan selanjutnya belum ditetapkan. |
-| Pak Geng | Buruh tua yang diselamatkan Qian dari runtuhan. Kaki kirinya patah dan ia dibawa ke tabib dalam keadaan sadar. |
-| Hu Biao | Mandor timbangan, bertubuh kekar, memiliki luka bakar di pipi kiri dan cambuk pendek. Ia menekan batang pengatur timbangan hingga angka berkurang dua jin. |
-| Yan Qingshan | Pengawas urusan tambang dari Sekte Lingjian. Ia membawa daftar yang telah mencantumkan nama Qian dan mengumumkan pemilihan Qian sebagai murid luar. |
-| Tuan Zhou | Juru tulis tambang, berkacamata retak di sudut kiri dan berjari bernoda tinta. Ia menyatakan utang keluarga Chen sebesar 180 keping perunggu dipindahkan menjadi tanggungan pribadi Qian. |
-| Promosi Qian | Qian dipilih karena catatan kerja terbaik selama tiga bulan terakhir, tubuh kuat, setoran tidak pernah kurang, dan tidak memiliki keluarga yang dapat menolak penugasan. |
-| Kewajiban | Qian diberi tahu bahwa ia akan menjalani pelayanan sepuluh tahun tanpa upah. Utang 180 keping perunggu tidak dihapus. |
-| Status sekte | Qian diberi tahu bahwa penempatan dan tugas ditentukan sekte. Rincian pelaksanaan klasifikasi Cadangan Tambang tetap mengikuti Bible; adegan administratif sesudah Bab 1 belum ditulis ulang. |
-| Bela diri | Qian belum memiliki ilmu bela diri atau tenaga dalam. Ia menyaksikan seorang pemuda berjubah biru membelah bongkahan batu dengan tenaga dalam melalui pedang. |
-| Keberangkatan | Pada akhir Bab 1, Qian meninggalkan tambang menuju markas Sekte Lingjian. Ia belum memiliki pedang. |
+| Chen Qian | Berusia 14 tahun pada Bab 1. |
+| Asal-usul | Berasal dari keluarga pendekar kecil yang tidak dikenal, tetapi tidak mengetahui keluarga atau asal-usulnya. |
+| Masa kecil | Dijual sebagai budak ketika masih sangat kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. |
+| Ingatan | Seluruh ingatan hidupnya adalah sebagai budak. Ia tidak mengingat orang tua, keluarga, atau kehidupan sebelumnya. |
+| Penyebab kebencian | Perlakuan kejam dan tidak manusiawi yang dialaminya sebagai budak di Lingjian. Tidak ada pembantaian keluarga, dendam atas kematian orang tua, atau fitnah pengkhianatan keluarga. |
+| Status awal | Budak, bukan murid luar. Tidak memiliki hak mengikuti latihan bela diri resmi. |
+| Kebebasan | Tidak melarikan diri. Pada Bab 34–35, Gu Shouyuan memperjuangkan pembebasan resmi dan penerimaan Qian sebagai murid luar. |
+| Dasar bela diri | Diajarkan pekerja tua, mantan pengikut perguruan kecil. Pengetahuannya terbatas pada pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal tenaga. |
+| Bakat | Memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Bukan meniru sempurna secara instan. |
+| Batas bakat | Pengamatan dapat tidak lengkap atau keliru; pemahaman tidak otomatis menjadi kemampuan fisik; tingkat tenaga dalam dan pengalaman membatasi hasil; teknik tersembunyi sulit dibaca; penciptaan teknik memerlukan percobaan dan kegagalan. |
+| Gu Shouyuan | Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Berpengaruh, tetapi bukan pemimpin sekte atau pemegang kuasa mutlak. |
+| Akhir Era 1 | Qian resmi bebas dan menjadi murid luar pada Bab 35. Ia menghormati Gu, tetapi belum mempercayai Lingjian sepenuhnya. |
 
-## 3. Fakta Dunia yang Tetap Terkunci
+## 3. Sekte Lingjian
 
-- Judul novel: *Langit Kedua*.
-- Dunia wuxia: Zhongyuan, Kekaisaran Dacheng, Pegunungan Beishan, Tambang Besi Beishan, Kota Tieyuan, dan Sekte Lingjian.
-- Utang keluarga Chen: 180 keping perunggu.
-- Kewajiban pelayanan Qian: sepuluh tahun tanpa upah.
-- Chen Qian memulai cerita pada usia dua belas tahun.
-- Dantian Qian belum dihancurkan. Peristiwa penghancuran dantian tetap direncanakan pada fase pengkhianatan besar sekitar Bab 100, sesuai Bible dan roadmap.
-- Xie San/Devan belum bertemu Qian. Pertemuan tetap direncanakan saat pelarian setelah penghancuran dantian.
-- Pedang sejati pertama Qian tetap Pedang Eksekusi Sekte Lingjian yang kelak dibawanya saat melarikan diri.
-- Novel adalah martial arts fantasy. Tenaga dalam, meridian, qinggong, teknik rahasia, formasi, pusaka, tabib fantasi, dan pertarungan spektakuler harus hadir sesuai perkembangan dunia.
-- Jangan memakai pengobatan modern sebagai sistem penyembuhan. Tabib menggunakan pemahaman qi, nadi, meridian, ramuan spiritual, pil, jarum nadi, dan teknik pemulihan.
-- Kata ganti mengikuti hubungan: “saya” kepada senior, atasan, atau orang yang dihormati; “aku” dalam hubungan akrab atau sederajat; “kamu” untuk orang kedua. Hindari “kau”. Gunakan bahasa Indonesia baku dan mengalir, tanpa kiasan yang tidak perlu.
+- Lingjian adalah sekte pedang besar tingkat regional di Zhongyuan, disegani di wilayahnya tetapi bukan sekte terkuat seluruh kekaisaran.
+- Struktur: Pemimpin Sekte, Dewan Tetua, Balai Pengajaran, Balai Disiplin, Balai Urusan Dalam, Balai Tugas, murid dalam, murid luar, pekerja, pelayan, dan budak.
+- Budak bukan tingkatan murid dan tidak otomatis memiliki hak pendidikan bela diri.
+- Tidak semua orang Lingjian jahat. Ada orang korup/kejam, murid arogan, orang netral/acuh, serta orang baik.
+- Gu Shouyuan memiliki kewenangan menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan bersuara dalam Dewan Tetua. Ia tidak dapat menghapus seluruh masalah internal sendirian.
+- Lingjian adalah titik awal Qian, bukan pusat seluruh konflik novel. Jianghu jauh lebih luas.
 
-## 4. Tokoh yang Telah Muncul dalam Bab 1
+## 4. Urutan Bab Era 1
 
-| Tokoh | Keadaan pada akhir Bab 1 |
-|---|---|
-| Chen Qian | Dalam perjalanan menuju markas Sekte Lingjian. Telapak tangan kanan terluka, bahu terkena cambuk, dan punggung terkena pecahan batu. |
-| Pak Geng | Telah diselamatkan dan dibawa ke tabib; kaki kiri patah. |
-| Hu Biao | Tetap bekerja sebagai mandor timbangan di tambang. |
-| Yan Qingshan | Pengawas tambang yang memilih Qian dan mengatur keberangkatannya ke markas sekte. |
-| Tuan Zhou | Juru tulis yang memegang buku utang keluarga Chen. |
-| Pemuda berjubah biru | Murid Sekte Lingjian yang membelah batu dengan tenaga dalam. Nama dan rincian rupanya belum ditetapkan. |
+1. Bab 1 — Anak yang Tidak Memiliki Nama Keluarga
+2. Bab 2 — Di Bawah Panji Lingjian
+3. Bab 3 — Harga Sebuah Kesalahan
+4. Bab 4 — Pekerja Tua
+5. Bab 5 — Gerakan yang Salah
+6. Bab 6 — Orang yang Tidak Menolong
+7. Bab 7 — Pedang di Halaman Latihan
+8. Bab 8 — Satu Langkah yang Terlupakan
+9. Bab 9 — Nasihat Pekerja Tua
+10. Bab 10 — Tubuh yang Tidak Terlatih
+11. Bab 11 — Dasar Pernapasan
+12. Bab 12 — Kesalahan Seorang Murid
+13. Bab 13 — Hukuman di Halaman Belakang
+14. Bab 14 — Bukan Sekadar Meniru
+15. Bab 15 — Masa Lalu yang Sederhana
+16. Bab 16 — Menguatkan Tubuh
+17. Bab 17 — Napas dan Tenaga
+18. Bab 18 — Murid yang Terluka
+19. Bab 19 — Latihan yang Terputus
+20. Bab 20 — Mempertahankan Hasil
+21. Bab 21 — Aliran Pertama
+22. Bab 22 — Gerakan yang Tidak Diajarkan
+23. Bab 23 — Langkah Menyamping
+24. Bab 24 — Pertarungan Pertama
+25. Bab 25 — Harga Sebuah Kemenangan
+26. Bab 26 — Pedang dan Keseimbangan
+27. Bab 27 — Rangkaian yang Belum Sempurna
+28. Bab 28 — Perselisihan di Halaman Latihan
+29. Bab 29 — Orang yang Memperhatikan
+30. Bab 30 — Pertanyaan Sang Tetua
+31. Bab 31 — Tiga Gerakan
+32. Bab 32 — Bukan Peniru Biasa
+33. Bab 33 — Catatan Seorang Budak
+34. Bab 34 — Keputusan Dewan Tetua
+35. Bab 35 — Murid Luar Lingjian
 
-## 5. Daftar Cek Setiap Bab Baru
+## 5. Fakta Lanjutan yang Tetap Berlaku
 
-- [ ] Bab baru menyambung dari akhir naskah terakhir yang masih dipertahankan.
-- [ ] Umur, nama, rupa, hubungan, dan lokasi tokoh konsisten.
-- [ ] Tokoh baru diperkenalkan melalui prosa, bukan hanya disebut namanya.
-- [ ] Benda yang berpindah tangan, rusak, atau ditinggalkan dicatat.
-- [ ] Hari, waktu, jarak, dan urutan kejadian konsisten.
-- [ ] Tingkat kultivasi dan kemampuan bela diri berkembang bertahap.
-- [ ] Pertarungan memiliki teknik, taktik, bahaya, dan akibat yang jelas.
+- Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
+- Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte.
+- Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
+- Dantian Qian dihancurkan sekitar Bab 100. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
+- Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
+- Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible.
+- Qian tidak memiliki ambisi menjadi pendekar terkuat sejak Bab 1. Ambisi itu tumbuh dari pengalaman Jianghu.
+- Tidak ada romance sebelum Qian dewasa.
+
+## 6. Daftar Cek Setiap Bab
+
+- [ ] Umur, status, nama, rupa, hubungan, dan lokasi tokoh konsisten.
+- [ ] Qian tetap berstatus budak sampai pembebasan resmi pada Bab 34–35.
+- [ ] Qian tidak mengikuti latihan resmi sebelum menjadi murid luar; latihan awalnya berasal dari pekerja tua dan pengamatan diam-diam.
+- [ ] Tidak ada ingatan tentang keluarga, orang tua, pembantaian keluarga, atau dendam keluarga.
+- [ ] Bakat Qian diperlihatkan melalui pengamatan, percobaan, kegagalan, adaptasi, dan hasil; tidak ada peniruan sempurna instan.
+- [ ] Pekerja tua tetap memiliki pengetahuan dasar, bukan rahasia sebagai pendekar besar.
+- [ ] Gu Shouyuan bertindak sesuai pengaruh dan batas kewenangannya.
+- [ ] Tidak semua anggota Lingjian digambarkan jahat.
+- [ ] Kebebasan Qian terjadi melalui keputusan resmi, bukan pelarian.
+- [ ] Pertarungan memiliki koreografi, taktik, bahaya, dan akibat yang jelas.
 - [ ] Fantasi bela diri tidak dikecilkan demi realisme sehari-hari.
 - [ ] Cedera ditangani melalui sistem tabib dan pemulihan fantasi.
 - [ ] Bahasa Indonesia baku, mengalir, dan pilihan kata ganti sesuai hubungan.
-- [ ] Tidak ada kiasan atau maksud tersembunyi yang membuat adegan sulit dipahami.
-- [ ] Fakta baru yang penting dimasukkan ke Bible atau panduan tokoh bila diperlukan.
+- [ ] Fakta baru yang penting dimasukkan ke Bible atau panduan tokoh.
 
-## 6. Template Catatan Bab Baru
+## 7. Template Catatan Bab Baru
 
 ```text
 Bab ke-:
