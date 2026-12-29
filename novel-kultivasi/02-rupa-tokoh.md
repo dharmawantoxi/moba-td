@@ -70,59 +70,6 @@ Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih darip
 
 ---
 
-## 6. Hu Biao
-
-**Mandor diam dengan luka bakar di pipi kiri, yang menghukum bukan dengan teriakan melainkan dengan ingatan.**
-
-Hu Biao adalah mandor timbangan dan shaft di Tambang Besi Beishan. Tubuhnya kekar dan pendek-legam, bahu dan lengan bekas kerja tambang bertahun-tahun menekan kemeja kerjanya yang cokelat kusam. Umurnya akhir tiga puluhan atau awal empat puluhan — sulit dipastikan karena luka bakar di pipi kirinya menarik kulit wajahnya membuat satu sisi tampak lebih tua daripada sisi lain. Bekas luka itu mengilat merah muda kusam dari tulang pipi sampai rahang, dan alis kirinya hilang sebagian karenanya. Ketika Hu Biao menatap orang, hanya satu alisnya yang ikut terangkat; mata kirinya yang sipit karena luka membuat tatapannya selalu terbaca seperti sedang menahan vonis.
-
-Ia mengenakan rompi kulit tebal di atas pakaian kerja, sabuk besar dengan cincin kunci dan cambuk pendek yang tergantung di sisi yang jarang ia sentuh. Tangannya besar, berurat, dan kukunya hitam permanen oleh bijih. Hu Biao tidak banyak bicara dan tidak pernah berteriak tanpa perhitungan. Kekuatannya adalah ingatan: ia ingat wajah setiap buruh, berat keranjang setiap anak, dan siapa yang kemarin kurang dua jin. Berdiri di samping timbangan dengan tangan terlipat dan kepala sedikit miring karena luka bakarnya, ia terlihat seperti patung batu penimbangan itu sendiri — benda tambang yang tidak bisa dibujuk.
-
----
-
-## 7. Yan Qingshan
-
-**Pengawas sekte yang bersih tanpa debu tambang, dan justru kebersihannyalah yang paling menghina.**
-
-Yan Qingshan adalah pengelola/pengawas urusan dalam Tambang Besi Beishan dari Sekte Lingjian. Lelaki paruh baya sekitar akhir empat puluhan dengan tubuh ramping dan postur tegak yang terlatih. Wajahnya lonjong, kulitnya pucat bersih tidak seperti orang yang bekerja di kaki gunung, dan jenggot tipisnya terpelihara rapi di dagu. Rambutnya disanggul biru tua dengan tusuk kayu sederhana. Tidak ada setetes pun debu besi di jubah birunya yang bersih, tidak ada kapalan di tangannya yang halus, dan sepatu kainnya berkilau karena baru — seluruh penampilannya adalah pernyataan diam bahwa ia datang dari dunia di atas tambang dan akan kembali ke sana sebelum senja.
-
-Ia membawa gulungan kertas daftar dan tongkat pengawas pendek, bukan pedang. Cara berbicaranya datar, terukur, dan tanpa emosi yang berlebihan; ia membaca hukuman seperti membaca laporan cuaca. Murid-murid sekte yang mengawal rembongannya berpakaian biru serupa, semuanya bersih, semuanya bersenjata pedang berkilau — sebuah barisan yang membuat ratusan buruh kotor di halaman tambang tampak seperti bayangan. Yan Qingshan tidak perlu terlihat kejam. Ia terlihat seperti administrasi: kertas, cap, dan keputusan yang sudah ditulis sebelum orang yang dihukum sempat membuka mulut.
-
----
-
-## 8. Tuan Zhou
-
-**Juru tulis berkacamata retak yang memegang makanan semua orang di dalam buku besarnya.**
-
-Tuan Zhou adalah juru tulis tambang yang mencatat nama, utang, dan jatah makanan. Tubuhnya kecil dan agak bungkuk oleh belasan tahun duduk di meja kayu sempit, bahunya miring karena sisi kanannya selalu bekerja dengan pena. Usianya akhir lima puluhan, rambutnya menipis dan selalu disisir ke belakang dengan minyak tipis yang membuat kepalanya mengilap di bawah lampu minyak. Wajahnya pucat oleh ruangan tertutup, pipinya cekung, dan tangannya yang lebih cocok memegang kuas daripada sekop penuh tinta hitam di jari tengah dan telunjuknya.
-
-Ciri yang paling dikenali dari Tuan Zhou adalah kacamatanya: bingkai kayunya retak di sudut kiri, dan ia mendorong kacamata itu ke atas dengan jari tengah berinta setiap kali harus membaca lebih dekat — kebiasaan kecil yang sudah dilihat semua buruh tambang bertahun-tahun. Suaranya datar dan lelah; ia tidak mengancam, tidak menolong, hanya mencoret garis. Di dunia tambang, Tuan Zhou adalah satu-satunya orang yang benar-benar tidak bisa diajak berbohong, karena bohong kepada orang yang memegang daftar makanan berarti kelaparan esok harinya.
-
----
-
-## 9. Pak Geng
-
-**Buruh tua bungkuk yang batuknya hitam, dan yang menggantikan anaknya yang mati dengan tetap datang paling pagi.**
-
-Pak Geng sudah bekerja di Beishan selama tiga puluh tahun dan tubuhnya adalah catatan tahun-tahun itu. Ia kurus keriput, punggungnya membungkuk permanen, dan langkahnya menyeret — sendal jeraminya berseru pelan ke tanah setiap kali ia berjalan. Kulit wajah dan tangannya mengeras seperti akar kayu yang lama terendam air, retak-retak di buku jari, dan selalu berdebu abu-abu meski baru dibasuh. Jenggot tipisnya yang putih tidak pernah panjang; ia mencukur dirinya sendiri dengan pisau tambang satu kali sepekan, dan hasilnya selalu miring karena tangannya gemetar.
-
-Yang paling dikenal dari Pak Geng adalah batuknya. Di pagi hari batuk itu datang beruntun sampai seluruh bahunya berguncang, dan dahak hitam keluar dari mulutnya ke tanah di samping kaki — tanda paru-paru yang belasan tahun menghirup debu besi. Ia tidak menyembunyikan bau napas besinya; di barak buruh, bau itu adalah bau rumah. Pak Geng berbicara pelan dan hemat, lebih sering dengan anggukan daripada kata-kata. Anaknya mati di Shaft Lima tahun lalu. Ia tidak punya siapa pun yang menggantikannya, jadi setiap fajar ia datang lebih awal daripada mandor dan menyeret gerobaknya lebih lambat daripada siapa pun — lelaki tua yang tubuhnya menolak berhenti karena berhenti berarti tambang akhirnya benar-benar melupakan namanya.
-
----
-
-## 10. Chen Shou dan Liu Mei — dalam ingatan Chen Qian
-
-**Mereka tidak hadir di Bab 1 sebagai orang hidup. Mereka hadir sebagai dua keping kayu, satu kemeja kebesaran, dan cara seorang anak berusia dua belas tahun mengingat orang tuanya.**
-
-Chen Shou, ayah Qian, diingat Qian sebagai lelaki yang tangannya lebih besar daripada wajahnya. Bahu ayahnya lebar oleh kerja tambang seumur hidup; kepalanya selalu tertunduk saat berjalan di dalam rumah kontrakan mereka yang sempit, bukan karena sedih, tetapi karena terbiasa menunduk di lorong rendah shaft. Suaranya rendah dan jarang meninggi. Ia mengajari Qian ritme memukul pahat dengan mengetukkan sendok ke mangkuk makan — satu untuk memecah batu, satu untuk bernapas. Kemeja abu-abu yang kini dipakai Qian adalah kemejanya, dan setiap kali lengan yang terlalu panjang itu digulung tiga kali, Qian seperti mengulang gerakan ayahnya tanpa sadar.
-
-Liu Mei, ibunya, diingat Qian sebagai perempuan yang lebih kecil dan lebih tegak daripada kebanyakan istri buruh. Rambut hitamnya selalu disanggul rapat dengan jepit kayu. Tangannya ramping tetapi kuat; ia bisa memikul dua ember air melewati jalan tambang tanpa menumpahkannya. Ia adalah orang yang melanggar peraturan shift malam untuk membawakan air kepada suaminya — pelanggaran kecil yang membunuhnya bersama runtuhan itu. Dalam ingatan Qian, ibunya tidak menangis saat pamit bekerja; ia hanya merapikan kerah kemeja suaminya, mengambil embernya, dan berjalan ke mulut shaft seperti orang yang melakukan hal yang paling biasa di dunia.
-
-Keduanya tidak pernah muncul kembali sebagai tokoh hidup dalam cerita sesudah Bab 1. Mereka hidup di novel ini dengan cara yang lebih menyakitkan: sebagai dua nama yang tergantung di leher seorang anak, sebagai utang yang diwariskan, dan sebagai alasan mengapa Chen Qian tidak punya siapa pun yang membelanya ketika Sekte Lingjian memfitnahnya.
-
----
-
-
 ## Tokoh Era 1 yang Baru Ditetapkan
 
 ### Gu Shouyuan
