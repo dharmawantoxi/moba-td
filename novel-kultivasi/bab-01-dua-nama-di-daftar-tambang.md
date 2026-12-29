@@ -1,219 +1,229 @@
 # Bab 1 — Dua Nama di Daftar Tambang
 
-Kayu penyangga di atas kepala Chen Qian retak.
+Batu sebesar kepala orang dewasa menghantam lantai lorong.
 
-Bunyinya kecil, nyaris tenggelam oleh denting palu dan gesekan keranjang di lorong tambang. Namun Qian mengenal bunyi itu. Di Shaft Tujuh, suara sekecil apa pun bisa menjadi peringatan terakhir.
+Chen Qian menjatuhkan diri ke sisi dinding. Pecahan batu menghantam bahunya dan membuatnya terguling ke dekat gerobak. Debu memenuhi lorong. Dari belakangnya terdengar teriakan seorang buruh yang tertahan di bawah penyangga kayu.
 
-Ia menghentikan palunya.
+“Jangan bergerak!” seru Qian.
 
-Debu hitam turun dari celah atap. Tiga batang kayu menyangga lorong cabang bawah tempatnya bekerja. Dua batang sudah lapuk dimakan lembap. Batang ketiga, tepat di atas punggungnya, terbelah dari tengah.
+Ia berumur dua belas tahun. Tubuhnya kurus, bahunya belum lebar, dan lengan bajunya terlalu panjang karena pakaian itu dahulu milik ayahnya. Namun selama enam bulan bekerja di Tambang Besi Beishan, ia belajar mengenali bunyi batu, arah retakan, dan perubahan udara di lorong bawah. Ia tidak memiliki ilmu bela diri. Yang ia miliki hanya kebiasaan mengamati sebelum bertindak dan kemampuan bertahan ketika orang lain mulai panik.
 
-Qian menempelkan telapak tangan ke tanah. Getaran merambat sampai ke siku.
+Penyangga utama telah patah. Satu batang kayu miring menekan batu besar di atas lorong. Buruh yang terjebak berada di balik gerobak, sementara jalan keluar tertutup bongkahan yang baru runtuh.
 
-“Jangan bergerak,” gumamnya.
+Qian merangkak mendekat. Telapak tangan kanannya yang kapalan menyentuh batu tajam. Kulitnya terkoyak, tetapi ia tidak menarik tangan.
 
-Ia berumur dua belas tahun, tetapi tubuhnya telah terbiasa menanggung pekerjaan orang dewasa. Tubuhnya kurus dan belum tinggi. Otot lengan serta bahunya terbentuk oleh enam bulan mengangkat batu, bukan oleh makanan yang cukup. Kemeja rami abu-abu warisan ayahnya kebesaran; ujung lengan digulung sampai siku. Celananya bertambal di lutut, sedangkan sandal jeraminya diikat kawat agar tidak terlepas.
+“Pak Geng, dengar saya?”
 
-Debu menutupi wajahnya, tetapi tidak menyamarkan mata gelap yang selalu mengamati lebih dahulu sebelum bergerak. Qian jarang memandang wajah orang ketika berbicara. Ia lebih sering memperhatikan tangan, posisi kaki, dan jalan keluar di belakang mereka.
+“Saya di sini!” jawab lelaki tua dari balik debu.
 
-Ia kembali memandang keranjang di samping lututnya.
+Qian melihat celah di bawah batu besar. Tidak cukup untuk mengeluarkan tubuh orang dewasa, tetapi cukup untuk menyelipkan gagang palu. Ia mengambil palu pendek dari pinggang, memasukkan ujungnya ke celah, lalu menekan gagangnya dengan kedua tangan.
 
-Setorannya masih kurang tiga jin.
+Batu itu tidak bergerak.
 
-Tiga jin berarti jatah makan besok dipotong separuh. Di tambang, selisih sekecil itu cukup untuk membuat seseorang kelaparan. Qian tidak sanggup kehilangan jatah lagi. Sejak kedua orang tuanya tewas tertimbun runtuhan di shaft yang sama, enam bulan lalu, ia bekerja menggantikan mereka untuk membayar utang keluarga.
+Ia mengubah posisi kaki. Tumit kirinya menekan dinding, lutut kanan menahan lantai. Ia mengerahkan seluruh berat tubuh, tetapi gagang palu hanya bergetar. Kayu penyangga mengeluarkan bunyi retak kedua.
 
-Dua keping kayu kecil tergantung pada tali rami di lehernya. Pada satu keping terukir nama Chen Shou, pada keping lainnya Liu Mei. Itulah satu-satunya benda milik orang tuanya yang masih ia simpan. Ketika runtuhan terjadi, tubuh mereka baru ditemukan setelah dua hari penggalian. Sejak itu, tidak ada lagi orang yang menunggu Qian pulang atau menyiapkan makanan untuknya.
+“Menjauh dari batu!” teriaknya.
 
-Utang keluarga bermula dari biaya perawatan dan peralatan kerja yang dahulu diberikan pihak tambang kepada ayahnya. Angkanya dicatat dalam buku besar Tuan Zhou. Qian tidak pernah melihat rincian perhitungannya, tetapi ia tahu jumlahnya terus menjadi alasan untuk menahannya di Beishan. Selama enam bulan, setiap keranjang bijih yang ia angkut mengurangi sedikit utang itu—atau setidaknya demikian yang dikatakan kepadanya.
+Qian menarik palu dan bergeser. Penyangga patah. Batu besar jatuh, menutup celah yang tadi hendak dibuka. Jika ia tetap di sana, tangannya akan remuk.
 
-Ia tidak tahu berapa banyak yang sudah dibayar. Tuan Zhou tidak pernah menunjukkan jumlah yang berkurang. Qian hanya tahu bahwa jika setoran hariannya kurang, jatah makan dipotong; jika ia sakit, hari kerja tetap dihitung sebagai hari yang harus diganti. Tidak ada ruang untuk beristirahat. Di tambang, orang yang tidak sanggup bekerja akan segera digantikan.
+Pak Geng batuk dari balik reruntuhan.
 
-Ia mengangkat palu pendek.
+Qian memeriksa lorong. Ada jalan sempit di sisi kanan, tetapi dipenuhi serpihan batu. Ia mengambil dua papan dari gerobak, menyelipkannya di bawah bongkahan kecil, lalu mengungkitnya satu per satu. Pekerjaan itu lambat. Setiap kali batu bergeser, debu turun dari atap.
 
-Puk. Puk. Puk.
+Akhirnya terbuka ruang selebar bahu. Qian merangkak masuk dan menemukan Pak Geng terbaring dengan kaki kiri tertindih roda gerobak. Darah mengalir dari pelipis lelaki tua itu.
 
-Bijih besi terlepas dari dinding batu. Setiap pukulan mengirim getaran ke pergelangan tangannya. Kapalan di telapak kanan pecah, dan darah tipis bercampur debu hitam.
+“Jangan tarik kaki Bapak,” kata Qian. “Saya angkat rodanya.”
 
-Dari ujung lorong terdengar roda gerobak kecil berderit.
+“Jangan. Penyangga di atasmu—”
 
-“Qian.”
+Qian sudah memasukkan palu ke bawah rangka gerobak. Ia mengganjal gagang dengan papan, lalu menekan ujungnya. Roda terangkat sedikit. Pak Geng menarik kaki dengan kedua tangan dan mengerang keras. Qian menahan rangka sampai lelaki tua itu berhasil keluar.
 
-Pak Geng muncul dari balik tikungan sambil mendorong gerobaknya. Lelaki tua itu telah bekerja di Beishan selama tiga puluh tahun. Punggungnya membungkuk, kulit tangannya pecah-pecah, dan batuknya selalu menyisakan dahak kehitaman.
+Saat mereka merangkak menuju lorong utama, batu kecil kembali jatuh. Satu pecahan menghantam punggung Qian. Ia tersungkur, tetapi Pak Geng menarik kerah bajunya hingga keduanya keluar dari area runtuhan.
 
-“Hu Biao sedang di timbangan,” katanya. “Dua anak dari Shaft Lima baru saja dipotong jatahnya.”
+Di lorong utama, beberapa buruh bergegas membantu. Seorang mandor memerintahkan mereka mengangkat Pak Geng ke halaman. Qian berdiri sambil memegangi bahu. Telapak tangan kanannya berdarah dan punggungnya terasa panas.
 
-Qian mengangguk. “Terima kasih, Pak.”
+“Bawa dia ke tabib,” katanya.
 
-Ia tidak bertanya mengapa. Ia tahu Hu Biao sedang mencari alasan untuk memotong setoran. Jika keranjangnya hanya sedikit di atas batas, mandor itu bisa membuatnya kurang dengan satu gerakan tangan.
+Mandor itu memandang keranjang bijih yang masih tertinggal di dekat runtuhan. “Setoranmu belum ditimbang.”
 
-Qian menambah beberapa bongkah bijih sampai keranjang itu lebih berat dari biasanya. Setelah mengikat talinya ke punggung, ia mulai merangkak menuju lorong utama.
+“Lorongnya runtuh.”
 
-Kayu penyangga di belakangnya patah.
+“Setoran tetap harus dihitung.”
 
-Batu-batu kecil menghujani punggungnya. Sebongkah batu sebesar tempurung kelapa jatuh di dekat tumit, disusul longsoran yang menutup lorong samping. Qian terhenti. Debu memenuhi udara dan menutup pandangannya.
+Qian menatapnya. Mandor itu tidak mengalihkan pandangan. Di Beishan, pekerjaan orang yang terluka dapat diberikan kepada buruh lain, tetapi kekurangan setoran tetap dibebankan kepada nama yang tercatat.
 
-Jalan keluar lenyap.
-
-Ia berbalik dan meraba tumpukan batu. Jika longsoran itu menyumbat aliran udara dari shaft utama, ia akan terperangkap di ruang sempit itu. Qian pernah mendengar kisah tiga buruh yang ditemukan mati di Shaft Lima. Mereka tidak sempat mencapai lorong utama.
-
-“Qian!” Suara Pak Geng terdengar dari balik batu. “Kamu masih di sana?”
-
-“Jangan masuk, Pak. Tunggu di shaft utama.”
-
-Qian menyelipkan jari ke celah batu. Sebuah sisi tajam mengoyak telapak tangannya. Ia menahan sakit, mencengkeram batu itu, lalu menggesernya sedikit demi sedikit. Batu pertama berpindah. Batu kedua lebih berat dan tersangkut pada batang kayu yang patah.
-
-Ia memasukkan palu ke celah, menekan gagangnya dengan kedua tangan, lalu mendorong menggunakan lutut. Kayu itu berderit. Debu kembali jatuh dari atap.
-
-Qian menunduk dan batuk. Dahak hitam jatuh ke tanah. Udara semakin sesak.
-
-Ia mendorong sekali lagi.
-
-Batu itu bergeser selebar satu jengkal. Celah yang terbuka belum cukup untuk tubuhnya, tetapi cukup untuk mengeluarkan keranjang. Qian mendorong keranjang lebih dahulu, kemudian merangkak dengan perut menempel pada batu. Punggung kemejanya tersangkut dan robek. Kulitnya tergores, tetapi ia terus bergerak sampai akhirnya terjatuh ke lantai shaft utama.
-
-Pak Geng menunggunya dengan ember air.
-
-Lelaki tua itu tidak banyak bertanya. Ia membasuh luka di telapak Qian, lalu membalutnya dengan kain lap yang sudah kusam. Jenggot putih tipisnya bergerak ketika ia menghela napas.
-
-“Pengawas sekte sudah datang,” katanya. “Yan Qingshan membawa gulungan daftar. Hu Biao tampak senang melihatnya.”
-
-Qian memandang balutan di tangannya. Darah mulai merembes melalui kain.
-
-“Kalau Hu Biao senang, biasanya ada orang yang akan dibuat susah,” katanya.
-
-Pak Geng tidak membantah.
-
-Qian mengangkat keranjangnya dan berjalan menuju halaman timbangan.
-
-Di lorong utama, para buruh lain bergerak dalam barisan kecil. Ada yang mendorong gerobak, ada yang memanggul keranjang, dan ada yang menopang rekan kerja yang terlalu lemah untuk berjalan sendiri. Tidak seorang pun berhenti untuk membicarakan runtuhan tadi. Mereka hanya menoleh sekilas pada debu di rambut Qian, lalu kembali mengurus setoran masing-masing.
-
-Pak Geng berjalan di sampingnya sampai mulut shaft. Lelaki tua itu melirik tali rami di leher Qian, tetapi tidak menyentuh dua keping kayu yang tergantung di sana.
-
-“Orang tuamu dulu bekerja di bagian ini,” katanya.
-
-Qian mengangguk.
-
-“Jangan terlalu lama menunduk di bawah penyangga yang retak. Kalau kayunya sudah berbunyi, tinggalkan tempat itu.”
-
-“Saya tahu.”
-
-Pak Geng menghela napas. “Mengetahui tidak selalu membuat orang bisa pergi.”
-
-Qian tidak menjawab. Ia tahu Pak Geng sedang membicarakan dirinya sendiri, juga semua buruh yang tetap turun ke shaft meskipun tahu penyangganya rapuh. Mereka tidak punya pilihan lain yang bisa memberi makan keluarga. Qian bahkan tidak punya keluarga lagi, tetapi utang itu tetap menahannya.
+Qian mengambil keranjang. Ia tidak membantah karena tahu pertengkaran tidak akan mengeluarkan Pak Geng dari tambang. Ia mengikuti para buruh menuju halaman timbangan.
 
 ***
 
-Halaman timbangan dikelilingi pagar kayu setinggi dada orang dewasa. Sebuah timbangan besar berdiri di tengah halaman. Di belakangnya terdapat meja juru tulis, lengkap dengan buku besar, botol tinta, dan kuas.
+Halaman timbangan berada di luar mulut tambang. Pagar kayu memisahkan tempat itu dari jalan menuju barak. Sebuah timbangan besi berdiri di tengah halaman, dengan batang pengatur dan jarum besar yang dapat dilihat dari beberapa langkah. Di sisi timbangan terdapat meja juru tulis, buku besar, tinta, serta beberapa papan nama buruh.
 
-Hu Biao berdiri di sisi timbangan. Tubuhnya kekar, rompi kulit cokelatnya penuh noda, dan cambuk pendek tergantung di sabuk. Luka bakar di pipi kirinya membuat sebagian alisnya hilang. Ia tidak perlu berteriak untuk membuat para buruh menunduk.
+Hu Biao berdiri di dekat alat itu. Tubuhnya kekar, rompi kulit cokelatnya penuh noda, dan cambuk pendek tergantung di sabuk. Luka bakar di pipi kirinya membuat sebagian alisnya tidak tumbuh. Ia dikenal sering memukul buruh yang mempertanyakan hasil timbang.
 
-Di meja duduk Tuan Zhou, juru tulis tambang. Lelaki berusia akhir lima puluhan itu bertubuh kecil dan agak bungkuk. Kacamatanya retak di sudut kiri, sementara tinta hitam melekat pada jari-jarinya. Ia jarang mengangkat suara. Kuas di tangannya jauh lebih menentukan nasib buruh daripada ancaman siapa pun.
+Qian meletakkan keranjang di atas pelat besi.
 
-Qian meletakkan keranjang di atas timbangan.
+Jarum berhenti pada angka yang cukup untuk memenuhi setoran. Hu Biao melihat angka itu, lalu menekan batang pengatur dengan ibu jari kanannya. Jarum turun dua jin.
 
-Jarum bergerak, lalu berhenti pada angka yang seharusnya cukup untuk memenuhi setoran. Hu Biao mengamati angka itu. Ibu jarinya kemudian menekan batang timbangan dengan gerakan kecil.
+“Kurang dua jin,” katanya. “Jatah makanmu dipotong.”
 
-Qian melihatnya.
+Qian tidak segera mengangkat keranjang. Ia melihat ibu jari Hu Biao, lalu jarum yang belum sepenuhnya berhenti.
 
-Ia telah mengamati gerakan itu selama berbulan-bulan. Setiap kali Hu Biao menekan batang timbangan, berat keranjang berkurang dua jin. Hari ini, seperti hari pertama setiap bulan, mandor itu kembali melakukannya.
+“Angkanya berubah setelah Mandor menekan batang itu.”
 
-“Chen Qian, Shaft Tujuh,” kata Hu Biao. “Kurang dua jin. Jatah makanmu besok dipotong separuh.”
+Hu Biao mengangkat wajah. “Apa katamu?”
 
-Qian tidak segera mengangkat keranjangnya. Ia menatap jarum timbangan, lalu ibu jari Hu Biao.
+“Sebelum ditekan, jarumnya menunjukkan lebih tiga jin dari batas setoran.”
 
-“Beratnya lebih tiga jin dari setoran sebelum Mandor menekan batang itu.”
+Beberapa buruh berhenti bergerak. Tidak ada yang mendekat.
 
-Suasana halaman berubah. Beberapa buruh menunduk. Yang lain berpura-pura sibuk mengikat keranjang.
+Hu Biao mengambil cambuk dari sabuk. “Kamu ingin mengajari saya menimbang?”
 
-Hu Biao mengangkat cambuknya sedikit. “Kamu menuduhku?”
+Qian tahu ia tidak akan menang jika berkelahi. Hu Biao lebih tinggi, lebih berat, dan terbiasa memukul orang. Namun ia juga tahu bahwa jika diam, jatah makan akan dipotong lagi.
 
-“Saya menyampaikan angka yang saya lihat.”
+“Saya hanya menyebut angka yang saya lihat.”
 
-“Kamu masih anak-anak. Jangan merasa sudah memahami pekerjaan orang dewasa.”
+Cambuk itu menyentak udara. Qian mengangkat lengan kiri untuk melindungi kepala. Ujung cambuk menyambar bahunya dan membuatnya mundur. Rasa panas menjalar sampai leher.
 
-Qian tidak menjawab. Ia tahu satu kalimat tambahan bisa membuat cambuk itu turun.
+Hu Biao mengangkat cambuk untuk pukulan kedua.
 
-Sebelum Hu Biao bergerak, seorang lelaki turun dari kuda di dekat gerbang halaman. Jubah birunya bersih tanpa noda debu. Tubuhnya ramping, posturnya tegak, dan jenggot tipisnya terawat. Rambutnya disanggul dengan tusuk kayu sederhana. Dua murid sekte bersenjata pedang mengikuti di belakangnya.
+“Cukup.”
 
-Kedatangannya membuat Hu Biao segera menurunkan cambuk.
+Suara itu datang dari gerbang halaman. Seorang lelaki berjubah biru berjalan masuk bersama dua murid bersenjata pedang. Lelaki itu berusia sekitar empat puluh tahun, bertubuh ramping, dan menjaga pakaiannya tetap bersih meskipun debu tambang memenuhi halaman. Rambutnya disanggul dengan tusuk kayu hitam. Wajahnya tenang dan ia berbicara tanpa meninggikan suara.
 
-“Tuan Yan.”
+Namanya Yan Qingshan, pengawas urusan tambang dari Sekte Lingjian.
 
-Lelaki itu adalah Yan Qingshan, pengawas urusan dalam tambang dari Sekte Lingjian. Ia membawa gulungan kertas dan tongkat pengawas pendek. Tatapannya tenang, tetapi tidak menunjukkan keinginan untuk memahami keadaan para buruh.
+Hu Biao segera menurunkan cambuk. “Tuan Yan.”
 
-Yan membuka gulungan itu.
+Yan tidak melihat luka di bahu Qian. Ia meminta juru tulis membuka daftar, lalu memeriksa beberapa baris yang telah diberi tanda.
 
-“Chen Qian.”
+“Chen Qian?”
 
-Qian melangkah maju. “Saya.”
+Qian menurunkan lengan. “Saya.”
 
-“Catatan kerjamu paling baik di Shaft Tujuh selama tiga bulan terakhir. Setoranmu tidak pernah kurang dan kamu tidak pernah terlambat. Sekte Lingjian membutuhkan murid luar baru. Kamu terpilih.”
+“Dua belas tahun?”
 
-Pak Geng mengembuskan napas lega dari belakang kerumunan.
+“Benar.”
 
-Yan membentangkan gulungan di atas meja Tuan Zhou. Qian melihat namanya berada di baris pertama daftar murid luar terpilih. Tinta pada tulisan itu sudah kering.
+“Bekerja di Shaft Tujuh?”
 
-Ia memperhatikan tanggal di sudut kertas. Daftar tersebut disiapkan sebelum penimbangan hari ini.
+“Benar.”
 
-“Nama saya sudah ditulis sebelum keranjang ditimbang,” kata Qian. “Berarti seleksi ini berdasarkan catatan tiga bulan?”
+Yan membaca catatan kerja. “Setoranmu paling baik selama tiga bulan terakhir. Kamu tidak pernah terlambat dan tidak pernah meninggalkan tugas sebelum waktunya.”
 
-“Benar. Catatan kerjamu sudah cukup.”
+Qian memperhatikan gulungan yang dibawa Yan. Namanya tertulis di baris pertama. Tinta pada tulisan itu sudah kering, bahkan ada cap kecil di bagian bawah.
 
-Yan kemudian menoleh kepada Hu Biao.
+“Apakah saya melakukan kesalahan?” tanyanya.
 
-“Catat berat keranjangnya sesuai angka sebenarnya. Lebih tiga jin. Jangan dikurangi.”
+“Kamu terpilih menjadi murid luar Sekte Lingjian.”
 
-Hu Biao menunduk. “Baik, Tuan.”
+Para buruh mulai berbisik. Beberapa orang memandang Qian dengan iri, yang lain tampak tidak percaya. Menjadi murid sekte berarti meninggalkan kerja paksa di tambang dan memperoleh kesempatan mempelajari ilmu bela diri.
 
-Tuan Zhou mencatat angka itu. Ketika ia membalik halaman buku besar, Qian melihat sebuah baris baru di bawah nama keluarganya.
+Qian pernah melihat murid Lingjian berlatih di jalan pegunungan. Mereka bergerak berpasangan dengan pedang kayu. Langkah mereka teratur, dan setiap tebasan diarahkan ke bagian tubuh tertentu. Ia tidak tahu nama jurus mereka, tetapi sejak saat itu ia ingin memegang pedang dan belajar bertarung tanpa harus mengandalkan palu tambang.
 
-Utang keluarga Chen dipindahkan kepada Chen Qian secara pribadi.
+“Apakah saya akan belajar pedang?” tanyanya.
 
-“Tuan Zhou,” kata Qian. “Apa maksud tulisan itu?”
+Yan menggulung sedikit daftar. “Kamu akan menjalani latihan dasar bersama murid luar lain. Penempatan dan tugas ditentukan sekte.”
 
-Juru tulis itu mendorong kacamatanya. “Utang keluargamu masih tersisa seratus delapan puluh keping perunggu. Selama kamu bekerja di tambang, hasil kerjamu digunakan untuk membayarnya. Sekarang kamu keluar dari daftar buruh. Utang itu menjadi tanggunganmu.”
+“Apakah saya harus membayar biaya masuk?”
 
-“Bukankah saya dipilih menjadi murid?”
+“Tidak. Kamu akan menjalani masa pelayanan sepuluh tahun tanpa upah.”
 
-“Benar. Selama sepuluh tahun kamu akan melayani Sekte Lingjian tanpa upah. Utang itu dipotong dari kewajiban kerjamu.”
+Qian menatap daftar itu. “Mengapa saya dipilih?”
 
-Qian memandang angka di buku besar. Seratus delapan puluh keping perunggu. Ia tahu jumlah itu bukan sesuatu yang bisa dibayar dengan mudah, terlebih jika ia tidak menerima upah selama sepuluh tahun.
+“Tubuhmu kuat, catatan kerjamu baik, dan kamu tidak memiliki keluarga yang dapat menolak penugasan.”
 
-“Apakah saya boleh menolak?”
+Jawaban itu disampaikan tanpa keraguan. Yan tidak menganggapnya sebagai penghinaan. Baginya, alasan tersebut cukup untuk memilih seorang anak dari tambang.
 
-Tuan Zhou tidak menjawab. Ia hanya mencelupkan kuas ke dalam tinta.
+Tuan Zhou, juru tulis tambang, membuka buku besar. Lelaki kecil berusia akhir lima puluhan itu mengenakan jubah cokelat kusam. Kacamatanya retak di sudut kiri dan jari-jarinya dipenuhi noda tinta. Ia jarang berbicara keras, tetapi seluruh buruh tahu bahwa angka dalam bukunya dapat menentukan jatah makan dan tempat kerja.
 
-Qian menunggu beberapa saat. “Kalau saya menolak, apakah utang keluarga tetap menjadi tanggungan saya?”
+“Utang keluarga Chen masih tercatat,” katanya. “Seratus delapan puluh keping perunggu.”
 
-“Utang tidak hilang hanya karena pekerjaanmu berubah,” jawab Tuan Zhou. “Nama yang tercatat sebagai penanggung harus membayar.”
+Qian memandangnya. “Saya sudah bekerja enam bulan untuk membayarnya.”
 
-“Kalau saya tidak menerima pilihan ini?”
+“Catatan pembayaran belum melunasi seluruh jumlah.”
 
-Tuan Zhou mengangkat mata dari buku. Tatapannya tidak marah dan tidak pula iba. “Kamu sudah tidak tercatat sebagai buruh harian setelah nama itu dimasukkan ke daftar sekte. Urusan penempatan bukan wewenang saya.”
+“Berapa yang sudah dibayar?”
 
-Jawaban itu tidak memberi jalan keluar. Qian memandang halaman buku yang terbuka. Di sana ada angka, nama, dan garis-garis yang menentukan jatah makan serta tempat kerja seseorang. Tidak ada kolom untuk menuliskan keberatan.
+Tuan Zhou membalik halaman, tetapi tidak menunjukkan buku itu. “Utang tersebut akan dipindahkan menjadi tanggungan pribadimu. Selama masa pelayanan, kamu tetap wajib membayar sesuai ketentuan sekte.”
 
-Yan Qingshan mendengar percakapan itu, tetapi tidak ikut campur. Ia berdiri di sisi meja sambil menggulung tali pengikat kertas. Dua murid yang mengikutinya menjaga jarak dari para buruh, seolah debu tambang dapat menempel hanya karena mereka berdiri terlalu dekat.
+“Jika saya menjadi murid, apakah utang itu akan dihapus?”
 
-Yan Qingshan menggulung kembali daftar seleksi. “Kamu berangkat ke markas sore ini. Hu Biao, siapkan pengganti untuk lorong cabang bawah di Shaft Tujuh. Tambang tidak boleh kehilangan tenaga kerja.”
+“Tidak.”
 
-“Baik, Tuan.”
+Qian memandang Yan. “Kalau saya menolak?”
 
-Tidak ada penjelasan lain. Tidak ada kesempatan untuk membicarakan utang, apalagi menawar syarat. Keputusan sudah ditulis dan semua orang di halaman itu bertindak seolah-olah keputusan tersebut tidak mungkin diubah.
+Yan menutup gulungan. “Namamu sudah dimasukkan dalam daftar calon murid luar. Keputusan penempatan berada di tangan sekte. Kamu boleh menyampaikan keberatan setelah tiba di markas.”
 
-Qian menoleh kepada Hu Biao. Ibu jari mandor itu kini terlipat di sisi tubuhnya. Cambuknya masih tergantung di sabuk.
+Qian mengerti bahwa ia tidak sedang ditawari pilihan yang bebas. Jika menolak, utang tetap ada. Jika menerima, ia akan meninggalkan tambang tetapi bekerja sepuluh tahun tanpa upah. Setidaknya di sekte ia dapat belajar pedang.
 
-Qian mengingat gerakan ibu jari itu. Ia juga mengingat angka dua jin yang selalu hilang, serta cambuk yang hampir menghantam punggungnya pagi tadi.
+Ia memandang dua murid yang berdiri di belakang Yan. Keduanya membawa pedang bersarung hitam. Salah seorang memiliki bekas luka memanjang di dagu. Murid itu memegang gagang pedang dengan tangan kiri, sementara tangan kanannya dibiarkan bebas. Qian memperhatikan posisi kakinya. Kaki kiri berada sedikit di depan, lutut tidak terkunci, dan berat tubuh tersebar seimbang.
 
-Lalu ia memandang nama sendiri pada daftar yang sudah disiapkan sebelum hari dimulai.
+Gerakan itu sederhana, tetapi berbeda dari cara para buruh berdiri.
 
-Selama enam bulan, ia mengira bekerja lebih keras akan memberinya jalan keluar dari tambang. Catatan terbaik akhirnya membawanya ke Sekte Lingjian, tetapi utang keluarganya ikut dibawa. Sepuluh tahun tanpa upah bukan kebebasan. Dan keputusan itu dibuat tanpa pernah menanyakan apakah ia bersedia.
+“Jika saya ikut, kapan latihan dimulai?” tanya Qian.
 
-Di hadapannya, para buruh kembali mengantre untuk menimbang keranjang. Hu Biao sudah memanggil nama berikutnya. Tuan Zhou menunduk pada buku besarnya. Yan Qingshan menyimpan gulungan daftar ke dalam lengan jubah.
+“Besok pagi setelah tiba di markas.”
 
-Qian berdiri dengan telapak tangan terbalut kain berdarah.
+“Apakah saya akan diberi pedang?”
 
-Ia belum tahu apa yang menunggunya di Sekte Lingjian. Namun satu hal sudah jelas: namanya telah dipindahkan dari daftar buruh ke daftar sekte, sementara utang keluarganya tetap melekat padanya.
+“Pedang latihan. Bukan pedang pribadi.”
 
-Promosi itu bukan hadiah.
+Qian mengangguk. Ia tidak tersenyum. Ia tahu luka di bahu dan tangannya belum dirawat, dan ia belum tahu bagaimana kehidupan di sekte. Namun ia ingin belajar menggunakan pedang. Ia ingin memiliki kemampuan untuk melindungi dirinya sendiri ketika cambuk kembali diangkat ke arahnya.
 
-Itu hanya cara lain untuk mengikatnya.
+Yan memberi isyarat kepada salah satu murid. “Antarkan dia ke tempat tinggal sementara. Ia berangkat bersama rombongan sore ini.”
+
+Qian mengambil dua keping kayu nama orang tuanya dari balik baju. Pada satu keping tertulis Chen Shou, pada keping lain Liu Mei. Keduanya telah aus karena selalu bergesekan dengan kulit dadanya.
+
+Ia memasukkannya kembali ke balik baju, lalu mengambil keranjang kosong dan meletakkannya di dekat pagar.
+
+“Pak Geng?” tanyanya kepada seorang buruh yang baru kembali dari tempat tabib.
+
+“Sudah dibawa. Kakinya patah, tetapi masih sadar.”
+
+Qian mengangguk. Ia lega lelaki tua itu masih hidup, tetapi ia tidak dapat menjenguknya. Murid pengantar sudah menunggu di gerbang.
+
+Sebelum pergi, Qian menoleh sekali lagi ke timbangan. Hu Biao telah memanggil buruh berikutnya. Ibu jari kanannya kembali menekan batang pengatur. Jarum turun, dan seorang buruh muda menunduk tanpa berani berbicara.
+
+Qian mengingat gerakan itu. Ia juga mengingat cambuk yang mengenai bahunya.
+
+***
+
+Tempat tinggal sementara berada di bangunan kayu dekat jalan keluar tambang. Seorang murid memberikan pakaian bersih, sepasang sandal, dan kain untuk membalut luka. Tidak ada pedang yang diberikan. Qian membersihkan telapak tangan kanannya sendiri. Luka di dekat pangkal ibu jari cukup dalam dan masih mengeluarkan darah ketika ia menggerakkan jari.
+
+Murid pengantar melihatnya membalut tangan.
+
+“Jangan mengikat terlalu kencang. Kalau jari membengkak, kamu akan sulit menggenggam.”
+
+“Apakah latihan dimulai besok?”
+
+“Latihan dasar. Instruktur akan memeriksa kemampuan setiap murid sebelum menentukan kelompok.”
+
+“Apakah semua murid bisa belajar jurus pedang?”
+
+“Jika mereka bertahan cukup lama.”
+
+Murid itu tidak menjelaskan lebih jauh. Ia meletakkan sebuah mangkuk bubur dan pergi.
+
+Qian makan perlahan. Porsi itu lebih banyak daripada jatah makan tambang, tetapi ia tidak menghabiskannya sekaligus. Ia menyisakan sedikit untuk malam. Setelah itu ia duduk dekat pintu dan melihat jalan menuju markas Sekte Lingjian.
+
+Di luar, para buruh kembali masuk ke tambang. Mereka membawa palu, keranjang, dan lampu minyak. Besok pagi, orang lain akan bekerja di tempat Qian. Utang keluarga tetap tercatat atas namanya. Hu Biao tetap memegang timbangan. Tuan Zhou tetap menyimpan buku besar.
+
+Qian mengangkat tangan kanannya. Balutan putih menutupi telapak yang terluka. Ia mengepalkan jari perlahan. Rasa sakit membuat genggamannya tidak sempurna.
+
+Ia belum memiliki tenaga dalam, belum mengetahui satu pun jurus pedang, dan belum pernah memenangkan pertarungan. Jika ia ingin menjadi pendekar, ia harus memulai dari tubuh yang terluka dan latihan paling dasar.
+
+Menjelang sore, Yan Qingshan mengirim seorang murid untuk membawanya ke markas. Di gerbang tambang, Qian melihat gulungan daftar yang dibawa Yan sebelumnya. Ada dua nama yang tercatat berdekatan: nama Chen Qian di daftar murid luar dan nama keluarganya di buku utang.
+
+Satu nama membawanya menuju latihan pedang.
+
+Nama lainnya memastikan ia belum bebas.
+
+Qian mengikuti rombongan meninggalkan tambang. Di pinggangnya tidak ada pedang. Hanya dua keping kayu nama orang tuanya dan balutan pada tangan kanan.
+
+Besok pagi, ia akan berdiri di halaman latihan Sekte Lingjian untuk pertama kalinya.
+
+Ia belum tahu bahwa ujian pertamanya bukan menguasai jurus, melainkan bertahan ketika tubuhnya tidak mampu mengikuti tuntutan latihan.
+
+---
+
+*Bersambung — Bab 2: Dipilih Sekte*
