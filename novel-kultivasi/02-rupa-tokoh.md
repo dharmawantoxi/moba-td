@@ -1,6 +1,6 @@
 # Rupa Tokoh: LANGIT KEDUA
 
-> Panduan visual tertulis untuk semua tokoh yang sudah ada di bible dan Bab 1. Tidak ada gambar — rupa setiap tokoh sengaja ditulis sebagai prosa, agar hidup saat dibaca dan menjadi acuan konsisten bagi bab-bab berikutnya.
+> Panduan visual tertulis untuk tokoh yang telah ditetapkan. Tokoh yang hanya muncul dalam draf Bab 2–9 lama tidak lagi dianggap bagian dari kesinambungan aktif. Tidak ada gambar — rupa setiap tokoh sengaja ditulis sebagai prosa, agar hidup saat dibaca dan menjadi acuan konsisten bagi bab-bab berikutnya.
 >
 > Cepat-cepatan membaca: **garis tebal di bawah judul tokoh** adalah ciri yang selalu muncul kembali setiap kali tokoh itu tampil.
 
@@ -119,32 +119,3 @@ Keduanya tidak pernah muncul kembali sebagai tokoh hidup dalam cerita sesudah Ba
 
 ---
 
-## 11. Guo Ping
-
-**Murid luar dari Tieyuan yang bahunya lebar dan bicaranya langsung.**
-
-Guo Ping berumur lima belas tahun. Tubuhnya lebih besar daripada Chen Qian, bahunya lebar, lengannya kuat oleh kerja ladang, bukan kerja tambang. Wajahnya bulat dengan pipi yang masih muda, alisnya tidak tebal, dan matanya jernih seperti anak desa yang belum banyak berbohong. Rambut hitamnya dipotong pendek dan selalu terlihat terburu-buru. Pakaian murid luarnya sama seperti pakaian Qian, tetapi di tubuh Guo Ping pakaian itu terlihat lebih pas karena badannya lebih besar. Ia adalah anak pertama yang berbicara baik kepada Qian di barak murid luar, dan ia memperingatkan Qian dengan cara yang sama langsungnya seperti ia berbicara.
-
-## 12. Fang Lie
-
-**Pengurus halaman murid luar dengan rahang keras dan alis tebal.**
-
-Fang Lie adalah lelaki pertengahan umur yang mengatur tugas harian murid luar Sekte Lingjian. Rambutnya disanggul hitam. Jubah abu-abu sektenya selalu rapi, dan sabuk kain cokelatnya selalu terikat kencang. Rahangnya keras, alisnya tebal, dan tangannya kurus tetapi kuat. Ia bukan guru pedang. Ia adalah orang yang memastikan semua murid luar makan, bekerja, dan tidak kabur. Fang Lie menilai orang pertama kali dari kejujurannya: anak yang berbohong di hari pertama akan selalu ia awasi.
-
-## 13. Fang Zheng
-
-**Instruktur murid luar berjenggot pendek beruban yang mengajar dengan tongkat kayu.**
-
-Fang Zheng adalah instruktur latihan murid luar. Ia lebih tua daripada Fang Lie. Jenggot pendeknya sudah beruban. Matanya tajam dan tenang. Ia selalu membawa tongkat kayu untuk mengetuk kaki atau pergelangan murid yang salah posisi. Ia tidak berteriak dan tidak memuji berlebihan. Gerakannya sendiri lambat, bersih, dan tepat — ia memperagakan Jurus Pertama Pedang Lingjian dengan pedang kayu seolah pedang itu pedang asli. Murid luar menghormatinya bukan karena takut, melainkan karena ia tidak pernah mengajarkan sesuatu yang tidak bisa ia lakukan sendiri.
-
-## 14. He Yong
-
-**Murid luar senior bertubuh tinggi kurus yang matanya sempit dan selalu mengantuk.**
-
-He Yong berumur tujuh belas tahun dan sudah setahun menjadi murid luar. Tubuhnya tinggi dan kurus, wajahnya panjang, dan matanya sempit sehingga ia terlihat selalu mengantuk, padahal ia selalu memperhatikan semua orang. Rambutnya diikat asal-asalan. Pakaian murid luarnya yang abu-abu kebiruan selalu sedikit kusut. Ia gagal ujian murid luar dua kali, karena itu ia tidak bisa naik dan menjadi senior yang menindas murid baru. Kaki kirinya mempunyai luka lama di lutut; ia jarang menumpu berat di sana saat berbalik.
-
-## 15. Cheng Yu
-
-**Murid dalam sekte yang tinggi kurus, berwajah panjang, dan selalu menonton tanpa berbicara.**
-
-Cheng Yu adalah murid dalam Sekte Lingjian yang bertugas bergilir. Ia lebih tua daripada murid luar, bertubuh tinggi dan kurus. Wajahnya panjang, tulang pipinya jelas, dan dagunya tajam. Rambut hitamnya disanggul dengan pita hitam. Matanya tajam dan bergerak pelan dari satu orang ke orang lain, ia melihat orang satu per satu. Jubah murid dalamnya biru tua, tetapi sulaman perak di kerahnya lebih tipis daripada jubah Luo Tian. Pedang di pinggangnya polos dan tidak berhiaskan giok. Ia jarang berbicara. Cheng Yu mengawasi murid luar secara bergiliran karena tugas murid dalam, bukan karena perintah pribadi Luo Tian. Luo Tian tidak pernah memerintahkan Cheng Yu mengawasi Chen Qian sebelum Turnamen Tujuh Sekte. Pada Bab 6–7 Cheng Yu berkendara dengan kuda tunggang di antara kedua gerobak bijih sebagai penanggung jawab pengawalan.
