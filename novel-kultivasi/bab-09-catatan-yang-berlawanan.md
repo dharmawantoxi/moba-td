@@ -48,6 +48,8 @@ Fang Lie mengamati wajahnya. “Jadi ada bagian yang kamu akui dan ada bagian ya
 
 Fang Lie mengambil kuas. “Ceritakan lagi urutannya. Jangan menambahkan dugaan. Mulai ketika bijih diturunkan.”
 
+Sebelum mulai menjelaskan, ia memastikan bahwa ia tidak sedang diminta mengulang seluruh perjalanan. Peristiwa di jalan, luka pengemudi, dan gerobak yang hampir tergelincir telah dicatat Cheng Yu. Persoalan yang sedang diperiksa hanya kejadian di tempat penimbangan dan tindakan Qian ketika kertas serah hendak ditandatangani. Ia menarik napas perlahan, lalu menyusun keterangannya berdasarkan urutan yang benar-benar ia ingat.
+
 Qian menjelaskan bahwa buruh gudang memindahkan karung dari gerobak ke tempat penimbangan. Ia berdiri di dekat sisi timbangan karena bertugas mengawasi barang. Setelah beberapa karung ditimbang, ia melihat jarum menunjukkan angka tertentu. Penerima bijih kemudian menekan batang pengatur dengan ibu jari. Jarum bergerak dan angka pada timbangan berkurang. Ketika tekanan dilepaskan, jarum kembali bergerak.
 
 Ia melanjutkan bahwa penerima bijih menuliskan jumlah yang lebih rendah pada kertas serah. Qian meminta Cheng Yu memeriksa angka tersebut. Cheng Yu hendak menandatangani kertas, lalu Qian menahan lengan jubahnya dan menjelaskan perbedaan yang dilihatnya. Setelah Cheng Yu meminta penimbangan ulang, hasil kedua sesuai dengan angka sebelum batang ditekan.
