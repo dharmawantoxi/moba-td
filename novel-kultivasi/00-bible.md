@@ -237,3 +237,15 @@ Bab 1–9 versi sebelumnya dinyatakan sebagai draf lama dan harus ditulis ulang.
 - Chen Qian tidak boleh dibatasi pada kemampuan manusia biasa demi kesan realistis. Potensinya dapat berkembang luar biasa, tetapi tetap memiliki tahapan, harga, risiko, dan kesinambungan.
 - Konsekuensi fisik dan kehilangan tetap penting, tetapi tidak boleh menjadi alasan untuk mengerdilkan fantasi. Luka membatasi tindakan sesuai kondisinya; luka bukan larangan permanen untuk menghadirkan pertarungan dan keajaiban.
 - Setiap bab harus mempertahankan rasa takjub khas martial arts fantasy. Jangan mengganti inti cerita dengan administrasi, rutinitas, atau realisme sehari-hari.
+
+
+## 17. Sistem Tabib dan Pemulihan Fantasi
+
+Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada sistem dokter modern, rumah sakit modern, atau resep rutin bergaya pengobatan masa kini sebagai dasar penyembuhan. Perawatan dilakukan oleh **tabib** yang memahami aliran tenaga dalam, titik nadi, meridian, dan kondisi tubuh seorang praktisi bela diri.
+
+- Tabib dapat memeriksa aliran qi melalui nadi dan titik energi, menyalurkan tenaga dalam untuk menstabilkan luka, membantu pemulihan jaringan, atau mendeteksi gangguan meridian.
+- Ramuan dapat memakai tanaman spiritual, akar langka, sari mineral, serbuk binatang buas, cairan energi, dan bahan ajaib lain sesuai tingkat dunia.
+- Salep, pil, cairan pemulih, jarum nadi, teknik penyaluran tenaga, dan pusaka penyembuhan boleh digunakan. Setiap metode harus sesuai tingkat kemampuan tabib, kelangkaan bahan, serta kondisi pasien.
+- Penyembuhan tidak harus instan. Luka berat dapat membutuhkan beberapa tahap, bahan langka, atau tenaga dalam tabib. Namun jangan menjadikan cedera sebagai alasan berulang untuk meniadakan latihan, pertarungan, dan perkembangan fantasi.
+- Cedera Chen Qian harus ditangani dengan metode yang masuk akal di dalam dunia ini. Jangan menggambarkan perawatan utamanya sebagai sekadar mencuci luka, membalut kain, lalu menunggu seperti pengobatan modern biasa.
+- Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
