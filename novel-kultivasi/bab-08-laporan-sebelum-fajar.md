@@ -156,6 +156,8 @@ Fang Zheng mengambil tongkatnya dan menunjuk ke bangku di dekat serambi. “Dudu
 
 Qian duduk. Ia membuka ikatan pedang besinya dan meletakkannya di samping bangku. Telapak tangan kanannya masih terasa tertarik ketika ia menggerakkan jari, sedangkan luka di tulang keringnya berdenyut setiap kali kaki menyentuh tanah.
 
+Ia memeriksa kembali balutan di kaki. Kain bersih yang dipasang malam tadi mulai lembap di bagian tengah, tetapi tidak ada darah baru yang menembusnya. Ia tidak membuka ikatan itu karena Fang Zheng telah memeriksanya. Untuk sementara, ia harus menerima bahwa latihan kaki dan genggaman pedangnya belum dapat dilakukan dengan kekuatan penuh. Ia menggeser posisi duduk agar tulang kering kanan tidak menyentuh kaki bangku.
+
 Murid-murid lain mulai memenuhi halaman. Guo Ping datang dari arah barak dengan balutan baru di telapak tangan kanannya. Ia melihat Qian duduk di serambi, lalu menghampirinya.
 
 “Lukamu bertambah parah?”
