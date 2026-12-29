@@ -190,11 +190,11 @@ Besok, ia akan memegang pedang untuk pertama kalinya sebagai murid Sekte Lingjia
 
 Namun sebelum dapat belajar mengirim tenaga melalui bilah, ia harus membuktikan bahwa tubuhnya sanggup mengikuti latihan. Tangan kanannya terluka, utangnya belum berubah, dan namanya sudah tercatat sebagai Cadangan Tambang.
 
-Di luar barak, seseorang mengumumkan bahwa seluruh murid baru harus berkumpul di halaman sebelum matahari terbit. Pemeriksaan pertama akan dimulai dengan ujian keseimbangan di atas balok batu yang dipasang di atas kolam latihan.
+Di luar barak, seseorang mengumumkan bahwa seluruh murid baru harus berkumpul di lereng belakang sebelum matahari terbit. Pemeriksaan fisik pertama akan dimulai dengan lari pagi bersama Fang Zheng.
 
 Qian membuka mata.
 
-Ia belum pernah berlatih di atas air.
+Ia belum pernah berlari di jalur latihan sekte.
 
 ***
 
