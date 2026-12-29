@@ -8,20 +8,23 @@
 
 ## 1. Chen Qian
 
-**Wajah tampan anak tambang yang tertutup debu — dua keping kayu nama orang tuanya di dada kurusnya, kemeja kebesaran ayahnya, dan mata yang sudah terlalu tua untuk usianya.**
+**Remaja berwajah tampan dengan tubuh ramping yang mengeras karena kerja berat, rambut hitam sederhana, tatapan waspada, dan pakaian kerja kusam milik budak Lingjian.**
 
-Chen Qian terlihat lebih kecil daripada anak dua belas tahun pada umumnya. Tubuhnya kurus seperti ranting yang dipaksa memikul batu — bukan kurus lemah, melainkan kurus yang ototnya terbentuk dari kerja sebelum sempat terbentuk dari makanan. Bahunya belum lebar, tetapi garis lengannya keras dan berserabut, pergelangan tangannya mungil namun uratnya menonjol setiap kali ia mengangkat palu. Tangannya lebih tua daripada dirinya: telapak kapalan, buku-buku jari pecah-pecah oleh debu besi, dan kuku-kukunya pendek hitam karena tidak pernah cukup bersih sejak ia ingat.
+Chen Qian berusia empat belas tahun pada awal cerita. Ia telah menjadi budak Sekte Lingjian sejak kira-kira usia empat tahun. Ia tidak memiliki ingatan tentang orang tua, keluarga, atau tempat asalnya. Jangan menggambarkannya membawa benda kenangan keluarga, mengenakan pakaian warisan orang tua, atau mengingat tragedi keluarga. Seluruh pengalaman hidup yang dapat ia ingat berasal dari lingkungan perbudakan Lingjian.
 
-Chen Qian tampan. Bahkan pada usia dua belas tahun, bahkan dengan debu besi menempel di kulitnya dan kurang tidur membayangi matanya, tulang wajahnya tidak bisa menyembunyikan itu: dahi yang bersih dan lebar, alis hitam lurus yang agak tebal, mata gelap berbentuk panjang dengan sorot jernih yang jarang dimiliki anak seusianya, hidung mancung dengan garis tegas, dan bibir yang bentuknya jelas meski jarang membentuk senyum. Jika wajah itu dibersihkan, rambutnya disisir, dan pakaiannya tidak lagi kebesaran, siapa pun akan melihat seorang anak yang kelak akan menjadi pemuda yang sangat tampan — jenis ketampanan yang tajam, bukan manis. Debu tambang, rambut yang dipotong tidak rapi oleh pisau kerja, dan kemeja warisan yang kebesaran hanya menutupinya untuk sementara; ketampanan Qian tumbuh bersama tubuhnya, dan makin dewasa ia, makin sulit orang mengabaikannya.
-Matanya gelap dan sangat diam. Anak lain menatap orang yang berbicara kepadanya; Qian menatap *tangan* orang itu, posisi berdirinya, dan jalan keluar di belakang orang itu, seolah setiap percakapan adalah perhitungan risiko. Bibirnya jarang terbuka untuk hal yang tidak perlu. Ketika ia tersenyum — sangat jarang di Bab 1 — senyum itu membuat wajah tampannya justru terasa lebih berbahaya, karena senyumnya datang terlambat dan hanya di sudut mulut, seperti seseorang yang tidak sepenuhnya percaya senyum itu aman.
+Tubuhnya ramping dan padat karena bertahun-tahun melakukan pekerjaan fisik. Ia bukan anak yang sudah terlatih sebagai pendekar: kekuatan kerja tidak sama dengan kekuatan bela diri. Bahunya mulai terbentuk, lengan dan telapak tangannya memiliki kapalan, tetapi kelenturan, teknik, dan daya ledaknya masih terbatas. Wajahnya tampan dengan alis hitam tegas, mata gelap yang tenang dan waspada, hidung lurus, serta garis rahang yang mulai terlihat.
 
-Busana hariannya adalah satu setelan yang diwariskan: kemeja rami abu-abu kebesaran, lengan digulung tiga kali sampai siku, celana kain yang sudah ditambal di lutut dengan kain berwarna sedikit berbeda, dan sendal jerami yang diikat kawat tipis di satu sisi. Di lehernya, tali rami tua menggantungkan dua keping kayu bertuliskan nama ayah dan ibunya. Keping-keping itu bergoyang pelan mengikuti langkahnya dan berbunyi *tok… tok…* nyaris tak terdengar saat ia berjalan. Orang yang sudah mengenalnya tidak perlu melihat wajahnya: cukup dengar bunyi dua keping kayu itu di koridor barak.
+Ia jarang berbicara tanpa alasan. Saat berhadapan dengan orang lain, ia memperhatikan tangan, pijakan, jarak, dan jalan keluar. Sikap ini berasal dari pengalaman hidup sebagai budak yang harus membaca suasana untuk menghindari hukuman. Ia pragmatis, sulit percaya, dan tidak merasa wajib menolong semua orang. Namun, ia bukan sosok tanpa perasaan.
+
+Pada awal cerita ia mengenakan pakaian kerja sederhana yang disediakan untuk budak: kain kasar, warna kusam, dan alas kaki sederhana. Tidak ada dua keping kayu bertuliskan nama orang tua atau benda lain yang mengisyaratkan ingatan keluarga.
+
+### Chen Qian setelah menjadi murid luar
+
+Pada akhir Bab 35, Qian resmi dibebaskan dan menerima pakaian serta tanda pengenal murid luar. Tubuhnya masih ramping, belum memiliki postur pendekar matang. Perubahan terpenting adalah ia kini memiliki hak mengikuti latihan resmi dan akses terhadap sumber daya dasar. Ia tetap waspada dan belum mempercayai Lingjian sepenuhnya.
 
 ### Chen Qian dewasa, nanti
 
-Rupa anak itu tidak hilang; ia mengeras menjadi ketampanan seorang pendekar. Bahu yang tadinya kurus melebar oleh tahun-tahun jianghu. Wajah tampan yang dulu tertutup debu tambang menjadi bersih dan tegas — rahang mengencang, tulang pipi menonjol, mata gelap itu kini menilai untuk membunuh. Orang yang bertemu Chen Qian dewasa untuk pertama kali jarang langsung percaya bahwa pemuda tampan dan tenang itu pernah menjadi anak tambang berkemeja kebesaran dengan dua keping kayu di lehernya. Bekas hukuman di perutnya — tempat dantiannya dihancurkan — menjadi bagian tubuh yang tidak pernah ia tunjukkan kepada siapa pun. Pedang Eksekusi yang ia bawa kabur menjadi lebih akrab dengannya daripada kemeja warisan ayahnya. Tetapi siapa pun yang pernah melihat Qian kecil di mulut Shaft Tujuh akan mengenali pria dewasa itu dari satu hal: cara ia berdiri miring, selalu menyisakan jalan keluar di belakangnya.
-
----
+Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas penghancuran dantian sekitar Bab 100 menjadi luka permanen yang tidak ia perlihatkan sembarangan.
 
 ## 2. Xie San / Devan
 
@@ -119,3 +122,17 @@ Keduanya tidak pernah muncul kembali sebagai tokoh hidup dalam cerita sesudah Ba
 
 ---
 
+
+## Tokoh Era 1 yang Baru Ditetapkan
+
+### Gu Shouyuan
+
+**Tetua senior berwajah tenang, rambut mulai memutih, jubah sederhana berpotongan rapi, dan tatapan yang mengamati gerakan sebelum menilai orang.**
+
+Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia bukan pemimpin sekte dan tidak perlu digambarkan sebagai pendekar paling kuat. Penampilannya mencerminkan kedudukan dan pengalaman: gerakannya hemat, posturnya tegak, dan ia tidak perlu meninggikan suara untuk membuat murid memperhatikannya. Ia tegas, tenang, berintegritas, dan menilai kemampuan melalui pengamatan serta pengujian, bukan pujian kosong.
+
+### Pekerja Tua
+
+**Lelaki lanjut usia dengan tubuh yang telah melemah karena kerja, tetapi masih memiliki kuda-kuda dan kebiasaan bernapas teratur.**
+
+Nama dan rupa rinci pekerja tua belum dikunci. Ia pernah menjadi pengikut perguruan bela diri kecil ketika muda dan hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
