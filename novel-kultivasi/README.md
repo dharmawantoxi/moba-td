@@ -38,6 +38,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`08-redesain-era8.md`](./08-redesain-era8.md) | Audit rinci Bab 331–530 dan arah Era 8 baru |
 | [`09-sirkulasi-dan-konflik-jianghu.md`](./09-sirkulasi-dan-konflik-jianghu.md) | Mekanisme Sirkulasi Tanpa Pusat dan konflik Jianghu pertama: Sumpah Batu Hitam |
 | [`10-urutan-adegan-era8.md`](./10-urutan-adegan-era8.md) | Urutan adegan Era 8 yang fleksibel, dari pelarian hingga percobaan sirkulasi pertama |
+| [`11-audit-dramatik-era1-7.md`](./11-audit-dramatik-era1-7.md) | Audit daya tarik, tempo, pengulangan, konflik, karakter, dan fondasi Era 1–7 |
 
 ## Aturan penting proyek
 
