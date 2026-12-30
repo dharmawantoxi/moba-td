@@ -8,7 +8,7 @@ Ketiga era tidak perlu dibuang dan ditulis ulang dari nol. Premis serta beberapa
 
 ## Era 1 — Bab 1–35: fondasi karakter dan dua bakat
 
-<badge>Outline direvisi</badge>
+**Status: outline direvisi.**
 
 Temuan audit Era 1 telah ditindaklanjuti dalam roadmap. Perubahan utama: konflik budak memiliki tekanan antagonistik lokal melalui Ma Zhen; aksi bela diri fantasi hadir sejak awal melalui demonstrasi qi dan qinggong; adegan pengamatan/latihan diselingi pilihan sulit, bentrokan, cedera, serta konsekuensi; gejala meridian ditanam secara samar; dan jalur informasi menuju Gu Shouyuan dibuat eksplisit. Naskah bab belum ditulis ulang.
 
