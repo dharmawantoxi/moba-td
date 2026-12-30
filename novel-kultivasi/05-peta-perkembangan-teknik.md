@@ -1,5 +1,7 @@
 # Peta Perkembangan Teknik Chen Qian per Era
 
+> **Status revisable:** urutan teknik dan tahap penguasaan adalah rancangan sementara. Teknik boleh dihapus, digabung, diganti, dimatangkan lebih lambat, atau tidak pernah muncul jika tidak memberi identitas dan pengalaman dramatik yang kuat. Jangan menciptakan teknik hanya untuk mengisi daftar perkembangan.
+
 Dokumen ini mengatur urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia. Ia melengkapi `04-sistem-kultivasi-dan-teknik.md`; jika sebuah nama teknik masih disebut nama kerja, jangan menganggap nama tersebut sudah final. Urutan sebab-akibat dan syarat penguasaan lebih penting daripada memaksakan teknik muncul pada nomor bab tertentu.
 
 **Prinsip utama:** Qian tidak memperoleh teknik matang hanya karena melihatnya. Setiap perkembangan harus memperlihatkan sumber pengetahuan, percobaan, kegagalan, revisi, kebutuhan tubuh/qi, dan pengujian dalam pertarungan.
