@@ -233,3 +233,30 @@ Pembuka ini lebih banyak menampilkan kekerasan struktural Lingjian daripada pert
 **Putusan pembacaan pembaca:** pembuka sudah memiliki alasan yang cukup untuk diteruskan: tekanan hidup Qian, bakat yang belum matang, konflik dengan Ma Zhen, dan perubahan status yang diperoleh dengan harga. Kelemahan utamanya adalah bagian pemeriksaan pada Bab 3–4 berpotensi terasa administratif jika diperpanjang. Pada versi sekarang, hal itu masih dapat diterima dan tidak memerlukan pembongkaran struktur.
 
 **Status kerja:** lima bab pembuka layak dipertahankan sebagai draf kerja Era 1 setelah koreksi di atas. Belum kanon dan belum menutup seluruh pekerjaan Era 1 sampai pengguna menyetujui hasilnya. Era 2 tetap tertutup.
+
+## 11. Penyuntingan akhir bahasa dan kesinambungan
+
+Satu putaran akhir dilakukan pada seluruh draf lima bab setelah pembacaan pembaca dan audit silang. Tujuannya bukan mengubah struktur, melainkan menghapus sisa-sisa versi lama, memperbaiki ketepatan kalimat, dan memastikan urutan sebab-akibat serta penilaian terbaca jelas.
+
+### Koreksi yang benar-benar diterapkan
+
+1. **Menghapus sisa gambaran anak tambang.** Satu kalimat pembuka masih menyebut Qian belum cukup tinggi untuk mengangkat “keranjang batu”, padahal latar anak tambang telah dibatalkan. Kalimat itu diganti dengan pengalaman masa kecilnya sebagai budak; tidak ada lagi rujukan tambang dalam draf.
+2. **Memperbaiki urutan penilaian Bab 5.** Empat tahap kini konsisten: ketahanan dan keseimbangan; pengaturan napas; pengamatan rangkaian gerak; lalu pengenalan dasar senjata. Tidak ada lagi lompatan dari ujian pertama ke ujian ketiga.
+3. **Memperjelas waktu keputusan pemeriksaan.** Gu kini mengajukan agar Qian tidak dijatuhi hukuman sebelum Dewan menilai hasil pemeriksaan, bukan sebelum pemeriksaan yang sebenarnya sudah selesai.
+4. **Memperhalus beberapa kalimat tindakan.** Bunyi serat tali, gerak pekerja tua melepaskan lengannya, dan pengulangan deskripsi jari saat memeriksa tali diperbaiki atau dihapus.
+5. **Memadatkan satu transisi administratif.** Kalimat yang mengulang bahwa nasib Qian berada di tangan Dewan dihapus karena adegan berikutnya langsung memperlihatkan sidang.
+6. **Memperbarui keterangan status draf.** Penyuntingan bahasa dan kesinambungan telah dilakukan, tetapi struktur lima bab tetap fleksibel dan belum menjadi kanon.
+
+### Pemeriksaan akhir
+
+- Usia Qian, masa pembelian dan perbudakan, serta ketiadaan ingatan tentang keluarga tetap konsisten.
+- Tidak ada lagi sisa latar tambang, keluarga yang dibunuh Lingjian, utang keluarga, atau dendam keluarga.
+- Luka telapak kanan tetap berulang secara kausal: terjadi saat kecelakaan, terbuka kembali saat Qian menahan tubuh, dirawat tabib, dan membatasi genggaman pedang.
+- Cedera bahu kiri dan rusuk kanan memengaruhi pekerjaan, perkelahian, dan penilaian; pemulihannya tidak instan.
+- Bakat pengamatan tetap berupa kemampuan membaca sebagian hubungan gerak, bukan menyalin jurus atau mengetahui nama dan asal teknik.
+- Qian tetap kalah dari murid luar; tidak memperoleh teknik bernama, penguasaan qi, atau kemenangan tersembunyi.
+- Kesaksian pekerja tua, pemeriksaan Duan Rui, kewenangan Gu, keputusan Dewan, pembebasan, dan penerimaan murid luar tetap berada dalam urutan yang dapat dipahami.
+- Bab 3–4 tetap bagian paling lambat, tetapi tidak ditambah atau dipanjangkan. Informasi pemeriksaan yang diperlukan dipertahankan; laporan dan sidang tambahan tidak ditambahkan.
+- Bab 4 dan 5 tetap terpisah karena pembebasan dan penerimaan murid adalah dua keputusan berbeda.
+
+**Putusan penyuntingan akhir:** draf lima bab cukup rapi untuk diajukan kepada pengguna sebagai versi kerja Era 1. Tidak ditemukan alasan untuk membangun ulang pembuka atau menambah pertarungan demi aksi. Draf masih belum kanon; persetujuan pengguna tetap diperlukan. Pekerjaan Era 1 secara keseluruhan belum dinyatakan selesai, dan Era 2 tetap tertutup.
