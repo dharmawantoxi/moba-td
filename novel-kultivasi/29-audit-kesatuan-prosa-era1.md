@@ -58,7 +58,8 @@ Pada tahap awal, sepuluh unit yang telah ditulis disusun ulang menjadi lima bab 
 | Bab 3 | Tanda Merah dan Tongkat Hitam | 2.777 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
 | Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.677 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
 | Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.419 | Gu memeriksa dan menguji pengamatan Qian |
-| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.496 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan; keputusan Dewan belum terjadi |
+| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.498 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
+| Bab 7 | Keputusan dan Hak untuk Memulai | 2.594 | Keputusan Dewan, pembebasan, dan penerimaan sebagai murid luar |
 
 Angka adalah hitungan draf terbaru saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Bab 7 bertambah setelah penutup diperkuat dengan verifikasi status Qian di pintu tempat tinggal murid luar. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan.
 
