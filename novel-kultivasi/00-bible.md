@@ -330,3 +330,16 @@ Qian kalah secara tegas dari Xu Cheng pada Bab 44. Ia kemudian mengalami ketidak
 Misi pengawalan Bab 56–64 menjadi pengalaman hidup-mati pertama Qian di luar sekte. Ia terluka, memilih mempertahankan peti dan menyelamatkan anggota rombongan yang terluka alih-alih mengejar seorang tawanan, dan pilihan tersebut menimbulkan kerugian serta penilaian yang terbelah. Dalam pertukaran bela diri Yunjin pada Bab 65–70, Pei Zhaolin mengungguli Qian dalam uji tanding; adaptasi Qian dalam simulasi kelompok tidak menghapus kekalahan itu.
 
 Pada akhir Bab 75, Qian baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi. Ia memiliki dasar pedang Lingjian, kendali qi dasar, pengalaman pertarungan nyata, dan rangkaian tiga langkah yang belum matang. Ia belum mengetahui struktur meridiannya, belum mengembangkan metode kultivasi sendiri, dan belum memiliki ambisi matang untuk menjadi pendekar terkuat. Luo Tian tidak memberi perhatian pribadi kepada Qian sebelum final turnamen pada Era 5.
+
+
+## Kanon Struktur Era 3 (Bab 76–120)
+
+Era 3 berlangsung di Qinghe dan berpusat pada satu rangkaian konflik lokal: pengalihan muatan barang, pencurian manual warisan Perguruan Batu Sela, perpecahan internal perguruan, kerja sama mantan murid Duan He dengan broker He Shun, dan pelelangan tersembunyi. He Shun hanya broker regional, bukan pengendali organisasi besar. Duan He pernah memperoleh akses sah untuk mempelajari sebagian teknik Batu Sela, tetapi mencuri manual fisik dan menjualnya tanpa hak. Keluhannya mengenai pembagian sumber daya memiliki dasar, tetapi tidak membenarkan pengalihan muatan dan pengorbanan pengangkut.
+
+Qian terlibat melalui kontrak pengawalan dan imbalan. Tang Mu ikut untuk urusan dagangnya sendiri, bukan sebagai pengikut tetap. Qian tidak mempelajari atau menggunakan teknik eksklusif Batu Sela. Pengamatan terhadap gerak lawan tidak memberinya nama, asal, manual lengkap, atau metode qi.
+
+Tiga Langkah Pemutus Irama diberi nama pada Bab 109 setelah prototipe Era 2 gagal menghadapi Duan He. Prinsipnya bukan tiga serangan wajib: Qian menguji garis serang, mengubah sudut atau tempo, lalu memanfaatkan celah yang benar-benar terbuka. Teknik diuji secara terbatas pada Bab 110 dan dipatahkan oleh pengguna tombak yang menjaga jarak pada Bab 117. Teknik tetap eksperimental dan bukan jurus pamungkas.
+
+Qian mengalami patah tulang rusuk dan cedera lengan pada Bab 97. Perawatan Shen Yao memakai tenaga dalam dan ramuan spiritual; pemulihan memengaruhi latihan serta kemampuan bertarung beberapa bab. Shen Yao mendeteksi respons qi yang tidak seragam, tetapi menganggapnya mungkin akibat cedera. Catatan tua yang ditunjukkan pada Bab 119 hanya menyebut variasi bawaan jalur meridian secara terpotong; tidak mengidentifikasi Jaringan Meridian Tiga Arus dan tidak memberi metode kultivasi baru.
+
+Pada akhir Bab 120, Qian kehilangan kesempatan memperoleh imbalan, seorang pengawal karavan tewas, Tang Mu kehilangan peluang kontrak dagang, dan He Shun menghilang. Qian kembali menuju Lingjian untuk seleksi berikutnya. Ia mulai menginginkan kekuatan lebih besar karena menyadari keterbatasannya, tetapi belum memiliki ambisi matang menjadi pendekar terkuat. Era 3 berakhir di Qinghe dan Era 4 dimulai dengan perjalanan pulang.
