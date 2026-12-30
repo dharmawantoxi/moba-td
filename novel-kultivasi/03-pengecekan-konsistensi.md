@@ -492,3 +492,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Kelompok mencapai rumah singgah pertama; pos timbang lama dan pos penanda belum diperiksa.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 25 tercatat di `58-audit-pembacaan-prosa-era2-bab25.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 31. Pemeriksaan tambahan prosa Era 2 — Bab 26
+
+- [ ] Bab 26 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Kelompok meninggalkan gerobak dan muatan di rumah singgah; petugas perlengkapan tetap menjaganya.
+- [ ] Jalur utara memiliki bagian saluran air yang runtuh; gerobak belum dibawa melewati bagian itu.
+- [ ] Pos timbang lama masih digunakan warga tiga desa; Xu Da menjaga tempat dan Nyonya He mengurus catatan.
+- [ ] Zhou meminta izin dan menjelaskan tujuan pemeriksaan; tidak ada penggeledahan paksa atau pengambilan barang.
+- [ ] Nyonya He mengizinkan pemeriksaan terbatas dan membatasi penyalinan nama warga yang tidak terkait.
+- [ ] Buku utama tidak memuat catatan Lingjian untuk tanggal yang dicari; lembar harian tidak tersedia.
+- [ ] Tanda dua garis silang berarti barang dipindahkan ke kendaraan lain, bukan diterima pemilik akhir.
+- [ ] Keterangan Xu Da tentang orang bermantel abu-abu hanya menyangkut pertanyaan penitipan peti beberapa pekan sebelumnya; ia tidak melihat peti dan tidak mengenali orang itu.
+- [ ] Peti ketiga belum ditemukan dan tidak ada pihak yang terbukti bertanggung jawab.
+- [ ] Bekas roda baru dekat saluran air belum diketahui asal dan tujuannya; jangan langsung dikaitkan dengan peti ketiga.
+- [ ] Qian menulis dengan tangan kiri dan berhenti ketika pangkal ibu jari terasa tegang.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 26 tercatat di `59-audit-pembacaan-prosa-era2-bab26.md`; nilai model bukan pengganti uji pembaca manusia.
