@@ -280,3 +280,25 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Bab 71–73 menguji aspek yang berbeda dan tidak menjadi rangkaian duel berulang tanpa fungsi baru.
 - [ ] Akhir Bab 75 hanya menempatkan Qian dalam daftar awal seleksi; ia belum menjadi wakil resmi Lingjian.
 - [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
+
+
+## Pemeriksaan Khusus Outline Revisi Era 3
+
+- [ ] Bab 76 dimulai setelah Qian masuk daftar awal seleksi pada Bab 75; ini bukan perjalanan pertamanya keluar Lingjian.
+- [ ] Tang Mu ikut karena urusan dagangnya sendiri di Qinghe, bukan menjadi pengikut tetap Qian.
+- [ ] Pengalihan muatan, peti Batu Sela, perpecahan perguruan, pencurian manual oleh Duan He, broker He Shun, dan rumah lelang merupakan satu rantai sebab-akibat.
+- [ ] He Shun hanya broker lokal dan tidak mengendalikan seluruh Jianghu atau organisasi besar.
+- [ ] Duan He pernah mempelajari sebagian teknik Batu Sela secara sah, tetapi pencurian manual fisik dan penjualannya tidak sah.
+- [ ] Qian tidak mempelajari atau menggunakan teknik eksklusif Batu Sela. Pengamatan tidak memberinya nama, manual, asal, atau mekanisme qi.
+- [ ] Qian mengetahui identitas Duan dari penjelasan Zhou Kuan dan ciri yang ditunjukkan, bukan dari tebakan atau kemampuan ajaib.
+- [ ] Penyergapan, pengepungan, bentrokan dengan Duan, dan kekacauan rumah lelang memiliki tujuan dan akibat berbeda; jangan menambahkan duel hanya untuk memamerkan senjata.
+- [ ] Cedera Bab 97 berupa patah tulang rusuk dan cedera lengan; pemulihan Bab 98–100 membatasi latihan dan pertarungan.
+- [ ] Shen Yao mendeteksi respons qi tidak seragam tetapi tidak mengidentifikasi Jaringan Meridian Tiga Arus.
+- [ ] Tiga Langkah Pemutus Irama berasal dari prototipe Era 2, diberi nama pada Bab 109, diuji terbatas pada Bab 110, dan dipatahkan oleh lawan berjaga jarak pada Bab 117.
+- [ ] Teknik Qian bukan salinan teknik Batu Sela, teknik Duan, atau teknik lawan lain.
+- [ ] Tawaran He Shun pada Bab 114 dipicu oleh pengamatan spesifik Qian yang didengar langsung; He Shun bertanya langsung dan tidak mengetahui bakat Qian secara ajaib.
+- [ ] Kerugian Bab 118 nyata: muatan tidak kembali, seorang pengawal tewas, Tang Mu kehilangan peluang kontrak, Qian kehilangan imbalan, dan He Shun menghilang.
+- [ ] Catatan Bab 119 hanya menyebut variasi meridian secara terpotong; tidak mengidentifikasi kondisi Qian atau memberi metode kultivasi baru.
+- [ ] Akhir Bab 120 menumbuhkan keinginan Qian memperoleh kekuatan lebih besar, bukan ambisi matang menjadi pendekar terkuat.
+- [ ] Era 3 berakhir di Qinghe; Era 4 dimulai dengan perjalanan pulang menuju Lingjian.
+- [ ] Luo Tian tidak memberi perhatian pribadi kepada Qian sebelum kemenangan final atas Shen Qingyuan di Era 5.
