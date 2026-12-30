@@ -24,12 +24,12 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 
 **Hasil akhir:** Qian bebas dan diterima sebagai murid luar. Ia memiliki dasar tubuh, napas, pijakan, dan kesadaran awal terhadap qi, tetapi belum menguasai ilmu pedang resmi, belum memakai qi dalam pertarungan, dan belum memiliki teknik pribadi bernama. Ia belum bercita-cita menjadi pendekar terkuat. Pekerja tua tetap memiliki nasib dan pilihan sendiri; pembebasan Qian tidak otomatis membebaskan orang lain.
 
-**Batas status:** struktur dan sebab-akibat Era 1 sudah dirancang. Prosa bab baru belum ditulis atau diuji; naskah Bab 1 lama tetap nonaktif karena premisnya berbeda. Era 2 belum dibuka untuk redesain sampai rancangan Era 1 disetujui dan diuji saat penulisan adegan.
+**Batas status:** struktur dan sebab-akibat Era 1 sudah dirancang. Prosa bab baru belum ditulis atau diuji; naskah Bab 1 lama tetap nonaktif karena premisnya berbeda. Struktur Era 2 kini telah lulus audit internal dan siap diterjemahkan menjadi prosa; kelulusan ini tidak mengunci naskah atau menghapus kebutuhan audit setelah penulisan.
 
 
 ### Era 2: Jalan Pedang dan Darah
 
-**Status: redesain struktural dibuka setelah Era 1 lulus pembacaan internal model sebagai pembaca.** Struktur pengganti dan alasan perubahan tercatat dalam [38-audit-dan-redesain-struktural-era2.md](./38-audit-dan-redesain-struktural-era2.md). Outline lama bukan lagi urutan bab yang mengikat. Tidak ada jumlah bab atau rentang nomor bab yang ditetapkan; rangkaian dapat dipadatkan, diperpanjang, atau digabung sesuai kebutuhan cerita.
+**Status: struktur kerja lulus audit internal dan siap masuk tahap prosa.** Alasan perubahan, rincian adegan, dan putusan pembaca tercatat dalam [38-audit-dan-redesain-struktural-era2.md](./38-audit-dan-redesain-struktural-era2.md), [39-peta-urutan-adegan-era2.md](./39-peta-urutan-adegan-era2.md), dan [40-putusan-audit-struktur-era2.md](./40-putusan-audit-struktur-era2.md). Outline lama bukan lagi urutan bab yang mengikat. Tidak ada jumlah bab atau rentang nomor bab yang ditetapkan; rangkaian dapat dipadatkan, diperpanjang, atau digabung sesuai kebutuhan cerita.
 
 **Titik awal:** Qian telah menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Era 2 tidak mengulang pendaftaran atau penyerahan tanda. Ia langsung masuk ke kehidupan murid luar, belajar aturan latihan, dan mulai mempelajari pedang Lingjian secara resmi. Ia masih memiliki luka telapak kanan yang membatasi genggaman, belum menguasai jurus, dan baru merasakan qi secara samar.
 
