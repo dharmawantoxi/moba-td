@@ -664,3 +664,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Gerobak dan muatan tetap aman di rumah singgah di bawah penjagaan Wei Shun dan petugas perlengkapan.
 - [ ] Tidak ada kemajuan kultivasi, teknik pribadi bernama, atau kemenangan Qian.
 - [ ] Audit pembacaan internal Bab 34 tercatat di `67-audit-pembacaan-prosa-era2-bab34.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+## 40. Pemeriksaan tambahan prosa Era 2 — Bab 35
+
+- [ ] Bab 35 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Laporan pemeriksaan Beili diserahkan kepada petugas Balai Tugas Gao Ren; tidak ada jawaban instan tentang peti ketiga atau lembar harian.
+- [ ] Perkara peti ketiga dan lembar harian tetap terpisah dari pemeriksaan Pos Penghubung Beili.
+- [ ] Gerobak dan muatan diperiksa bersama Wei Shun sebelum kelompok pulang; tidak ada kehilangan baru.
+- [ ] Qian kembali ke Lingjian bersama kelompok dan memeriksakan telapak kanan kepada tabib.
+- [ ] Tabib hanya mengizinkan genggaman ringan dan latihan pijakan tanpa benturan; tekanan berulang tetap dilarang.
+- [ ] Qian tidak mencoba mempraktikkan gerakan Fang di jalan atau menggunakan sarung pedang untuk menahan serangan.
+- [ ] Han Zhenyu mengajarkan pijakan, perpindahan berat, jarak, dan perubahan sudut melalui latihan dasar yang sah.
+- [ ] Latihan tongkat dilakukan perlahan dan terkendali; Qian tidak menjalani duel atau pertarungan sungguhan.
+- [ ] Qian salah membaca gerak bahu yang dihentikan sebagai serangan yang akan diteruskan; ia kehilangan pijakan dan terkena sentuhan tongkat.
+- [ ] Qian berhasil menjaga posisi pada satu percobaan terbatas, tetapi tidak melakukan serangan balasan dan belum membuktikan kemampuan itu dalam pertarungan.
+- [ ] Pengamatan Qian tidak menjadi penyalinan teknik eksklusif Fang; Han menegaskan bahwa yang dipelajari adalah prinsip dasar kurikulum.
+- [ ] Tidak ada kemajuan kultivasi, pelepasan qi tempur, teknik pribadi bernama, atau kemenangan Qian.
+- [ ] Kekakuan pangkal ibu jari kanan tetap menjadi batas; Qian berhenti ketika rasa kaku muncul.
+- [ ] Audit pembacaan internal Bab 35 tercatat di `68-audit-pembacaan-prosa-era2-bab35.md`; nilai model bukan pengganti uji pembaca manusia.
