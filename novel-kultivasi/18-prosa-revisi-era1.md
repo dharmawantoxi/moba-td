@@ -363,7 +363,7 @@ Tabib membungkus telapak Qian dengan kain bersih. Ikatan dibuat melingkari perge
 
 "Jangan tidur menindih bahu itu."
 
-Qian mengangguk.
+Qian mengangkat bahu kirinya sedikit, lalu segera menurunkannya karena gerakan itu menimbulkan nyeri.
 
 Tabib menuliskan nama dan jenis perawatan pada potongan kayu tipis, kemudian menyerahkannya kepada petugas di luar. "Bawa catatan ini kepada pengawas. Kalau ia memerintahkan anak ini mengangkat beban berat, ia harus tahu akibatnya."
 
@@ -441,7 +441,7 @@ Petugas menghentikan kuas. "Apakah ada orang lain yang mendengar peringatan itu?
 
 Qian tahu pertanyaan itu akan datang.
 
-Ia dapat mengatakan tidak. Ia dapat membiarkan petugas menulis bahwa hanya dirinya yang mengetahui kondisi tali. Deng Shun mungkin tetap aman dari pemeriksaan, tetapi catatan Ma Zhen akan berdiri tanpa bantahan. Qian akan menanggung kerusakan dan kehilangan jatah kerja.
+Ia dapat mengatakan tidak. Ia dapat membiarkan petugas menulis bahwa hanya dirinya yang mengetahui kondisi tali. Deng Shun mungkin tetap aman dari pemeriksaan, tetapi keterangan Ma Zhen akan menjadi satu-satunya dasar perkara. Qian akan menanggung kerusakan dan kehilangan jatah kerja.
 
 Ia memandang pintu gudang. Deng Shun tidak ada di sana.
 
@@ -1051,7 +1051,7 @@ Qian tetap berdiri.
 
 Deng mengikat ulang kainnya. "Aku akan meminta pemeriksaan besok jika bengkaknya tidak turun. Aku tidak perlu kamu mengambil keputusan untukku."
 
-Qian mengangguk. "Baik."
+Qian menjawab singkat. "Baik."
 
 Deng mengangkat wajah. "Potongan tali itu kamu serahkan?"
 
@@ -1290,7 +1290,7 @@ Qian memandang pekerja itu, kemudian melihat catatan di tangan petugas. Ia dapat
 
 Petugas menulis jawaban itu. "Aku akan meminta keterangan Ma Zhen dan pekerja yang melihat kejadian. Jangan kembali ke halaman belakang sebelum tabib mengizinkan."
 
-Qian mengangguk.
+Qian menerima perintah itu tanpa membantah.
 
 Petugas itu pergi bersama saksi. Pekerja tersebut masih tidak menatap Qian. Ia telah melapor, tetapi belum tentu bersedia memberi keterangan lebih jauh.
 
@@ -1304,7 +1304,7 @@ Di depan bangunan pekerja, Deng Shun sedang duduk dengan lutut kanan diluruskan.
 
 "Ma Zhen?" tanyanya.
 
-Qian mengangguk.
+"Ya," jawab Qian.
 
 Deng menghela napas. "Apa yang terjadi?"
 
@@ -2447,7 +2447,7 @@ Deng berjalan menuju halaman belakang. Qian membiarkannya pergi.
 
 ### Harga Tenaga Kerja
 
-Gu Shouyuan membaca ringkasan pemeriksaan untuk kedua kalinya.
+Gu Shouyuan membaca ringkasan pemeriksaan yang baru diterimanya.
 
 Di hadapannya, Han Zhenyu berdiri dengan kedua tangan di belakang punggung. Laporan Balai Urusan Dalam telah mencatat kondisi tali, tanda kapur merah, perintah Ma Zhen, pilihan ganjal Qian, serta pemukulan di halaman belakang. Keterangan para pekerja tidak sepenuhnya sama, tetapi bagian pentingnya saling menguatkan.
 
