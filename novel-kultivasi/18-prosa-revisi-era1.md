@@ -2582,7 +2582,7 @@ Qian mengangguk. "Saya mengerti."
 
 Ia mengikuti petugas menuju Balai Pengajaran.
 
-Gu Shouyuan menunggu di ruang yang sama tempat Qian diuji. Kali ini Han Zhenyu tidak berdiri di dekat meja. Seorang pejabat Balai Urusan Dalam duduk di sisi lain. Lelaki itu berusia sekitar lima puluh tahun, berwajah panjang dengan rambut kelabu yang disisir rapi. Jubah cokelatnya bersih, dan sebuah papan catatan diletakkan di atas lututnya. Ia tidak membawa senjata.
+Gu Shouyuan menunggu di ruang yang sama tempat Qian diuji. Kali ini Han Zhenyu tidak berdiri di dekat meja. Seorang tetua pengelola Balai Urusan Dalam duduk di sisi lain. Lelaki itu berusia sekitar enam puluh tahun, berwajah panjang dengan rambut putih keabu-abuan yang disisir rapi. Jubah cokelatnya bersih, dan sebuah papan catatan diletakkan di atas lututnya. Ia tidak membawa senjata.
 
 "Chen Qian," kata Gu. "Duduk."
 
