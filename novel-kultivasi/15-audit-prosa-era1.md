@@ -1,4 +1,4 @@
-# Audit Prosa Era 1 — Langit Kedua
+# Audit Prosa Era 1 — Audit Historis Prototipe Lima Bab — Langit Kedua
 
 > **Status: pembacaan akhir dari sudut pengalaman pembaca selesai; draf tetap belum kanon.** Dokumen ini menilai rangkaian dalam `14-uji-prosa-pembuka-era1.md` dari awal sampai akhir, termasuk pemeriksaan silang terhadap Bible, rupa tokoh, konsistensi, redesain, dan uji kelayakan Era 1. Audit tidak otomatis mengesahkan prosa sebagai naskah kanon atau final.
 
