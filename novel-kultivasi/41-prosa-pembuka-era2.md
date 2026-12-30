@@ -4332,3 +4332,242 @@ Di dalam laporan, ada satu hal yang sudah jelas: pos penanda tidak berfungsi seb
 Mereka telah menemukan kerusakan, bukan pelaku.
 
 Dan selama pos itu tidak dapat memberi tanda, jalan utara tetap berjalan tanpa peringatan yang seharusnya diterimanya.
+
+
+## Bab 29 — Orang yang Membawa Gulungan Tali
+
+Pagi berikutnya, Zhou tidak mengirim siapa pun ke jalan menurun.
+
+Ia lebih dahulu meminta pengelola rumah singgah menunjukkan arah dusun yang biasa dilalui pedagang dan pengangkut hasil kebun. Setelah mencocokkan keterangan itu dengan peta, ia mengutus seorang pelayan rumah singgah untuk mengantar pesan singkat kepada kepala dusun. Pesan tersebut menyebutkan bahwa rombongan Lingjian sedang memeriksa jalur utara dan ingin berbicara dengan penjaga pos penanda, Han Du, mengenai pemeliharaan perangkat.
+
+“Kita tidak punya wewenang memaksa warga datang,” kata Zhou kepada kelompoknya. “Kita meminta bantuan kepala dusun. Jika Han Du bersedia menemui kita, kita dengarkan keterangannya. Jika tidak, kita laporkan keadaan pos dan menunggu arahan Balai Tugas.”
+
+Wei Shun menyilangkan tangan. “Kalau dia memang penjaganya, mengapa tidak berada di pos?”
+
+“Itu yang perlu kita tanyakan,” jawab Zhou. “Bukan kita putuskan sebelum mendengar.”
+
+Qian duduk di sisi meja, menyiapkan buku catatan. Ia tidak menulis dugaan tentang Han Du. Di halaman baru, ia mencatat waktu pengiriman pesan dan nama orang yang membawanya.
+
+Luo Peng memperhatikan. “Kamu selalu mencatat siapa yang membawa pesan?”
+
+“Zhou meminta catatan perjalanan dan laporan tetap jelas.”
+
+“Kalau begitu, jangan lupa mencatat siapa yang memakan bekal paling banyak.”
+
+Wei Shun mendengus. “Kalau itu dicatat, namamu akan memenuhi satu halaman.”
+
+Luo Peng tertawa, tetapi Zhou hanya mengingatkan mereka agar tidak membuang waktu. Mereka harus menunggu jawaban kepala dusun sebelum bergerak.
+
+Menjelang tengah hari, pelayan rumah singgah kembali bersama seorang pemuda yang membawa pesan dari kepala dusun. Han Du berada di dusun dan bersedia menemui rombongan di balai warga setelah urusannya selesai. Kepala dusun juga meminta agar pembicaraan dilakukan di hadapannya, karena pos penanda berada di jalur yang digunakan beberapa desa.
+
+Zhou menerima permintaan itu tanpa keberatan.
+
+Mereka berangkat dengan berjalan kaki. Gerobak tetap berada di rumah singgah. Wei Shun dan petugas perlengkapan tinggal menjaganya, sementara Luo Peng ikut bersama Zhou, Fang, dan Qian. Sebelum meninggalkan halaman, Fang memeriksa tangan Qian.
+
+“Masih kaku?”
+
+“Sedikit. Tidak bertambah sejak tadi malam.”
+
+“Kalau mulai sakit, katakan. Jangan menunggu sampai sulit menggenggam kuas.”
+
+Qian mengangguk.
+
+Dusun itu tidak jauh dari jalan utama, tetapi jalurnya melewati beberapa kebun dan rumah berpagar rendah. Orang-orang yang sedang bekerja berhenti sebentar untuk melihat pakaian rombongan. Sebagian memberi salam, sebagian kembali bekerja tanpa menyapa. Tidak ada yang menghalangi jalan mereka.
+
+Balai warga berupa bangunan kayu dengan atap genting tua. Di depannya terdapat bangku panjang dan dua tiang untuk menggantung pengumuman. Seorang lelaki berusia sekitar lima puluh tahun menunggu di ambang pintu. Tubuhnya sedang, rambutnya mulai memutih di pelipis, dan ia mengenakan jubah cokelat sederhana.
+
+“Saya Li Shun, kepala dusun,” katanya. “Silakan masuk.”
+
+Zhou memperkenalkan diri dan menyebut tugas kelompok. Ia tidak mengeluarkan surat perintah untuk menuntut keterangan. Ia menjelaskan bahwa Balai Tugas Lingjian mengirim mereka memeriksa barang yang belum sampai dan memastikan pos penanda di jalur utara berfungsi.
+
+“Pos itu memang berada di wilayah yang digunakan warga dusun,” kata Li Shun. “Tetapi pemeliharaannya tidak sepenuhnya menjadi urusan kami. Han Du menerima tugas dari pengurus jalur beberapa tahun lalu. Kami membantu menyediakan tempat tinggal dan kebutuhan dasarnya.”
+
+“Apakah ada catatan tentang tugas pemeliharaan?” tanya Zhou.
+
+“Ada catatan pembagian tugas dan permintaan bahan. Tidak semua pekerjaan dicatat dengan rinci. Saya dapat menunjukkan apa yang tersedia.”
+
+Li Shun mengambil buku besar dari lemari. Ia membukanya pada bagian yang diberi penanda kain. Di sana tercatat nama Han Du sebagai penjaga pos penanda dan penerima jatah bahan pemeliharaan. Ada beberapa catatan mengenai penggantian tali, minyak untuk katrol, dan perbaikan papan. Catatan terakhir menyebut permintaan tali pengganti, tetapi kolom tanggal penyerahan belum diisi.
+
+Zhou membaca baris itu dua kali. “Apakah tali sudah diberikan?”
+
+“Menurut penjaga gudang, gulungan tali sudah diambil. Namun, tanda penerimaannya belum ditulis karena Han Du belum mengembalikan catatan.”
+
+“Apakah ada pasak pengunci dalam daftar bahan?”
+
+Li Shun memeriksa halaman sebelumnya. “Tidak ada. Pasak kecil biasanya dibuat oleh tukang kayu setempat. Jika rusak, penjaga meminta penggantian sendiri dan menyampaikan biayanya kepada kami.”
+
+“Siapa tukang kayu yang biasa mengerjakannya?”
+
+“Duan Kui. Bengkelnya di ujung dusun.”
+
+Zhou tidak segera bertanya lebih jauh. “Bisakah kami berbicara dengan Han Du?”
+
+Li Shun mengangguk dan meminta seorang warga memanggilnya. Sambil menunggu, ia menjelaskan bahwa Han Du bukan orang yang banyak bergaul. Ia tinggal bersama kakak perempuannya setelah istrinya meninggal beberapa tahun lalu. Ia biasanya datang ke balai warga setiap beberapa hari untuk mengambil bahan atau menyampaikan keadaan jalur.
+
+“Apakah ia pernah menghilang selama beberapa hari?” tanya Fang.
+
+“Pernah, jika harus memperbaiki jalur setelah hujan. Tetapi biasanya ia memberi kabar.”
+
+“Apakah ia memberi kabar sebelum pos itu ditemukan rusak?”
+
+Li Shun menggeleng. “Saya belum menerima laporan.”
+
+Percakapan terhenti ketika seorang lelaki memasuki balai. Usianya sekitar empat puluh tahun, bahunya lebar tetapi sedikit membungkuk. Rambutnya dipotong pendek dan kulit lengannya gelap karena sering bekerja di luar. Ia mengenakan baju kelabu dengan noda minyak di bagian lengan. Di tangan kirinya terdapat bekas luka memanjang yang sudah menutup.
+
+“Saya Han Du,” katanya.
+
+Li Shun mempersilakannya duduk. Han Du melihat pakaian Lingjian, lalu menatap Zhou dengan hati-hati.
+
+“Saya mendengar kalian memeriksa pos.”
+
+“Benar,” kata Zhou. “Kami menemukan papan penanda tidak berada pada posisi yang benar. Pasak pengunci tidak ada, dan tali cabang aus. Kami ingin mengetahui kapan terakhir kali perangkat itu diperiksa.”
+
+Han Du mengerutkan kening. “Papan yang menghadap utara masih miring?”
+
+“Ya.”
+
+“Kalau begitu, belum diperbaiki.”
+
+Zhou tidak langsung menanggapi. “Anda tahu ada kerusakan?”
+
+Han Du menunduk sejenak. “Saya tahu pasaknya bermasalah. Saya belum tahu tali cabangnya separah itu.”
+
+“Ceritakan apa yang Anda kerjakan.”
+
+Han Du menggosok bekas luka di tangannya. “Beberapa hari lalu, ketika memeriksa tiang, saya melihat pasak kayu mulai retak. Kalau dibiarkan, pasak itu bisa patah saat papan ditarik. Saya melepasnya dan membawanya ke bengkel Duan Kui sebagai contoh ukuran. Saya bermaksud mengambil pengganti setelah dibuat.”
+
+“Apakah Anda meninggalkan tanda bahwa pasak sedang diperbaiki?”
+
+“Tidak.”
+
+“Apakah Anda melaporkan bahwa pos tidak dapat digunakan?”
+
+Han Du menggeleng. “Saya pikir pekerjaan itu selesai dalam sehari. Saya akan kembali memasangnya sebelum giliran tanda berikutnya.”
+
+Li Shun menatapnya tajam. “Kamu tidak memberi tahu saya.”
+
+“Saya tahu itu salah.”
+
+Zhou menunggu sejenak sebelum bertanya, “Kapan Anda membawa pasak itu ke bengkel?”
+
+“Empat hari lalu, menjelang sore.”
+
+“Dan gulungan tali?”
+
+“Saya mengambil tali pengganti dari gudang pada hari yang sama. Tali lama sudah mulai aus. Saya ingin menggantinya setelah pasak selesai dibuat.”
+
+“Namun, tali lama masih terpasang ketika kami memeriksa pos.”
+
+Han Du mengangkat wajah. “Saya belum sempat menggantinya.”
+
+“Kenapa?”
+
+“Saya pergi ke bengkel keesokan paginya. Duan Kui belum selesai. Katanya kayu yang saya bawa terlalu rapuh untuk dijadikan pasak baru. Ia meminta saya mencari potongan kayu yang lebih keras. Saya kembali ke gudang, tetapi bahan yang cocok tidak ada. Saya lalu pergi ke dusun sebelah untuk mencari kayu dari pengangkut.”
+
+“Apakah Anda kembali ke pos setelah itu?”
+
+“Tidak. Saya pikir lebih baik menunggu sampai pasaknya selesai daripada memasang tali baru tanpa pengunci.”
+
+Fang bertanya, “Apakah Anda mencoba mengikat papan sementara agar tidak bergerak?”
+
+“Tidak. Saya tidak ingin tali utama menerima beban yang tidak semestinya.”
+
+Fang mengangguk kecil. Jawaban itu masuk akal, tetapi belum menjelaskan mengapa tali cabang tampak lebih aus daripada yang diperkirakan Han Du.
+
+Zhou bertanya, “Apakah Anda membawa gulungan tali ketika terlihat oleh pemilik kebun?”
+
+Han Du mengangguk. “Mungkin. Saya melewati sisi bukit untuk menuju bengkel. Gulungan itu tali pengganti dari gudang.”
+
+“Apakah gulungan itu masih bersama Anda?”
+
+“Tidak. Saya meninggalkannya di rumah setelah mencoba mengukur panjang yang diperlukan. Saya bisa menunjukkannya.”
+
+Li Shun menghela napas. “Mengapa kamu tidak menyampaikan semua ini sejak awal?”
+
+“Saya mengira bisa menyelesaikannya sebelum ada yang memeriksa. Saya tidak ingin orang menganggap saya tidak mampu menjaga pos.”
+
+“Sekarang pos itu tidak memberi tanda,” kata Li Shun. “Orang-orang di jalan tidak tahu apakah jalur utara aman atau apakah ada peringatan yang perlu mereka perhatikan.”
+
+Han Du menunduk. “Saya mengerti.”
+
+Zhou tidak meninggikan suara. “Kami belum dapat memastikan bahwa semua kerusakan terjadi karena pekerjaan yang Anda lakukan. Tetapi Anda mengakui melepas pasak dan tidak memberi tahu pengurus dusun. Itu cukup untuk menjelaskan mengapa pasak tidak berada di tempatnya, bukan untuk menjelaskan seluruh kondisi tali.”
+
+Han Du mengangguk lagi.
+
+Qian menulis dengan tangan kiri. Ia mencatat bahwa Han Du mengakui melepas pasak empat hari sebelumnya dan membawanya ke bengkel Duan Kui sebagai contoh ukuran. Ia juga mencatat bahwa Han Du mengambil tali pengganti dari gudang, tetapi belum memasangnya. Ia tidak menulis bahwa Han Du sengaja membuat pos tidak berfungsi.
+
+“Apakah kami boleh memeriksa bengkel dan pasak lama?” tanya Zhou kepada Han Du.
+
+Han Du menatap Li Shun terlebih dahulu.
+
+“Jika Duan Kui bersedia menerima kalian, saya tidak keberatan,” jawab Li Shun. “Namun, jangan mengambil barang tanpa persetujuan pemilik bengkel.”
+
+Zhou menyetujui. “Kami hanya ingin memastikan apakah pasak itu memang sedang dibuat dan apakah ukurannya sesuai. Kami tidak akan mengambilnya.”
+
+Han Du menawarkan diri mengantar mereka. Zhou menerima, tetapi meminta Li Shun ikut agar urusan itu tetap berada dalam pengawasan pengurus dusun. Sebelum berangkat, Qian membacakan ringkasan keterangannya kepada Zhou.
+
+“Catat bahwa ini keterangan Han Du,” kata Zhou. “Bukan hasil pemeriksaan kita.”
+
+Qian menambahkan penanda pada awal catatan.
+
+Bengkel Duan Kui berada di ujung dusun, dekat tempat penumpukan kayu. Bangunannya terbuka di bagian depan. Potongan papan, pasak, dan gagang alat tersusun pada rak dinding. Seorang lelaki pendek dengan lengan tebal sedang meraut kayu ketika mereka tiba.
+
+Duan Kui meletakkan pisaunya dan menyambut Li Shun. Setelah mendengar maksud kedatangan mereka, ia mengeluarkan sebuah pasak pendek dari kotak kayu.
+
+“Ini contoh yang dibawa Han Du,” katanya. “Retaknya sudah sampai ke bagian tengah. Kalau dipasang kembali, kemungkinan besar akan patah.”
+
+Zhou memeriksa pasak itu tanpa mengambilnya dari tangan Duan Kui. Retakan memang terlihat jelas. Bagian ujungnya juga aus pada satu sisi.
+
+“Apakah Anda sudah membuat penggantinya?”
+
+“Belum. Saya meminta kayu yang lebih keras. Bentuknya kecil, tetapi harus menahan tarikan papan. Kayu yang terlalu lunak akan cepat berubah bentuk.”
+
+“Apakah Han Du sudah membawa bahan?”
+
+“Belum. Ia datang kemarin untuk bertanya, tetapi belum membawa potongan yang sesuai.”
+
+Han Du tampak tidak nyaman. “Saya belum menemukannya.”
+
+Duan Kui mengangkat bahu. “Kalau dia membawa kayu hari ini, saya bisa mulai mengerjakannya. Tetapi tidak selesai dalam satu jam.”
+
+Zhou mengucapkan terima kasih. Ia tidak meminta Duan Kui mempercepat pekerjaan atau meminjam alat. Setelah keluar dari bengkel, ia berhenti bersama Li Shun dan Han Du di tepi jalan.
+
+“Sekarang kita punya satu hal yang dapat diperiksa,” kata Zhou. “Pasak lama memang retak dan berada di bengkel. Penggantinya belum dibuat. Namun, tali cabang yang aus masih perlu diperiksa oleh orang yang memahami perangkat itu.”
+
+Han Du berkata, “Saya bisa kembali ke pos dan mengganti talinya.”
+
+“Tidak sekarang,” jawab Zhou. “Pos itu berada dalam jalur tugas yang sedang kami periksa. Kita perlu melaporkan kondisi dan meminta petunjuk Balai Tugas. Jangan melakukan perubahan lagi sebelum pemeriksaan dicatat.”
+
+Han Du menerima jawaban itu, meskipun wajahnya menunjukkan rasa tidak puas terhadap dirinya sendiri.
+
+Li Shun menyatakan akan mengirim orang untuk memastikan pos diberi peringatan sementara kepada warga yang menggunakan jalur utara. Ia juga akan meminta Han Du tidak meninggalkan dusun sebelum urusan pemeliharaan dibicarakan lebih lanjut.
+
+Zhou tidak meminta Han Du ditahan. Ia juga tidak membebaskannya dari tanggung jawab. “Kami akan melaporkan keterangannya apa adanya. Keputusan mengenai tugas penjagaan berada pada pengurus jalur dan Balai Tugas.”
+
+Mereka kembali ke balai warga untuk mencatat waktu dan nama orang yang telah ditemui. Qian mulai merasakan pangkal ibu jarinya menegang, tetapi ia masih dapat menyelesaikan ringkasan. Setelah itu, ia menutup buku dan menyerahkannya kepada Fang.
+
+Dalam perjalanan pulang, Luo Peng berjalan di sampingnya.
+
+“Jadi, kita menemukan orang yang membawa tali.”
+
+“Ya.”
+
+“Dan ternyata dia memang melepas pasak.”
+
+“Dia mengaku melepasnya karena retak.”
+
+Luo Peng mengangguk. “Itu bukan hal yang sama dengan sengaja merusak pos.”
+
+Qian tidak menjawab segera. Ia teringat papan yang menggantung miring, tali yang terurai, dan lubang kosong pada tuas. Satu bagian kini memiliki penjelasan. Bagian lainnya belum.
+
+Ketika mereka tiba di rumah singgah, Zhou segera menyusun laporan. Ia mencantumkan pengakuan Han Du, pemeriksaan pasak retak di bengkel Duan Kui, serta fakta bahwa pengganti belum dibuat. Ia juga menegaskan bahwa kondisi tali cabang belum dapat dijelaskan oleh keterangan Han Du.
+
+Laporan itu diserahkan kepada pembawa pesan yang akan berangkat menuju kota pada sore hari. Zhou meminta Balai Tugas menentukan siapa yang berwenang memeriksa dan memperbaiki perangkat penanda. Ia juga meminta agar pos diberi tanda peringatan sementara melalui pengurus dusun, sehingga pengguna jalan tidak mengira perangkat masih berfungsi.
+
+Malam itu, kelompok tidak memperoleh peti ketiga atau jawaban mengenai lembar harian yang hilang. Mereka juga belum tahu apakah kerusakan tali terjadi karena usia, pemeliharaan yang tertunda, atau sebab lain.
+
+Namun, mereka kini memiliki keterangan yang dapat diperiksa: pasak lama berada di bengkel Duan Kui, retaknya terlihat, dan penggantinya belum dibuat. Han Du telah mengakui melepas pasak tanpa memberi kabar kepada pengurus dusun.
+
+Qian menutup buku catatan. Untuk pertama kalinya, satu bagian dari masalah itu tidak lagi sekadar dugaan. Tetapi satu jawaban yang terbukti tidak otomatis menjelaskan seluruh pertanyaan.
+
+Di luar rumah singgah, gerobak mereka tetap menunggu. Jalan utara masih belum memiliki tanda yang dapat dipercaya.
