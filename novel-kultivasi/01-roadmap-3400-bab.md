@@ -596,53 +596,24 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Era 8 dimulai pada Bab 331. Bila penulisan naskah menunjukkan pemeriksaan, keputusan, atau pelarian belum memiliki ruang yang cukup, Era 7 boleh diperpanjang lagi sebelum Era 8 dimulai.
 
 
-### Era 8: Pengembaraan Setelah Kehancuran Dantian — Rancangan Baru, Struktur Terbuka
+### Era 8: Pengembaraan Setelah Kehancuran Dantian — Struktur Terbuka
 
-> **Status revisi:** outline lama Era 8 Bab 331–530 yang terdiri dari lima arc pembentukan simpul dinyatakan **tidak lagi menjadi jalur cerita aktif**. Bab, konflik, hasil pertarungan, tokoh lokal, bahan, jumlah simpul, dan jenjang dalam outline lama tidak wajib terjadi. Jika ada naskah prosa dari bagian tersebut, nilai satu per satu; jangan menganggapnya otomatis harus dibuang atau dipertahankan.
+**Status:** outline lama Bab 331–530 ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Tidak ada rentang bab pengganti yang ditetapkan. Naskah prosa lama, jika ada, harus dinilai satu per satu.
 
-**Fondasi yang tetap penting**
-- Dantian Qian dihancurkan permanen. Tidak ada pemulihan dantian lama dan tidak ada dantian kedua.
-- Qian melarikan diri dari Lingjian dengan Pedang Eksekusi dan bertemu Xie San/Devan. Ia memulai fase ini sebagai buronan, terluka, tanpa cadangan qi yang dapat digunakan.
-- Qian tetap antihero. Tujuan awalnya adalah hidup, menghindari penangkapan, mendapatkan kembali kendali atas hidupnya, dan mencari cara memahami kondisi tubuhnya. Ambisi menjadi pendekar terkuat berkembang melalui pengalaman.
-- Xie San, Bai Shulan, dan Lu Wenxiu dapat dipertahankan sebagai sumber pengalaman atau pengetahuan yang terbatas. Tidak satu pun menjadi guru serba tahu atau penyelesai masalah.
-- Dunia tetap wuxia martial arts fantasy. Ketiadaan dantian tidak boleh membuat cerita berubah menjadi drama pengobatan atau kisah pekerja biasa.
+**Fondasi kesinambungan**
+- Dantian Qian hancur permanen pada Bab 322. Ia tidak memperoleh dantian kedua dan tidak menyimpan qi dalam simpul mini.
+- Qian melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan pada Bab 330. Ia memulai perjalanan sebagai buronan, terluka, dan tanpa cadangan qi yang dapat digunakan.
+- Xie San, Bai Shulan, dan Lu Wenxiu hanya memberi pengetahuan terbatas. Tidak seorang pun menyelesaikan masalah Qian.
+- Qian tetap antihero. Tujuan awalnya adalah bertahan hidup, menghindari penangkapan, memperoleh kendali atas hidupnya, dan mencari cara memahami tubuhnya. Ambisi menjadi pendekar terkuat berkembang melalui pengalaman.
 
-**Hal yang tidak lagi wajib**
-- Lima arc lama Bab 331–530 dan pola konflik berulang berupa pekerjaan pengawalan, perebutan bahan, kelompok pemalak, eksperimen simpul, lalu peningkatan jenjang.
-- Pembentukan simpul pada Bab 410, 440, 446, 520, dan 526; pencapaian Lian Luo pada Bab 490; Fen Zhi pada Bab 530.
-- Susunan tepat 18 simpul, enam jenjang Kai Xuan sampai Sanliu Tongtian, dan Serat Nadi Biru sebagai bahan wajib.
-- Huo Cheng, Guo Biao, Jiang Huai, Meng Zhen, Qin Zhaowu, serta konflik lokal mereka sebagai peristiwa yang harus dipertahankan. Tokoh-tokoh tersebut boleh digunakan kembali hanya jika cocok dengan plot baru.
-- Anggapan bahwa setiap arc harus menghasilkan peningkatan kemampuan kultivasi.
+**Arah dramatik**
+1. **Pelarian dan Harga Sebuah Nama:** akibat hukuman, luka, pengejaran, Pedang Eksekusi, serta narasi resmi Lingjian yang menuduh Qian sebagai pencuri dan pembunuh. Satu rangkaian pengejaran kuat lebih baik daripada banyak bentrokan kecil yang mengulang fungsi sama.
+2. **Kota Yanshui dan Sumpah Batu Hitam:** konflik pertama yang melibatkan Klan Wen, Perguruan Tombak Beiting, Balai Sumpah Tiga Sungai, saksi Gu Yan, dan perantara Jia Mo. Qian menerima pekerjaan karena membutuhkan jalur aman serta identitas sementara, bukan karena ingin menegakkan keadilan.
+3. **Kebenaran yang Tidak Bersih:** kedua kelompok sama-sama terlibat dalam pertikaian lama; Gu Yan juga menyembunyikan kesalahannya sendiri. Balai Sumpah ingin menjaga gencatan senjata dan bersedia menekan kebenaran. Qian harus memilih kepentingannya setelah mengetahui kesepakatan awal tidak dapat dipercaya.
+4. **Cara Hidup Tanpa Dantian:** Sirkulasi Tanpa Pusat berkembang sebagai jalur kedua. Konflik pertama tidak wajib menghasilkan kemajuan kultivasi. Qian boleh menyelesaikannya tanpa berhasil mengalirkan qi.
+5. **Jianghu yang Lebih Luas:** reputasi Qian tumbuh melalui pilihan dan konsekuensi, bukan hanya kemenangan duel. Dendam terhadap Luo Tian tetap menjadi benang jangka panjang, bukan alasan tunggal setiap konflik.
 
-**Arah struktur cerita yang direkomendasikan**
-
-1. **Pelarian dan Harga Sebuah Nama.** Buka dengan akibat langsung hukuman: tubuh Qian, pedang yang direbut, pengejaran, dan informasi bahwa Lingjian menyebarkan versi resmi yang menuduhnya sebagai pencuri serta pembunuh. Pilih satu rangkaian pengejaran yang kuat, bukan serangkaian bentrokan kecil yang fungsinya sama. Qian harus membuat keputusan yang mengubah nasibnya, termasuk apa yang ia lakukan terhadap Pedang Eksekusi dan identitasnya. Xie San datang-pergi sesuai kondisi mentalnya; perpisahan mereka harus memiliki alasan dan dampak.
-2. **Kota yang Menjual Nama.** Qian mencari perlindungan dan informasi di pusat Jianghu yang lebih ramai. Lu Wenxiu dapat memeriksa kerusakan tubuh dan memastikan dantian tidak dapat dipulihkan, tetapi urusan klinik bukan tulang punggung cerita. Konflik utama harus melibatkan kepentingan pendekar, keluarga, perguruan, jaringan hadiah buronan, atau perebutan pengaruh yang saling bertabrakan. Qian terlibat karena kepentingannya sendiri, lalu mengetahui bahwa informasi tentang dirinya diperdagangkan dan dimanfaatkan pihak-pihak dengan agenda berbeda.
-3. **Konflik yang Tidak Bisa Diselesaikan dengan Satu Tebasan.** Bangun satu konflik Jianghu yang memiliki tokoh dengan tujuan mandiri, hubungan yang berubah, pengkhianatan atau kesalahan penilaian, serta pertarungan dengan gaya dan taruhan berbeda. Qian tidak sekadar menjadi pengawal yang menerima tugas. Ia boleh memanfaatkan satu pihak, mengkhianati kesepakatan, atau menyelamatkan seseorang karena kepentingan pribadi; setiap pilihan meninggalkan konsekuensi.
-4. **Cara Hidup Tanpa Dantian.** Penelitian kultivasi berjalan sebagai jalur cerita kedua, bukan daftar tugas utama. Pengetahuan berasal dari pengalaman Lingjian, petunjuk Devan, pemeriksaan tabib, catatan, dan percobaan Qian sendiri. Keberhasilan pertama harus lahir dari kebutuhan dan konflik yang sudah dibangun, bukan karena tiba waktunya membuka simpul berikutnya. Kegagalan tetap memiliki akibat, tetapi jangan mengulang kegagalan yang sama hanya untuk memperpanjang proses.
-5. **Jianghu yang Lebih Luas.** Reputasi Qian tumbuh melalui keputusan dan peristiwa yang berbeda-beda, bukan hanya jumlah lawan yang dikalahkan. Kelompok dan tokoh lain harus bergerak meski Qian tidak hadir. Utang terhadap Luo Tian dan Lingjian tetap menjadi benang cerita, tetapi tidak boleh mengambil alih setiap konflik. Misteri Devan dan dunia di atas Jianghu ditanam secukupnya tanpa memaksa transisi xianxia.
-
-**Usulan revisi sistem kultivasi pascadantian — belum menjadi ketetapan final**
-
-Rancangan 18 simpul dan enam jenjang lama direkomendasikan untuk dihentikan sebagai tangga perkembangan wajib. Konsep yang lebih menarik untuk diuji adalah **Sirkulasi Tanpa Pusat** (nama kerja): Qian tidak menyimpan qi dalam dantian atau membuat kumpulan dantian mini. Ia berusaha mempertahankan qi dalam aliran yang terus bergerak melalui jaringan meridiannya.
-
-- **Aliran Inti** menjaga kesinambungan sirkulasi; bukan organ atau pusat penyimpanan baru.
-- **Aliran Cabang** mengarahkan sebagian tenaga ke bagian tubuh atau senjata yang diperlukan.
-- **Aliran Silang** mengubah jalur, membagi, menggabungkan, atau mengalihkan aliran ketika pola utama terganggu.
-- Pada tahap awal, aliran hanya dapat dipertahankan sebentar, kapasitasnya kecil, dan gangguan dapat membuat qi tercerai atau mengalir balik. Qian tidak dapat mengisi ulang secara instan dan belum dapat melepaskan qi eksternal.
-- Persimpangan meridian yang diperkuat boleh tetap disebut simpul hanya jika fungsinya sebagai pengatur atau penghubung aliran, bukan wadah penyimpan qi. Jumlah simpul tidak ditentukan sebelumnya.
-- Kemampuan baru muncul karena masalah pertarungan atau kebutuhan cerita yang spesifik. Tidak ada jenjang bernama yang harus dicapai pada bab tertentu.
-- Mekanisme penarikan dan pemurnian qi tanpa dantian masih harus diuji secara logis dalam Bible. Devan memberi petunjuk, bukan jawaban lengkap.
-
-Usulan ini mempertahankan konsekuensi kehancuran dantian dan keunikan Meridian Tiga Arus, tetapi memberi identitas pertarungan yang berbeda: Qian harus menjaga aliran tetap bergerak, memilih jalur yang tepat, dan menghindari gangguan yang memutus sirkulasi. Ini lebih menjanjikan daripada sekadar menambah jumlah tempat penyimpanan qi.
-
-**Gerbang sebelum outline bab baru dibuat**
-- Tentukan konflik utama yang menggerakkan perjalanan, bukan hanya tujuan mencari tabib atau bahan.
-- Rancang tokoh penting yang memiliki agenda saling berbenturan dan dapat bertindak tanpa Qian.
-- Pastikan variasi konflik dan pertarungan: bukan lima kali perampok jalan, pengawalan, atau perebutan bahan.
-- Tentukan perubahan karakter Qian dan konsekuensi pilihan yang tidak dapat dibatalkan.
-- Uji mekanisme kultivasi pascadantian sebelum menetapkan teknik, nama tahap, atau kemampuan baru.
-- Tentukan jumlah bab setelah struktur konflik matang. Tidak ada rentang 40 bab atau target akhir Era 8.
+Rincian mekanisme kultivasi dan arsitektur konflik terdapat dalam [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md). Jangan membuat outline bab sebelum motif pihak-pihak, konsekuensi pilihan Qian, dan cara kerja sirkulasi diuji. Panjang arc ditentukan setelah konflik matang.
 
 ### Cakrawala Lanjutan — Perkembangan Dunia Fana
 
