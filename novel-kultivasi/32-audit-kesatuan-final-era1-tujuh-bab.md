@@ -1,114 +1,120 @@
-# Audit Kesatuan Final Draf Era 1 — Tujuh Bab
+# Audit Kesatuan Draf Era 1 — Tujuh Bab, Revisi Kedua
 
-> **Status: audit editorial internal atas draf tujuh bab; belum diuji pembaca manusia dan belum kanon.** Ini adalah penilaian atas versi penulisan ulang, bukan klaim bahwa naskah telah menjadi masterpiece.
+> **Status: audit editorial internal atas versi terbaru; belum diuji pembaca manusia dan belum kanon.** Audit ini tidak menyatakan naskah sempurna atau masterpiece. Tujuannya mengidentifikasi apa yang telah berhasil, apa yang masih lemah, dan gerbang yang harus dilewati sebelum pengguna diminta menyetujui Era 1.
 
 ## 1. Putusan utama
 
-Versi tujuh bab ini telah membentuk satu arc yang utuh: Qian hidup sebagai budak, terlibat dalam kecelakaan yang tidak sepenuhnya dapat ia hindari, membuat pilihan yang merugikan Deng, mencari bukti, mengalami kekerasan, memperlihatkan bakat pengamatan dengan batas yang jelas, menghadapi pemeriksaan, dibebaskan, lalu diterima sebagai murid luar.
+Tujuh bab membentuk satu arc yang jelas dan lengkap pada tingkat konflik utama Era 1: Qian hidup sebagai budak; kesalahan dan tindakan penyelamatannya dalam kecelakaan kereta membuatnya berhadapan dengan Ma Zhen; ia menggunakan nama Deng tanpa izin demi melindungi diri; hubungan mereka retak; Qian mengumpulkan bukti tanpa kembali menyeret nama orang lain; kekerasan Ma Zhen dan seorang murid luar memperbesar perkara; Gu menguji pengamatan Qian; Deng memilih bersaksi; Dewan membebaskan Qian; dan Balai Pengajaran menerima Qian sebagai murid luar tingkat rendah dengan pembatasan.
 
-Draf ini jauh lebih utuh daripada prototipe lima bab lama. Namun, **utuh bukan berarti final**. Masih ada beberapa kelemahan substantif yang perlu diperbaiki sebelum Era 1 diajukan untuk persetujuan:
-- dua pertarungan Qian memiliki pola keberhasilan-kegagalan yang terlalu mirip;
-- pilihan Qian untuk melindungi Deng di halaman latihan belum sepenuhnya memberi Deng ruang menentukan risiko sendiri;
-- riwayat Deng sebagai mantan pengikut perguruan kecil belum dinyatakan cukup jelas dalam prosa;
-- alasan Qian tidak dapat melarikan diri sudah dijelaskan, tetapi masih terasa sebagai satu blok paparan;
-- akhir Era 1 berhasil secara status, tetapi dapat diperkuat melalui detail emosional dan konsekuensi yang lebih khas.
+**Putusan: arc Era 1 sudah utuh sebagai draf, tetapi belum layak disebut final atau masterpiece.** Lima masalah utama dari audit sebelumnya telah ditangani. Pembacaan ulang menemukan pekerjaan berikutnya lebih bersifat penyuntingan mikro dan penguatan konsekuensi lanjutan, bukan pembongkaran struktur dari nol.
 
-## 2. Evaluasi per unsur
+## 2. Lima revisi wajib yang telah diterapkan
+
+1. **Agensi Deng saat bentrokan halaman.** Setelah didorong, Deng menyatakan sendiri bahwa ia masih dapat berdiri dan tidak akan mengangkat sasaran tanpa penyangga. Qian kemudian memilih maju. Deng bukan sekadar korban yang harus diselamatkan.
+2. **Variasi kekalahan Qian.** Dalam bentrokan dengan murid luar, Qian salah membaca gerak tipuan yang menyamarkan serangan rendah. Ia terkena paha, kehilangan tumpuan, lalu menerima serangan lanjutan. Ini berbeda dari konfrontasi Ma Zhen, ketika Qian berhasil menghindari ayunan pertama tetapi gagal membaca perubahan serangan berikutnya.
+3. **Riwayat Deng diperjelas.** Ia pernah menjadi pengikut perguruan bela diri kecil, hanya belajar dasar, dan tidak memiliki kedudukan atau ilmu rahasia. Ia bukan guru tersembunyi.
+4. **Alasan Qian tidak melarikan diri ditanamkan ke ruang cerita.** Gerbang dijaga, kereta dan pekerja diperiksa, serta pengalaman budak yang pernah ditemukan dan dikembalikan menunjukkan risiko pelarian. Qian juga tidak memiliki uang, tempat berlindung, perlindungan, atau tujuan aman.
+5. **Penutup dibuat lebih konkret.** Setelah diterima, tanda kayu Qian diperiksa di pintu tempat tinggal murid luar dan namanya dicatat sebagai murid luar tingkat rendah. Perubahan status tampak melalui perlakuan dan akses nyata, bukan hanya pernyataan abstrak.
+
+## 3. Kekuatan yang kini terbukti dalam prosa
 
 ### A. Chen Qian
 
-**Berhasil:**
-- Naluri bertahan hidup muncul dari tindakan kecil, bukan label narator.
-- Ia melakukan kesalahan moral yang masuk akal ketika memakai nama Deng tanpa izin.
-- Ia tidak langsung menyesali atau menarik keterangan demi terlihat baik.
-- Ia kemudian mengubah perilaku: tidak menyebut sumber informasi lain tanpa persetujuan.
-- Ia ingin belajar untuk memperoleh kemampuan dan kendali atas hidupnya, bukan untuk menjadi yang terkuat sejak awal.
-
-**Masih perlu diperbaiki:**
-- Saat melihat Deng didorong murid luar, Qian langsung berdiri di antara mereka. Ini dapat terbaca sebagai keputusan sepihak atas risiko Deng, padahal Qian baru belajar bahwa ia tidak berhak menentukan risiko orang lain. Beri Deng satu kesempatan jelas untuk mundur atau memilih bertahan sebelum Qian bertindak.
-- Dua pertarungan Qian sama-sama memakai pola "membaca serangan pertama, gagal pada serangan berikutnya". Variasikan kegagalannya agar bakatnya tidak terasa memakai pola yang sama.
+- Ia mengutamakan keselamatan dan kepentingan sendiri, tetapi bukan tanpa pertimbangan.
+- Kesalahan memakai nama Deng merupakan keputusan moral abu-abu yang punya akibat nyata, bukan sekadar sifat "antihero" yang ditempelkan.
+- Ia tidak menarik keterangan yang benar hanya untuk memperoleh maaf.
+- Ia belajar mengubah perilaku: bukti berikutnya diserahkan sebagai benda yang dapat diperiksa, dan ia tidak menyebut sumber tanpa izin.
+- Ia tidak bercita-cita menjadi yang terkuat. Tujuan awalnya adalah kebebasan, kemampuan membela diri, dan kendali atas hidupnya.
+- Ia tidak menang dalam pertarungan dan tidak mendapat kemampuan tempur hanya karena berbakat mengamati.
 
 ### B. Deng Shun
 
-**Berhasil:**
-- Ia punya tujuan pribadi untuk pindah ke bagian perbaikan.
-- Lututnya yang rusak membuat tujuan itu konkret.
-- Ia menolak menjadi alat Qian, menjaga jarak setelah dimanfaatkan, dan bersaksi atas kehendaknya sendiri.
-- Ia tidak memaafkan Qian secara instan dan tidak menjadi pendamping otomatis.
-
-**Masih perlu diperbaiki:**
-- Prosa menyebut ia pernah belajar di perguruan, tetapi belum cukup jelas bahwa itu perguruan bela diri kecil dan bahwa ia hanya pengikut biasa, bukan mantan pendekar besar.
-- Tambahkan satu kalimat atau percakapan singkat yang menjelaskan hal itu tanpa membuka masa lalu rahasia atau mengubahnya menjadi guru tersembunyi.
+- Ia memiliki tujuan pribadi untuk memperoleh penempatan di bagian perbaikan karena lututnya rusak.
+- Ia memilih kapan membantu, kapan menolak, kapan bersaksi, dan bagaimana menanggapi Qian.
+- Ia tidak langsung memaafkan Qian dan tidak menjadi pengasuh atau guru pribadi.
+- Penempatan perbaikannya masih masa percobaan pada akhir Era 1; masalah hidupnya tidak selesai hanya karena Qian bebas.
 
 ### C. Bakat pengamatan
 
-**Berhasil:**
-- Qian memperhatikan urutan perpindahan beban, bukan sekadar arah bilah.
-- Ia membuat prediksi yang dapat diuji dan pernah salah.
-- Gu menguji perbedaan antara fakta yang terlihat dan dugaan.
-- Qian tidak mengetahui nama jurus, afiliasi, atau metode qi dari pengamatan.
+- Qian memperhatikan urutan tumpuan, perpindahan berat, pinggang, bahu, dan senjata.
+- Ia membedakan hal yang dilihat dari dugaan tentang arah serangan.
+- Ia membuat prediksi yang benar dalam demonstrasi pertama, salah ketika membaca arah tipuan, dan mengakui bahwa ia tidak memahami gerak Gu.
+- Pengamatan tidak memberinya nama jurus, metode qi, afiliasi perguruan, atau kemampuan mengeksekusi teknik.
+- Kemampuan ini telah memiliki prinsip yang khas, tetapi belum boleh dianggap sebagai kemampuan ikonik yang matang. Ia perlu diuji melalui keputusan dan konsekuensi nyata pada era berikutnya.
 
-**Masih perlu diperbaiki:**
-- Variasikan bentuk kegagalan. Tidak semua kesalahan harus berupa terlambat membaca serangan kedua. Ia dapat salah menilai jarak, membaca feint sebagai serangan sungguhan, atau mengabaikan bagian tubuh yang sengaja tidak bergerak.
-- Jangan menambah penjelasan narator yang menyebut Qian jenius. Adegan harus tetap membuktikan kemampuan itu.
+### D. Martial arts fantasy
 
-### D. Deng dan hubungan emosional
+Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak di luar jangkauan bilah, pengendalian pijakan, qinggong, pertarungan tongkat, pedang kayu, dan sensasi awal qi. Setiap unsur memperlihatkan tingkat kemampuan dan batas yang berbeda. Tidak perlu menambahkan duel besar atau teknik bernama ke Era 1.
 
-Hubungan mereka berkembang dari pertukaran praktis, kepercayaan terbatas, pengkhianatan kecil, jarak, bantuan yang dipilih sendiri, dan kesaksian. Ini lebih kuat daripada prototipe lama. Namun, jangan menambahkan perpisahan melodramatis atau membuat Deng menjadi ayah pengganti. Akhir yang tertahan dan sedikit canggung justru sesuai dengan dua orang yang hidup dalam sistem keras.
+### E. Sistem dan konsekuensi
 
-### E. Martial arts fantasy
+- Gu tidak memiliki kuasa mutlak; ia menguji, mengajukan, dan menjamin kelayakan untuk diuji.
+- Pembebasan dan penerimaan murid luar adalah dua keputusan terpisah.
+- Dewan mempertimbangkan kepentingan tenaga kerja dan preseden, bukan hanya mengikuti Gu.
+- Qian mengakui bagian kesalahannya dalam kerusakan kereta.
+- Deng tetap pekerja setelah Qian bebas.
+- Luka telapak kanan tetap membatasi genggaman dan latihan pedang sampai penutup.
 
-Tujuh bab sudah memperlihatkan:
-- tenaga dalam yang mengubah sasaran tanpa bilah menyentuhnya;
-- perbedaan teknik berdasarkan pijakan dan perpindahan beban;
-- qinggong dengan lompatan dan pendaratan yang terkendali;
-- pertarungan dengan tongkat Ma Zhen;
-- bentrokan dengan murid luar yang lebih terlatih;
-- ujian pengamatan Gu;
-- sensasi awal qi di dalam tubuh Qian.
+## 4. Hasil pemeriksaan struktur dan kesinambungan
 
-Ini cukup untuk fondasi Era 1. Jangan menambah pertarungan besar hanya demi jumlah aksi. Fokus Era 1 adalah status budak dan pintu masuk Qian ke dunia bela diri, bukan perkembangan teknik atau kenaikan tingkat kultivasi.
+| Unsur | Hasil |
+|---|---|
+| Usia Qian | 14 tahun; konsisten |
+| Status awal | Budak Lingjian, bukan murid |
+| Asal-usul | Tidak mengingat keluarga atau asal; dibeli sekitar usia empat tahun |
+| Deng Shun | Pekerja tua, mantan pengikut perguruan kecil; bukan pendekar tersembunyi |
+| Ma Zhen | Pengawas lokal; kuasa berasal dari tugas dan akses harian |
+| Gu Shouyuan | Tetua senior Balai Pengajaran dan anggota Dewan; bukan Pemimpin Sekte |
+| Luka kanan | Berasal dari kecelakaan, dibuka kembali oleh tekanan fisik, dirawat tabib, tetap membatasi |
+| Cedera lain | Bahu kiri dan rusuk menerima benturan; pemulihan berlangsung bertahap |
+| Bakat pengamatan | Terlihat, dapat salah, tidak sama dengan penguasaan teknik |
+| Qi | Sensasi samar; belum dapat diulang atau dikendalikan |
+| Pembebasan | Disetujui Dewan dan dicatat Balai Urusan Dalam |
+| Penerimaan murid | Dilakukan setelah pembebasan, dengan pembatasan |
+| Akhir Deng | Tetap pekerja; penempatan perbaikan masih percobaan |
+| Ambisi Qian | Belum ingin menjadi yang terkuat |
 
-### F. Konflik dan antagonisme
+## 5. Panjang dan ritme
 
-Ma Zhen menggunakan tiga bentuk tekanan yang berbeda: pengaturan jatah/tugas, catatan dan penilaian kerja, lalu kekerasan langsung. Ia tetap pengawas lokal. Ia tidak perlu dibunuh atau menjadi dalang besar. Pemeriksaan disiplin dapat berlanjut di luar klimaks Qian.
+Hitungan kata terbaru:
+- Bab 1: 2.401
+- Bab 2: 3.085
+- Bab 3: 2.777
+- Bab 4: 2.677
+- Bab 5: 2.419
+- Bab 6: 2.496
+- Bab 7: 2.480
 
-Pejabat Balai Urusan Dalam dan tetua yang menentang pembebasan memiliki kepentingan yang masuk akal. Jangan membuat mereka berubah menjadi penjahat hanya agar Qian menang.
+Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
 
-### G. Struktur dan tempo
+Porsi pemeriksaan dan administrasi masih cukup besar pada Bab 5–7, tetapi masing-masing kini memiliki fungsi berbeda: pengujian fakta dan pengamatan; kesaksian serta pengajuan pembebasan; lalu keputusan Dewan dan penerimaan murid. Jangan mengulang kronologi yang sama pada adegan berikutnya.
 
-Tujuh bab kini memiliki panjang yang lebih seimbang:
-- Bab 1: 2.377 kata
-- Bab 2: 3.085 kata
-- Bab 3: 2.777 kata
-- Bab 4: 2.627 kata
-- Bab 5: 2.419 kata
-- Bab 6: 2.496 kata
-- Bab 7: 2.480 kata
+## 6. Kelemahan yang masih tersisa
 
-Panjang ini berada di sekitar pedoman 2.000–3.000 kata; Bab 2 sedikit melampaui, tetapi tidak perlu dipotong jika ritmenya tetap baik. Tidak ada alasan menambah bab latihan dasar sebagai pengisi.
+1. **Ritme gestur Qian masih repetitif.** Frasa "Qian mengangguk", "Qian menatap", dan "Qian tidak menjawab" muncul berulang. Sebagian sesuai dengan wataknya yang tertutup, tetapi penyuntingan mikro perlu mengganti sebagian dengan tindakan konkret, perubahan postur, atau jawaban singkat yang memperlihatkan sikap tanpa mengulang pola.
+2. **Sebagian dialog pemeriksaan masih terasa fungsional.** Beberapa pertanyaan hanya mengantar informasi yang sudah diketahui pembaca. Perlu dipastikan setiap pertanyaan mengubah posisi tawar, membuka karakter, atau menguji kebenaran; jika tidak, padatkan.
+3. **Bakat pengamatan belum menjadi ciri ikonik.** Ini tepat untuk usia dan tahap Qian, tetapi pembaca perlu mengingat prinsipnya. Pada tahap berikutnya, kemampuan itu harus menghasilkan satu solusi yang tidak dapat dilakukan orang lain, sekaligus memperlihatkan harga dan batasnya. Jangan membuatnya langsung menyalin jurus.
+4. **Nasib disiplin Ma Zhen dan murid luar belum ditutup.** Bab 7 menyatakan pemeriksaan disiplin berlanjut. Ini boleh menjadi benang lanjutan, tetapi dokumen kesinambungan harus mencatat bahwa Ma Zhen tidak lagi boleh mengendalikan Qian sebagai budak dan bahwa tindakan murid luar telah dilaporkan.
+5. **Penempatan Deng belum final.** Masa percobaan di bagian perbaikan harus tetap diperlakukan sebagai hasil sementara, bukan jaminan bahwa hidupnya aman atau lututnya pulih.
+6. **Belum ada pembaca manusia independen.** Penilaian ini adalah audit model. Ia tidak dapat menggantikan reaksi pembaca yang tidak terlibat dalam proses penulisan.
 
-## 3. Revisi wajib sebelum Era 1 diajukan
+## 7. Hal yang tidak boleh diubah demi membuat akhir tampak lebih besar
 
-1. **Perbaiki keputusan Qian di halaman latihan.** Beri Deng pilihan nyata untuk mundur atau bertahan; Deng menentukan sendiri. Qian kemudian memilih berdiri di antara Deng dan murid luar.
-2. **Variasikan koreografi bentrokan murid luar.** Hindari pola yang terlalu mirip dengan konfrontasi Ma Zhen. Qian dapat salah membaca feint atau jarak dan terkena serangan yang berbeda.
-3. **Perjelas riwayat Deng.** Tegaskan ia dahulu pengikut perguruan bela diri kecil, hanya menguasai dasar, dan tidak memiliki ilmu rahasia.
-4. **Perhalus paparan alasan Qian tidak melarikan diri.** Pertahankan fakta bahwa ia tidak punya uang, tempat berlindung, perlindungan, atau tujuan aman; kaitkan paparan dengan gerbang dan pengalaman nyata agar tidak terasa seperti paragraf penjelasan terpisah.
-5. **Baca ulang penutup.** Pastikan penerimaan murid luar terasa sebagai hak untuk memulai, bukan penyelesaian trauma atau penebusan Lingjian.
+- Jangan membuat Qian mengalahkan murid luar atau Ma Zhen.
+- Jangan memberi Qian jurus bernama, kendali qi, atau teknik yang belum diperoleh.
+- Jangan membebaskan Deng atau semua pekerja hanya untuk memberi akhir yang menyenangkan.
+- Jangan membuat Gu mengubah seluruh sistem Lingjian.
+- Jangan menyatakan Qian memaafkan sekte.
+- Jangan mengubah kebebasan Qian menjadi ambisi menjadi yang terkuat sejak awal.
+- Jangan menambah bab latihan dasar hanya untuk memperpanjang Era 1.
 
-## 4. Hal yang tidak perlu ditambah
+## 8. Gerbang mutu berikutnya
 
-- Jangan menambah rapat atau sidang baru.
-- Jangan menambah duel dengan Ma Zhen.
-- Jangan membuat Qian mengalahkan murid luar.
-- Jangan membuat semua budak bersatu atau dibebaskan.
-- Jangan memberi Deng rahasia masa lalu atau kemampuan tersembunyi.
-- Jangan memberi Qian teknik bernama, penguasaan qi, atau ambisi menjadi pendekar terkuat.
-- Jangan memperkenalkan misteri keluarga atau pembantaian keluarga Qian.
-- Jangan membuka Era 2 sebelum tujuh bab ini direvisi dan diaudit ulang.
+Sebelum Era 1 diajukan untuk persetujuan:
+1. Lakukan penyuntingan mikro pada repetisi gestur dan dialog fungsional tanpa mengubah karakter tertutup Qian.
+2. Periksa ulang kalimat demi kalimat untuk kejelasan gerak, sudut pandang, dan pilihan kata; hindari metafora atau perbandingan yang tidak perlu.
+3. Periksa urutan waktu, kondisi luka, tugas Deng, kewenangan tiap balai, dan status perkara disiplin.
+4. Baca tujuh bab tanpa melihat audit atau outline, lalu catat bagian yang membosankan, membingungkan, terlalu mudah, atau tidak meninggalkan kesan.
+5. Jika memungkinkan, minta pembaca manusia yang belum mengenal rancangan memberi tanggapan tanpa diberi penjelasan tentang maksud adegan.
 
-## 5. Putusan
-
-**Draf tujuh bab adalah versi pertama Era 1 yang utuh dan layak menjalani revisi akhir terarah. Belum layak disebut final atau masterpiece.** Lima revisi wajib di atas perlu diterapkan, lalu seluruh tujuh bab dibaca ulang sebagai satu cerita. Jika pembacaan ulang masih menemukan kelemahan substantif, revisi harus diteruskan.
-
-Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
+**Putusan akhir sementara:** tujuh bab merupakan draf Era 1 yang utuh dan jauh lebih koheren daripada prototipe lama. Lima revisi wajib telah diterapkan. Namun, pekerjaan mikro masih tersisa; belum ada dasar untuk menyebutnya masterpiece atau membuka Era 2. Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
