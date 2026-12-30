@@ -582,3 +582,202 @@ Pada pengulangan kedua, ia menunggu lebih lama.
 Pada pengulangan ketiga, ia berhasil menjaga pijakan, tetapi tidak tahu apakah ia akan mampu melakukannya ketika seseorang benar-benar menyerang.
 
 Besok, latihan berpasangan akan berlanjut tanpa dirinya.
+
+## Bab 10 — Tempat di Dalam Barisan
+
+Pagi itu, Qian tidak membawa pedang kayu.
+
+Tabib belum memeriksa kembali tangannya. Bengkak di pangkal ibu jari memang mulai turun, tetapi rasa kaku masih muncul ketika ia menggerakkan jari terlalu jauh. Ia hanya membawa kain pembungkus dan botol air. Sebelum berangkat, ia telah mencoba membuka dan menutup jari beberapa kali. Gerakannya lebih leluasa daripada kemarin, tetapi ia berhenti ketika rasa tertarik muncul.
+
+Di halaman timur, papan pembagian kelompok telah dipindahkan ke dekat meja pengajar. Beberapa murid berdiri di depannya. Mereka membicarakan giliran latihan pekan berikutnya. Kelompok yang dinilai mampu menjaga jarak dan kendali akan mendapat waktu lebih lama di halaman dalam. Kelompok lain tetap menggunakan halaman timur, yang lebih sempit dan harus berbagi tempat dengan kelas dasar.
+
+Tang Mu sedang mengikat pelindung lengan. Ia melihat Qian, tetapi tidak menghampiri.
+
+Qian berhenti di depan papan. Namanya tercantum di bagian bawah daftar kelompok sementara. Di sampingnya terdapat catatan: latihan tanpa senjata sampai pemeriksaan tabib berikutnya.
+
+“Setidaknya namamu belum dicoret.”
+
+Suara itu datang dari sisi kanan. Xu Cheng berdiri beberapa langkah darinya. Rambutnya tersanggul rapi seperti hari sebelumnya. Gagang pedang kayu berlapis kulit merah tua berada di pinggangnya. Ia memandang daftar, bukan Qian.
+
+“Catatan itu berarti aku belum boleh mengikuti latihan berpasangan,” kata Qian.
+
+“Artinya kelompok harus menyediakan tempat untuk orang yang belum dapat menggunakan senjata.”
+
+“Tempat itu belum tentu terbuang.”
+
+Xu menoleh. Tahi lalat kecil di dekat ujung alis kirinya tampak jelas ketika ia mengerutkan dahi.
+
+“Waktu di halaman dalam terbatas. Kami yang sudah berlatih lebih lama juga membutuhkan kesempatan memperbaiki teknik. Jika satu tempat diberikan kepada orang yang hanya bisa berdiri dan mengamati, orang lain kehilangan giliran.”
+
+Qian memandang papan. “Kalau begitu, nilai kemampuan setiap orang. Jangan menilai hanya dari keadaan tangan.”
+
+“Aku tidak meminta pengajar menghapus namamu. Aku hanya mengatakan bahwa kelompok berpasangan harus diisi orang yang dapat berlatih dengan aman.”
+
+Ucapan Xu tidak sepenuhnya keliru. Qian mengingat pedang kayu yang terlepas dari tangannya, lalu benturan yang mengenai lengan Tang. Ia tidak dapat menuntut orang lain menanggung risiko hanya agar dirinya tetap mendapat tempat.
+
+Han Zhenyu datang sebelum Qian menjawab. Ia membawa papan catatan dan sebuah tongkat pendek dari kayu keras.
+
+“Jika kalian sudah selesai membahas daftar, berkumpul di garis tengah.”
+
+Murid-murid segera mengambil tempat.
+
+Han menjelaskan bahwa pembagian kelompok belum ditetapkan. Penilaian pagi itu akan menentukan siapa yang dapat menggunakan halaman dalam untuk latihan berpasangan, siapa yang tetap berada di kelompok dasar, dan siapa yang harus menjalani latihan terbatas. Penilaian bukan pertandingan. Tidak ada nilai untuk kekuatan tebasan atau jumlah serangan yang mengenai sasaran.
+
+“Latihan berpasangan hanya berguna jika kedua orang dapat mengendalikan gerakannya,” kata Han. “Orang yang cepat tetapi tidak mampu berhenti dapat mencederai pasangannya. Orang yang pandai membaca gerak tetapi selalu bereaksi terlalu awal juga membahayakan dirinya sendiri.”
+
+Han meletakkan tongkat pendek di tanah.
+
+“Penilaian terdiri dari empat bagian. Kestabilan pijakan. Kemampuan menunggu sampai serangan benar-benar dimulai. Pengendalian jarak. Dan kemampuan menghentikan gerakan ketika keadaan berubah. Kalian akan diuji sesuai batas tubuh masing-masing. Tidak ada yang perlu memaksakan diri untuk menyamai orang lain.”
+
+Qian memperhatikan tongkat itu. Ia menduga tongkat tersebut akan digunakan sebagai penanda jarak, bukan senjata.
+
+Han memanggil beberapa murid terlebih dahulu. Mereka harus bergerak mengikuti arah yang ditunjukkan pengajar, berhenti pada garis tertentu, lalu mundur tanpa menyilangkan kaki. Sebagian berhasil menjaga keseimbangan. Seorang murid melangkah terlalu jauh dan harus mengulang. Murid lain bergerak cepat, tetapi tumitnya terangkat sebelum berat tubuh berpindah.
+
+Han tidak memuji siapa pun secara berlebihan. Ia mencatat hasil dan memberi koreksi singkat.
+
+Ketika giliran Xu tiba, pemuda itu berdiri di garis awal. Han mengangkat tongkat ke kiri. Xu bergerak menyamping, menjaga tubuh tetap menghadap ke depan. Ketika tongkat berpindah ke kanan, ia mengubah pijakan tanpa menyilangkan kaki. Gerakannya tidak paling cepat, tetapi jarak antara kedua kakinya tetap terjaga.
+
+“Ulangi dengan perubahan mendadak.”
+
+Han mengubah arah dua kali. Xu terlambat sedikit pada perubahan kedua, namun berhasil berhenti sebelum melewati garis.
+
+“Cukup,” kata Han.
+
+Xu kembali ke barisan tanpa menunjukkan kepuasan. Ia hanya melirik catatan Han sekilas.
+
+Qian mendapat giliran setelah dua murid lain. Han tidak memintanya menggunakan tangan kanan. Ia berdiri di hadapan Qian dengan tongkat sebagai penanda.
+
+“Jangan menebak arah sebelum tongkat bergerak. Ikuti setelah gerakan dimulai.”
+
+Qian menempatkan kaki pada jarak yang telah diajarkan. Han mengangkat tongkat ke kiri.
+
+Qian bergerak. Pijakannya cukup stabil.
+
+Tongkat bergerak ke kanan. Qian menggeser kaki belakang, tetapi tubuhnya terlalu cepat mengikuti bahu Han. Ia berhenti sedikit melewati garis yang ditentukan.
+
+“Ulangi.”
+
+Pada percobaan kedua, Qian menahan gerakan lebih lama. Ia menunggu tongkat bergerak, tetapi saat Han mengubah arah di tengah lintasan, Qian terlambat menyesuaikan pijakan. Kakinya hampir bersilang.
+
+“Jangan mengejar tongkat dengan seluruh tubuh,” kata Han. “Pindahkan tumpuan terlebih dahulu. Jika kamu memaksa mengikuti arah yang berubah, kakimu akan saling menghalangi.”
+
+Qian mengatur napas.
+
+Pada percobaan ketiga, ia berhasil menjaga jarak, tetapi berhenti terlalu jauh dari garis. Ia tidak kehilangan keseimbangan, hanya gagal menempatkan tubuh pada jarak yang diminta.
+
+Han menurunkan tongkat. “Kestabilanmu membaik. Ketepatan jarak belum cukup.”
+
+“Boleh saya mengulang?”
+
+“Sekali lagi.”
+
+Qian mencoba. Kali ini ia menunggu sampai tongkat bergerak jelas. Ia tidak segera mengejar perubahan kedua. Ia menggeser kaki dengan jarak lebih pendek, lalu berhenti. Kedua telapak kakinya tetap menapak.
+
+Han mengangguk kecil. “Lebih baik. Tetapi kamu masih lambat ketika arah berubah.”
+
+Qian mundur dari garis.
+
+Ia tidak merasa telah membuktikan sesuatu. Ia hanya berhasil memperbaiki satu bagian setelah tiga kali gagal.
+
+Penilaian berikutnya menguji kemampuan menunggu serangan. Seorang murid berdiri berhadapan dengan pengajar, sementara Han memberi tanda awal menggunakan gerak bahu dan lengan. Peserta harus tetap diam ketika Han hanya mengubah posisi, lalu bergerak ketika tongkat benar-benar melintasi garis serang.
+
+Xu melakukannya dengan baik. Ia bergerak setelah tongkat mulai maju dan berhenti ketika Han menariknya kembali.
+
+Ketika giliran Qian tiba, Han berdiri lebih dekat.
+
+“Jangan gunakan tangan kanan. Cukup keluar dari garis serang dengan langkah kaki.”
+
+Han mengangkat bahu. Qian tidak bergerak.
+
+Lengan Han mulai turun. Qian menggeser kaki terlalu cepat.
+
+Tongkat belum melewati garis.
+
+“Berhenti.”
+
+Qian mengembalikan posisi.
+
+“Gerakan bahu bukan serangan,” kata Han. “Kamu telah belajar dari kesalahan kemarin, tetapi masih menunggu tanda yang salah.”
+
+Han mengulang. Kali ini bahunya bergerak lebih jelas, tetapi tongkat tetap berada di tempat.
+
+Qian menahan diri. Ketika tongkat akhirnya bergerak maju, ia melangkah ke luar garis. Gerakannya terlambat setengah ketukan. Ujung tongkat menyentuh kain di sisi bahunya.
+
+“Terkena,” kata Han.
+
+Qian kembali ke posisi awal.
+
+“Setidaknya kamu tidak bergerak sebelum waktunya,” ujar Han. “Namun, keputusan yang benar tetapi terlambat tetap dapat membuatmu terkena.”
+
+Qian mengangguk.
+
+Pada bagian pengendalian jarak, ia kembali melakukan kesalahan. Ia berhasil keluar dari garis serang, tetapi langkahnya terlalu lebar sehingga ia tidak dapat segera kembali ke posisi seimbang. Ketika Han mengubah arah tongkat, Qian harus mengambil langkah tambahan.
+
+Bagian terakhir adalah menghentikan gerakan. Han meminta Qian bergerak menuju garis, lalu memberi tanda berhenti secara mendadak. Qian menghentikan langkah pertama dengan baik. Pada percobaan kedua, ia terlambat mengurangi dorongan tubuh dan harus menggeser kaki belakang agar tidak jatuh.
+
+Han tidak mengulang penilaian itu.
+
+“Cukup. Kamu belum siap untuk latihan berpasangan.”
+
+Qian menunduk. “Saya mengerti.”
+
+“Jangan salah memahami hasilnya. Kamu menunjukkan kemajuan pada pijakan dan mulai menunggu serangan yang benar-benar dilepaskan. Tetapi jarak, perubahan arah, dan penghentian gerak masih belum stabil. Dengan tangan kanan yang belum pulih, latihan berpasangan akan menambah risiko.”
+
+Xu berdiri di dekat garis. Ia tidak tersenyum atau mengeluarkan komentar. Ia hanya mendengarkan keputusan itu.
+
+Han memanggil nama-nama berikutnya. Beberapa murid memperoleh tempat di halaman dalam. Xu termasuk di antaranya. Tang juga mendapat giliran, tetapi hasilnya belum diumumkan sampai seluruh penilaian selesai.
+
+Setelah semua murid diuji, Han menempelkan daftar baru di papan.
+
+Xu ditempatkan dalam kelompok halaman dalam. Tang tetap berada di kelompok timur untuk latihan berpasangan tingkat dasar. Qian tidak dicoret dari daftar murid latihan, tetapi namanya dipindahkan ke jadwal latihan individu tanpa senjata. Catatan di samping namanya menyebutkan bahwa penilaian ulang hanya dilakukan setelah tabib mengizinkan penggunaan pedang.
+
+Qian membaca daftar itu dua kali.
+
+Ia kehilangan kesempatan berlatih di halaman dalam. Ia juga tidak memperoleh pasangan tetap. Namun, namanya masih tercatat dalam jadwal, dan ia tidak harus mengulang seluruh penilaian dari awal setelah tangannya pulih.
+
+Xu berhenti di dekat papan ketika hendak pergi.
+
+“Setidaknya pengajar tidak mencoret namamu,” katanya.
+
+“Tempatku tetap berbeda.”
+
+“Memang. Aku mendapat kelompok yang membutuhkan latihan lebih tinggi. Kamu mendapat waktu untuk memulihkan tangan.”
+
+Qian menatapnya. “Kamu menganggap hasil ini adil?”
+
+“Aku menganggapnya masuk akal. Kalau aku ditempatkan berpasangan dengan orang yang belum bisa menghentikan gerakannya, aku juga akan keberatan.”
+
+Xu tidak menunggu jawaban. Ia mengambil pedang kayunya dan menuju halaman dalam.
+
+Qian tidak menyukai cara pemuda itu berbicara, tetapi ia tidak menemukan alasan untuk menyangkal bagian yang benar. Ia memang belum dapat menjamin keselamatan pasangan. Menuntut tempat yang sama tanpa kemampuan yang diperlukan hanya akan mengulangi kesalahan kemarin.
+
+Tang datang setelah menyimpan perlengkapan.
+
+“Namamu dipindahkan ke latihan individu?”
+
+“Ya.”
+
+“Punyaku tetap di kelompok timur.”
+
+Qian melihat ke arah halaman dalam. “Xu mendapat tempat di sana.”
+
+Tang mengikuti pandangannya. “Dia memang lebih siap untuk latihan itu.”
+
+“Kamu tidak ingin mencoba masuk kelompoknya?”
+
+“Kalau ada kesempatan, tentu. Tetapi aku belum ingin mengambil risiko berlatih dengan orang yang terlalu cepat untuk diikuti.” Tang mengencangkan ikatan pelindung lengannya. “Aku masih perlu memperbaiki langkah mundur.”
+
+Tang tidak menawarkan diri menjadi pasangan Qian. Ia juga tidak menjauh. Setelah mengucapkan itu, ia kembali ke kelompoknya ketika Han memanggil.
+
+Qian mengambil posisi di sisi halaman timur. Ia mengulang gerakan yang tadi gagal: menunggu tongkat bergerak, memindahkan tumpuan, lalu berhenti sebelum melewati garis. Tanpa pedang, tanpa pasangan, dan tanpa kesempatan menggunakan halaman dalam, latihan itu tampak lebih sederhana daripada yang dilakukan murid lain.
+
+Namun, ia tidak dapat mengganti hasil penilaian hanya dengan merasa dirinya mampu.
+
+Pada pengulangan berikutnya, ia menunggu sampai tongkat Han benar-benar melintasi garis sebelum bergerak. Ia masih terlambat, tetapi tidak lagi bergerak karena bahu yang berubah.
+
+Han melihat dari kejauhan, lalu kembali mengawasi kelompok lain. Ia tidak memberi pujian.
+
+Qian melanjutkan latihan.
+
+Untuk sementara, ia harus menerima tempat yang lebih rendah. Jika ingin mendapat kesempatan yang sama, ia harus kembali setelah tangannya pulih dan membuktikan bahwa tubuhnya mampu mengikuti apa yang telah dipahami pikirannya. Pengamatan saja tidak akan mengembalikan tempat itu.
+
