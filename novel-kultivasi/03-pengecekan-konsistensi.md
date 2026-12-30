@@ -130,3 +130,13 @@ Cedera dan pemulihan:
 Kontradiksi yang diperiksa:
 Hasil pemeriksaan:
 ```
+
+
+## 9. Konsistensi Tokoh Pendukung Era 2
+
+- Han Zhenyu adalah pengajar yang tegas dan teliti, bukan antagonis rahasia atau guru yang memberi Qian jalan pintas.
+- Xu Cheng adalah rival murid luar yang arogan; persaingannya harus berkembang melalui tindakan dan hasil, bukan penghinaan berulang.
+- Tang Mu adalah kenalan, bukan sahabat atau anggota tim tetap. Ia boleh ragu dan mengutamakan keselamatan dirinya.
+- Pei Zhaolin berasal dari Sekte Yunjin. Ia murid tamu dengan gaya pedang berbeda, bukan musuh abadi atau sekutu tetap.
+- Deskripsi visual pertama setiap tokoh harus sesuai dengan `02-rupa-tokoh.md` dan ditampilkan di dalam bab saat pertama muncul.
+- Jangan menambahkan sejarah rinci, kedudukan tinggi, hubungan rahasia, atau kekuatan luar biasa kepada tokoh-tokoh ini tanpa kebutuhan cerita dan persetujuan penulis.
