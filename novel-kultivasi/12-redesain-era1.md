@@ -1,6 +1,6 @@
 # Rancangan Final Kerja Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: rancangan dasar masih dipakai sebagai bahan, tetapi struktur dan prosa sedang diaudit ulang.** Lima bab yang ada berakhir saat Qian dibebaskan dan diterima sebagai murid luar, tetapi kini diperlakukan sebagai prototipe yang terlalu memadatkan perkembangan Era 1, bukan naskah final. Penilaian lama 7,4/10 bersifat sementara dan telah disisihkan oleh audit struktural baru di 16-audit-kritis-dan-redesain-struktural-era1.md. Era 2 tetap tertutup.
+> **Status: dokumen rancangan dasar dan acuan sebab-akibat; bukan status naskah aktif.** Prototipe lima bab lama telah disisihkan. Versi prosa terbaru kini memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`; hasil dan kelemahannya diperiksa melalui audit 32–34. Rancangan ini tetap berguna untuk menjaga premis, agensi tokoh, dan mesin konflik, tetapi perubahan prosa terbaru harus menjadi acuan ketika ada perbedaan. Draf belum kanon dan Era 2 tetap tertutup.
 
 ## 1. Identitas dan tujuan era
 
