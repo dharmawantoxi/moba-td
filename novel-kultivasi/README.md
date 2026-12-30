@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, dan dapat berkembang menuju **xianxia Sanskrit Saptaloka** ketika perjalanan dunia fana, konflik, dan build-up telah matang.
 >
-> **Status: MATERI RANCANGAN REVISABLE** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Lima arc Era 8 telah dirinci sampai Bab 530: Qian membangun tiga Simpul Inti, mencapai Lian Luo, lalu membentuk dua Simpul Cabang dan mencapai Fen Zhi tahap awal. Ia belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan belum dapat melepaskan qi eksternal. Audit build-up lintas Era 1–8 telah dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama belum menjadi versi aktif karena berbeda dari premis kerja terbaru; naskah itu tetap dapat dipakai sebagai bahan jika kelak ada alasan kreatif untuk mengambil kembali unsurnya.
+> **Status: MATERI RANCANGAN REVISABLE** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai setelah Qian bertemu Xie San pada Bab 330. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian juga sedang dievaluasi ulang. Arah pengganti tercatat di `08-redesain-era8.md`; outline bab baru belum ditetapkan. Audit dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama belum menjadi versi aktif karena berbeda dari premis kerja terbaru; naskah itu tetap dapat dipakai sebagai bahan jika kelak ada alasan kreatif untuk mengambil kembali unsurnya.
 
 ---
 
@@ -63,7 +63,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 
 ## Sistem Kultivasi dan Identitas Bela Diri Qian
 
-Jaringan Meridian Tiga Arus, Sirkulasi Tiga Arus, Jaringan Simpul Tiga Arus, enam jenjang kematangan, serta teknik pribadi Chen Qian telah diselaraskan sebagai kanon pendamping Bible. Dantian Qian hancur permanen setelah proses fitnah dan hukuman di Era 7; Jaringan Simpul menjadi sistem kultivasi permanennya dan bukan dantian kedua. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md).
+Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur. Sistem kultivasi pascadantian masih dirancang ulang. Rancangan Jaringan Simpul 18 simpul dan enam jenjang telah ditarik dari jalur aktif. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md) dan [redesain Era 8](./08-redesain-era8.md).
 
 
 Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik tidak boleh muncul atau matang tanpa proses dan prasyarat yang telah dibangun.
@@ -71,7 +71,7 @@ Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik t
 
 ## Perubahan kronologi pascaturnamen
 
-Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Arc pembuka Bab 331–370 berfokus pada bertahan hidup dan stabilisasi meridian. Arc Bab 371–410 mempertemukan Qian dengan Lu Wenxiu dan membentuk simpul pertama. Arc Bab 411–450 menguji simpul dalam pertarungan, membentuk simpul kedua dan ketiga, serta menghasilkan hubungan awal yang belum stabil. Arc Bab 451–490 menguji jaringan terhadap teknik pengganggu aliran qi dan mencapai Lian Luo pada Bab 490. Arc Bab 491–530 mengembangkan dua Simpul Cabang pertama dan mencapai Fen Zhi tahap awal pada Bab 530. Rentang berikutnya fleksibel.
+Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Qian bertemu Xie San pada Bab 330. Outline Era 8 Bab 331–530 yang lama telah ditarik dari jalur aktif; struktur pengganti belum dipecah menjadi bab dan mengikuti dokumen `08-redesain-era8.md`.
 
 
 ## Status Era 6
