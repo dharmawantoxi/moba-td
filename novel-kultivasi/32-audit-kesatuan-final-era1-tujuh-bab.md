@@ -78,12 +78,12 @@ Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak d
 ## 5. Panjang dan ritme
 
 Hitungan kata setelah penyuntingan dialog:
-- Bab 1: 2.401
+- Bab 1: 2.404
 - Bab 2: 3.131
-- Bab 3: 2.786
+- Bab 3: 2.789
 - Bab 4: 2.747
 - Bab 5: 2.419
-- Bab 6: 2.281
+- Bab 6: 2.283
 - Bab 7: 2.593
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
