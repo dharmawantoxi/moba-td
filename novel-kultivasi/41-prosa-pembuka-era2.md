@@ -2003,3 +2003,219 @@ Qian membaca pengumuman itu dua kali.
 Ia belum tahu siapa yang akan dipilih, berapa banyak tempat yang tersedia, atau apa yang harus dilakukan untuk mendapatkannya. Namun, kali ini ada kesempatan yang memang dibuka untuk murid dengan batas seperti dirinya.
 
 Ia mengingat letak pengumuman itu, lalu berjalan kembali ke asrama tanpa menyentuh balutan di tangan kanannya.
+
+## Bab 17 — Apa yang Dilihat Mata
+
+Pengumuman di dekat pintu halaman masih terpasang ketika Qian kembali ke sana keesokan paginya.
+
+Ia membacanya sekali lagi sebelum lonceng pertama berbunyi. Tulisan itu tidak berubah: murid luar yang belum memenuhi syarat latihan lapangan boleh mendaftarkan diri untuk mengamati latihan berpasangan. Pengajar Han akan memilih peserta berdasarkan kebutuhan pengajaran dan kemampuan mereka mencatat gerakan.
+
+Tidak disebutkan berapa orang yang akan diterima.
+
+Qian mencari Han Zhenyu di dekat meja perlengkapan. Pengajar itu sedang memeriksa daftar penggunaan halaman bersama seorang pengawas.
+
+“Pengajar Han.”
+
+Han mengangkat wajah. “Kamu ingin mendaftar?”
+
+“Ya.”
+
+“Alasanmu?”
+
+“Saya ingin mempelajari perubahan jarak dan arah serangan dari latihan yang diawasi. Saya juga dapat mencatat gerakan yang berulang.”
+
+“Itu alasan yang dapat disampaikan siapa pun.”
+
+Qian tidak segera menjawab. Ia tahu Han tidak sedang meminta kalimat yang terdengar bagus. Pengajar itu ingin mengetahui apakah ia memahami pekerjaan yang akan dilakukan.
+
+“Saya ingin mengetahui bagian mana dari pengamatan saya yang benar dan bagian mana yang hanya dugaan,” katanya akhirnya.
+
+Han menatapnya sebentar, lalu mengambil papan kecil. “Nama dan kelompok latihan.”
+
+Qian menyebutkannya.
+
+“Pendaftaran bukan berarti kamu diterima. Hari ini ada beberapa murid yang ingin mengikuti kegiatan itu. Saya akan menguji cara kalian mengamati. Jangan mengganggu latihan kelompok lain.”
+
+Qian membungkuk singkat dan mundur.
+
+Di dekat rak, tiga murid lain juga menunggu. Salah satunya pemuda bertubuh tinggi dengan rambut diikat rapat dan bekas kapalan di pangkal jari. Yang lain bertubuh pendek, bahunya lebar, dengan kain pelindung lengan berwarna biru tua. Murid ketiga adalah seorang pemudi yang membawa papan catatan dan arang tulis.
+
+Qian mengenali pemuda bertubuh tinggi dari latihan kelompok. Namanya Luo Peng. Ia pernah melihatnya menggunakan pedang kayu dengan gerakan cepat, tetapi tidak tahu banyak tentang dirinya.
+
+Pemudi itu memperhatikan papan di tangan Qian. “Kamu juga mendaftar?”
+
+“Ya.”
+
+“Aku Lin Yue. Aku pernah membantu mencatat hasil latihan kelompok. Kalau pengajar memilih, kita harus menulis apa yang benar-benar terjadi, bukan apa yang kita harapkan terjadi.”
+
+Qian mengangguk. “Chen Qian.”
+
+Luo Peng melirik balutan tipis di telapak kanannya. “Kamu belum bisa latihan pedang penuh, tetapi ingin mengamati orang lain?”
+
+“Saya mendaftar untuk mengamati, bukan bertanding.”
+
+“Kalau hanya melihat, semua orang bisa melakukannya.”
+
+Lin Yue menoleh kepadanya. “Kalau begitu, seharusnya mudah bagimu untuk membuktikannya.”
+
+Luo Peng tidak membalas. Ia mengalihkan pandangan ke halaman.
+
+Han memanggil keempat calon peserta setelah kelompok pagi selesai melakukan pemanasan. Ia membawa mereka ke sisi halaman yang tidak digunakan. Dua murid senior telah menunggu di sana dengan pedang kayu. Mereka tidak mengenakan pelindung lengkap karena latihan akan dihentikan sebelum terjadi benturan keras.
+
+“Perhatikan satu rangkaian,” kata Han. “Kalian tidak diminta menebak siapa yang menang. Catat tiga hal: gerakan yang benar-benar terjadi, perubahan jarak, dan akibat yang terlihat. Pisahkan ketiganya dari dugaan kalian tentang maksud orang yang bergerak.”
+
+Han memberi isyarat kepada dua murid senior.
+
+Mereka mengambil posisi berhadapan. Murid di sebelah kiri memegang pedang dengan ujung sedikit menurun. Lawannya menjaga bilah pada garis tengah. Setelah aba-aba, murid pertama melangkah maju dan mengirim tebasan mendatar. Murid kedua mundur setengah langkah, mengangkat pedang untuk menahan, lalu memutar pergelangan sehingga bilah lawan bergeser ke luar.
+
+Mereka berhenti.
+
+“Catat,” kata Han.
+
+Qian menulis dengan tangan kiri. Ia mencatat langkah maju, tebasan mendatar, mundur setengah langkah, lalu pengalihan bilah ke luar. Ia menambahkan bahwa jarak di antara keduanya menyempit sebelum kembali terbuka.
+
+Han meminta masing-masing peserta menyampaikan catatannya.
+
+Luo Peng berkata, “Penyerang pertama ingin memaksa lawannya mundur. Ia menebas untuk membuka sisi kanan.”
+
+Han bertanya, “Apa yang kamu lihat?”
+
+“Serangannya mendatar dan lawannya mundur.”
+
+“Itu yang terjadi. Bagian mana yang membuktikan maksudnya?”
+
+Luo Peng terdiam.
+
+Lin Yue menjawab, “Penyerang melangkah maju sebelum menebas. Lawannya mundur setengah langkah dan mengalihkan bilah. Jarak kembali terbuka. Kita belum tahu apakah penyerang bermaksud membuka sisi kanan.”
+
+Han mengangguk. “Benar. Jangan menulis niat sebagai fakta.”
+
+Qian menyampaikan catatannya. Ia tidak menambahkan alasan serangan atau dugaan tentang gerakan berikutnya.
+
+“Cukup,” kata Han. “Sekarang perhatikan rangkaian kedua. Jangan terpaku pada gerakan pertama.”
+
+Kedua murid senior kembali mengambil posisi. Kali ini murid yang sebelumnya bertahan menjadi penyerang. Ia bergerak maju dengan tebasan menurun. Lawannya menggeser kaki ke samping dan mengangkat pedang untuk menahan. Sebelum bilah bersentuhan penuh, penyerang mengubah lintasan menjadi dorongan pendek ke arah bahu.
+
+Murid yang bertahan menarik tubuh ke belakang. Ujung pedang lawan berhenti beberapa jari dari jubahnya.
+
+Qian memperhatikan perubahan lintasan itu. Ia melihat bahu penyerang bergerak sebelum bilah berubah arah. Pada saat yang sama, kaki depan lawan bertahan tidak berpindah cukup jauh. Ia menulis bahwa perubahan serangan membuat jarak menyempit lebih cepat daripada yang tampak pada gerakan awal.
+
+Han meminta mereka menyampaikan pengamatan.
+
+Luo Peng berkata, “Penyerang memancing tangkisan dengan tebasan menurun, lalu mengubahnya menjadi dorongan.”
+
+“Apakah kamu tahu ia sengaja memancing?” tanya Han.
+
+“Perubahan itu terjadi sebelum bilah menyentuh pedang lawan.”
+
+“Itu menjelaskan urutan, bukan niat.”
+
+Lin Yue berkata, “Tebasan menurun berubah menjadi dorongan pendek sebelum terjadi benturan penuh. Pihak bertahan menarik tubuh ke belakang. Ujung pedang berhenti dekat bahunya.”
+
+Han mengangguk lagi. “Catatan itu dapat diperiksa oleh orang lain.”
+
+Qian menatap catatannya. Ia telah menulis bahwa penyerang mengubah lintasan untuk memanfaatkan kaki lawan yang tidak berpindah cukup jauh. Ia mencoret bagian terakhir. Kaki lawan memang tidak berpindah jauh, tetapi ia belum tahu apakah itu penyebab yang dipilih penyerang atau hanya keadaan yang kebetulan terjadi.
+
+Han memperhatikan coretan itu. “Mengapa kamu mengubah catatan?”
+
+“Saya menulis hubungan sebab-akibat yang belum dapat saya pastikan.”
+
+“Bagus. Catatan yang jujur lebih berguna daripada dugaan yang terdengar tajam.”
+
+Luo Peng mengerutkan dahi, tetapi tidak menyela.
+
+Han lalu meminta kedua murid senior mengulang rangkaian kedua dengan kecepatan lebih rendah. Kali ini penyerang melakukan gerakan awal yang sama, tetapi tidak mengubahnya menjadi dorongan. Ia meneruskan tebasan menurun. Lawannya menahan dengan pedang dan memaksa keduanya kembali ke jarak awal.
+
+“Apakah rangkaian kedua sama dengan yang tadi?” tanya Han.
+
+“Tidak,” jawab Lin Yue. “Awalnya serupa, tetapi penyerang tidak mengubah lintasan.”
+
+“Benar. Apa yang tidak dapat kalian simpulkan dari gerakan awal?”
+
+Qian menjawab, “Kita tidak dapat memastikan serangan akan berubah menjadi dorongan hanya karena bahu dan kaki bergerak dengan cara yang sama.”
+
+Han mengangguk. “Itulah batas pengamatan. Gerakan yang mirip dapat berakhir berbeda.”
+
+Ia meminta keempat peserta menuliskan satu kesalahan yang mungkin dilakukan pengamat. Lin Yue menulis terlalu cepat menyimpulkan maksud. Luo Peng menulis mengabaikan perubahan jarak. Murid bertubuh pendek menulis tidak memperhatikan kaki.
+
+Qian menulis: menganggap gerakan awal sebagai kepastian tentang gerakan berikutnya.
+
+Han membaca catatan mereka satu demi satu. Ia tidak langsung mengumumkan hasil. Ia membawa keempat calon peserta ke sisi halaman dan menunjukkan dua catatan lama yang dibuat murid lain. Keduanya menjelaskan latihan yang sama, tetapi satu mencatat gerakan, sedangkan yang lain mencatat dugaan tentang niat.
+
+“Catatan pengamatan akan digunakan pengajar untuk membandingkan perkembangan murid,” kata Han. “Jika kalian menulis dugaan seolah-olah fakta, orang yang membaca catatan itu bisa mengambil keputusan yang keliru. Dalam latihan, kesalahan itu mungkin hanya membuat seseorang salah memilih pasangan. Dalam tugas lapangan, kesalahan penilaian dapat membahayakan orang.”
+
+Qian membaca salah satu catatan. Penulisnya menyebut seorang murid sengaja membuka pertahanan untuk memancing serangan. Tidak ada keterangan yang menunjukkan bahwa gerakan itu memang disengaja.
+
+“Apakah catatan ini pernah dipakai untuk menilai murid?” tanya Qian.
+
+“Pernah. Karena itu, kami memperbaiki cara pencatatan.” Han mengambil kembali lembar tersebut. “Kalian belum diberi wewenang menilai orang. Kalian hanya membantu mencatat.”
+
+Ia mengembalikan papan kepada masing-masing peserta.
+
+“Untuk kegiatan berikutnya, saya membutuhkan dua pengamat. Satu akan mencatat urutan gerak, satu lagi perubahan jarak dan posisi. Kalian akan duduk di luar garis latihan. Tidak ada hak untuk menghentikan pasangan atau memberi arahan.”
+
+Han menunjuk Lin Yue. “Kamu mencatat urutan gerak.”
+
+Lalu ia menunjuk Qian. “Kamu mencatat perubahan jarak dan posisi.”
+
+Luo Peng tampak tidak puas. “Mengapa dia yang dipilih?”
+
+“Karena catatannya memisahkan kejadian dari dugaan, dan ia mengoreksi bagian yang belum dapat dipastikan,” jawab Han. “Kamu melihat beberapa perubahan dengan cepat, tetapi dua kali menuliskan maksud penyerang sebagai fakta. Itu dapat diperbaiki. Hari ini kamu belum mendapat tugas pengamatan.”
+
+Luo Peng menahan jawaban. Ia akhirnya membungkuk, meski gerakannya kaku.
+
+Han melanjutkan, “Kesempatan ini hanya untuk satu sesi. Setelah itu saya akan memeriksa catatan kalian. Jika tidak berguna, saya tidak akan memakai kalian lagi.”
+
+Qian menerima papan tugas. Ia tidak merasa telah mengalahkan Luo Peng. Ia hanya mendapat tanggung jawab yang berbeda, dan kesalahan dalam menjalankannya dapat membuat kesempatan itu berakhir.
+
+“Apakah saya boleh bertanya kepada pasangan yang berlatih jika ada gerakan yang tidak jelas?” tanya Lin Yue.
+
+“Tidak selama sesi. Catat yang terlihat. Setelah latihan selesai, saya akan menjelaskan bagian yang perlu diperiksa.”
+
+Han menatap Qian. “Dan kamu, jangan mencoba membaca serangan berikutnya hanya dari satu perubahan pijakan. Catat perubahan yang terjadi. Jika kamu ingin membuat dugaan, beri tanda bahwa itu dugaan.”
+
+“Baik, Pengajar.”
+
+Kegiatan pengamatan dimulai setelah kelompok berikutnya menyelesaikan pemanasan. Qian dan Lin Yue duduk di luar garis latihan. Dua murid senior berlatih dengan kecepatan terkendali. Qian mencatat jarak awal, langkah maju, mundur, dan perubahan sudut. Sesekali ia tertinggal ketika dua gerakan berlangsung berdekatan. Ia harus memilih bagian yang paling jelas daripada berusaha mencatat semuanya.
+
+Pada satu rangkaian, penyerang mengangkat pedang tinggi. Lawannya menggeser kaki ke kiri, tetapi penyerang tidak menyerang. Ia hanya mengubah posisi dan kembali ke garis tengah.
+
+Qian sempat menulis bahwa lawan terpancing menghindar. Ia berhenti, lalu mencoret kata “terpancing”. Yang dapat ia pastikan hanyalah satu murid bergeser ke kiri dan yang lain tidak melanjutkan serangan.
+
+Ketika sesi selesai, Han mengumpulkan catatan mereka.
+
+Ia membaca catatan Qian lebih lama pada bagian yang dicoret.
+
+“Kamu masih membuat dugaan,” katanya.
+
+“Ya, Pengajar. Saya menandainya setelah menyadari bahwa gerakan itu tidak membuktikan maksud penyerang.”
+
+“Lebih baik mengoreksi daripada mempertahankan kesimpulan yang salah. Namun, jangan terlalu takut membuat dugaan sampai catatanmu kehilangan kegunaan. Kamu boleh menulis kemungkinan, asalkan jelas bahwa itu belum pasti.”
+
+Han mengembalikan papan.
+
+“Besok kamu dan Lin Yue mendapat satu sesi lagi. Setelah itu saya putuskan apakah kalian dapat membantu pencatatan kelompok secara berkala. Ini bukan kenaikan tingkat, bukan izin latihan lapangan, dan bukan hak untuk mengajari murid lain.”
+
+Qian membungkuk. “Saya mengerti.”
+
+Di luar halaman, Lin Yue menyimpan arang tulis ke dalam kantong kecil.
+
+“Kamu sering mencoret tulisanmu,” katanya.
+
+“Saya tidak ingin menulis sesuatu yang belum saya pastikan.”
+
+“Itu baik, tetapi jangan sampai kamu hanya menulis hal yang sudah jelas bagi semua orang. Pengamat juga perlu menemukan bagian yang penting.”
+
+Qian memandang papan catatannya. “Bagaimana cara membedakannya?”
+
+“Dengan belajar dari pengajar dan membandingkan catatan setelah latihan. Kita belum cukup berpengalaman untuk menentukan semuanya sendiri.”
+
+Lin Yue mengikat kantongnya dan pergi menuju ruang penyimpanan.
+
+Qian tetap sebentar di depan pintu halaman. Ia mendapat kesempatan kedua untuk mengamati, tetapi bukan karena ia dapat menyalin gerakan atau mengetahui pikiran orang lain. Ia dipilih karena bersedia membedakan apa yang dilihat dari apa yang ia simpulkan.
+
+Perbedaan itu tampak kecil ketika ditulis di papan. Namun, jika ia keliru, catatannya dapat membuat orang lain memahami latihan secara salah.
+
+Ia menyimpan papan itu dan berjalan kembali ke asrama. Telapak kanannya belum cukup kuat untuk latihan penuh. Ia juga belum mengetahui bagaimana rasanya membaca gerakan ketika dirinya sendiri menjadi sasaran serangan.
+
+Untuk saat ini, ia hanya mendapat satu tugas: melihat dengan teliti, menulis dengan jujur, dan menerima koreksi ketika pengamatannya keliru.
