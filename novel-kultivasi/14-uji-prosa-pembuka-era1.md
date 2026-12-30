@@ -54,7 +54,7 @@ Seorang pekerja tua yang tadi duduk di ruang makan maju untuk memeriksa roda. Tu
 
 “Kereta yang depan perlu diperbaiki,” katanya. “Rodanya miring.”
 
-Ma Zhen menoleh. “Kau ingin mengajar saya bekerja?”
+Ma Zhen menoleh. “Kamu ingin mengajar saya bekerja?”
 
 “Kalau dipaksa melewati batu halaman, porosnya bisa patah.”
 
@@ -112,11 +112,11 @@ Ma Zhen mengayunkan tongkat ke arah lantai. “Saya tidak bertanya kepadamu.”
 
 Qian melepaskan lengan pekerja tua. Ia melihat tali yang putus, ganjal di bawah roda, dan posisi batu yang jatuh. Ia tahu apa yang akan dikatakan Ma Zhen sebelum pria itu membuka mulut.
 
-“Kau mengubah penyangga tanpa izin,” kata Ma Zhen. “Kau merusak perlengkapan sekte.”
+“Kamu mengubah penyangga tanpa izin,” kata Ma Zhen. “Kamu merusak perlengkapan sekte.”
 
 Qian menatapnya. “Kalau saya tidak mengganjal roda, batu itu jatuh ke arah pekerja.”
 
-“Sekarang kau juga berani membantah?”
+“Sekarang kamu juga berani membantah?”
 
 Tongkat itu menghantam bahu Qian.
 
@@ -128,7 +128,7 @@ Ma Zhen mengangkat tongkat lagi. Dua pekerja menunduk. Tidak seorang pun bergera
 
 Ia berhenti di depan Qian.
 
-“Dan kau akan menjelaskan kepada Balai Urusan Dalam mengapa barang sekte rusak.”
+“Dan kamu akan menjelaskan kepada Balai Urusan Dalam mengapa barang sekte rusak.”
 
 Ma Zhen pergi bersama penjaga.
 
@@ -138,9 +138,9 @@ Namun melihat sesuatu dan berani mengatakannya adalah dua perkara berbeda.
 
 Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kamu seharusnya membiarkan mereka menarik.”
 
-“Kalau batu itu jatuh, kau tertimpa.”
+“Kalau batu itu jatuh, kamu tertimpa.”
 
-“Kalau kau diam, mungkin kau tidak dipukul.”
+“Kalau kamu diam, mungkin kamu tidak dipukul.”
 
 Qian mengambil kain dari pinggangnya dan membalut telapak tangan. “Saya tetap akan dipukul. Batu itu sudah pecah.”
 
@@ -148,7 +148,7 @@ Pekerja tua tidak membalas. Ia memeriksa roda, lalu menatap tali yang putus. Jem
 
 Qian memperhatikan tangan lelaki itu. Gerakannya teratur dan tidak tergesa. Ia tahu cara memeriksa kerusakan tanpa membuat tali semakin rusak.
 
-“Dulu kau bekerja mengangkut barang?” tanya Qian.
+“Dulu kamu bekerja mengangkut barang?” tanya Qian.
 
 “Pekerjaan saya lebih banyak daripada itu.”
 
@@ -179,13 +179,11 @@ Qian menerima mangkuknya tanpa protes. Ia menghitung potongan ubi seperti pagi t
 
 Pekerja tua duduk tidak jauh darinya. Ia makan perlahan dan tidak menatap Qian.
 
-“Kau kehilangan jatah karena saya,” kata Qian setelah penjaga menjauh.
+“Kamu kehilangan jatah karena saya,” kata Qian setelah penjaga menjauh.
 
 “Jatah saya sudah sering dipotong.”
 
-“Itu bukan jawaban.”
-
-Pekerja tua menghabiskan buburnya. “Kamu ingin saya mengatakan bahwa tindakanmu benar?”
+Qian menunggu, tetapi lelaki itu hanya menghabiskan buburnya. “Kamu ingin saya mengatakan bahwa tindakanmu benar?”
 
 Qian tidak menjawab.
 
