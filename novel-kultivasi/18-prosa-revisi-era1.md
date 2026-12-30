@@ -2874,3 +2874,202 @@ Di halaman luar, para murid mulai berkumpul untuk latihan sore. Mereka membawa p
 Ia telah dibebaskan dari status budak. Namun ia belum menjadi bagian dari barisan itu.
 
 Untuk masuk ke sana, ia masih harus diuji.
+
+
+## Bab 8 — Hak untuk Memulai
+
+Penilaian dilakukan beberapa hari setelah pembebasan Qian.
+
+Tabib telah menyatakan bahwa ia boleh kembali melakukan gerakan dasar, tetapi telapak kanan belum pulih sepenuhnya. Luka sudah menutup. Kulit di dekat ibu jari masih kaku, dan genggaman kuat menimbulkan rasa sakit. Rusuknya tidak lagi sakit saat bernapas biasa, tetapi bahu kiri masih terasa berat ketika diangkat tinggi.
+
+Han Zhenyu menunggu di halaman pengujian. Gu Shouyuan berdiri di dekat bangku pengawas. Tidak ada murid lain yang hadir.
+
+"Ini bukan ujian pertarungan," kata Han. "Kamu belum mempelajari ilmu pedang. Kami hanya menilai apakah kamu dapat mengikuti pengajaran dasar tanpa membahayakan dirimu atau orang lain."
+
+Qian mengangguk.
+
+Han menunjuk garis batu di lantai. "Berdiri di sana. Kaki selebar bahu. Jangan mengunci lutut."
+
+Qian mengambil posisi. Ia menempatkan kaki kiri sedikit lebih maju karena bahu dan rusuknya belum sepenuhnya pulih.
+
+"Sejajarkan tubuh," kata Han.
+
+Qian memperbaiki posisi.
+
+"Turunkan bahu. Jangan menahan napas."
+
+Qian mengembuskan napas perlahan. Ia berusaha mempertahankan posisi selama Han menghitung. Pada hitungan kesepuluh, betisnya mulai tegang. Pada hitungan kelima belas, berat tubuhnya bergeser ke kaki kiri. Ia mengoreksi posisi, tetapi pinggangnya bergerak terlalu jauh.
+
+"Berhenti."
+
+Qian menurunkan kaki.
+
+"Kenapa kamu memindahkan berat ke kiri?" tanya Han.
+
+"Rusuk kanan terasa tertarik ketika saya menahan posisi sebelumnya."
+
+Han mengangguk. "Kamu mengubah sikap untuk menghindari rasa sakit, tetapi tidak menjaga keseimbangan. Ulangi dengan jarak kaki lebih lebar."
+
+Qian mencoba lagi. Kali ini ia bertahan lebih lama, tetapi tubuhnya tetap belum stabil.
+
+Han tidak memujinya. "Dasar tubuhmu belum cukup. Namun kamu dapat mengikuti koreksi."
+
+Ia meminta Qian berjalan mengikuti empat tanda di lantai. Langkah pertama harus pendek, langkah kedua lebih panjang, lalu berhenti dan berbalik tanpa mengangkat tumit terlalu tinggi. Qian melakukannya perlahan. Pada putaran kedua, ia menginjak garis yang salah.
+
+"Ulangi."
+
+Qian mengulang.
+
+"Jangan menebak urutan berikutnya. Dengarkan instruksi."
+
+Qian mengikuti sampai selesai. Ia tidak bergerak cepat, tetapi tidak lagi kehilangan keseimbangan.
+
+Gu Shouyuan mengamati dari samping. "Apakah kamu pernah melakukan latihan seperti ini?"
+
+"Belum, Tetua. Deng Shun hanya mengajari saya menjaga pijakan ketika bekerja."
+
+"Dan kamu belum mempelajari jurus?"
+
+"Belum."
+
+Han mengambil pedang kayu dari rak. "Pegang dengan tangan kiri."
+
+Qian menerima pedang itu. Ia mengangkatnya dari lantai. Beratnya tidak besar, tetapi ia belum terbiasa memegang senjata. Han mengatur jarak kedua kakinya, lalu menunjukkan cara menjaga ujung pedang tetap mengarah ke depan tanpa mengangkat bahu.
+
+"Jangan menebas. Tahan posisi ini."
+
+Qian mencoba. Ujung pedang bergetar sedikit. Ia mengubah genggaman kiri agar lebih kuat.
+
+"Jangan mengeraskan pergelangan," kata Han.
+
+Qian melonggarkan genggaman. Pedang kayu turun beberapa jari.
+
+"Belum cukup," kata Han. "Kamu tidak perlu memaksa. Letakkan."
+
+Qian mengembalikan pedang ke rak.
+
+Han memeriksa telapak kanan yang dibalut kain tipis. "Kamu belum boleh menggunakan tangan itu untuk latihan pedang. Setelah luka pulih, kita mulai dari cara memegang pedang dan posisi dasar. Tidak ada teknik tingkat lanjut."
+
+"Saya mengerti."
+
+Gu memberi isyarat agar Qian duduk di bangku.
+
+"Bagian terakhir adalah pengaturan napas," katanya. "Kamu pernah belajar mengatur napas dari Deng Shun?"
+
+"Ya, Tetua."
+
+"Yang dia ajarkan untuk menjaga tubuh saat bekerja?"
+
+"Benar."
+
+Gu duduk di hadapannya. "Duduk tegak. Letakkan kedua tangan di atas paha. Jangan mencoba menggerakkan tenaga. Perhatikan napas masuk dan keluar."
+
+Qian mengikuti.
+
+"Jangan menahan napas. Biarkan tubuh tenang."
+
+Beberapa saat berlalu. Qian mendengar suara langkah dari halaman utama dan bunyi pedang kayu yang beradu. Ia mencoba mengabaikannya.
+
+"Perhatikan bagian bawah perut," kata Gu. "Jangan memaksa menemukan sesuatu."
+
+Qian mengatur napas. Pada awalnya ia hanya merasakan gerak dada dan perut. Setelah beberapa tarikan napas, muncul rasa hangat yang sangat tipis di bawah pusar. Rasa itu tidak menetap. Ia muncul ketika napas keluar, lalu menghilang sebelum Qian dapat memastikan letaknya.
+
+Qian membuka mata.
+
+"Apa yang kamu rasakan?" tanya Gu.
+
+"Rasa hangat di bawah perut. Sangat samar."
+
+"Apakah kamu dapat mengarahkannya?"
+
+"Tidak."
+
+"Apakah kamu dapat mengulanginya?"
+
+Qian mencoba kembali. Rasa hangat itu tidak muncul.
+
+Gu mengangguk. "Jangan mengejarnya. Kamu belum memiliki metode untuk mengatur tenaga dalam. Untuk sekarang, cukup kenali perbedaan antara napas, ketegangan otot, dan sensasi yang baru saja kamu rasakan."
+
+"Apakah itu qi?"
+
+"Mungkin. Belum cukup untuk memastikan lebih jauh. Kamu tidak boleh menganggapnya sebagai kemampuan yang sudah dapat digunakan."
+
+Qian menunduk. Ia tidak merasa lebih kuat. Ia bahkan belum dapat mengulang sensasi tadi.
+
+Gu berbicara kepada Han. "Dasar tubuhnya masih lemah. Genggaman kanan belum pulih. Namun ia mengikuti instruksi, dapat memperbaiki posisi setelah diberi koreksi, dan tidak mengarang tentang hal yang tidak ia pahami."
+
+Han mengangguk. "Ia perlu memulai dari pelajaran dasar."
+
+"Setuju."
+
+Gu kembali memandang Qian. "Dewan telah membebaskanmu. Penilaian ini menentukan apakah Balai Pengajaran bersedia menerimamu sebagai murid luar. Hasilnya bukan karena kamu menang dalam pertarungan atau menguasai teknik."
+
+Qian duduk tegak. "Saya mengerti."
+
+"Apakah kamu masih ingin belajar?"
+
+"Ya."
+
+"Kalau diterima, kamu akan mengikuti jadwal dasar. Kamu tidak akan mendapat manual khusus, tempat latihan pribadi, atau perlakuan berbeda. Kamu juga harus menerima bahwa murid lain mungkin lebih kuat dan lebih cepat darimu."
+
+"Saya akan belajar."
+
+Han mengambil papan catatan dan menuliskan hasil pengujian. Ia tidak memberi nilai tinggi. Ia mencatat kelemahan keseimbangan, keterbatasan genggaman, kemampuan mengikuti instruksi, dan respons napas yang masih belum dapat dipastikan.
+
+Gu membaca catatan itu sebelum menandatanganinya.
+
+"Chen Qian diterima sebagai murid luar tingkat rendah dengan pembatasan sementara. Latihan senjata ditunda sampai telapak kanan pulih. Ia memulai dari dasar tubuh, pijakan, dan napas."
+
+Han menyerahkan sebuah tanda kayu sederhana kepada Qian. Pada permukaannya terukir lambang Sekte Lingjian dan nama Chen Qian.
+
+Qian menerimanya dengan tangan kiri.
+
+"Mulai besok, kamu tinggal di tempat murid luar," kata Han. "Kamu mengikuti jadwal pengajaran dasar. Jangan datang terlambat."
+
+"Baik, Pengajar Han."
+
+Gu berdiri. "Kesempatan ini tidak menghapus apa yang terjadi sebelum kamu bebas. Gunakan hak belajarmu dengan baik, tetapi jangan mengira sekte telah berubah hanya karena statusmu berubah."
+
+Qian memberi hormat. "Saya tidak akan melupakannya."
+
+Setelah pengujian selesai, Qian pergi ke gudang perbaikan untuk menemui Deng Shun.
+
+Deng sedang memasang pegangan baru pada sebuah keranjang. Lutut kanannya masih dibalut, tetapi ia dapat berdiri lebih lama daripada sebelumnya.
+
+Qian menunjukkan tanda kayu di tangan kirinya.
+
+"Saya diterima sebagai murid luar."
+
+Deng memeriksa ukiran pada tanda itu. "Jadi kamu akan mulai belajar."
+
+"Besok."
+
+"Bagus."
+
+"Apakah penempatan Anda sudah diputuskan?"
+
+"Pengurus gudang memberiku masa percobaan di bagian perbaikan. Belum tetap."
+
+Qian mengangguk. "Saya berharap Anda berhasil."
+
+Deng meletakkan keranjang. "Kamu sekarang punya tempat untuk belajar. Jangan menghabiskan waktumu memikirkan apakah aku berhasil atau tidak."
+
+"Saya tidak akan melupakan bantuan Anda."
+
+"Aku tidak meminta kamu melupakannya. Aku hanya tidak ingin kamu menganggapnya sebagai utang yang harus dibayar dengan mengikuti semua perkataanku."
+
+Qian menunduk. "Saya mengerti."
+
+Deng kembali bekerja.
+
+Qian berjalan menuju tempat murid luar. Di sepanjang jalan, ia melewati halaman latihan utama. Murid-murid telah selesai membersihkan pedang kayu dan mulai mengatur posisi untuk pelajaran berikutnya.
+
+Ia berhenti sebentar di tepi halaman.
+
+Dulu ia hanya dapat melihat dari jalur pekerja. Sekarang ia memiliki tanda yang memberinya hak berdiri di dalam barisan latihan. Namun telapak kanannya masih terluka, tubuhnya belum terlatih, dan ia belum menguasai satu pun jurus pedang.
+
+Ia memasukkan tanda kayu ke dalam pakaian dan melanjutkan langkah menuju tempat tinggal murid luar.
+
+Ia telah memperoleh kebebasan dan hak untuk memulai.
+
+Belum ada hal lain yang dijamin.
