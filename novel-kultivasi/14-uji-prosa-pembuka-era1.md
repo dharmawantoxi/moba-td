@@ -231,7 +231,7 @@ Qian mengulanginya. Kali ini ia mengangkat lebih lambat. Beban tetap berat, teta
 
 Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menawarkan pelajaran lain.
 
-Qian mencoba gerakan itu lagi saat membawa keranjang berikutnya. Ia tidak menganggapnya latihan bela diri. Gerakan tersebut hanya membuat pekerjaannya sedikit lebih mudah dan mengurangi rasa sakit di bahu.
+Qian mencoba gerakan itu lagi saat membawa keranjang berikutnya. Ia tidak menganggapnya latihan bela diri. Gerakan tersebut hanya membuat pekerjaannya sedikit lebih mudah dan mengurangi rasa sakit di bahu.\n\nSaat melihat Qian terlalu cepat kehabisan napas, pekerja tua itu menyuruhnya berhenti sejenak. Ia menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu, lalu menjaga iramanya ketika tubuh bergerak. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Qian hanya mengingat petunjuk itu karena membuatnya mampu bekerja lebih lama tanpa pusing.
 
 Menjelang tengah hari, seorang petugas Balai Urusan Dalam datang ke gudang. Ia membawa papan catatan yang sama seperti malam sebelumnya. Ma Zhen berdiri di sampingnya.
 
