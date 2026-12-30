@@ -22,6 +22,8 @@ Anak itu tidak meminta. Qian tidak menawarkan.
 
 Di tempat ini, makanan yang diberikan hari ini tidak menjamin jatah esok. Orang yang menghabiskan tenaga untuk menyenangkan orang lain bisa saja menerima pekerjaan mereka ketika orang itu jatuh sakit. Qian telah melihatnya cukup sering untuk tidak menganggap berbagi sebagai kebajikan yang selalu aman.
 
+Ia dibeli Sekte Lingjian ketika berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki bekal untuk hidup di luar, dan tidak ada tempat yang dapat ia tuju.
+
 Tongkat kayu mengetuk tiang dua kali.
 
 "Kelompok angkut, berkumpul."
