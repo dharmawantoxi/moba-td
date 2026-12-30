@@ -1,4 +1,4 @@
-# Audit Kesatuan Prosa Era 1 — Draf Awal
+# Audit Kesatuan Prosa Era 1 — Audit Historis Draf Awal
 
 > **Status: audit editorial internal atas sepuluh unit prosa pertama; belum diuji pembaca manusia dan belum kanon.** Audit ini membaca rangkaian sebagai satu pengalaman, bukan menilai setiap potongan secara terpisah.
 
@@ -51,16 +51,16 @@ Ma Zhen memakai jatah dan tugas, kemudian catatan serta penilaian kerja, lalu ke
 
 Agar pedoman 2.000–3.000 kata lebih terjaga tanpa menambah pengisi, sepuluh unit yang telah ditulis sebaiknya disusun ulang menjadi lima bab utuh, sementara bagian pemeriksaan terakhir menjadi awal bab berikutnya:
 
-| Bab kerja | Unit prosa yang digabung | Perkiraan kata | Fungsi |
+| Bab kerja | Unit prosa yang digabung | Hitungan draf terbaru | Fungsi |
 |---|---|---:|---|
-| Bab 1 | Jatah, Beban, dan Pedang | 2.275 | Kehidupan budak, dunia bela diri, pengamatan awal, kecelakaan |
-| Bab 2 | Nama yang Dipakai + Serat yang Disisihkan | 3.084 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
-| Bab 3 | Tanda Merah + Tongkat Hitam | 2.775 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
-| Bab 4 | Pijakan yang Tertahan + Halaman yang Belum Siap | 2.625 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
-| Bab 5 | Laporan dari Halaman + Dua Gerak | 2.417 | Gu memeriksa dan menguji pengamatan Qian |
-| Bab 6 | Kesaksian yang Tidak Dibeli + Harga Tenaga Kerja | 2.496 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan; keputusan Dewan belum terjadi |
+| Bab 1 | Jatah, Beban, dan Pedang | 2.401 | Kehidupan budak, dunia bela diri, pengamatan awal, kecelakaan |
+| Bab 2 | Nama dan Serat yang Disisihkan | 3.085 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
+| Bab 3 | Tanda Merah dan Tongkat Hitam | 2.777 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
+| Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.677 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
+| Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.419 | Gu memeriksa dan menguji pengamatan Qian |
+| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.496 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan; keputusan Dewan belum terjadi |
 
-Angka adalah perkiraan hitungan draf, bukan target kaku. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan. Judul bab dapat diganti setelah prosa dibaca ulang sebagai satu rangkaian.
+Angka adalah hitungan draf saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan. Judul bab dapat diganti setelah prosa dibaca ulang sebagai satu rangkaian.
 
 ## 5. Koreksi kesinambungan dan gaya
 
@@ -93,3 +93,12 @@ Era 2 tetap tertutup sampai seluruh Era 1 selesai, diaudit, dan disetujui penggu
 ## 8. Pembaruan setelah Bab 6 selesai
 
 Bab 6 kini menggabungkan unit kesaksian dan pertimbangan harga tenaga kerja. Hasil pemeriksaan menunjukkan tanggung jawab bersama: Ma Zhen mengetahui kondisi tali dan memerintahkan pekerjaan diteruskan, sedangkan Qian memilih ganjal terlalu tinggi. Gu bersedia mengajukan pembebasan permanen dan penilaian murid luar yang terpisah, tetapi keputusan masih harus melalui Dewan/Pemimpin Sekte. Pejabat Balai Urusan Dalam mengajukan keberatan yang beralasan mengenai kehilangan tenaga kerja dan preseden. Rincian prosa dan audit terdapat pada `18-prosa-revisi-era1.md` dan `30-audit-prosa-revisi-era1-bab6.md`.
+
+
+## 9. Pembaruan setelah penulisan Bab 7 dan revisi akhir
+
+Naskah terbaru kini memuat tujuh bab kerja utuh. Bab 7 menyelesaikan pertarungan kepentingan atas status Qian dan menerima Qian sebagai murid luar tingkat rendah dengan pembatasan. Lima koreksi dari audit kesatuan—agensi Deng ketika menghadapi murid luar, variasi kekalahan Qian melalui feint dan perubahan sasaran, penegasan riwayat Deng sebagai pengikut perguruan bela diri kecil, penanaman alasan Qian tidak melarikan diri ke dalam detail gerbang dan pengalaman budak yang dikembalikan, serta penguatan penutup melalui verifikasi identitas Qian sebagai murid luar—telah diterapkan.
+
+Hitungan terbaru tujuh bab: Bab 1 2.401 kata; Bab 2 3.085; Bab 3 2.777; Bab 4 2.677; Bab 5 2.419; Bab 6 2.496; Bab 7 2.480. Bab 2 sedikit di atas pedoman, tetapi tidak perlu dipangkas hanya demi angka.
+
+Audit ini tetap historis. Penilaian akhir atas draf terbaru dicatat dalam `32-audit-kesatuan-final-era1-tujuh-bab.md`. Draf belum kanon dan Era 2 tetap tertutup.
