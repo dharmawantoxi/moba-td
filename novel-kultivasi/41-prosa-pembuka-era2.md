@@ -2597,3 +2597,182 @@ Di papan pengumuman, jadwal kelompok telah berubah. Dua giliran dipindahkan dan 
 Namun, ia mulai memahami bahwa kehidupan sekte tidak hanya bergerak melalui latihan dan pertarungan. Ada orang yang menjaga tempat latihan tetap aman, ada yang memperbaiki perlengkapan, dan ada keputusan kecil yang menentukan apakah orang lain dapat menggunakan waktu mereka.
 
 Ia belum tahu apakah pekerjaan seperti itu akan membawanya lebih dekat pada tugas luar. Untuk sekarang, ia hanya mengetahui satu hal: jika ingin dipercaya, ia harus belajar membedakan apa yang benar-benar ia lihat dari apa yang sekadar ia duga.
+
+
+## Bab 20 — Tanda yang Tidak Menjawab
+
+Laporan pemeriksaan sasaran diserahkan kepada Balai Pengajaran sebelum tengah hari. Qian mengira tugasnya selesai sampai Han Zhenyu memanggilnya kembali dari lorong penyimpanan.
+
+“Bawa papan ini ke Balai Tugas,” kata Han.
+
+Qian menerima papan kayu tipis yang diikat tali. Di permukaannya tertulis nomor dua sasaran latihan yang ditutup, alasan penutupan, dan perkiraan waktu pemeriksaan ulang. Tidak ada catatan pribadi atau keputusan yang belum disahkan.
+
+“Serahkan kepada petugas penerima. Jangan menjelaskan hal yang tidak tercantum. Jika mereka bertanya tentang kondisi penyangga, panggil Sun Ke atau minta mereka menghubungi Balai Pengajaran.”
+
+“Apakah saya perlu membawa jawaban kembali?”
+
+“Jika ada tanda terima, bawa. Kamu hanya menyampaikan laporan.”
+
+Qian mengangguk. Ia menyelipkan papan itu di bawah lengan kiri. Telapak kanan masih belum nyaman menggenggam benda dalam waktu lama, dan ia tidak berniat mengujinya.
+
+Balai Tugas berada di sisi barat kompleks utama. Berbeda dari Balai Pengajaran yang dipenuhi suara pedang kayu dan aba-aba, tempat itu lebih ramai oleh orang yang datang membawa gulungan, perlengkapan perjalanan, atau laporan dari luar. Beberapa murid luar berdiri di depan papan tugas. Seorang pelayan mengikat bungkusan obat ke punggung kuda kecil di halaman.
+
+Qian menunggu di meja penerimaan sampai petugas mengangkat kepala.
+
+“Keperluan?”
+
+“Laporan dari Balai Pengajaran. Mengenai dua sasaran latihan yang ditutup sementara.”
+
+Petugas itu memeriksa tulisan pada papan, lalu mencocokkan cap Balai Pengajaran di sudut bawah.
+
+“Letakkan di sini. Siapa yang mengirim?”
+
+“Pengajar Han Zhenyu.”
+
+Petugas mencatat penerimaan. “Tunggu sebentar. Ada permintaan yang berkaitan dengan laporan ini.”
+
+Ia membawa papan itu ke meja belakang. Qian tetap berdiri di dekat meja penerimaan. Ia tidak mencoba membaca gulungan yang terbuka di sana. Beberapa orang sedang membahas tugas masing-masing, dan tidak ada alasan baginya untuk mencampuri urusan mereka.
+
+Seorang pemuda yang membawa peta tergulung datang dari pintu samping. Tubuhnya tinggi dan berisi, kulitnya kecokelatan karena sering berada di luar, dan rambutnya diikat rendah. Sebuah bekas luka membelah ujung alis kirinya. Ia mengenakan pakaian murid luar yang telah kusam di bagian siku, dengan sarung pedang sederhana di pinggang.
+
+“Laporan dari pos penanda utara sudah diterima?” tanyanya kepada petugas lain.
+
+“Baru sampai. Balai Tugas sedang memeriksanya.”
+
+“Tidak ada jawaban sejak pengiriman terakhir. Kalau kita menunggu terlalu lama, pemeriksaan jalur harus ditunda.”
+
+Petugas itu menunjuk meja belakang. “Bicarakan dengan Pengurus Xu. Saya hanya menerima laporan.”
+
+Pemuda itu menggulung peta lagi. Saat berbalik, pandangannya bertemu Qian.
+
+“Kamu dari Balai Pengajaran?”
+
+“Ya. Saya mengantar laporan penutupan sasaran.”
+
+“Chen Qian?”
+
+Qian sedikit mengernyit. “Benar.”
+
+“Fang Jichuan.” Pemuda itu mengangguk singkat. “Aku pernah melihat namamu pada daftar murid luar baru. Kamu membantu pemeriksaan perlengkapan?”
+
+“Hanya hari ini.”
+
+“Kalau begitu, kamu tidak tahu urusan pos penanda.” Fang tidak menunggu jawaban. Ia meletakkan peta di meja dan berbicara kepada petugas penerima. “Saya ingin tahu apakah laporan dari utara sudah dicocokkan dengan jadwal pengiriman.”
+
+Qian mendengar nama tempat yang disebut Fang: jalur lama menuju Qinghe. Ia pernah melihat nama itu pada papan tugas, tetapi belum pernah pergi ke sana.
+
+Petugas kembali membawa papan laporan Qian. “Balai Tugas meminta salinan daftar sasaran latihan yang bisa dipakai untuk demonstrasi isyarat. Mereka sedang menyiapkan kelompok pemeriksaan pos penanda. Balai Pengajaran diminta menyediakan satu rangka latihan dan beberapa bendera isyarat.”
+
+“Rangka latihan yang mana?” tanya Qian.
+
+“Bukan urusanmu,” jawab petugas itu tanpa kasar. “Kami akan mengirim permintaan resmi kepada Balai Pengajaran.”
+
+Qian menunduk. “Baik.”
+
+Fang mengambil peta dari meja. “Kelompok pemeriksaan belum dibentuk lengkap. Kita perlu memastikan orang-orang yang ikut memahami isyarat dasar. Pos itu tidak menjawab panggilan dari jalur utama. Belum ada bukti bahwa jalurnya diserang, tetapi kita tidak bisa menganggapnya berfungsi.”
+
+“Apakah pos itu rusak?” tanya Qian.
+
+Fang menatapnya sesaat. “Itu yang belum diketahui. Laporan hanya menyebutkan tidak ada jawaban. Bisa jadi alat isyaratnya rusak, penjaganya meninggalkan tempat, atau pesan kita tidak sampai. Jangan mengubah satu gejala menjadi kesimpulan.”
+
+Qian teringat catatannya sendiri pada pemeriksaan sasaran. Ia pernah melihat pasak menonjol dan mengira itu mungkin masalah, tetapi Sun Ke yang harus memeriksa. Tidak adanya jawaban dari pos penanda juga hanya sebuah gejala.
+
+“Apakah kelompok pemeriksaan akan berangkat hari ini?”
+
+“Belum. Kami menunggu catatan pengiriman dan keputusan pengurus.” Fang menggulung peta. “Kalau pos itu memang tidak berfungsi, kita perlu tahu apakah jalur masih aman sebelum mengirim rombongan berikutnya.”
+
+Seorang murid lain mendekat membawa dua gulung tali. Ia lebih pendek daripada Fang, dengan bahu sempit dan rambut yang dipotong rata. Ketika melihat Qian, ia menyapa dengan anggukan.
+
+“Fang, perlengkapan isyarat belum tersedia. Balai Perlengkapan meminta daftar kebutuhan yang pasti.”
+
+“Kalau begitu, kita tidak bisa berlatih lengkap hari ini.” Fang menghela napas. “Gunakan papan contoh dan jelaskan urutan tanda. Jangan membuat isyarat baru hanya agar latihan tetap berjalan.”
+
+Murid itu mengangguk lalu pergi.
+
+Petugas penerima menyerahkan tanda terima kepada Qian. “Bawa ini kembali ke Han Zhenyu. Permintaan perlengkapan akan dikirim terpisah.”
+
+Qian menerima tanda itu. “Apakah ada jawaban lain untuk Balai Pengajaran?”
+
+“Tidak. Sampaikan bahwa laporan telah diterima.”
+
+Qian membungkuk dan bersiap pergi.
+
+“Chen Qian,” panggil Fang.
+
+Qian berhenti.
+
+“Kalau kamu kembali ke Balai Pengajaran, sampaikan bahwa kami membutuhkan rangka isyarat yang masih bisa dipakai untuk latihan. Jangan kirim rangka yang baru saja ditutup karena rusak.”
+
+“Saya akan menyampaikan permintaan itu, bukan memilih perlengkapannya.”
+
+Fang menatapnya sejenak, lalu mengangguk. “Benar. Sampaikan persis begitu.”
+
+Qian kembali melalui halaman barat. Di dekat gerbang, ia melihat Tang Mu sedang berbicara dengan seorang petugas sambil memegang lembar tugas kecil. Tang mengenakan tas kain di bahu dan sepasang sepatu yang telah dibersihkan dari lumpur.
+
+“Kamu juga ke Balai Tugas?” tanya Tang ketika melihatnya.
+
+“Aku mengantar laporan dari Balai Pengajaran.”
+
+Tang melirik tanda terima di tangan Qian. “Ada urusan dengan tugas luar?”
+
+“Balai Tugas meminta perlengkapan isyarat. Ada pos penanda di jalur utara yang tidak menjawab panggilan.”
+
+Tang segera memperhatikan. “Jalur menuju Qinghe?”
+
+“Fang Jichuan menyebut jalur lama menuju Qinghe.”
+
+Tang mengeluarkan peta kecil dari tasnya. Ia membuka lipatannya dan menelusuri satu garis dengan ujung jari.
+
+“Beberapa pedagang keluargaku melewati jalur itu. Tidak setiap hari, tetapi jalur tersebut masih dipakai ketika jalan utama terlalu ramai.”
+
+“Apakah kamu tahu apa yang terjadi di sana?”
+
+“Tidak. Aku hanya tahu jalur dagangnya. Kalau pos penanda tidak menjawab, pedagang mungkin memilih jalan lain sampai ada kabar.” Tang melipat peta. “Aku akan bertanya kepada petugas apakah ada tugas pengantaran yang melewati wilayah itu. Kalau ada, aku bisa mendapat upah sekaligus mengetahui keadaan jalur.”
+
+Qian tidak menyarankan apa pun. Tang memiliki alasan sendiri untuk mencari tugas, dan informasi yang dimilikinya tidak cukup untuk memastikan keadaan di utara.
+
+“Kamu akan ikut kelompok pemeriksaan?” tanya Tang.
+
+“Tidak. Aku hanya mengantar laporan.”
+
+Tang tersenyum tipis. “Aku belum bertanya apakah kamu akan ikut. Aku hanya ingin tahu apakah Balai Pengajaran membuka tugas.”
+
+Mereka berpisah di persimpangan. Tang kembali ke meja tugas, sedangkan Qian menuju Balai Pengajaran.
+
+Han Zhenyu membaca tanda terima, kemudian mendengarkan penyampaian Qian tentang permintaan rangka isyarat.
+
+“Fang Jichuan menyampaikan sendiri?”
+
+“Ya, Pengajar. Ia mengatakan kelompok pemeriksaan belum lengkap dan mereka membutuhkan rangka yang masih layak untuk demonstrasi. Ia juga menegaskan bahwa belum diketahui apakah pos itu rusak atau ditinggalkan.”
+
+Han mengangguk. “Setidaknya mereka tidak membuat kesimpulan sebelum memeriksa.”
+
+Ia meletakkan tanda terima di meja. “Kamu tidak diminta mencari tahu lebih jauh?”
+
+“Tidak. Saya hanya diminta menyampaikan laporan dan permintaan.”
+
+“Bagus. Jangan mengubah tugas sederhana menjadi alasan untuk masuk ke urusan yang belum menjadi tanggung jawabmu.”
+
+Qian menunduk. “Baik, Pengajar.”
+
+Han memanggil seorang murid senior dan memerintahkannya menghubungi Balai Perlengkapan untuk memeriksa rangka isyarat yang tersedia. Setelah murid itu pergi, Han kembali menatap Qian.
+
+“Pos penanda di jalur utara merupakan bagian dari jaringan peringatan sekte. Jika satu pos tidak menjawab, Balai Tugas harus memastikan apakah pos berikutnya masih dapat menerima tanda. Namun, itu bukan urusan yang dapat diselesaikan hanya dengan mengirim seseorang ke sana tanpa persiapan.”
+
+“Apakah jalur itu berbahaya?”
+
+“Belum diketahui. Karena itulah mereka perlu memeriksanya.”
+
+Han tidak menjelaskan lebih jauh. Ia mengambil daftar latihan dari meja dan kembali memeriksa jadwal kelompok siang.
+
+Qian berdiri sejenak sebelum meninggalkan ruangan. Ia mulai memahami hubungan antara pekerjaan yang tampak kecil di dalam sekte dan urusan di luar temboknya. Sasaran latihan yang rusak mengubah jadwal. Permintaan perlengkapan isyarat memengaruhi persiapan kelompok pemeriksaan. Satu pos yang tidak menjawab dapat membuat orang menunda perjalanan atau mengambil jalur lain.
+
+Namun, hubungan itu tidak memberinya hak untuk ikut campur.
+
+Di halaman, murid-murid mulai menyiapkan pedang kayu untuk latihan siang. Qian melihat mereka dari lorong, lalu memandang tanda terima yang sudah diserahkan kepada Han. Ia tidak memperoleh tugas baru, uang tambahan, atau izin keluar sekte.
+
+Untuk pertama kalinya, nama Qinghe tidak hanya muncul sebagai tujuan pada papan tugas. Ada jalur yang menghubungkannya dengan orang-orang yang berdagang, pos penanda yang seharusnya memberi kabar, dan kelompok yang belum berani berangkat sebelum mengetahui keadaan sebenarnya.
+
+Qian belum menjadi bagian dari urusan itu.
+
+Tetapi ia kini tahu bahwa suatu hari, jika ia ingin memahami apa yang terjadi di luar Lingjian, ia tidak cukup hanya menunggu kesempatan berlatih. Ia harus memahami bagaimana kabar bergerak, siapa yang membawanya, dan apa akibatnya ketika sebuah tanda tidak pernah sampai.
