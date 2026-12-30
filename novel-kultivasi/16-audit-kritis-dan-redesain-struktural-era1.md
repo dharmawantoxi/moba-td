@@ -1,6 +1,6 @@
 # Audit Kritis dan Redesain Struktural Era 1 — Langit Kedua
 
-> **Status: audit struktural baru; belum kanon.** Dokumen ini menilai ulang prototipe lima bab Era 1 tanpa berkewajiban mempertahankan rancangan lama. Putusan sebelumnya 7,4/10 tidak lagi dipakai sebagai penilaian akhir. Lima bab diperlakukan sebagai prototipe pembuktian alur, bukan naskah Era 1 yang matang. Era 2 tetap tertutup.
+> **Status: audit historis atas prototipe lima bab; bukan penilaian versi prosa terbaru.** Temuan pemadatan dramatik dalam dokumen ini menjadi alasan penulisan ulang. Prototipe tersebut telah digantikan oleh tujuh bab kerja dalam `18-prosa-revisi-era1.md`; penilaian terbaru terdapat pada audit 32–34. Putusan 7,4/10 tidak lagi dipakai. Era 2 tetap tertutup.
 
 ## 1. Putusan utama
 
