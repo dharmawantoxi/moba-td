@@ -147,7 +147,7 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 - Qian dapat membagi fokus antara kaki dan lengan, tetapi pembagian membuat tenaga pada masing-masing bagian berkurang.
 - Jika salah satu simpul cabang atau jalurnya rusak, teknik yang bergantung padanya terganggu.
 
-### Fen Zhi — Jaringan Cabang (dimulai Bab 530)
+### Perkembangan Fen Zhi (Bab 491–530)
 
 - Bab 491–496: Qian membuktikan kelemahan Lian Luo: qi hanya dapat dialirkan berurutan sehingga penguatan kaki dan lengan terlambat ketika dua ancaman datang beruntun.
 - Bab 497: tiga simpul yang dibentuk pada Bab 410, 440, dan 446 diklasifikasikan sebagai simpul inti setelah fungsi penyangganya diuji. Penetapan ini bersifat fungsional; lokasi anatomi rinci tidak dikunci.
