@@ -285,3 +285,20 @@ Pembacaan berikutnya dilakukan dengan posisi pembaca yang tidak menganggap keput
 Draf kini lebih kuat dalam tiga hal: He Shun terasa sebagai manusia dengan pilihan dan batas sendiri; Qian memperlihatkan kecenderungan pragmatis dan pengamatan komparatif yang lebih mudah diingat; proses administratif lebih padat tanpa menghilangkan sebab-akibat atau kewenangan. Struktur lima bab tetap dipertahankan. Bab 4 masih merupakan bab paling lambat karena memang memuat keputusan pembebasan, tetapi tidak lagi perlu menanggung pengulangan laporan yang sama.
 
 **Status:** revisi substantif ini tetap merupakan draf kerja, belum kanon. Era 1 belum dinyatakan selesai dan Era 2 tetap tertutup. Pembacaan independen berikutnya perlu memeriksa apakah perubahan ini terasa alami di dalam keseluruhan lima bab, bukan sekadar memeriksa apakah daftar revisi sudah dipenuhi.
+
+
+## 13. Pembacaan ulang setelah revisi substantif
+
+Saya membaca ulang bagian yang berubah bersama konteks lima bab sebelum menilai hasilnya. Perubahan terasa menyatu dengan alur, bukan sekadar sisipan untuk memenuhi daftar revisi.
+
+**Nilai pembuka setelah revisi: 7,4/10** (sebelumnya 6,8/10).
+
+- Qian kini lebih mudah diingat: ia menahan diri ketika perlu, mengangguk kepada ancaman untuk membeli waktu, jujur tentang kesalahan ganjal ketika meminta kesaksian, dan mengakui motif praktisnya ketika melindungi He Shun. Ia belum menjadi antihero matang; pada usia empat belas tahun, ia masih penyintas yang sedang dibentuk oleh keadaan. Itu lebih meyakinkan daripada memaksakan kekejaman.
+- He Shun kini memiliki nama, pilihan, kehati-hatian, dan pertukaran bantuan kecil dengan Qian. Hubungan mereka belum sentimental, tetapi sudah memiliki dasar emosional yang lebih manusiawi.
+- Bakat pengamatan Qian kini punya pola yang dapat diingat: membandingkan pijakan, tekanan tumit, perpindahan berat, bahu, dan kelanjutan gerak. Ia tetap dapat salah membaca dan tidak mampu mengeksekusi.
+- Bab 3–4 lebih ringkas. Bab 4 masih menjadi bagian paling lambat karena keputusan pembebasan memang memerlukan pemeriksaan dan Dewan, tetapi pengulangan laporan telah dikurangi. Saya tidak menyarankan pemotongan lebih jauh yang akan mengaburkan alasan keputusan.
+- Tidak ada kebutuhan untuk menambahkan pertarungan, jurus bernama, atau latihan dasar tambahan.
+
+**Putusan pembaca:** saya akan terus membaca. Pembuka belum mencapai tingkat yang sangat kuat, tetapi sekarang memiliki karakter pendukung yang lebih hidup, protagonis dengan motif yang lebih berlapis, dan ciri bakat yang lebih khas. Revisi besar pada struktur lima bab tidak diperlukan saat ini. Perbaikan berikutnya sebaiknya dilakukan ketika naskah Era 1 dilanjutkan, bukan dengan terus mengutak-atik pembuka tanpa masalah konkret.
+
+Status tetap draf kerja, belum kanon. Era 1 secara keseluruhan belum ditutup; Era 2 tetap tertutup.
