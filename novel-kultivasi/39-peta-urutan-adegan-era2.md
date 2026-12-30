@@ -30,7 +30,7 @@
 
 ### 5. Latihan berpasangan yang gagal
 - Setelah diizinkan memegang pedang latihan dengan batas tertentu, Qian dipasangkan dengan Tang atau murid lain yang setara.
-- Qian membaca perubahan bahu dan kaki lawan, lalu bergerak terlalu dini. Lawan mengubah tempo dan hampir terkena tebasan yang tidak terkendali.
+- Qian membaca perpindahan berat lawan dengan tepat, tetapi salah menafsirkan kapan serangan benar-benar dimulai. Ia bergerak terlalu cepat dan hampir mencederai pasangan.
 - Han menghentikan latihan. Ia menilai Qian bukan karena niatnya, melainkan karena akibat gerak yang tidak terkendali.
 - Tang tidak menutupi kesalahan Qian. Ia dapat kesal karena hampir terluka, tetapi tetap bersedia berlatih lagi setelah aturan keselamatan dijelaskan.
 - Hasil: Qian menyadari bahwa membaca tanda awal tidak cukup; ia harus menguasai jarak dan menghentikan gerak pada saat yang tepat.
@@ -57,7 +57,7 @@
 
 ### 9. Harga kekalahan
 - Qian mengurai kesalahan yang benar-benar terjadi: terlalu terpaku pada bahu dan bilah, terlambat membaca pijakan, serta tidak punya kecepatan untuk menanggapi perubahan tempo.
-- Ia mengubah latihan kaki dan jarak. Ia tidak langsung menciptakan jurus baru dari satu kekalahan.
+- Ia menahan langkah sampai kaki lawan benar-benar menapak, bukan bereaksi pada gerak bahu semata. Dalam latihan terbatas, perubahan ini membuatnya berhasil menjaga jarak dan menyentuh sasaran sekali. Keberhasilan kecil itu tidak menghapus kekalahannya dari Xu.
 - Tang dapat memberi pengamatan sederhana dari sisi penonton, tetapi tidak mengungkap rahasia teknik Xu.
 - Hasil: Qian mengetahui bahwa bakat pengamatan dapat diarahkan lawan melalui tipuan dan perubahan tempo.
 
@@ -74,15 +74,14 @@
 - Hasil: ketidakcocokan ditanam sebagai masalah yang perlu dihadapi, bukan hadiah yang langsung menguntungkan.
 
 ### 12. Latihan menghadapi senjata bertangkai panjang
-- Latihan kelompok mempertemukan Qian dengan pengguna tongkat atau senjata bertangkai panjang. Tujuannya menguji jarak, ruang, dan cara masuk ke garis serang.
-- Qian tidak menang dengan mudah. Jangkauan lawan membuatnya sulit mendekat; jika ia masuk terlalu cepat, ia terkena sapuan.
-- Ia belajar menggunakan batas ruang, sudut, dan waktu pemulihan lawan. Latihan dihentikan saat kendali atau keselamatan terganggu.
-- Adegan ini tidak menjadi duel kemenangan kedua. Fungsi utamanya adalah memperluas pemahaman Qian tentang jarak dan senjata yang berbeda.
+- Latihan kelompok mempertemukan Qian dengan pengguna tongkat atau senjata bertangkai panjang untuk menguji jarak, ruang, dan cara masuk ke garis serang. Sesi ini digabung dengan latihan pijakan dan perubahan sudut, bukan dijadikan duel atau rangkaian kemenangan tersendiri.
+- Jangkauan lawan membuat Qian sulit mendekat; jika ia masuk terlalu cepat, ia terkena sapuan. Ia belajar menggunakan batas ruang dan waktu pemulihan lawan, tetapi tidak menguasai senjata tersebut.
+- Genggaman kanan yang belum pulih sepenuhnya membuatnya tidak dapat menahan benturan keras berkali-kali. Latihan dihentikan saat kendali atau keselamatan terganggu.
+- Fungsi sesi ini adalah memperluas pemahaman Qian tentang jarak dan senjata berbeda serta memberi bahan bagi prototipe tiga tahap, bukan memberinya kemenangan.
 
 ### 13. Prototipe tiga tahap
 - Qian mulai menguji urutan sederhana: menguji garis serang, mengubah sudut atau tempo, lalu menyerang celah yang benar-benar terbuka.
-- Rangkaian itu bekerja dalam latihan jika lawan memberi respons yang dapat dibaca. Ia gagal ketika lawan menjaga garis, mundur, atau tidak mengikuti umpan.
-- Qian belum memberi nama. Ia belum menganggapnya teknik pribadi matang dan belum dapat memakainya secara konsisten.
+- Rangkaian itu sesekali berhasil dalam latihan ketika lawan memberi respons yang dapat dibaca, tetapi gagal ketika lawan menjaga garis, mundur, atau tidak mengikuti umpan. Keberhasilan terbatas tidak membuatnya konsisten.
 - Bentuk ini menjadi bahan dasar yang kelak dikembangkan menjadi Tiga Langkah Pemutus Irama pada Era 3, bukan teknik bernama yang lahir terlalu dini.
 
 ### 14. Evaluasi Gu Shouyuan
@@ -94,42 +93,47 @@
 ## C. Tugas lapangan pertama
 
 ### 15. Tujuan tugas
-- Balai Tugas menerima laporan bahwa pos isyarat Lingjian di jalur luar tidak mengirim tanda rutin dan kurir bernama **Song Jue** belum kembali.
+- Balai Tugas menerima laporan bahwa Pos Batu Lonceng di Jalur Sela Barat tidak mengirim tanda rutin dan kurir bernama **Song Jue** belum kembali. Jalur itu menghubungkan tiga dusun dengan Pasar Qingshui dan sesekali dipakai pedagang kecil yang memasok wilayah Lingjian.
 - Song Jue adalah kurir berusia sekitar tujuh belas tahun, bertubuh kurus, berambut disanggul rendah dengan tali biru, memiliki bekas sayatan pendek di dagu, dan mengenakan baju pengantar kelabu dengan kantong surat di dada. Ia bukan murid bela diri dan tidak memiliki kemampuan bertarung yang berarti.
-- Tugas kelompok adalah memeriksa pos, mencari Song Jue, dan membawa pulang pesan atau catatan yang masih dapat ditemukan. Ini bukan pengawalan peti atau kargo.
-- Qian ikut sebagai murid luar tingkat rendah. Seorang murid senior memegang komando. Tang Mu ikut karena menginginkan upah tugas luar dan ingin memahami jalur dagang di wilayah tersebut, bukan karena harus mengikuti Qian.
+- Ia membawa laporan bersegel dari beberapa pedagang tentang pungutan liar dan dua perampasan muatan di jalur tersebut, disertai catatan patroli yang menunjukkan lokasi terakhir para pelaku terlihat. Laporan itu diperlukan agar Balai Tugas dapat mengirim patroli dengan sasaran yang jelas, bukan sekadar menambah penjagaan secara membabi buta.
+- Tugas kelompok adalah memeriksa pos, mencari Song Jue, dan membawa pulang kurir serta laporan. Ini bukan pengawalan peti atau kargo.
+- Qian ikut sebagai murid luar tingkat rendah. Seorang murid luar senior memegang komando. Tang Mu ikut karena keluarganya sesekali mengirim barang dalam jumlah kecil melalui jalur itu; ia menginginkan upah tugas dan ingin menilai apakah jalur tersebut masih aman untuk perdagangan keluarganya. Ia bukan pemimpin dan bukan pengawal pribadi Qian.
 - Qian menerima tugas karena bayaran, pengalaman, dan kesempatan mendapat tugas luar berikutnya. Ia tidak berangkat untuk menjadi penyelamat.
 
 ### 16. Anggota kelompok dan batas peran
-- Kelompok berisi pemimpin berpengalaman, Qian, Tang Mu, dan satu atau dua murid luar lain. Pemimpin menentukan rute dan keputusan mundur.
-- Setiap anggota memiliki kemampuan dan alasan berada di sana. Tidak semua harus menjadi teman Qian.
-- Tang bukan pemimpin dan tidak selalu mengikuti penilaian Qian. Ia dapat takut, terluka, atau memilih keselamatan dirinya.
+- Kelompok inti terdiri dari Fang Jichuan, murid luar senior berusia dua puluh tiga tahun yang ditugaskan memimpin, Qian, Tang Mu, dan Zhao Ning, seorang murid luar seusia Qian. Fang berpengalaman dalam tugas lapangan tetapi bukan ahli tingkat tinggi; ia bertanggung jawab atas rute, penilaian risiko, dan keputusan mundur.
+- Fang Jichuan bertubuh tegap dengan kulit kecokelatan, rambut diikat tali hitam, dan bekas luka lama di pipi kiri. Ia membawa pedang lurus, berbicara singkat, dan tidak menganggap keberanian sebagai alasan untuk mengabaikan jumlah lawan.
+- Zhao Ning bertubuh kurus dengan alis kanan terbelah bekas luka kecil. Ia membawa pedang tugas sederhana. Ia bukan petarung menonjol, tetapi cukup berpengalaman untuk ikut tugas pengintaian ringan.
+- Tang bukan pemimpin dan tidak selalu mengikuti penilaian Qian. Ia dapat takut, terluka, atau memilih keselamatan dirinya. Kepentingan dagang keluarganya membuat ia memperhatikan kondisi jalur, tetapi ia tidak memiliki pengetahuan rahasia tentang para perampok.
 - Qian tidak menentukan strategi kelompok dan harus mengikuti komando selama tidak ada alasan kuat untuk menyimpang.
 
 ### 17. Petunjuk di jalur
-- Qian melihat tanda yang dapat diamati: pijakan baru, tali penanda terpotong, bekas roda, atau jejak yang berhenti mendadak.
-- Ia menyampaikan pengamatan, tetapi tidak mengetahui jumlah, identitas, atau motif orang yang meninggalkan jejak.
-- Pemimpin kelompok menilai bukti dan memutuskan rute. Jika ia mengabaikan satu petunjuk, alasannya harus masuk akal—misalnya waktu, medan, atau informasi yang belum cukup.
-- Hasil: pengamatan Qian membantu, tetapi tidak membuatnya menjadi penyelidik yang selalu benar.
+- Pos Batu Lonceng berdiri di atas punggung bukit rendah dekat percabangan jalan utama dan alur sungai kering. Jalur utama terbuka, sedangkan jalan setapak menuju pos melewati lereng berbatu dan semak rendah.
+- Qian melihat tali penanda yang dipotong dari sisi yang menghadap jalur, abu tungku isyarat yang disebar, dan jejak roda kecil yang keluar dari jalan utama menuju alur sungai kering. Ia menyimpulkan pos itu sengaja dibuat seolah-olah tidak berfungsi, tetapi tidak dapat memastikan jumlah atau identitas pelakunya.
+- Ia menunjukkan jejak roda kepada Fang. Fang mengubah pendekatan agar kelompok tidak berjalan langsung ke lereng terbuka. Pengamatan Qian membantu mereka menghindari serangan pertama, tetapi tidak mengungkap penyergapan kedua.
+- Hasil: Qian memberi kontribusi nyata melalui bukti yang terlihat; keputusan rute dan penilaian ancaman tetap berada pada Fang.
 
 ### 18. Pos isyarat dan Song Jue
-- Kelompok menemukan pos yang rusak atau ditinggalkan. Mereka menemukan tanda bahwa Song Jue sempat berada di sana dan membawa pesan yang berkaitan dengan gangguan keamanan jalur.
-- Mereka menemukan Song Jue ditawan kelompok perampok lokal yang ingin mencegah laporan patroli sampai ke Lingjian. Kelompok itu menguasai satu jalur dan bukan bagian dari organisasi rahasia besar.
-- Qian membaca gerak lawan berdasarkan hal yang terlihat, tetapi tidak memahami teknik atau aliran qi mereka secara utuh.
-- Pertarungan memperlihatkan perbedaan antara latihan terawasi dan bahaya di luar: serangan dari sudut berbeda, medan buruk, komunikasi terputus, dan rekan yang tidak selalu siap.
+- Di pos, kelompok menemukan bekas perlawanan, darah yang belum mengering, dan potongan tali kantong surat Song Jue. Jejak menuju alur sungai kering mengarah ke bekas tempat pemungutan hasil hutan yang sudah lama ditinggalkan.
+- Para penyerang adalah kelompok perampas jalur setempat, sekitar enam orang. Sebagian menguasai senjata dan gerak dasar; mereka bukan pendekar tinggi atau anggota organisasi rahasia. Mereka memungut biaya paksa dari pedagang dan merampas muatan yang menolak.
+- Mereka menawan Song Jue dan merampas laporan karena ingin menunda patroli Lingjian sampai barang curian dipindahkan dan kelompok mereka dapat meninggalkan jalur. Laporan itu juga memuat nama pedagang yang bersedia memberi kesaksian; para perampas ingin mengetahui siapa yang melaporkan mereka.
+- Qian melihat gerak dan posisi lawan, tetapi tidak memahami teknik atau aliran qi mereka secara utuh. Ia tidak mengetahui motif mereka sampai ada bukti atau keterangan yang dapat diperoleh.
+- Pertarungan memperlihatkan perbedaan antara latihan terawasi dan bahaya di luar: serangan dari sudut berbeda, medan buruk, komunikasi terputus, dan rekan yang tidak selalu siap. Genggaman kanan Qian masih melemah saat bilahnya menerima benturan keras; ia harus menghindari adu tekan berkepanjangan.
 
 ### 19. Pilihan untuk mundur
-- Dalam bentrokan, Tang terluka dan satu anggota lain kehilangan kemampuan bertarung. Pemimpin memerintahkan mundur untuk membawa mereka keluar dan kembali dengan bantuan yang lebih kuat.
-- Qian melihat peluang sempit untuk mendekati Song Jue, tetapi jalur itu dijaga dua penyerang. Ia sempat mencoba membuka jalan, lalu harus memilih menarik Tang dan anggota yang terluka ke jalur mundur.
-- Song Jue tertinggal dan kembali dibawa para perampok. Keputusan Qian bukan tindakan heroik dan bukan pula pengkhianatan sederhana; ia memilih keselamatan orang yang masih dapat diselamatkan dengan peluang yang tersedia.
-- Qian mematuhi perintah mundur. Ia tidak mengejar sendirian karena kemungkinan tertangkap atau menambah korban lebih besar daripada peluang membebaskan kurir.
+- Salah satu perampas melukai lengan Tang dengan sabetan pendek; Zhao Ning terkena hantaman pada lutut hingga tidak mampu menapak. Fang menilai kelompok mereka tidak lagi mampu menembus tempat tahanan tanpa membuka risiko dikepung dari dua sisi.
+- Fang memerintahkan mundur. Qian melihat celah menuju Song Jue, tetapi dua penyerang masih menjaga jalur itu. Ia bergerak beberapa langkah untuk mengalihkan perhatian, lalu kembali membantu menarik Tang dan menopang Zhao Ning ketika keduanya tidak mampu bergerak cepat.
+- Song Jue tertinggal dan dibawa menjauh. Qian tidak mengejar sendirian: ia menilai peluang membebaskan kurir terlalu kecil dibanding risiko tertangkap dan meninggalkan dua rekan yang sudah tidak mampu bertarung.
+- Keputusan mundur bukan tindakan heroik atau pengkhianatan sederhana. Qian memilih keselamatan yang masih dapat dijaga, tetapi ia sadar bahwa pilihannya berarti laporan dan kurir belum berhasil dibawa pulang.
 
 ### 20. Akibat tugas
-- Kelompok kembali dengan luka dan pesan yang tidak lengkap. Pemimpin mengajukan permintaan agar tim yang lebih kuat dikirim untuk mencari Song Jue.
-- Tim lanjutan berhasil menemukan dan membebaskan Song Jue, tetapi kurir itu terluka dan pesan yang dibawanya telah dirampas. Ia tidak menganggap Qian sebagai penyelamat; ia ingat bahwa Qian sempat mundur.
-- Laporan menyatakan keputusan mundur dapat dipertanggungjawabkan secara taktis, tetapi kegagalan membawa pulang pesan tetap menjadi kerugian. Tang memahami alasan Qian menariknya keluar, sementara Song Jue memiliki alasan sendiri untuk kecewa.
-- Tabib merawat luka dengan metode dunia: pemeriksaan nadi, ramuan spiritual, tenaga dalam, dan masa pemulihan yang terlihat.
-- Hasil: Qian mengalami pertarungan nyata pertama dan memahami bahwa keputusan yang masuk akal tetap dapat meninggalkan kerugian serta rasa tidak puas pada orang yang terdampak.
+- Setelah kembali, Fang menyampaikan laporan lengkap dan meminta regu yang lebih kuat. Karena jejak masih baru, regu pencari berangkat sebelum para perampas sempat memindahkan semua barang.
+- Regu lanjutan menemukan Song Jue ditahan di tungku arang kosong di sisi lain alur sungai. Para perampas utama sudah melarikan diri bersama laporan bersegel; beberapa barang curian dan jejak perkemahan tertinggal. Song Jue terluka, tetapi masih hidup dan mampu memberi keterangan.
+- Laporan yang dirampas berisi nama pedagang saksi dan catatan lokasi serangan. Kehilangannya membuat Balai Tugas harus memeriksa ulang keterangan para pedagang, sementara para perampas memperoleh waktu untuk menghindari patroli. Ini kerugian nyata, tetapi bukan bencana besar atau awal organisasi rahasia.
+- Song Jue mengingat Qian sempat bergerak ke arahnya sebelum mundur. Ia memahami bahwa Qian menarik rekan yang terluka, tetapi tetap kecewa karena ia sendiri ditinggalkan. Jangan paksa ia memaafkan Qian atau menjadikannya musuh.
+- Tang mengakui bahwa Qian membantunya keluar, tetapi tidak menganggap keputusan itu menghapus kegagalan misi. Fang menilai keputusan mundur benar secara taktis; ia tetap mencatat bahwa tujuan utama belum tercapai.
+- Tabib merawat luka dengan pemeriksaan nadi, ramuan spiritual, tenaga dalam, dan masa pemulihan yang terlihat. Luka Tang dan lutut Zhao Ning membatasi aktivitas mereka selama beberapa waktu.
+- Hasil: Qian mengalami pertarungan nyata pertama. Ia berhasil membaca satu petunjuk dan membantu kelompok menghindari serangan awal, tetapi tidak mampu menyelamatkan kurir atau mempertahankan laporan. Keputusan masuk akal tetap meninggalkan kerugian dan ketidakpuasan.
 
 ## D. Pedang dari Yunjin
 
@@ -137,7 +141,7 @@
 - Sekte Yunjin mengirim rombongan untuk kunjungan atau pertukaran bela diri terbatas yang telah dijadwalkan.
 - Hubungan kedua sekte adalah hubungan antarsekte regional yang dapat bekerja sama dan berbeda prinsip, bukan permusuhan turun-temurun.
 - Pei Zhaolin diperkenalkan dengan ciri visual, pakaian, senjata, dan watak sesuai panduan rupa tokoh.
-- Pei mendengar kabar tentang pengamatan Qian dan ingin mengujinya. Ia tidak datang karena dendam atau konflik pribadi.
+- Dalam demonstrasi bersama yang telah dijadwalkan, Han meminta murid Lingjian menjelaskan perpindahan berat dan perubahan jarak yang mereka lihat. Qian memberi satu pengamatan yang tepat, tetapi kesimpulannya tentang kapan lawan akan menyerang masih keliru. Pei menyaksikan langsung dan meminta uji tanding terbatas untuk melihat apakah pengamatan Qian dapat diterapkan ketika lawan mengubah jarak. Ia tidak datang khusus untuk Qian dan tidak menganggapnya tokoh terkenal.
 
 ### 22. Perbedaan prinsip
 - Pengajar Lingjian menjelaskan prinsip garis serang, kestabilan, dan penguasaan ruang.
@@ -153,12 +157,12 @@
 ### 24. Simulasi kelompok
 - Pertukaran dilanjutkan dengan simulasi kelompok untuk menjaga sasaran atau melindungi rekan, bukan turnamen atau duel berulang.
 - Qian menggunakan perubahan posisi untuk membantu kelompok, tetapi terlambat memberi isyarat sehingga satu rekan terkena serangan latihan.
-- Kelompoknya dapat memperoleh hasil yang cukup baik, tetapi tidak menang bersih. Qian harus menerima bahwa keputusan taktisnya juga memengaruhi orang lain.
+- Kelompoknya dapat memperoleh hasil yang cukup baik, tetapi tidak menang bersih. Qian berhasil menempatkan seorang rekan di sisi yang lebih aman, tetapi terlambat memberi isyarat ketika pola serangan berubah sehingga rekan lain terkena serangan latihan. Keputusan taktisnya membantu satu orang dan merugikan orang lain.
 - Tang Mu memiliki kontribusi dan kepentingan sendiri. Ia tidak selalu mengikuti rencana Qian.
 
 ### 25. Penutup Era 2
 - Pengajar menilai Qian telah menguasai dasar awal dan dapat mengikuti tugas terbatas, tetapi masih jauh dari murid yang matang.
-- Qian tidak masuk daftar awal Turnamen Tujuh Sekte dan tidak diangkat sebagai wakil Lingjian.
+- Qian tidak masuk daftar awal Turnamen Tujuh Sekte dan tidak diangkat sebagai wakil Lingjian. Penilaian akhirnya hanya menyatakan bahwa ia layak mengikuti tugas luar terbatas di bawah pengawasan, bukan bahwa ia sudah menjadi petarung andalan.
 - Ia memiliki dasar pedang Lingjian, kendali qi awal, pengalaman tugas lapangan, kekalahan dari dua gaya pedang, dan prototipe tiga tahap tanpa nama.
 - Ia mulai menyadari bahwa pengamatan dan kecerdikan tidak selalu cukup untuk melindungi dirinya atau orang lain. Ia ingin menjadi lebih mampu menentukan nasib sendiri, tetapi belum bercita-cita menjadi pendekar terkuat.
 - Era 3 dapat dibuka dengan tawaran pengawalan menuju Qinghe. Qian menerima karena bayaran, sumber daya, dan pengalaman. Tang Mu ikut karena urusan dagang keluarganya sendiri.
@@ -166,13 +170,13 @@
 ## E. Pemeriksaan sebelum prosa Era 2
 
 Sebelum menulis, pastikan:
-- tugas lapangan pertama memiliki tujuan, peta lokasi, pihak yang berkepentingan, alasan serangan, pemimpin kelompok, dan akibat keputusan yang jelas;
-- identitas kurir dan siapa pun yang tertinggal diputuskan, termasuk apakah mereka akan muncul kembali;
-- hubungan Qian–Tang berkembang melalui tindakan dan kepentingan, bukan dialog pengisi;
+- tugas lapangan pertama memiliki tujuan, geografi jalur, isi laporan yang dibawa kurir, kepentingan para perampas, pemimpin kelompok, dan akibat kehilangan laporan yang jelas;
+- Song Jue, Fang Jichuan, dan Zhao Ning memiliki peran serta rupa konsisten; hasil penyelamatan Song Jue dan laporan yang dirampas tidak boleh berubah tanpa alasan;
+- hubungan Qian–Tang berkembang melalui tindakan dan kepentingan keluarga Tang pada jalur dagang, bukan dialog pengisi;
 - alasan uji tanding Xu tidak mengubah Qian menjadi tokoh yang mengejar pengakuan;
 - luka telapak kanan memengaruhi latihan dan tidak sembuh secara instan;
 - gejala Meridian Tiga Arus tetap tidak dikenali;
 - Tiga Belas Tebasan Dasar diajarkan secara sah;
 - rangkaian tiga tahap tetap prototipe tanpa nama;
-- Yunjin bukan musuh dan Pei bukan rival abadi;
+- Pei mengetahui kemampuan pengamatan Qian melalui demonstrasi yang ia saksikan, bukan rumor tanpa sumber; Yunjin bukan musuh dan Pei bukan rival abadi;
 - akhir Era 2 tidak mengulang seleksi turnamen yang telah ditempatkan pada era berikutnya.
