@@ -301,3 +301,10 @@ Audit struktural terbaru menyimpulkan bahwa masalah utama bukan sekadar pengulan
 Empat hal harus diperkuat sebelum prosa ditulis ulang: kehidupan sehari-hari Qian dan konsekuensi sosial tindakannya; tujuan serta agensi Deng Shun; satu pilihan pragmatis Qian yang benar-benar memindahkan risiko kepada orang lain dan meninggalkan akibat; serta demonstrasi khas bakat pengamatan melalui perpindahan beban dan urutan sebab-akibat gerak. Pengalaman martial arts fantasy juga harus lebih nyata dan beragam tanpa memberi Qian kemampuan yang belum diperoleh.
 
 Pembebasan dan penerimaan murid luar tetap hasil akhir yang mungkin dipertahankan, tetapi harus diperoleh melalui build-up yang lebih kuat. Jumlah bab tidak ditetapkan. Lihat 16-audit-kritis-dan-redesain-struktural-era1.md untuk temuan, arah revisi, dan urutan kerja terbaru.
+
+
+## 13. Urutan adegan terperinci terbaru
+
+Struktur 18 unit dramatik di bagian 5 tetap menjadi sumber ide, tetapi tidak lagi menjadi urutan final yang cukup rinci untuk penulisan ulang. Urutan kerja terbaru disusun dalam **`17-peta-urutan-adegan-terperinci-era1.md`**. Dokumen tersebut menetapkan 30 unit dramatik fleksibel, tujuan pribadi Deng Shun, pilihan moral abu-abu Qian yang menimbulkan akibat, demonstrasi bakat pengamatan melalui perpindahan beban, sebaran pengalaman martial arts fantasy, dan rantai sebab-akibat hingga pembebasan serta penerimaan murid luar.
+
+Jika ada pertentangan antara struktur lama di dokumen ini dan peta adegan 17, gunakan peta adegan 17 sebagai rancangan kerja terbaru. Ini bukan kanon final; prosa tetap harus membuktikan bahwa urutan tersebut menarik dan masuk akal.
