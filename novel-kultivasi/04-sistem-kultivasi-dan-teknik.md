@@ -2,7 +2,7 @@
 
 > **Status revisable:** sistem, jenjang, jumlah simpul, nama teknik, batas kemampuan, dan kronologi perkembangan adalah rancangan kerja. Jangan memaksa plot mengikuti sistem. Sistem boleh disederhanakan, diubah, atau dibangun ulang bila justru membuat pertarungan repetitif atau perkembangan Qian terasa seperti menaikkan level.
 
-Dokumen pendamping Bible kerja *Langit Kedua*. Bagian sistem pascadantian di bawah ini memuat rancangan lama yang **telah ditarik dari jalur aktif**: 18 simpul, enam jenjang, dan kronologi Kai Xuan–Fen Zhi tidak boleh digunakan sebagai kesinambungan aktif. Arah pengganti yang sedang diuji adalah Sirkulasi Tanpa Pusat dalam `08-redesain-era8.md`. Seluruh bagian lama di bawah ini hanya arsip konsep, bukan instruksi penulisan aktif. Sistem pra-dantian tetap menjadi acuan sementara dan seluruhnya dapat direvisi.
+Dokumen pendamping Bible kerja *Langit Kedua*. Sistem pascadantian aktif adalah **Sirkulasi Tanpa Pusat**, rancangan kerja yang dijelaskan pada Bagian 4 dan dokumen `09-sirkulasi-dan-konflik-jianghu.md`. Seluruh uraian Jaringan Simpul 18 simpul dan enam jenjang pada versi terdahulu telah dihapus dari jalur aktif. Sistem pra-dantian tetap menjadi acuan sementara dan dapat direvisi.
 
 ---
 
@@ -48,7 +48,7 @@ Sembilan lapis wuxia dalam Bible tetap berlaku dan tidak diganti oleh jenjang Ja
 8. **Yin Jin** — pemadatan dan pengendalian tenaga.
 9. **Dian Feng** — puncak wuxia manusia fana.
 
-Jenjang umum mengukur tingkat kultivasi dan kemampuan keseluruhan. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian. Keduanya berhubungan, tetapi bukan tangga yang sama dan tidak harus naik bersamaan.
+Jenjang umum mengukur tingkat kultivasi dan kemampuan keseluruhan. Sistem pascadantian Qian belum memiliki jenjang pengganti yang ditetapkan; jangan membuat tangga level baru hanya untuk menggantikan enam jenjang lama.
 
 Kapasitas penyimpanan, kendali, efisiensi, kualitas qi, pengalaman bertarung, teknik, senjata, dan keadaan tubuh tetap memengaruhi hasil pertarungan. Tingkat kultivasi tidak menentukan kemenangan secara otomatis.
 
@@ -84,157 +84,58 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 
 ---
 
-## 4. Dantian Hancur dan Sistem Permanen Baru
+## 4. Dantian Hancur dan Sirkulasi Tanpa Pusat
 
-### 4.1 Ketetapan yang Tidak Boleh Diubah
+### 4.1 Ketetapan
 
-- Dantian Chen Qian dihancurkan permanen pada Bab 322 setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian.
-- Dantian lama rusak permanen dan tidak dipulihkan.
-- Qian tidak membentuk atau menerima dantian kedua.
-- Rancangan Jaringan Simpul Tiga Arus bukan dantian baru, tetapi rancangan tersebut telah ditarik dari jalur aktif dan bukan sistem permanen yang sudah diputuskan.
-- Sistem kultivasi permanen Qian setelah peristiwa itu masih dalam redesain. Arah yang sedang diuji adalah Sirkulasi Tanpa Pusat, sesuai `08-redesain-era8.md`.
+- Dantian Chen Qian dihancurkan permanen pada Bab 322.
+- Dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
+- Cadangan qi yang tersimpan hilang atau tercerai. Sirkulasi Tiga Arus yang lama kehilangan pusat pengolahan dan tidak dapat diteruskan begitu saja.
+- Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Ia tidak menyimpan qi dalam simpul, organ pengganti, atau dantian mini.
+- Tidak ada jumlah simpul, jenjang kematangan, atau nomor bab pencapaian yang wajib.
 
-### 4.2 Kondisi Setelah Kehancuran
+### 4.2 Prinsip Sirkulasi Tanpa Pusat
 
-Kehancuran dantian menghilangkan pusat penyimpanan dan pengolahan qi yang sebelumnya ia gunakan. Cadangan qi yang tersimpan hilang atau tercerai, sirkulasi menjadi tidak stabil, dan pola Sirkulasi Tiga Arus yang lama kehilangan pusat kerjanya. Cara Qian membangun kembali kemampuan kultivasi belum diputuskan; uraian rinci lama pada dokumen ini adalah arsip konsep, bukan kesinambungan aktif.
+Qian menyerap qi dari lingkungan melalui pernapasan dan proses kultivasi. Ia memurnikan jumlah kecil qi melalui putaran berulang di jaringan meridiannya. Pemurnian berarti menyelaraskan qi dengan ritme tubuh dan jalur meridian, bukan memadatkannya menjadi cadangan.
 
-Qian tidak langsung dapat berkultivasi atau menggunakan teknik lama. Pertama-tama ia harus menjaga agar kerusakan meridian tidak bertambah, memahami kondisi tubuhnya, dan menemukan cara baru mengolah serta menyimpan qi.
+Qi yang telah diselaraskan harus terus bergerak dalam aliran berkesinambungan. Jika aliran berhenti, qi yang belum digunakan perlahan tercerai atau menyebar kembali; Qian tidak dapat memanggil cadangan besar sesuka hati. Makanan dan istirahat membantu tubuh bertahan serta pulih, tetapi bukan pengganti langsung qi.
 
-### 4.3 Bantuan Devan Bukan Pemulihan Dantian
+Tiga pola fungsi:
+- **Aliran Inti:** mempertahankan putaran sirkulasi utama tanpa pusat penyimpanan.
+- **Aliran Cabang:** mengarahkan sebagian aliran ke anggota tubuh atau senjata yang sedang digunakan.
+- **Aliran Silang:** mengalihkan atau menggabungkan jalur ketika aliran utama terganggu. Ini fungsi paling sulit dan tidak boleh muncul pada tahap awal.
 
-- Xie San/Devan memperkenalkan napas xianxia terdegradasi yang asing bagi dunia wuxia.
-- Ajaran itu dapat memberi petunjuk tentang cara menarik, memurnikan, atau menstabilkan energi tanpa pola dantian biasa, tetapi tidak memulihkan dantian dan bukan jawaban lengkap.
-- Devan datang-pergi; Qian harus memahami, menguji, dan mengembangkan petunjuk itu sendiri.
-- Tabib atau ahli meridian dapat membantu menjaga dan memulihkan bagian tubuh yang masih dapat ditangani, tetapi tidak mengembalikan dantian yang telah dihancurkan.
-- Catatan kuno, pengalaman Lingjian, pengetahuan tabib, ajaran Devan, dan eksperimen pribadi dapat menjadi sumber berbeda. Tidak satu pun boleh menjadi manual lengkap yang menyelesaikan semuanya sekaligus.
+Ritme napas membantu mengatur penyerapan dan kestabilan. Gerak tubuh serta kontraksi otot membantu mempertahankan dorongan aliran. Napas dan otot bukan dantian pengganti dan bukan sumber qi; keduanya hanya mengatur qi yang benar-benar telah diserap.
 
----
+### 4.3 Batas dan Harga
 
-### 4.4 Gerbang Pemulihan Awal Era 8
+- Laju penyerapan dan pemurnian terbatas. Pemakaian lebih cepat daripada aliran masuk akan menipiskan sirkulasi.
+- Tidak ada cadangan besar dan tidak ada pengisian ulang instan.
+- Aliran awal kecil dan memerlukan konsentrasi; menjaga aliran sambil bertarung menambah beban mental.
+- Luka dada, sesak napas, racun, gangguan ritme, rasa sakit, atau teknik lawan yang mengacaukan sirkulasi dapat memutus aliran.
+- Memaksa qi melewati jalur yang tidak siap dapat menimbulkan aliran balik, peradangan, kerusakan meridian, atau cedera organ.
+- Tempat miskin qi memperlambat penyerapan. Tempat kaya qi tidak otomatis aman jika qi lingkungannya liar atau tidak cocok.
+- Pada tahap awal, qi hanya dapat dipertahankan di dalam tubuh atau disalurkan sangat dekat melalui senjata. Pelepasan eksternal bukan kemampuan awal.
 
-Pada pembukaan Era 8 (Bab 331–370), Qian belum membentuk Simpul Arus dan belum dapat menggunakan qi dalam pertarungan. Urutannya adalah menghentikan pendarahan, menstabilkan luka, menjaga meridian, memahami akibat hilangnya dantian, lalu membandingkan petunjuk Xie San dengan pemeriksaan tabib dan catatan pengobatan. Percobaan napas awal gagal dan tidak menghasilkan simpul. Pembentukan Kai Xuan baru boleh dimulai setelah meridian cukup stabil, Qian memahami prinsip awal yang dapat diuji, dan proses pembentukannya dirancang secara bertahap.
+### 4.4 Perkembangan Berbasis Kemampuan, Bukan Jenjang
 
-## 5. Jaringan Simpul Tiga Arus — 三流脉枢 (Sanliu Maishu)
+Kemajuan dicatat melalui kemampuan yang terbukti: mengenali qi yang tercerai, menjaga aliran saat diam, mempertahankannya sambil bergerak, mengarahkannya ke satu bagian, menjaga aliran di bawah tekanan, membagi atau mengalihkan jalur, lalu menggabungkannya dengan presisi. Urutan ini bukan jadwal dan tidak harus seluruhnya dicapai.
 
-### 5.1 Prinsip
+Qian dapat gagal, mundur akibat cedera, atau tidak memperoleh kemampuan baru selama satu arc. Perkembangan strategi, hubungan, reputasi, dan pengalaman tetap bernilai meskipun kultivasinya tidak meningkat.
 
-Jaringan ini adalah sistem penyimpanan dan sirkulasi tenaga dalam yang dibangun Qian melalui penguatan titik-titik persimpangan meridian tertentu.
+### 4.5 Sumber Pengetahuan
 
-**Simpul Arus bukan organ baru dan bukan dantian mini.** Meridian biasa berfungsi sebagai jalur. Melalui proses penguatan dan penyesuaian yang sulit, persimpangan tertentu dapat dikondisikan untuk menahan sejumlah kecil qi. Kemampuan menampung itu adalah hasil pembentukan khusus, bukan sifat alami setiap titik meridian.
+- Pengalaman metode Lingjian dan Sirkulasi Tiga Arus sebelum dantian hancur.
+- Petunjuk napas xianxia terdegradasi dari Xie San/Devan; bukan manual lengkap.
+- Pemeriksaan tabib dan ahli meridian; mereka dapat mengamati kondisi tubuh, bukan otomatis memahami struktur langka Qian.
+- Catatan atau bagan meridian yang tidak lengkap.
+- Percobaan, kegagalan, dan pengujian Qian sendiri.
 
-Jaringan ini menggunakan tiga pola:
-- **Jalur Inti:** menghubungkan dan menstabilkan jaringan.
-- **Jalur Cabang:** mendistribusikan qi ke tubuh dan senjata.
-- **Jalur Silang:** menyediakan hubungan alternatif untuk mengalihkan, membagi, atau menggabungkan aliran.
+Tidak satu sumber pun memberikan jawaban lengkap. Setiap penemuan harus memiliki proses dan bukti dalam adegan.
 
-### 5.2 Susunan Dasar Delapan Belas Simpul
+### 4.6 Status Rancangan Lama
 
-Susunan dasar yang disepakati berjumlah 18 simpul:
-
-| Kelompok | Jumlah | Fungsi utama |
-|---|---:|---|
-| Simpul Inti | 3 | Penyangga utama penyimpanan dan kestabilan sirkulasi. |
-| Simpul Cabang | 6 | Distribusi qi ke bagian tubuh dan senjata. |
-| Simpul Silang | 9 | Persimpangan untuk jalur alternatif, pengalihan, pembagian, dan penggabungan aliran. |
-| **Total** | **18** | Jaringan dasar. |
-
-Angka 18 adalah rancangan jaringan dasar, bukan batas mutlak sepanjang perjalanan Xianxia. Simpul Silang terutama berperan sebagai persimpangan pengatur; kapasitas simpul tidak harus seragam. Jangan menetapkan lokasi anatomi rinci sebelum mekanisme dan konsekuensinya dirancang.
-
-### 5.2A Proses Pembentukan Simpul Pertama
-
-Kai Xuan tidak tercapai hanya dengan menemukan titik persimpangan. Qian harus memenuhi seluruh prasyarat berikut:
-
-1. Dantian tetap hancur dan tidak dijadikan tempat penyimpanan alternatif.
-2. Jalur meridian yang akan dipakai sudah stabil setelah perawatan; jalur yang masih meradang tidak boleh dipaksa.
-3. Qian memiliki cara menarik energi dalam jumlah sangat kecil melalui petunjuk napas Devan, tetapi petunjuk itu tidak memurnikan atau menyimpan energi secara otomatis.
-4. Ia memperoleh pemahaman anatomi melalui pemeriksaan tabib dan bagan meridian umum. Tabib tidak mengajarkan metode kultivasi baru.
-5. Ia menggunakan prinsip dasar pemurnian qi yang pernah dipelajari secara sah di Lingjian sebagai pembanding, bukan menerapkan kembali metode Lingjian secara utuh. Petunjuk napas Devan membantu menarik dan menenangkan energi, sedangkan bagan tabib membantu memilih jalur yang diperiksa.
-6. Qian harus menyatukan ketiga sumber tersebut melalui pengamatan dan percobaan sendiri; tidak satu pun sumber menyediakan metode lengkap.
-7. Qian memilih satu persimpangan yang responsnya paling stabil berdasarkan pemeriksaan dan pengujian tubuhnya sendiri.
-8. Jaringan di sekitar persimpangan diperkuat secara bertahap dengan latihan aliran sangat kecil dan bahan spiritual pendukung. Bahan itu tidak menjadi sumber qi.
-9. Aliran masuk harus dihentikan sebelum tekanan balik muncul. Simpul hanya dianggap terbentuk jika dapat menahan sedikit qi untuk waktu singkat tanpa merusak jalur.
-
-Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Kegagalan menimbulkan rasa sakit, peradangan, dan kebutuhan pemulihan. Simpul pertama tidak menghasilkan serangan qi, tidak menggantikan dantian, dan tidak membuat Qian setara dengan pendekar yang masih memiliki dantian.
-
-### 5.2B Perkembangan Awal Setelah Kai Xuan (Bab 411–450)
-
-- Bab 411–415: satu simpul diuji dalam kondisi diam, gerak, dan pertahanan. Qi hanya dapat memperkuat bagian tubuh tertentu untuk waktu sangat singkat. Aktivasi terlambat, biaya tinggi, dan aliran ke bilah belum berhasil.
-- Bab 416–431: pengujian dilakukan dalam perjalanan dan pertarungan nyata. Qian belajar bahwa satu simpul tidak dapat menggantikan cadangan dantian atau menahan serangan pendekar yang jauh lebih kuat.
-- Bab 440: simpul kedua berhasil dibentuk. Ia belum terhubung dengan simpul pertama.
-- Bab 446: simpul ketiga berhasil dibentuk. Ketiga simpul memiliki kapasitas dan respons yang berbeda.
-- Bab 449–450: sebagian qi dapat berpindah antara simpul pertama dan kedua dalam kondisi tenang. Hubungan mudah terputus saat tubuh bergerak; simpul ketiga belum tersambung.
-- Akhir Bab 450 tetap berada pada Kai Xuan. Lian Luo baru boleh dinyatakan setelah beberapa simpul terhubung stabil, perpindahan qi dapat diulang, dan hubungan itu bertahan dalam gerakan serta tekanan pertarungan.
-
-**Larangan kesinambungan:** jangan menganggap tiga simpul otomatis merupakan tiga Simpul Inti; jangan menetapkan lokasi anatomi rinci sebelum rancangan mekanisme diselesaikan; jangan menyamakan jalur sementara dengan jaringan penyangga matang; jangan membuat Qian mampu melepaskan qi eksternal pada tahap ini.
-
-### 5.2C Perkembangan Lian Luo (Bab 451–490)
-
-- Bab 451–460: Qian menghadapi teknik yang mengganggu aliran qi melalui kontak. Ia belum memiliki cara mempertahankan sambungan ketika jalurnya menerima getaran.
-- Bab 461–468: gangguan dalam konflik di pos lintasan memutus aliran antara simpul dan membuat Qian harus mundur. Ia belum dapat mengalirkan qi melalui tiga simpul secara berurutan.
-- Bab 469–474: Qian memahami syarat teknik lawan melalui pertarungan, informasi pengangkut, dan penjelasan pandai besi tentang hantaran logam. Ia tidak mempelajari atau menyalin Getar Nadi.
-- Bab 475–489: Qian menguji ulang sambungan, mengatur urutan perpindahan qi, menghindari kontak langsung, dan menghadapi Jiang Huai. Kemenangan harus disertai luka dan biaya pemulihan.
-- Bab 490: tiga simpul terhubung dalam rangkaian pendek yang dapat diulang saat Qian bergerak dan menghadapi gangguan sedang. Inilah awal Lian Luo.
-- Lian Luo pada tahap awal tidak berarti jaringan luas atau kapasitas besar. Qian hanya memindahkan qi secara berurutan dan memperkuat satu bagian tubuh pada satu waktu. Gangguan berat tetap dapat memutus jaringan.
-
-**Batas Lian Luo awal:** tidak ada pembagian qi simultan ke beberapa bagian tubuh, tidak ada pengaliran qi eksternal, tidak ada 18 simpul, dan tidak ada ketahanan terhadap semua teknik pengganggu. Qian belum mencapai Fen Zhi.
-
-### 5.2D Perkembangan Fen Zhi Awal (Bab 491–530)
-
-- Bab 491–496: Qian menguji Lian Luo dan membuktikan bahwa perpindahan qi secara berurutan terlalu lambat untuk menghadapi serangan yang menuntut pijakan dan serangan pada saat bersamaan.
-- Bab 497: setelah menguji fungsi tiga simpul yang dibentuk pada Bab 410, 440, dan 446, Qian mengklasifikasikannya sebagai tiga simpul inti yang menyangga jaringan. Ini penetapan fungsional berdasarkan hasil percobaan, bukan asumsi awal atau penetapan lokasi anatomi.
-- Bab 498–519: Qian memperoleh Serat Nadi Biru dan mempelajari jalur cabang melalui bagan umum. Bahan hanya membantu penguatan persimpangan; ia tidak memberi qi atau metode lengkap.
-- Bab 520: Simpul Cabang pertama dibentuk untuk jalur lengan pedang. Kapasitas kecil dan pengisian terlalu cepat menimbulkan nyeri.
-- Bab 521–525: Qian menguji simpul lengan, tetapi kekurangan penguatan tungkai tetap membuatnya rentan saat lawan mengubah jarak dan pijakan.
-- Bab 526: Simpul Cabang kedua dibentuk untuk jalur tungkai setelah bahan dan jalurnya disiapkan.
-- Bab 527–529: Qian menguji pembagian qi kecil ke lengan dan tungkai secara bersamaan. Aliran hanya bertahan singkat dan kapasitas pada tiap cabang berkurang.
-- Bab 530: Qian mencapai Fen Zhi tahap awal dengan dua dari enam Simpul Cabang. Ia dapat memperkuat lengan pedang dan tungkai secara bersamaan dalam waktu singkat, tetapi jaringan belum seimbang dan mudah cedera bila dipaksa.
-
-**Batas Fen Zhi awal:** baru dua dari enam Simpul Cabang terbentuk; belum ada Simpul Silang; pembagian simultan hanya untuk lengan pedang dan tungkai, dengan qi kecil dan durasi pendek. Qian belum mencapai Jiao Mai dan belum dapat melepaskan qi eksternal.
-
-### 5.3 Enam Jenjang Kematangan Jaringan
-
-Enam jenjang berikut adalah tingkat kematangan sistem pribadi Qian, bukan tingkatan kultivasi umum.
-
-1. **Kai Xuan (开枢) — Pembukaan Simpul.** Qian membentuk simpul pertama pada Bab 410, simpul kedua pada Bab 440, dan simpul ketiga pada Bab 446. Pada akhir Bab 450 ketiganya masih berkapasitas kecil; hanya dua simpul yang memiliki hubungan awal yang mudah terputus. Kai Xuan belum berakhir sampai beberapa simpul dapat terhubung dan memindahkan qi secara terkendali. Tidak ada serangan qi eksternal.
-2. **Lian Luo (连络) — Jaringan Penyangga.** Dicapai pada Bab 490 ketika tiga simpul terhubung dalam rangkaian pendek yang dapat diulang saat bergerak dan menghadapi gangguan sedang. Qian hanya memindahkan qi secara berurutan dan memperkuat satu bagian tubuh pada satu waktu. Kapasitas rendah, jalur terbatas, dan kerusakan penghubung dapat mengisolasi simpul. Tahap ini belum memberi pembagian qi simultan atau serangan qi eksternal.
-3. **Fen Zhi (分支) — Jaringan Cabang.** Dimulai pada Bab 530 dalam tahap awal: dua dari enam Simpul Cabang terbentuk, masing-masing melayani lengan pedang dan tungkai. Qian dapat membagi qi kecil ke keduanya secara bersamaan untuk waktu singkat. Kapasitas per cabang turun saat dibagi; penggunaan panjang atau pengisian berlebihan dapat melukai meridian. Empat Simpul Cabang lain dan seluruh Simpul Silang belum terbentuk. Fen Zhi belum matang dan belum memberi pelepasan qi eksternal.
-4. **Jiao Mai (交脉) — Jaringan Silang.** Qian menguasai hubungan silang yang lebih rumit, pengalihan, pembagian, penggabungan, serta pelepasan bertahap. Kesalahan koordinasi dapat merusak beberapa jalur atau simpul.
-5. **Zhou Luo (周络) — Jaringan Utuh.** Jaringan menjadi sistem sirkulasi mandiri dengan beberapa jalur yang saling mendukung. Kerusakan satu jalur tidak selalu melumpuhkan seluruh sistem, tetapi kerusakan luas tetap berbahaya.
-6. **Sanliu Tongtian (三流通天) — Sirkulasi Sempurna.** Qian mencapai penguasaan tinggi atas tiga pola sirkulasi dan mampu menyesuaikan jaringan dengan energi berkualitas lebih tinggi. Ini bukan berarti ia otomatis mencapai puncak seluruh kultivasi atau memiliki energi tak terbatas.
-
-### 5.4 Ukuran Perkembangan
-
-Kematangan jaringan dinilai melalui lima unsur yang dapat berkembang dengan kecepatan berbeda:
-
-- jumlah simpul yang berhasil dibentuk;
-- kapasitas qi setiap simpul dan kapasitas total;
-- kestabilan simpul serta jalur penghubung;
-- konektivitas dan pilihan pola sirkulasi;
-- efisiensi pengolahan, pemindahan, dan penggunaan qi.
-
-Jumlah simpul bukan ukuran tunggal kekuatan. Kapasitas, kendali, efisiensi, kualitas energi, dan pengalaman tetap menentukan hasil.
-
-### 5.5 Keunggulan dan Keterbatasan
-
-Keunggulan potensial:
-- distribusi qi lebih fleksibel;
-- beberapa jalur alternatif dapat mendukung sirkulasi;
-- tenaga dapat dipusatkan pada bagian tubuh atau senjata tertentu;
-- pelepasan qi dapat diatur bertahap;
-- sistem tidak bergantung pada satu pusat penyimpanan.
-
-Keterbatasan:
-- kapasitas awal sangat kecil dibandingkan dantian lama;
-- pembentukan dan penguatan simpul membutuhkan waktu, pengetahuan, dan sumber daya;
-- koordinasi jaringan menuntut konsentrasi;
-- kerusakan simpul dan jalur penghubung memiliki akibat nyata;
-- pengisian kembali membutuhkan sumber qi dan waktu; qi yang telah dilepaskan tidak otomatis kembali;
-- Qian tidak dapat mengaktifkan semua simpul tanpa batas atau memulihkan cadangan penuh seketika di tengah pertarungan;
-- pendekar yang lebih kuat tetap dapat mengalahkannya melalui perbedaan tenaga, teknik, pengalaman, atau taktik.
-
-### 5.6 Hubungan dengan Fase Xianxia
-
-Jaringan dapat berkembang untuk menampung dan mengolah energi berkualitas lebih tinggi, memperbaiki prinsip sirkulasi, serta memperluas hubungan jaringan sesuai hukum kultivasi tingkat atas. Perkembangan ini memerlukan pengetahuan dan penemuan baru. Jangan langsung memberikan manipulasi ruang, waktu, atau hukum dunia hanya karena Qian mencapai jenjang keenam.
+Jaringan Simpul Tiga Arus, 18 simpul, Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian adalah arsip konsep yang telah ditarik dari jalur aktif. Jangan menggunakannya sebagai kesinambungan Qian atau menggantinya dengan nama-nama tingkat baru. Rincian aktif dan pertanyaan pengujian tercatat di [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md).
 
 ---
 
@@ -268,8 +169,8 @@ Qian tidak diberi nama aliran bela diri resmi sejak awal. Identitas alirannya te
 | Nama kerja | Prinsip dan fungsi | Batas utama |
 |---|---|---|
 | **Pertahanan Alih Arus** | Mengurangi tekanan benturan melalui sudut tubuh, pijakan, gerak, dan distribusi tenaga. | Tidak meniadakan kekuatan lawan; perbedaan tenaga besar tetap dapat melukai atau menjatuhkan Qian. |
-| **Penjagaan Simpul** | Memusatkan qi pada bagian tubuh yang diperkirakan menerima serangan. | Salah membaca serangan membuka bagian lain; perpindahan fokus menuntut kendali dan qi. |
-| **Jaring Tiga Arus** | Menggunakan beberapa jalur sirkulasi untuk menjaga kestabilan ketika menerima tekanan. | Bukan perisai otomatis; gangguan jaringan atau tekanan berlebihan dapat membuatnya gagal. |
+| **Penjagaan Terarah** *(konsep)* | Mengarahkan aliran ke bagian tubuh yang diperkirakan menerima serangan. | Hanya mungkin setelah Qian mampu menjaga sirkulasi; salah membaca serangan membuka bagian lain. |
+| **Jaring Aliran** *(konsep jauh)* | Menggunakan beberapa jalur sirkulasi untuk mempertahankan kestabilan saat menerima tekanan. | Belum menjadi teknik aktif; tidak boleh ditulis sebelum mekanisme Aliran Silang matang. |
 
 ### 6.4 Qinggong dan Pergerakan
 
@@ -308,33 +209,24 @@ Kegagalan koordinasi, gangguan simpul, salah membaca lawan, atau cadangan qi yan
 
 | Aspek | Sebelum dantian hancur | Sesudah dantian hancur |
 |---|---|---|
-| Penyimpanan qi | Dantian lama | Simpul Arus yang dibentuk bertahap |
-| Metode | Fondasi Lingjian, lalu penyesuaian dan Sirkulasi Tiga Arus | Jaringan Simpul Tiga Arus |
-| Distribusi | Melalui meridian dengan pusat dantian | Melalui Jalur Inti, Cabang, dan Silang |
-| Teknik lama | Dapat digunakan sesuai kemampuan dan cadangan qi | Tidak otomatis berfungsi; harus dipelajari ulang atau diubah |
-| Keadaan awal | Memiliki sistem kultivasi yang masih berjalan | Kehilangan cadangan dan pusat pengolahan; tidak langsung dapat berkultivasi |
-| Potensi | Mengembangkan pola pribadi di dalam sistem dantian | Membangun sistem terdistribusi yang berbeda dari pendekar biasa |
+| Pusat penyimpanan | Dantian | Tidak ada pusat atau cadangan penyimpanan |
+| Metode | Fondasi Lingjian, penyesuaian, lalu Sirkulasi Tiga Arus | Sirkulasi Tanpa Pusat; masih harus dibangun melalui proses |
+| Penggunaan qi | Dapat mengumpulkan, menyimpan, lalu mengedarkan qi sesuai kemampuan | Harus mempertahankan aliran kecil yang terus bergerak |
+| Distribusi | Melalui meridian dengan pusat dantian | Melalui Aliran Inti, Cabang, dan Silang tanpa pusat |
+| Teknik lama | Digunakan sesuai kemampuan dan cadangan qi | Tidak otomatis berfungsi; harus diubah atau dipelajari kembali |
+| Kelemahan utama | Kapasitas, kendali, pengalaman, dan efisiensi | Tidak ada cadangan, laju aliran terbatas, rentan gangguan napas dan sirkulasi |
 
-Kehancuran dantian harus menjadi perubahan besar pada tubuh, cara kultivasi, teknik, dan kehidupan Qian. Namun, setelah jaringan matang, jangan terus-menerus menjadikan ketiadaan dantian sebagai kelemahan permanen yang membuatnya selalu lebih rendah daripada pendekar lain. Jaringan memiliki keunggulan nyata dan dapat berkembang ke tingkat Xianxia, dengan harga dan batas yang tetap konsisten.
+Kehancuran dantian mengubah tubuh, metode kultivasi, teknik, dan kehidupan Qian. Sirkulasi Tanpa Pusat bukan versi yang lebih unggul secara mutlak. Keunikannya adalah kemampuan mempertahankan serta mengubah aliran tanpa pusat penyimpanan, dengan harga berupa keterbatasan cadangan, kebutuhan konsentrasi, dan risiko gangguan.
 
 ---
 
 ## 8. Urutan Perkembangan Cerita
 
-Urutan besar berikut terkunci, tetapi nomor bab pascaturnamen mengikuti roadmap terbaru: Era 6 Bab 221–260, Era 7 Bab 261–330, dan Era 8 mulai Bab 331:
-
-1. **Era 1:** Qian mengembangkan dasar tubuh dan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
-2. **Era 2:** belajar teknik resmi Lingjian dan pengendalian qi. Ia belum memiliki metode pribadi yang matang.
-3. **Era 3–4:** pengalaman Jianghu memperluas pemahamannya; ia mulai mengadaptasi prinsip dan mengembangkan teknik pribadi. Petunjuk struktur meridiannya boleh muncul secara bertahap, tetapi tidak boleh menjadi pengungkapan instan.
-4. **Era 5, Bab 181–220:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memicu perhatian serta dendam Luo Tian.
-5. **Era 6, Bab 221–260:** Luo membangun kecemburuan dan kesempatan; belum ada pencurian atau pembunuhan. **Era 7, Bab 261–330:** Luo memperoleh akses terbatas, merekrut orang dalam, mencuri Manual Inti, membunuh Wei Jingshan, dan memfitnah Qian. Dantian Qian dihancurkan permanen pada Bab 322.
-6. **Pelarian:** Qian melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan pada Bab 330. Era 8 dimulai pada Bab 331. Dantian tetap hancur permanen.
-7. **Pemulihan awal:** Qian berusaha menjaga meridian, memperoleh bantuan tabib/ahli meridian, dan mempelajari petunjuk napas terdegradasi dari Devan. Ia belum langsung membentuk jaringan.
-8. **Pembentukan jaringan:** Kai Xuan dimulai setelah proses percobaan yang panjang; kegagalan dan kerusakan memiliki konsekuensi. Kemudian ia berkembang melalui Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian.
-9. **Fase wuxia panjang:** Qian terus berkelana, membangun kemampuan dan membalas dendam. Perkembangan jaringan berjalan berdampingan dengan sembilan lapis kultivasi umum.
-10. **Fase Xianxia:** jaringan berkembang untuk energi dan prinsip tingkat tinggi melalui penemuan baru, bukan peningkatan angka atau kemampuan instan.
-
----
+1. **Era 1–2:** Qian membangun dasar tubuh, mempelajari metode resmi, dan mengembangkan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
+2. **Era 3–4:** pengalaman Jianghu memperluas pemahamannya; ia mengadaptasi prinsip dan mengembangkan teknik pribadi. Petunjuk struktur meridian muncul bertahap.
+3. **Era 5, Bab 181–220:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan menarik perhatian Luo Tian.
+4. **Era 6, Bab 221–260:** Luo membangun kecemburuan dan kesempatan. **Era 7, Bab 261–330:** pencurian Manual Inti, pembunuhan Wei Jingshan, fitnah, penghancuran dantian pada Bab 322, pelarian, dan pertemuan Xie San pada Bab 330.
+5. **Era 8 dan seterusnya:** Qian bertahan sebagai buronan dan menghadapi konflik Jianghu yang memiliki agenda mandiri. Sirkulasi Tanpa Pusat dikembangkan sebagai jalur kedua melalui sumber pengetahuan terbatas, eksperimen, kegagalan, dan kebutuhan pertarungan. Tidak ada jumlah bab atau pencapaian kemampuan yang diwajibkan.
 
 ## 9. Aturan Penulisan dan Pemeriksaan
 
@@ -342,7 +234,7 @@ Urutan besar berikut terkunci, tetapi nomor bab pascaturnamen mengikuti roadmap 
 - Jangan membuat Qian mengetahui nama, sejarah, afiliasi, atau rahasia teknik dari pengamatan saja.
 - Jangan membuat Qian menguasai teknik hanya karena memahami prinsipnya.
 - Tunjukkan latihan, sumber informasi, percobaan, kegagalan, revisi, dan pengujian teknik.
-- Setiap teknik bernama harus memiliki prinsip kerja, fungsi taktis, kebutuhan qi, status kepemilikan, batas, dan cara lawan dapat menghadapinya.
+- Setiap teknik bernama harus memiliki prinsip kerja, fungsi taktis, kebutuhan qi, status kepemilikan, batas, dan cara lawan dapat menghadapinya. Teknik yang bergantung pada Jaringan Simpul lama berstatus arsip; teknik pascadantian baru harus diuji dengan Sirkulasi Tanpa Pusat.
 - Jangan membuat semua teknik menjadi variasi tebasan pedang. Teknik pertahanan, pergerakan, serangan jarak jauh, senjata lain, dan tangan kosong tetap dapat hadir sesuai pengalaman.
 - Jangan memaksakan kemenangan Qian. Lawan yang lebih kuat, salah baca, medan, cedera, jumlah musuh, dan taktik dapat mengubah hasil.
 - Pertarungan harus sinematik, jelas koreografinya, intens, dan sesuai skala martial arts fantasy.
