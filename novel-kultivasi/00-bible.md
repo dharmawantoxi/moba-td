@@ -210,6 +210,11 @@ Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, o
 
 Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia menemukan bakat Qian melalui pengamatan dan pengujian, lalu memperjuangkan pembebasannya secara resmi.
 
+**Aturan Manual Inti dan penjagaan pascaturnamen**
+Manual Inti memiliki bagian dasar sirkulasi, hubungan napas-bilah, dan catatan lanjutan. Hadiah Qian hanya mencakup bagian yang disetujui, dengan sesi terbatas dan pengawasan; ia tidak boleh membawa, menyalin, atau mengajarkan isi naskah. Akses ke catatan lanjutan merupakan izin terpisah yang memerlukan penilaian kendali tenaga. Karena itu, akses terbatas Qian bukan hak yang lebih tinggi daripada permohonan Luo Tian.
+
+Tetua Wei Jingshan menjaga ruang dan naskah. Izin, waktu, bagian yang dibaca, pendamping, serta pengembalian dicatat oleh lebih dari satu petugas dan dicocokkan dengan salinan pemeriksaan Balai Urusan Dalam. Penjagaan koridor, pengesahan izin, dan pengawasan ruang baca merupakan kewenangan yang berbeda. Sistem dapat mengalami kesalahan pencatatan, tetapi selisih harus diperiksa melalui catatan dan kesaksian; satu orang tidak dapat mengubah seluruh jejak akses. Pengkhianatan Era 7 harus dibangun melalui bantuan orang dalam, penyalahgunaan kewenangan, dan bukti yang dimanipulasi secara masuk akal, bukan kelalaian penjaga.
+
 ### Luo Tian
 
 Putra Pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian tidak memperhatikan Qian secara pribadi dan tidak memerintahkan orang mengawasinya. Dendam Luo Tian baru tumbuh setelah Qian memenangkan turnamen dan mengalahkan Shen Qingyuan di final, memperoleh hak akses sah dan diawasi ke Manual Inti yang telah lama diinginkan Luo Tian untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya, serta mulai dibandingkan dan dipuji oleh para tetua.
