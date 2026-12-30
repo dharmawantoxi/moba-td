@@ -570,4 +570,4 @@ Aturan ini berlaku sejak Era 1 dan mengikat seluruh tokoh, bukan hanya Chen Qian
 
 ## Catatan Produksi
 
-Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → turnamen Tujuh Sekte Bab 181–210 → pengkhianatan Luo Tian → dantian dihancurkan → bertemu Xie San saat pelarian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup.
+Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Urutan besar yang harus dijaga adalah: masa budak → promosi Lingjian → pengalaman Jianghu → seleksi dan Turnamen Tujuh Sekte Bab 181–220 → pembangunan kecemburuan Luo Tian di Era 6 → pengkhianatan, fitnah, dan penghancuran dantian di Era 7 → pelarian dan pertemuan Xie San → kebangkitan tanpa dantian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup. Nomor bab dapat diperpanjang bila sebab-akibat belum matang.
