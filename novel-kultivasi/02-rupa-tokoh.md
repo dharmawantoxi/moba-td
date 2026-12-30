@@ -24,7 +24,7 @@ Pada akhir Bab 35, Qian resmi dibebaskan dan menerima pakaian serta tanda pengen
 
 ### Chen Qian dewasa, nanti
 
-Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas penghancuran dantian sekitar Bab 100 menjadi luka permanen yang tidak ia perlihatkan sembarangan.
+Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas penghancuran dantian menjadi luka permanen setelah pengkhianatan pascaturnamen; nomor babnya belum ditetapkan. Ia tidak memulihkan dantian tersebut.
 
 ## 2. Xie San / Devan
 
