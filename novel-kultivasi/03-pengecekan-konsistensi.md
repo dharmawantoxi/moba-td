@@ -460,3 +460,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Jika Qian kelak ikut, pembagian beban dan tanggung jawab atas kondisi telapak kanannya harus dinyatakan jelas.
 - [ ] Tidak ada latihan pedang, benturan, pertarungan, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 23 tercatat di `56-audit-pembacaan-prosa-era2-bab23.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 29. Pemeriksaan tambahan prosa Era 2 — Bab 24
+
+- [ ] Bab 24 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Gu Shouyuan memberi persetujuan penugasan terbatas; Qian tetap murid luar dengan kewajiban Lingjian yang sama.
+- [ ] Qian ditetapkan hanya sebagai pembantu pencatatan di bawah pengawasan Fang Jichuan, bukan pengintai atau petarung.
+- [ ] Qian tidak membawa muatan, tidak memeriksa tanda sendirian, tidak mengejar orang, tidak meninggalkan barisan, dan harus mundur jika diperintahkan.
+- [ ] Tabib mengizinkan kemungkinan perjalanan singkat dengan jeda, tanpa beban dan tanpa menahan benturan; kondisi telapak kanan dapat membatalkan tugas.
+- [ ] Pembagian peran jelas: Zhou Liang memimpin; Fang Jichuan mendampingi; Luo Peng dan Wei Shun menjaga sisi kelompok; petugas perlengkapan mengurus muatan; Qian mencatat.
+- [ ] Keterangan pengemudi kedua mengarahkan peti ketiga ke pos timbang lama setelah seseorang menunjukkan surat pemindahan; pengemudi tidak memeriksa cap dan tidak mengenali nama petugas.
+- [ ] Keabsahan surat, identitas petugas, dan lokasi peti ketiga belum diketahui; tidak ada tuduhan atau kesimpulan dini.
+- [ ] Pos timbang lama diperiksa sebelum pos penanda; belum ada bukti bahwa ketidaksesuaian peti dan gangguan pos penanda berasal dari sumber yang sama.
+- [ ] Keberangkatan dijadwalkan dua hari kemudian; kelompok belum berangkat pada akhir Bab 24.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 24 tercatat di `57-audit-pembacaan-prosa-era2-bab24.md`; nilai model bukan pengganti uji pembaca manusia.
