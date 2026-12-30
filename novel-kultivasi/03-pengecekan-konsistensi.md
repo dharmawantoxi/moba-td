@@ -412,3 +412,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Telapak kanan Qian tetap membatasi genggaman; tidak ada latihan senjata, benturan, atau pertarungan.
 - [ ] Tidak ada qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 20 tercatat di `53-audit-pembacaan-prosa-era2-bab20.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 26. Pemeriksaan tambahan prosa Era 2 — Bab 21
+
+- [ ] Bab 21 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Dampak gangguan pos penanda terlihat melalui penundaan pengiriman ke jalur lama menuju Qinghe dan kepadatan jalur selatan; jalur utama tidak dinyatakan tertutup total.
+- [ ] Keterangan kusir, pedagang, dan kurir berbeda dalam waktu/titik pengamatan; tidak ada yang dijadikan bukti pasti bahwa pos diserang, rusak, atau ditinggalkan.
+- [ ] Song Jue diperkenalkan sebagai kurir non-petarung sekitar 17 tahun, ramping, rambut diikat rendah dengan tali biru, bekas luka pendek di dagu, mantel abu-abu, dan kantong surat; ia belum hilang atau ditangkap.
+- [ ] Song Jue menyelesaikan pengantaran dari pos persinggahan selatan dan secara jelas membedakan apa yang ia lihat dari kabar yang ia dengar.
+- [ ] Tang Mu memilih tugas pengantaran jalur selatan dengan upah lebih kecil dan rute yang jelas; keputusan didorong kepentingan dan kebutuhan upahnya sendiri.
+- [ ] Qian mencocokkan nomor rangka isyarat dengan daftar, tetapi tidak memeriksa teknis, memperbaiki, memilih, atau mengesahkan perlengkapan.
+- [ ] Qian tidak menyelidiki gangguan pos penanda, tidak ikut kelompok pemeriksaan, dan belum memperoleh izin tugas lapangan dari Gu Shouyuan.
+- [ ] Telapak kanan tetap membatasi genggaman; tidak ada latihan senjata, benturan, atau pertarungan.
+- [ ] Tidak ada qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 21 tercatat di `54-audit-pembacaan-prosa-era2-bab21.md`; nilai model bukan pengganti uji pembaca manusia.
