@@ -484,3 +484,12 @@ Gunakan dokumen `10-urutan-adegan-era8.md` sebagai rancangan urutan dramatik, bu
 - [ ] Percobaan qi pertama terjadi setelah konflik, berasal dari petunjuk dan pengalaman yang jelas, dan belum menghasilkan kemampuan tempur.
 - [ ] Putaran qi singkat saat diam tidak boleh dianggap sebagai penguasaan Aliran Inti atau kemampuan berjalan/bertarung.
 - [ ] Tidak ada jumlah bab, panjang arc, atau jadwal peningkatan kultivasi yang dipaksakan.
+
+
+### Keputusan lanjutan untuk urutan Era 8
+- [ ] Di Batu Sumpah, Qian menggunakan Pedang Eksekusi untuk membunuh penjaga ketika jalur keluar tertutup; saksi melihat pedang dan lambangnya.
+- [ ] Bukti kematian penjaga terdiri dari kondisi tubuh, luka tebas, dan kesaksian parsial. Tidak ada saksi yang melihat seluruh rangkaian kejadian.
+- [ ] Gu Yan tidak otomatis kembali pada konflik berikutnya. Kemunculan ulang harus didorong agenda mandirinya.
+- [ ] Percobaan sirkulasi Qian bersumber dari pengalaman Sirkulasi Tiga Arus, pengetahuan dasar qi dari Lingjian, dan petunjuk terbatas Xie San; tidak ada manual baru yang menyelesaikan masalah.
+- [ ] Biaya hidup Qian ditutup dengan sisa uang dari masa murid luar dan tugas sebelumnya; jika terpaksa, ia dapat mengambil uang dari pengejar. Jangan menjadikan pekerjaan rutin sebagai konflik utama.
+- [ ] Pedang Eksekusi sekaligus menjadi senjata bertahan hidup dan penanda yang dapat menghubungkan Qian dengan Lingjian.
