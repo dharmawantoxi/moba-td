@@ -584,3 +584,25 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Peti ketiga dan lembar harian yang hilang belum ditemukan; jangan mengaitkannya dengan kerusakan tali tanpa bukti.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 30 tercatat di `63-audit-pembacaan-prosa-era2-bab30.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 36. Pemeriksaan tambahan prosa Era 2 — Bab 31
+
+- [ ] Bab 31 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Kelompok berjalan kaki dari rumah singgah; Wei Shun dan petugas perlengkapan tetap menjaga gerobak dan muatan.
+- [ ] Li Shun dan warga masih menjalankan pemeriksaan peringatan sementara di dua percabangan.
+- [ ] Zhou memimpin, Fang memeriksa rute, Luo Peng mendampingi, dan Qian tetap pembantu pencatatan.
+- [ ] Rute menuju pos penghubung memiliki bagian tanah tergerus dan batu penahan yang harus dilewati satu per satu.
+- [ ] Jalur masih dapat dilalui pejalan kaki dengan hati-hati, tetapi tidak dinyatakan layak untuk gerobak.
+- [ ] Papan penunjuk pada percabangan hilang; waktu dan penyebab hilangnya belum diketahui.
+- [ ] Pos penghubung di punggung bukit kosong ketika diperiksa; pintu tertutup tetapi tidak terkunci.
+- [ ] Atap sisi timur turun, dinding memiliki bagian terlepas, dan penutup jendela tidak rapat; waktu kerusakan tidak dipastikan.
+- [ ] Satu bidang meja tampak lebih bersih daripada sekitarnya; penyebabnya tidak diketahui dan bukan bukti dokumen hilang.
+- [ ] Tiang di depan pos tidak memiliki papan, tali sisa telah mengeras, dan perangkat tidak diuji dengan menariknya.
+- [ ] Keterangan warga tentang pintu pos beberapa kali tertutup adalah perkiraan tanpa tanggal pasti.
+- [ ] Balai Tugas belum memberi balasan; pembawa pesan baru berangkat pagi itu.
+- [ ] Gerobak dan muatan tetap di rumah singgah bersama Wei Shun dan petugas perlengkapan.
+- [ ] Peti ketiga dan lembar harian yang hilang belum ditemukan.
+- [ ] Qian mencatat dengan tangan kiri dan memisahkan pengamatan langsung dari keterangan warga.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 31 tercatat di `64-audit-pembacaan-prosa-era2-bab31.md`; nilai model bukan pengganti uji pembaca manusia.
