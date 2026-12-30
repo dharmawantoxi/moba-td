@@ -1786,7 +1786,7 @@ Deng menatapnya. "Kamu juga belum menjawab ketika aku bertanya apakah kamu akan 
 
 Qian tidak menjawab.
 
-Di ruang tabib, tabib membuka balutan dan membersihkan kembali luka yang sempat terbuka. Ia mengoleskan ramuan penghenti darah, lalu menekan beberapa titik di pergelangan dan pangkal ibu jari untuk memastikan jalur nadi pada telapak tidak terganggu. Setelah memeriksa bahu kiri dan sisi rusuk, ia mengoleskan ramuan hangat pada bagian yang memar. Ia melarang Qian mengangkat beban atau berlatih pedang sampai rasa sakit dan kekakuan berkurang. Telapak kanan masih terasa nyeri, tetapi Qian berhasil tidak menumpukan berat tubuh pada tangan itu.
+Di ruang perawatan, tabib membuka balutan dan membersihkan kembali luka yang sempat terbuka. Ia mengoleskan ramuan penghenti darah, lalu menekan beberapa titik di pergelangan dan pangkal ibu jari untuk memastikan jalur nadi pada telapak tidak terganggu. Setelah memeriksa bahu kiri dan sisi rusuk, ia mengoleskan ramuan hangat pada bagian yang memar. Ia melarang Qian mengangkat beban atau berlatih pedang sampai rasa sakit dan kekakuan berkurang. Telapak kanan masih terasa nyeri, tetapi Qian berhasil tidak menumpukan berat tubuh pada tangan itu.
 
 Di belakang mereka, Han Zhenyu masih berbicara dengan murid luar. Qian tidak mengetahui nama murid itu. Ia juga tidak tahu hukuman apa yang akan diberikan.
 
