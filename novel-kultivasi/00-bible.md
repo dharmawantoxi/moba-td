@@ -195,11 +195,9 @@ Chen Qian memiliki dua bakat berbeda: **Jaringan Meridian Tiga Arus (三流异�
 
 Sebelum dantian hancur, Qian mula-mula menggunakan metode Lingjian, lalu secara bertahap mengembangkan penyesuaian sirkulasi hingga **Sirkulasi Tiga Arus (三流循环, Sanliu Xunhuan)**. Metode ini merupakan hasil percobaan dan pemahaman Qian, bukan warisan manual rahasia.
 
-Setelah pengkhianatan Luo Tian dan Turnamen Tujuh Sekte, dantian Qian dihancurkan permanen. Dantian itu tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Sistem kultivasi permanennya menjadi **Jaringan Simpul Tiga Arus (三流脉枢, Sanliu Maishu)**. Simpul Arus adalah persimpangan meridian yang diperkuat agar dapat menampung qi terbatas; bukan organ baru dan bukan dantian mini. Susunan dasar terdiri atas 18 simpul: 3 Simpul Inti, 6 Simpul Cabang, dan 9 Simpul Silang.
+Setelah pengkhianatan Luo Tian dan Turnamen Tujuh Sekte, dantian Qian dihancurkan permanen. Dantian itu tidak dipulihkan dan Qian tidak memperoleh dantian kedua. **Sistem kultivasi pascadantian masih dalam redesain.** Rancangan lama Jaringan Simpul Tiga Arus dengan 18 simpul dan enam jenjang telah ditarik dari jalur aktif. Arah yang sedang diuji adalah **Sirkulasi Tanpa Pusat**: aliran qi yang dipertahankan melalui jaringan meridian tanpa membuat wadah penyimpanan atau dantian mini. Ini masih hipotesis kerja, bukan ketetapan final.
 
-Kematangan jaringan memiliki enam jenjang: Kai Xuan (Simpul Pertama), Lian Luo (Jaringan Penyangga), Fen Zhi (Jaringan Cabang), Jiao Mai (Jaringan Silang), Zhou Luo (Jaringan Utuh), dan Sanliu Tongtian (Sirkulasi Sempurna). Keenamnya mengukur kematangan sistem pribadi Qian, bukan menggantikan sembilan lapis kultivasi wuxia. Kapasitas, kestabilan, konektivitas, efisiensi, dan kualitas qi berkembang bertahap serta tidak selalu serempak.
-
-Xie San/Devan dapat memberi petunjuk melalui napas xianxia terdegradasi, tetapi ajaran itu tidak memulihkan dantian dan bukan jawaban lengkap. Qian harus mengembangkan sistem barunya melalui pengalaman, bantuan tabib/ahli meridian, pengetahuan yang diperoleh, eksperimen, kegagalan, dan pengujian. Rincian lengkap, keunggulan, batas, serta enam jenjang tercatat dalam [Sistem Kultivasi dan Identitas Bela Diri Chen Qian](./04-sistem-kultivasi-dan-teknik.md).
+Xie San/Devan dapat memberi petunjuk melalui napas xianxia terdegradasi, tetapi ajaran itu tidak memulihkan dantian dan bukan jawaban lengkap. Qian harus mengembangkan cara baru melalui pengalaman, bantuan tabib/ahli meridian, pengetahuan yang diperoleh, eksperimen, kegagalan, dan pengujian. Rincian rancangan baru tercatat dalam [Redesain Era 8](./08-redesain-era8.md).
 
 ## 8D. Identitas Bela Diri Chen Qian
 
@@ -419,38 +417,9 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Pemimpin Sekte tidak mengatur pencurian sejak awal. Setelah menyadari bukti mengarah kepada putranya, ia memilih membatasi penyelidikan dan mengorbankan Qian demi melindungi Luo, kedudukan keluarga, dan stabilitas Lingjian.
 - Hukuman Qian adalah penghancuran dantian permanen dan pengusiran dari Lingjian. Penghancuran terjadi pada Bab 322. Tidak ada pemulihan dantian lama, dantian kedua, atau teknik qi baru setelahnya.
 - Pedang Eksekusi adalah pedang fisik milik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian. Pedang itu digunakan untuk menghancurkan dantian Qian; ia merebutnya saat melarikan diri pada Bab 324.
-- Qian bertemu Xie San pada Bab 330 setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Pemulihan meridian dan pembangunan Jaringan Simpul Tiga Arus berlangsung di Era 8 mulai Bab 331.
+- Qian bertemu Xie San pada Bab 330 setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Perjalanan pascadantian dimulai setelahnya; sistem kultivasi baru masih dalam redesain dan tidak boleh diasumsikan sebagai Jaringan Simpul 18 simpul.
 
 
-### Status Revisi Era 8 — Menggantikan Outline Lama Bab 451–530
+### Status Revisi Era 8 — Outline Lama Bab 331–530 Ditarik
 
-Ketentuan lama mengenai Getar Nadi sebagai konflik utama, pencapaian Lian Luo pada Bab 490, Lembah Nadi Biru, Serat Nadi Biru, pembentukan dua Simpul Cabang, dan Fen Zhi pada Bab 530 telah **ditarik dari jalur aktif**. Unsur tertentu dapat dipakai kembali jika cocok dengan cerita baru, tetapi tidak ada yang wajib terjadi. Jumlah simpul, enam jenjang, dan jadwal peningkatan tidak lagi menjadi target. Lihat `08-redesain-era8.md`.
-
-
-
-- Qian menguji tiga simpul yang terbentuk pada Bab 410, 440, dan 446. Ia tidak menambah simpul baru dalam arc ini.
-- Tantangan utama adalah gangguan terhadap aliran qi melalui kontak senjata dan getaran, bukan sekadar lawan dengan tenaga lebih besar.
-- Getar Nadi adalah teknik umum dari buku latihan terbuka yang dijual di pasar bela diri, bukan teknik eksklusif perguruan. Jiang Huai dapat menggunakannya karena mempelajarinya dari sumber terbuka; Qian hanya mengamati prinsip dan tidak menyalin teknik.
-- Jiang Huai memakai penggaris besi yang dibuat untuk meneruskan getaran qi. Tekniknya memerlukan kontak senjata atau sentuhan dekat dan hantaran berulang; perubahan sudut, pemutusan kontak, dan pengalihan jalur dapat mengurangi dampaknya.
-- Qian tidak langsung mengetahui nama, asal, atau mekanisme penuh Getar Nadi. Ia memperoleh nama dari pengangkut dan memahami batas teknik melalui pengamatan, informasi pandai besi, dan pertarungan.
-- Qian membangun hubungan antara tiga simpul secara bertahap. Ia hanya dapat memindahkan qi dalam rangkaian pendek, satu bagian tubuh pada satu waktu; tidak dapat mengisi semua simpul sekaligus atau menggunakannya untuk serangan qi eksternal.
-- Bab 490 menandai Lian Luo: tiga simpul terhubung dalam rangkaian pendek yang dapat diulang dan tetap bekerja saat gerak serta gangguan sedang. Jaringan masih kecil, kapasitas rendah, dan dapat terganggu oleh tekanan berat atau kerusakan sambungan.
-- Qian belum mencapai Fen Zhi, belum memiliki 18 simpul, belum menguasai pembagian qi simultan, dan belum memulihkan kemampuan lama.
-- Kemenangan atas Jiang Huai harus mahal dan didapat melalui taktik, sudut, urutan aliran, pemutusan kontak, serta medan. Qian tidak menjadi lebih kuat secara mendadak.
-- Dantian tetap hancur permanen. Tidak ada dantian kedua atau serangan qi jarak jauh.
-
-
-
-### Ketentuan Kanon Era 8 — Fen Zhi Awal (Bab 491–530)
-
-- Pada Bab 491–496, Qian membuktikan bahwa Lian Luo hanya memindahkan qi secara berurutan. Ia belum dapat menguatkan kaki dan lengan pedang bersamaan; kekurangan ini harus tampak dalam pertarungan, bukan hanya dijelaskan.
-- Tiga simpul yang telah dibentuk pada Bab 410, 440, dan 446 baru diklasifikasikan sebagai tiga simpul inti setelah Qian menguji fungsi penyangganya. Klasifikasi ini merupakan hasil penalaran Qian, bukan asumsi sejak awal. Lokasi anatomi rinci belum ditetapkan.
-- Qian memperoleh Serat Nadi Biru di Lembah Nadi Biru. Bahan ini membantu proses penguatan persimpangan meridian, bukan sumber qi, bukan obat pemulih dantian, dan tidak menjamin pembentukan simpul.
-- Meng Zhen memimpin kelompok pencari bahan; Qian menerima bagian hasil sebagai imbalan pekerjaan lapangan. Ia tidak masuk lembah karena misi penyelamatan altruistis.
-- Qin Zhaowu memimpin kelompok saingan. Konflik mereka bersumber pada perebutan jalur dan bahan, bukan hubungan dengan Luo Tian atau rahasia besar Jianghu.
-- Qian membentuk Simpul Cabang pertama untuk lengan pedang pada Bab 520 dan Simpul Cabang kedua untuk tungkai pada Bab 526. Keduanya dibangun melalui pemeriksaan bagan umum, bahan penguat, pengamatan, dan eksperimen Qian; tidak ada tokoh yang memberi metode lengkap.
-- Bab 527–529 menguji pembagian qi kecil secara bersamaan ke lengan dan tungkai. Ini hanya dapat dilakukan singkat; kapasitas masing-masing cabang turun, dan penggunaan lama menimbulkan nyeri serta risiko cedera.
-- Bab 530 menandai Fen Zhi tahap awal, bukan penyelesaian enam Simpul Cabang. Qian baru memiliki dua dari enam Simpul Cabang.
-- Qian belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan belum mampu mengeluarkan qi eksternal. Dantian tetap hancur permanen dan tidak ada dantian kedua.
-- Kemenangan atas Qin tidak boleh digambarkan sebagai kemenangan tenaga mentah. Qian memakai pembagian qi singkat, perubahan sudut, dan pemotongan tali senjata; Meng Zhen serta anggota rombongan ikut menutup jalur mundur.
-
+Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti evaluasi dalam `08-redesain-era8.md`.
