@@ -835,3 +835,128 @@ Namun Qian telah mencoba membaca arah serangan sebelum serangan selesai.
 Gu belum tahu apakah kemampuan itu dapat dikembangkan. Ia juga belum tahu apakah pekerja itu memiliki dasar tenaga dalam atau hanya pengamatan yang tajam. Tidak ada alasan untuk membuat kesimpulan sekarang.
 
 Ia meminta pelayan memanggil petugas Balai Urusan Dalam yang menangani laporan kecelakaan kereta batu. Kedua perkara itu mungkin berhubungan melalui satu pengawas yang sama. Sebelum menilai pekerja bernama Chen Qian, Gu ingin mengetahui apa yang sebenarnya terjadi di tempat kerja.
+
+
+---
+
+## Adegan lanjutan: Kesaksian yang Tidak Menyelamatkan
+
+Petugas Balai Urusan Dalam datang ke Balai Pengajaran pada sore hari. Ia bernama Duan Rui, pria berusia sekitar lima puluh tahun dengan tubuh pendek, rambut tipis yang mulai memutih, dan noda tinta di jari telunjuk. Ia membawa laporan kecelakaan kereta batu serta catatan pemindahan kerja Qian.
+
+Gu mempersilakannya duduk.
+
+“Laporan menyebut Chen Qian mengubah penyangga tanpa izin,” kata Duan Rui. “Pengawas Ma Zhen menyatakan muatan jatuh karena perubahan itu.”
+
+“Apakah tali pengikat diperiksa?”
+
+“Tidak secara khusus. Kerusakan dicatat sebagai akibat jatuhnya sasaran batu.”
+
+“Kalau begitu, bagaimana laporan menyimpulkan perubahan penyangga sebagai penyebab?”
+
+Duan Rui membuka catatannya. “Itu keterangan pengawas.”
+
+Gu menggeser laporan instruktur halaman latihan ke hadapannya. “Dalam perkara lain, murid luar menyatakan pekerja itu mengganggu latihan. Instruktur yang bertugas menyebut pekerja tersebut sedang memindahkan perlengkapan atas perintah kerja. Saya ingin kedua kejadian diperiksa tanpa menganggap keterangan pengawas sebagai kesimpulan.”
+
+Duan Rui membaca laporan itu. “Apa hubungan kedua perkara?”
+
+“Pengawas yang sama. Pekerja yang sama. Dan ada laporan bahwa pengawas menggunakan kekerasan setelah pekerja tersebut mempertanyakan penyebab kerusakan.”
+
+Duan Rui menutup lembaran. “Saya dapat memeriksa kereta dan meminta keterangan pekerja yang berada di lokasi. Namun saya tidak bisa menjanjikan hasil tertentu.”
+
+“Saya tidak meminta kamu menjanjikan hasil.”
+
+Pemeriksaan dilakukan di gudang pada pagi berikutnya. Gu tidak ikut datang. Ia hanya mengirim permintaan agar bagian tali yang masih terikat pada kereta tidak dibuang sebelum diperiksa.
+
+Duan Rui memeriksa simpul dan serat tali bersama seorang pekerja perawatan. Bagian dekat simpul menunjukkan keausan lama. Beberapa serat telah menipis dan berubah warna akibat gesekan. Namun kerusakan itu saja tidak membuktikan kapan tali mulai melemah atau siapa yang mengetahui kondisinya.
+
+Ma Zhen datang ketika pemeriksaan berlangsung.
+
+“Kereta itu jatuh karena Chen Qian mengubah ganjal,” katanya. “Saya sudah melaporkan kejadian tersebut.”
+
+Duan Rui menunjuk bagian tali yang aus. “Apakah kamu mengetahui kondisi tali sebelum kereta bergerak?”
+
+“Tidak. Saya mengawasi pekerjaan, bukan memeriksa setiap serat.”
+
+“Apakah ada pekerja yang memperingatkanmu?”
+
+Ma Zhen menatap para pekerja. “Tidak ada laporan resmi.”
+
+Pekerja tua berdiri di belakang kelompok. Tangannya menggenggam ujung bajunya. Ia memandang kereta, lalu Ma Zhen.
+
+Duan Rui mengenalinya dari daftar pekerja. “Kamu berada di kelompok itu?”
+
+“Ya.”
+
+“Apa yang kamu lihat?”
+
+Ma Zhen menyela. “Orang tua itu tidak bertanggung jawab atas pemindahan. Jangan membuang waktu—”
+
+“Saya bertanya kepadanya,” kata Duan Rui.
+
+Pekerja tua menarik napas. “Sebelum kereta bergerak, saya mengatakan roda kiri miring dan tali atas sudah berbulu. Pengawas menyuruh kami tetap menarik.”
+
+Ma Zhen menoleh tajam. “Kamu yakin dengan ucapanmu?”
+
+“Saya mendengar perintah itu.”
+
+“Kenapa kamu tidak menghentikan pekerjaan?”
+
+“Saya sudah memperingatkan. Saya tidak punya kuasa menghentikan kelompok.”
+
+Duan Rui mencatat keterangannya. “Apakah Chen Qian mengubah ganjal?”
+
+“Ya. Dia meletakkannya di bawah roda.”
+
+“Apakah perubahan itu membuat muatan jatuh?”
+
+“Saya tidak tahu. Tali putus ketika kereta bergerak. Saya hanya tahu sebelum itu roda sudah miring dan tali sudah rusak.”
+
+Keterangan itu tidak membersihkan Qian dari semua tanggung jawab. Ia memang mengubah ganjal tanpa izin. Namun peringatan tentang kondisi kereta juga telah disampaikan sebelum kecelakaan, dan Ma Zhen tetap memerintahkan pekerjaan dilanjutkan.
+
+Duan Rui meminta dua pekerja lain memberikan keterangan. Keduanya mengakui mendengar peringatan tentang roda, tetapi tidak bersedia memastikan siapa yang memberi perintah untuk terus menarik. Mereka takut salah mengingat. Duan Rui tidak memaksa mereka.
+
+Ma Zhen mendekati pekerja tua setelah pemeriksaan selesai.
+
+“Kamu sudah bekerja di sini lebih lama daripada anak itu,” katanya pelan. “Pikirkan apa akibat ucapanmu.”
+
+Pekerja tua tidak menjawab. Ia mengangkat keranjang dan berjalan kembali ke gudang.
+
+Qian berdiri di dekat pintu. Ia mendengar ancaman itu, tetapi tidak mendekat. Ia tahu pekerja tua telah memilih berbicara atas kemauannya sendiri. Ia tidak ingin membuat lelaki itu harus membela dirinya lagi.
+
+Duan Rui menyampaikan hasil awal kepada Gu pada sore hari. Bukti fisik menunjukkan tali telah aus, tetapi tidak cukup untuk memastikan kapan kerusakan itu diketahui. Kesaksian pekerja tua mendukung adanya peringatan sebelum pekerjaan dimulai. Dua pekerja lain menguatkan bahwa peringatan tentang roda pernah disampaikan, meski tidak menguatkan seluruh ucapan pekerja tua.
+
+“Ma Zhen tetap menyatakan Qian menyebabkan kerusakan,” kata Duan Rui. “Dan Qian memang mengubah penyangga tanpa izin.”
+
+“Apakah kamu menemukan bukti bahwa perubahan itu satu-satunya penyebab?”
+
+“Tidak.”
+
+“Apakah ada dasar untuk menyatakan Ma Zhen mengabaikan peringatan?”
+
+“Ada keterangan saksi. Belum semua pekerja bersedia bicara.”
+
+Gu mengangguk. “Catat sesuai yang mereka katakan. Jangan menambah atau mengurangi.”
+
+Duan Rui berdiri. “Apa yang akan dilakukan Balai Pengajaran?”
+
+“Saya akan mengajukan agar Qian tidak dihukum atas kerusakan itu sebelum pemeriksaan selesai. Soal status budaknya bukan keputusan saya.”
+
+“Pengawas Ma mungkin tidak akan menerima.”
+
+“Dia tidak perlu menerima. Dia harus mengikuti keputusan yang sah.”
+
+Duan Rui membawa laporan itu pergi.
+
+Pada hari yang sama, Ma Zhen dipanggil oleh kepala Balai Urusan Dalam. Ia tidak dicopot dari jabatan dan tidak langsung dihukum. Namun ia diperintahkan menyerahkan pengawasan sementara atas kelompok pemindahan sampai pemeriksaan selesai. Ia juga dilarang memberi hukuman kepada saksi yang telah dimintai keterangan.
+
+Ma Zhen keluar dari balai dengan wajah kaku.
+
+Qian tidak mengetahui keputusan itu sampai seorang pekerja memberitahunya di gudang. Untuk pertama kalinya, Ma Zhen tidak bisa langsung menentukan tugas dan hukuman kelompok mereka. Tetapi Qian juga tahu perubahan itu mungkin hanya sementara.
+
+Sore harinya, Gu membaca ulang catatan tentang Qian. Ia tidak melihat seorang pendekar muda yang sudah siap dilatih. Ia melihat seorang budak yang mengambil keputusan ketika orang lain takut bergerak, mengamati sesuatu yang belum ia pahami sepenuhnya, dan tetap mencoba berdiri setelah kalah.
+
+Itu belum cukup untuk menjamin masa depan Qian.
+
+Namun cukup untuk membuat Gu mempertimbangkan satu pertanyaan lain: apakah Lingjian akan terus menggunakan anak itu sebagai tenaga kerja, padahal ada kemungkinan ia dapat menjadi murid yang berguna bagi sekte?
+
+Gu belum mengajukan pembebasan. Ia terlebih dahulu meminta data masa kerja Qian, catatan pelanggaran, dan siapa yang memiliki kewenangan mengubah statusnya. Jika ia hendak mengajukan sesuatu kepada Dewan Tetua, ia harus tahu apa yang akan ditentang dan oleh siapa.
