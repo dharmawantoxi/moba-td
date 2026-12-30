@@ -68,7 +68,7 @@ Dokumen ini mengatur urutan perkembangan teknik Chen Qian dari Era 1 hingga fase
 
 ## Era 4 — Memperluas Nama dan Pengalaman (Bab 121–180)
 
-**Status:** peta perkembangan teknik berikut merupakan rancangan target untuk diselaraskan dengan outline Era 4. Outline bab Era 4 belum dikunci, sehingga urutan adegan dan nomor bab di bawah tidak boleh dianggap kanon final.
+**Status:** outline Era 4 telah direvisi dan dikunci pada tingkat struktur. Penempatan bab di bawah mengikuti roadmap terbaru; teknik tetap prototipe sampai proses pengujian dan revisinya selesai.
 
 | Bagian era | Perkembangan yang dituju | Syarat cerita |
 |---|---|---|
@@ -79,7 +79,11 @@ Dokumen ini mengatur urutan perkembangan teknik Chen Qian dari Era 1 hingga fase
 | Bab 161–170 | Qian mulai mengembangkan **Pedang Arus Bersilang**, mengubah lintasan pedang dalam satu rangkaian. | Harus didahului kegagalan mengubah arah serangan tanpa kehilangan keseimbangan atau daya tebas. |
 | Bab 171–180 | Ia menguji tiga teknik utamanya dalam latihan seleksi dan persiapan turnamen: Tiga Langkah Pemutus Irama, Langkah Patah Irama, dan Pedang Arus Bersilang. | Bukan semua teknik harus matang. Qian harus memiliki kelemahan yang masih dapat dieksploitasi peserta turnamen. |
 
-**Hasil Era 4 yang dituju:** Qian memiliki beberapa teknik pribadi yang saling melengkapi, tetapi belum menjadi aliran bela diri lengkap. Teknik pertahanan dan pergerakan berkembang dari kebutuhan nyata, bukan karena ia tiba-tiba ingin mengoleksi jurus.
+**Hasil Era 4:** Qian memiliki beberapa teknik pribadi yang saling melengkapi, tetapi belum menjadi aliran bela diri lengkap. Tiga Langkah Pemutus Irama tetap rangkaian adaptif; Langkah Patah Irama adalah pola gerak kaki, bukan jurus serang; Pertahanan Alih Arus dan Pedang Arus Bersilang masih prototipe. Konflik Changfeng menguji keputusan dan pertarungan tanpa mengulang pola pencurian manual Era 3.
+
+
+
+**Pembedaan teknik ritme Era 3–4:** Tiga Langkah Pemutus Irama adalah rangkaian taktis adaptif yang menguji respons, mengubah sudut/tempo, lalu memanfaatkan celah; ia dapat dihentikan atau diubah. Langkah Patah Irama adalah pola gerak kaki yang mengubah panjang langkah, jeda, dan arah pijakan untuk mengatur jarak serta waktu masuk-keluar. Keduanya saling mendukung, tetapi bukan teknik yang sama dan tidak boleh dipertukarkan namanya.
 
 ## Era 5 — Turnamen Tujuh Sekte (Bab 181–210)
 
