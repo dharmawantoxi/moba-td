@@ -141,7 +141,7 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 - **Motivasi:** mulai menginginkan kekuatan lebih besar karena menyadari bahwa kemampuan saat ini belum cukup menghadapi semua ancaman. Ambisi menjadi pendekar terkuat belum matang.
 
 **Batas kesinambungan**
-- Qian memulai Era 3 setelah masuk daftar awal seleksi pada Bab 75. Ini bukan perjalanan pertamanya ke luar Lingjian.
+- Qian memulai Era 3 setelah mempelajari dasar pedang dan qi serta mengalami tugas lapangan pertama pada Era 2. Ini bukan perjalanan pertamanya ke luar Lingjian.
 - Konflik pengiriman, manual Batu Sela, perpecahan internal, dan rumah lelang harus mengikuti rantai sebab-akibat yang sama. Jangan menambahkan organisasi besar yang mengendalikan semuanya.
 - Duan He memperoleh pengetahuan teknik Batu Sela secara sah saat menjadi murid, tetapi mencuri manual fisik dan menjualnya tanpa hak. Qian tidak memperoleh hak atau kemampuan menggunakan teknik tersebut.
 - Cedera Bab 97 membatasi gerak dan latihan Qian sampai pemulihan yang ditunjukkan. Jangan menghilangkan akibat cedera hanya karena bab berikutnya membutuhkan pertarungan.
