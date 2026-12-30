@@ -49,8 +49,10 @@ Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk a
 - Kekalahan dari Xu Cheng harus tegas dan mengubah cara Qian berlatih. Alasan Qian menerima uji tanding harus praktis, bukan sekadar gengsi.
 - Gejala ketidakcocokan metode Lingjian muncul bertahap. Qian dan pengajarnya belum mengetahui penyebab sebenarnya.
 - Rangkaian tiga tahap masih berupa prototipe tak bernama, mudah dipatahkan, dan tidak boleh disamakan dengan Tiga Langkah Pemutus Irama yang baru lahir pada Era 3.
-- Tugas lapangan pertama Era 2 berupa pemeriksaan pos isyarat atau pencarian kurir yang hilang, bukan pengawalan kargo. Qian bukan pemimpin dan keputusan di lapangan harus memiliki akibat nyata.
-- Pertukaran Yunjin bukan turnamen kecil. Pei Zhaolin mengungguli Qian dalam uji tanding; hubungan mereka tidak otomatis menjadi persahabatan atau permusuhan.
+- Tugas lapangan pertama Era 2 berlangsung di Pos Batu Lonceng, Jalur Sela Barat. Song Jue membawa laporan bersegel tentang pungutan liar dan perampasan muatan. Fang Jichuan memimpin kelompok; Qian, Tang Mu, dan Zhao Ning menjadi anggota. Para perampas adalah kelompok lokal kecil yang ingin menunda patroli dan memindahkan barang curian, bukan organisasi rahasia.
+- Pengamatan Qian membantu kelompok menghindari serangan pertama, tetapi Tang dan Zhao Ning terluka. Qian membantu menarik mereka saat kelompok mundur; Song Jue tertinggal. Regu lanjutan menyelamatkan Song Jue, tetapi laporan dirampas dan para perampas utama lolos. Song Jue boleh memahami alasan Qian sekaligus tetap kecewa.
+- Tang Mu ikut karena keluarganya sesekali mengirim barang melalui Jalur Sela Barat; ia menginginkan upah dan menilai keamanan jalur. Ia bukan pengikut Qian.
+- Pei Zhaolin melihat langsung pengamatan Qian dalam demonstrasi pertukaran yang dijadwalkan, bukan mendengar rumor tanpa sumber. Pei mengungguli Qian dalam uji tanding; hubungan mereka tidak otomatis menjadi persahabatan atau permusuhan.
 - Akhir Era 2 tidak menempatkan Qian dalam daftar awal Turnamen Tujuh Sekte. Seleksi wakil tetap berada pada era yang membangun turnamen.
 - Era 3 membuka konflik pengawalan menuju Qinghe. Misi ini berbeda fungsi dari pemeriksaan/pencarian lapangan Era 2.
 - Nomor bab dan jumlah bab tidak dikunci. Panjang tiap rangkaian mengikuti kebutuhan dramatik.
