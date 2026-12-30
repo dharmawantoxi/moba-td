@@ -33,6 +33,10 @@ Temuan audit Era 1 telah ditindaklanjuti dalam roadmap. Perubahan utama: konflik
 - Gejala meridian ditanam secara halus pada Bab 17–21: respons qi terasa tidak seragam, tetapi Qian, pekerja tua, dan tabib belum mengetahui penyebabnya. Nama Jaringan Meridian Tiga Arus dan sejarahnya tidak diungkap.
 - Pertahankan akhir Era 1: Qian baru memiliki dasar tubuh, napas, kesadaran qi yang sangat awal, dan rangkaian gerak sederhana. Ia belum menjadi pendekar atau memiliki jurus matang.
 
+## Era 2 — Snapshot Audit Lama (Sudah Digantikan)
+
+> **Status: historis, bukan arahan aktif.** Rancangan Era 2 dalam bagian ini masih memakai rentang bab lama, pengawalan peti, dan daftar awal turnamen. Semua itu telah ditinjau ulang setelah naskah Era 1 lulus pembacaan internal. Gunakan `38-audit-dan-redesain-struktural-era2.md` dan bagian Era 2 terbaru pada `01-roadmap-3400-bab.md` sebagai acuan aktif. Prosa Era 2 belum boleh ditulis sebelum redesain struktural diselesaikan.
+
 ## Era 2 — Bab 36–75: menjadi murid dan belajar bertarung
 
 **Status: outline direvisi dan diselaraskan dengan roadmap, Bible, serta daftar konsistensi.** Naskah bab belum ditulis ulang.
