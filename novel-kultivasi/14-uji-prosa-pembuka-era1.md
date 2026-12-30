@@ -4,7 +4,7 @@
 
 ## Adegan pembuka: Jatah yang Tidak Cukup
 
-Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya.
+Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya. Tubuhnya masih kurus karena jatah makan yang tidak cukup, dengan rambut hitam dipotong pendek dan kulit kecokelatan akibat bertahun-tahun bekerja di luar. Pada usia empat belas tahun, ia sudah terbiasa menyembunyikan rasa lapar dan rasa sakit.
 
 Tiga potong. Satu lebih kecil daripada ruas ibu jarinya, dua lainnya masih menyisakan kulit keras. Bubur encer di dasar mangkuk tidak cukup untuk membuat perutnya kenyang, tetapi ia tetap menghabiskannya sampai tetes terakhir. Meninggalkan makanan berarti memberi alasan kepada penjaga untuk mengambilnya.
 
@@ -136,7 +136,7 @@ Qian memeriksa telapak tangannya. Darah mulai menetes ke lantai. Ia tidak tahu a
 
 Namun melihat sesuatu dan berani mengatakannya adalah dua perkara berbeda.
 
-Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kau seharusnya membiarkan mereka menarik.”
+Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kamu seharusnya membiarkan mereka menarik.”
 
 “Kalau batu itu jatuh, kau tertimpa.”
 
