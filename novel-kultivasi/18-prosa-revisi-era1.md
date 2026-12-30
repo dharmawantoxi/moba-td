@@ -2365,11 +2365,11 @@ Qian menatapnya.
 
 Qian mengangguk. Ia tidak bertanya siapa orang itu.
 
-Pemeriksaan berikutnya dilakukan di gudang perlengkapan. Petugas memanggil Ma Zhen, pekerja pengikat tali, dan Deng Shun secara terpisah. Qian tidak hadir saat semua keterangan diberikan. Ia hanya dipanggil untuk menjelaskan kembali posisi ganjal dan keadaan kereta.
+Petugas menelusuri daftar giliran gudang untuk mengetahui siapa yang bertugas memeriksa dan memberi tanda pada tali. Dari catatan itu, ia menemukan pekerja yang memasang tanda kapur merah. Pemeriksaan berikutnya dilakukan di gudang perlengkapan. Petugas memanggil Ma Zhen, pekerja pengikat tali, dan Deng Shun secara terpisah. Qian tidak hadir saat semua keterangan diberikan. Ia hanya dipanggil untuk menjelaskan kembali posisi ganjal dan keadaan kereta.
 
 Ma Zhen datang dengan tongkat hitam. Ia mengatakan bahwa tali masih dapat digunakan untuk satu pemindahan dan tidak ada pekerja yang menyampaikan peringatan yang cukup jelas kepadanya. Ia juga mengatakan bahwa Qian mengubah posisi ganjal tanpa izin.
 
-Pekerja pengikat tali mengakui bahwa ia memasang tanda kapur merah setelah menemukan serat yang menipis. Ia telah menyampaikan hal itu kepada Ma Zhen dan menyarankan agar tali diganti. Ma Zhen meminta tali tetap dipakai untuk pemindahan ringan.
+Pekerja pengikat tali mengakui bahwa ia memasang tanda kapur merah setelah menemukan serat yang menipis. Ia menjelaskan bahwa tanda itu dipasang agar tanggung jawab pemeriksaan tidak dibebankan kepadanya jika tali gagal. Ia semula takut berbicara karena Ma Zhen mengatur penilaian kerjanya. Ia telah menyampaikan kondisi tali kepada Ma Zhen dan menyarankan agar tali diganti. Ma Zhen meminta tali tetap dipakai untuk pemindahan ringan.
 
 "Apakah pemindahan sasaran batu termasuk pekerjaan ringan?" tanya petugas.
 
