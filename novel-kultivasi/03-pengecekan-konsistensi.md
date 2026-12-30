@@ -443,3 +443,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian belum mencapai Fen Zhi, belum memiliki 18 simpul, belum dapat membagi qi simultan, dan tidak memiliki serangan qi eksternal.
 - [ ] Dantian tetap hancur permanen; tidak ada pemulihan kemampuan lama atau dantian kedua.
 - [ ] Durasi perjalanan, pemulihan, dan usia Qian dicatat. Tidak ada romance sebelum dewasa.
+
+
+## 19. Checklist Arc Kelima Era 8 (Bab 491–530)
+
+- [ ] Lian Luo diuji dalam pertarungan; rangkaian qi berurutan terbukti terlambat untuk menguatkan kaki dan lengan secara bersamaan.
+- [ ] Tiga simpul awal baru diklasifikasikan sebagai simpul inti setelah Qian menguji fungsi penyangganya; tidak diasumsikan sejak pembentukan.
+- [ ] Qian memperoleh Serat Nadi Biru melalui konflik dan pekerjaan di Lembah Nadi Biru; bahan bukan sumber qi atau obat pemulih dantian.
+- [ ] Meng Zhen memiliki motif kerja dan pembagian hasil yang jelas; bukan penyelamat atau guru Qian.
+- [ ] Qin Zhaowu memiliki motif perebutan jalur dan bahan; tidak terhubung dengan Luo Tian.
+- [ ] Simpul Cabang pertama untuk lengan pedang dibentuk pada Bab 520 melalui proses dan bahan yang telah diperkenalkan.
+- [ ] Simpul Cabang kedua untuk tungkai dibentuk pada Bab 526; tidak terjadi seketika saat bertarung.
+- [ ] Pembagian qi bersamaan ke lengan dan tungkai baru berhasil singkat pada Bab 527–529 dan mengurangi kapasitas di masing-masing cabang.
+- [ ] Fen Zhi Bab 530 hanya tahap awal dengan dua dari enam Simpul Cabang.
+- [ ] Qian belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan tidak memiliki serangan qi eksternal.
+- [ ] Kemenangan akhir bergantung pada pembagian qi singkat, taktik, medan, serta bantuan kelompok; bukan tenaga mentah Qian.
+- [ ] Dantian tetap hancur permanen; tidak ada dantian kedua atau pemulihan ajaib.
+- [ ] Durasi pemulihan, perjalanan, dan usia Qian dicatat; tidak ada romance sebelum dewasa.
