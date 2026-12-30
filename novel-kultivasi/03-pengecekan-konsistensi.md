@@ -216,7 +216,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pertemuan dengan kipas, busur, tongkat, tombak, rantai, dan pedang memiliki fungsi berbeda. Qian tidak otomatis menguasai senjata yang ia hadapi.
 - [ ] Qian kalah dari pengguna kipas dan Pei Zhaolin; kekalahan tersebut memengaruhi cara bertarungnya.
 - [ ] Pertahanan Alih Arus, Langkah Patah Irama, dan Pedang Arus Bersilang masih berupa prototipe pada akhir Era 4.
-- [ ] Konflik Changfeng menghasilkan kerugian nyata: jembatan rusak, seorang pekerja tewas, beberapa orang terluka, dan keputusan Qian menyelamatkan pekerja tetapi meninggalkan seorang wakil perunding yang tertangkap menimbulkan konsekuensi.
+- [ ] Konflik Changfeng menghasilkan kerugian nyata: jembatan rusak, seorang pekerja tewas, beberapa orang terluka, dan keputusan Qian menyelamatkan pekerja tetapi meninggalkan seorang wakil perunding yang tertangkap menimbulkan konsekuensi; tawanan itu kemudian ditemukan hidup tetapi terluka.
 - [ ] Qiao Liansheng menjual jadwal patroli dan rute pemeriksaan; ia ditahan setelah bukti diserahkan kepada pejabat wilayah, bukan menghilang sebagai dalang baru.
 - [ ] Qian telah menerima surat panggilan awal pada akhir Era 3; surat Bab 151 hanya pengingat karena konflik Changfeng menunda perjalanan pulang. Laporan Bab 152 menjadi jalur resmi kepulangannya.
 - [ ] Qian bertemu kembali dengan Tang Mu dan diuji Han Zhenyu; Gu Shouyuan tidak menjamin kelulusan seleksi.
