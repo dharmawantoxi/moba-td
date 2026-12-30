@@ -2249,3 +2249,232 @@ Ia telah benar membaca dua gerakan dan salah membaca satu gerakan lain. Pada ger
 Di belakangnya, Gu meminta Han mengirim salinan hasil pengujian kepada petugas Balai Urusan Dalam. Perkara Ma Zhen belum selesai. Kesaksian Deng Shun juga belum diterima.
 
 Gu tidak akan mengajukan pembebasan hanya karena Qian mampu mengamati dua tebasan.
+
+
+## Bab 10 — Kesaksian yang Tidak Dibeli
+
+Deng Shun datang ke Balai Urusan Dalam sebelum tugas pagi dimulai.
+
+Ia membawa tongkat pendek dan kain pembungkus lutut. Langkahnya masih pendek. Pembengkakan pada lutut kanan belum hilang, tetapi ia dapat berdiri tanpa bersandar pada dinding.
+
+Petugas yang mencatat perkara kereta menyambutnya di ruang pemeriksaan kecil.
+
+"Namamu Deng Shun?"
+
+"Benar."
+
+"Kamu dipanggil karena namamu tercatat sebagai orang yang berada di dekat Ma Zhen saat kereta dipindahkan."
+
+Deng duduk. "Saya tahu."
+
+"Apakah kamu bersedia memberi keterangan?"
+
+"Saya akan mengatakan apa yang saya lihat."
+
+Petugas membuka catatan. "Apakah tali pengikat telah aus sebelum pemindahan?"
+
+"Ya. Serat dekat simpul menipis. Saya memeriksanya sebelum kereta bergerak."
+
+"Apakah kamu memperingatkan Ma Zhen?"
+
+"Saya mengatakan tali itu seharusnya diganti. Saya juga menawarkan gulungan cadangan."
+
+"Bagaimana jawabannya?"
+
+"Dia mengatakan tali cadangan dipakai untuk peti besi dan pekerjaan tidak boleh tertunda."
+
+"Apakah dia memerintahkan pekerjaan diteruskan?"
+
+"Ya."
+
+Petugas menulis. "Apakah Qian mengubah posisi ganjal?"
+
+"Ya."
+
+"Apakah ganjal itu terlalu tinggi?"
+
+Deng terdiam sejenak. "Ya. Roda naik ketika menabraknya. Muatan bergeser setelah itu."
+
+"Apakah Qian melakukan itu untuk merusak perlengkapan?"
+
+"Tidak. Dia melihat kereta bergerak ke arah dua pekerja. Dia berusaha menghentikannya."
+
+"Apakah kamu tahu bahwa Qian menyebut namamu sebelum meminta persetujuanmu?"
+
+Deng memandang petugas. "Saya tahu."
+
+"Apakah itu memengaruhi keteranganmu?"
+
+"Ya. Saya tidak menyukai caranya memakai nama saya. Saya sedang meminta pindah ke bagian perbaikan, dan namanya membuat penilaian saya tertunda."
+
+Petugas mengangkat wajah. "Namun kamu tetap bersedia memberi keterangan."
+
+"Saya tidak ingin menerima kesalahan atas perintah yang bukan milik saya. Saya juga tidak ingin mengatakan Qian tidak membuat kesalahan. Keduanya benar."
+
+Petugas menulis lebih lama sebelum menutup catatan.
+
+"Apakah kamu bersedia mengulang keterangan ini jika diperlukan?"
+
+"Ya."
+
+"Baik. Kamu boleh kembali."
+
+Deng berdiri perlahan. Ia tidak bertanya apakah penempatan kerjanya akan disetujui. Ia tahu keterangan itu tidak otomatis memperbaiki lututnya atau menghapus catatan yang telah dibuat Ma Zhen.
+
+Di luar ruang pemeriksaan, Qian sedang menunggu petugas mengganti balutan telapak tangannya. Ia melihat Deng keluar, tetapi tidak segera mendekat.
+
+Deng berhenti.
+
+"Aku sudah memberi keterangan."
+
+Qian menundukkan kepala. "Terima kasih."
+
+"Jangan berterima kasih seolah aku melakukannya untukmu."
+
+Qian mengangkat pandangan.
+
+"Aku mengatakan apa yang kulihat. Aku juga mengatakan ganjalmu terlalu tinggi."
+
+"Saya tahu."
+
+"Kalau petugas bertanya lagi, jawab bagianmu sendiri."
+
+"Saya akan melakukannya."
+
+Deng mengangguk, lalu berjalan pergi.
+
+Qian tidak mengikutinya.
+
+Beberapa saat kemudian, petugas memanggil Qian masuk. Ia diminta memastikan bagian keterangan tentang ganjal dan posisi kereta. Qian menjelaskan bahwa ia menggunakan ganjal yang lebih tinggi karena ganjal lain retak. Ia mengakui tidak sempat mengukur jarak roda sebelum menyelipkannya.
+
+Petugas menunjukkan potongan tali yang ditemukan di tempat pembuangan.
+
+"Apakah ini tali yang digunakan?"
+
+Qian melihat bekas simpul dan garis kapur merah. "Ya."
+
+"Apakah kamu tahu arti tanda ini?"
+
+"Seorang pekerja mengatakan tanda itu dipakai untuk tali yang perlu diperiksa. Saya tidak akan menyebut namanya karena dia belum bersedia memberi keterangan."
+
+Petugas menutup catatan. "Kami sudah menemukan orang yang memasang tanda itu."
+
+Qian menatapnya.
+
+"Dia akan diminta memberi keterangan. Kamu tidak perlu mencarinya lagi."
+
+Qian mengangguk. Ia tidak bertanya siapa orang itu.
+
+Pemeriksaan berikutnya dilakukan di gudang perlengkapan. Petugas memanggil Ma Zhen, pekerja pengikat tali, dan Deng Shun secara terpisah. Qian tidak hadir saat semua keterangan diberikan. Ia hanya dipanggil untuk menjelaskan kembali posisi ganjal dan keadaan kereta.
+
+Ma Zhen datang dengan tongkat hitam. Ia mengatakan bahwa tali masih dapat digunakan untuk satu pemindahan dan tidak ada pekerja yang menyampaikan peringatan yang cukup jelas kepadanya. Ia juga mengatakan bahwa Qian mengubah posisi ganjal tanpa izin.
+
+Pekerja pengikat tali mengakui bahwa ia memasang tanda kapur merah setelah menemukan serat yang menipis. Ia telah menyampaikan hal itu kepada Ma Zhen dan menyarankan agar tali diganti. Ma Zhen meminta tali tetap dipakai untuk pemindahan ringan.
+
+"Apakah pemindahan sasaran batu termasuk pekerjaan ringan?" tanya petugas.
+
+Pekerja itu menggeleng. "Tidak."
+
+Ma Zhen mengetuk tongkatnya ke lantai. "Aku tidak pernah mengatakan tali itu aman untuk semua beban."
+
+"Namun kamu tetap menggunakannya," kata petugas.
+
+"Aku tidak memiliki tali cadangan yang cukup."
+
+"Kamu memiliki gulungan cadangan yang ditahan untuk peti besi."
+
+"Petinya harus dipindahkan juga."
+
+Petugas tidak membalas. Ia mencatat jawaban itu.
+
+Deng dipanggil kembali untuk mengonfirmasi bahwa ia menawarkan tali cadangan. Ia membenarkan hal itu. Ia juga menyatakan bahwa Ma Zhen memerintahkan pekerjaan dilanjutkan setelah peringatan diberikan.
+
+Ma Zhen menyebut Deng sedang berusaha memperoleh penempatan kerja yang lebih ringan dan mungkin ingin menyalahkannya agar permohonan pindah disetujui.
+
+Deng tidak membantah bahwa ia ingin pindah. "Saya memang mengajukan penempatan di bagian perbaikan. Lutut saya tidak sanggup terus mengangkut beban. Tetapi saya tidak mengubah keterangan tentang apa yang saya lihat."
+
+Petugas menulis pernyataan itu.
+
+Ketika Qian diminta masuk kembali, Ma Zhen sudah berada di dekat pintu.
+
+"Kamu puas?" tanya pengawas itu.
+
+Qian menunduk sedikit. "Saya hanya memberi keterangan."
+
+"Kamu membuat pekerja lain kehilangan tempatnya."
+
+"Saya tidak menentukan penempatannya."
+
+"Namun kamu menyebut namanya."
+
+Qian tidak membantah.
+
+Petugas meminta Ma Zhen menunggu di luar. Ia lalu membacakan ringkasan sementara: tali memang telah ditandai untuk diperiksa; Ma Zhen mengetahui kondisi tali dan tetap memerintahkan pemindahan; Qian mengubah posisi ganjal tanpa izin dan memilih ganjal yang terlalu tinggi; kerusakan terjadi karena gabungan kondisi tali, perintah kerja, dan tindakan Qian.
+
+"Catatan ini belum menjadi keputusan akhir," kata petugas. "Pelanggaran terhadap keselamatan dan penggunaan wewenang akan diteruskan kepada pihak yang berwenang. Kerusakan perlengkapan juga akan dinilai terpisah."
+
+Qian mengangguk.
+
+"Apakah kamu ingin menambahkan sesuatu?"
+
+Qian berpikir sejenak. "Saya tidak ingin bagian kesalahan saya dihapus. Tetapi saya tidak menerima jika perintah melanjutkan pekerjaan tidak dicatat."
+
+Petugas menuliskan kalimat itu.
+
+Ketika Qian keluar, Ma Zhen sudah tidak berada di lorong.
+
+Deng menunggu di dekat pintu gudang. Ia membawa kain pembungkus lutut yang baru. Petugas telah memberi tahu bahwa penempatan kerjanya akan ditinjau ulang setelah pemeriksaan selesai, tetapi belum menjanjikan hasil.
+
+"Apakah mereka mencatat semuanya?" tanya Deng.
+
+"Ya."
+
+"Bagian ganjal juga?"
+
+"Ya."
+
+Deng mengangguk. "Bagus."
+
+Qian memandang tongkat di tangan Deng. "Apakah lutut Anda diperiksa tabib?"
+
+"Besok."
+
+"Jika perlu, saya bisa—"
+
+"Jangan menawarkan sesuatu yang belum tentu bisa kamu lakukan."
+
+Qian menutup mulut.
+
+Deng berjalan menuju halaman belakang. Qian membiarkannya pergi.
+
+Di ruang pencatatan, petugas mengirim salinan ringkasan kepada Balai Pengajaran. Laporan itu menyebut bahwa kerusakan perlengkapan bukan semata-mata akibat tindakan Qian. Perintah Ma Zhen dan pengabaian tanda pemeriksaan menjadi bagian dari perkara.
+
+Han Zhenyu menerima salinan itu pada sore hari. Ia membawanya kepada Gu Shouyuan.
+
+Gu membaca ringkasan tersebut sampai selesai.
+
+"Ma Zhen mengetahui tali telah ditandai," kata Han.
+
+"Dan Qian mengakui ganjalnya terlalu tinggi."
+
+"Benar."
+
+"Kesaksian Deng tidak membebaskan Qian dari kesalahan. Namun ia menguatkan bahwa Ma Zhen mengabaikan peringatan."
+
+Han mengangguk.
+
+Gu meletakkan laporan. "Sekarang kita memiliki dasar untuk menilai apakah pengawas itu menyalahgunakan wewenang. Namun jangan mencampur perkara ini dengan kemampuan Qian."
+
+"Apakah Tetua akan mengajukan pembebasan?"
+
+"Belum."
+
+Gu menatap halaman latihan di luar jendela. "Kita harus tahu apakah anak itu memiliki dasar untuk belajar, dan apakah rekomendasi yang kuberikan dapat dipertanggungjawabkan. Satu ujian pengamatan belum cukup."
+
+Han menerima laporan itu kembali.
+
+Di luar, Qian sedang berjalan menuju tempat tinggal pekerja. Ia tidak tahu bahwa ringkasan pemeriksaan telah sampai ke Balai Pengajaran. Ia hanya tahu Deng telah mengatakan kebenaran dengan caranya sendiri, dan bahwa Ma Zhen tidak lagi dapat menyatakan tali itu tidak pernah diperingatkan.
+
+Namun ia belum bebas.
+
+Ma Zhen masih mengawasi pekerjaan. Sistem yang membiarkan seorang pengawas menentukan jatah dan hukuman masih berdiri. Dan Gu Shouyuan belum memutuskan apakah ia bersedia mempertaruhkan kedudukannya untuk seorang budak.
