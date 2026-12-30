@@ -4,7 +4,7 @@
 
 ## 1. Putusan umum
 
-**Rancangan Era 1 layak dipakai sebagai rancangan final kerja setelah hubungan sebab-akibat berikut diperjelas.** Konflik utama sudah menyatu dan tidak lagi bergantung pada rangkaian latihan berulang. Kualitas prosa dan daya tarik aktual kemudian diuji melalui lima bab pembuka; hasilnya dicatat dalam `15-audit-prosa-era1.md`.
+**Rancangan sebab-akibat ini tetap menjadi fondasi, tetapi penilaian prosa lima bab awal bersifat historis.** Prototipe lama telah digantikan oleh draf tujuh bab dalam `18-prosa-revisi-era1.md`. Kualitas versi terbaru dinilai dalam audit 32–34; dokumen ini dipakai untuk memeriksa logika konflik, bukan untuk mengesahkan prosa sebagai final.
 
 Titik yang wajib dijaga:
 - kecelakaan kerja harus konkret;
