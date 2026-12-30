@@ -1694,9 +1694,9 @@ Murid luar mengangkat pedang kayu setinggi bahu. Kaki depannya bergerak masuk, t
 
 Gerakan itu ternyata umpan. Murid itu tidak memindahkan berat ke kaki depan. Ia memutar pinggang dari posisi belakang dan mengayunkan pedang rendah ke arah kaki Qian. Qian terlambat menurunkan pusat berat. Bilah menghantam sisi paha, kakinya kehilangan tumpuan, dan ia jatuh ke satu lutut.
 
-Sebelum Qian dapat bangkit, murid itu maju satu langkah dan menghantam sisi dadanya dengan pangkal pedang kayu.
+Sebelum Qian dapat bangkit, murid itu maju satu langkah dan menghantam sisi dadanya dengan pangkal pedang kayu. Tenaga dalam yang dialirkan ke bilah memberi tekanan singkat di balik benturan.
 
-Udara keluar dari paru-parunya. Rusuk yang belum pulih terasa sakit.
+Napas Qian terputus. Rasa sakit pada rusuk yang belum pulih menjalar sampai punggungnya.
 
 Murid itu mengangkat pedang lagi.
 
