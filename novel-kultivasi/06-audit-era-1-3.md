@@ -161,3 +161,30 @@ Pengkhianatan, pembunuhan Tetua Penjaga Manual, fitnah, penghancuran dantian, pe
 - **Era 8, mulai Bab 321 — Pengembaraan dan Kebangkitan:** Qian menjaga meridian dan membangun Jaringan Simpul Tiga Arus melalui proses panjang. Devan tidak menyembuhkan atau memberi metode lengkap secara instan.
 
 Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, motivasi, atau konsekuensi belum cukup. Nomor bab tidak boleh mengalahkan kebutuhan sebab-akibat cerita.
+
+
+## Audit Era 6 — Bab 221–260: Pemenang di Dalam Sekte
+
+**Status: outline 40 bab disusun dan disinkronkan.**
+
+### Tujuan dramatik
+- Menunjukkan akibat kemenangan Qian pada kehidupan sekte tanpa menjadikannya pahlawan yang disukai semua orang.
+- Memberi Qian perkembangan bela diri yang aktif, termasuk akses Manual Inti, percobaan sirkulasi, tugas lapangan, dan pertarungan yang tetap memperlihatkan batasnya.
+- Menjadikan kecemburuan Luo Tian hasil dari peristiwa: akses yang ditunda, penilaian kendali tenaga yang gagal, perbandingan dengan Qian, dan penolakan ayahnya.
+- Memperkenalkan Tetua Wei Jingshan sebagai penjaga Manual Inti dan menanam sistem pencatatan serta pengawasan.
+
+### Keputusan kesinambungan
+1. Qian tidak menguasai Manual Inti seketika dan tidak mengetahui struktur meridiannya. Ketidakcocokan metode hanya dikenali sebagai masalah respons tenaga.
+2. Luo Tian baru memulai perhatian pribadi setelah final. Pertemuan langsung pertamanya dengan Qian ada pada Bab 235.
+3. Luo Tian tidak langsung menjadi penjahat terbuka. Ia mencoba jalur resmi dan menerima penolakan prosedural.
+4. Qian tidak mengalahkan Xu Cheng atau Luo Tian hanya karena bakat membaca gerak. Ia menangkap sebagian prinsip tetapi tubuh, tenaga, dan pengalaman tetap membatasi pelaksanaan.
+5. Tugas lapangan Bab 241–245 dan konflik halaman Bab 256–257 menjaga era tetap berisi aksi, bukan hanya rapat dan membaca manual.
+6. Sistem Manual Inti memiliki pencatatan berlapis. Era 7 wajib menjelaskan siapa yang membantu Luo Tian dan bagaimana kewenangan disalahgunakan; penjaga tidak boleh mendadak lalai.
+7. Era 6 berakhir pada Bab 260 tanpa pencurian, pembunuhan, fitnah, penghancuran dantian, atau pelarian.
+
+### Risiko yang harus diawasi saat penulisan
+- Jangan membuat Luo Tian mengawasi Qian sebelum kemenangan turnamen.
+- Jangan mengubah hadiah akses terbatas menjadi hak memiliki manual.
+- Jangan membuat Qian menyalin teknik eksklusif hanya dengan melihat atau membaca bagian yang tidak diizinkan.
+- Jangan membuat Pemimpin Sekte atau Gu Shouyuan mengetahui seluruh motif Luo Tian.
+- Jangan memaksa Era 7 mengikuti 60 bab bila pengkhianatan membutuhkan ruang lebih panjang.
