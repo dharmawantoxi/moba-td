@@ -51,18 +51,20 @@ Dokumen ini mengatur urutan perkembangan teknik Chen Qian dari Era 1 hingga fase
 
 ## Era 3 — Menjelajahi Jianghu (Bab 76–120)
 
-**Keadaan Qian:** mulai melihat keragaman Jianghu dan bertemu pengguna senjata serta aliran berbeda. Ia semakin mampu menganalisis gerakan, tetapi sering keliru membaca maksud atau mekanisme qi.
+**Keadaan Qian:** telah menguasai dasar pedang Lingjian, mengalami duel dan misi hidup-mati, serta memiliki prototipe tiga langkah dari Era 2. Ia belum memahami Jaringan Meridian Tiga Arus dan belum mengembangkan Sirkulasi Tiga Arus.
 
 | Tahap cerita | Perkembangan | Sumber dan batas |
 |---|---|---|
-| Bab 76–89 | Menghadapi konflik lokal dan teknik dari beragam senjata. Ia mengumpulkan pengalaman tentang jarak, tempo, dan perubahan pusat berat. | Tidak setiap pengamatan menghasilkan teknik. Ia tidak otomatis mengetahui nama atau asal jurus. |
-| Bab 90–103 | Kekalahan, cedera, dan pemulihan mengajarkan bahwa analisis yang benar belum tentu dapat dieksekusi oleh tubuhnya. | Jangan memberi pemulihan instan atau lonjakan kemampuan tanpa proses. |
-| Bab 104–109 | Mengamati teknik jari dan pengguna golok ganda, lalu gagal memahami beberapa prinsip tenaga dalam. Rangkaian tiga langkahnya gagal ketika lawan tidak mengambil umpan. | Pengamatan tidak membuka rahasia qi. Kegagalan harus nyata dan memaksa perubahan strategi. |
-| Bab 110 | Qian memberi nama kerja **Tiga Langkah Pemutus Irama** pada teknik pribadinya setelah beberapa percobaan. | Teknik berasal dari dasar Lingjian yang dipelajari sah, gerak umum, dan pengalaman Qian; bukan jurus eksklusif pihak lain. |
-| Bab 111 | Ia menguji dan menemukan kelemahan: jangkauan panjang, pertahanan rapat, serta lawan yang mampu membaca perubahan tempo. | Teknik ini tetap eksperimental dan bukan jurus pamungkas. |
-| Bab 112–120 | Qian memakai penalaran dan pengalaman untuk menghadapi konflik manual serta perdagangan gelap. Ia mulai menginginkan kekuatan lebih besar. | Tidak ada teknik baru yang muncul hanya demi menambah daftar jurus. Ambisi menjadi pendekar terkuat belum matang. |
+| Bab 76–90 | Menghadapi penyergapan pada jalur pengiriman dan mempelajari bahwa jangkauan, ruang, serta kerja sama menentukan hasil pertarungan. Ia melihat pengguna rantai, tetapi tidak menguasai atau mengetahui tekniknya. | Pengamatan hanya memberi gambaran lintasan dan jarak. Qian lolos melalui bantuan rombongan dan medan, bukan mengalahkan kelompok penyerang. |
+| Bab 91–100 | Menghadapi konflik internal Perguruan Batu Sela, pengepungan, dan serangan telapak yang lebih kuat. Cedera patah tulang rusuk dan lengan memaksanya berhenti bertarung. | Teknik Batu Sela bersifat eksklusif. Qian tidak menyalin atau mempelajarinya. Tabib mendeteksi respons qi tidak seragam tetapi belum mengenali penyebab. |
+| Bab 101–108 | Menyelidiki dua versi konflik dan menghadapi Duan He yang memakai dua bilah pendek. Prototipe tiga langkah gagal karena Duan tidak mengikuti umpan dan mengatur jarak kedua bilahnya. | Qian hanya menganalisis gerak yang terlihat. Ia belum mengetahui nama atau seluruh mekanisme teknik Duan. Latihan dibatasi pemulihan cedera. |
+| Bab 109 | Qian memberi nama **Tiga Langkah Pemutus Irama** pada teknik pribadinya setelah merevisi prototipe Era 2. | Tiga tahap bukan tiga serangan wajib: menguji garis serang, mengubah sudut atau tempo, lalu menyerang celah yang benar-benar terbuka. Teknik berasal dari dasar Lingjian yang dipelajari sah, prinsip umum, dan pengalaman Qian sendiri. |
+| Bab 110 | Teknik diuji terhadap anggota kelompok Duan yang menyerang secara agresif. Qian berhasil memutus rangkaian serangan, tetapi tetap menyelesaikan pertarungan dengan dasar pedang Lingjian. | Keberhasilan hanya pada kondisi tertentu; teknik bukan jurus pamungkas dan tidak memberi kemenangan otomatis. |
+| Bab 111–115 | Qian menelusuri rumah lelang dan membandingkan ilustrasi manual dengan gerakan Duan yang pernah dilihat. He Shun mendengar pengamatan spesifik itu dan menawarkan pekerjaan pemeriksaan barang. | Qian tidak mengetahui isi halaman yang hilang atau rahasia manual. Tawaran He Shun harus dipicu oleh komentar yang didengar langsung, bukan pengetahuan ajaib. |
+| Bab 116–118 | Kekacauan rumah lelang memaksanya menghadapi pengguna tombak yang menjaga jarak. Tiga Langkah Pemutus Irama gagal ketika lawan tidak masuk ke jangkauan yang diharapkan. | Qian kalah dalam pertukaran langsung dan mundur. Ia tidak tiba-tiba menguasai teknik tombak atau mengalahkan lawan yang lebih kuat. |
+| Bab 119–120 | Tabib menunjukkan catatan meridian lama yang terpotong. Qian meninggalkan Qinghe dengan keinginan memperoleh kekuatan lebih besar. | Catatan tidak mengidentifikasi struktur Qian atau memberi metode kultivasi baru. Ambisi menjadi pendekar terkuat belum matang. |
 
-**Hasil Era 3:** teknik pribadi pertama yang bernama, tetapi masih memiliki banyak celah. Tiga Langkah Pemutus Irama adalah fondasi pemikiran, bukan identitas akhir.
+**Hasil Era 3:** Tiga Langkah Pemutus Irama menjadi teknik pribadi bernama yang masih eksperimental. Qian lebih berpengalaman, tetapi kekalahannya di rumah lelang menunjukkan bahwa pengamatan dan taktik tidak selalu cukup menghadapi perbedaan jangkauan, tenaga, serta pengalaman. Gejala meridian tetap belum teridentifikasi.
 
 ## Era 4 — Memperluas Nama dan Pengalaman (Bab 121–180)
 
