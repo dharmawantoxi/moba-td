@@ -275,3 +275,16 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tang menyetujui satu sesi latihan tanpa kontak pada hari berikutnya, dengan batas keselamatan dan ketersediaan waktunya sendiri.
 - [ ] Tidak ada qi tempur, pengungkapan Meridian Tiga Arus, teknik pribadi bernama, atau penggunaan teknik eksklusif tanpa hak.
 - [ ] Audit pembacaan internal Bab 11 tercatat di `44-audit-pembacaan-prosa-era2-bab11.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+
+## 17. Pemeriksaan tambahan prosa Era 2 — Bab 12
+
+- [ ] Bab 12 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Sesi Qian–Tang berlangsung setelah latihan kelompok, sesuai kesepakatan pada akhir Bab 11; Tang hanya menyediakan satu sesi dan memiliki urusan sendiri.
+- [ ] Latihan hanya menguji jarak dan gerak kaki tanpa senjata, tanpa kontak, dan berhenti ketika salah satu kehilangan keseimbangan.
+- [ ] Qian memperoleh satu keberhasilan terbatas dengan menunggu perpindahan berat yang nyata sebelum menyesuaikan pijakan.
+- [ ] Qian tetap melakukan kesalahan: terlambat menghadapi perubahan tempo, mundur berlebihan, dan terpancing gerak bahu yang tidak dilanjutkan.
+- [ ] Keberhasilan latihan tidak dianggap sebagai kemampuan membaca serangan sungguhan atau keunggulan dalam pertarungan.
+- [ ] Tidak ada teknik bernama, qi tempur, penguasaan pedang, atau pengungkapan Meridian Tiga Arus.
+- [ ] Telapak kanan tetap dibatasi; latihan kaki tidak menjadi alasan untuk menganggap cedera telah pulih sepenuhnya.
+- [ ] Audit pembacaan internal Bab 12 tercatat di `45-audit-pembacaan-prosa-era2-bab12.md`; nilai model bukan pengganti uji pembaca manusia.
