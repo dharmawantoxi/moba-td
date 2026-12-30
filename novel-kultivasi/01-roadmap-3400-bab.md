@@ -331,6 +331,13 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 - Teknik lama tidak otomatis berfungsi setelah dantian hancur. Teknik yang dirancang untuk Jaringan Simpul harus mengikuti tingkat kultivasi, kapasitas, biaya qi, serta kelemahan yang ditetapkan.
 - Rincian sistem, jenjang, teknik, kepemilikan, dan batasnya berada dalam dokumen pendamping `04-sistem-kultivasi-dan-teknik.md`.
 
+### Peta Waktu Perkembangan Teknik Chen Qian
+
+- Urutan teknik per era, sumber pengetahuan, bentuk awal, kegagalan, revisi, syarat kultivasi, dan bentuk matang mengikuti dokumen [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md).
+- Era 1 tidak memberi Qian teknik pribadi bernama; Era 2 membangun fondasi Lingjian dan prototipe rangkaian tiga langkah; Era 3 memperkenalkan Tiga Langkah Pemutus Irama sebagai teknik pribadi eksperimental.
+- Rancangan teknik Era 4 masih mengikuti status outline Era 4 yang belum dikunci. Teknik Era 5 harus menggunakan fondasi yang sudah dibangun, bukan muncul sebagai jurus matang mendadak.
+- Setelah dantian hancur, teknik berbasis qi tidak langsung dapat digunakan. Teknik harus disesuaikan dan dibangun ulang sejalan dengan pembentukan Jaringan Simpul.
+
 ### Batas Pengetahuan Tokoh dan Kepemilikan Teknik
 
 Aturan ini berlaku sejak Era 1 dan mengikat seluruh tokoh, bukan hanya Chen Qian.
