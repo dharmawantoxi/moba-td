@@ -300,5 +300,5 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Kerugian Bab 118 nyata: muatan tidak kembali, seorang pengawal tewas, Tang Mu kehilangan peluang kontrak, Qian kehilangan imbalan, dan He Shun menghilang.
 - [ ] Catatan Bab 119 hanya menyebut variasi meridian secara terpotong; tidak mengidentifikasi kondisi Qian atau memberi metode kultivasi baru.
 - [ ] Akhir Bab 120 menumbuhkan keinginan Qian memperoleh kekuatan lebih besar, bukan ambisi matang menjadi pendekar terkuat.
-- [ ] Era 3 berakhir di Qinghe; Era 4 dimulai dengan perjalanan pulang menuju Lingjian.
+- [ ] Qian menerima panggilan kembali melalui surat resmi Balai Pengajaran yang diantar kurir sekte; Era 3 berakhir di Qinghe dan Era 4 dimulai dengan perjalanan pulang menuju Lingjian.
 - [ ] Luo Tian tidak memberi perhatian pribadi kepada Qian sebelum kemenangan final atas Shen Qingyuan di Era 5.
