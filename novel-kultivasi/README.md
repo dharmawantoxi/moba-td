@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–4 (Bab 1–180) telah disusun. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 juga telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 (Bab 181–210) telah memiliki arah kanon, tetapi rincian bab lengkap belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
+ > **Status: KANON PERANCANGAN** — Outline Era 1–4 (Bab 1–180) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 (Bab 181–210) telah memiliki arah kanon, tetapi rincian bab lengkap belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
 
 ---
 
@@ -33,14 +33,14 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Temuan audit dan arah revisi struktur Era 1–3 sebelum penulisan ulang naskah |
+| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Temuan audit dan revisi struktur Era 1–4 sebelum penulisan ulang naskah |
 
 ## Aturan penting proyek
 
 1. **Era 1 kanon:** Bab 1–35 mengikuti roadmap terbaru. Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, tidak mengingat keluarga atau asal-usulnya, dan dibebaskan secara resmi sebagai murid luar pada Bab 35.
 2. **Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
-3. **Era 3 kanon rancangan:** Bab 76–120 adalah perjalanan Jianghu yang lebih luas, konflik pengiriman barang dan perdagangan gelap manual, perkembangan teknik pribadi, serta pertumbuhan keinginan Qian memperoleh kekuatan. Audit menyarankan penguatan hubungan sebab-akibat konflik dan penanaman petunjuk samar tentang respons qi Qian.
-4. **Era 4 kanon:** Bab 121–180 memiliki outline lengkap: konflik lokal jalur Changfeng, perkembangan teknik pribadi yang masih berupa prototipe, kepulangan resmi ke Lingjian, seleksi lima wakil, dan keberangkatan menuju turnamen.
+3. **Era 3 kanon:** Bab 76–120 menyatukan pengalihan muatan, pencurian manual Perguruan Batu Sela, perpecahan internal, dan rumah lelang Qinghe. Tiga Langkah Pemutus Irama lahir melalui kegagalan dan tetap eksperimental.
+4. **Era 4 kanon revisi:** Bab 121–180 berpusat pada sengketa hak penjagaan, pungutan jalan, patok batas, dan perbaikan jembatan Changfeng; bukan pengulangan pencurian manual Era 3. Qian mengembangkan prototipe teknik, kembali ke Lingjian, lolos seleksi lima wakil, dan berangkat ke turnamen. Hadiah khusus Lingjian bagi wakil pemenang adalah akses sah ke Manual Inti.
 5. **Turnamen dipindahkan:** Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–210. Pengkhianatan Luo Tian, penghancuran dantian, dan pertemuan Xie San harus terjadi setelah turnamen; nomor bab lama sekitar 100 tidak berlaku lagi.
 6. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
 7. **Sekte Lingjian:** sekte pedang besar tingkat regional dengan Pemimpin Sekte, Dewan Tetua, empat balai utama, murid dalam/luar, pekerja, pelayan, dan budak. Tidak semua anggotanya jahat.
