@@ -95,7 +95,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–220.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
 - Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Dantian Qian dihancurkan permanen pada Bab 322. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330.
-- Sistem pascadantian lama (18 simpul dan enam jenjang) telah ditarik dari jalur aktif. Arah pengganti yang diuji adalah Sirkulasi Tanpa Pusat; rincian dan pertanyaan mekanisme ada di `08-redesain-era8.md`.
+- Sistem pascadantian lama (18 simpul dan enam jenjang) telah ditarik dari jalur aktif. Rancangan aktif Sirkulasi Tanpa Pusat beserta batas dan mekanismenya ada di `09-sirkulasi-dan-konflik-jianghu.md`.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
 - Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul lama telah ditarik dari jalur aktif dan tidak lagi menjadi sistem kemajuan Qian.
 - Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur. Sistem pascadantian masih dirancang ulang dan tidak boleh diasumsikan sebagai Jaringan Simpul lama.
@@ -144,7 +144,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - [ ] Dantian Qian tetap hancur permanen setelah pengkhianatan pascaturnamen; tidak ada pemulihan atau dantian kedua.
 - [ ] Napas xianxia terdegradasi dari Devan memberi petunjuk, bukan memulihkan dantian atau menyelesaikan sistem baru.
 - [ ] Sistem pascadantian tidak menjadi dantian kedua atau wadah qi mini.
-- [ ] Rancangan Sirkulasi Tanpa Pusat hanya disahkan setelah proses menarik, memurnikan, mempertahankan, dan kehilangan qi dijelaskan konsisten.
+- [ ] Sirkulasi Tanpa Pusat mengikuti mekanisme penyerapan, penyelarasan, aliran berkelanjutan, dan kehilangan qi dalam dokumen desain; setiap kemampuan baru tetap harus diuji dalam adegan.
 - [ ] Sistem pascadantian tidak memiliki jenjang kematangan bernama yang menggantikan sembilan lapis kultivasi umum.
 - [ ] Teknik pribadi Qian memiliki prinsip, kebutuhan qi, fungsi, batas, dan kepemilikan yang jelas; teknik lama tidak otomatis berfungsi setelah dantian hancur.
 - [ ] Qian tidak diberi nama aliran bela diri resmi sejak awal; identitasnya muncul melalui perkembangan teknik.
@@ -222,7 +222,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian bertemu kembali dengan Tang Mu dan diuji Han Zhenyu; Gu Shouyuan tidak menjamin kelulusan seleksi.
 - [ ] Seleksi Lingjian menyediakan lima tempat wakil utama. Qian mendapat tempat kelima melalui hasil gabungan, bukan belas kasihan atau kemenangan otomatis.
 - [ ] Xu Cheng tetap rival yang berkembang, bukan antagonis utama. Duel Bab 166 menunjukkan perubahan kemampuan dan hubungan mereka.
-- [ ] Qian tidak menggunakan teknik berbasis Jaringan Simpul karena dantian belum hancur pada Era 4.
+- [ ] Qian tidak menggunakan kemampuan pascadantian sebelum dantian dihancurkan dan mekanisme Sirkulasi Tanpa Pusat benar-benar ditemukan.
 - [ ] Lima wakil Lingjian telah ditetapkan sebagai peserta utama; empat nama lain harus dimasukkan ke panduan tokoh sebelum naskah seleksi.
 - [ ] Hadiah khusus Lingjian bagi wakil yang menang adalah hak akses terbatas dan diawasi ke Manual Inti di ruang dalam. Nama kerja Naskah Pedang Tujuh Gema telah dihapus; tidak ada hadiah atau manual kedua. Catatan akses sah Qian kelak dimanfaatkan Luo Tian untuk memfitnahnya.
 - [ ] Shen Qingyuan adalah peserta undangan dari Klan Pedang Shen, bukan wakil sekte kedelapan. Qian hanya mengenalnya dari daftar dan laporan.
