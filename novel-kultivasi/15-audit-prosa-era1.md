@@ -138,7 +138,31 @@ Pembacaan kedua dilakukan secara berurutan dari adegan pembuka sampai penilaian 
 ### Catatan yang tidak menghalangi fondasi
 
 - Riwayat pekerja tua sebagai mantan pengikut perguruan kecil belum diungkapkan dalam adegan ini. Itu bukan kontradiksi; draf sengaja membatasi pengetahuan yang ia berikan. Jika latar itu akan dipakai untuk membangun hubungan atau dasar bela diri Qian, ungkapkan secara wajar pada adegan berikutnya.
-- Draf ini merupakan rangkaian adegan uji, belum dibagi menjadi bab dengan panjang dan ritme bab final. Jangan menetapkan jumlah bab hanya agar cocok dengan struktur lama.
+- Draf kini telah disusun menjadi lima bab kerja. Pembagian ini mengutamakan titik balik dan jeda dramatik, bukan target jumlah bab. Bab 4 dan Bab 5 lebih pendek daripada bab sebelumnya; keduanya dipisahkan karena keputusan pembebasan dan penilaian calon murid merupakan dua tahap berbeda. Jangan menambahkan adegan pengisi hanya untuk menyamakan panjang.
 - Pengalaman Qian tentang qi masih berupa pengamatan terhadap fenomena pada pedang dan pengenalan bahwa tenaga dalam ada, bukan pemahaman atau pengendalian qi. Perkembangan lebih jauh harus muncul melalui pengajaran dan pengalaman yang jelas.
 
 **Putusan akhir:** tidak ditemukan masalah kesinambungan besar yang mengharuskan tulang punggung Era 1 dibongkar. Draf layak menjadi dasar penyusunan naskah Era 1, tetapi belum berstatus kanon dan belum siap dianggap naskah final sebelum dipecah serta disunting sebagai bab-bab yang utuh. **Era 2 tetap tertutup sampai pekerjaan Era 1 diselesaikan dan disetujui.**
+
+## 8. Penyusunan adegan menjadi bab
+
+Sembilan adegan uji telah disusun menjadi lima bab. Batas bab mengikuti perkembangan konflik, perubahan posisi Qian, dan jeda waktu/peristiwa yang memang sudah ada di naskah.
+
+| Bab | Judul kerja | Isi utama | Perkiraan jumlah kata |
+|---|---|---|---:|
+| 1 | Jatah dan Kesalahan | Kehidupan budak, kecelakaan sasaran batu, tuduhan dan akibat awal | 2.461 |
+| 2 | Orang yang Melihat | Qian mencari saksi, Ma Zhen menekan pekerja tua, bentrokan di halaman latihan | 2.180 |
+| 3 | Pertanyaan di Balai Pengajaran | Laporan instruktur, pemeriksaan Gu, penyelidikan awal dan kesaksian | 2.050 |
+| 4 | Harga Seorang Budak | Nilai tenaga kerja Qian, perlawanan kepentingan Balai Urusan Dalam, keputusan pembebasan Dewan | 1.723 |
+| 5 | Hak untuk Memulai | Penilaian calon murid luar dan perubahan status Qian | 1.326 |
+
+Jumlah kata adalah perkiraan dari draf saat ini, bukan kuota final. Bab 1–3 sudah berada di kisaran panjang kerja yang diinginkan. Bab 4 dan 5 sengaja dipisahkan: pembebasan tidak otomatis menjadikan Qian murid luar, dan penilaian calon murid adalah klimaks tahap berikutnya. Panjang keduanya boleh bertambah jika penyuntingan menemukan kebutuhan dramatik nyata, tetapi jangan dipanjangkan dengan pengulangan atau adegan pengisi.
+
+### Titik jeda dan fungsi penutup
+
+- **Bab 1** berakhir ketika Ma Zhen memiliki alasan untuk mengingat Qian: keputusan kecil Qian kini membawa konsekuensi pribadi.
+- **Bab 2** berakhir setelah laporan instruktur membuat dua perkara Qian tercatat dan membuka jalur pemeriksaan di Balai Pengajaran.
+- **Bab 3** berakhir ketika Gu memutuskan memeriksa perkara kecelakaan sebelum menilai Qian: perhatian Gu belum berarti pembebasan.
+- **Bab 4** berakhir setelah keputusan Dewan membuka kesempatan, tetapi belum menjamin Qian lulus sebagai murid luar.
+- **Bab 5** menutup Era 1 dengan hak Qian untuk mulai belajar, bukan kemenangan bela diri atau penguasaan jurus.
+
+**Putusan penyusunan:** pembagian lima bab layak dipakai sebagai struktur kerja pertama. Jangan mengunci jumlah bab Era 1 secara keseluruhan dari pembagian pembuka ini. Bab-bab berikutnya dan perkembangan era tetap harus ditentukan oleh kebutuhan alur serta build-up.
