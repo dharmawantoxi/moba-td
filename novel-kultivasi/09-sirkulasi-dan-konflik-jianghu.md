@@ -126,11 +126,13 @@ Konflik ini bukan perebutan manual atau harta karun. Taruhannya adalah siapa yan
 
 ## 2. Mengapa Qian Terlibat
 
-Qian membutuhkan jalur aman untuk meninggalkan wilayah pengejaran dan identitas sementara yang tidak langsung mengarah ke Lingjian. Ia bertemu **Jia Mo**, perantara lokal yang menawarkan tanda lintas dan nama samaran sebagai imbalan untuk membawa seorang saksi bernama **Gu Yan** ke tempat pertukaran tawanan.
+Qian memasuki Kota Yanshui untuk membeli identitas sementara dan tanda lintas yang dapat membantunya keluar dari wilayah pengejaran. Ia bertemu **Jia Mo**, perantara lokal yang menjual nama samaran, jalur perjalanan, dan informasi tentang orang-orang yang sedang diburu. Qian membayar karena membutuhkan jalan keluar; ia tidak datang untuk terlibat dalam pertikaian dua kelompok.
 
-Qian menerima karena kepentingannya sendiri. Ia tidak mengetahui sejarah konflik dan tidak tiba-tiba memahami struktur faksi. Ia hanya diberi informasi secukupnya tentang pekerjaan, risiko, dan pembayaran. Informasi yang lebih dalam ia peroleh melalui perjalanan, pemeriksaan bukti, pertanyaan, pengamatan, serta kesalahan penilaiannya sendiri.
+Jia Mo mengetahui bahwa pedang yang dibawa Qian dapat menghubungkannya dengan Lingjian. Ia menjual informasi itu kepada pihak yang memburu Qian, sambil tetap menawarkan bantuan seolah-olah tidak mengetahui apa pun. Ketika tempat persembunyian Qian diserang, ia meloloskan diri melalui bangunan-bangunan belakang dan berpapasan dengan **Gu Yan**, yang juga sedang menghindari pengejar dari dua kelompok berbeda.
 
-Jia Mo tidak menjelaskan semua hal sejak awal. Ia sengaja menyembunyikan bahwa Gu Yan diburu oleh lebih dari satu pihak dan bahwa tanda lintas yang dijanjikan belum tentu dihormati setelah pertukaran selesai.
+Qian dan Gu Yan membuat kesepakatan sementara untuk keluar dari kepungan. Keduanya saling menggunakan: Gu Yan mengetahui jalur tersembunyi di kota, sementara Qian memiliki kemampuan bertahan dalam pertarungan jarak dekat. Qian kemudian mengetahui bahwa Gu Yan adalah saksi pertikaian Klan Wen dan Beiting. Ia mempertimbangkan menjual lokasi Gu Yan demi memperoleh tanda lintas, tetapi tidak mengetahui bahwa setiap pihak yang menawarinya kesepakatan memiliki rencana untuk menjadikannya kambing hitam.
+
+Qian tidak mengetahui sejarah konflik dan tidak tiba-tiba memahami struktur faksi. Informasi lebih dalam ia peroleh melalui pertanyaan, pemeriksaan bukti, pengamatan, dan kesalahan penilaiannya sendiri.
 
 ## 3. Pihak-Pihak yang Bertentangan
 
@@ -174,10 +176,10 @@ Dengan demikian, pilihan Qian bukan sekadar menyelamatkan orang baik dari orang 
 ## 5. Tahapan Dramatis — Tanpa Nomor Bab
 
 ### Tahap A: Kesepakatan yang Tidak Lengkap
-Qian menerima pekerjaan Jia Mo. Ia mengetahui bahwa Gu Yan diburu, tetapi belum tahu alasannya. Serangan pertama tidak harus berupa duel besar; bisa berupa penyergapan yang memperlihatkan bahwa penyerang mengetahui rute mereka. Qian mulai curiga informasi perjalanan telah dijual.
+Qian membeli identitas sementara dan tanda lintas dari Jia Mo. Ia belum tahu bahwa perantara itu menjual informasi tentang dirinya. Serangan terhadap tempat persembunyiannya memaksanya melarikan diri dan memperlihatkan bahwa seseorang telah membocorkan keberadaannya.
 
 ### Tahap B: Saksi yang Menyembunyikan Sesuatu
-Qian menyadari Gu Yan bukan korban pasif. Gu Yan menyembunyikan keterlibatannya dalam serangan balasan dan sengaja mengarahkan Qian ke tempat yang menguntungkannya. Hubungan mereka menjadi transaksi penuh kecurigaan, bukan persahabatan.
+Qian berpapasan dengan Gu Yan ketika keduanya melarikan diri melalui kawasan belakang kota. Mereka membuat kesepakatan sementara berdasarkan kebutuhan masing-masing. Qian segera menyadari Gu Yan bukan korban pasif dan menyembunyikan keterlibatannya dalam serangan balasan.
 
 ### Tahap C: Dua Pihak, Dua Versi
 Wen Shuqing dan utusan Beiting mencoba memperoleh Gu Yan. Keduanya menawarkan pembayaran dan perlindungan, tetapi meminta kesaksian yang berbeda. Qian tidak langsung tahu siapa yang berbohong; ia membandingkan ucapan, perilaku, luka, saksi lain, dan risiko dari setiap pilihan.
@@ -185,7 +187,7 @@ Wen Shuqing dan utusan Beiting mencoba memperoleh Gu Yan. Keduanya menawarkan pe
 ### Tahap D: Pertukaran Tawanan
 Pertemuan di bawah pengawasan Balai Sumpah Tiga Sungai berubah kacau ketika Gu Yan mencoba menyerang He Zhen. Pengawal dari kedua pihak bergerak, tetapi tidak semuanya mengikuti perintah pemimpin. Zhu Ke berusaha mempertahankan gencatan senjata dengan mengorbankan Gu Yan.
 
-Qian harus memutuskan apakah ia menyerahkan Gu Yan untuk memperoleh tanda lintas, meninggalkannya dalam kekacauan, atau mengubah kesepakatan. Tidak ada pilihan tanpa harga.
+Qian harus memutuskan apakah ia menjual lokasi Gu Yan, meninggalkannya untuk menyelamatkan diri, atau memanfaatkan pertukaran itu untuk membalikkan kesepakatan yang dibuat pihak-pihak lain. Tidak ada pilihan tanpa harga.
 
 ### Tahap E: Harga Pilihan Qian
 Akhir yang disarankan: Qian menggagalkan penyerahan Gu Yan, bukan karena menganggapnya orang baik, tetapi karena ia menyadari Jia Mo dan Balai Sumpah akan menjadikan dirinya kambing hitam setelah saksi dibungkam. Ia memanfaatkan bentrokan antarkelompok untuk membawa Gu Yan keluar, tetapi tidak menyelamatkan semua orang dan tidak mengungkap seluruh kebenaran.
