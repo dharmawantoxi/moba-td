@@ -1078,3 +1078,264 @@ Qian mengenali suara Ma Zhen.
 Qian menutup mata, tetapi tidak tidur.
 
 Ia tahu Ma Zhen tidak akan membiarkan potongan tali itu menjadi satu-satunya hal yang diperiksa.
+
+
+## Bab 5 — Tongkat Hitam
+
+Halaman belakang gudang masih sepi ketika Qian tiba.
+
+Udara pagi terasa dingin pada kulit yang terbuka. Dua keranjang kosong berada di dekat dinding. Sebuah meja rendah dipakai untuk mencatat alat yang keluar dan kembali. Ma Zhen berdiri di sisi meja dengan tongkat kayu hitam di tangan. Tidak ada petugas Balai Urusan Dalam di sana.
+
+"Letakkan keranjang."
+
+Qian menurunkannya dengan tangan kiri.
+
+Ma Zhen menunjuk balutan pada telapak kanan. "Tabib belum mengizinkanmu bekerja dengan tangan itu?"
+
+"Belum, Tuan."
+
+"Namun kamu masih sempat membawa potongan tali ke petugas."
+
+"Potongan itu bagian dari perlengkapan yang diperiksa."
+
+"Dan kamu tahu tanda merahnya?"
+
+"Seorang pekerja mengatakan tanda itu digunakan untuk tali yang harus diperiksa."
+
+"Siapa?"
+
+Qian diam.
+
+Ma Zhen mengetuk meja dengan tongkat. "Kamu menyebut nama Deng Shun tanpa bertanya. Sekarang kamu berpura-pura melindungi orang lain?"
+
+Qian menatapnya. "Saya tidak akan menyebut nama orang yang belum bersedia memberi keterangan."
+
+"Jadi kamu memilih siapa yang boleh diseret ke dalam perkara?"
+
+"Saya menyebut apa yang saya lihat dan dengar."
+
+"Kamu mengubah ganjal. Kereta terangkat karena ganjalmu. Tali putus. Sasaran batu rusak. Mengapa kamu terus membicarakan tanda merah?"
+
+"Karena tali sudah aus sebelum kereta bergerak."
+
+"Dan siapa yang memerintahkanmu mengubah ganjal?"
+
+"Tidak ada."
+
+"Kalau begitu, akui kesalahanmu."
+
+"Saya sudah mengaku mengubah ganjal. Saya juga mengatakan mengapa saya melakukannya."
+
+Ma Zhen mengangkat tongkat. "Kamu belum mengerti. Catatan itu bisa dibuat lebih sederhana. Kamu merusak perlengkapan. Kamu mengaku. Perkara selesai."
+
+"Perintah melanjutkan pekerjaan juga harus dicatat."
+
+Ma Zhen tidak langsung menjawab. Ia berjalan mengitari meja sampai berdiri beberapa langkah dari Qian.
+
+"Apakah kamu mengira petugas akan membela seorang budak daripada pengawas yang sudah bekerja bertahun-tahun?"
+
+"Saya tidak tahu."
+
+"Kalau begitu, jangan bertindak seolah-olah kamu tahu."
+
+Qian menurunkan pandangan ke tongkat. Gagangnya aus pada bagian yang sering digenggam. Ma Zhen memegangnya dengan tangan kanan. Kaki kirinya sedikit maju, sedangkan bahu kanan lebih rendah. Ia tidak mengambil posisi seorang pendekar. Ia berdiri dengan cara orang yang terbiasa memukul pekerja yang tidak dapat membalas.
+
+"Ulangi keteranganmu," kata Ma Zhen. "Katakan bahwa kamu mengubah ganjal tanpa izin dan tidak ada yang memperingatkanmu."
+
+"Itu bukan seluruh kejadian."
+
+"Ulangi."
+
+Qian tidak menjawab.
+
+Tongkat bergerak.
+
+Ma Zhen mengayunkannya dari sisi kanan menuju bahu kiri Qian. Sebelum tongkat bergerak, berat tubuhnya berpindah ke kaki depan. Tumitnya menekan tanah, pinggangnya berputar, lalu bahu kanan mengikuti.
+
+Qian melihat urutannya. Ia bergerak ke kiri sebelum tongkat mencapai tempat ia berdiri.
+
+Pukulan itu melewati bahunya dan menghantam sisi meja. Bunyi kayu terdengar keras. Sebuah mangkuk tinta kecil jatuh dan pecah.
+
+Qian mundur dua langkah. Telapak kanannya tertarik ketika ia menjaga keseimbangan. Rasa sakit membuat jarinya terbuka.
+
+Ma Zhen menarik tongkat kembali. "Kamu belajar menghindar?"
+
+"Saya tidak ingin dipukul."
+
+"Semua orang di sini tidak ingin dipukul."
+
+Ma Zhen maju lagi. Kali ini ia tidak mengangkat tongkat tinggi. Ia menggerakkan tangan kanan pendek ke arah rusuk Qian sambil menjaga tubuh tetap rendah.
+
+Qian melihat bahu Ma Zhen bergerak, tetapi kaki depannya tidak menekan tanah dengan cara yang sama. Ia mengira serangan itu hanya gerak untuk memancingnya mundur.
+
+Ia terlambat.
+
+Ujung tongkat menghantam sisi rusuknya. Napas Qian terputus. Tubuhnya membungkuk, dan ia mundur sampai punggungnya membentur dinding.
+
+Ma Zhen memukul lagi. Qian mengangkat lengan kiri untuk menahan tongkat. Benturan itu membuat lengannya mati rasa sampai siku. Ia mencoba bergeser ke samping, tetapi jarak di antara meja dan dinding terlalu sempit.
+
+Tongkat bergerak mendatar.
+
+Qian menunduk. Ujungnya mengenai bagian atas bahu dan membuatnya jatuh berlutut. Ia menahan tubuh dengan tangan kanan tanpa sempat berpikir.
+
+Balutan telapak tersangkut pada sudut meja.
+
+Kainnya tertarik. Luka yang belum menutup terbuka kembali. Darah muncul pada bagian ibu jari dan menetes ke lantai.
+
+Qian menarik tangan itu ke dada.
+
+Ma Zhen berdiri di depannya. Napasnya masih teratur. Ia tidak terlihat kelelahan.
+
+"Kamu bisa menghindari satu pukulan," katanya. "Itu tidak membuatmu mampu melawan."
+
+Qian berusaha menarik napas. Rusuk kirinya sakit ketika dada mengembang.
+
+"Saya tidak melawan, Tuan."
+
+"Kalau begitu, mengapa kamu tidak mengakui keterangan yang kuberikan?"
+
+"Karena saya tidak mendengar perintah itu dari orang lain. Saya mendengarnya dari Anda."
+
+Ma Zhen mengangkat tongkat lagi.
+
+Sebelum pukulan berikutnya turun, sebuah suara terdengar dari pintu gudang.
+
+"Pengawas Ma."
+
+Seorang pekerja berdiri di sana membawa dua batang kayu. Ia memandang Qian yang berlutut, lalu melihat darah di lantai.
+
+Ma Zhen menurunkan tongkat.
+
+"Apa?"
+
+"Pengurus gudang meminta saya mengambil daftar tali."
+
+"Ambil dan pergi."
+
+Pekerja itu tidak bergerak. Matanya kembali melihat Qian.
+
+Ma Zhen melangkah ke samping. "Dia terpeleset."
+
+Qian menekan telapak tangan ke dada. Ia tidak membantah. Pekerja itu melihat meja yang mangkuk tintanya pecah, lalu menatap tongkat Ma Zhen.
+
+"Baik, Tuan."
+
+Ia mengambil daftar dari meja lain dan pergi. Langkahnya cepat.
+
+Ma Zhen memandang Qian. "Kamu akan mengatakan bahwa aku memukulmu?"
+
+Qian mengatur napas. "Saya akan mengatakan apa yang terjadi."
+
+"Dan siapa yang akan percaya?"
+
+Qian tidak menjawab.
+
+Ma Zhen menyimpan tongkat di sisi tubuh. "Bawa dirimu ke tabib. Jika kamu tidak bisa bekerja, kamu tidak mendapat jatah tambahan."
+
+Ia berjalan keluar dari halaman.
+
+Qian tetap berlutut sampai rasa sakit di rusuknya sedikit berkurang. Ia mencoba berdiri dengan tangan kiri, tetapi bahunya tidak kuat menahan seluruh berat tubuh. Ia menunggu sampai pekerja yang membawa kayu kembali bersama seorang penjaga gudang.
+
+"Kamu bisa berjalan?" tanya penjaga.
+
+Qian mengangguk.
+
+"Kalau begitu, berdiri perlahan."
+
+Qian menekan telapak kiri ke dinding dan bangkit. Ia tidak menggunakan tangan kanan. Setiap tarikan napas membuat rusuknya sakit.
+
+Pekerja yang tadi melihat kejadian itu berdiri beberapa langkah di belakang. Ia tidak mengatakan apa pun. Namun ia belum pergi.
+
+Di ruang tabib, balutan Qian dibuka. Luka telapak kembali mengeluarkan darah. Tabib membersihkannya dan mengoleskan ramuan, lalu memeriksa bahu serta rusuknya.
+
+"Siapa yang memukulmu?"
+
+Qian memandang lantai. "Saya terjatuh."
+
+Tabib menahan tangannya. "Luka di telapak berasal dari benda tajam. Memarnya berasal dari benturan. Aku tidak bertanya untuk mengisi catatan."
+
+Qian diam.
+
+"Jika kamu tidak ingin menjawab, jangan. Tetapi jangan menggerakkan rusuk itu terlalu banyak. Bila napas terasa semakin pendek, kembali ke sini."
+
+Tabib membalut telapak kanan lebih tebal. Ia meminta Qian beristirahat dan menulis tambahan perawatan pada potongan kayu.
+
+Di luar ruang tabib, petugas Balai Urusan Dalam berdiri bersama pekerja yang tadi membawa kayu. Mereka sedang berbicara. Ketika Qian keluar, petugas itu menoleh.
+
+"Aku menerima laporan bahwa kamu terluka di halaman belakang."
+
+Qian berhenti.
+
+"Siapa yang melapor?"
+
+"Orang yang melihatmu."
+
+Pekerja itu menunduk. Ia tidak menatap Qian.
+
+"Apakah Ma Zhen memukulmu?" tanya petugas.
+
+Qian memandang pekerja itu, kemudian melihat catatan di tangan petugas. Ia dapat menyangkal dan menghindari persoalan baru. Namun petugas sudah menerima laporan dari seseorang yang melihat darah dan tongkat.
+
+"Ya," jawab Qian. "Dia meminta saya mengubah keterangan tentang kereta. Ketika saya menolak, dia memukul saya."
+
+"Apakah kamu menyerang lebih dahulu?"
+
+"Tidak."
+
+"Apakah kamu mengancamnya?"
+
+"Tidak."
+
+Petugas menulis jawaban itu. "Aku akan meminta keterangan Ma Zhen dan pekerja yang melihat kejadian. Jangan kembali ke halaman belakang sebelum tabib mengizinkan."
+
+Qian mengangguk.
+
+Petugas itu pergi bersama saksi. Pekerja tersebut masih tidak menatap Qian. Ia telah melapor, tetapi belum tentu bersedia memberi keterangan lebih jauh.
+
+Qian berjalan kembali ke tempat tinggal. Langkahnya lambat. Tangan kanan dibalut, bahu kiri sulit diangkat, dan rusuknya sakit setiap kali ia menarik napas dalam.
+
+Ia telah membaca satu ayunan Ma Zhen dengan benar. Ia tetap menerima pukulan berikutnya karena tidak memahami perubahan gerak dan tidak memiliki tubuh yang cukup terlatih untuk menghindar.
+
+Pengamatan tidak membuatnya kebal.
+
+Di depan bangunan pekerja, Deng Shun sedang duduk dengan lutut kanan diluruskan. Ia melihat balutan baru pada telapak Qian dan memandang memar yang mulai terlihat di sisi leher.
+
+"Ma Zhen?" tanyanya.
+
+Qian mengangguk.
+
+Deng menghela napas. "Apa yang terjadi?"
+
+"Dia meminta saya mengubah keterangan."
+
+"Dan kamu menolak?"
+
+"Ya."
+
+Deng tidak memuji. Ia hanya menggeser tongkatnya agar Qian dapat duduk tanpa harus membungkuk terlalu jauh.
+
+"Petugas menerima laporan," kata Qian.
+
+"Siapa yang melapor?"
+
+"Pekerja yang melihat."
+
+Deng memandang ke arah gudang. "Mereka bisa mengubah keterangan setelah Ma Zhen bicara."
+
+"Saya tahu."
+
+"Jangan mengandalkan satu orang."
+
+Qian duduk dengan hati-hati. "Saya tidak akan melakukannya."
+
+Deng tidak menjawab lagi.
+
+Untuk pertama kalinya sejak kecelakaan, mereka duduk berdekatan tanpa membicarakan tali, penempatan kerja, atau siapa yang harus menanggung kesalahan. Deng tetap belum memaafkan Qian. Qian juga belum meminta maaf lagi.
+
+Di halaman latihan, suara pedang kayu beradu terdengar dari kejauhan.
+
+Qian menutup mata sejenak. Ia masih mengingat perpindahan berat Ma Zhen sebelum tongkat pertama bergerak. Ia juga mengingat serangan kedua yang gagal ia baca.
+
+Ada bagian gerak yang terlihat, dan ada bagian yang belum ia pahami.
+
+Ia tidak akan mengetahui sisanya hanya dengan mengingatnya.
