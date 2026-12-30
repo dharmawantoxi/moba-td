@@ -3560,3 +3560,194 @@ Qian berhenti sejenak di tepi jalan menuju asrama murid luar. Ia melihat telapak
 Kesempatan keluar dari Lingjian akhirnya datang. Namun, ia tidak keluar untuk melarikan diri. Ia pergi karena sebuah tugas telah diberikan kepadanya, dengan aturan yang tetap mengikat dan risiko yang belum ia pahami sepenuhnya.
 
 Dua hari lagi, gerbang itu akan terbuka untuknya.
+
+
+## Bab 25 — Di Luar Gerbang
+
+Dua hari setelah keputusan Gu Shouyuan, Qian tiba di Balai Tugas sebelum matahari terbit.
+
+Udara masih dingin. Beberapa murid luar baru mulai membuka pintu asrama, sementara para pekerja mengangkut keranjang sayuran menuju dapur. Di halaman Balai Tugas, gerobak perlengkapan sudah menunggu. Dua ekor kuda penarik berdiri di depannya, sesekali mengibaskan ekor.
+
+Qian membawa kantong catatan di pinggang. Di dalamnya terdapat buku tipis, kuas pendek, batang tinta, dan beberapa lembar kertas. Ia sudah memeriksa ikatannya dua kali. Kantong itu tidak bergantung pada bahu atau pergelangan tangannya.
+
+Fang Jichuan sedang berbicara dengan petugas perlengkapan. Ia mengenakan pakaian perjalanan berwarna cokelat tua dan pedang bersarung di pinggang. Ketika melihat Qian, ia mengangkat tangan sebagai tanda agar pemuda itu mendekat.
+
+“Telapak kananmu bagaimana?”
+
+“Tidak lebih sakit daripada kemarin.”
+
+“Itu bukan jawaban yang cukup. Apakah terasa sakit saat berjalan?”
+
+“Tidak.”
+
+“Bagaimana jika gerobak berguncang?”
+
+“Saya belum tahu.”
+
+“Kalau begitu jangan menebak. Jika mulai sakit, katakan.”
+
+Qian mengangguk.
+
+Fang memeriksa kantong di pinggangnya. “Ikatannya tidak mengganggu?”
+
+“Tidak.”
+
+“Bagus. Jangan menyimpan benda lain di dalamnya. Semakin berat, semakin mudah bergeser.”
+
+Di sisi gerobak, Zhou Liang sedang memeriksa daftar perlengkapan. Ia mengenakan mantel perjalanan yang sama seperti ketika pertama kali Qian melihatnya, tetapi kini sebuah mantel hujan tipis terlipat di bagian belakang pelana. Zhou tidak menyukai barang yang tidak tercatat. Ia memeriksa tali pengikat, jumlah kantong makanan, wadah air, serta penutup peti perlengkapan satu demi satu.
+
+Luo Peng tiba dengan langkah cepat. Rambut pendeknya masih sedikit basah. Ia menyapa Zhou, kemudian berdiri di sisi kiri gerobak tanpa banyak bicara. Wei Shun datang beberapa saat kemudian sambil mengikat pelindung lengan. Ia membawa tombak pendek yang ujungnya tertutup kain.
+
+“Kita membawa senjata sebanyak ini untuk memeriksa peti?” tanya Qian tanpa sadar.
+
+Wei Shun menoleh. “Kita membawa senjata karena jalan tidak bertanya apa tujuan perjalanan kita.”
+
+Luo Peng menyeringai tipis. “Dan karena orang yang melihat gerobak penuh perlengkapan kadang mengira isinya mudah dijual.”
+
+“Jangan menakut-nakuti murid baru,” kata Fang.
+
+“Saya hanya menjawab.”
+
+Zhou menutup daftar. “Kalian boleh bercanda setelah tugas selesai. Sekarang periksa posisi.”
+
+Ia menunjuk tempat masing-masing. Luo Peng berjalan di sisi kiri gerobak, Wei Shun di sisi kanan dan sedikit ke belakang. Fang berada dekat Zhou di depan. Petugas perlengkapan duduk di bangku pengemudi. Qian berjalan di sisi gerobak, di antara Fang dan petugas perlengkapan, cukup dekat untuk mendengar perintah tetapi tidak menghalangi roda.
+
+“Jika ada sesuatu yang perlu dicatat, jangan berhenti sendiri,” kata Zhou. “Sampaikan kepada Fang. Jika kita perlu berhenti, saya yang memberi perintah.”
+
+Qian mengulang pembagian itu dalam hati.
+
+Mereka berangkat setelah gerbang dalam dibuka. Beberapa murid yang sedang menuju halaman latihan berhenti untuk melihat. Tidak ada yang melepas pedang atau mengucapkan selamat. Bagi sebagian besar orang di Lingjian, tugas pemeriksaan seperti itu bukan peristiwa penting.
+
+Ketika gerbang luar terbuka, jalan menurun ke arah permukiman di kaki bukit. Qian pernah melihat jalan itu dari kejauhan, tetapi belum pernah melewatinya sebagai bagian dari kelompok yang memiliki tujuan resmi. Di balik gerbang, deretan rumah beratap gelap mengikuti lekuk lereng. Asap dapur naik tipis. Pedagang mulai membuka lapak, dan beberapa orang mendorong gerobak menuju jalan utama.
+
+Tidak semua orang menyingkir ketika melihat lambang Lingjian pada pakaian Zhou. Ada yang memberi jalan, ada yang hanya melirik, dan ada pula yang tetap sibuk dengan urusannya. Seorang penjual sayur bahkan memanggil petugas perlengkapan untuk menawarkan lobak kering.
+
+Qian memperhatikan hal itu. Di dalam sekte, lambang Lingjian membuat orang berhenti bicara atau menundukkan kepala. Di sini, lambang itu hanya salah satu tanda di antara banyak hal yang dipikirkan orang.
+
+Mereka melewati pasar kecil dan bergabung dengan jalan utama. Arus perjalanan lebih ramai daripada yang Qian bayangkan. Gerobak berisi kain, dua penunggang kuda, rombongan pengangkut kayu, dan beberapa pejalan kaki bergerak dalam arah yang sama. Di tepi jalan, seorang lelaki tua menjual air panas dari tungku tanah liat.
+
+Zhou tidak mengizinkan kelompok berjalan terlalu rapat dengan gerobak lain. Ia menjaga jarak agar roda mereka tidak saling menghalangi. Sesekali ia memberi isyarat kepada Fang untuk memperlambat langkah ketika jalan menyempit.
+
+Qian mencoba mengingat setiap percabangan, tetapi segera menyadari bahwa ia tidak mungkin mencatat semuanya. Rumah, pohon, dan batu penanda tampak serupa setelah beberapa li perjalanan. Ia mulai memilih patokan yang lebih tetap: jembatan batu dengan satu sisi pagar retak, pohon besar yang tumbuh dekat sumur, dan papan petunjuk dengan cat merah yang hampir hilang.
+
+“Jangan menghafal seluruh jalan,” kata Fang ketika melihatnya memperhatikan papan penunjuk. “Catat hanya patokan yang berkaitan dengan tugas atau perubahan rute.”
+
+“Kalau patokan itu hilang?”
+
+“Cari patokan lain. Catatan bukan pengganti pengamatan.”
+
+Qian mengangguk dan menyimpan kuasnya kembali.
+
+Menjelang pertengahan pagi, kelompok tiba di sebuah persimpangan. Jalan utama terus ke timur, sedangkan jalan yang lebih sempit berbelok ke utara menuju jalur lama. Di dekat persimpangan berdiri sebuah papan penunjuk kayu. Salah satu sisinya miring, dan tulisan pada arah utara telah memudar.
+
+Zhou meminta gerobak berhenti di tempat yang tidak menghalangi lalu lintas.
+
+“Ini percabangan yang disebut dalam laporan?” tanya Qian.
+
+“Bukan pos timbangnya,” jawab Fang. “Tetapi jalur lama dimulai dari sini.”
+
+Seorang kusir yang sedang memperbaiki tali muatan menoleh. “Kalau kalian hendak ke utara, sebaiknya jangan lewat jalan itu.”
+
+Zhou mendekat beberapa langkah. “Mengapa?”
+
+“Jalan rusak. Pekan lalu roda gerobak saya terperosok dekat saluran air. Tidak ada yang memperbaikinya.”
+
+“Apakah kamu melewati pos timbang lama?”
+
+Kusir itu menggeleng. “Saya berbalik sebelum sampai sana. Saya tidak punya alasan mengambil risiko.”
+
+“Apakah kamu melihat petugas atau orang yang mengatur jalan?”
+
+“Tidak. Hanya papan penunjuk yang sudah miring itu.”
+
+Zhou tidak mendesaknya. Ia mengucapkan terima kasih dan kembali ke kelompok.
+
+Qian membuka buku catatan. “Apakah keterangan itu perlu saya tulis?”
+
+“Ya,” kata Zhou. “Tulis sebagai keterangan kusir di persimpangan, bukan sebagai laporan tentang pos timbang. Ia tidak sampai ke sana.”
+
+Qian mencatat nama yang diberikan kusir, arah perjalanan, dan batas keterangannya. Ia hampir menulis bahwa jalan utara tidak aman, tetapi berhenti sebelum menyelesaikan kalimat. Kusir itu hanya menyebut kerusakan saluran air dan keputusannya berbalik. Ia tidak mengetahui keadaan seluruh jalur.
+
+Fang membaca catatannya. “Lebih tepat.”
+
+Mereka melanjutkan perjalanan melalui jalur utama menuju rumah singgah yang telah ditetapkan. Zhou tidak ingin mengambil jalan lama sebelum mengetahui kondisi gerobak dan memastikan jalur tersebut dapat dilalui.
+
+Di sebuah jembatan sempit, arus kendaraan tersendat. Sebuah gerobak kayu dari arah berlawanan berhenti dengan roda depan miring. Pengemudinya berusaha mengangkat salah satu sisi, tetapi muatannya bergeser. Dua orang yang berjalan di belakangnya mundur untuk menghindari tumpukan papan.
+
+Luo Peng memberi isyarat agar gerobak mereka berhenti. Wei Shun turun dan membantu mengatur orang-orang di sekitar jembatan agar tidak berdesakan. Zhou tidak langsung memerintahkan kelompoknya ikut mengangkat. Ia terlebih dahulu melihat posisi roda dan muatan.
+
+“Jangan sentuh bagian atas,” katanya kepada petugas perlengkapan. “Papan itu bisa jatuh.”
+
+Qian berdiri di dekat sisi gerobak, jauh dari roda yang miring. Ia melihat salah satu tali penahan mulai terlepas. Ia hendak memberi tahu Fang, tetapi Wei Shun sudah menunjuk tali yang sama.
+
+“Talinya longgar!”
+
+Pengemudi gerobak segera menahan muatan dari sisi yang aman. Luo Peng membantu mengganjal roda dengan balok pendek yang dibawa pengemudi. Setelah beban stabil, dua orang menggeser papan yang paling dekat dengan tepi jembatan. Tidak ada yang terluka, tetapi perjalanan tertahan cukup lama.
+
+Qian tidak ikut mengangkat. Ia memperhatikan cara Zhou mengatur ruang agar orang tidak mendekati sisi muatan yang berbahaya. Ia juga melihat bahwa Luo Peng tidak terburu-buru menarik roda sebelum beban ditahan. Tindakan mereka tidak tampak seperti jurus atau gerakan latihan. Namun, setiap orang mengetahui tempat berdiri dan apa yang tidak boleh disentuh.
+
+Setelah gerobak kayu dapat bergerak, pengemudinya mengucapkan terima kasih. Ia menawarkan sekantong buah kering sebagai balasan, tetapi Zhou menolak dengan sopan.
+
+“Kami hanya membantu membuka jalan. Simpan untuk perjalananmu.”
+
+Mereka kembali bergerak. Qian menulis catatan singkat tentang keterlambatan dan kondisi jembatan setelah Zhou memerintahkan berhenti di tempat yang lebih lapang. Ia tidak mencatat nama pengemudi karena belum menanyakannya. Ia menandai bagian itu sebagai keterangan yang belum diperoleh.
+
+Menjelang siang, mereka tiba di rumah singgah pertama. Bangunannya berdiri di dekat aliran air dangkal, dengan halaman cukup luas untuk beberapa gerobak. Tidak ada lambang sekte di pintunya. Pengelola rumah singgah hanya memeriksa pembayaran dan menanyakan berapa lama mereka akan tinggal.
+
+Zhou memilih tempat di sisi halaman yang mudah diawasi. Gerobak diparkir dengan bagian belakang menghadap dinding, sementara kuda dibawa ke tempat teduh. Luo Peng dan Wei Shun memeriksa keadaan sekitar secara bergantian. Fang meminta Qian duduk di bangku dekat tiang halaman.
+
+“Sekarang catat,” katanya. “Jangan menulis sambil berdiri.”
+
+Qian mengeluarkan buku dan kuas. Ia mencatat waktu tiba, kondisi jalan, keterlambatan di jembatan, serta keterangan kusir yang ditemui di persimpangan. Ia menulis bahwa jalur utara memiliki laporan kerusakan saluran air dari seorang kusir yang berbalik sebelum mencapai pos timbang. Ia tidak menyebut pos timbang sebagai tempat yang telah diperiksa.
+
+Fang membaca seluruh catatan itu.
+
+“Tidak ada yang perlu dihapus,” katanya. “Tetapi tambahkan bahwa kondisi jembatan diperiksa setelah gerobak lain mengalami kemacetan, bukan karena jalur kita rusak.”
+
+Qian memperbaikinya.
+
+“Bagaimana tanganmu?”
+
+Qian baru menyadari bahwa ia telah menulis cukup lama. Pangkal ibu jarinya terasa kaku, tetapi belum nyeri.
+
+“Sedikit kaku.”
+
+“Berhenti. Lanjutkan setelah istirahat.”
+
+“Saya belum selesai menulis waktu keberangkatan dari gerbang.”
+
+“Catat nanti. Tidak ada gunanya menyelesaikan catatan jika tanganmu justru memburuk.”
+
+Qian menutup buku. Ia tidak membantah.
+
+Dari tempat duduknya, ia dapat melihat orang-orang yang datang dan pergi di halaman rumah singgah. Seorang pedagang kain berbicara dengan pengelola. Dua pengangkut kayu berdebat mengenai upah. Seorang perempuan membawa keranjang obat melewati pintu tanpa memperhatikan rombongan Lingjian.
+
+Tidak seorang pun menanyakan urusan sekte kepada mereka. Tidak seorang pun meminta mereka menyelesaikan perselisihan. Dunia di luar gerbang berjalan dengan urusannya sendiri.
+
+Zhou datang membawa semangkuk makanan hangat dan meletakkannya di dekat Qian.
+
+“Makan. Setelah itu kita periksa catatan rute sebelum berangkat lagi.”
+
+“Apakah kita akan menuju pos timbang hari ini?”
+
+“Tidak. Hari ini kita hanya mencapai rumah singgah dan memastikan keadaan kelompok. Besok kita menilai jalur utara. Jika keadaan tidak memungkinkan, kita mencari cara lain.”
+
+“Apakah peti itu mungkin sudah dipindahkan lagi?”
+
+“Mungkin. Tetapi kita tidak akan mengejar sesuatu yang belum kita pastikan berada di sana.”
+
+Zhou pergi untuk berbicara dengan Fang.
+
+Qian makan perlahan. Di luar Lingjian, ia tidak memiliki halaman latihan yang dikenal, tidak ada jadwal yang selalu sama, dan tidak ada orang yang otomatis memahami kedudukannya. Ia harus mendengar, mengamati, dan membedakan mana keterangan yang dapat dipercaya. Namun, di jalan ini, bahkan pengamatan yang benar tidak selalu memberinya kuasa untuk mengubah keadaan.
+
+Ia melihat tangan kanannya sekali lagi. Telapak itu masih membatasi apa yang dapat ia lakukan. Untuk saat ini, ia harus menerima bahwa tugasnya bukan mengalahkan siapa pun.
+
+Di halaman rumah singgah, Luo Peng sedang berbicara dengan seorang pengangkut kayu. Wei Shun memeriksa tali gerobak. Fang meneliti peta bersama Zhou.
+
+Qian membuka kembali buku catatannya dengan tangan kiri. Di bawah catatan perjalanan hari itu, ia menulis satu kalimat pendek:
+
+*Jalur utara belum diperiksa. Keterangan orang yang berbalik sebelum pos timbang tidak membuktikan keadaan di sana.*
+
+Ia membiarkan kalimat itu tetap terbuka, tanpa menambahkan dugaan.
+
+Perjalanan baru dimulai. Dan di luar gerbang Lingjian, tidak semua hal dapat diselesaikan dengan mengetahui apa yang sedang dilihat.
