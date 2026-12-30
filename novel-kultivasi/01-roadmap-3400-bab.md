@@ -717,6 +717,55 @@ Setelah memperoleh satu Simpul Arus pada Bab 410, Qian kembali mengembara. Fase 
 - **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.
 - Luo Tian dan bayang-bayang Sekte Lingjian sesekali muncul sebagai utang dendam yang belum lunas.
 
+### Arc Ketiga Era 8: Tiga Simpul, Satu Jalur (Bab 411–450)
+
+**Fungsi arc:** menguji Simpul Arus pertama dalam pertarungan nyata, memperlihatkan kelemahan sistem yang baru terbentuk, lalu membawa Qian membangun dua simpul tambahan dan mencoba menghubungkannya. Arc ini menggerakkan perjalanan Jianghu melalui pekerjaan pengawalan dan konflik perampasan muatan. Pada akhir Bab 450 Qian memiliki tiga simpul, tetapi hubungan antarsimpul baru berupa jalur awal yang belum stabil. Ia belum mencapai Lian Luo secara penuh.
+
+| Bab | Judul | Peristiwa dan fungsi |
+|---|---|---|
+| 411 | Sisa Tenaga | Qian menguji simpul pertama setelah keberhasilan Kai Xuan. Simpul hanya menyimpan sedikit qi dan mulai melemah ketika ia mengubah posisi tubuh. |
+| 412 | Uji pada Bilah | Ia mencoba menyalurkan qi dari simpul ke lengan dan pedang. Aliran hanya mencapai sebagian lengan; paksaan menimbulkan nyeri bahu. |
+| 413 | Satu Detik Terlambat | Dalam latihan gerak, penguatan datang terlambat dan tongkat tetap menghantam lengannya. Kendali waktu sama pentingnya dengan kapasitas. |
+| 414 | Harga Penguatan | Penguatan lokal hanya bertahan sesaat dan menghabiskan hampir seluruh qi. Ia belum dapat mengisi ulang sambil bergerak. |
+| 415 | Aturan Pertama | Qian menetapkan batas penggunaan: tidak memaksa qi ke bilah, tidak menguatkan bagian yang salah, dan tidak menahan serangan yang jauh melampaui kapasitas. |
+| 416 | Meninggalkan Qingshi | Lu Wenxiu menyatakan perawatan yang dapat diberikannya telah selesai. Qian membayar dan meninggalkan Qingshi; Lu bukan guru tetapnya. |
+| 417 | Jalan ke Yanshi | Qian menuju jalur perdagangan Yanshi untuk mencari upah, bahan penguat, dan kesempatan menguji tubuh di luar klinik. |
+| 418 | Ma Lianyu | Ia bertemu Ma Lianyu, pengelola karavan berusia 34 tahun, bertubuh tegap, kulit kecokelatan, rambut dikepang dengan tusuk perunggu. Ia menghitung risiko dan upah secara ketat. |
+| 419 | Pengawal yang Meragukan | Wei Shun, pengawal tinggi kurus berusia 29 tahun dengan satu gigi seri atas tanggal dan dua kait pendek, meragukan Qian karena tidak merasakan qi darinya. |
+| 420 | Kontrak Perjalanan | Qian menerima upah untuk menjaga bagian belakang karavan pembawa perkakas dan bahan tambang. Ia tidak diberi tugas memimpin atau menyelidiki. |
+| 421 | Jejak di Lereng | Karavan menemukan bekas roda yang sengaja diarahkan ke jalur sempit. Qian menyarankan jarak antargerobak diperlebar agar satu serangan tidak menghentikan rombongan. |
+| 422 | Serangan Pertama | Penyerang menyerbu dengan busur pendek dan senjata kait. Qian melindungi pengemudi, menangkis dan memotong tali kait, tetapi tidak mengejar yang mundur. |
+| 423 | Simpul yang Terbaca | Qian mengaktifkan simpul pertama terlalu awal. Penguatan lokal memperkeras tangkisan tetapi menguras qi dan membuat nyeri; lawan menyadari pola terbatasnya. |
+| 424 | Tangkisan yang Retak | Ia berhadapan lagi tanpa qi yang cukup. Bilahnya terdorong dan telapak tangannya terluka; Wei Shun menariknya keluar dari garis serang. |
+| 425 | Mundur dengan Muatan | Ma Lianyu memerintahkan mundur ke tanah terbuka. Qian menjaga orang dan muatan yang tersisa daripada mengejar penyerang. |
+| 426 | Bekas Darah | Qian menyimpulkan simpul tak boleh dipakai berulang tanpa pemulihan. Wei Shun masih meragukannya, tetapi mengakui kecermatan Qian membaca medan. |
+| 427 | Nama Guo Biao | Ma menyebut Guo Biao, pemimpin perampas jalur Yanshi yang memakai golok kait dan tenaga dalam. Ia tak mengetahui tingkat kultivasinya. |
+| 428 | Jalan Memutar | Karavan mengambil jalur memutar. Qian mengamati lereng dan celah batu, lalu menyarankan menurunkan sebagian muatan agar gerobak dapat lewat. |
+| 429 | Serangan di Celah Batu | Kelompok Guo menyerang lagi. Qian dan Wei Shun menahan dua orang; Qian memutus tali penahan batu sehingga bongkah kecil menutup jalur pengejar. |
+| 430 | Golok Kait | Guo Biao menyerang dengan golok kait yang diperkuat qi. Qian gagal menahan tarikan dan terluka di sisi tubuh; Wei Shun memaksanya mengubah sasaran. |
+| 431 | Kemenangan yang Tidak Utuh | Karavan mencapai pos batu tetapi kehilangan satu gerobak dan seorang pekerja terluka berat. Guo mundur tanpa dikalahkan; bonus Qian dipotong sesuai kontrak. |
+| 432 | Catatan dari Benturan | Qian mencatat bahwa satu simpul tak mampu menahan serangan kuat, melindungi seluruh tubuh, atau dipakai berulang. Ia membutuhkan lebih dari satu titik penyimpanan. |
+| 433 | Persimpangan Kedua | Ia memilih persimpangan lain yang jalurnya dapat diperiksa tanpa melewati bagian yang masih cedera. Pengelompokan Inti/Cabang/Silang belum ditetapkan. |
+| 434 | Penguatan Jaringan | Qian memakai sisa bahan penguat nadi untuk menjaga jaringan di sekitar persimpangan kedua. Latihan aliran kecil tidak menghasilkan qi tambahan. |
+| 435 | Simpul Kedua Gagal | Aliran menyebar ke jalur samping dan membuat jari Qian mati rasa sementara. Ia menghentikan percobaan. |
+| 436 | Jalur yang Berbeda | Qian menyadari persimpangan kedua tidak merespons seperti yang pertama. Ia mengubah arah masuk dan jumlah qi, tetapi belum berhasil. |
+| 437 | Resin Nadi | Ia memperoleh resin spiritual dari pedagang bahan tambang sebagai upah tambahan. Resin membantu jaringan meridian tetap lentur selama perawatan, bukan sumber qi. |
+| 438 | Penjaga Tambang | Dua penagih palsu berusaha mengambil resin. Qian melumpuhkan satu dengan gagang pedang, melukai tangan yang lain, lalu pergi sebelum kelompok lebih besar datang. |
+| 439 | Aliran yang Diperkecil | Dengan resin sebagai pendukung perawatan, Qian mengulang percobaan dengan aliran lebih kecil dan waktu lebih pendek. Persimpangan kedua menahan qi sesaat, belum stabil. |
+| 440 | Simpul Kedua | Setelah pengujian dan istirahat, persimpangan kedua mampu menahan sedikit qi tanpa aliran balik. Dua simpul masih terpisah dan tak aman digunakan bersamaan. |
+| 441 | Dua Wadah Terpisah | Qian mencoba memindahkan qi dari simpul pertama ke kedua. Aliran tidak mencapai tujuan dan menekan jalur penghubung. |
+| 442 | Jalur Penyangga | Ia memeriksa jalur di antara kedua persimpangan dan menemukan bagian yang belum cukup kuat. Ia memperkuatnya sebelum mencoba lagi. |
+| 443 | Persimpangan Ketiga | Qian memilih persimpangan ketiga setelah membandingkan respons beberapa jalur. Ia ingin menyeimbangkan aliran, bukan sekadar menambah kapasitas. |
+| 444 | Kesalahan Pengukuran | Ia salah memperkirakan batas aliran. Rasa panas muncul dan jalur meradang; percobaan dihentikan. |
+| 445 | Luka yang Mengingatkan | Catatan singkat Lu Wenxiu yang dikirim melalui pedagang obat mengingatkan agar persimpangan tidak diperkuat ketika jalur sekitarnya meradang. Itu prinsip pengobatan umum, bukan solusi teknis. |
+| 446 | Simpul Ketiga | Setelah pulih, Qian mengurangi aliran dan mengubah urutan napas. Persimpangan ketiga menahan sedikit qi; ketiga simpul memiliki respons berbeda. |
+| 447 | Sambungan Pertama | Ia mencoba menghubungkan simpul pertama dan kedua. Aliran hanya bergerak sebagian lalu terhenti; ia memutus percobaan sebelum aliran balik. |
+| 448 | Jalur yang Tidak Lurus | Qian menyadari hubungan tak harus mengikuti garis terpendek. Ia mengubah sudut aliran berdasarkan respons tubuh dan bagan umum, tetapi belum berhasil penuh. |
+| 449 | Arus yang Menyentuh | Sebagian qi berpindah dari simpul pertama ke kedua sekali, tetapi tak dapat dipertahankan. Simpul ketiga tetap terpisah. |
+| 450 | Tiga Simpul, Satu Jalur | Qian mengulangi perpindahan qi dengan aliran sangat kecil dalam kondisi tenang. Hubungan mudah putus saat bergerak; simpul ketiga belum tersambung. Ia belum mencapai Lian Luo dan melanjutkan pengembaraan. |
+
+**Hasil akhir arc:** Qian memiliki tiga Simpul Arus yang terpisah. Dua di antaranya dapat dihubungkan melalui aliran yang sangat kecil dalam kondisi tenang, tetapi belum stabil ketika bergerak atau bertarung. Ia tetap tidak memiliki dantian dan tidak dapat mengeluarkan serangan qi. Ia belum mencapai Lian Luo. Pengalaman di jalur Yanshi mengajarinya bahwa kemampuan membaca lawan tidak dapat menggantikan tenaga, dan jaringan baru harus dibangun untuk bertahan dalam pertarungan nyata.
+
 ### Fase Puncak Jianghu dan Pendakian Sembilan Lapis (setelah fondasi kebangkitan; rentang ditetapkan berdasarkan perkembangan)
 
 - Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
