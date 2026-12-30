@@ -318,3 +318,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Bahan pembantu kultivasi memiliki persediaan terbatas dan syarat penggunaan; Qian belum menerimanya.
 - [ ] Uji penggunaan pedang tetap menunggu izin tabib dan penilaian dasar berikutnya.
 - [ ] Audit pembacaan internal Bab 14 tercatat di `47-audit-pembacaan-prosa-era2-bab14.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 20. Pemeriksaan tambahan prosa Era 2 — Bab 15
+
+- [ ] Bab 15 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Latihan menghubungkan napas biasa dengan gerak tubuh, bukan mengedarkan qi saat bergerak.
+- [ ] Qian tidak menggunakan qi untuk memperkuat langkah, melompat, menyerang, atau bertahan.
+- [ ] Qian masih melakukan kesalahan koordinasi: menahan napas, kehilangan kestabilan, dan terlambat menempatkan kaki belakang.
+- [ ] Keberhasilan terbatas hanya berupa kemampuan mengenali kapan napas mengganggu gerak dan kapan masalah berasal dari pijakan.
+- [ ] Bakat pengamatan tidak membuat Qian langsung mampu mengeksekusi koreksi secara sempurna.
+- [ ] Han Zhenyu hanya mengoreksi kesalahan yang tampak; tidak mengungkap atau mendiagnosis Meridian Tiga Arus.
+- [ ] Telapak kanan tetap dibalut; Qian tidak menggunakan pedang atau menguji genggaman sebelum pemeriksaan tabib.
+- [ ] Tidak ada teknik bernama, qi tempur, atau kenaikan tingkat kultivasi.
+- [ ] Penggunaan halaman latihan tetap mengikuti jadwal dan izin; Qian tidak memperoleh hak istimewa.
+- [ ] Audit pembacaan internal Bab 15 tercatat di `48-audit-pembacaan-prosa-era2-bab15.md`; nilai model bukan pengganti uji pembaca manusia.
