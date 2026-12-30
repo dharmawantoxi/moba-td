@@ -1,8 +1,8 @@
-# Uji Prosa Pembuka Era 1 — Langit Kedua
+# Prosa Pembuka Era 1 — Langit Kedua
 
-> **Status: draf pengujian, belum menjadi naskah kanon.** Adegan ini menguji pembukaan baru Era 1 berdasarkan rancangan pada `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`. Tujuannya menilai suara narasi, pengenalan Qian, tekanan hidup sebagai budak, serta daya tarik rangkaian pembuka. Draf kini mencakup kecelakaan pemindahan sasaran latihan, intimidasi Ma Zhen, bentrokan di halaman latihan, pemeriksaan Gu Shouyuan, proses pembebasan, dan penilaian calon murid luar. Seluruh adegan masih berstatus draf pengujian, belum menjadi naskah kanon.
+> **Status: draf bab hasil penyusunan, belum menjadi naskah kanon.** Sembilan adegan uji telah disusun menjadi lima bab berdasarkan perkembangan konflik dan titik jeda dramatik. Pembagian ini bersifat kerja; panjang dan batas bab masih dapat berubah setelah penyuntingan prosa penuh. Acuan struktur tetap `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`.
 
-## Adegan pembuka: Jatah yang Tidak Cukup
+## Bab 1 — Jatah dan Kesalahan
 
 Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya. Tubuhnya masih kurus karena jatah makan yang tidak cukup, dengan rambut hitam dipotong pendek dan kulit kecokelatan akibat bertahun-tahun bekerja di luar. Pada usia empat belas tahun, ia sudah terbiasa menyembunyikan rasa lapar dan rasa sakit.
 
@@ -159,7 +159,7 @@ Sejak hari itu, Ma Zhen memiliki alasan untuk mengingat namanya.
 
 ---
 
-## Adegan lanjutan: Harga dari Satu Keputusan
+* * *
 
 Pecahan sasaran batu memenuhi lantai gudang. Para pekerja mengumpulkannya ke dalam keranjang, sementara dua orang lain berusaha mengangkat kembali kereta yang miring. Tidak ada yang membicarakan tali putus atau perintah Ma Zhen.
 
@@ -324,7 +324,7 @@ Ia belum memiliki cara untuk memaksa mereka bicara. Ia hanya bisa memastikan bah
 
 ---
 
-## Adegan lanjutan: Orang yang Melihat
+## Bab 2 — Orang yang Melihat
 
 Qian menunggu sampai pergantian kerja sebelum mendekati pemuda yang tadi berdiri di dekat roda. Pemuda itu bertubuh kurus, rambutnya dicukur tidak rata, dan ada bekas luka bakar kecil di sisi leher. Sejak pagi ia menghindari tatapan Qian.
 
@@ -477,7 +477,7 @@ Qian kembali memilah kayu. Luka di bahu dan rusuknya belum pulih, tuduhan terhad
 
 ---
 
-## Adegan lanjutan: Halaman Latihan
+* * *
 
 Dua hari setelah pemukulan itu, Ma Zhen mengirim Qian kembali ke halaman latihan.
 
@@ -650,7 +650,7 @@ Nama Chen Qian kini tercatat dalam dua perkara yang berbeda.
 
 ---
 
-## Adegan lanjutan: Pertanyaan di Balai Pengajaran
+## Bab 3 — Pertanyaan di Balai Pengajaran
 
 Pemeriksaan tabib hanya memastikan bahwa tidak ada tulang Qian yang patah. Bahu kirinya mengalami memar berat, rusuk kanannya bengkak, dan bagian dalam bibirnya robek akibat benturan. Tabib memberinya salep untuk luka luar dan meminta agar ia tidak mengangkat beban berat selama beberapa hari.
 
@@ -833,7 +833,7 @@ Ia meminta pelayan memanggil petugas Balai Urusan Dalam yang menangani laporan k
 
 ---
 
-## Adegan lanjutan: Kesaksian yang Tidak Menyelamatkan
+* * *
 
 Petugas Balai Urusan Dalam datang ke Balai Pengajaran pada sore hari. Ia bernama Duan Rui, pria berusia sekitar lima puluh tahun dengan tubuh pendek, rambut tipis yang mulai memutih, dan noda tinta di jari telunjuk. Ia membawa laporan kecelakaan kereta batu serta catatan pemindahan kerja Qian.
 
@@ -958,7 +958,7 @@ Gu belum mengajukan pembebasan. Ia terlebih dahulu meminta data masa kerja Qian,
 
 ---
 
-## Adegan lanjutan: Harga Seorang Budak
+## Bab 4 — Harga Seorang Budak
 
 Catatan masa kerja Qian tiba di Balai Pengajaran dua hari kemudian. Gu membacanya bersama kepala Balai Urusan Dalam, seorang pria berusia akhir lima puluhan dengan tubuh kurus, janggut pendek yang mulai memutih, dan bekas luka bakar di punggung tangan kanan. Namanya Liang Shude. Ia berbicara tenang dan memeriksa setiap lembar sebelum memberikan jawaban.
 
@@ -1043,7 +1043,7 @@ Namun sebelum sidang berlangsung, Ma Zhen masih memiliki kesempatan untuk membel
 
 ---
 
-## Adegan lanjutan: Keputusan Dewan Tetua
+* * *
 
 Sidang berlangsung di ruang samping Balai Urusan Dalam. Tidak semua anggota Dewan Tetua hadir; beberapa sedang menangani urusan cabang sekte. Pemimpin Sekte memimpin pertemuan bersama lima tetua yang memiliki kewenangan membahas status pekerja dan penerimaan murid.
 
@@ -1146,7 +1146,7 @@ Kesempatan itu belum menjamin ia akan berhasil.
 
 ---
 
-## Adegan lanjutan: Penilaian Calon Murid Luar
+## Bab 5 — Hak untuk Memulai
 
 Tiga hari setelah menerima surat pembebasan, Qian dipanggil ke halaman penilaian Balai Pengajaran. Luka di rusuknya belum hilang, tetapi ia sudah dapat berjalan tanpa menahan napas setiap beberapa langkah. Bahu kirinya masih sulit diangkat melewati dada. Tabib yang memeriksanya melarang gerakan berat, sehingga Gu meminta penilaian dilakukan tanpa memaksanya menguji kekuatan penuh.
 
