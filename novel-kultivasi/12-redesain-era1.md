@@ -287,3 +287,8 @@ Sebelum Era 1 dinyatakan lolos uji prosa, periksa:
 - [ ] Akhir era memberi perubahan nyata dan dorongan alami menuju pendidikan bela diri Era 2.
 
 **Batas klaim:** rancangan struktur Era 1 ini selesai, tetapi belum ada klaim bahwa prosa Era 1 telah ditulis ulang atau lolos uji pembaca. Repository yang diperiksa hanya memuat naskah Bab 1 versi lama yang tidak sesuai dengan premis terbaru; belum ada naskah prosa baru untuk menilai kualitas kalimat, dialog, ritme, dan eksekusi adegan.
+
+
+## 12. Hasil uji kelayakan struktur
+
+Rancangan ini telah diuji pada tingkat sebab-akibat dan motivasi. Rincian kecelakaan kerja, alasan Ma Zhen menimpakan kesalahan, alasan pekerja tua bersaksi, jalur laporan ke Gu, serta pertimbangan pembebasan dipertegas dalam [Uji Kelayakan Dramatik Era 1](./13-uji-kelayakan-era1.md). Rancangan struktur dinilai layak sebagai dasar penulisan. Ini belum berarti prosa atau daya tarik pembaca aktual telah lolos uji.
