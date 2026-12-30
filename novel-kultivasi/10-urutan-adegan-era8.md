@@ -349,3 +349,16 @@ Deskripsi berikut adalah rancangan visual kerja agar tokoh tidak muncul hanya se
 - **Zhu Ke:** laki-laki sekitar 51 tahun, tubuh sedang dengan perut sedikit menonjol, kumis tipis yang mulai memutih, serta jari telunjuk kanan bernoda tinta. Ia memakai jubah berlapis warna abu-abu dan membawa papan catatan kecil. Ia menjaga tata cara bicara dan posisi duduk, terutama ketika ada pihak luar yang menyaksikan.
 
 Jangan menjelaskan seluruh ciri dalam satu paragraf biodata. Masukkan ciri yang terlihat melalui gerak, posisi, pakaian, dan kebiasaan saat tokoh pertama kali hadir. Hindari mengulang semua ciri pada setiap kemunculan.
+
+
+## H. Keputusan kerja untuk menutup celah rancangan
+
+Keputusan berikut dipakai sebagai pilihan awal agar penulisan prosa tidak tertahan oleh pertanyaan yang sebenarnya sudah dapat dijawab secara dramatik. Semuanya tetap dapat direvisi jika koreografi atau konsekuensi dalam naskah membuktikan pilihan yang lebih kuat.
+
+1. **Senjata saat penjaga terbunuh:** Qian menggunakan Pedang Eksekusi. Ia berusaha menyembunyikannya selama berada di Yanshui, tetapi ketika jalur keluar ditutup ia tidak punya waktu mengambil senjata lain. Ia membunuh penjaga dengan satu serangan jarak dekat yang menentukan. Ini membuat kesaksiannya lebih kuat: beberapa orang melihat bentuk pedang dan lambang pada gagangnya. Pedang itu bukan bukti bahwa Qian pembunuh bayaran Lingjian, tetapi cukup untuk membuat tuduhan tersebut dipercaya.
+2. **Bukti kematian penjaga:** bukti utamanya adalah tubuh korban, luka tebas yang sesuai dengan pedang, dan kesaksian beberapa orang yang melihat Qian menghunus senjata. Tidak ada saksi yang melihat seluruh rangkaian sebab-akibat. Zhu Ke memanfaatkan potongan kesaksian itu dan menghilangkan fakta bahwa pengawal lebih dahulu menutup jalan keluar Qian.
+3. **Nasib Gu Yan:** ia tidak langsung kembali dalam konflik berikutnya. Keberadaannya dibiarkan tidak pasti. Ia hanya boleh muncul lagi jika memiliki agenda mandiri yang bersinggungan secara alami dengan perjalanan Qian; jangan menjadikannya sahabat, pengikut, atau sumber informasi yang selalu tersedia.
+4. **Sumber percobaan kultivasi:** Qian tidak menemukan manual baru. Ia menggunakan pengalaman Sirkulasi Tiga Arus sebelum dantian hancur, pengetahuan dasar tentang qi yang pernah ia pelajari di Lingjian, dan petunjuk terbatas Xie San bahwa merasakan qi tidak sama dengan mengolahnya. Semua itu hanya memberinya hipotesis untuk diuji, bukan jawaban.
+5. **Makanan, tempat istirahat, dan perawatan:** Qian menggunakan sisa uang yang masih ia simpan dari masa menjadi murid luar dan penghasilan tugas sebelumnya. Uang itu terbatas; ia harus memilih antara tempat tidur, makanan, obat luka, dan biaya informasi. Jika uangnya habis, ia dapat mengambil uang dari pengejar yang telah ia lumpuhkan atau bunuh, bukan menjalani rangkaian pekerjaan rutin. Perawatan hanya menangani luka fisik dan tidak memulihkan dantian.
+
+Pilihan ini menguatkan satu konsekuensi penting: Pedang Eksekusi yang semula menjadi alat bertahan hidup kini juga menjadi tanda yang menghubungkan Qian dengan Lingjian. Ia tetap mempertahankannya karena belum memiliki senjata lain yang setara, tetapi setiap kali menggunakannya di hadapan saksi, risiko identitasnya terbuka semakin besar.
