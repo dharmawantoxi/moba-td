@@ -88,10 +88,10 @@ Hitungan naskah terbaru sekitar 18.366 kata: Bab 1 2.404; Bab 2 3.131; Bab 3 2.7
 
 Penyuntingan baris terakhir telah diterapkan langsung pada `18-prosa-revisi-era1.md`. Fokusnya adalah memperjelas posisi tubuh dan tindakan, menghapus pengulangan deskripsi, memperbaiki frasa yang terdengar mekanis, mengurangi dialog yang mengulang informasi, dan membuat pilihan kata lebih harfiah sesuai aturan tanpa kiasan. Subjudul bagian kedua tiap bab juga diganti agar memberi informasi adegan, bukan mengulang judul bab.
 
-Koreksi kesinambungan yang ikut diterapkan: penugasan Qian di Bab 4 kini secara eksplisit berupa pembersihan halaman latihan; jawaban pekerja pengikat tali yang menarik kembali keterangan pada Bab 2 diperjelas sebagai perubahan sikap karena takut; dan adegan pengujian serta pembebasan tetap dipisahkan. Tidak ada perubahan pada keputusan Qian, kesaksian Deng, hasil pemeriksaan, atau batas kemampuan bela diri Qian.
+Koreksi kesinambungan yang ikut diterapkan: penugasan Qian di Bab 4 kini secara eksplisit berupa pembersihan halaman latihan; penugasan Deng dialihkan sementara ke pekerjaan ringan setelah lututnya membengkak di lereng timur; jawaban pekerja pengikat tali yang menarik kembali keterangan pada Bab 2 diperjelas sebagai perubahan sikap karena takut; dan adegan pengujian serta pembebasan tetap dipisahkan. Tidak ada perubahan pada keputusan Qian, kesaksian Deng, hasil pemeriksaan, atau batas kemampuan bela diri Qian.
 
 Pemeriksaan otomatis pada draf terakhir menemukan nol penggunaan kata ganti "kau", nol slang yang dilarang Bible, dan nol penanda simile/idiom perbandingan yang terlarang. Empat penggunaan "seperti" merujuk pada perbandingan literal atau cara yang sedang dibicarakan; satu penggunaan "bak" merujuk pada wadah pembuangan. Pemeriksaan otomatis bukan bukti bahwa seluruh kalimat sudah sempurna; pembacaan manusia tetap disarankan.
 
-Hitungan terbaru: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.760; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.313 kata.
+Hitungan terbaru: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.768; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.321 kata.
 
-**Putusan:** bahasa dan kesinambungan mikro telah melalui satu putaran akhir internal. Draf belum kanon, belum masterpiece, dan belum diuji pembaca manusia independen. Era 2 tetap tertutup.
+**Putusan:** bahasa dan kesinambungan mikro telah melalui satu putaran akhir internal. Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 terbuka untuk audit struktural; prosa Era 2 menunggu sampai redesain selesai.
