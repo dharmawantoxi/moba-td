@@ -444,3 +444,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Gangguan pos penanda belum dipastikan sebagai serangan atau tindakan organisasi besar.
 - [ ] Tidak ada latihan pedang, benturan, pertarungan, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 22 tercatat di `55-audit-pembacaan-prosa-era2-bab22.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 28. Pemeriksaan tambahan prosa Era 2 — Bab 23
+
+- [ ] Bab 23 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian hadir atas permintaan Balai Tugas melalui Han; kehadiran dan pengujian tidak berarti ia otomatis diterima.
+- [ ] Pencocokan dokumen menunjukkan tiga peti tercatat keluar dan dua peti tercatat diterima; peti ketiga belum ditemukan.
+- [ ] Nomor dokumen yang tampak hilang diperiksa pada buku penerimaan asli dan terbukti berkaitan dengan penerimaan kain, bukan peti ketiga.
+- [ ] Qian menyadari bahwa tanda tangan penerima dibuat setelah pergantian jaga; orang yang benar-benar melihat pembongkaran belum dipastikan.
+- [ ] Qian tetap melakukan kesalahan: terlalu cepat memperhatikan nomor dokumen dan salah menempatkan tali pada sketsa lintasan. Kesalahan tidak dihapus atau diubah menjadi keberhasilan sempurna.
+- [ ] Uji lintasan hanya mengukur pengamatan, ingatan ruang, dan ketepatan laporan; bukan latihan bela diri atau ujian pertarungan.
+- [ ] Tabib menyatakan perjalanan singkat mungkin dengan jeda, tetapi Qian tidak boleh membawa beban, menggenggam tali penarik, atau menahan benturan; perjalanan panjang belum dijamin aman.
+- [ ] Qian belum ditetapkan sebagai anggota kelompok dan belum memperoleh izin tugas luar; laporan harus diteruskan kepada Gu Shouyuan dan Balai Tugas.
+- [ ] Jika Qian kelak ikut, pembagian beban dan tanggung jawab atas kondisi telapak kanannya harus dinyatakan jelas.
+- [ ] Tidak ada latihan pedang, benturan, pertarungan, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 23 tercatat di `56-audit-pembacaan-prosa-era2-bab23.md`; nilai model bukan pengganti uji pembaca manusia.
