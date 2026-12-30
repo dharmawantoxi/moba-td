@@ -34,4 +34,4 @@ Akhir ini memberi Qian kemenangan yang nyata, tetapi tidak menyelesaikan semua m
 
 **Bab 7 dipertahankan sebagai penutup Era 1.** Ia memberi kemenangan terbatas yang sesuai dengan tujuan awal Qian: bebas dan memiliki kesempatan menentukan jalan hidupnya. Ia tidak menjadi pendekar, tidak memaafkan Lingjian, dan tidak menyelamatkan semua pekerja.
 
-Penutup ini dapat menjadi akhir Era 1 setelah audit kesatuan seluruh tujuh bab selesai. Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
+Penutup ini tetap menjadi akhir Era 1 pada draf terbaru. Verifikasi identitas Qian sebagai murid luar telah ditambahkan di pintu tempat tinggal, sementara luka dan keterbatasan belajarnya tetap ada. Audit bahasa dan kesinambungan mikro dicatat terpisah. Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
