@@ -83,3 +83,43 @@ Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia buk
 **Lelaki lanjut usia dengan tubuh yang telah melemah karena kerja, tetapi masih memiliki kuda-kuda dan kebiasaan bernapas teratur.**
 
 Nama dan rupa rinci pekerja tua belum dikunci. Ia pernah menjadi pengikut perguruan bela diri kecil ketika muda dan hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
+
+---
+
+## Tokoh Era 2 — Kanon
+
+### Han Zhenyu — Pengajar Balai Pengajaran
+
+**Lelaki berusia sekitar empat puluh lima tahun dengan rambut hitam yang mulai memutih di pelipis, tubuh tegap, dan bekas luka tipis di bawah telinga kanan.**
+
+Han Zhenyu mengenakan jubah pengajar berwarna kelabu gelap dengan ikat pinggang hitam. Ia membawa pedang latihan kayu ketika mengajar dan pedang pribadi sederhana ketika bertugas. Bahunya lebar, telapak tangannya menebal karena latihan pedang bertahun-tahun, dan ia berdiri dengan kedua kaki pada jarak yang stabil. Ia jarang tersenyum, tetapi bukan orang yang gemar mempermalukan murid. Ia tegas, teliti, dan menuntut setiap murid mengulang dasar sampai gerakannya benar. Ia tidak memusuhi Qian karena masa lalunya sebagai budak, tetapi juga tidak memberi kelonggaran hanya karena Gu Shouyuan memperjuangkan penerimaan Qian. Baginya, hasil latihan harus terlihat pada tubuh dan teknik, bukan pada kecerdasan berbicara.
+
+Han Zhenyu mengajar dasar ilmu pedang Lingjian dan membantu mengawasi latihan murid luar. Ia memahami teknik pedang dengan baik, tetapi bukan pendekar terkuat sekte atau guru rahasia yang menyimpan ilmu terlarang. Perannya adalah pengajar yang menguji dasar Qian dan memaksanya menguasai teknik resmi sebelum terlalu jauh mengandalkan improvisasi.
+
+### Xu Cheng — Rival Murid Luar
+
+**Pemuda berusia enam belas tahun dengan tubuh tinggi dan ramping, rambut disanggul rapi, serta tahi lalat kecil di dekat ujung alis kiri.**
+
+Xu Cheng berasal dari keluarga yang memiliki hubungan lama dengan beberapa pengurus dan murid senior Lingjian. Ia mengenakan jubah murid luar yang selalu bersih dan pedang latihan dengan gagang berlapis kulit merah tua. Ia menjaga penampilannya dan terbiasa mendapat tempat latihan yang baik. Xu Cheng memiliki dasar pedang yang lebih matang daripada Qian, gerak kaki cepat, dan serangan langsung yang kuat. Ia arogan, mudah tersinggung ketika kemampuannya dipertanyakan, serta memandang rendah orang yang dianggap tidak pantas menerima kedudukan murid.
+
+Xu Cheng meremehkan Qian karena mengetahui bahwa Qian baru dibebaskan dari status budak. Ia bukan penjahat yang selalu menyusun jebakan; kesombongan dan persaingannya harus tampak melalui tindakan, pilihan saat bertarung, dan reaksinya terhadap hasil. Ia menjadi lawan penting pada duel awal Era 2. Jangan membuatnya terus-menerus menghina Qian tanpa perubahan atau menjadikannya musuh utama seluruh sekte.
+
+### Tang Mu — Kenalan Murid Luar
+
+**Pemuda berusia lima belas tahun dengan tubuh sedang, wajah bulat, rambut yang sering lepas dari ikatannya, dan bekas luka kecil di punggung tangan kanan.**
+
+Tang Mu berasal dari keluarga pedagang kecil di wilayah sekitar Lingjian. Ia mengenakan jubah murid luar yang sederhana dan sedikit longgar. Ia tidak memiliki bakat menonjol, tetapi tekun, cukup peka membaca suasana, dan tidak suka mencari masalah yang tidak perlu. Ia memperlakukan Qian dengan wajar karena menilai orang dari perilakunya, bukan asal-usulnya. Tang Mu dapat memberi informasi praktis tentang kehidupan murid luar dan menjadi kenalan yang sesekali berlatih bersama Qian.
+
+Tang Mu bukan petarung hebat, bukan sahabat yang langsung mengetahui seluruh masa lalu Qian, dan bukan anggota tim tetap. Ia memiliki kepentingan serta ketakutannya sendiri. Ketika keadaan berbahaya, ia dapat ragu atau memilih keselamatan dirinya. Hubungannya dengan Qian berkembang perlahan melalui tindakan, bukan percakapan pengisi.
+
+### Pei Zhaolin — Murid Tamu dari Sekte Lain
+
+**Pemuda berusia tujuh belas tahun dengan wajah panjang, mata sipit yang tajam, rambut hitam diikat tinggi, dan bekas luka melintang pada buku jari telunjuk kanan.**
+
+Pei Zhaolin adalah murid luar Sekte Yunjin, sebuah perguruan pedang regional yang memiliki hubungan kunjungan dan pertukaran terbatas dengan Lingjian. Ia memakai jubah hijau kelam dengan tepian putih dan membawa pedang yang lebih tipis daripada pedang latihan Lingjian. Sikapnya tenang, bicara seperlunya, dan terbiasa menilai lawan melalui gerakan kaki sebelum memperhatikan wajahnya. Ia tidak datang dengan kebencian terhadap Lingjian atau Qian. Keraguannya terhadap kemampuan Qian muncul karena kabar yang didengarnya terdengar berlebihan dan ia ingin menguji sendiri.
+
+Pei Zhaolin memiliki gaya pedang yang berbeda dari Lingjian, dengan perubahan irama dan jangkauan yang membuat Qian kesulitan membaca serangannya pada awal pertemuan. Ia menjadi penghubung pertama Qian dengan murid dari kekuatan bela diri lain. Jangan menjadikannya sahabat, rival abadi, atau wakil dari seluruh Sekte Yunjin. Pandangannya terhadap Qian dapat berubah berdasarkan duel dan perilaku yang ia saksikan.
+
+### Sekte Yunjin
+
+Sekte Yunjin adalah perguruan pedang regional yang berbeda dari Lingjian dalam susunan langkah dan irama serangannya. Pada Era 2, hubungan kedua pihak sebatas kunjungan serta pertukaran terbatas; jangan menetapkan mereka sebagai sekutu tetap atau musuh turun-temurun. Detail sejarah, pemimpin, dan wilayah kekuasaan Yunjin belum dikunci.
