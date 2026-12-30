@@ -4698,3 +4698,164 @@ Di luar rumah singgah, gerobak mereka masih menunggu. Pos penanda tetap tidak be
 Qian memandang catatan terakhirnya. Hari itu mereka tidak menemukan peti ketiga, tidak memperoleh lembar harian, dan tidak mengetahui siapa yang pertama kali membiarkan tali menipis. Namun, satu bahaya telah dikurangi: orang yang datang dari utara tidak lagi harus menebak-nebak arti tiang yang rusak.
 
 Itu bukan penyelesaian penyelidikan. Setidaknya, untuk sementara, jalan tidak lagi dibiarkan tanpa peringatan.
+
+
+# Bab 31 — Jalan yang Masih Terbuka
+
+Pagi setelah laporan tambahan dikirim, Zhou Liang memanggil seluruh anggota kelompok di halaman rumah singgah.
+
+Wei Shun masih menjaga gerobak. Petugas perlengkapan telah memeriksa ikatan muatan dan memastikan tidak ada barang yang perlu dipindahkan. Jalan utara belum dinyatakan layak untuk dilewati gerobak, sehingga mereka tidak akan memaksakan kendaraan mengikuti kelompok.
+
+“Kita melanjutkan pemeriksaan dengan berjalan kaki,” kata Zhou. “Tujuan berikutnya adalah pos penghubung di punggung bukit. Dari sana jalur bercabang menuju jalan utama dan dua dusun di utara. Kita perlu memastikan apakah jalur itu masih dapat dilalui dan apakah pos tersebut juga terganggu.”
+
+Fang Jichuan membuka peta perjalanan yang dibawa dalam tabung kulit. Ia menunjuk garis tipis yang menghubungkan pos penanda dengan sebuah bangunan kecil di sisi bukit.
+
+“Jaraknya tidak jauh jika jalur lama masih terbuka,” katanya. “Tetapi peta ini dibuat sebelum saluran air runtuh. Kita tidak boleh menganggap semua lintasan masih bisa dilewati.”
+
+Zhou memandang Qian. “Tugasmu tetap mencatat. Jangan mendahului kami untuk memeriksa jalan. Jika ada bagian yang harus dilihat lebih dekat, Fang atau saya yang akan memeriksanya.”
+
+Qian mengangguk. Ia membawa buku dan alat tulis, tanpa perlengkapan tambahan. Luo Peng membawa air dan bekal secukupnya. Mereka meninggalkan gerobak bersama Wei Shun dan petugas perlengkapan.
+
+Li Shun mengantar mereka sampai batas kebun. Dua warga yang memasang papan peringatan telah memulai giliran pemeriksaan. Salah seorang berdiri dekat percabangan, sedangkan yang lain berjalan memeriksa patok di sisi jalur.
+
+“Peringatan masih tegak,” lapor warga itu. “Belum ada gerobak lain yang mencoba melewati jalur atas.”
+
+Zhou mengucapkan terima kasih kepada Li Shun. “Jika ada perubahan, kirim kabar ke rumah singgah. Kami belum tahu berapa lama pemeriksaan di bukit akan berlangsung.”
+
+Mereka mengikuti jalur setapak yang sebelumnya hanya diperiksa sampai pagar kebun. Setelah melewati pagar, jalan menanjak perlahan di antara semak dan pohon rendah. Tanahnya cukup padat, tetapi di beberapa bagian terdapat batu lepas yang dapat bergeser jika diinjak terlalu dekat tepi.
+
+Fang berjalan di depan bersama Zhou. Luo Peng menjaga jarak di belakang mereka. Qian berada di antara Fang dan Luo, tidak terlalu dekat dengan sisi lereng.
+
+Pada bagian pertama, jalan masih cukup lebar untuk dua orang berjalan berdampingan. Tidak ada bekas roda yang jelas. Beberapa jejak kaki lama bercampur dengan bekas kuku hewan, tetapi tidak ada yang dapat dipastikan berkaitan dengan pengiriman Lingjian.
+
+Qian melihat bekas tanah yang lebih gelap di sisi jalan. Ia tidak berhenti untuk memeriksanya sendiri.
+
+“Di sana ada bagian tanah yang baru tertekan,” katanya kepada Fang.
+
+Fang menoleh, lalu meminta Zhou berhenti. Ia mendekati sisi jalan dan memeriksa permukaan tanah dari tempat yang kokoh. Bekas itu berasal dari aliran air kecil yang melewati lereng setelah hujan. Tanah di bawahnya turun sedikit, membentuk cekungan dangkal.
+
+“Bukan jejak roda,” kata Fang. “Air mengikis sisi jalur.”
+
+Zhou memandang bagian tersebut. “Apakah masih aman dilewati?”
+
+“Untuk pejalan kaki, jika tetap di sisi dalam. Jangan berdiri di tepi. Untuk gerobak, saya tidak menyarankan.”
+
+Zhou meminta Qian mencatat bahwa bagian jalan itu masih dapat dilalui pejalan kaki dengan hati-hati, tetapi tidak layak untuk kendaraan beroda. Qian menulis setelah mereka berhenti di tempat datar.
+
+Mereka melanjutkan perjalanan. Semakin tinggi, semak di sisi jalan berkurang. Dari satu celah pepohonan, Qian dapat melihat atap dusun di kejauhan dan garis jalan yang memotong ladang. Ia mulai memahami mengapa pos penghubung ditempatkan di punggung bukit: dari sana seseorang dapat melihat beberapa arah perjalanan, meski tidak seluruh lembah.
+
+Tidak lama kemudian mereka tiba di sebuah percabangan kecil. Jalur kiri menanjak ke punggung bukit, sedangkan jalur kanan turun menuju kebun dan dusun. Sebuah tiang kayu pendek berdiri di tengah percabangan. Tidak ada papan penunjuk yang tersisa.
+
+Fang memeriksa pangkal tiang. Lubang tempat papan dipasang masih terlihat, tetapi tidak ada serpihan baru di tanah.
+
+“Papan penunjuknya mungkin sudah lama hilang,” kata Luo Peng.
+
+“Jangan menyimpulkan kapan,” jawab Zhou. “Kita hanya tahu papan tidak ada sekarang.”
+
+Mereka memilih jalur kiri berdasarkan peta dan arah bukit. Zhou meminta Qian menandai percabangan itu sebagai titik yang perlu diberi keterangan tambahan dalam laporan. Jika warga biasa menggunakan jalan ini, ketiadaan papan dapat membuat mereka salah memilih arah.
+
+Di sisi jalur kiri, mereka menemukan bekas perbaikan lama. Batu-batu kecil disusun untuk menahan tanah di bawah akar pohon. Susunannya masih kokoh, tetapi bagian atasnya tertutup daun kering. Fang menguji tanah di sisi dalam dengan ujung tongkat, lalu meminta kelompok melewati satu per satu.
+
+“Jangan menginjak batu paling luar,” katanya. “Tanah di bawahnya mulai kosong.”
+
+Qian menunggu sampai Zhou dan Luo melewati bagian itu. Ia melangkah mengikuti bekas pijakan Fang, menjaga jarak dari tepi. Telapak tangan kanannya tidak digunakan untuk menahan tubuh. Ketika sepatunya menyentuh batu yang sedikit bergeser, ia segera memindahkan berat badan ke kaki belakang dan berhenti.
+
+Luo menoleh. “Kamu baik-baik saja?”
+
+“Ya.”
+
+“Jangan memaksakan langkah.”
+
+Qian mengangguk. Ia tidak ingin membuat kelompok berhenti karena sesuatu yang masih dapat dihindari. Namun, ia juga tidak melanjutkan sebelum Fang memastikan pijakan berikutnya cukup kuat.
+
+Di atas bukit, bangunan pos penghubung akhirnya terlihat. Bangunannya lebih kecil daripada pos penanda di bawah. Dinding kayunya masih tegak, tetapi atap di sisi timur tampak turun. Sebuah tiang pendek berdiri di depan bangunan. Tidak ada kain atau papan yang bergerak di sana.
+
+Zhou meminta kelompok berhenti sebelum mendekat. Fang memeriksa tanah di sekitar bangunan dari luar. Tidak tampak orang di halaman. Pintu tertutup, tetapi palang kayu tidak terpasang.
+
+“Jangan masuk dulu,” kata Zhou. “Kita periksa bagian luar dan pastikan tidak ada orang yang sedang bekerja di dalam.”
+
+Fang berjalan mengitari sisi bangunan. Ia memeriksa atap yang turun, lalu melihat bagian dinding yang terlepas dari pasak kayunya. Kerusakan itu tampak lama; permukaan kayu telah menghitam oleh hujan. Tidak ada serpihan segar yang menunjukkan bangunan baru saja dirusak.
+
+Di depan pos terdapat sebuah papan datar yang digunakan sebagai tempat meletakkan catatan. Permukaannya kosong. Sebuah wadah tanah liat terbalik di sampingnya, dengan retakan pada bibir wadah.
+
+“Pos ini tidak tampak dirawat belakangan,” kata Luo Peng.
+
+“Belum tentu tidak digunakan,” jawab Fang. “Kita perlu mencari tahu siapa yang bertugas.”
+
+Zhou memeriksa bagian luar pintu. “Tidak ada tanda penguncian. Kita akan memanggil dari luar.”
+
+Ia mengetuk dua kali dan menunggu. Tidak ada jawaban. Ia memanggil sekali lagi, menyebut nama Lingjian dan tujuan pemeriksaan. Tetap tidak ada jawaban.
+
+Setelah memastikan tidak ada orang yang menyahut, Zhou mendorong pintu perlahan. Ruangan itu kosong. Di dalam terdapat meja pendek, bangku, rak kecil, dan beberapa gulungan kain penutup. Debu menutupi sebagian permukaan meja, tetapi ada satu bidang sempit yang tampak lebih bersih, seolah baru-baru ini tersentuh benda atau tangan.
+
+Zhou tidak langsung menyentuhnya. Ia meminta Fang memeriksa keadaan ruangan dari sisi pintu.
+
+Fang melihat ke meja dan rak. “Tidak ada tanda orang bersembunyi. Tetapi kita tidak tahu siapa yang terakhir masuk.”
+
+Qian tetap di ambang pintu. Dari tempatnya berdiri, ia dapat melihat meja, bangku, dan rak tanpa harus masuk.
+
+“Bidang bersih itu tidak memenuhi seluruh meja,” katanya. “Seperti ada benda yang diletakkan di sana, lalu diangkat.”
+
+Zhou menoleh. “Catat sebagai pengamatan. Jangan tulis bahwa benda itu pasti catatan atau perlengkapan pos.”
+
+Qian mengangguk.
+
+Fang memeriksa jendela dari luar. Salah satu penutup kayunya tidak rapat, sehingga debu dapat masuk melalui celah. Ia tidak menemukan bekas congkelan. Atap yang turun juga memungkinkan air masuk ketika hujan.
+
+“Bangunan ini perlu diperbaiki sebelum digunakan untuk menyimpan catatan,” katanya. “Tetapi kita belum tahu apakah kerusakan atap menyebabkan keadaan meja.”
+
+Zhou berdiri di depan pintu. “Kita tidak akan memindahkan barang. Periksa bagian luar tiang dan jalur pandang dari sini. Setelah itu kita cari keterangan dari dusun yang disebut dalam peta.”
+
+Mereka keluar dan membiarkan pintu pada posisi semula. Fang memeriksa tiang di depan pos. Tidak ada papan penanda yang terpasang, tetapi lubang pengikat pada kayu masih tampak. Tali pendek yang tersisa telah mengeras dan mudah patah jika ditarik.
+
+“Tidak bisa dipakai,” kata Fang. “Kita tidak menguji dengan menariknya.”
+
+Dari halaman pos, jalur ke utara terlihat melewati punggung bukit dan turun ke arah ladang. Jalur itu lebih lebar daripada jalan setapak yang mereka lalui, tetapi di satu bagian tampak tertutup semak. Tidak ada gerobak di sana.
+
+Zhou menunjuk bagian tersebut. “Kita tidak akan melanjutkan ke sana hari ini sebelum mendapat keterangan tentang kondisi turunan. Kita sudah memastikan jalur dari dusun ke pos dapat dilalui pejalan kaki. Itu cukup untuk laporan awal.”
+
+Luo Peng mengamati atap bangunan. “Kalau pos ini juga tidak terurus, apakah semua pos di jalur ini mengalami hal yang sama?”
+
+“Belum ada dasar untuk mengatakan begitu,” jawab Zhou. “Kita baru memeriksa dua tempat. Pos pertama rusak pada perangkat penandanya. Pos ini memiliki kerusakan bangunan dan papan yang tidak ada. Penyebabnya bisa berbeda.”
+
+Qian mencatat perbedaan tersebut. Ia menuliskan bahwa pos penghubung kosong ketika diperiksa, pintunya tidak terkunci, dan tidak ditemukan tanda kerusakan baru yang jelas. Ia juga mencatat bahwa satu bagian meja tampak lebih bersih daripada sekitarnya, tetapi penyebabnya belum diketahui.
+
+Sebelum turun, Zhou meminta Fang memeriksa sekali lagi jalur yang mereka lalui. Tidak ada perubahan. Mereka kembali melalui jalan yang sama, melewati batu penahan tanah satu per satu.
+
+Di percabangan bawah, mereka bertemu seorang perempuan membawa keranjang sayuran. Li Shun sebelumnya mengatakan beberapa warga dari dusun utara menggunakan jalan itu, tetapi Zhou tidak mengenal perempuan tersebut.
+
+Ia menghentikan kelompok setelah perempuan itu memberi salam.
+
+“Apakah Anda biasa melewati jalan menuju pos di atas?” tanya Zhou.
+
+“Kadang-kadang. Jika membawa hasil kebun ke dusun sebelah.”
+
+“Apakah pos itu masih dijaga?”
+
+Perempuan itu menggeleng. “Saya tidak tahu siapa penjaganya sekarang. Beberapa kali saya lewat, pintunya tertutup. Saya tidak pernah melihat orang berjaga.”
+
+“Sejak kapan?”
+
+“Tidak ingat tepatnya. Mungkin sudah beberapa pekan. Tetapi saya tidak melewati jalan itu setiap hari.”
+
+Zhou tidak meminta keterangan lebih jauh. Ia berterima kasih dan membiarkan perempuan itu melanjutkan perjalanan. Qian tidak mencatat perkiraan beberapa pekan sebagai tanggal pasti. Ia menandainya sebagai keterangan warga yang belum diverifikasi.
+
+Ketika mereka tiba kembali di rumah singgah, Wei Shun menyambut mereka dengan laporan singkat. Gerobak masih aman. Tidak ada balasan dari Balai Tugas. Pembawa pesan yang berangkat pagi tadi belum kembali, dan tidak ada utusan lain yang datang.
+
+Zhou menerima laporan itu tanpa menunjukkan kekecewaan. “Kita memang belum menunggu cukup lama.”
+
+Ia kemudian memeriksa catatan Qian. Ia meminta satu perubahan: keterangan perempuan di percabangan harus dipisahkan dari hasil pemeriksaan pos. Pengamatan langsung kelompok tidak boleh bercampur dengan ingatan warga yang tidak memiliki tanggal pasti.
+
+Qian memperbaikinya. Setelah itu ia menyerahkan buku kepada Fang dan mengistirahatkan tangan.
+
+“Besok kita putuskan apakah perlu meminta keterangan dari dusun utara atau menunggu Balai Tugas,” kata Zhou. “Kita tidak akan meneruskan gerobak sebelum rute diperiksa. Untuk saat ini, hasil kita adalah kondisi jalur pejalan kaki dan keadaan pos penghubung.”
+
+Qian melihat peta yang tergeletak di meja. Jalur di atas kertas tampak sederhana: satu garis dari dusun, melewati pos penanda, lalu menuju pos penghubung. Di lapangan, garis itu terpecah oleh saluran runtuh, tanah yang tergerus, papan yang hilang, dan bangunan yang tidak terurus.
+
+Mereka belum menemukan peti ketiga. Lembar harian juga belum ditemukan. Tidak ada jawaban dari Balai Tugas.
+
+Namun, sekarang mereka tahu bahwa perjalanan pengiriman tidak hanya bergantung pada satu pos penanda. Ada titik lain yang seharusnya membantu orang membaca arah, dan titik itu pun tidak dapat diandalkan.
+
+Qian menutup buku. Untuk pertama kalinya sejak meninggalkan Lingjian, ia melihat bahwa masalah di jalur ini mungkin bukan satu kejadian yang berdiri sendiri. Tetapi ia belum tahu apakah kerusakan-kerusakan itu saling berhubungan, atau hanya beberapa kelalaian yang kebetulan ditemukan dalam satu perjalanan.
+
+Ia tidak menulis dugaan itu sebagai kesimpulan.
