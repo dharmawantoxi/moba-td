@@ -114,7 +114,7 @@ Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaika
 | 8 | Yin Jin | Tenaga tersembunyi — tenaga dipadatkan & dikendalikan |
 | 9 | Dian Feng | Puncak — wuxia tertinggi manusia fana |
 
-Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan di ±Bab 100 pada kisaran masa akhir Lapis 4–5; jalan bangkitnya setelah itu adalah inti era jianghu yang panjang.
+Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian; nomor bab pastinya ditetapkan ulang setelah outline era pascaturnamen disusun.
 
 ## 7. Sistem Xianxia — Tahap Sanskrit Buatan
 
@@ -145,7 +145,7 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 
 ### Pedang Eksekusi
 
-Pedang sejati pertama Chen Qian tetap Pedang Eksekusi Sekte Lingjian, yang kelak digunakan dalam hukuman penghancuran dantiannya sekitar Bab 100. Qian membawanya saat melarikan diri setelah hukuman tersebut. Peristiwa ini terjadi jauh setelah Era 1.
+Pedang sejati pertama Chen Qian tetap Pedang Eksekusi Sekte Lingjian, yang kelak digunakan dalam hukuman penghancuran dantiannya setelah Turnamen Tujuh Sekte. Qian membawanya saat melarikan diri setelah hukuman tersebut. Peristiwa ini terjadi jauh setelah Era 1.
 
 ## 8A. Batas Pengetahuan Tokoh dan Asal-Usul Informasi
 
@@ -189,7 +189,7 @@ Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, 
 
 Putra Pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian tidak memperhatikan Qian secara pribadi dan tidak memerintahkan orang mengawasinya. Dendam Luo Tian baru tumbuh setelah Qian memenangkan turnamen dan mengalahkan Shen Qingyuan di final, memperoleh hadiah/manual yang diinginkan Luo Tian, serta mulai dibandingkan dan dipuji oleh para tetua.
 
-Luo Tian kemudian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Sekitar Bab 100, dantian Qian dihancurkan sebagai hukuman. Pemimpin sekte mengorbankan Qian demi putranya.
+Luo Tian kemudian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Setelah Turnamen Tujuh Sekte, dantian Qian dihancurkan sebagai hukuman; nomor bab pastinya belum dikunci. Pemimpin sekte mengorbankan Qian demi putranya.
 
 Urutan emosi Luo Tian: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkannya. Jangan membuatnya memantau Qian sejak Era 1.
 
@@ -201,10 +201,11 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 
 1. **Era 1, Bab 1–35:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar bela diri dari pekerja tua, mengembangkan kemampuan memahami prinsip gerakan melalui pengamatan, diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada Bab 35.
 2. **Era 2, Bab 36–75:** Qian menjalani pendidikan resmi sebagai murid luar, mempelajari dasar pedang Lingjian dan pengendalian qi, mengalami kekalahan duel pertamanya, mengembangkan rangkaian tiga langkah yang belum matang, lalu mengikuti misi pengawalan berbahaya dan tantangan antarsekte. Ia masuk daftar awal calon peserta Turnamen Tujuh Sekte, tetapi belum menjadi wakil resmi Lingjian. Rincian bab dan batas kesinambungan mengikuti roadmap.
-3. **Era 3, Bab 76–95:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh hadiah berupa akses manual/harta yang diinginkan Luo Tian.
-4. **Era 4, Bab 96–150:** Dendam Luo Tian tumbuh setelah turnamen. Ia membunuh Tetua Penjaga Manual ketika mencuri Manual Inti, lalu memfitnah Qian. Pemimpin sekte mengorbankan Qian. Dantian Qian dihancurkan sekitar Bab 100.
+3. **Era 3, Bab 76–120:** Menjelajahi Jianghu. Qian memperluas pengalaman di luar Lingjian, terlibat dalam konflik pengiriman barang dan perdagangan gelap manual, menghadapi beragam aliran bela diri, serta mulai membentuk teknik pribadi.
+4. **Era 4, Bab 121–180:** Perluasan nama dan pengalaman Qian di Jianghu serta persiapan menuju Turnamen Tujuh Sekte. Rincian bab belum dikunci.
+5. **Era 5, Bab 181–210:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh akses sah ke manual/harta yang diinginkan Luo Tian. Kemenangan ini memicu perhatian dan dendam pribadi Luo Tian.
 5. Qian melarikan diri dalam keadaan terluka dengan Pedang Eksekusi bekas hukumannya. Dalam pelarian ia bertemu Xie San.
-6. **Era 5–7:** Pengembaraan dan kebangkitan di Jianghu, pendakian sembilan lapis wuxia, puncak wuxia sekitar Bab 1500, kemudian transisi ke Saptaloka.
+6. **Setelah Era 5:** Pengkhianatan Luo Tian, penghancuran dantian, pelarian dan pertemuan Xie San, dilanjutkan pengembaraan serta kebangkitan Qian di Jianghu. Rentang bab dan pembagian era berikutnya harus disusun ulang; puncak wuxia dan transisi Saptaloka tetap direncanakan sekitar Bab 1500.
 7. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
 Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
@@ -219,7 +220,7 @@ Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang me
 - Pada misi pertama di luar sekte, Qian mengalami pertarungan yang tidak mengikuti aturan latihan. Ia mengambil keputusan pragmatis untuk mengamankan bahan dan jalur mundur ketika seorang anggota rombongan tertinggal. Keputusan itu menimbulkan pertentangan dan memperlihatkan sisi antihero-nya.
 - Qian mulai dikenal oleh sebagian pendekar luar, tetapi belum menjadi nama besar Jianghu. Pada akhir Bab 75 ia baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi Lingjian.
 - Pengajar Balai Pengajaran harus tegas dan adil; rival murid luar arogan dan memiliki hubungan keluarga dengan lingkungan sekte; seorang murid luar lain memperlakukannya dengan wajar tanpa langsung menjadi sahabat; murid tamu dari sekte lain membuka kontak eksternal. Nama dan rupa mereka belum dikunci.
-- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 3.
+- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 5.
 - Jangan memaksakan kenaikan lapis kultivasi. Perkembangan Era 2 berfokus pada penguasaan dasar pedang, kendali qi, ketepatan langkah, kemampuan bertarung, dan pengalaman.
 
 
@@ -238,7 +239,7 @@ Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang me
 - **Nama asli dari Saptaloka:** **Devan** (Sanskrit).
 - **Siapa dia:** Kultivator jatuh buronan dari Saptaloka yang kultivasinya hancur sebagian. Buronannya terkait misteri segel Saptaloka (*usulan bible: ia melarikan diri setelah membantu/meretakkan segel antar-lapis, dan Saptaloka memburunya karena ia tahu asal-usul susunan tujuh langit*).
 - **Kondisi mental:** Rusak setelah jatuh dari langit. Bicara dan perilakunya tidak menentu; ia bisa brilian sesaat lalu hilang akal.
-- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan (±Bab 100).
+- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan, dalam rangkaian peristiwa setelah Turnamen Tujuh Sekte. Nomor bab pastinya belum dikunci.
 - **Peran setelah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Karena itu Qian tetap berjalan sendirian.
 - **Ajaran:** **Napas xianxia yang terdegradasi**, disesuaikan agar tubuh wuxia Qian yang dantiannya hancur bisa bangkit dan mendaki jianghu lagi.
 - **Fungsi jangka panjang:** Suara dan ingatan ajarannya menemani Qian sampai puncak wuxia, lalu menjadi benih transisi ke Saptaloka. Kebenaran Devan adalah salah satu misteri utama yang ditutup di Langit Ketujuh.
