@@ -4,7 +4,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 ## 1. Status Kanon dan Naskah
 
-- Draf prosa Era 1 terbaru memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`. Koreksi struktural, penyuntingan dialog, pemadatan deliberasi Gu–Han, dan satu putaran penyuntingan bahasa akhir telah diterapkan. Audit terbaru tercatat dalam `36-audit-penyuntingan-bahasa-akhir-era1.md`. Era 1 telah lulus pembacaan internal model sebagai pembaca dan membuka audit struktural Era 2. Kelulusan ini tidak mengunci prosa sebagai masterpiece atau menghalangi revisi. Audit awal dan peta adegan Era 2 telah disusun; prosa menunggu evaluasi akhir struktur serta penetapan detail misi. Era 3 dan seterusnya tetap berupa rancangan revisable yang tidak boleh mengalahkan kebutuhan revisi fondasi.
+- Draf prosa Era 1 terbaru memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`. Koreksi struktural, penyuntingan dialog, pemadatan deliberasi Gu–Han, dan satu putaran penyuntingan bahasa akhir telah diterapkan. Audit terbaru tercatat dalam `36-audit-penyuntingan-bahasa-akhir-era1.md`. Era 1 telah lulus pembacaan internal model sebagai pembaca dan membuka audit struktural Era 2. Kelulusan ini tidak mengunci prosa sebagai masterpiece atau menghalangi revisi. Struktur Era 2 telah lulus audit internal dan layak masuk tahap prosa setelah rincian misi Song Jue, geografi jalur, komando kelompok, kepentingan Tang, serta sumber informasi Pei diperjelas. Putusan tercatat dalam `40-putusan-audit-struktur-era2.md`. Era 3 dan seterusnya tetap berupa rancangan revisable yang tidak boleh mengalahkan kebutuhan revisi fondasi.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
 - Naskah prosa Era 1 telah membentuk tujuh bab kerja, tetapi belum dinyatakan lolos audit dan belum menjadi kanon. Struktur 35 bab lama telah ditarik dari jalur aktif; gunakan peta adegan `17-peta-urutan-adegan-terperinci-era1.md` dan audit terbaru `32-audit-kesatuan-final-era1-tujuh-bab.md`.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
@@ -39,9 +39,9 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tujuh bab di `18-prosa-revisi-era1.md`; urutan dramatiknya dijabarkan dalam `17-peta-urutan-adegan-terperinci-era1.md`. Tujuh bab ini belum kanon dan masih dapat diubah setelah audit bahasa dan kesinambungan.
 
-## 5. Rancangan Era 2 — Audit Struktural Terbuka
+## 5. Rancangan Era 2 — Struktur Siap Prosa
 
-Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk audit dan redesain struktural, tetapi prosa Era 2 belum boleh ditulis sebelum struktur penggantinya selesai diperiksa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama di bawah tidak lagi menjadi instruksi aktif.
+Era 1 telah lulus pembacaan internal model sebagai pembaca. Struktur pengganti Era 2 juga telah lulus audit internal dan boleh masuk tahap prosa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, `40-putusan-audit-struktur-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama tidak lagi menjadi instruksi aktif. Kelulusan struktur bukan pengesahan naskah yang belum ditulis.
 
 - Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda.
 - Qian mempelajari pedang Lingjian dan metode kultivasi dasar melalui pengajaran sah. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
@@ -217,7 +217,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 3: tabib atau catatan tua hanya memberi petunjuk samar tentang respons qi yang tidak biasa. Tidak ada tokoh yang langsung mengidentifikasi Jaringan Meridian Tiga Arus.
 - [ ] Era 3: motivasi memperoleh kekuatan pada Bab 120 lahir dari kerugian/pengalaman konkret, bukan pernyataan mendadak.
 - [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
-- [ ] Tujuh bab Era 1 telah lulus pembacaan internal model sebagai fondasi kerja. Prosa tetap revisable; audit struktural Era 2 terbuka, tetapi prosa Era 2 menunggu sampai redesain selesai.
+- [ ] Tujuh bab Era 1 telah lulus pembacaan internal model sebagai fondasi kerja. Struktur Era 2 telah lulus audit internal dan siap masuk prosa; prosa tetap harus diuji dan direvisi.
 
 ## Pemeriksaan Khusus Redesain Dramatik Era 1
 
@@ -251,4 +251,4 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian diterima sebagai murid luar tingkat rendah. Ia belum menguasai ilmu pedang, belum dapat mengendalikan qi, belum memiliki teknik bernama, dan telapak kanan masih membatasi genggaman.
 - [ ] Bakat pengamatan Qian telah menunjukkan pola dan batas, tetapi belum menghasilkan teknik pribadi. Pengembangan berikutnya harus melalui pengalaman, percobaan, kesalahan, dan konsekuensi.
 - [ ] Penutup Era 1 tidak berarti Qian memaafkan Lingjian, mencintai sekte, atau ingin menjadi yang terkuat.
-- [ ] Putusan pembaca Era 1 terdapat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`; redesain Era 2 terdapat di `38-audit-dan-redesain-struktural-era2.md`.
+- [ ] Putusan pembaca Era 1 terdapat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`; audit dan putusan struktur Era 2 terdapat di `38-audit-dan-redesain-struktural-era2.md` serta `40-putusan-audit-struktur-era2.md`.
