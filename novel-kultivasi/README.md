@@ -1,202 +1,4705 @@
-# LANGIT KEDUA
-
-> Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, dan dapat berkembang menuju **xianxia Sanskrit Saptaloka** ketika perjalanan dunia fana, konflik, dan build-up telah matang.
->
-> **Status: MATERI RANCANGAN REVISABLE** — Penulisan ulang Era 1 kini membentuk tujuh bab kerja utuh dalam `18-prosa-revisi-era1.md`, dari kehidupan Qian sebagai budak hingga pembebasan resmi dan penerimaan bersyarat sebagai murid luar. Lima koreksi dari audit kesatuan telah diterapkan, termasuk agensi Deng, variasi kekalahan Qian, riwayat bela diri Deng, alasan Qian tidak melarikan diri, dan penutup yang lebih konkret. Era 1 telah lulus pembacaan internal model sebagai pembaca dan disetujui sebagai fondasi kerja untuk membuka audit struktural Era 2. Putusan tercatat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`. Ini bukan klaim masterpiece atau larangan revisi. Audit kesatuan, bahasa, dan kesinambungan mikro telah dilakukan. Penyuntingan dialog Bab 2–3, pemadatan deliberasi Bab 6, dan satu putaran penyuntingan bahasa akhir seluruh tujuh bab telah diterapkan. Pembacaan penuh versi sebelumnya tercatat di `35-pembacaan-penuh-era1-setelah-penyuntingan.md`; audit bahasa akhir terbaru ada di `36-audit-penyuntingan-bahasa-akhir-era1.md`. Audit struktural Era 2, peta adegan terperinci, dan putusan kesiapan struktur kini tercatat dalam dokumen 38–40. Peta 39 telah diperjelas pada taruhan misi Song Jue, geografi Jalur Sela Barat, komando Fang Jichuan, kepentingan Tang Mu, akibat laporan yang dirampas, dan sumber informasi Pei Zhaolin. Struktur Era 2 dinilai layak masuk tahap prosa. Draf `41-prosa-pembuka-era2.md` kini memuat Bab 8–13: pengenalan rutinitas murid luar, kegagalan latihan berpasangan, evaluasi akses kelompok, pembelajaran melalui pengamatan, uji gerak kaki tanpa kontak, dan pekerjaan internal pertama Qian untuk memperoleh imbalan kecil. Bab 13 memperlihatkan Balai Tugas dan gudang perlengkapan tanpa memberi Qian akses ke tugas lapangan; ia masih belajar memilih pekerjaan dan menjaga batas cedera. Semua bab tetap draf kerja, belum kanon. Audit pembacaan internal Bab 8–9 hingga Bab 13 tercatat di dokumen 42–46. Simulasi pembaca model tercatat di `34-pembacaan-pembaca-tanpa-outline-era1.md`. Catatan terdapat di `32-audit-kesatuan-final-era1-tujuh-bab.md` dan `33-audit-bahasa-dan-kontinuitas-mikro-era1.md`. Struktur Era 2 telah lulus audit internal dan siap masuk tahap prosa; peta serta naskah tetap revisable setelah pengujian adegan. Prototipe lima bab lama dan nilai 7,4/10 telah disisihkan sebagai bahan/penilaian historis, bukan standar kelulusan. Era 8 dimulai setelah Qian bertemu Xie San pada rancangan lama Bab 330; namun struktur bab dan panjang arc tetap fleksibel. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena pengulangan pola. Sistem 18 simpul serta enam jenjang pascadantian juga telah ditarik. Arah pengganti adalah Sirkulasi Tanpa Pusat dan konflik Sumpah Batu Hitam di Kota Yanshui, sebagaimana dicatat dalam `09-sirkulasi-dan-konflik-jianghu.md` dan `10-urutan-adegan-era8.md`. Audit prosa belum membuktikan mutu akhir; semua materi tetap dapat direvisi demi pengalaman pembaca. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama bukan versi aktif karena memakai premis anak tambang yang sudah diganti.
-
----
-
-## Sekilas
-
-- **Judul:** *Langit Kedua*
-- **Skala:** tidak ditentukan; mengikuti alur, perkembangan karakter, dan build-up
-- **Panjang per bab:** sekitar 2000–3000 kata sebagai panduan kerja, bukan batas mutlak
-- **Fase wuxia:** berlangsung selama perjalanan dunia fana masih memiliki konflik dan perkembangan yang bermakna
-- **Fase atas (xianxia):** tujuh Langit Saptaloka sebagai rancangan arah jangka panjang; transisi dan durasinya tidak ditentukan oleh nomor bab
-- **Genre:** Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik
-- **Nada:** Dark & brutal realistis, berdarah, tanpa pertolongan murah
-- **Romance:** Tragis dan hanya saat Chen Qian dewasa. Tidak manis; sering menjadi luka, pengorbanan, pengkhianatan, dan bahan bakar revenge
-- **Ending:** Tertutup di Langit Ketujuh — misteri diselesaikan, bukan cliffhanger abadi
-
-## Logline
-
-Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. Ia tidak mengingat keluarga, orang tua, atau asal-usulnya. Pada usia empat belas tahun, seluruh ingatannya adalah kehidupan sebagai budak; ia tidak mengetahui keluarga atau asal-usulnya. Ia membenci perlakuan kejam yang dialaminya di Lingjian, tetapi menemukan dasar bela diri dari seorang pekerja tua dan bakat memahami prinsip gerakan melalui pengamatan. Tetua senior Gu Shouyuan menguji bakatnya, memperjuangkan pembebasannya secara resmi, dan menerimanya sebagai murid luar pada akhir Era 1. Setelah berkembang dan memenangkan Turnamen Tujuh Sekte, Qian difitnah oleh Luo Tian, dantiannya dihancurkan, lalu ia melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan.
-
-## File dalam folder ini
-
-| File | Isi |
-|---|---|
-| [`00-bible.md`](./00-bible.md) | Bible kerja: fondasi dan keputusan sementara yang dapat direvisi, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, tokoh Xie San/Devan dan petunjuknya, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap cerita: outline yang telah dirancang, redesain Era 8, prinsip build-up, dan cakrawala Saptaloka tanpa target jumlah bab atau jadwal transisi |
-| [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
-| [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
-| [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
-| [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, dan evaluasi sistem pascadantian; rincian Jaringan Simpul lama berstatus arsip |
-| [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit kesinambungan dan build-up lintas era yang sudah dirancang |
-| [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka dan audit kualitas lintas era |
-| [`08-redesain-era8.md`](./08-redesain-era8.md) | Audit rinci Bab 331–530 dan arah Era 8 baru |
-| [`09-sirkulasi-dan-konflik-jianghu.md`](./09-sirkulasi-dan-konflik-jianghu.md) | Mekanisme Sirkulasi Tanpa Pusat dan konflik Jianghu pertama: Sumpah Batu Hitam |
-| [`10-urutan-adegan-era8.md`](./10-urutan-adegan-era8.md) | Urutan adegan Era 8 yang fleksibel, dari pelarian hingga percobaan sirkulasi pertama |
-| [`11-audit-dramatik-era1-7.md`](./11-audit-dramatik-era1-7.md) | Audit daya tarik, tempo, pengulangan, konflik, karakter, dan fondasi Era 1–7 |
-| [`12-redesain-era1.md`](./12-redesain-era1.md) |
-| [`13-uji-kelayakan-era1.md`](./13-uji-kelayakan-era1.md) | Uji sebab-akibat, motivasi, dan kelayakan struktur Era 1 | Redesain dramatik Era 1: unit adegan fleksibel, agensi Qian, eskalasi konflik, dan pembebasan |
-| [`14-uji-prosa-pembuka-era1.md`](./14-uji-prosa-pembuka-era1.md) | Arsip prototipe lima bab lama; bukan naskah aktif |
-| [`15-audit-prosa-era1.md`](./15-audit-prosa-era1.md) | Audit historis atas prototipe lima bab lama; bukan penilaian draf terbaru |
-| [`16-audit-kritis-dan-redesain-struktural-era1.md`](./16-audit-kritis-dan-redesain-struktural-era1.md) | Audit historis pemadatan prototipe lima bab yang memicu penulisan ulang Era 1 |
-| [`17-peta-urutan-adegan-terperinci-era1.md`](./17-peta-urutan-adegan-terperinci-era1.md) | Urutan dramatik Era 1 yang terperinci: tujuan tokoh, pilihan berbiaya, bakat pengamatan, martial arts fantasy, dan rantai sebab-akibat |
-| [`18-prosa-revisi-era1.md`](./18-prosa-revisi-era1.md) | Draf prosa penulisan ulang Era 1; saat ini memuat tujuh bab kerja utuh, belum kanon |
-| [`19-audit-prosa-revisi-era1.md`](./19-audit-prosa-revisi-era1.md) | Audit editorial Bab 1 versi penulisan ulang |
-| [`20-audit-prosa-revisi-era1-bab2.md`](./20-audit-prosa-revisi-era1-bab2.md) | Snapshot audit Bab 2 sebelum penyuntingan dialog terbaru |
-| [`21-audit-prosa-revisi-era1-bab3.md`](./21-audit-prosa-revisi-era1-bab3.md) | Snapshot audit Bab 3 sebelum penyuntingan dialog terbaru |
-| [`22-audit-prosa-revisi-era1-bab4.md`](./22-audit-prosa-revisi-era1-bab4.md) | Audit editorial Bab 4 versi penulisan ulang |
-| [`23-audit-prosa-revisi-era1-bab5.md`](./23-audit-prosa-revisi-era1-bab5.md) | Audit editorial Bab 5 versi penulisan ulang |
-| [`24-audit-prosa-revisi-era1-bab6.md`](./24-audit-prosa-revisi-era1-bab6.md) | Audit editorial Bab 6 versi penulisan ulang |
-| [`25-audit-prosa-revisi-era1-bab7.md`](./25-audit-prosa-revisi-era1-bab7.md) | Audit editorial Bab 7 versi penulisan ulang |
-| [`26-audit-prosa-revisi-era1-bab8.md`](./26-audit-prosa-revisi-era1-bab8.md) | Audit editorial Bab 8 versi penulisan ulang |
-| [`27-audit-prosa-revisi-era1-bab9.md`](./27-audit-prosa-revisi-era1-bab9.md) | Audit editorial Bab 9 versi penulisan ulang |
-| [`28-audit-prosa-revisi-era1-bab10.md`](./28-audit-prosa-revisi-era1-bab10.md) | Audit editorial Bab 10 versi penulisan ulang |
-| [`29-audit-kesatuan-prosa-era1.md`](./29-audit-kesatuan-prosa-era1.md) | Audit historis kesatuan sepuluh unit awal dan penggabungan batas bab |
-| [`30-audit-prosa-revisi-era1-bab6.md`](./30-audit-prosa-revisi-era1-bab6.md) | Snapshot audit Bab 6 sebelum penghapusan deliberasi Gu–Han yang berulang |
-| [`31-audit-prosa-revisi-era1-bab7.md`](./31-audit-prosa-revisi-era1-bab7.md) | Audit editorial Bab 7: keputusan Dewan, pembebasan, dan penerimaan murid luar |
-| [`32-audit-kesatuan-final-era1-tujuh-bab.md`](./32-audit-kesatuan-final-era1-tujuh-bab.md) | Audit kesatuan tujuh bab dan daftar revisi wajib yang kini telah diterapkan |
-| [`33-audit-bahasa-dan-kontinuitas-mikro-era1.md`](./33-audit-bahasa-dan-kontinuitas-mikro-era1.md) | Audit urutan waktu, cedera, tokoh, kata ganti, pilihan istilah, dan repetisi gestur |
-| [`34-pembacaan-pembaca-tanpa-outline-era1.md`](./34-pembacaan-pembaca-tanpa-outline-era1.md) | Simulasi pembacaan sebagai pembaca baru: daya tarik, tempo lambat, dan keputusan lanjut/tidak |
-| [`35-pembacaan-penuh-era1-setelah-penyuntingan.md`](./35-pembacaan-penuh-era1-setelah-penyuntingan.md) | Snapshot pembacaan penuh sebelum penyuntingan bahasa akhir |
-| [`36-audit-penyuntingan-bahasa-akhir-era1.md`](./36-audit-penyuntingan-bahasa-akhir-era1.md) | Audit penyuntingan baris terakhir tujuh bab, gaya, kesinambungan, dan putusan editorial |
-| [`37-putusan-pembaca-era1-dan-pembukaan-era2.md`](./37-putusan-pembaca-era1-dan-pembukaan-era2.md) | Putusan pembaca internal: Era 1 lulus sebagai fondasi dan audit Era 2 dibuka |
-| [`38-audit-dan-redesain-struktural-era2.md`](./38-audit-dan-redesain-struktural-era2.md) | Audit kritis dan struktur pengganti Era 2 yang fleksibel |
-| [`39-peta-urutan-adegan-era2.md`](./39-peta-urutan-adegan-era2.md) | Peta 25 unit adegan fleksibel Era 2, dengan sebab-akibat, taruhan misi, dan batas perkembangan Qian |
-| [`40-putusan-audit-struktur-era2.md`](./40-putusan-audit-struktur-era2.md) | Putusan pembaca atas kesiapan struktur Era 2, koreksi yang diterapkan, risiko yang harus diawasi saat penulisan prosa |
-| [`41-prosa-pembuka-era2.md`](./41-prosa-pembuka-era2.md) | Draf prosa Era 2: Bab 8–13, dari hari pertama murid luar hingga pekerjaan internal pertama untuk memperoleh imbalan; naskah kerja belum kanon |
-| [`42-audit-pembacaan-prosa-era2-bab8-9.md`](./42-audit-pembacaan-prosa-era2-bab8-9.md) | Evaluasi pembacaan internal Bab 8–9, kelemahan yang perlu diawasi, dan arahan Bab 10 |
-| [`43-audit-pembacaan-prosa-era2-bab10.md`](./43-audit-pembacaan-prosa-era2-bab10.md) | Evaluasi pembacaan internal Bab 10 dan arahan kelanjutan |
-| [`44-audit-pembacaan-prosa-era2-bab11.md`](./44-audit-pembacaan-prosa-era2-bab11.md) | Evaluasi pembacaan internal Bab 11 dan arahan uji gerak bersama Tang |
-| [`45-audit-pembacaan-prosa-era2-bab12.md`](./45-audit-pembacaan-prosa-era2-bab12.md) | Evaluasi pembacaan internal Bab 12, kelemahan ritme, dan arahan bab berikutnya |
-| [`46-audit-pembacaan-prosa-era2-bab13.md`](./46-audit-pembacaan-prosa-era2-bab13.md) | Evaluasi pembacaan internal Bab 13, pengenalan pekerjaan internal, dan arahan Bab 14 |
-## Aturan penting proyek
+# Prosa Era 2 — Jalan Pedang dan Darah
 
-> Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
+> **Status: draf kerja, belum kanon.** Bab pembuka ini menerjemahkan unit awal peta adegan Era 2. Penomoran masih dapat berubah jika bab digabung atau dipecah setelah audit ritme.
 
-1. **Era 1 dalam penulisan ulang:** Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, dan tidak mengingat keluarga atau asal-usulnya. Draf kerja terbaru memuat tujuh bab dan berakhir pada pembebasan resmi serta penerimaan bersyarat sebagai murid luar. Draf belum kanon dan masih menjalani audit.
-2. **Era 2 dalam penulisan prosa:** struktur kerja telah lulus audit internal. Draf Bab 8–13 terdapat di `41-prosa-pembuka-era2.md`; seluruhnya masih bahan kerja, belum kanon, dan telah dievaluasi dalam dokumen audit 42–46.
-3. **Era 3 kanon:** Bab 76–120 menyatukan pengalihan muatan, pencurian manual Perguruan Batu Sela, perpecahan internal, dan rumah lelang Qinghe. Tiga Langkah Pemutus Irama lahir melalui kegagalan dan tetap eksperimental.
-4. **Era 4 kanon revisi:** Bab 121–180 berpusat pada sengketa hak penjagaan, pungutan jalan, patok batas, dan perbaikan jembatan Changfeng; bukan pengulangan pencurian manual Era 3. Qian mengembangkan prototipe teknik, kembali ke Lingjian, lolos seleksi lima wakil, dan berangkat ke turnamen. Hadiah khusus Lingjian bagi wakil pemenang adalah akses sah ke Manual Inti.
-5. **Turnamen dipindahkan:** Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–220. Era 6 membangun kecemburuan dan kesempatan Luo Tian; pengkhianatan, penghancuran dantian, dan pelarian ditempatkan pada Era 7. Pertemuan Xie San terjadi setelah pelarian.
-6. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
-7. **Sekte Lingjian:** sekte pedang besar tingkat regional dengan Pemimpin Sekte, Dewan Tetua, empat balai utama, murid dalam/luar, pekerja, pelayan, dan budak. Tidak semua anggotanya jahat.
-8. **Gu Shouyuan:** tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berpengaruh tetapi tidak mahakuasa; ia memperjuangkan pembebasan Qian melalui prosedur resmi.
-9. **Dasar bela diri Qian:** berasal dari pekerja tua mantan pengikut perguruan kecil, bukan guru tersembunyi.
-10. **Dua bakat Qian:** Jaringan Meridian Tiga Arus adalah struktur bawaan yang sangat langka; kemampuan memahami prinsip bela diri melalui pengamatan adalah bakat terpisah. Keduanya berkembang bertahap dan tidak memberi pengetahuan atau kekuatan otomatis.
-11. **Ambisi:** Qian belum ingin menjadi pendekar terkuat pada awal cerita. Ambisi itu tumbuh setelah pengalaman Jianghu.
-12. **Jianghu lebih luas daripada Lingjian.** Konflik tidak boleh terus berputar pada satu sekte.
-13. **Xie San/Devan** bertemu Qian saat pelariannya setelah dantian dihancurkan; peristiwa ini berlangsung setelah Turnamen Tujuh Sekte pada Bab 330.
-14. **Pedang adalah senjata sejati Qian**, tetapi ia juga mampu memakai senjata lain dan tangan kosong.
-15. **Antihero:** Qian pragmatis dan sulit percaya, tetapi bukan penjahat tanpa motivasi.
-16. **Naskah Bab 1 lama perlu ditulis ulang.** Ia masih berisi versi anak tambang yatim dan tidak sesuai dengan kanon Era 1 baru.
+## Bab 8 — Hari Pertama dalam Barisan
 
-*Kultivasi bukan soal seberapa tinggi kau terbang. Kultivasi adalah soal seberapa keras kau menolak jatuh — dan harga apa yang harus kau bayar saat menolak.*
+Qian terbangun sebelum lonceng pagi berbunyi.
 
+Untuk beberapa saat ia tidak bergerak. Ia menatap langit-langit kayu yang gelap, mendengarkan napas orang-orang di ranjang lain, lalu memastikan bahwa suara langkah di luar bukan tanda pengawas datang memeriksa tempat tidur.
 
-## Sistem Kultivasi dan Identitas Bela Diri Qian
+Tidak ada yang memanggil namanya.
 
-Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Sirkulasi Tanpa Pusat adalah rancangan kerja sistem pascadantian. Rancangan Jaringan Simpul 18 simpul dan enam jenjang telah ditarik dari jalur aktif. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md) dan [rancangan Sirkulasi Tanpa Pusat serta konflik Jianghu](./09-sirkulasi-dan-konflik-jianghu.md).
+Ia menurunkan kaki dari ranjang. Telapak kanan terasa kaku di balik balutan. Rasa nyeri tidak setajam beberapa hari sebelumnya, tetapi kulit di dekat pangkal ibu jari masih tertarik setiap kali ia mengepalkan tangan. Ia membuka jari satu demi satu, kemudian menghentikannya sebelum rasa sakit meningkat.
 
+Di tempat budak, ia terbiasa bangun sebelum orang lain agar tidak mendapat pekerjaan tambahan. Kebiasaan itu belum hilang hanya karena tanda kayu di balik bajunya kini menyebutnya murid luar.
 
-Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik tidak boleh muncul atau matang tanpa proses dan prasyarat yang telah dibangun.
+Qian melipat selimut, merapikan alas tidur, lalu menyimpan sisa roti yang belum dimakannya ke dalam kain kecil. Ia baru menyadari tindakannya setelah simpul kain itu selesai diikat. Di tempat ini, makanan tidak akan dirampas hanya karena ia menyimpannya untuk nanti.
 
+Ia meletakkan bungkusan itu kembali di dekat ranjang.
 
-## Perubahan kronologi pascaturnamen
+Di seberang ruangan, seorang pemuda sudah duduk sambil mengikat tali sepatunya. Tubuhnya sedang, wajahnya bulat, dan rambut hitamnya terlepas dari ikatan sehingga beberapa helai jatuh di dekat telinga. Ketika ia menarik tali sepatu, tampak bekas luka kecil di punggung tangan kanannya.
 
-Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Qian bertemu Xie San pada Bab 330. Outline Era 8 Bab 331–530 yang lama telah ditarik dari jalur aktif. Struktur baru mengembangkan Sirkulasi Tanpa Pusat dan konflik Sumpah Batu Hitam di Kota Yanshui; belum dipecah menjadi bab dan mengikuti dokumen `09-sirkulasi-dan-konflik-jianghu.md`.
+Pemuda itu melirik bungkusan roti di dekat ranjang Qian.
 
+“Kamu bangun lebih awal.”
 
-## Status Era 6
+Qian menoleh. “Aku belum terbiasa tidur selama orang lain masih bergerak.”
 
-Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat. Fokusnya adalah akses terbatas Qian ke Manual Inti, kegagalan penerapan prinsip napas-bilah, kekalahan yang menjaga skala kemampuan, motivasi Luo Tian yang tumbuh melalui jalur resmi, serta sistem pencatatan dan penjagaan yang berlapis. Belum ada pencurian, pembunuhan, fitnah, atau penghancuran dantian. Era 7 kini diperluas menjadi Bab 261–330. Outline membangun bantuan Zhao Wenliang dan Peng Lu, manipulasi dokumen, pencurian, pembunuhan Wei, penyelidikan Qian, sidang, penghancuran dantian pada Bab 322, pelarian, dan pertemuan Xie San. Era 8 dimulai pada Bab 331.
+Pemuda itu mengencangkan simpul sepatunya. “Kalau begitu, kamu akan selalu bangun lebih awal di sini. Separuh penghuni bangunan ini sudah berada di halaman sebelum lonceng pertama.”
 
+Qian tidak menjawab. Ia mengambil kain untuk membersihkan debu dari tanda kayunya.
 
-## Status Era 7
+Pemuda itu berdiri. “Namaku Tang Mu. Ranjangku di sebelah sana.”
 
-Era 7 telah diperluas dari 60 menjadi 70 bab (Bab 261–330). Luo Tian memperoleh akses lanjutan terbatas, merekrut Zhao Wenliang untuk manipulasi salinan administrasi dan Peng Lu untuk pengalihan patroli, lalu mencuri Manual Inti dan membunuh Wei Jingshan ketika aksinya terbongkar. Tuduhan terhadap Qian menggunakan bukti yang saling menguatkan secara semu tetapi tetap memiliki celah. Qian menyelidiki dan membantah, namun Pemimpin Sekte memilih melindungi putranya. Dantian Qian dihancurkan permanen pada Bab 322; ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai pada Bab 331. Bila penulisan naskah membutuhkan ruang lebih besar, rentang ini dapat diperpanjang lagi.
+“Chen Qian.”
 
+“Aku tahu. Namamu tertulis di papan pembagian tempat.”
 
-## Prinsip tempo, build-up, dan revisi terbuka
+Tang menunjuk ke rak kayu panjang dekat pintu. Beberapa pedang latihan tersusun pada bagian atas, sedangkan bagian bawah dipenuhi tongkat pendek, kain pelapis, dan perlengkapan perawatan.
 
-Tidak ada bagian cerita yang wajib dipertahankan hanya karena pernah disebut kanon. Kualitas cerita dan pengalaman pembaca lebih penting daripada keterikatan pada rancangan lama. Semua era, tokoh, konflik, teknik, hasil pertarungan, dan perkembangan kultivasi dapat direvisi setelah evaluasi dramatik.
+“Kalau kamu membawa perlengkapan sendiri, jangan meletakkannya di rak paling atas. Itu tempat senjata latihan yang dipakai bergiliran. Perlengkapan pribadi disimpan di kotak bawah.”
 
-Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untuk peralihan Wuxia ke Xianxia. Era dan arc adalah alat bantu yang boleh diperpanjang, dipersingkat, dipecah, digabung, atau dirombak. Peristiwa besar harus menunggu motivasi, informasi, konflik, kemampuan, dan konsekuensi yang cukup. Novel berakhir ketika konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang layak, bukan ketika mencapai angka tertentu. Roadmap menjadi panduan yang terus diperbarui, bukan jadwal kaku.
+Qian melihat rak itu. “Tidak ada tanda pembatas.”
 
-**Catatan status:** outline lama Era 8 Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian telah ditarik dari jalur aktif. Arah pengganti adalah Sirkulasi Tanpa Pusat dan konflik Sumpah Batu Hitam; rincian ada di `09-sirkulasi-dan-konflik-jianghu.md`. Outline bab baru belum ditetapkan.
+“Memang tidak ada. Pengurus hanya menjelaskan aturan itu kepada penghuni baru kalau sempat.” Tang mengambil sebuah kain pelapis dari kotak bawah. “Kalau kamu meletakkan barang di atas, orang yang mendapat giliran pertama akan memindahkannya. Kalau barangmu rusak, pengurus tidak akan mencari tahu siapa yang memindahkan.”
 
+Qian memindahkan kain kecil miliknya ke kotak bawah.
 
-## Status prosa Era 2 — Bab 8–14
+“Terima kasih.”
 
-Prosa Era 2 telah berlanjut sampai Bab 14 dalam `41-prosa-pembuka-era2.md`. Bab 14, **“Napas yang Tidak Seirama”**, memperkenalkan latihan metode kultivasi resmi Lingjian: Qian merasakan aliran qi sesaat tetapi belum mampu mempertahankan sirkulasi. Ketidakstabilan diperlakukan sebagai kendali awal yang belum matang; Meridian Tiga Arus belum dikenali. Telapak kanan tetap dalam pemulihan, tidak ada qi tempur, dan bahan pembantu kultivasi belum diberikan kepada Qian. Audit pembacaan internal tersedia di [47-audit-pembacaan-prosa-era2-bab14.md](./47-audit-pembacaan-prosa-era2-bab14.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–14 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Tang mengangkat bahu. “Aku hanya tidak ingin ada keributan sebelum latihan. Kalau ada orang yang mengadu karena rak penuh, giliran kita juga bisa terlambat.”
 
+Ia mengikat kembali rambutnya, tetapi simpulnya tidak rapi. Tang tampak lebih memperhatikan apakah sepatu dan perlengkapannya siap daripada penampilannya sendiri.
 
-## Status prosa Era 2 — Bab 8–15
+“Kamu sudah tahu jadwal?” tanyanya.
 
-Prosa Era 2 kini berlanjut sampai Bab 15 dalam `41-prosa-pembuka-era2.md`. Bab 15, **“Langkah dan Tarikan Napas”**, menguji koordinasi napas biasa dengan perpindahan berat dan perubahan arah. Ini bukan sirkulasi qi saat bergerak: Qian belum menggunakan qi untuk memperkuat gerak dan masih melakukan kesalahan pijakan. Telapak kanan tetap dalam pemulihan dan ia belum kembali menggunakan pedang. Audit pembacaan internal tersedia di [48-audit-pembacaan-prosa-era2-bab15.md](./48-audit-pembacaan-prosa-era2-bab15.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–15 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+“Belum.”
 
-## Status prosa Era 2 — Bab 8–16
+“Lonceng pertama untuk berkumpul. Setelah itu pengajaran di halaman timur. Senjata latihan dibagikan di sana. Jangan mengambilnya sendiri dari rak ini.”
 
-Prosa Era 2 kini berlanjut sampai Bab 16 dalam `41-prosa-pembuka-era2.md`. Bab 16, **“Giliran yang Diperebutkan”**, memindahkan tekanan dari latihan koordinasi berulang ke perebutan akses ruang latihan yang terbatas. Pemeriksaan tabib mengizinkan genggaman ringan dan penggunaan pedang kayu singkat tanpa benturan; Qian mendapat kesempatan terbatas setelah mengajukan permintaan yang tidak mengambil giliran kelompok lain. Pengumuman pengamatan latihan berpasangan membuka jalur perkembangan berikutnya, tetapi Qian belum otomatis terpilih. Audit pembacaan internal tersedia di [49-audit-pembacaan-prosa-era2-bab16.md](./49-audit-pembacaan-prosa-era2-bab16.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–16 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Qian mengangguk.
 
-## Status prosa Era 2 — Bab 8–19
+Tang memandang balutan di tangan kanannya. “Kamu belum boleh memakai pedang?”
 
-Prosa Era 2 kini berlanjut sampai Bab 19 dalam `41-prosa-pembuka-era2.md`. Bab 19, **“Sebelum Bilah Diangkat”**, memindahkan Qian ke tugas pemeriksaan sasaran dan ruang latihan di bawah pengawasan Sun Ke. Qian mengenali tanda pergeseran penyangga dan pasak yang menonjol, tetapi Sun Ke yang mengonfirmasi retakan sambungan serta menemukan tali pengikat yang luput dari pengamatan Qian. Dua sasaran ditutup sementara dan jadwal latihan harus diatur ulang. Qian hanya melaporkan; ia tidak memiliki kewenangan memperbaiki atau memindahkan perlengkapan. Audit pembacaan internal tersedia di [52-audit-pembacaan-prosa-era2-bab19.md](./52-audit-pembacaan-prosa-era2-bab19.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–19 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+“Tabib belum mengizinkan genggaman kuat.”
 
-## Status prosa Era 2 — Bab 8–20
+“Kalau begitu, jangan memaksakan diri. Pengajar Han tidak suka murid yang mengabaikan batas latihan. Ia akan menghentikanmu di depan semua orang.”
 
-Prosa Era 2 kini berlanjut sampai Bab 20 dalam `41-prosa-pembuka-era2.md`. Bab 20, **“Tanda yang Tidak Menjawab”**, menghubungkan tugas pemeriksaan internal dengan urusan Balai Tugas. Qian hanya mengantar laporan dan menyampaikan permintaan perlengkapan isyarat; ia belum menyelidiki pos penanda atau memperoleh izin lapangan. Gangguan pada pos di jalur lama menuju Qinghe masih belum diketahui penyebabnya. Fang Jichuan diperkenalkan dalam persiapan pemeriksaan, sementara Tang Mu mulai mempertimbangkan kepentingan jalur dagang keluarganya. Audit pembacaan internal tersedia di [53-audit-pembacaan-prosa-era2-bab20.md](./53-audit-pembacaan-prosa-era2-bab20.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–20 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Qian mengamati wajah Tang. Tidak ada ejekan dalam ucapannya. Pemuda itu hanya menyampaikan hal yang menurutnya perlu diketahui agar kegiatan pagi berjalan lancar.
 
+“Kamu sudah lama menjadi murid luar?” tanya Qian.
 
-## Status prosa Era 2 — Bab 8–21
+“Dua tahun.”
 
-Prosa Era 2 kini berlanjut sampai Bab 21 dalam `41-prosa-pembuka-era2.md`. Bab 21, **“Jalan yang Berubah”**, memperlihatkan dampak awal gangguan pos penanda: pengiriman ke jalur lama menuju Qinghe ditunda, jalur selatan lebih padat, dan Tang Mu memilih tugas pengantaran dengan upah lebih kecil tetapi rute yang jelas. Song Jue diperkenalkan sebagai kurir non-petarung yang menyampaikan kabar secara hati-hati; ia belum hilang atau ditangkap. Qian hanya mencocokkan nomor perlengkapan berdasarkan daftar dan belum mendapat izin tugas lapangan. Audit pembacaan internal tersedia di [54-audit-pembacaan-prosa-era2-bab21.md](./54-audit-pembacaan-prosa-era2-bab21.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–21 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+“Apakah kamu sering mendapat tugas luar?”
 
+“Belum sering. Aku lebih banyak belajar dan membantu mengurus perlengkapan.” Tang merapikan ikatan rambutnya sekali lagi. “Keluargaku berdagang kecil-kecilan di sekitar wilayah ini. Aku ingin mendapat bayaran dari tugas luar, tetapi aku juga perlu tahu jalur mana yang masih bisa dilewati pedagang.”
 
-## Status prosa Era 2 — Bab 8–22
+Qian tidak menanyakan lebih jauh. Ia tidak tahu apa pun tentang keluarga pedagang atau jalur perdagangan. Ia juga tidak memiliki alasan untuk berpura-pura mengerti.
 
-Prosa Era 2 kini berlanjut sampai Bab 22 dalam `41-prosa-pembuka-era2.md`. Bab 22, **“Angka yang Tidak Bertemu”**, membawa gangguan jalur Qinghe ke tahap pemeriksaan operasional: catatan keberangkatan menyebut tiga peti perlengkapan, sedangkan tanda terima hanya mencatat dua. Balai Tugas mulai membentuk kelompok pemeriksaan dengan Zhou Liang sebagai penanggung jawab dan Fang Jichuan sebagai pendamping lapangan. Qian dipertimbangkan sebagai pencatat karena ketelitian dan kepatuhannya pada batas kewenangan, tetapi belum dipilih atau mendapat izin berangkat. Pemeriksaan kondisi telapak kanan dan persetujuan tugas masih diperlukan. Audit pembacaan internal tersedia di [55-audit-pembacaan-prosa-era2-bab22.md](./55-audit-pembacaan-prosa-era2-bab22.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–22 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Tang mengambil botol air dari dekat ranjang. “Kalau sudah siap, kita berangkat. Aku tidak mau kehilangan tempat di barisan hanya karena menunggu orang lain.”
 
+Mereka keluar bersama penghuni lain.
 
-## Status prosa Era 2 — Bab 8–23
+Halaman timur telah dipenuhi murid luar. Sebagian melakukan peregangan, sebagian mengikat pelindung lengan, dan beberapa orang menguji keseimbangan dengan mengangkat pedang kayu. Suara bilah latihan yang saling beradu terdengar dari halaman sebelah.
 
-Prosa Era 2 kini berlanjut sampai Bab 23 dalam `41-prosa-pembuka-era2.md`. Bab 23, **“Jejak pada Tanda Terima”**, menguji kemampuan Qian melalui pencocokan dokumen dan lintasan pengamatan. Ia berhasil memisahkan fakta dari dugaan, tetapi keliru menilai relevansi nomor dokumen dan posisi satu tanda; kesalahan dikoreksi melalui buku penerimaan asli dan patokan ruang. Tabib menyatakan perjalanan singkat mungkin dilakukan dengan jeda dan tangan kanan bebas, tetapi Qian tidak boleh membawa beban atau menahan benturan. Ia belum dipilih dan belum mendapat izin tugas luar. Audit pembacaan internal tersedia di [56-audit-pembacaan-prosa-era2-bab23.md](./56-audit-pembacaan-prosa-era2-bab23.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–23 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Qian berdiri di bagian belakang barisan. Ia tidak memilih tempat itu karena ingin bersembunyi, melainkan karena belum tahu di mana seharusnya ia berdiri.
 
+Tang mengambil posisi beberapa langkah di sebelahnya.
 
-## Status prosa Era 2 — Bab 8–24
+“Barisan di sini dibagi berdasarkan kelompok latihan,” katanya pelan. “Hari pertama biasanya pengajar akan memindahkan murid yang salah tempat.”
 
-Prosa Era 2 kini berlanjut sampai Bab 24 dalam `41-prosa-pembuka-era2.md`. Bab 24, **“Nama di Bawah Keputusan”**, menetapkan Qian sebagai pembantu pencatatan untuk satu pemeriksaan luar dengan persetujuan Gu Shouyuan dan pembatasan tegas: tidak membawa muatan, tidak memeriksa tanda sendirian, tidak bertarung, serta wajib mundur jika diperintahkan atau telapak memburuk. Zhou Liang memimpin kelompok, Fang Jichuan mendampingi, Luo Peng dan Wei Shun menjaga sisi kelompok, dan petugas perlengkapan mengurus muatan. Keterangan pengemudi kedua mengarahkan pencarian peti ketiga ke pos timbang lama setelah seseorang menunjukkan surat pemindahan yang belum diverifikasi. Keberangkatan dijadwalkan dua hari kemudian; kelompok belum berangkat. Audit pembacaan internal tersedia di [57-audit-pembacaan-prosa-era2-bab24.md](./57-audit-pembacaan-prosa-era2-bab24.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–24 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Qian memperhatikan orang-orang di sekitarnya. Ada yang memandang balutan di tangan kanannya, ada yang melihat tanda kayu di pinggangnya, tetapi tidak seorang pun mendekat untuk bertanya. Ia mengenali tatapan yang menilai. Tatapan itu tidak sama dengan pengawasan para mandor, tetapi ia belum tahu apa yang akan dilakukan orang-orang ini setelah menilainya.
 
+Lonceng berbunyi.
 
-## Status prosa Era 2 — Bab 8–25
+Percakapan berhenti. Seorang lelaki berjalan memasuki halaman dengan pedang latihan kayu di tangan. Rambutnya mulai memutih di pelipis, tubuhnya tegap, dan bekas luka tipis terlihat di bawah telinga kanannya. Jubah pengajar kelabu gelapnya terikat rapi. Ia berdiri di depan barisan tanpa perlu meninggikan suara.
 
-Prosa Era 2 kini berlanjut sampai Bab 25 dalam `41-prosa-pembuka-era2.md`. Bab 25, **“Di Luar Gerbang”**, mengawali tugas luar Qian. Kelompok Zhou Liang berangkat dua hari setelah keputusan penugasan, mengikuti pembagian posisi dan batas medis Qian. Dalam perjalanan, Qian mulai melihat kehidupan di luar Lingjian: pasar, kusir, pengangkut, dan rumah singgah yang tidak berpusat pada sekte. Ia mencatat keterangan seorang kusir yang berbalik sebelum pos timbang, sehingga keterangannya tidak dianggap sebagai bukti tentang keadaan pos tersebut. Kelompok mencapai rumah singgah pertama; pos timbang lama belum diperiksa. Pangkal ibu jari Qian mulai kaku setelah menulis dan ia diminta beristirahat. Audit pembacaan internal tersedia di [58-audit-pembacaan-prosa-era2-bab25.md](./58-audit-pembacaan-prosa-era2-bab25.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–25 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Qian mengenalinya. Lelaki itu pernah menghentikan bentrokan di halaman latihan ketika ia masih berstatus budak.
 
+“Pengajar Han,” bisik Tang.
 
-## Status prosa Era 2 — Bab 8–26
+Han Zhenyu meletakkan pedang kayu di atas meja rendah.
 
-Prosa Era 2 kini berlanjut sampai Bab 26 dalam `41-prosa-pembuka-era2.md`. Bab 26, **“Pos Timbang yang Tidak Kosong”**, membawa kelompok ke pos timbang lama yang masih digunakan warga tiga desa. Zhou harus meminta izin dan menerima batas pemeriksaan; Nyonya He memperlihatkan buku penerimaan, tetapi lembar harian pada tanggal yang dicari tidak tersedia. Qian mengetahui bahwa tanda dua garis silang berarti pemindahan ke kendaraan lain, bukan penerimaan akhir. Keterangan Xu Da tentang orang yang pernah bertanya soal penitipan peti tidak cocok waktunya dan tidak membuktikan peti Lingjian pernah berada di sana. Peti ketiga belum ditemukan. Saat kembali, kelompok melihat bekas roda baru dekat saluran air, tetapi asal dan tujuannya belum diketahui. Audit pembacaan internal tersedia di [59-audit-pembacaan-prosa-era2-bab26.md](./59-audit-pembacaan-prosa-era2-bab26.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–26 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+“Nama saya Han Zhenyu. Sebagian dari kalian sudah pernah mengikuti pelajaran saya. Bagi yang baru masuk, dengarkan aturan yang sama dengan murid lain.”
 
+Tatapannya bergerak sepanjang barisan. Ketika melewati Qian, ia berhenti sesaat pada balutan telapak kanan, lalu beralih tanpa komentar.
 
-## Status prosa Era 2 — Bab 8–27
+“Pelajaran pedang bukan dimulai dari seberapa keras kalian mengayunkan bilah. Orang yang tidak mampu menjaga pijakan akan kehilangan keseimbangan sebelum pedangnya mencapai sasaran. Orang yang tidak mampu mengendalikan jarak akan membuka tubuhnya sendiri. Kalian akan mempelajari Tiga Belas Tebasan Dasar Lingjian melalui urutan yang ditetapkan Balai Pengajaran. Itu kurikulum resmi murid luar. Jangan menganggapnya sebagai tiga belas cara untuk menebas tanpa berpikir.”
 
-Prosa Era 2 kini berlanjut sampai Bab 27 dalam `41-prosa-pembuka-era2.md`. Bab 27, **“Jejak yang Tidak Menunjuk”**, menilai bekas roda baru tanpa mengaitkannya secara prematur dengan peti ketiga. Jejak terputus pada kerikil dan tidak dapat dibandingkan karena ukuran roda gerobak pengiriman belum tersedia. Kelompok memeriksa jalur setapak di sisi kebun dengan izin pemiliknya; jalur itu hanya dapat dilalui pejalan kaki. Zhou memutuskan meninggalkan gerobak dan muatan di rumah singgah, dijaga Wei Shun dan petugas perlengkapan, sementara Zhou, Fang, Qian, dan Luo Peng melanjutkan menuju pos penanda dengan berjalan kaki. Permintaan pencarian lembar harian dan ukuran roda dikirim ke Balai Tugas melalui pembawa pesan. Pos penanda belum diperiksa. Audit pembacaan internal tersedia di [60-audit-pembacaan-prosa-era2-bab27.md](./60-audit-pembacaan-prosa-era2-bab27.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–27 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Han mengambil pedang kayu dan berdiri dengan kaki terbuka selebar bahu. Ia memiringkan ujung bilah, menggeser kaki belakang, lalu memindahkan berat tubuh ke depan. Gerakannya tidak tergesa-gesa. Bilah bergerak dari sisi kanan, melewati garis tengah, dan berhenti pada ketinggian dada.
 
+“Perhatikan kaki terlebih dahulu.”
 
-## Status prosa Era 2 — Bab 8–28
+Ia mengulang gerakan itu.
 
-Prosa Era 2 kini berlanjut sampai Bab 28 dalam `41-prosa-pembuka-era2.md`. Bab 28, **“Tiang yang Tidak Memberi Tanda”**, membawa kelompok ke pos penanda melalui jalur kebun dengan izin pemiliknya. Mereka menemukan dua papan penanda menggantung miring, satu pasak pengunci tidak berada di tempatnya, serta tali cabang yang aus dan terurai. Fang memastikan perangkat tidak dapat mengirim tanda dengan benar, tetapi tidak dapat menentukan kapan atau mengapa kerusakan terjadi. Penjaga tidak ditemukan. Pemilik kebun menyebut nama penjaga, Han Du, dan hanya menyatakan pernah melihatnya membawa gulungan tali ke arah bukit; tujuan gulungan itu tidak diketahui. Zhou dan Fang memeriksa jalan menurun sampai titik yang masih terlihat, tanpa mencapai dusun atau mengikuti jejak yang tidak jelas. Qian tetap mencatat dari tempat aman bersama Luo Peng. Gerobak dan muatan tetap dijaga Wei Shun serta petugas perlengkapan di rumah singgah. Audit pembacaan internal tersedia di [61-audit-pembacaan-prosa-era2-bab28.md](./61-audit-pembacaan-prosa-era2-bab28.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–28 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+“Berat tubuh berpindah sebelum bilah mencapai garis serang. Jika kalian menggerakkan tangan lebih dahulu, bahu akan tertarik dan pijakan menjadi terlambat. Kalian mungkin masih dapat mengenai sasaran, tetapi tubuh kalian akan terbuka.”
 
+Han memperagakan gerakan yang sama dari sisi berbeda. Kali ini ia tidak meneruskan tebasan. Ia menghentikan bilah di tengah lintasan, menarik kaki depan, lalu kembali ke posisi semula.
 
-## Status prosa Era 2 — Bab 8–29
+“Jangan menghafal bentuk luarnya saja. Gerakan yang sama dapat berubah akibat jarak, arah lawan, dan keadaan tubuh kalian.”
 
-Prosa Era 2 kini berlanjut sampai Bab 29 dalam `41-prosa-pembuka-era2.md`. Bab 29, **“Orang yang Membawa Gulungan Tali”**, membawa kelompok menemui kepala dusun Li Shun melalui jalur resmi dan berbicara dengan penjaga pos Han Du di hadapan pengurus setempat. Han Du mengakui melepas pasak yang retak empat hari sebelumnya dan membawanya ke bengkel Duan Kui sebagai contoh ukuran. Ia mengambil tali pengganti dari gudang dan membawanya ke pos pada hari sebelum pemeriksaan, tetapi belum memasangnya. Duan Kui menunjukkan pasak lama yang retak; penggantinya belum dibuat karena bahan yang dibawa tidak sesuai. Temuan ini menjelaskan hilangnya pasak, tetapi belum menjelaskan kondisi tali cabang yang aus. Li Shun berencana memberi peringatan sementara kepada pengguna jalur utara. Zhou mengirim laporan kepada Balai Tugas melalui pembawa pesan; belum ada balasan. Qian tetap bertugas mencatat, sementara gerobak dan muatan dijaga Wei Shun serta petugas perlengkapan di rumah singgah. Audit pembacaan internal tersedia di [62-audit-pembacaan-prosa-era2-bab29.md](./62-audit-pembacaan-prosa-era2-bab29.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–29 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Ia menyerahkan pedang kayu kepada seorang murid senior untuk memperagakan urutan berikutnya. Murid itu mengulang gerakan Han dengan lebih cepat. Ujung bilahnya berhenti beberapa jari dari sasaran kayu.
 
+Qian mengikuti pergerakan kaki, pinggang, bahu, lalu pergelangan tangan. Ia mengingat urutannya tanpa kesulitan. Pada saat yang sama, ia melihat sesuatu yang tidak disebutkan Han: tumit belakang murid itu terangkat sedikit lebih awal daripada saat Han memperagakan gerakan. Perbedaan itu membuat tubuh murid tersebut condong lebih jauh.
 
-## Status prosa Era 2 — Bab 8–30
+“Siapa yang dapat menjelaskan perbedaannya?” tanya Han.
 
-Prosa Era 2 kini berlanjut sampai Bab 30 dalam `41-prosa-pembuka-era2.md`. Bab 30, **“Peringatan di Jalan Utara”**, memperlihatkan dampak praktis pos penanda yang tidak berfungsi. Kepala dusun Li Shun mengatur pemasangan papan peringatan sementara pada dua percabangan dan pemeriksaan harian oleh warga; peringatan tidak menyatakan seluruh jalan ditutup atau aman. Duan Kui memeriksa tali tanpa menggerakkan perangkat dan melihat keausan bertahap serta bekas gesekan pada satu sisi pemandu, tetapi tidak memastikan penyebab tunggal. Satu gerobak warga diarahkan ke jalur bawah setelah pengemudinya melihat peringatan. Pasak lama masih berada di bengkel, tali belum diganti, dan perangkat tetap tidak boleh digunakan. Zhou mengirim laporan tambahan kepada Balai Tugas melalui pembawa pesan yang berangkat pagi berikutnya; belum ada balasan. Gerobak Lingjian tetap dijaga Wei Shun dan petugas perlengkapan di rumah singgah. Peti ketiga dan lembar harian yang hilang belum ditemukan. Audit pembacaan internal tersedia di [63-audit-pembacaan-prosa-era2-bab30.md](./63-audit-pembacaan-prosa-era2-bab30.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–30 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+Beberapa murid mengangkat tangan. Han menunjuk seorang pemuda di barisan depan.
+
+“Gerakannya lebih cepat,” jawab pemuda itu.
+
+“Itu akibatnya. Apa yang berubah?”
+
+Pemuda itu terdiam.
+
+Han menunjuk murid senior yang memegang pedang. “Ulangi. Kali ini perlahan.”
+
+Murid itu melakukannya.
+
+“Tumit belakang terangkat sebelum berat tubuh berpindah sepenuhnya,” kata seseorang.
+
+Han mengangguk. “Benar. Akibatnya, tubuh kehilangan tumpuan. Sekarang, siapa yang melihat hal lain?”
+
+Qian menatap kaki murid itu sekali lagi.
+
+“Pinggangnya ikut berputar lebih awal,” katanya.
+
+Han memandangnya. “Namamu?”
+
+“Chen Qian.”
+
+“Sampaikan pengamatanmu.”
+
+“Ketika tumit belakang terangkat, pinggangnya sudah mulai berputar. Bahunya mengikuti lebih cepat daripada perpindahan berat tubuh. Karena itu, bilah terlihat cepat, tetapi tubuhnya tidak memiliki tumpuan yang cukup.”
+
+Han tidak langsung menjawab. Ia meminta murid senior itu mengulang gerakan Han, kemudian mengulang gerakannya sendiri.
+
+“Pengamatanmu pada urutan gerak benar,” katanya. “Tetapi jangan menyimpulkan bahwa setiap putaran pinggang berarti serangan akan dilepaskan. Gerakan dapat dihentikan, diubah, atau digunakan untuk memancing reaksi. Kamu melihat bagian yang terjadi. Kamu belum mengetahui apa yang akan dilakukan lawan sesudahnya.”
+
+Qian menerima koreksi itu tanpa membantah.
+
+“Apakah kamu pernah mempelajari pedang?” tanya Han.
+
+“Belum, Pengajar.”
+
+“Dari mana kamu mengenali perpindahan berat?”
+
+“Pekerjaan dan latihan tubuh yang pernah saya lakukan. Saya memperhatikan cara orang menjaga keseimbangan.”
+
+Han mengangguk tipis. “Memperhatikan bukan hal yang buruk. Namun, apa yang kamu lihat belum tentu dapat kamu lakukan. Ingat perbedaan itu.”
+
+Han kemudian membagi murid ke dalam kelompok kecil. Mereka diminta mengambil posisi dasar tanpa senjata. Setiap orang harus mengatur jarak kaki, menekuk lutut secukupnya, menjaga punggung, dan memindahkan berat tubuh tanpa mengangkat tumit terlalu cepat.
+
+Qian mengikuti instruksi.
+
+Pada gerakan pertama, ia menempatkan kaki terlalu rapat. Pada gerakan kedua, lututnya menegang. Ia memperbaiki posisi setelah melihat murid di depannya, tetapi Han berjalan mendekat sebelum ia sempat mengulang.
+
+“Kaki kanan sedikit ke luar. Jangan kunci lutut.”
+
+Qian mengubah posisi.
+
+“Punggungmu terlalu condong. Jika kamu bergerak dari sini, kamu akan kehilangan keseimbangan saat harus mundur.”
+
+Qian memperbaiki punggungnya. Ia dapat merasakan perbedaan tekanan pada telapak kaki. Gerakan itu tampak sederhana ketika Han memperagakannya, tetapi mempertahankan posisi sambil memindahkan berat tubuh membutuhkan kendali yang belum ia miliki.
+
+Han melihat balutan di telapak kanannya.
+
+“Kamu belum mendapat izin menggunakan pedang?”
+
+“Belum, Pengajar.”
+
+“Jangan mengambil senjata latihan. Ikuti gerak tanpa bilah sampai tabib mengizinkan genggaman. Kamu tidak mendapat pengecualian dari pelajaran, tetapi kamu juga tidak boleh memperparah cedera demi mengejar murid lain.”
+
+“Baik, Pengajar.”
+
+Han melanjutkan pemeriksaan ke murid berikutnya.
+
+Qian tetap berada di tempatnya. Ia tidak merasa diperlakukan istimewa. Han hanya menetapkan batas yang harus ia patuhi, sama seperti batas yang berlaku bagi murid lain.
+
+Ketika pelajaran berpindah ke urutan tebasan pertama, murid-murid mengambil pedang kayu. Qian berdiri di sisi barisan dan mengamati. Han memperagakan perpindahan dari posisi bertahan ke tebasan mendatar, lalu kembali ke posisi semula. Gerakannya terdiri dari beberapa bagian yang saling menyambung. Qian dapat mengingatnya setelah beberapa kali melihat.
+
+Namun, ketika ia mencoba menggerakkan kaki tanpa pedang, tubuhnya tidak mengikuti urutan yang telah ia simpan dalam ingatan. Kaki depan bergerak terlalu jauh. Pinggangnya berputar terlambat. Bahunya menegang sebelum berat tubuh berpindah.
+
+Ia berhenti.
+
+Han melihatnya dari ujung barisan. “Apa yang terjadi?”
+
+“Urutannya dapat saya ingat, tetapi gerakan tubuh saya terlambat.”
+
+“Jangan memaksa kecepatan. Ulangi hanya perpindahan kaki.”
+
+Qian kembali ke posisi awal.
+
+Ia melakukannya sekali. Kemudian sekali lagi. Pada pengulangan ketiga, pijakannya lebih stabil, tetapi ia masih belum dapat menyambungkan gerakan kaki dengan putaran pinggang.
+
+“Cukup,” kata Han. “Jangan menambah pengulangan ketika bentuk gerakan mulai rusak.”
+
+Qian menghentikan latihan.
+
+Di sebelahnya, Tang menyelesaikan urutan dasar dengan gerakan yang belum sempurna, tetapi jauh lebih lancar daripada Qian. Ia tidak menoleh untuk mengejek. Setelah meletakkan pedang kayu, ia hanya mengusap keringat di pelipis.
+
+“Pelajaran pertama memang begini,” katanya saat barisan dibubarkan. “Besok bagian yang sama mungkin diulang.”
+
+Qian melihat pedang kayu yang dikembalikan ke rak. “Kamu tidak bosan mengulanginya?”
+
+“Kalau gerakanku masih salah, mengulanginya lebih berguna daripada berpura-pura sudah bisa.” Tang memasang kembali tali rambutnya yang terlepas. “Aku juga belum menguasai semua urutan.”
+
+Qian menatap telapak kanannya. Balutan itu masih bersih, tetapi rasa kaku di dekat ibu jari belum hilang.
+
+“Aku bisa mengingat gerakannya,” katanya.
+
+Tang mengikuti arah pandangnya. “Itu belum membuat tanganmu mampu memegang pedang.”
+
+“Aku tahu.”
+
+“Kalau begitu, jangan terburu-buru.”
+
+Tang mengambil perlengkapannya dan berjalan menuju tempat penyimpanan. Ia tidak menunggu Qian.
+
+Qian tetap berdiri beberapa saat di tepi halaman. Di hadapannya, beberapa murid mengulang tebasan mendatar. Ada yang mengangkat bahu terlalu tinggi. Ada yang melangkah terlalu jauh. Ada pula yang mengayunkan bilah dengan cepat, tetapi kehilangan keseimbangan saat harus kembali bertahan.
+
+Ia dapat melihat kesalahan-kesalahan itu.
+
+Ia juga dapat mengingat cara Han memperbaikinya.
+
+Namun, ketika ia menggerakkan kaki sendiri, tubuhnya masih terlambat mengikuti apa yang dipahami pikirannya. Telapak kanan yang belum pulih menambah batas lain yang tidak dapat ia singkirkan dengan mengamati.
+
+Qian mengambil napas, lalu kembali ke posisi dasar tanpa mengangkat pedang.
+
+Hari pertamanya sebagai murid luar tidak memberinya satu jurus pun. Ia bahkan belum diizinkan menggenggam senjata latihan. Namun, kini ia mengetahui apa yang harus dipelajari lebih dahulu: bukan cara menebas lebih keras, melainkan cara menjaga tubuh agar tetap seimbang ketika bilah bergerak.
+
+Ia mengulang perpindahan kaki sekali lagi.
+
+Kali ini tumit belakangnya tidak terangkat terlalu cepat.
+
+Gerakannya masih lambat, tetapi ia tidak kehilangan keseimbangan.
+
+Itu belum cukup untuk disebut kemajuan besar. Untuk hari pertama, ia hanya memperoleh satu gerakan yang sedikit lebih benar daripada sebelumnya.
+
+
+## Bab 9 — Genggaman yang Belum Pulih
+
+Pagi berikutnya, Qian datang ke ruang perawatan sebelum lonceng latihan.
+
+Ia tidak datang karena rasa sakitnya bertambah. Ia datang karena kemarin Han Zhenyu melarangnya menggunakan pedang sampai tabib memberi izin. Jika ia menunggu sampai pelajaran dimulai, ia mungkin harus kembali berdiri di sisi halaman tanpa dapat mengikuti latihan berpasangan.
+
+Ruang perawatan berada di bangunan rendah di belakang halaman timur. Bau ramuan pahit tercium dari pintu yang terbuka. Dua murid duduk di bangku panjang. Seorang di antaranya menahan kain pada siku, sedangkan yang lain membiarkan tabib memeriksa pergelangan kakinya.
+
+Qian menunggu sampai namanya dipanggil.
+
+Tabib yang memeriksanya adalah lelaki berusia sekitar lima puluh tahun dengan janggut tipis dan kuku yang selalu dipotong pendek. Ia mengenakan jubah cokelat pucat. Sebuah kotak kayu berisi jarum, kain bersih, dan beberapa botol ramuan diletakkan di sisi meja.
+
+“Buka balutanmu.”
+
+Qian melepaskan ikatan kain dengan tangan kiri. Balutan bagian luar terlepas, memperlihatkan luka di telapak kanan. Kulitnya sudah menutup, tetapi bagian dekat pangkal ibu jari masih merah dan sedikit menebal. Ketika Qian mencoba merenggangkan ibu jari dari telunjuk, gerakannya tertahan.
+
+Tabib memegang pergelangan tangannya dan memeriksa denyut nadi. Setelah itu ia menekan beberapa titik di sekitar pangkal ibu jari dan sisi telapak. Qian merasakan nyeri yang menjalar ke pergelangan ketika tekanan diberikan pada satu titik.
+
+“Bagian ini masih kaku,” kata tabib.
+
+“Apakah saya boleh memakai pedang latihan?”
+
+“Untuk gerakan tanpa benturan dan tanpa genggaman kuat, boleh. Untuk menahan serangan, memukul, atau berlatih lama, belum.”
+
+Qian memandang luka itu. “Berapa lama lagi?”
+
+“Tidak ada hitungan yang bisa saya janjikan. Kulit sudah menutup, tetapi jaringan di bawahnya belum pulih sepenuhnya. Jika kamu memaksakan genggaman, bagian ini dapat terbuka kembali. Kalau itu terjadi, pemulihannya akan lebih lama.”
+
+Tabib mengambil sebuah botol kecil. Ia menuangkan cairan ramuan ke kain, lalu membersihkan bagian yang masih merah. Setelah itu ia mengoleskan pasta hangat berwarna hijau gelap di sekitar pangkal ibu jari. Aroma pahitnya semakin kuat.
+
+“Ramuan ini membantu mengurangi bengkak dan menjaga aliran darah di sekitar luka. Jangan menganggapnya membuat tanganmu pulih seketika.”
+
+Ia menempelkan dua jari pada pergelangan Qian dan mengalirkan sedikit tenaga dalam. Kehangatan menyebar sampai ke pangkal ibu jari. Rasa kaku berkurang sesaat, tetapi ketika tabib meminta Qian menekuk jari, gerakannya tetap terbatas.
+
+“Coba genggam kain ini.”
+
+Tabib meletakkan gulungan kain di telapak Qian. Ia menutup jari perlahan. Pada tekanan ringan, ia masih dapat menahan gulungan itu. Ketika tabib meminta tekanan ditambah, nyeri muncul di pangkal ibu jari dan jari manisnya kehilangan kekuatan.
+
+“Berhenti. Itu batasmu sekarang.”
+
+Tabib membalut tangannya kembali, kali ini dengan lapisan kain yang lebih tipis agar jari-jarinya tetap dapat bergerak.
+
+“Jangan melepas balutan saat latihan. Jika rasa panas atau nyeri bertambah, hentikan gerakan. Datang lagi setelah pelajaran.”
+
+Qian mengangguk. “Saya mengerti.”
+
+“Tidak. Kamu baru mendengar. Mengerti berarti kamu berhenti ketika tanganmu memberi tanda.”
+
+Qian tidak menjawab.
+
+Tabib menutup kotak kayunya. “Kamu boleh mengikuti latihan dasar. Katakan kepada pengajar bahwa saya mengizinkan genggaman ringan, bukan latihan penuh.”
+
+Qian meninggalkan ruang perawatan dengan tangan kanan terbalut. Ia dapat menggerakkan jari lebih leluasa, tetapi belum mampu menutupnya dengan kuat. Izin itu memberinya kesempatan mengikuti latihan, bukan menghapus batas yang ada.
+
+Di halaman timur, murid-murid sudah dibagi menjadi beberapa kelompok. Pedang kayu dibagikan dari meja rendah. Han Zhenyu berdiri di dekat sasaran latihan dan memeriksa jarak antarkelompok.
+
+Tang Mu melihat Qian datang.
+
+“Tabib mengizinkanmu?”
+
+“Genggaman ringan. Tidak boleh menahan benturan.”
+
+Tang melihat balutannya. “Berarti kamu masih harus berhati-hati.”
+
+“Han akan menentukan latihannya.”
+
+Tang tidak menjawab. Ia mengambil dua pedang kayu dari meja dan menyerahkan salah satunya kepada Qian.
+
+Qian menerima pedang itu dengan tangan kiri, lalu memindahkannya ke tangan kanan. Berat kayu terasa ringan, tetapi bagian gagangnya menekan pangkal ibu jari. Ia menyesuaikan posisi jari tanpa mengepalkannya rapat.
+
+Han berjalan mendekat.
+
+“Tabib sudah memeriksa?”
+
+“Sudah, Pengajar. Saya diizinkan menggenggam ringan, tetapi tidak boleh menahan benturan.”
+
+“Jelaskan batas itu kepadaku.”
+
+Qian mengulang keterangan tabib.
+
+Han mengamati cara Qian memegang pedang. “Jari telunjukmu terlalu tegang. Longgarkan. Kamu tidak sedang menguji seberapa kuat tanganmu.”
+
+Qian mengendurkan genggaman.
+
+“Latihan hari ini bukan duel. Satu orang menyerang dengan satu gerakan yang telah ditentukan. Pasangannya menghindar atau mengubah posisi. Tidak ada yang menahan bilah dengan tangan atau pedang. Jika salah satu kehilangan kendali, hentikan gerakan.”
+
+Han menunjuk Tang. “Kalian berdua satu pasangan. Mulai dengan jarak dua langkah. Tang menyerang mendatar dari sisi kanan. Qian menggeser kaki ke luar garis serang, lalu kembali ke posisi awal. Lakukan perlahan.”
+
+Tang berdiri menghadap Qian. Ia mengangkat pedang kayu setinggi pinggang.
+
+“Siap?” tanyanya.
+
+Qian mengangguk.
+
+Tang menggerakkan kaki depan. Berat tubuhnya berpindah sedikit ke kanan. Bahunya belum bergerak, tetapi pinggangnya mulai berputar.
+
+Qian melihat perubahan itu. Ia menggeser kaki sebelum pedang Tang bergerak.
+
+Tang menghentikan gerakannya.
+
+“Kamu bergerak terlalu cepat,” kata Han.
+
+Qian kembali ke posisi awal.
+
+“Serangan belum dimulai,” lanjut Han. “Kamu melihat persiapan tubuhnya dan menganggap itu sebagai pelepasan serangan. Jangan memutuskan sebelum gerakan lawan benar-benar berjalan.”
+
+Qian menatap kaki Tang.
+
+“Ulangi,” kata Han.
+
+Tang kembali mengambil posisi. Kali ini ia tidak menggerakkan pinggang lebih dahulu. Ia mengangkat pedang sedikit, menurunkan bahu, lalu menggeser kaki depan.
+
+Qian menunggu sampai bilah mulai bergerak. Ia menghindar, tetapi langkahnya terlalu panjang. Kaki belakangnya tertinggal dan tubuhnya berputar melewati posisi yang seharusnya ia pertahankan.
+
+“Berhenti,” kata Han.
+
+Qian menahan langkahnya.
+
+“Kamu berhasil keluar dari garis serang, tetapi kehilangan posisi untuk gerakan berikutnya. Kembali ke tempat semula. Kurangi jarak langkah.”
+
+Qian mengulang gerakan tanpa pedang. Ia menggeser kaki depan sedikit, menjaga tumit belakang tetap menyentuh tanah, lalu memindahkan berat tubuh. Gerakannya masih kaku.
+
+Tang menunggu sambil memegang pedang kayu di depan tubuhnya. Ia tidak terlihat tergesa-gesa, tetapi beberapa kali mengubah posisi jari pada gagang.
+
+Han memeriksa kelompok di sebelah mereka, kemudian kembali.
+
+“Sekarang lakukan lagi. Tang, jangan mempercepat serangan. Qian, jangan bergerak sebelum bilah mulai melintasi garis tengah.”
+
+Tang mengangguk.
+
+Serangan pertama berjalan lebih baik. Qian menunggu, menggeser kaki, dan tetap menghadap Tang. Ujung pedang kayu melewati bagian depan bajunya tanpa menyentuh tubuh.
+
+“Cukup,” kata Han. “Kembali ke posisi awal.”
+
+Mereka mengulanginya.
+
+Pada percobaan berikutnya, Tang mengangkat pedang dengan lintasan yang sama, tetapi menghentikannya sebelum mencapai garis tengah. Kaki depannya tetap bergerak. Bahunya tidak meneruskan putaran.
+
+Qian melihat kaki itu dan mulai menggeser tubuh. Ia mengira Tang sedang mengubah sudut serangan. Tang justru menarik pedang ke belakang dan melangkah masuk dengan bahu tetap rendah.
+
+Qian mencoba mengembalikan posisi. Gerakannya terlambat. Ia menarik tangan kanan untuk menjaga jarak, tetapi gagang pedang menekan bagian luka. Nyeri muncul seketika. Jari-jarinya terbuka tanpa dapat ia kendalikan.
+
+Pedang kayu terlepas.
+
+Tang menghentikan serangan, tetapi ujung pedangnya masih bergerak ke depan. Ia menarik pergelangan dengan cepat. Bilah kayu itu menyentuh lengan Qian dan meninggalkan benturan pendek di atas siku. Tang sendiri kehilangan keseimbangan satu langkah sebelum berhasil menahan tubuh.
+
+“Berhenti!”
+
+Suara Han membuat seluruh kelompok di dekat mereka menghentikan gerakan.
+
+Qian menunduk. Pedang kayunya tergeletak di tanah. Tangan kanannya bergetar. Rasa nyeri dari pangkal ibu jari menjalar sampai ke pergelangan.
+
+Tang menurunkan pedangnya. “Lenganmu?”
+
+“Tidak apa-apa.”
+
+Tang melihat balutan di tangan Qian. “Tanganmu terbuka?”
+
+Qian tidak segera menjawab. Ia mencoba menutup jari, tetapi rasa sakit membuatnya berhenti.
+
+Han mengambil pedang kayu dari tanah dan memeriksa gagangnya. Tidak ada bagian yang patah. Ia meletakkannya di meja, lalu memandang Qian.
+
+“Jangan gerakkan tangan itu.”
+
+Qian menahan lengannya di depan tubuh.
+
+Han memeriksa jarak antara mereka. “Tang menghentikan serangannya sebelum mengenai tubuhmu. Jika ia terlambat menarik pedang, ujung kayu itu dapat mengenai tanganmu atau rusukmu. Kamu bergerak sebelum mengetahui apakah serangan benar-benar dilepaskan.”
+
+“Saya melihat kakinya bergerak.”
+
+“Kamu melihat satu bagian gerakan. Kamu tidak melihat seluruh maksudnya.”
+
+Qian menunduk. “Saya salah.”
+
+“Kesalahanmu bukan hanya membaca gerakan. Kamu juga mencoba mengembalikan posisi dengan tangan yang belum mampu menahan tekanan. Kamu tahu batas tanganmu, tetapi tetap menggunakannya untuk menjaga jarak.”
+
+Qian tidak membantah.
+
+Han menoleh kepada Tang. “Kamu menghentikan serangan dengan benar. Namun, saat pasangan kehilangan pedang, kamu harus menarik bilah dan mundur, bukan menyelesaikan langkah masuk.”
+
+Tang menurunkan pandangannya. “Baik, Pengajar.”
+
+“Apakah lenganmu sakit?”
+
+“Hanya terkena benturan ringan.”
+
+“Periksa setelah latihan. Jangan lanjutkan gerakan berpasangan hari ini.”
+
+Tang meletakkan pedang kayunya di meja.
+
+Han kembali menatap Qian. “Kamu juga berhenti. Kembali ke ruang perawatan. Jangan mencoba membuktikan bahwa tanganmu masih dapat digunakan.”
+
+Qian mengambil pedang dengan tangan kiri dan meletakkannya di meja. Ia ingin mengulang gerakan itu tanpa menggunakan tangan kanan, tetapi Han melihat niatnya sebelum ia bergerak.
+
+“Tidak. Kamu sudah menerima instruksi.”
+
+Qian menahan diri.
+
+Tang berdiri di samping meja. Ia mengusap bagian lengan yang terkena benturan. “Aku tidak sengaja mengenai tanganmu.”
+
+“Aku yang bergerak lebih dahulu.”
+
+“Kalau kamu kehilangan kendali lagi, aku bisa terluka.”
+
+Qian menatapnya.
+
+Tang tidak meninggikan suara. Ia juga tidak berusaha menyenangkan Qian. “Aku bersedia berlatih denganmu, tetapi aku tidak mau menjadi sasaran gerakan yang tidak bisa kamu hentikan.”
+
+“Aku tidak akan mengulanginya.”
+
+“Kamu belum tahu apakah bisa menghentikannya.”
+
+Tang mengambil pedangnya dan mengembalikannya ke rak. Ia tidak pergi, tetapi juga tidak menawarkan untuk melanjutkan latihan. Ia memilih bergabung dengan kelompok yang sedang mengulang langkah dasar tanpa pasangan.
+
+Qian kembali ke ruang perawatan.
+
+Tabib membuka balutan tangan kanannya. Lapisan pasta hijau gelap masih menempel di sekitar pangkal ibu jari, tetapi kulit di bagian tepi luka tampak memerah. Tabib menekan sisi telapak dengan hati-hati. Qian menarik napas ketika rasa nyeri muncul.
+
+“Kamu menggunakan tangan itu untuk menahan sesuatu?”
+
+“Gagang pedang menekan luka ketika saya kehilangan keseimbangan.”
+
+“Apakah kulitnya terbuka?”
+
+“Tidak.”
+
+Tabib memeriksa sekali lagi, lalu menggeleng. “Belum terbuka. Namun, bagian dalamnya kembali meradang. Kamu tidak boleh menggenggam pedang sampai bengkaknya turun.”
+
+“Berapa lama?”
+
+“Setidaknya beberapa hari sebelum diperiksa lagi. Jika kamu memaksa, luka itu dapat terbuka dan pemulihannya akan dimulai dari awal.”
+
+Tabib membersihkan sisa pasta, mengoleskan ramuan baru, lalu menekan titik di pergelangan untuk membantu mengurangi ketegangan aliran tenaga. Kehangatan muncul di bawah kulit. Rasa nyeri berkurang, tetapi tidak hilang.
+
+“Untuk sementara, gerakkan jari tanpa beban. Jangan menguji kekuatan genggaman setiap beberapa saat.”
+
+Qian melihat balutan baru yang menutup telapak sampai pangkal pergelangan.
+
+“Apakah saya masih boleh mengikuti pelajaran?”
+
+“Pelajaran tanpa senjata. Kamu boleh mengamati dan mengulang gerak kaki. Tanganmu tidak boleh menahan bilah atau benturan.”
+
+Qian menerima penjelasan itu.
+
+Saat kembali ke halaman, sebagian kelompok telah selesai berlatih. Tang sedang mengembalikan perlengkapan. Ia melihat Qian, tetapi tidak menghampiri.
+
+Han berdiri di dekat meja pencatatan. Ia menulis sesuatu pada papan kecil, lalu menyerahkannya kepada seorang asisten pengajar.
+
+Qian menunggu sampai Han selesai.
+
+“Pengajar, apakah saya dikeluarkan dari latihan berpasangan?”
+
+“Untuk sementara, kamu tidak akan mengikuti latihan yang mengharuskan tangan kanan menahan serangan. Aku akan memeriksa kembali kemampuanmu setelah tabib memberi izin.”
+
+“Apakah saya masih boleh berlatih gerak kaki?”
+
+“Boleh. Tetapi jangan mengubah latihan menjadi alasan untuk menguji tanganmu diam-diam.”
+
+“Baik.”
+
+Han menutup papan catatannya. “Ada satu hal lagi. Kamu tidak boleh menganggap pengamatanmu selalu benar hanya karena kamu dapat mengingat gerakan. Lawan dapat menghentikan gerak, mengubah tujuan, atau sengaja memperlihatkan tanda yang membuatmu bergerak lebih dahulu. Kamu harus menunggu bukti yang cukup sebelum memilih tindakan.”
+
+Qian mengingat gerakan Tang. Ia telah melihat kaki, pinggang, dan bahu. Ia mengira urutan itu cukup untuk menentukan kapan serangan dimulai. Tang mengubah satu bagian gerak, dan Qian telah mengambil keputusan sebelum mengetahui kelanjutannya.
+
+“Saya akan memperbaikinya.”
+
+“Jangan menjanjikan hasil. Perbaiki gerakannya.”
+
+Han berjalan menuju kelompok lain.
+
+Qian berdiri di tepi halaman. Ia masih dapat mengikuti latihan tanpa senjata, tetapi kesempatan berpasangan telah ditangguhkan. Tang tidak lagi menjadi pasangannya untuk sementara. Tangan kanannya kembali dibatasi, dan ia tidak tahu berapa lama sampai tabib mengizinkannya memegang pedang.
+
+Di dekat rak, dua murid sedang membicarakan pembagian tempat latihan untuk pekan berikutnya. Salah seorang menyebut bahwa kelompok dengan kemampuan lebih baik akan mendapat giliran di halaman dalam. Kelompok yang belum mampu menjaga keselamatan akan tetap berlatih di sisi timur.
+
+Qian mendengarkan tanpa ikut bicara.
+
+Seorang pemuda berdiri di dekat papan jadwal. Tubuhnya tinggi dan ramping, rambutnya disanggul rapi, dan jubah murid luarnya bersih tanpa lipatan yang mengganggu. Sebuah tahi lalat kecil tampak di dekat ujung alis kirinya. Pedang kayu di tangannya memiliki gagang berlapis kulit merah tua.
+
+Ia membaca daftar kelompok, lalu menoleh kepada Han.
+
+“Pengajar, apakah pembagian tempat pekan depan mempertimbangkan hasil latihan hari ini?”
+
+“Ya. Kemampuan menjaga kendali dan keselamatan pasangan termasuk penilaian.”
+
+“Kalau begitu, murid yang belum dapat menggenggam pedang sebaiknya tidak mengambil tempat dalam kelompok berpasangan.”
+
+Ucapannya tidak keras, tetapi cukup jelas untuk didengar Qian. Pemuda itu tidak memandangnya lama. Ia kembali melihat papan jadwal.
+
+Han menjawab, “Penilaian dilakukan berdasarkan seluruh kemampuan murid, bukan satu kejadian. Namun, tidak seorang pun akan ditempatkan dalam latihan yang belum mampu ia jalani dengan aman.”
+
+Pemuda itu mengangguk. “Saya hanya ingin memastikan waktu latihan tidak terbuang.”
+
+“Nama?”
+
+“Xu Cheng.”
+
+Han mencatat nama itu pada papan. “Kamu akan mengikuti penilaian kelompok seperti yang lain.”
+
+Xu Cheng tidak membantah. Ia mengambil pedang latihannya dan berjalan menuju sisi halaman yang lain. Genggamannya rapat, tetapi pergelangan tangannya tetap lentur. Dua murid yang sedang berbicara segera memberi jalan ketika ia lewat.
+
+Qian belum tahu seberapa baik kemampuan Xu Cheng. Namun, ia telah mendengar alasan pemuda itu memperhatikan pembagian tempat latihan. Kegagalannya hari ini bukan hanya membuat Tang kehilangan waktu. Kegagalan itu dapat memengaruhi tempat latihan yang akan ia peroleh pekan depan.
+
+Tang mengangkat dua pedang kayu dan menyusunnya di rak. Ketika selesai, ia menoleh kepada Qian.
+
+“Kalau tanganmu sudah pulih, kita bisa mencoba lagi. Tetapi mulai dari gerakan yang bisa dihentikan.”
+
+Qian menjawab, “Baik.”
+
+Tang berjalan pergi bersama kelompoknya.
+
+Qian memandang tangan kanan yang terbalut. Ia telah melihat perubahan gerak Tang, tetapi tidak cukup memahami maksudnya. Ia juga tidak mampu mengendalikan tubuhnya ketika rasa sakit muncul. Kedua hal itu terjadi dalam satu gerakan yang sama, dan keduanya membuat latihan berhenti.
+
+Di ujung halaman, Han memanggil nama seorang murid lain untuk menggantikan tempat Qian dalam kelompok berpasangan.
+
+Qian tidak memprotes. Ia mengambil posisi dasar di ruang kosong dan mulai mengulang perpindahan kaki tanpa menggerakkan tangan kanan.
+
+Pada pengulangan pertama, ia masih terlalu cepat menggeser tubuh.
+
+Pada pengulangan kedua, ia menunggu lebih lama.
+
+Pada pengulangan ketiga, ia berhasil menjaga pijakan, tetapi tidak tahu apakah ia akan mampu melakukannya ketika seseorang benar-benar menyerang.
+
+Besok, latihan berpasangan akan berlanjut tanpa dirinya.
+
+## Bab 10 — Tempat di Dalam Barisan
+
+Pagi itu, Qian tidak membawa pedang kayu.
+
+Tabib belum memeriksa kembali tangannya. Bengkak di pangkal ibu jari memang mulai turun, tetapi rasa kaku masih muncul ketika ia menggerakkan jari terlalu jauh. Ia hanya membawa kain pembungkus dan botol air. Sebelum berangkat, ia telah mencoba membuka dan menutup jari beberapa kali. Gerakannya lebih leluasa daripada kemarin, tetapi ia berhenti ketika rasa tertarik muncul.
+
+Di halaman timur, papan pembagian kelompok telah dipindahkan ke dekat meja pengajar. Beberapa murid berdiri di depannya. Mereka membicarakan giliran latihan pekan berikutnya. Kelompok yang dinilai mampu menjaga jarak dan kendali akan mendapat waktu lebih lama di halaman dalam. Kelompok lain tetap menggunakan halaman timur, yang lebih sempit dan harus berbagi tempat dengan kelas dasar.
+
+Tang Mu sedang mengikat pelindung lengan. Ia melihat Qian, tetapi tidak menghampiri.
+
+Qian berhenti di depan papan. Namanya tercantum di bagian bawah daftar kelompok sementara. Di sampingnya terdapat catatan: latihan tanpa senjata sampai pemeriksaan tabib berikutnya.
+
+“Setidaknya namamu belum dicoret.”
+
+Suara itu datang dari sisi kanan. Xu Cheng berdiri beberapa langkah darinya. Rambutnya tersanggul rapi seperti hari sebelumnya. Gagang pedang kayu berlapis kulit merah tua berada di pinggangnya. Ia memandang daftar, bukan Qian.
+
+“Catatan itu berarti aku belum boleh mengikuti latihan berpasangan,” kata Qian.
+
+“Artinya kelompok harus menyediakan tempat untuk orang yang belum dapat menggunakan senjata.”
+
+“Tempat itu belum tentu terbuang.”
+
+Xu menoleh. Tahi lalat kecil di dekat ujung alis kirinya tampak jelas ketika ia mengerutkan dahi.
+
+“Waktu di halaman dalam terbatas. Kami yang sudah berlatih lebih lama juga membutuhkan kesempatan memperbaiki teknik. Jika satu tempat diberikan kepada orang yang hanya bisa berdiri dan mengamati, orang lain kehilangan giliran.”
+
+Qian memandang papan. “Kalau begitu, nilai kemampuan setiap orang. Jangan menilai hanya dari keadaan tangan.”
+
+“Aku tidak meminta pengajar menghapus namamu. Aku hanya mengatakan bahwa kelompok berpasangan harus diisi orang yang dapat berlatih dengan aman.”
+
+Ucapan Xu tidak sepenuhnya keliru. Qian mengingat pedang kayu yang terlepas dari tangannya, lalu benturan yang mengenai lengan Tang. Ia tidak dapat menuntut orang lain menanggung risiko hanya agar dirinya tetap mendapat tempat.
+
+Han Zhenyu datang sebelum Qian menjawab. Ia membawa papan catatan dan sebuah tongkat pendek dari kayu keras.
+
+“Jika kalian sudah selesai membahas daftar, berkumpul di garis tengah.”
+
+Murid-murid segera mengambil tempat.
+
+Han menjelaskan bahwa pembagian kelompok belum ditetapkan. Penilaian pagi itu akan menentukan siapa yang dapat menggunakan halaman dalam untuk latihan berpasangan, siapa yang tetap berada di kelompok dasar, dan siapa yang harus menjalani latihan terbatas. Penilaian bukan pertandingan. Tidak ada nilai untuk kekuatan tebasan atau jumlah serangan yang mengenai sasaran.
+
+“Latihan berpasangan hanya berguna jika kedua orang dapat mengendalikan gerakannya,” kata Han. “Orang yang cepat tetapi tidak mampu berhenti dapat mencederai pasangannya. Orang yang pandai membaca gerak tetapi selalu bereaksi terlalu awal juga membahayakan dirinya sendiri.”
+
+Han meletakkan tongkat pendek di tanah.
+
+“Penilaian terdiri dari empat bagian. Kestabilan pijakan. Kemampuan menunggu sampai serangan benar-benar dimulai. Pengendalian jarak. Dan kemampuan menghentikan gerakan ketika keadaan berubah. Kalian akan diuji sesuai batas tubuh masing-masing. Tidak ada yang perlu memaksakan diri untuk menyamai orang lain.”
+
+Qian memperhatikan tongkat itu. Ia menduga tongkat tersebut akan digunakan sebagai penanda jarak, bukan senjata.
+
+Han memanggil beberapa murid terlebih dahulu. Mereka harus bergerak mengikuti arah yang ditunjukkan pengajar, berhenti pada garis tertentu, lalu mundur tanpa menyilangkan kaki. Sebagian berhasil menjaga keseimbangan. Seorang murid melangkah terlalu jauh dan harus mengulang. Murid lain bergerak cepat, tetapi tumitnya terangkat sebelum berat tubuh berpindah.
+
+Han tidak memuji siapa pun secara berlebihan. Ia mencatat hasil dan memberi koreksi singkat.
+
+Ketika giliran Xu tiba, pemuda itu berdiri di garis awal. Han mengangkat tongkat ke kiri. Xu bergerak menyamping, menjaga tubuh tetap menghadap ke depan. Ketika tongkat berpindah ke kanan, ia mengubah pijakan tanpa menyilangkan kaki. Gerakannya tidak paling cepat, tetapi jarak antara kedua kakinya tetap terjaga.
+
+“Ulangi dengan perubahan mendadak.”
+
+Han mengubah arah dua kali. Xu terlambat sedikit pada perubahan kedua, namun berhasil berhenti sebelum melewati garis.
+
+“Cukup,” kata Han.
+
+Xu kembali ke barisan tanpa menunjukkan kepuasan. Ia hanya melirik catatan Han sekilas.
+
+Qian mendapat giliran setelah dua murid lain. Han tidak memintanya menggunakan tangan kanan. Ia berdiri di hadapan Qian dengan tongkat sebagai penanda.
+
+“Jangan menebak arah sebelum tongkat bergerak. Ikuti setelah gerakan dimulai.”
+
+Qian menempatkan kaki pada jarak yang telah diajarkan. Han mengangkat tongkat ke kiri.
+
+Qian bergerak. Pijakannya cukup stabil.
+
+Tongkat bergerak ke kanan. Qian menggeser kaki belakang, tetapi tubuhnya terlalu cepat mengikuti bahu Han. Ia berhenti sedikit melewati garis yang ditentukan.
+
+“Ulangi.”
+
+Pada percobaan kedua, Qian menahan gerakan lebih lama. Ia menunggu tongkat bergerak, tetapi saat Han mengubah arah di tengah lintasan, Qian terlambat menyesuaikan pijakan. Kakinya hampir bersilang.
+
+“Jangan mengejar tongkat dengan seluruh tubuh,” kata Han. “Pindahkan tumpuan terlebih dahulu. Jika kamu memaksa mengikuti arah yang berubah, kakimu akan saling menghalangi.”
+
+Qian mengatur napas.
+
+Pada percobaan ketiga, ia berhasil menjaga jarak, tetapi berhenti terlalu jauh dari garis. Ia tidak kehilangan keseimbangan, hanya gagal menempatkan tubuh pada jarak yang diminta.
+
+Han menurunkan tongkat. “Kestabilanmu membaik. Ketepatan jarak belum cukup.”
+
+“Boleh saya mengulang?”
+
+“Sekali lagi.”
+
+Qian mencoba. Kali ini ia menunggu sampai tongkat bergerak jelas. Ia tidak segera mengejar perubahan kedua. Ia menggeser kaki dengan jarak lebih pendek, lalu berhenti. Kedua telapak kakinya tetap menapak.
+
+Han mengangguk kecil. “Lebih baik. Tetapi kamu masih lambat ketika arah berubah.”
+
+Qian mundur dari garis.
+
+Ia tidak merasa telah membuktikan sesuatu. Ia hanya berhasil memperbaiki satu bagian setelah tiga kali gagal.
+
+Penilaian berikutnya menguji kemampuan menunggu serangan. Seorang murid berdiri berhadapan dengan pengajar, sementara Han memberi tanda awal menggunakan gerak bahu dan lengan. Peserta harus tetap diam ketika Han hanya mengubah posisi, lalu bergerak ketika tongkat benar-benar melintasi garis serang.
+
+Xu melakukannya dengan baik. Ia bergerak setelah tongkat mulai maju dan berhenti ketika Han menariknya kembali.
+
+Ketika giliran Qian tiba, Han berdiri lebih dekat.
+
+“Jangan gunakan tangan kanan. Cukup keluar dari garis serang dengan langkah kaki.”
+
+Han mengangkat bahu. Qian tidak bergerak.
+
+Lengan Han mulai turun. Qian menggeser kaki terlalu cepat.
+
+Tongkat belum melewati garis.
+
+“Berhenti.”
+
+Qian mengembalikan posisi.
+
+“Gerakan bahu bukan serangan,” kata Han. “Kamu telah belajar dari kesalahan kemarin, tetapi masih menunggu tanda yang salah.”
+
+Han mengulang. Kali ini bahunya bergerak lebih jelas, tetapi tongkat tetap berada di tempat.
+
+Qian menahan diri. Ketika tongkat akhirnya bergerak maju, ia melangkah ke luar garis. Gerakannya terlambat setengah ketukan. Ujung tongkat menyentuh kain di sisi bahunya.
+
+“Terkena,” kata Han.
+
+Qian kembali ke posisi awal.
+
+“Setidaknya kamu tidak bergerak sebelum waktunya,” ujar Han. “Namun, keputusan yang benar tetapi terlambat tetap dapat membuatmu terkena.”
+
+Qian mengangguk.
+
+Pada bagian pengendalian jarak, ia kembali melakukan kesalahan. Ia berhasil keluar dari garis serang, tetapi langkahnya terlalu lebar sehingga ia tidak dapat segera kembali ke posisi seimbang. Ketika Han mengubah arah tongkat, Qian harus mengambil langkah tambahan.
+
+Bagian terakhir adalah menghentikan gerakan. Han meminta Qian bergerak menuju garis, lalu memberi tanda berhenti secara mendadak. Qian menghentikan langkah pertama dengan baik. Pada percobaan kedua, ia terlambat mengurangi dorongan tubuh dan harus menggeser kaki belakang agar tidak jatuh.
+
+Han tidak mengulang penilaian itu.
+
+“Cukup. Kamu belum siap untuk latihan berpasangan.”
+
+Qian menunduk. “Saya mengerti.”
+
+“Jangan salah memahami hasilnya. Kamu menunjukkan kemajuan pada pijakan dan mulai menunggu serangan yang benar-benar dilepaskan. Tetapi jarak, perubahan arah, dan penghentian gerak masih belum stabil. Dengan tangan kanan yang belum pulih, latihan berpasangan akan menambah risiko.”
+
+Xu berdiri di dekat garis. Ia tidak tersenyum atau mengeluarkan komentar. Ia hanya mendengarkan keputusan itu.
+
+Han memanggil nama-nama berikutnya. Beberapa murid memperoleh tempat di halaman dalam. Xu termasuk di antaranya. Tang juga mendapat giliran, tetapi hasilnya belum diumumkan sampai seluruh penilaian selesai.
+
+Setelah semua murid diuji, Han menempelkan daftar baru di papan.
+
+Xu ditempatkan dalam kelompok halaman dalam. Tang tetap berada di kelompok timur untuk latihan berpasangan tingkat dasar. Qian tidak dicoret dari daftar murid latihan, tetapi namanya dipindahkan ke jadwal latihan individu tanpa senjata. Catatan di samping namanya menyebutkan bahwa penilaian ulang hanya dilakukan setelah tabib mengizinkan penggunaan pedang.
+
+Qian membaca daftar itu dua kali.
+
+Ia kehilangan kesempatan berlatih di halaman dalam. Ia juga tidak memperoleh pasangan tetap. Namun, namanya masih tercatat dalam jadwal, dan ia tidak harus mengulang seluruh penilaian dari awal setelah tangannya pulih.
+
+Xu berhenti di dekat papan ketika hendak pergi.
+
+“Setidaknya pengajar tidak mencoret namamu,” katanya.
+
+“Tempatku tetap berbeda.”
+
+“Memang. Aku mendapat kelompok yang membutuhkan latihan lebih tinggi. Kamu mendapat waktu untuk memulihkan tangan.”
+
+Qian menatapnya. “Kamu menganggap hasil ini adil?”
+
+“Aku menganggapnya masuk akal. Kalau aku ditempatkan berpasangan dengan orang yang belum bisa menghentikan gerakannya, aku juga akan keberatan.”
+
+Xu tidak menunggu jawaban. Ia mengambil pedang kayunya dan menuju halaman dalam.
+
+Qian tidak menyukai cara pemuda itu berbicara, tetapi ia tidak menemukan alasan untuk menyangkal bagian yang benar. Ia memang belum dapat menjamin keselamatan pasangan. Menuntut tempat yang sama tanpa kemampuan yang diperlukan hanya akan mengulangi kesalahan kemarin.
+
+Tang datang setelah menyimpan perlengkapan.
+
+“Namamu dipindahkan ke latihan individu?”
+
+“Ya.”
+
+“Punyaku tetap di kelompok timur.”
+
+Qian melihat ke arah halaman dalam. “Xu mendapat tempat di sana.”
+
+Tang mengikuti pandangannya. “Dia memang lebih siap untuk latihan itu.”
+
+“Kamu tidak ingin mencoba masuk kelompoknya?”
+
+“Kalau ada kesempatan, tentu. Tetapi aku belum ingin mengambil risiko berlatih dengan orang yang terlalu cepat untuk diikuti.” Tang mengencangkan ikatan pelindung lengannya. “Aku masih perlu memperbaiki langkah mundur.”
+
+Tang tidak menawarkan diri menjadi pasangan Qian. Ia juga tidak menjauh. Setelah mengucapkan itu, ia kembali ke kelompoknya ketika Han memanggil.
+
+Qian mengambil posisi di sisi halaman timur. Ia mengulang gerakan yang tadi gagal: menunggu tongkat bergerak, memindahkan tumpuan, lalu berhenti sebelum melewati garis. Tanpa pedang, tanpa pasangan, dan tanpa kesempatan menggunakan halaman dalam, latihan itu tampak lebih sederhana daripada yang dilakukan murid lain.
+
+Namun, ia tidak dapat mengganti hasil penilaian hanya dengan merasa dirinya mampu.
+
+Pada pengulangan berikutnya, ia menunggu sampai tongkat Han benar-benar melintasi garis sebelum bergerak. Ia masih terlambat, tetapi tidak lagi bergerak karena bahu yang berubah.
+
+Han melihat dari kejauhan, lalu kembali mengawasi kelompok lain. Ia tidak memberi pujian.
+
+Qian melanjutkan latihan.
+
+Untuk sementara, ia harus menerima tempat yang lebih rendah. Jika ingin mendapat kesempatan yang sama, ia harus kembali setelah tangannya pulih dan membuktikan bahwa tubuhnya mampu mengikuti apa yang telah dipahami pikirannya. Pengamatan saja tidak akan mengembalikan tempat itu.
+
+## Bab 11 — Yang Tidak Terlihat dari Tepi
+
+Hari-hari berikutnya berjalan dengan susunan yang berbeda bagi Qian.
+
+Setiap pagi, ia datang ke halaman timur dan berlatih sendiri. Ketika kelompok lain berpasangan, ia mengulang perpindahan kaki di ruang yang disediakan untuk murid dengan latihan terbatas. Ia tidak boleh menggenggam pedang. Tabib belum memberi izin, dan bengkak di pangkal ibu jari memang turun, tetapi tekanan ringan masih menimbulkan rasa nyeri.
+
+Latihan individu memiliki satu kekurangan yang segera ia rasakan. Tidak ada pasangan yang memaksanya mengambil keputusan. Tidak ada serangan yang berubah di tengah gerakan. Tidak ada orang yang dapat menunjukkan dengan tepat kapan ia kehilangan jarak atau terlambat menghentikan langkah.
+
+Han sesekali memeriksa kelompok itu, tetapi ia mengawasi banyak murid sekaligus. Koreksi yang diberikan biasanya singkat.
+
+“Tumitmu terangkat.”
+
+“Jangan condongkan bahu.”
+
+“Ulangi dari awal.”
+
+Qian memperbaiki apa yang disebutkan. Namun, setelah Han berpindah, ia sering tidak tahu apakah kesalahan berikutnya berasal dari pijakan, jarak, atau cara memindahkan berat tubuh.
+
+Pada hari ketiga, ia membawa beberapa potong arang dari dapur dan meminta izin kepada penjaga perlengkapan untuk menggunakan sebidang tanah kosong di sisi halaman. Ia menggambar dua garis sejajar, lalu menandai beberapa titik dengan kerikil. Garis itu menjadi batas langkah. Kerikil menjadi tempat ia harus menempatkan kaki.
+
+Ia mengulang gerakan maju, menyamping, dan mundur. Setiap kali melewati batas, ia menggeser kerikil dan mencoba lagi.
+
+Cara itu membantu menjaga jarak. Namun, ketika ia mencoba mengubah arah tanpa persiapan, tubuhnya tetap terlambat. Garis di tanah tidak menyerang balik. Kerikil tidak mengubah langkahnya. Ia dapat mengulang gerakan sampai tepat tanpa pernah menghadapi perubahan yang tidak direncanakan.
+
+Qian duduk di tepi tanah dan memandang halaman dalam.
+
+Dari tempatnya berdiri, ia dapat melihat kelompok Xu Cheng. Mereka berlatih dengan pedang kayu. Han tidak mengajar di sana; seorang pengajar pendamping mengawasi gerakan mereka. Xu bergerak di antara dua garis, menjaga jarak dengan pasangannya. Ia tidak selalu berhasil. Pada satu kesempatan, ujung pedangnya menyentuh bahu lawan sebelum ia sempat menarik serangan.
+
+Pengajar pendamping menghentikan latihan dan menunjukkan posisi kaki Xu. Ia menjelaskan sesuatu sambil menggerakkan pedang kayu secara perlahan. Xu memperhatikan, lalu mengulang.
+
+Qian memperhatikan urutan gerak itu. Kaki depan Xu tidak langsung berpindah ketika pedang mulai bergerak. Pinggangnya berputar lebih dahulu, lalu kaki belakang mengikuti. Gerak tersebut membuat tubuhnya tetap seimbang saat mengubah arah.
+
+Qian mencoba mengingatnya.
+
+Ia tidak mendekat. Batas halaman dalam jelas, dan ia tidak memiliki alasan untuk mengganggu kelompok yang sedang berlatih. Ia hanya mengamati dari tempat yang diperbolehkan.
+
+Ketika kelompok itu mengulang gerakan, Xu mengubah langkahnya. Kali ini kaki depan bergerak lebih dahulu. Qian mengerutkan dahi. Apakah ia salah melihat pada percobaan sebelumnya? Ataukah kedua urutan itu memang digunakan untuk keadaan yang berbeda?
+
+Ia belum dapat memastikannya.
+
+Sore itu, setelah latihan kelompok selesai, Qian mendatangi Han yang sedang merapikan papan catatan.
+
+“Pengajar, apakah saya boleh mengamati latihan kelompok halaman dalam dari tepi, selama tidak mengganggu?”
+
+Han menatapnya. “Untuk apa?”
+
+“Saya kesulitan mengetahui kesalahan gerak ketika berlatih sendiri. Saya ingin melihat bagaimana murid lain mengubah pijakan ketika arah serangan berubah.”
+
+“Melihat dari jauh tidak akan memberitahumu seluruhnya.”
+
+“Saya tahu. Tetapi saya ingin membandingkan gerakan yang berbeda.”
+
+Han memandang garis arang yang masih terlihat di tanah. “Kamu menggambar batas latihan?”
+
+“Ya. Saya mencoba menjaga jarak langkah.”
+
+“Apakah berhasil?”
+
+“Untuk gerakan yang sudah saya ketahui. Belum untuk perubahan mendadak.”
+
+Han mengangguk. “Kamu boleh mengamati dari garis pembatas selama latihan berlangsung. Jangan masuk ke area kelompok, jangan meniru gerakan dengan pedang, dan jangan mengganggu pengajar yang sedang memberi koreksi. Jika kamu ingin menanyakan sesuatu, tunggu sampai sesi selesai.”
+
+“Saya mengerti.”
+
+“Dan jangan mengira semua gerakan yang kamu lihat dapat diterapkan pada tubuhmu. Panjang kaki, kekuatan pinggang, kebiasaan, dan senjata setiap orang berbeda.”
+
+Qian mengangguk sekali lagi.
+
+Keesokan paginya, ia berdiri di balik garis pembatas. Ia memilih mengamati satu pasangan, bukan seluruh halaman. Seorang murid bertubuh lebar menggunakan pedang kayu dengan kedua tangan. Lawannya lebih ramping dan bergerak cepat. Ketika serangan datang dari sisi kiri, murid bertubuh lebar memutar pinggang dan menarik kaki belakang. Lawannya mundur setengah langkah, lalu masuk kembali dari sisi luar.
+
+Qian memperhatikan kaki mereka.
+
+Pada pengulangan berikutnya, murid ramping itu tidak mundur. Ia memiringkan tubuh dan mengubah arah pedang. Pasangannya menyesuaikan pijakan dengan langkah pendek.
+
+Qian mencoba memahami perbedaan kedua respons itu. Jarak awal mereka tidak sama. Sudut serangannya juga berubah. Gerakan yang tampak serupa ternyata tidak selalu memiliki jawaban yang sama.
+
+Ia mengalihkan perhatian kepada Xu. Pemuda itu berlatih dengan pasangan lain. Ketika serangan datang lurus, Xu tidak mundur jauh. Ia menggeser kaki depan ke samping dan memutar tubuh. Namun, saat lawannya mengubah arah di tengah serangan, Xu harus mengambil langkah tambahan sebelum dapat mengembalikan posisi.
+
+Qian mengenali kesalahan itu. Ia sendiri pernah kehilangan keseimbangan karena mengejar perubahan arah terlalu jauh.
+
+Ia mencatat urutan gerakan Xu dalam ingatan: serangan lurus, pergeseran pendek, putaran pinggang, lalu pemulihan posisi. Ia tidak mencoba menyalinnya. Ia hanya menyimpan urutan itu untuk dibandingkan dengan gerakan lain.
+
+Ketika latihan berakhir, Qian menunggu sampai pengajar pendamping selesai memberi instruksi kepada kelompok. Ia mendekat dari sisi luar garis.
+
+“Pengajar, saya ingin bertanya tentang langkah Xu Cheng tadi.”
+
+Pengajar pendamping menoleh. Usianya sekitar tiga puluh tahun. Rambutnya dipotong pendek, dan sebuah bekas luka tipis melintang di dagu. Ia mengenakan jubah latihan sederhana tanpa tanda jabatan selain pita pengajar di lengan.
+
+“Bagian mana?”
+
+“Ketika lawannya mengubah arah serangan, Xu mengambil satu langkah tambahan. Apakah itu karena jaraknya terlalu dekat?”
+
+Pengajar itu memandang ke arah halaman yang mulai kosong. “Sebagian. Tetapi kamu hanya melihat dari depan. Kamu tidak melihat bahwa kaki belakangnya tertahan oleh posisi awal. Ia tidak memiliki ruang untuk memutar tubuh tanpa menggeser tumpuan.”
+
+“Jadi, ia harus mengubah posisi kaki sebelum memutar pinggang?”
+
+“Bukan selalu. Jika ia memindahkan kaki terlalu awal, lawan dapat membaca arah geraknya. Dalam keadaan itu, ia memilih menahan posisi sampai serangan berubah. Pilihannya terlambat, tetapi bukan berarti ia tidak memahami gerakan.”
+
+Qian terdiam sejenak. Ia telah mengira Xu melakukan kesalahan karena tidak mengingat urutan yang benar. Penjelasan itu menunjukkan bahwa masalahnya bukan sekadar urutan. Ruang dan posisi lawan ikut menentukan pilihan.
+
+“Apakah saya boleh mempelajari gerakan itu?”
+
+“Gerakan dasar boleh dipelajari oleh semua murid luar jika termasuk kurikulum. Tetapi jangan mengambil teknik khusus milik perguruan atau murid tertentu hanya dari pengamatan. Gerakan yang kamu lihat belum tentu seluruh rangkaian, dan kamu tidak memiliki hak untuk mengajarkan atau mengakuinya sebagai milikmu.”
+
+“Saya tidak bermaksud mengambil tekniknya. Saya ingin memahami perpindahan kaki.”
+
+Pengajar itu mengangguk. “Kalau begitu, pelajari prinsip jaraknya. Mulailah tanpa pedang. Jangan memutar pinggang sebelum kakimu memiliki tumpuan.”
+
+Qian memberi hormat dan mundur.
+
+Ia tidak mendapat pelajaran khusus. Pengajar itu hanya menjawab satu pertanyaan tentang gerakan yang termasuk dasar kurikulum. Namun, jawaban tersebut mengubah cara Qian memandang pengamatan. Selama ini ia lebih sering mengingat urutan yang tampak. Ia jarang mengetahui keadaan yang membuat seseorang memilih urutan itu.
+
+Sore harinya, Qian kembali ke garis arang. Ia menghapus sebagian tanda dan membuat dua jalur yang berpotongan. Satu jalur menunjukkan arah serangan lurus, sedangkan jalur lain menjadi batas perubahan arah. Ia menempatkan kerikil sebagai posisi awal kedua kaki.
+
+Ia mencoba memutar pinggang tanpa memindahkan tumpuan. Tubuhnya kehilangan keseimbangan. Ia mengulang dengan menggeser kaki belakang sedikit lebih dahulu. Gerakannya lebih stabil, tetapi terlalu lambat.
+
+Ia mencoba lagi dengan langkah yang lebih pendek. Kali ini tubuhnya dapat berputar tanpa kehilangan pijakan. Namun, ketika ia membayangkan serangan berubah arah, ia tidak tahu apakah langkah itu masih cukup.
+
+Qian berhenti sebelum memaksa gerakan lebih jauh.
+
+Ia memandang telapak kanannya yang masih dibalut. Cedera itu membatasi latihan senjata, tetapi bukan satu-satunya hal yang menghalanginya. Bahkan ketika ia memahami sebagian prinsip, tubuhnya belum tentu mampu melaksanakannya. Dan bahkan ketika tubuhnya dapat bergerak, lawan tidak akan selalu memberi keadaan yang sama seperti yang ia bayangkan.
+
+Pada hari kelima, tabib akhirnya memeriksa tangannya kembali. Bengkak telah berkurang. Tabib membuka balutan, memeriksa kulit, lalu menekan pangkal ibu jari dan sisi telapak. Qian menahan napas ketika tekanan mencapai bagian yang masih kaku.
+
+“Lukanya menutup dengan baik,” kata tabib. “Kamu boleh mulai menggenggam benda ringan. Tetapi belum boleh menahan benturan atau berlatih dengan pedang.”
+
+“Apakah saya boleh memegang gagang pedang tanpa mengayunkannya?”
+
+“Beberapa saat saja. Jika nyeri muncul, lepaskan. Jangan menguji kekuatan genggaman.”
+
+Tabib mengoleskan lapisan tipis ramuan dan membalut telapak dengan kain yang lebih ringan. Ia juga memberi beberapa gerakan jari yang harus dilakukan perlahan untuk mengurangi kekakuan.
+
+Qian kembali ke halaman dengan tangan yang sedikit lebih leluasa. Ia mengambil pedang kayu dari rak, tetapi tidak langsung menggenggamnya. Ia memegang gagang dengan tekanan ringan, hanya cukup untuk merasakan bentuk dan keseimbangannya.
+
+Rasa kaku masih ada. Ia meletakkan pedang kembali.
+
+Han melihat dari meja pengajar.
+
+“Tabib sudah mengizinkan?”
+
+“Untuk menggenggam ringan saja.”
+
+“Kalau begitu, jangan mengubah izin itu menjadi latihan senjata. Kamu tetap di kelompok individu sampai pemeriksaan berikutnya.”
+
+“Baik.”
+
+Han menunjuk garis latihan yang dibuat Qian. “Aku melihat kamu mengubah tanda-tandanya.”
+
+“Saya mencoba memahami perpindahan tumpuan ketika arah serangan berubah.”
+
+“Apakah kamu sudah menemukan jawabannya?”
+
+“Belum. Gerakannya berubah sesuai jarak dan posisi lawan.”
+
+“Bagus. Setidaknya kamu mulai mengerti mengapa satu jawaban tidak berlaku untuk semua keadaan.”
+
+Han mengambil satu kerikil dari tanah dan meletakkannya di luar garis.
+
+“Namun, latihanmu hanya menguji gerakan yang kamu rancang sendiri. Kamu perlu orang lain untuk mengubah keadaan. Untuk sementara, kamu dapat meminta seorang murid melakukan gerak kaki tanpa senjata, tetapi harus dengan izin pengajar dan tidak boleh ada kontak.”
+
+Qian memandang kerikil yang dipindahkan itu.
+
+“Apakah saya boleh meminta Tang?”
+
+“Jika ia bersedia dan jadwalnya memungkinkan. Jangan menganggap waktunya tersedia hanya karena kalian pernah berlatih bersama.”
+
+Qian mengangguk.
+
+Ia menemui Tang setelah kelompok timur selesai. Tang sedang membersihkan debu dari pelindung lengannya.
+
+“Aku ingin meminta bantuan untuk latihan tanpa senjata,” kata Qian. “Hanya gerak kaki. Tidak ada serangan yang mengenai tubuh.”
+
+Tang menatap tangan kanan Qian. “Tabib sudah mengizinkan?”
+
+“Genggaman ringan saja. Latihan ini tidak menggunakan pedang.”
+
+“Apa yang harus kulakukan?”
+
+“Bergerak mendekat dan mengubah arah setelah aku mulai menyesuaikan pijakan. Aku ingin berlatih agar tidak bergerak terlalu awal.”
+
+Tang berpikir sejenak. “Aku bisa membantu besok setelah latihan kelompok. Tetapi kalau gerakanmu tidak terkendali, kita berhenti.”
+
+“Baik.”
+
+“Dan aku tidak akan bergerak mengikuti pola yang kamu tentukan terus-menerus. Kalau begitu, kamu hanya menghafal.”
+
+Qian memandangnya. “Aku mengerti.”
+
+Tang mengambil perlengkapannya dan pergi. Ia tidak menjanjikan lebih dari satu sesi.
+
+Qian kembali ke garis arang. Ia menghapus tanda yang tadi dibuat dan menyisakan dua garis awal. Besok, keadaan tidak akan sepenuhnya berada dalam kendalinya. Tang akan mengubah jarak dan arah, sementara ia harus memutuskan kapan bergerak.
+
+Untuk pertama kalinya sejak ditempatkan dalam latihan individu, ia memiliki kesempatan menguji pengamatannya terhadap gerakan orang lain. Namun, kesempatan itu tetap terbatas: tanpa pedang, tanpa benturan, dan dengan tangan kanan yang belum pulih sepenuhnya.
+
+Ia tidak tahu apakah latihan itu akan berhasil.
+
+Kali ini, ia tidak ingin menebak hasilnya sebelum mencobanya.
+
+## Bab 12 — Jarak yang Berubah
+
+Tang datang setelah latihan kelompok selesai, tetapi tidak langsung menghampiri Qian.
+
+Ia lebih dahulu mengembalikan pedang kayu ke rak, membersihkan debu dari lengan jubah, lalu berbicara singkat dengan seorang murid yang sedang menghitung perlengkapan. Qian menunggu di dekat garis arang yang dibuatnya kemarin. Ia tidak memanggil Tang untuk mempercepat urusan.
+
+Ketika Tang akhirnya datang, ia membawa dua batang kayu pendek. Keduanya bukan senjata latihan, hanya penanda batas.
+
+“Kita lakukan di sisi halaman ini,” katanya. “Tidak mengganggu kelompok lain.”
+
+Qian melihat dua batang kayu itu. “Untuk menandai jarak?”
+
+“Untuk menandai tempat kita mulai. Kalau kamu bergerak terlalu jauh, kita berhenti dan mengulang dari awal.”
+
+Tang menancapkan satu batang di tanah, lalu meletakkan yang lain beberapa langkah di depannya. Ia berdiri di dekat penanda pertama.
+
+“Pengajar Han mengatakan latihanmu tanpa kontak. Aku tidak akan menyerang atau menyentuhmu. Aku hanya bergerak mendekat, menjauh, atau mengubah arah. Kamu harus menjaga jarak tanpa keluar dari batas yang disepakati.”
+
+Qian mengangguk. “Aku akan mencoba membaca langkahmu.”
+
+“Jangan hanya membaca. Bergeraklah ketika perlu. Kalau kamu terus menunggu, aku bisa sampai di depanmu tanpa kamu sempat mengubah pijakan.”
+
+Tang menunjuk tanah di antara kedua penanda. “Kita berhenti jika salah satu kehilangan keseimbangan. Tidak ada yang perlu membuktikan apa pun.”
+
+Qian berdiri menghadapnya. Kaki kirinya sedikit di depan, sementara kaki kanan berada di belakang dengan jarak yang cukup untuk berpindah. Ia berusaha mengingat koreksi Han: jangan mengunci lutut, jangan condong terlalu jauh, dan jangan memindahkan berat tubuh sebelum pijakan siap.
+
+“Mulai?” tanya Tang.
+
+“Mulai.”
+
+Tang tidak segera bergerak. Ia berdiri beberapa saat, kemudian menggeser kaki depan setengah langkah.
+
+Qian menunggu.
+
+Tang menggeser kaki belakang, lalu maju satu langkah penuh. Qian memindahkan kaki kirinya ke samping dan mundur sedikit. Jarak di antara mereka tetap terjaga.
+
+“Bagus,” kata Tang. “Sekali lagi.”
+
+Mereka kembali ke penanda awal.
+
+Kali ini Tang menggerakkan bahu lebih dahulu. Kakinya belum berpindah. Qian melihat perubahan itu dan hampir menggeser tubuh, tetapi menahan gerakan. Baru setelah telapak kaki Tang menekan tanah, Qian memindahkan pijakannya.
+
+Tang berhenti sebelum mencapai batas.
+
+“Kamu menunggu lebih lama.”
+
+“Bahu bergerak, tetapi kakimu belum menentukan arah.”
+
+“Benar. Tapi jangan menganggapnya selalu begitu. Ada orang yang sengaja menggerakkan kaki tanpa memindahkan berat tubuh.”
+
+Tang mengubah posisi. Ia tidak menjelaskan gerakan berikutnya.
+
+Pada percobaan ketiga, ia maju cepat dengan dua langkah pendek. Qian terlambat menggeser kaki. Tang sudah mendekat sebelum Qian selesai memindahkan berat tubuh. Qian mundur terlalu jauh untuk memulihkan jarak, tumitnya menyentuh garis batas, dan tubuhnya condong ke belakang.
+
+Tang segera berhenti.
+
+“Jangan lanjutkan.”
+
+Qian menahan diri agar tidak melangkah lagi. Ia merendahkan pusat tubuh dan mengembalikan kaki belakang ke tanah. Keseimbangannya pulih, tetapi jarak di antara mereka kini terlalu lebar.
+
+“Aku terlambat,” katanya.
+
+“Kamu terlambat pada langkah pertama. Setelah itu kamu mencoba mengganti keterlambatan dengan mundur sejauh mungkin.” Tang menunjuk bekas tumit Qian di dekat garis. “Kalau tadi ada dinding di belakangmu, kamu tidak punya ruang untuk itu.”
+
+Qian melihat garis tersebut. Ia mengira mundur akan mengembalikan jarak, tetapi gerakannya justru membuat tubuhnya kehilangan tumpuan.
+
+“Aku melihat langkah keduamu, tetapi tidak memperhitungkan langkah pertama.”
+
+“Kamu melihatnya. Namun, kamu masih menunggu sampai seluruh gerakan terlihat jelas.” Tang mengambil salah satu penanda dan menggesernya sedikit. “Dalam latihan ini, kita bisa berhenti. Dalam pertarungan, orang lain tidak akan menunggu sampai kamu selesai memahami.”
+
+Qian tidak membantah. Ia mengatur kembali jarak kaki.
+
+Tang memeriksa posisi penanda. “Kita lanjut dua kali lagi. Setelah itu aku harus pergi. Ada urusan di tempat penyimpanan.”
+
+Qian mengangguk. Ia tidak meminta tambahan waktu.
+
+Mereka kembali ke posisi awal. Tang bergerak mendekat, tetapi kali ini ia berhenti di tengah langkah. Kaki depannya menapak, sementara berat tubuh tetap berada di belakang. Bahunya sedikit berputar seolah hendak mengubah arah.
+
+Qian menggeser kaki ke kiri.
+
+Tang tidak meneruskan gerakan. Ia justru menarik kaki depan dan mundur.
+
+Pijakan Qian sudah telanjur berpindah. Ia berusaha mengembalikan tubuh ke tengah, tetapi jarak kedua kakinya terlalu lebar. Lutut kirinya menekuk berlebihan dan ia harus mengangkat tumit kanan untuk mencegah tubuh jatuh.
+
+Tang mengangkat tangan.
+
+“Berhenti.”
+
+Qian kembali berdiri tegak. “Itu gerakan pancingan.”
+
+“Bisa disebut begitu. Tetapi aku tidak sedang menguji apakah kamu tahu namanya. Aku ingin melihat apakah kamu dapat menjaga pijakan ketika gerakan yang kamu baca ternyata tidak diteruskan.”
+
+Qian memandang posisi kaki Tang. “Aku mengira putaran bahumu akan diikuti perpindahan berat.”
+
+“Aku memang memutar bahu. Namun, kakiku belum berpindah. Kamu menganggap gerakan yang pernah kamu lihat akan berlanjut dengan urutan yang sama.”
+
+Qian menunduk melihat tanah. Ia terlalu mengandalkan urutan yang pernah diamatinya, seolah bahu yang berputar pasti diikuti perpindahan berat. Tang baru saja menunjukkan bahwa urutan itu dapat diputus.
+
+Tang menancapkan kembali penanda yang bergeser.
+
+“Sekarang percobaan terakhir. Aku akan bergerak dengan cara yang berbeda. Jangan mengejar setiap perubahan. Jaga agar kakimu tetap bisa berhenti.”
+
+Mereka mengambil posisi.
+
+Tang memulai dengan langkah kecil ke kanan. Qian tidak segera bergerak. Ia menjaga jarak, menunggu sampai kaki belakang Tang ikut berpindah dan tubuhnya benar-benar bergerak ke arah itu. Ketika perubahan berat terlihat, Qian menggeser kaki kiri ke samping, tidak terlalu jauh, lalu menempatkan kaki kanan untuk menjaga tumpuan.
+
+Tang maju satu langkah lagi.
+
+Qian tidak mundur lurus. Ia memiringkan posisi tubuh sedikit, menjaga jarak tanpa membelakangi Tang. Gerakannya tidak cepat, tetapi kali ini ia tidak kehilangan keseimbangan.
+
+Tang berhenti.
+
+“Cukup.”
+
+Qian masih mempertahankan posisi. Ia menunggu sampai Tang benar-benar mundur sebelum mengendurkan lutut.
+
+“Apa yang berbeda?” tanya Tang.
+
+“Aku tidak bergerak ketika bahumu berubah. Aku menunggu sampai berat tubuhmu ikut berpindah.”
+
+“Itu membantu kali ini.”
+
+“Namun, kalau kamu mengubah langkah setelahnya, aku mungkin terlambat lagi.”
+
+Tang mengangguk. “Mungkin. Kamu tidak perlu menyimpulkan lebih jauh dari satu percobaan.”
+
+Qian memandang jarak di antara mereka. “Tadi aku berhasil menjaga jarak.”
+
+“Ya. Tetapi jangan menyebutnya berhasil menghindari serangan. Aku tidak menyerangmu. Aku hanya bergerak.”
+
+Perbedaan itu terasa penting. Qian dapat menjaga jarak ketika Tang memberi ruang dan berhenti sesuai kesepakatan. Ia belum membuktikan bahwa ia mampu menghadapi pedang, perubahan kecepatan yang lebih tajam, atau lawan yang benar-benar berniat melukainya.
+
+Tang mencabut kedua penanda. “Latihan selesai.”
+
+Qian mengangguk. “Terima kasih.”
+
+“Aku mendapat latihan juga.” Tang membersihkan tanah dari ujung batang kayu. “Biasanya aku terlalu cepat menarik kaki setelah maju. Tadi aku mencoba menahan langkah agar tidak melewati jarak yang aman.”
+
+“Gerakanmu menjadi lebih sulit dibaca.”
+
+“Bukan itu tujuanku. Aku ingin tidak kehilangan keseimbangan saat harus berhenti.” Tang menyimpan penanda di dekat rak perlengkapan. “Besok aku kembali ke kelompok. Aku tidak bisa berlatih bersamamu setiap hari.”
+
+“Aku tidak memintamu.”
+
+Tang menatapnya sejenak, lalu mengangguk. “Bagus. Jangan menunggu orang lain menyediakan waktunya.”
+
+Ia mengambil botol air dan berjalan menuju bangunan penyimpanan. Qian tidak mengikutinya.
+
+Qian tetap berada di sisi halaman. Ia mengulang perpindahan tadi tanpa lawan, tetapi ketika mencoba mempercepatnya, tumit belakangnya terangkat terlalu dini dan tubuhnya condong. Ia berhenti setelah tiga kali percobaan, sebelum gerakannya semakin buruk.
+
+Di tepi halaman, Han Zhenyu sedang berbicara dengan seorang murid senior. Pengajar itu sempat melihat Qian, tetapi tidak memanggilnya. Qian pun tidak menghampiri. Ia belum memiliki hasil yang cukup untuk meminta penilaian baru.
+
+Sebelum pergi, Qian menghapus garis arang yang tidak diperlukan. Ia memahami satu hal lebih jelas daripada kemarin: gerakan yang terlihat bukan janji tentang gerakan berikutnya. Ia harus memperhatikan perubahan yang benar-benar terjadi, sementara tubuhnya sendiri masih dapat terlambat mengikuti pemahaman itu.
+
+Tang akan kembali pada urusannya besok. Qian harus melanjutkan latihan tanpa menganggap satu sesi itu sebagai janji bantuan berikutnya. Telapak kanannya masih terbalut dan ia belum memegang pedang. Jalan menuju penguasaan ilmu pedang tetap panjang.
+
+## Bab 13 — Harga Sebuah Kesempatan
+
+Pagi itu, Qian tidak langsung menuju halaman timur.
+
+Setelah membasuh wajah dan merapikan balutan telapak kanan, ia berdiri sebentar di depan rak perlengkapan. Pedang kayu yang dipakai murid luar masih disusun di bagian atas. Beberapa gagang dibungkus kain agar tidak melukai tangan, sementara dua bilah yang retak diletakkan terpisah di sudut.
+
+Ia tidak mengambil apa pun.
+
+Latihan kemarin bersama Tang tidak mengubah izin tabib. Ia boleh melakukan gerakan ringan, tetapi belum boleh menggunakan pedang dalam latihan berpasangan. Han juga belum mengatakan kapan ia dapat kembali mengikuti kelompok.
+
+Qian memandang rak itu, lalu beralih ke papan jadwal di dekat pintu. Nama kelompok dan jam latihan tertulis di sana. Di bawahnya ada catatan singkat tentang pengembalian perlengkapan dan pengumuman dari Balai Tugas.
+
+Ia membaca baris-baris yang dapat dikenalnya. Beberapa pekerjaan kecil tersedia untuk murid luar: mengantar catatan, membantu pemeriksaan persediaan, membersihkan ruang penyimpanan, atau mengangkut barang ringan. Imbalannya berbeda-beda. Tugas yang membutuhkan perjalanan keluar sekte mencantumkan syarat pengalaman dan persetujuan pengawas.
+
+Tang datang sambil memasang ikat pinggang.
+
+“Kamu mencari jadwal?”
+
+“Melihat pekerjaan yang tersedia.”
+
+Tang mengikuti arah pandangnya. “Mau mengambil tugas?”
+
+“Aku ingin tahu bagaimana caranya.”
+
+“Kalau begitu, jangan hanya melihat papan. Datang ke Balai Tugas dan tanyakan syaratnya. Tulisan di sana tidak selalu menjelaskan semua batas.”
+
+Qian menoleh kepadanya. “Kamu akan mengambil tugas?”
+
+“Ada satu pengantaran catatan persediaan ke Balai Perlengkapan. Tidak jauh. Aku ingin tahu apakah pengiriman kain pelapis dan minyak perawatan masih datang melalui jalur yang sama.” Tang merapikan simpul ikat pinggangnya. “Keluargaku pernah memasok barang serupa ke beberapa tempat. Aku bisa membandingkan cara mereka mengemas dan mencatatnya.”
+
+“Kamu mengambilnya karena upah?”
+
+“Upah juga. Aku tidak datang ke sini hanya untuk mengumpulkan pengalaman tanpa hasil.” Tang mengangkat bahu. “Kita bisa ke Balai Tugas bersama. Tugas kita belum tentu sama.”
+
+Mereka meninggalkan bangunan murid luar setelah lonceng pertama.
+
+Balai Tugas berada di sisi halaman tengah, tidak jauh dari bangunan urusan dalam. Di depan pintunya, beberapa murid luar berdiri membaca papan pengumuman. Ada yang membawa gulungan kertas, ada yang berbicara dengan petugas, dan dua orang sedang memperdebatkan pembagian tugas pengangkutan.
+
+Qian memperhatikan suasana itu sebelum masuk. Tidak ada barisan latihan atau pengajar yang memberi perintah serentak. Setiap orang datang dengan urusan berbeda. Sebagian menanyakan imbalan, sebagian memastikan waktu penyelesaian, dan yang lain mengembalikan tanda tugas.
+
+Di balik meja panjang duduk seorang petugas berusia sekitar empat puluh tahun. Rambutnya mulai menipis di bagian depan, dan lengan jubahnya digulung hingga siku. Ia sedang memeriksa dua lembar catatan ketika Tang meletakkan tanda murid luarnya di atas meja.
+
+“Saya ingin mengambil pengantaran catatan persediaan ke Balai Perlengkapan,” kata Tang.
+
+Petugas itu memeriksa papan di sampingnya. “Yang dari gudang kain dan minyak perawatan?”
+
+“Benar.”
+
+“Catatannya harus diserahkan langsung kepada pengurus gudang. Jangan ditinggalkan di meja penerimaan. Tugas selesai setelah tanda terima dibawa kembali.”
+
+Tang mengangguk. Petugas itu mengambil selembar tanda tugas dan menuliskan nama Tang.
+
+Qian menunggu sampai urusan tersebut selesai.
+
+“Ada pekerjaan yang dapat saya ambil?” tanyanya.
+
+Petugas itu menatap tanda kayu di pinggang Qian, lalu balutan tangan kanannya.
+
+“Nama?”
+
+“Chen Qian.”
+
+“Kelompok latihan?”
+
+Qian menyebutkan kelompoknya.
+
+Petugas itu memeriksa satu lembar daftar. “Kamu baru menjadi murid luar?”
+
+“Ya.”
+
+“Sudah pernah mengikuti tugas?”
+
+“Belum.”
+
+“Kalau begitu, jangan mengambil pekerjaan yang mengharuskanmu meninggalkan wilayah sekte. Ada beberapa tugas dalam yang tidak memerlukan pengalaman lapangan.”
+
+Ia menunjuk papan di sisi kiri meja.
+
+Qian membaca beberapa baris. Satu tugas meminta bantuan membersihkan saluran air. Tugas lain memerlukan dua orang untuk memindahkan peti kain. Ada pula pekerjaan menghitung dan memisahkan perlengkapan latihan yang rusak di gudang timur.
+
+“Yang terakhir itu,” kata Qian.
+
+Petugas melihat tangannya. “Pekerjaan tersebut tidak berat, tetapi kamu harus memilah barang dan memindahkan beberapa perlengkapan. Tanganmu terluka?”
+
+“Masih dalam pemulihan. Saya tidak boleh menahan benturan atau mengangkat beban berat.”
+
+“Kalau begitu, sampaikan batas itu kepada pengurus gudang sebelum mulai. Jika pekerjaannya tidak cocok, jangan memaksakan diri. Imbalan diberikan setelah jumlah barang dan catatan cocok.”
+
+Qian mengangguk.
+
+Petugas menuliskan namanya pada tanda tugas. Ia tidak menjanjikan bahwa pekerjaan itu akan mudah atau bahwa Qian pasti mendapat imbalan penuh.
+
+“Gudang timur. Serahkan tanda ini kepada pengurusnya. Jangan memindahkan barang sebelum diperiksa.”
+
+Qian menerima tanda tugas dengan tangan kiri.
+
+Tang telah menyimpan catatannya. “Kita searah sampai halaman tengah.”
+
+Mereka berjalan keluar.
+
+“Apakah semua pekerjaan memberi imbalan?” tanya Qian.
+
+“Tidak semua. Ada tugas yang dihitung sebagai kewajiban kelompok, ada yang memberi imbalan, dan ada yang hanya dibuka untuk murid dengan kemampuan tertentu.” Tang melirik tanda di tangan Qian. “Baca syaratnya. Jangan mengira semua yang tertulis di papan bisa diambil siapa saja.”
+
+“Apakah imbalannya cukup untuk membeli perlengkapan?”
+
+“Tergantung perlengkapannya dan tugasnya. Jangan berharap satu pekerjaan kecil membuatmu bisa membeli pedang pribadi.”
+
+Qian melihat tanda tugasnya. Ia memang belum membutuhkan pedang pribadi. Bahkan pedang kayu pun belum boleh ia gunakan dalam latihan penuh.
+
+“Aku hanya ingin memiliki uang yang dapat kuatur sendiri.”
+
+Tang tidak menertawakannya. “Kalau begitu, pilih pekerjaan yang dapat kamu selesaikan. Jangan mengejar imbalan lebih besar sebelum tahu risikonya.”
+
+Mereka berpisah di persimpangan halaman. Tang menuju Balai Perlengkapan, sedangkan Qian melanjutkan perjalanan ke gudang timur.
+
+Bangunan gudang itu lebih rendah daripada Balai Tugas. Pintu kayunya terbuka setengah. Di dalam, rak-rak panjang menampung pedang latihan, tongkat, pelindung lengan, tali pengikat, dan beberapa sasaran kayu yang sudah aus. Bau minyak perawatan bercampur dengan aroma kayu tua.
+
+Seorang lelaki bertubuh lebar sedang memeriksa gagang pedang di dekat meja. Rambutnya dipotong pendek, dan sebuah bekas luka bakar tampak pada punggung tangan kirinya. Ia mengenakan celemek kulit di atas jubah sederhana.
+
+Qian menyerahkan tanda tugas.
+
+Lelaki itu memeriksanya. “Kamu yang dikirim untuk memilah perlengkapan rusak?”
+
+“Benar.”
+
+“Namaku tidak perlu kamu ketahui untuk pekerjaan ini. Panggil saja Pengurus Gudang.” Ia menunjuk meja kosong. “Letakkan tanda itu di sana. Sebelum mulai, jelaskan tanganmu.”
+
+Qian mengulangi batas yang disampaikan tabib.
+
+Pengurus Gudang memandang balutan tersebut. “Kamu tidak perlu mengangkat peti. Tugasmu memisahkan perlengkapan yang masih dapat digunakan, yang perlu diperbaiki, dan yang harus dibuang. Barang kecil boleh dipindahkan dengan tangan kiri. Kalau ada yang terlalu berat, panggil saya.”
+
+Ia mengambil tiga papan kecil dan meletakkannya di lantai. Pada papan pertama tertulis *layak pakai*, papan kedua *perlu diperbaiki*, dan papan ketiga *tidak layak*.
+
+“Jangan menilai hanya dari rupa. Periksa sambungan, retakan, dan bagian yang dapat melukai pemakai. Kalau tidak yakin, letakkan di bagian perbaikan. Jangan mengambil keputusan sendiri untuk membuang barang.”
+
+Qian mengangguk.
+
+Pengurus Gudang mengeluarkan beberapa pedang kayu dari rak rendah. Ia meletakkannya satu per satu di atas meja.
+
+“Mulai dari sini. Setelah selesai, hitung jumlah setiap kelompok. Saya akan memeriksa ulang.”
+
+Qian mengambil pedang pertama dengan tangan kiri. Permukaannya penuh goresan, tetapi tidak ada retakan. Ia memeriksa gagang, sambungan, dan ujung bilah. Pedang itu masih dapat digunakan.
+
+Pedang kedua memiliki bagian kayu yang terkelupas dekat pangkal gagang. Qian meletakkannya pada papan perbaikan.
+
+Pedang ketiga tampak lebih baik daripada yang kedua. Permukaannya hanya memiliki satu garis gelap. Qian memutar bilah dan melihat garis itu tidak berubah ketika terkena cahaya dari sisi berbeda. Ia menekan kayu dengan ibu jari kiri secara perlahan.
+
+Ada retakan tipis di bawah permukaan.
+
+Ia hendak meletakkannya pada papan perbaikan, tetapi teringat peringatan pengurus. Ia tidak tahu seberapa dalam retakan itu.
+
+“Pengurus.”
+
+Lelaki itu mendekat.
+
+“Bagian ini tampak utuh, tetapi ada garis di bawah lapisan kayu. Saya tidak dapat memastikan apakah masih aman.”
+
+Pengurus mengambil pedang itu, menekannya pada bagian dekat retakan, lalu memeriksa sambungannya. Ia menggeleng.
+
+“Ini tidak layak. Jika dipakai untuk menangkis, bagian ini bisa patah.”
+
+Ia meletakkan pedang pada papan ketiga.
+
+“Bagus karena kamu tidak menebak. Tetapi lain kali, jangan menekan terlalu kuat. Kamu dapat memperbesar retakannya.”
+
+Qian mengangguk.
+
+Pekerjaan berlangsung tanpa banyak percakapan. Ia memeriksa satu demi satu perlengkapan. Beberapa tongkat hanya kotor dan perlu dibersihkan. Dua pelindung lengan kehilangan tali pengikat. Satu gagang pedang longgar, sedangkan bilah kayunya masih baik. Ada pula sasaran kecil yang retak di bagian kaki penyangga.
+
+Qian mulai memahami bahwa barang rusak tidak selalu harus dibuang. Ada yang dapat diperbaiki dengan mengganti tali, mengencangkan sambungan, atau menghaluskan permukaan. Namun, ia tidak tahu cara melakukan semua itu. Tugasnya hanya memilah dan mencatat jumlah.
+
+Ketika ia memindahkan tiga tongkat pendek ke papan perbaikan, tangan kanannya tanpa sadar ikut menahan ujung salah satunya. Rasa tertarik muncul di pangkal ibu jari. Qian segera melepaskan tekanan dan membiarkan tangan kiri menyelesaikan pekerjaan.
+
+Pengurus Gudang melihat gerakan itu.
+
+“Jangan gunakan tangan yang belum pulih. Kalau kamu membuat luka itu terbuka lagi, pekerjaanmu hari ini tidak akan bernilai.”
+
+“Saya mengerti.”
+
+“Berhenti sebentar. Gerakkan jari perlahan. Kalau nyerinya meningkat, selesai sampai di sini.”
+
+Qian menunggu beberapa saat. Rasa sakit tidak bertambah, tetapi ia tidak mencoba menguji genggaman. Ia melanjutkan pekerjaan dengan tangan kiri dan mengurangi kecepatan.
+
+Menjelang tengah hari, semua perlengkapan di meja telah dipilah. Pengurus Gudang menghitung ulang jumlahnya, memeriksa beberapa barang yang masuk kategori perbaikan, lalu membandingkannya dengan catatan awal.
+
+“Ada satu yang salah,” katanya.
+
+Qian melihat tiga papan. “Yang mana?”
+
+“Tongkat pendek. Kamu memasukkan enam ke bagian perbaikan, tetapi hanya lima yang perlu diperbaiki. Yang satu hanya kotor.”
+
+Qian menghampiri papan pertama. Ia mengambil tongkat itu dan mengamati permukaannya. Ada lapisan debu dan bekas minyak yang membuat sambungannya terlihat lebih gelap. Setelah dibersihkan dengan kain, permukaan kayunya tampak utuh.
+
+“Saya salah menilai lapisan kotor sebagai kerusakan.”
+
+“Benar. Karena itu barang harus diperiksa, bukan hanya dilihat sekilas.”
+
+Pengurus Gudang memindahkan tongkat tersebut ke kelompok layak pakai. Ia lalu memeriksa seluruh hitungan sekali lagi.
+
+“Jumlahnya cocok sekarang.”
+
+Qian tidak merasa malu karena kesalahan itu diketahui. Ia lebih tertarik pada alasan kesalahannya. Ia telah memperhatikan garis, warna, dan bentuk, tetapi tidak memeriksa apakah perbedaan itu benar-benar kerusakan.
+
+Pengurus Gudang menandatangani tanda tugas. “Kamu menyelesaikannya tanpa merusak barang. Ada satu kesalahan, tetapi kamu memperbaikinya setelah diperiksa. Imbalanmu bisa diambil di Balai Tugas.”
+
+Qian menerima tanda yang telah disahkan.
+
+“Apakah pekerjaan seperti ini sering tersedia?”
+
+“Jika perlengkapan banyak dikembalikan atau ada pemeriksaan persediaan. Tidak selalu. Kalau kamu ingin pekerjaan lain, lihat papan. Jangan datang ke sini dan menganggap saya harus selalu menyediakan tugas.”
+
+“Saya mengerti.”
+
+“Dan satu lagi. Jangan mengira karena kamu bisa mengamati kerusakan, kamu sudah mengerti cara memperbaikinya. Ada pekerjaan yang membutuhkan keahlian tangan, bukan sekadar mata.”
+
+Qian menyimpan tanda tugas.
+
+Ketika ia keluar dari gudang, matahari sudah melewati puncak atap. Ia berjalan menuju Balai Tugas untuk mengambil imbalan. Di halaman tengah, ia melihat Tang sedang berbicara dengan petugas yang tadi menerima catatannya.
+
+Tang memegang tanda terima dan sebuah gulungan kecil.
+
+“Sudah selesai?” tanya Tang ketika melihat Qian.
+
+“Sudah. Aku memilah perlengkapan latihan.”
+
+“Dapat imbalan?”
+
+“Setelah tanda ini diperiksa.”
+
+Tang melirik balutan tangan kanan Qian. “Kamu tidak mengangkat barang berat?”
+
+“Tidak. Aku hanya memilah dan menghitung.”
+
+“Bagus. Kalau tanganmu kembali cedera, kamu justru kehilangan lebih banyak waktu latihan.”
+
+Qian menyerahkan tanda tugas kepada petugas. Setelah memeriksa cap gudang, petugas mengambil beberapa keping perunggu dari kotak kecil dan meletakkannya di atas meja.
+
+“Imbalan pekerjaan ini,” katanya.
+
+Qian menghitungnya sebelum memasukkan keping-keping itu ke kantong kain. Jumlahnya tidak banyak. Tidak cukup untuk membeli senjata atau perlengkapan mahal, tetapi semuanya berasal dari pekerjaan yang telah ia selesaikan.
+
+Tang menyimpan tanda terimanya sendiri.
+
+“Besok aku harus mengembalikan catatan ke gudang pemasok. Kalau mereka memberi pekerjaan pengantaran lain, mungkin aku ambil.”
+
+Qian mengangguk. “Aku akan melihat papan tugas.”
+
+Tang menatapnya sejenak. “Jangan mengambil tugas hanya karena ada imbalan. Periksa syarat dan waktunya. Latihan juga punya jadwal.”
+
+“Aku tahu.”
+
+Mereka berjalan kembali ke bangunan murid luar, tetapi berpisah sebelum pintu masuk. Tang menuju ruang penyimpanan, sedangkan Qian berhenti di dekat papan pengumuman.
+
+Ia melihat daftar tugas yang sama seperti pagi tadi. Beberapa tanda telah diambil. Dua pekerjaan baru ditempelkan, satu untuk membersihkan saluran air dan satu untuk membantu mengirim bahan makanan ke dapur sekte.
+
+Qian tidak mengambil keduanya.
+
+Ia meraba kantong kain di pinggang. Keping perunggu di dalamnya berbunyi pelan ketika ia bergerak. Jumlahnya kecil, tetapi tidak ada orang yang memberikannya karena kasihan. Ia telah menyelesaikan pekerjaan, membuat kesalahan, memperbaikinya, lalu menerima imbalan sesuai hasil.
+
+Statusnya sebagai murid luar memberinya hak untuk belajar. Namun, hak itu tidak berarti semua yang ia butuhkan akan tersedia begitu saja.
+
+Ia masih harus mengatur waktu, menjaga tubuh, memilih pekerjaan, dan mengumpulkan sumber daya sedikit demi sedikit.
+
+Qian meninggalkan papan pengumuman.
+
+Sore itu ia tidak berlatih pedang. Ia kembali ke halaman untuk melakukan gerak kaki ringan sesuai batas yang telah ditetapkan Han. Telapak kanannya tetap terbalut. Keping perunggu di kantongnya tidak membuat luka itu pulih, tidak pula memberinya kemampuan baru.
+
+Namun, sekarang ia mengetahui satu cara lain untuk memperoleh sesuatu yang dibutuhkannya: bukan dengan menunggu belas kasihan, melainkan dengan memilih pekerjaan yang mampu ia selesaikan dan menerima hasilnya sendiri.
+
+
+
+# Bab 14 — Napas yang Tidak Seirama
+
+Pagi berikutnya, Qian tiba di halaman kultivasi sebelum lonceng kedua.
+
+Halaman itu berada di sisi timur bangunan pengajaran. Lantainya tersusun dari batu datar, dengan beberapa pohon pinus tua di sepanjang pagar. Tidak ada sasaran kayu atau rak senjata. Hanya tikar tipis yang disusun berjarak dan sebuah meja rendah tempat pengajar meletakkan catatan.
+
+Murid-murid luar datang berkelompok. Sebagian membawa kendi air, sebagian lain masih mengikat tali jubah. Mereka tidak berbicara keras. Latihan kultivasi pagi bukan sesi yang menarik perhatian seperti latihan pedang, tetapi ketidakhadiran atau keterlambatan tetap dicatat.
+
+Qian memilih tempat di barisan belakang. Tangan kanannya masih dibalut. Ia dapat menggerakkan jari tanpa rasa sakit yang tajam, tetapi pangkal ibu jarinya belum nyaman ketika ditekuk terlalu jauh.
+
+Tang Mu datang beberapa saat kemudian. Ia membawa bungkusan kecil dan duduk dua tempat dari Qian.
+
+“Kamu mengambil pekerjaan lagi?” tanya Tang.
+
+“Belum.”
+
+“Bagus. Pagi ini pengajaran napas. Kalau terlambat, kamu kehilangan satu sesi penuh.”
+
+Qian melirik bungkusan di tangannya.
+
+“Bukan makanan,” kata Tang. “Kain pembungkus untuk catatan pengantaran. Aku harus mengembalikannya setelah pelajaran.”
+
+Qian tidak bertanya lebih jauh. Tang mengurus kepentingannya sendiri; mereka hanya kebetulan mengikuti jadwal yang sama.
+
+Seorang pengajar memasuki halaman. Lelaki itu berusia sekitar lima puluh tahun, berbahu sedang dengan rambut yang mulai memutih di pelipis. Jubah abu-abunya bersih tanpa hiasan, dan sebuah papan kayu tipis terselip di lengan. Ia memperkenalkan diri sebagai Pengajar Luo, salah satu pengajar dasar Balai Pengajaran.
+
+Ia tidak meminta murid-murid menyebutkan nama atau tingkat mereka. Daftar kehadiran telah diperiksa sebelumnya.
+
+“Duduklah,” katanya. “Hari ini kita mengulang metode pengumpulan napas Lingjian. Kalian telah menerima penjelasan awal. Yang belum memahami dasar tidak perlu mengejar orang di sebelahnya. Yang merasa sudah bisa juga tidak boleh menambah putaran sendiri.”
+
+Murid-murid duduk bersila di atas tikar.
+
+Pengajar Luo menggambar tiga garis sederhana pada papan kayu. Garis pertama melengkung dari bawah pusar menuju bagian tengah tubuh. Garis kedua membentuk lingkaran pendek di sekitar jalur utama. Garis ketiga menunjukkan arah kembali ke pusat.
+
+“Metode dasar ini mengajarkan kalian mengenali napas, menenangkan tubuh, lalu mengarahkan qi yang telah terkumpul mengikuti jalur yang ditetapkan. Jangan mengacaukan urutan. Jangan pula memaksa qi bergerak hanya karena kalian ingin merasakan sesuatu.”
+
+Ia menjelaskan posisi punggung, bahu, rahang, dan lidah. Napas harus panjang tetapi tidak dipaksakan. Ketika udara masuk, tubuh dibiarkan menerima. Ketika udara keluar, ketegangan yang tidak diperlukan dilepaskan. Setelah beberapa putaran napas, murid yang telah mampu merasakan qi dapat mencoba mengikuti jalur sirkulasi yang diajarkan.
+
+Qian memperhatikan gerakan dada dan perut Pengajar Luo ketika lelaki itu memperagakan cara bernapas. Perubahan itu kecil. Bahunya tidak terangkat, dan bagian pinggangnya tetap tenang.
+
+Ia mencoba menirunya.
+
+Pada tarikan pertama, napasnya terlalu dalam. Dada mengembang lebih besar daripada yang diperagakan. Ia mengendurkan bahu, lalu mengulanginya. Kali ini napas lebih teratur, tetapi ia masih merasakan ketegangan di bawah tulang rusuk.
+
+“Jangan mengejar panjang napas,” ujar Pengajar Luo ketika berjalan melewati barisan. “Jaga agar tidak terputus. Panjangnya akan mengikuti kemampuan tubuh.”
+
+Qian memperpendek tarikan berikutnya.
+
+Setelah beberapa putaran, Pengajar Luo meminta murid yang telah merasakan qi untuk mulai mengikuti jalur dasar. Ia kembali memperagakan posisi tangan di atas paha dan cara menjaga perhatian tetap pada pusat tubuh tanpa mengerutkan dahi.
+
+Qian belum merasakan aliran yang jelas. Ia hanya mengenali sensasi hangat samar yang kadang muncul setelah duduk diam. Sensasi itu tidak menetap dan tidak selalu muncul di tempat yang sama.
+
+Ia menunggu.
+
+Di sekelilingnya, beberapa murid mulai mengatur sirkulasi. Ada yang tampak tenang, ada yang berkali-kali mengubah posisi punggung. Seorang pemuda di barisan depan mengerutkan dahi, lalu membuka mata ketika napasnya tersendat.
+
+“Berhenti sebentar,” kata Pengajar Luo kepadanya. “Kamu menahan napas terlalu lama. Metode ini bukan perlombaan.”
+
+Pemuda itu mengangguk dan mengendurkan bahunya.
+
+Qian kembali menutup mata. Ia berusaha mengikuti urutan yang telah dijelaskan: napas, tenang, rasakan, lalu arahkan. Ia tidak memaksakan sensasi hangat tadi menjadi qi. Ketika perhatian berpindah ke bawah pusar, yang ia rasakan hanya denyut tubuh dan tekanan ringan akibat posisi duduk.
+
+Beberapa saat kemudian, ada sesuatu yang berbeda.
+
+Sensasi hangat itu muncul lagi, kali ini lebih jelas di bagian bawah perut. Qian tidak segera menggerakkannya. Ia membiarkan napas tetap teratur dan menunggu sampai sensasi tersebut tidak berubah.
+
+Baru setelah itu ia mencoba mengikuti jalur yang digambar Pengajar Luo.
+
+Aliran itu bergerak sedikit, lalu terasa seperti tersangkut. Bukan rasa sakit, melainkan tekanan yang tidak merata. Qian mengendurkan perhatian dan kembali pada napas.
+
+Ia mencoba sekali lagi dengan lebih perlahan.
+
+Kali ini sensasi hangat bergerak sedikit lebih jauh, tetapi bagian tengah tubuhnya menegang. Napas yang semula teratur menjadi pendek. Ia menghentikan upaya itu sebelum tekanan bertambah.
+
+“Jangan dipaksa,” suara Pengajar Luo terdengar tidak jauh darinya.
+
+Qian membuka mata.
+
+Pengajar itu berdiri di sampingnya. “Apa yang kamu rasakan?”
+
+“Aliran terasa bergerak sebentar, lalu tekanannya tidak merata. Ketika saya mencoba meneruskannya, napas menjadi pendek.”
+
+“Apakah ada rasa nyeri?”
+
+“Tidak. Hanya tekanan dan ketegangan.”
+
+“Kalau begitu, jangan teruskan putaran. Kembali ke napas biasa.”
+
+Qian menurut.
+
+Pengajar Luo memperhatikan posisi punggung dan bahunya. “Punggungmu terlalu kaku. Kamu juga menahan bagian perut ketika mencoba mengarahkan qi. Tubuh yang tegang membuat jalur sirkulasi sulit dijaga.”
+
+“Saya melihat cara Pengajar mengatur napas dan mencoba mengikuti gerakannya.”
+
+“Melihat gerak luar tidak berarti kamu mengetahui keadaan qi di dalam tubuh orang lain.” Pengajar Luo mengetuk papan kayu dengan satu jari. “Kamu dapat meniru posisi dan ritme napas, tetapi kemampuan tubuh menerima serta mengarahkan qi berbeda. Jangan menganggap apa yang tampak sama akan menghasilkan aliran yang sama.”
+
+Qian menunduk sedikit. “Saya mengerti.”
+
+“Untuk sementara, jangan mengejar putaran penuh. Pertahankan napas dan rasakan bagian awal jalur. Jika tekanan muncul lagi, berhenti. Lebih baik satu bagian yang stabil daripada satu putaran yang dipaksakan.”
+
+Pengajar Luo berpindah ke murid berikutnya.
+
+Qian mengulang latihan pernapasan. Kali ini ia tidak berusaha memindahkan sensasi hangat. Ia hanya menjaga punggung tidak kaku, bahu turun, dan napas tidak terputus. Beberapa kali pikirannya kembali pada aliran yang tadi tersendat. Ia membiarkannya lewat.
+
+Di sisi lain halaman, seorang murid berhasil mempertahankan sirkulasi lebih lama. Pengajar Luo mengoreksi posisi tangannya, lalu memintanya mengulang tanpa mempercepat napas.
+
+Qian memperhatikan dari sudut mata. Ia dapat melihat perubahan kecil pada bahu dan perut murid itu, tetapi tidak dapat mengetahui bagaimana qi bergerak di dalam tubuhnya. Bahkan ketika posisi luar tampak serupa, hasilnya belum tentu sama.
+
+Setelah satu jam, Pengajar Luo mengakhiri latihan utama. Ia meminta murid-murid tetap duduk dan menyampaikan aturan penggunaan ruang kultivasi.
+
+“Halaman ini digunakan bergiliran. Kalian boleh berlatih sendiri pada waktu yang ditentukan, tetapi tidak boleh menempati tempat lebih lama dari jadwal. Bahan pembantu pengumpulan qi disediakan untuk kelompok yang telah memenuhi syarat. Jangan mengambilnya dari ruang penyimpanan tanpa catatan.”
+
+Seorang murid bertanya, “Apakah semua orang akan mendapat bahan pembantu?”
+
+“Tidak. Bahan itu terbatas. Penggunaannya ditentukan berdasarkan kebutuhan, kemampuan menjaga sirkulasi, dan hasil pemeriksaan pengajar. Mengambilnya sebelum mampu mengendalikan napas hanya membuang persediaan.”
+
+Qian mengingat penjelasan itu. Ia belum memerlukan bahan pembantu. Ia bahkan belum mampu mempertahankan aliran pada satu bagian jalur.
+
+Pengajar Luo melanjutkan, “Murid yang belum dapat mengumpulkan qi tidak dilarang berlatih. Namun, catatan latihan kalian akan menjadi dasar penilaian berikutnya. Jangan menulis bahwa kalian berhasil jika hanya merasakan hangat atau berdenyut. Bedakan sensasi tubuh dengan aliran qi yang dapat dipertahankan.”
+
+Pelajaran selesai setelah pengajar memeriksa beberapa murid yang meminta koreksi. Qian tetap duduk sampai halaman mulai lengang. Ia tidak mencoba mengulang sirkulasi yang tadi terhenti.
+
+Tang menghampirinya sambil mengikat kembali bungkusan kain.
+
+“Bagaimana?” tanyanya.
+
+“Belum banyak.”
+
+“Setidaknya kamu tidak pingsan karena memaksakan napas.”
+
+Qian memandangnya.
+
+Tang mengangkat bahu. “Ada murid tahun lalu yang terlalu bersemangat. Ia memaksa aliran sampai napasnya kacau dan harus dibawa ke tabib. Pengajar Luo tidak akan membiarkan hal itu terjadi lagi.”
+
+“Apakah kamu sudah dapat mengumpulkan qi?”
+
+“Sedikit. Tidak setiap hari sama.” Tang merapikan ujung lengan jubah. “Aku lebih mudah menjaga napas ketika tidak memikirkan urusan lain. Itu sebabnya aku datang lebih awal.”
+
+“Berapa lama sampai bisa menggunakan qi dalam latihan?”
+
+“Tidak tahu. Aku tidak pernah menghitungnya.” Tang menatap halaman yang mulai kosong. “Kamu ingin cepat, tetapi tanganmu saja belum pulih. Jangan membuat dua masalah sekaligus.”
+
+Qian tidak membantah. Ia tahu Tang tidak sedang menggurui. Ucapan itu hanya penilaian praktis.
+
+Mereka berpisah di persimpangan. Tang menuju Balai Perlengkapan, sedangkan Qian berjalan ke sisi bangunan pengajaran untuk menemui Han Zhenyu. Ia ingin memastikan jadwal latihan berikutnya tidak bertentangan dengan waktu yang diberikan tabib.
+
+Han sedang memeriksa daftar kelompok di ruang terbuka. Ketika Qian datang, ia melipat lembar catatan.
+
+“Ada urusan?”
+
+“Saya ingin mengetahui kapan penilaian penggunaan pedang berikutnya. Tabib belum memberi izin latihan penuh.”
+
+“Belum ada tanggal. Setelah tabib memeriksa tanganmu dan menyatakan genggaman aman, kamu akan menjalani uji dasar lagi. Jangan menganggap izin genggaman ringan berarti boleh kembali berlatih.”
+
+“Saya mengerti.”
+
+Han menatap balutan tangan kanannya. “Kamu mengikuti pelajaran kultivasi pagi?”
+
+“Ya.”
+
+“Bagaimana hasilnya?”
+
+“Saya dapat merasakan sesuatu sebentar, tetapi alirannya tidak stabil. Pengajar Luo meminta saya berhenti pada bagian awal.”
+
+“Kalau begitu, ikuti instruksinya. Metode Lingjian tidak akan memberi hasil hanya karena kamu mengamatinya dengan teliti.”
+
+Qian terdiam sejenak. “Apakah saya boleh meminta pemeriksaan jika tekanan itu muncul lagi?”
+
+“Jika berulang, laporkan kepada Pengajar Luo. Bila disertai nyeri atau napas terganggu, hentikan latihan dan temui tabib. Jangan mencoba memperbaiki jalur sendiri.”
+
+Han tidak mengajukan dugaan tentang penyebabnya. Ia juga tidak memberi metode lain. Bagi seorang murid luar yang baru mulai mengumpulkan qi, aliran tidak stabil bukan hal yang cukup untuk menarik kesimpulan besar.
+
+Qian menerima jawaban itu.
+
+Sebelum pergi, ia melihat daftar kelompok yang masih terbuka di atas meja. Namanya belum masuk kelompok latihan pedang lanjutan. Tempatnya tetap pada latihan individu sampai tangan pulih dan hasil uji dasarnya membaik.
+
+Ia tidak meminta Han mengubah keputusan.
+
+Sore itu, Qian kembali ke halaman latihan dan mengerjakan gerak kaki ringan. Ia tidak membawa pedang. Setelah beberapa rangkaian, ia duduk di tepi halaman dan mengulang napas yang diajarkan Pengajar Luo.
+
+Ia mampu menjaga ritmenya lebih lama daripada pagi tadi. Ketika mencoba merasakan qi, sensasi hangat itu muncul samar, lalu menghilang sebelum dapat diarahkan. Ia tidak memaksanya kembali.
+
+Satu bagian kecil dapat dipertahankan. Bagian berikutnya belum.
+
+Qian menatap telapak tangan kanannya yang masih terbalut. Ada dua hal yang belum dapat ia paksa: luka yang belum pulih dan aliran yang belum dapat ia kendalikan. Keduanya tidak akan berubah hanya karena ia menginginkannya.
+
+Namun, ia juga tidak perlu membuang seluruh hari karena belum mampu melakukan putaran penuh.
+
+Ia mengulang napas sekali lagi, lalu berhenti ketika bahunya mulai menegang.
+
+Untuk pertama kalinya sejak pelajaran kultivasi dimulai, Qian memahami bahwa kemajuan tidak selalu berarti bergerak lebih jauh. Kadang-kadang, kemajuan berarti mengetahui bagian mana yang harus dihentikan sebelum tubuh membayar harga yang lebih besar.
+
+
+# Bab 15 — Langkah dan Tarikan Napas
+
+Dua hari setelah pelajaran kultivasi, Qian kembali ke halaman latihan sebelum jadwal pagi dimulai.
+
+Ia tidak membawa pedang. Telapak tangan kanannya masih belum mendapat izin untuk menggenggam senjata, sedangkan latihan kaki ringan diperbolehkan selama ia tidak memaksakan gerakan. Ia memilih sisi halaman yang tidak dipakai kelompok lain dan mulai mengulang perpindahan berat yang diajarkan Han.
+
+Satu langkah maju. Berat tubuh berpindah. Kaki belakang mengikuti tanpa menyeret. Setelah itu ia berhenti, memastikan pijakannya stabil sebelum mengulang.
+
+Gerakannya tidak cepat. Ia menjaga agar bahu tidak terangkat dan pinggang tidak berputar terlalu jauh. Setelah beberapa rangkaian, ia mencoba mengatur napas seperti yang diajarkan Pengajar Luo.
+
+Tarik napas ketika tubuh bersiap. Hembuskan ketika kaki berpindah.
+
+Pada rangkaian pertama, napasnya terputus di tengah langkah. Pada rangkaian kedua, ia menarik udara terlalu cepat sehingga bahunya naik. Rangkaian ketiga lebih baik, tetapi langkahnya menjadi pendek dan kaku.
+
+Qian berhenti.
+
+Ia dapat mengingat posisi tubuh dan urutan gerak. Ia juga dapat mengingat penjelasan tentang napas. Namun, ketika keduanya dilakukan bersamaan, satu hal selalu mengganggu yang lain.
+
+Ia mengulang dari awal.
+
+“Kalau kamu terus menghitung setiap tarikan, langkahmu tidak akan pernah selesai.”
+
+Suara Han Zhenyu datang dari belakang.
+
+Qian berbalik dan memberi salam. “Saya sedang mencoba menyelaraskan napas dengan gerak kaki.”
+
+Han melihat bekas pijakan di tanah. “Siapa yang menyuruhmu menggabungkan latihan itu?”
+
+“Tidak ada. Saya pikir napas yang diajarkan Pengajar Luo dapat membantu menjaga gerakan.”
+
+“Dapat membantu, tetapi bukan berarti kamu harus memaksakan pola yang sama pada setiap langkah.” Han menunjuk kaki Qian. “Kamu sedang memindahkan berat tubuh, bukan menjalankan rangkaian hitungan. Kalau medan berubah atau lawan mengubah jarak, apakah kamu akan tetap menarik napas pada hitungan yang sama?”
+
+Qian tidak menjawab.
+
+“Ulangi langkahmu. Jangan pikirkan napas dulu.”
+
+Qian melakukannya. Kali ini gerakannya lebih lepas. Kaki depan menapak, pinggang mengikuti, lalu kaki belakang mendekat secukupnya. Ia tidak perlu memeriksa setiap bagian tubuh secara terpisah.
+
+“Sekarang ulangi, tetapi jangan menahan napas ketika berat tubuh berpindah.”
+
+Qian mencoba lagi.
+
+Ia menarik udara terlalu dalam ketika bersiap. Ketika kaki bergerak, ia menahan sebagian napas karena takut kehilangan keseimbangan. Langkahnya menjadi kaku.
+
+Han menggeleng. “Kamu kembali melakukan hal yang sama. Jangan mengubah napas menjadi perintah yang harus ditaati tubuh. Napas menjaga tubuh tetap bekerja. Ia bukan tali yang menarik kakimu.”
+
+Qian menurunkan bahu.
+
+“Berjalanlah beberapa langkah dengan kecepatan biasa,” kata Han. “Jangan atur apa pun selain menjaga napas tetap wajar.”
+
+Qian berjalan melintasi sisi halaman. Setelah beberapa langkah, ia kembali.
+
+“Sekarang lakukan perpindahan berat seperti latihan tadi. Jangan mempercepatnya.”
+
+Kali ini ia tidak menghitung tarikan napas. Ia membiarkan udara masuk dan keluar mengikuti kebutuhan tubuh. Langkahnya tidak langsung menjadi lebih baik, tetapi ketegangan di bahu berkurang.
+
+Han mengamati dari samping.
+
+“Lebih baik. Namun, kamu masih mengangkat tumit belakang terlalu cepat. Itu membuat tubuhmu kehilangan tumpuan sebelum kaki depan benar-benar menerima berat.”
+
+Qian memperbaiki pijakan.
+
+“Sekali lagi.”
+
+Ia mengulanginya. Kaki belakang tetap menapak sedikit lebih lama. Perpindahan berat terasa lebih stabil.
+
+“Sekarang berhenti. Jangan lanjutkan ke langkah berikutnya.”
+
+Qian menghentikan gerak.
+
+Han menunjuk dadanya. “Apa yang terjadi dengan napasmu?”
+
+“Masih teratur.”
+
+“Jangan hanya menjawab karena kamu ingin terdengar benar. Perhatikan.”
+
+Qian diam beberapa saat. Napasnya memang lebih cepat daripada ketika berdiri, tetapi tidak tersendat. Ia dapat menarik udara tanpa mengangkat bahu.
+
+“Lebih cepat, tetapi tidak terputus,” jawabnya.
+
+“Bagus. Itu yang perlu kamu kenali. Kamu belum sedang mengedarkan qi ketika bergerak. Jangan mencampur latihan napas biasa dengan sirkulasi qi. Untuk saat ini, cukup pastikan gerakan tidak membuatmu menahan napas atau kehilangan keseimbangan.”
+
+Qian mengangguk.
+
+Han mengambil sebuah tongkat latihan pendek dari rak di dekat pagar. Ia meletakkannya melintang di tanah, lalu meminta Qian berdiri beberapa langkah darinya.
+
+“Bergeraklah melewati tongkat itu. Jangan melompat. Pilih pijakan yang tidak membuatmu kehilangan keseimbangan.”
+
+Qian memperhatikan jarak dan posisi tongkat. Ia melangkah melewatinya dengan mengangkat kaki sedikit lebih tinggi. Saat mendarat, tubuhnya condong ke depan. Ia segera menggeser kaki belakang untuk menahan berat.
+
+“Kenapa kamu terburu-buru?” tanya Han.
+
+“Saya ingin melewati tongkat tanpa menyentuhnya.”
+
+“Tujuan latihan ini bukan melewati benda secepat mungkin. Kamu harus menjaga pijakan setelah melewatinya.”
+
+Qian memandang tongkat di tanah. Ia telah memusatkan perhatian pada rintangan dan melupakan posisi tubuh setelah kaki mendarat.
+
+Han menggeser tongkat itu sedikit ke samping. “Ulangi. Kali ini pikirkan tempat kakimu akan mendarat, bukan hanya benda yang harus dilewati.”
+
+Qian mengulanginya. Ia mengangkat kaki, melewati tongkat, dan menurunkannya lebih dekat ke garis tubuh. Pendaratannya lebih stabil, tetapi ia terlalu memperlambat gerakan sehingga langkah berikutnya tertunda.
+
+“Tidak perlu berhenti terlalu lama,” kata Han. “Keseimbangan bukan berarti tubuh harus diam. Kamu harus bisa melanjutkan gerak tanpa kehilangan kendali.”
+
+Qian mencoba sekali lagi. Ia berhasil melewati tongkat dan mempertahankan pijakan, tetapi napasnya menjadi pendek ketika ia berusaha segera melanjutkan langkah.
+
+Han mengangkat tangan. “Cukup.”
+
+Qian berhenti.
+
+“Kamu mulai menahan napas lagi.”
+
+“Saya mencoba mempertahankan keseimbangan.”
+
+“Kalau begitu, kamu belum memahami keseimbangan. Kamu hanya menahan tubuh agar tidak bergerak.” Han mengambil kembali tongkat itu. “Istirahat. Jangan ulangi sampai gerakanmu kembali wajar.”
+
+Qian duduk di tepi halaman. Ia tidak merasa kehabisan tenaga, tetapi ada ketegangan di pinggang dan paha akibat mengulang gerakan dengan terlalu banyak kendali. Ia mengendurkan kaki dan membiarkan napas kembali tenang.
+
+Han memeriksa daftar kecil yang dibawanya.
+
+“Mulai besok, kelompokmu mendapat giliran menggunakan sisi halaman ini. Latihan individu tetap dilakukan di luar waktu kelompok, tetapi jangan menghalangi jalur murid lain.”
+
+“Apakah saya boleh berlatih lebih lama setelah kelompok selesai?”
+
+“Jika halaman tidak dipakai dan pengawas mengizinkan. Jangan menganggap tempat ini milikmu hanya karena kamu datang lebih awal.”
+
+“Saya mengerti.”
+
+Han melirik balutan tangan Qian. “Tabib belum memeriksa ulang?”
+
+“Belum. Jadwalnya lusa.”
+
+“Jangan menguji genggaman sendiri sebelum itu. Kamu sudah cukup banyak mencoba hal yang tidak diminta.”
+
+Qian menerima teguran tersebut tanpa membantah.
+
+Setelah Han pergi, ia tidak kembali melewati tongkat. Ia mengulang perpindahan berat tanpa rintangan, kali ini dengan napas yang tidak dipaksakan. Beberapa kali ia masih menahan udara ketika kaki belakang bergerak, tetapi ia menyadarinya lebih cepat dan menghentikan rangkaian sebelum pijakan menjadi kacau.
+
+Ketika kelompok murid luar mulai memasuki halaman, Qian menyingkirkan tongkat dan memberi ruang. Ia tidak ingin kehilangan kesempatan menggunakan tempat latihan hanya karena melanggar aturan.
+
+Tang Mu datang bersama dua murid lain. Ia membawa pedang kayu dan gulungan kain di pinggang.
+
+“Kamu sudah mulai latihan?” tanyanya.
+
+“Sedikit.”
+
+Tang memperhatikan garis pijakan di tanah. “Kamu mencoba latihan yang baru?”
+
+“Menggabungkan gerak kaki dan napas.”
+
+“Berhasil?”
+
+“Belum.”
+
+Tang mengangguk seolah jawaban itu sudah cukup. Ia mulai melakukan pemanasan sendiri, tidak menawarkan diri menjadi pasangan latihan. Qian juga tidak memintanya.
+
+Sesi kelompok dimulai dengan latihan perpindahan berat dan perubahan arah. Han membagi murid berdasarkan ruang yang tersedia. Qian ditempatkan di bagian tepi, menjalani rangkaian tanpa senjata yang sesuai dengan batas cedera tangannya.
+
+Ia melakukan langkah maju, perubahan arah, lalu kembali ke posisi awal. Pada gerakan kedua, ia menahan napas ketika harus mengubah arah lebih cepat. Kakinya terlambat mengikuti dan tubuhnya sedikit oleng.
+
+“Berhenti,” kata Han.
+
+Qian menghentikan gerak.
+
+“Jangan lanjutkan ketika pijakanmu belum kembali. Ulangi dari posisi awal.”
+
+Ia mengulanginya dengan kecepatan lebih rendah. Kali ini napasnya tetap bergerak, tetapi perubahan arah masih lambat. Han tidak memujinya. Ia hanya memberi tanda agar Qian mengulang tiga kali lagi sebelum berpindah ke latihan berikutnya.
+
+Pada pengulangan ketiga, Qian berhasil menjaga napas tetap wajar ketika mengubah arah. Namun, ia terlambat menempatkan kaki belakang sehingga ruang di sisi tubuhnya terbuka.
+
+Han menunjuk celah itu. “Napasmu tidak lagi mengganggu gerakan, tetapi pijakanmu masih memberi ruang bagi lawan. Jangan mengira satu masalah selesai berarti seluruh gerak sudah benar.”
+
+Qian mengingat posisi kakinya.
+
+Latihan berlanjut. Murid lain bergerak lebih cepat, beberapa berlatih berpasangan dengan pedang kayu. Qian tidak ikut. Ia menjalani rangkaian yang ditentukan Han sampai sesi berakhir.
+
+Sebelum membubarkan kelompok, Han meminta setiap murid menyebutkan satu kesalahan yang mereka temukan dalam latihan. Qian tidak mengangkat tangan lebih dahulu. Ketika gilirannya tiba, ia berkata, “Saya menahan napas ketika mengubah arah. Setelah bisa menjaga napas, pijakan kaki belakang saya masih terlambat.”
+
+Han mengangguk. “Itu dua masalah yang berbeda. Jangan menyelesaikannya sekaligus dengan memaksakan kecepatan.”
+
+Qian mengingat kalimat itu.
+
+Sore harinya, ia kembali ke tempat latihan setelah memastikan halaman tidak digunakan kelompok lain. Ia mengulang gerakan yang sama tanpa tongkat dan tanpa pedang. Kali ini ia tidak mencoba merasakan qi. Pengajar Luo telah meminta agar ia tidak mencampur sirkulasi dengan latihan gerak sebelum dasar napasnya stabil.
+
+Ia berhasil melakukan tiga perpindahan arah dengan napas yang tetap wajar. Pada gerakan keempat, pijakannya kembali terlambat. Ia berhenti dan memperbaiki posisi.
+
+Tidak ada aliran qi yang muncul. Tidak ada perubahan besar pada kekuatannya. Namun, ia mulai dapat membedakan kapan napasnya mengganggu gerak dan kapan masalah sebenarnya berada pada pijakan.
+
+Ketika matahari mulai turun, Qian mengakhiri latihan. Telapak tangan kanannya masih terbalut, dan ia belum dapat kembali menggenggam pedang. Ia juga belum mampu mempertahankan sirkulasi qi ketika tubuh bergerak.
+
+Untuk sementara, ia hanya memperoleh kendali yang sedikit lebih baik atas napas dan langkahnya.
+
+Itu belum cukup untuk menghadapi lawan.
+
+Namun, setidaknya ia tidak lagi menganggap napas dan gerak sebagai dua hal yang dapat disatukan hanya dengan menghafal urutan. Keduanya harus dijaga bersama, dan satu kesalahan kecil pada pijakan masih dapat merusak seluruh rangkaian.
+
+## Bab 16 — Giliran yang Diperebutkan
+
+Pemeriksaan telapak kanan berlangsung pada pagi berikutnya.
+
+Tabib membuka balutan, memeriksa kulit yang telah menutup, lalu menekan pangkal ibu jari dan sisi telapak. Qian menahan nyeri tanpa menarik tangannya. Ketika diminta menggenggam gulungan kain, ia dapat menutup jari lebih rapat daripada pemeriksaan sebelumnya. Namun, tekanan pada bagian pangkal ibu jari masih membuat kekuatannya berkurang.
+
+“Lukanya tidak terbuka lagi,” kata tabib. “Kamu boleh memegang pedang latihan dalam waktu singkat. Gerakan dasar tanpa benturan juga boleh. Jangan menahan tebasan orang lain, jangan berlatih dengan senjata berat, dan jangan mengulang gerakan sampai tanganmu kehilangan kekuatan.”
+
+“Apakah saya boleh mengikuti latihan berpasangan?”
+
+“Belum untuk latihan yang melibatkan benturan. Kamu boleh mengikuti latihan berpasangan tanpa kontak jika pengajar mengawasi dan pasanganmu memahami batas itu.”
+
+Tabib mengoleskan ramuan tipis pada bagian yang masih kaku, lalu membalut telapak Qian dengan kain yang lebih ringan.
+
+“Datang kembali jika rasa panas muncul atau luka terasa tertarik. Jangan menunggu sampai kulitnya terbuka.”
+
+Qian mengangguk. Ia tidak meminta tanggal kapan tangannya akan pulih sepenuhnya. Jawaban tabib sebelumnya sudah cukup jelas: tidak ada janji yang dapat menggantikan keadaan tubuhnya sendiri.
+
+Di halaman timur, Han Zhenyu telah mengumpulkan beberapa kelompok murid luar. Hujan semalam membuat sisi utara halaman tergenang. Para pengurus memasang tali pembatas dan memindahkan sasaran kayu dari bagian yang licin. Ruang latihan yang tersisa lebih sempit daripada biasanya.
+
+Han berdiri di depan papan jadwal. Di sampingnya terdapat daftar nama dan dua gulungan kain penanda waktu.
+
+“Halaman utara tidak dapat digunakan sampai tanahnya mengering,” katanya. “Hari ini hanya ada dua giliran latihan berpasangan di sisi beratap. Setiap giliran berlangsung selama satu jam. Kelompok yang tidak mendapat tempat akan menjalani latihan dasar di halaman tengah.”
+
+Beberapa murid saling pandang. Sisi beratap memiliki lantai yang rata dan sasaran gantung. Di sana, pengajar dapat melihat gerak kaki serta lintasan senjata tanpa terganggu kelompok lain. Halaman tengah cukup untuk latihan sendiri, tetapi terlalu ramai untuk latihan berpasangan.
+
+Han menunjuk daftar pertama. “Kelompok Xu Cheng mendapat giliran awal. Kelompok berikutnya menggunakan tempat itu setelah mereka selesai. Jangan memperpanjang waktu karena merasa latihan kalian belum cukup.”
+
+Xu Cheng berdiri di barisan depan. Ia mengikat pelindung pergelangan dengan gerakan cepat. Ketika mendengar namanya, ia hanya mengangguk kepada Han.
+
+Qian mencari namanya pada daftar kedua.
+
+Namanya tidak ada.
+
+Ia memeriksa daftar itu sekali lagi. Tang Mu juga tidak tercantum. Beberapa murid yang pernah berlatih di halaman tengah ditempatkan dalam kelompok lain, sedangkan Qian dan dua murid baru diarahkan ke latihan dasar di bagian terbuka.
+
+Seorang pengurus membagikan papan kecil untuk mencatat giliran. Qian melihat dua nama pada kelompok Xu yang telah menerima izin latihan penuh, tetapi salah satunya tidak hadir. Tempat orang itu tetap tercantum.
+
+Ia tidak langsung berbicara. Ia menunggu sampai Han selesai menjelaskan batas penggunaan sasaran gantung.
+
+“Pengajar,” kata Qian.
+
+Han menoleh. “Ada yang perlu ditanyakan?”
+
+“Nama murid yang tidak hadir tetap dihitung dalam kelompok pertama?”
+
+“Ya. Ia melapor sakit kemarin. Tempatnya tidak dapat diberikan kepada orang lain hanya karena ia tidak hadir hari ini.”
+
+“Apakah tempat itu akan dibiarkan kosong?”
+
+“Jika ia tidak datang, kelompoknya tetap berlatih dengan anggota yang hadir. Mengapa?”
+
+Qian memandang papan jadwal. “Kelompok kedua memiliki lima orang. Jika satu orang dari kelompok pertama tidak hadir, jumlah orang yang memakai tempat itu lebih sedikit. Apakah salah satu murid dari kelompok kami boleh menggantikan tempat kosong setelah kelompok pertama selesai?”
+
+Beberapa murid menoleh. Xu Cheng juga memandangnya, tetapi tidak mengatakan apa-apa.
+
+Han mengamati Qian beberapa saat. “Kamu belum mendapat izin latihan penuh. Mengapa meminta tempat untuk kelompokmu?”
+
+“Saya tidak meminta latihan penuh. Saya ingin mengikuti bagian pengamatan dan gerak tanpa benturan. Jika tempat itu memang akan kosong, saya dapat menggunakannya tanpa mengambil giliran kelompok lain.”
+
+“Tempat itu bukan hanya soal jumlah orang. Pengawas harus menilai siapa yang boleh berlatih di sana. Kamu baru mendapat izin menggenggam pedang dalam waktu singkat.”
+
+“Saya tidak akan memakai pedang jika pengawas tidak mengizinkan.”
+
+Han menutup papan jadwal. “Saya akan mempertimbangkannya setelah giliran pertama. Jangan menganggap pertanyaanmu sebagai persetujuan.”
+
+Qian mundur dari barisan.
+
+Tang Mu berdiri tidak jauh darinya. “Kamu sengaja mencari tempat kosong?”
+
+“Tempat itu lebih sesuai untuk latihan yang membutuhkan pengawasan.”
+
+“Kalau Han menolak, kita tetap berlatih di halaman tengah.”
+
+“Aku tahu.”
+
+Tang menatap papan jadwal. “Aku sebenarnya ingin mendapat giliran itu juga. Tetapi aku sudah berjanji membantu pengurus memindahkan sasaran setelah sesi kedua.”
+
+“Kalau begitu, kamu tidak bisa ikut.”
+
+“Aku masih bisa meminta orang lain menggantikanku. Namun, belum tentu ada yang mau.” Tang mengencangkan tali pelindung lengannya. “Aku akan memutuskan nanti.”
+
+Qian tidak meminta Tang mengubah rencananya. Ia sendiri belum tahu apakah Han akan memberi izin.
+
+Kelompok Xu memulai latihan. Dua murid menggunakan pedang kayu, sedangkan anggota lain bergantian menjadi pengamat. Han mengawasi dari sisi sasaran. Ia menghentikan satu rangkaian ketika seorang murid mengayunkan pedang terlalu lebar dan membuka sisi tubuhnya. Pada kesempatan lain, ia meminta Xu mengulang gerakan karena kaki belakangnya bergerak sebelum bilah selesai kembali ke garis bertahan.
+
+Qian mengamati dari luar tali pembatas.
+
+Ia tidak mencoba menghafal seluruh rangkaian. Ia memperhatikan cara Han menghentikan latihan, alasan yang disebutkan, dan bagian gerak yang diperiksa setelah setiap pengulangan. Beberapa koreksi tidak berkaitan dengan kecepatan. Han lebih sering meminta murid mengembalikan posisi sebelum melanjutkan serangan.
+
+Ketika giliran hampir selesai, salah satu murid kelompok Xu meminta tambahan waktu.
+
+“Gerakan terakhir kami belum selesai,” katanya.
+
+“Waktu kalian selesai,” jawab Han.
+
+“Kami hanya perlu beberapa pengulangan.”
+
+“Kelompok berikutnya juga memerlukan tempat. Kalian sudah mendapat satu jam.”
+
+Murid itu menoleh kepada Xu. Xu menggeleng kecil. Mereka mulai mengembalikan pedang kayu ke rak.
+
+Sebelum kelompok berikutnya masuk, Han memeriksa daftar. Seorang pengawas datang membawa catatan singkat. Mereka berbicara sebentar, lalu pengawas itu menunjuk ke arah Qian.
+
+“Chen Qian,” panggil Han. “Kamu masih ingin menggunakan waktu yang tersisa?”
+
+“Jika diizinkan.”
+
+“Kelompok kedua baru akan memulai latihan utama. Ada waktu sekitar dua puluh menit sebelum mereka membutuhkan seluruh sisi beratap. Kamu boleh menggunakan bagian dekat sasaran, tetapi hanya untuk latihan gerak dan pengamatan. Tidak ada benturan, tidak ada latihan berpasangan dengan senjata, dan kamu harus berhenti jika tanganmu terasa sakit.”
+
+Qian membungkuk singkat. “Terima kasih, Pengajar.”
+
+“Jangan berterima kasih sebelum selesai. Jika kamu melanggar batas, kesempatan berikutnya tidak akan diberikan.”
+
+Han menunjuk rak senjata. “Ambil pedang kayu yang paling ringan. Periksa gagangnya sebelum digunakan. Jika terasa tidak seimbang, kembalikan.”
+
+Qian mengambil pedang yang ditunjuk. Ia menggenggamnya dengan tangan kanan secara perlahan. Beratnya masih terasa asing. Pangkal ibu jari menegang, tetapi tidak menimbulkan nyeri tajam. Ia tidak mengangkat bilah tinggi-tinggi. Ia hanya mencoba mempertahankan genggaman sambil mengubah posisi kaki.
+
+Han berdiri beberapa langkah darinya. “Mulai dari posisi dasar. Satu rangkaian saja.”
+
+Qian mengatur pijakan. Ia meniru gerakan pembuka yang telah diajarkan sebelumnya, menggeser kaki, memindahkan berat tubuh, lalu mengangkat pedang kayu. Gerakannya tertahan. Bahu kanannya menegang dan ujung bilah bergerak sedikit keluar dari garis.
+
+“Berhenti,” kata Han.
+
+Qian menurunkan pedang.
+
+“Genggamanmu terlalu kuat. Kamu berusaha menjaga pedang agar tidak bergerak, tetapi justru membuat pergelanganmu kaku.”
+
+Qian mengendurkan jari.
+
+“Coba lagi. Jangan menambah tenaga.”
+
+Pada pengulangan berikutnya, bilah bergerak lebih lurus. Namun, ketika ia mengembalikan pedang ke posisi awal, ibu jarinya terasa tertarik. Qian segera menghentikan gerak.
+
+Han mengambil pedang dari tangannya. “Cukup. Jangan menguji batas hanya karena kamu mendapat kesempatan.”
+
+Qian menerima keputusan itu. Ia tidak berusaha meminta satu pengulangan tambahan.
+
+Han meletakkan pedang di rak. “Kamu boleh melanjutkan pengamatan dari luar tali. Perhatikan kelompok berikutnya, tetapi jangan mengganggu latihan mereka.”
+
+Qian berdiri di sisi halaman. Kelompok kedua segera masuk. Mereka berlatih menghadapi serangan lurus dengan perubahan sudut, tetapi seorang murid berkali-kali mundur dalam garis yang sama. Lawannya mulai menyesuaikan arah serangan sehingga murid itu terus terdesak ke tepi.
+
+Qian melihat pola tersebut. Ia hampir menyampaikan pengamatan, tetapi menahan diri. Han sedang memperhatikan pasangan itu. Pengajar tersebut pasti dapat melihat masalah yang sama.
+
+Pada pengulangan berikutnya, Han menghentikan mereka dan meminta murid yang terdesak mengubah arah pijakan. Ia tidak menyebut kesalahan itu sebagai kelemahan keberanian atau kekuatan. Ia menunjukkan bagaimana pilihan mundur yang sama memberi lawan jalur serang yang mudah dibaca.
+
+Qian mengalihkan pandangan ke papan jadwal. Dua puluh menit yang diberikan kepadanya hampir habis. Ia tidak memperoleh kesempatan untuk berlatih penuh, tetapi ia mendapat sesuatu yang tidak tersedia di halaman tengah: ruang yang cukup untuk mencoba satu rangkaian dengan pengawasan langsung. Ia juga mengetahui batas baru telapak tangannya melalui percobaan yang tidak sampai memperparah luka.
+
+Ketika sesi berakhir, Tang datang membawa gulungan tali dan kain pelapis.
+
+“Kamu mendapat tempat?” tanyanya.
+
+“Sebentar.”
+
+“Berhasil memakai pedang?”
+
+“Tidak lama. Tangan saya masih belum kuat.”
+
+Tang mengangguk. “Setidaknya kamu mendapat giliran.”
+
+Qian mengembalikan pedang kayu ke rak. “Kamu tidak jadi meminta orang menggantikan tugasmu?”
+
+“Tidak. Pengurus tidak menemukan orang lain. Aku tetap harus membantu memindahkan sasaran.” Tang mengangkat gulungan tali. “Kalau aku meninggalkannya, besok kita mungkin tidak punya tempat latihan sama sekali.”
+
+Qian tidak menyanggah. Ia telah memilih meminta kesempatan latihan; Tang memilih menjaga agar halaman dapat digunakan kembali. Keduanya memiliki kepentingan sendiri.
+
+Sebelum kelompok dibubarkan, Han memanggil Qian.
+
+“Kamu tadi melihat kelompok kedua?”
+
+“Ya, Pengajar.”
+
+“Apa yang kamu lihat?”
+
+“Salah satu murid terus mundur pada garis yang sama. Lawannya mulai mengarahkan serangan ke jalur itu.”
+
+“Lalu?”
+
+“Pengajar menghentikannya sebelum ia mencapai batas halaman.”
+
+Han mengangguk. “Itu pengamatan yang benar. Tetapi jika kamu berada di posisi murid itu, apakah kamu pasti dapat mengubah pijakan tepat waktu?”
+
+Qian terdiam sesaat. “Belum tentu.”
+
+“Jangan menjadikan kesalahan orang lain sebagai bukti bahwa kamu sudah mampu menghindarinya. Kamu baru melihatnya dari luar. Ketika tubuhmu sendiri berada di bawah tekanan, pilihanmu bisa berbeda.”
+
+“Saya mengerti.”
+
+“Besok, kamu kembali ke latihan individu. Jika tabib tidak mengubah batasmu, jangan meminta waktu pedang tambahan. Kamu dapat mengamati kelompok dari tepi halaman selama tidak menghalangi.”
+
+Qian mengangguk.
+
+Saat meninggalkan halaman, ia melihat daftar jadwal yang masih terpasang. Namanya tidak tercantum pada dua giliran utama. Kesempatan dua puluh menit tadi bukan perubahan kedudukannya. Itu hanya ruang kosong yang diberikan setelah pengawas memastikan bahwa ia tidak akan mengganggu latihan orang lain.
+
+Namun, ia telah mengetahui sesuatu tentang tempat ini. Kesempatan tidak selalu diberikan kepada orang yang paling ingin berlatih. Ada jadwal, jumlah pengawas, keadaan tempat, dan batas kemampuan yang menentukan siapa boleh menggunakan apa.
+
+Qian tidak menyukai keadaan ketika orang lain dapat menentukan seluruh waktunya. Ia belum memiliki kedudukan untuk mengubah aturan itu. Untuk sekarang, ia hanya dapat mencari ruang yang benar-benar tersedia dan memastikan dirinya tidak kehilangan kesempatan karena melanggar batas.
+
+Di dekat pintu halaman, pengurus menempelkan pengumuman baru. Bagian atasnya memuat jadwal penggunaan halaman untuk tiga hari berikutnya. Di bagian bawah terdapat satu baris yang belum pernah Qian lihat sebelumnya:
+
+**Pengamatan latihan berpasangan untuk murid luar yang belum memenuhi syarat latihan lapangan. Pendaftaran melalui Pengajar Han.**
+
+Qian membaca pengumuman itu dua kali.
+
+Ia belum tahu siapa yang akan dipilih, berapa banyak tempat yang tersedia, atau apa yang harus dilakukan untuk mendapatkannya. Namun, kali ini ada kesempatan yang memang dibuka untuk murid dengan batas seperti dirinya.
+
+Ia mengingat letak pengumuman itu, lalu berjalan kembali ke asrama tanpa menyentuh balutan di tangan kanannya.
+
+## Bab 17 — Apa yang Dilihat Mata
+
+Pengumuman di dekat pintu halaman masih terpasang ketika Qian kembali ke sana keesokan paginya.
+
+Ia membacanya sekali lagi sebelum lonceng pertama berbunyi. Tulisan itu tidak berubah: murid luar yang belum memenuhi syarat latihan lapangan boleh mendaftarkan diri untuk mengamati latihan berpasangan. Pengajar Han akan memilih peserta berdasarkan kebutuhan pengajaran dan kemampuan mereka mencatat gerakan.
+
+Tidak disebutkan berapa orang yang akan diterima.
+
+Qian mencari Han Zhenyu di dekat meja perlengkapan. Pengajar itu sedang memeriksa daftar penggunaan halaman bersama seorang pengawas.
+
+“Pengajar Han.”
+
+Han mengangkat wajah. “Kamu ingin mendaftar?”
+
+“Ya.”
+
+“Alasanmu?”
+
+“Saya ingin mempelajari perubahan jarak dan arah serangan dari latihan yang diawasi. Saya juga dapat mencatat gerakan yang berulang.”
+
+“Itu alasan yang dapat disampaikan siapa pun.”
+
+Qian tidak segera menjawab. Ia tahu Han tidak sedang meminta kalimat yang terdengar bagus. Pengajar itu ingin mengetahui apakah ia memahami pekerjaan yang akan dilakukan.
+
+“Saya ingin mengetahui bagian mana dari pengamatan saya yang benar dan bagian mana yang hanya dugaan,” katanya akhirnya.
+
+Han menatapnya sebentar, lalu mengambil papan kecil. “Nama dan kelompok latihan.”
+
+Qian menyebutkannya.
+
+“Pendaftaran bukan berarti kamu diterima. Hari ini ada beberapa murid yang ingin mengikuti kegiatan itu. Saya akan menguji cara kalian mengamati. Jangan mengganggu latihan kelompok lain.”
+
+Qian membungkuk singkat dan mundur.
+
+Di dekat rak, tiga murid lain juga menunggu. Salah satunya pemuda bertubuh tinggi dengan rambut diikat rapat dan bekas kapalan di pangkal jari. Yang lain bertubuh pendek, bahunya lebar, dengan kain pelindung lengan berwarna biru tua. Murid ketiga adalah seorang pemudi yang membawa papan catatan dan arang tulis.
+
+Qian mengenali pemuda bertubuh tinggi dari latihan kelompok. Namanya Luo Peng. Ia pernah melihatnya menggunakan pedang kayu dengan gerakan cepat, tetapi tidak tahu banyak tentang dirinya.
+
+Pemudi itu memperhatikan papan di tangan Qian. “Kamu juga mendaftar?”
+
+“Ya.”
+
+“Aku Lin Yue. Aku pernah membantu mencatat hasil latihan kelompok. Kalau pengajar memilih, kita harus menulis apa yang benar-benar terjadi, bukan apa yang kita harapkan terjadi.”
+
+Qian mengangguk. “Chen Qian.”
+
+Luo Peng melirik balutan tipis di telapak kanannya. “Kamu belum bisa latihan pedang penuh, tetapi ingin mengamati orang lain?”
+
+“Saya mendaftar untuk mengamati, bukan bertanding.”
+
+“Kalau hanya melihat, semua orang bisa melakukannya.”
+
+Lin Yue menoleh kepadanya. “Kalau begitu, seharusnya mudah bagimu untuk membuktikannya.”
+
+Luo Peng tidak membalas. Ia mengalihkan pandangan ke halaman.
+
+Han memanggil keempat calon peserta setelah kelompok pagi selesai melakukan pemanasan. Ia membawa mereka ke sisi halaman yang tidak digunakan. Dua murid senior telah menunggu di sana dengan pedang kayu. Mereka tidak mengenakan pelindung lengkap karena latihan akan dihentikan sebelum terjadi benturan keras.
+
+“Perhatikan satu rangkaian,” kata Han. “Kalian tidak diminta menebak siapa yang menang. Catat tiga hal: gerakan yang benar-benar terjadi, perubahan jarak, dan akibat yang terlihat. Pisahkan ketiganya dari dugaan kalian tentang maksud orang yang bergerak.”
+
+Han memberi isyarat kepada dua murid senior.
+
+Mereka mengambil posisi berhadapan. Murid di sebelah kiri memegang pedang dengan ujung sedikit menurun. Lawannya menjaga bilah pada garis tengah. Setelah aba-aba, murid pertama melangkah maju dan mengirim tebasan mendatar. Murid kedua mundur setengah langkah, mengangkat pedang untuk menahan, lalu memutar pergelangan sehingga bilah lawan bergeser ke luar.
+
+Mereka berhenti.
+
+“Catat,” kata Han.
+
+Qian menulis dengan tangan kiri. Ia mencatat langkah maju, tebasan mendatar, mundur setengah langkah, lalu pengalihan bilah ke luar. Ia menambahkan bahwa jarak di antara keduanya menyempit sebelum kembali terbuka.
+
+Han meminta masing-masing peserta menyampaikan catatannya.
+
+Luo Peng berkata, “Penyerang pertama ingin memaksa lawannya mundur. Ia menebas untuk membuka sisi kanan.”
+
+Han bertanya, “Apa yang kamu lihat?”
+
+“Serangannya mendatar dan lawannya mundur.”
+
+“Itu yang terjadi. Bagian mana yang membuktikan maksudnya?”
+
+Luo Peng terdiam.
+
+Lin Yue menjawab, “Penyerang melangkah maju sebelum menebas. Lawannya mundur setengah langkah dan mengalihkan bilah. Jarak kembali terbuka. Kita belum tahu apakah penyerang bermaksud membuka sisi kanan.”
+
+Han mengangguk. “Benar. Jangan menulis niat sebagai fakta.”
+
+Qian menyampaikan catatannya. Ia tidak menambahkan alasan serangan atau dugaan tentang gerakan berikutnya.
+
+“Cukup,” kata Han. “Sekarang perhatikan rangkaian kedua. Jangan terpaku pada gerakan pertama.”
+
+Kedua murid senior kembali mengambil posisi. Kali ini murid yang sebelumnya bertahan menjadi penyerang. Ia bergerak maju dengan tebasan menurun. Lawannya menggeser kaki ke samping dan mengangkat pedang untuk menahan. Sebelum bilah bersentuhan penuh, penyerang mengubah lintasan menjadi dorongan pendek ke arah bahu.
+
+Murid yang bertahan menarik tubuh ke belakang. Ujung pedang lawan berhenti beberapa jari dari jubahnya.
+
+Qian memperhatikan perubahan lintasan itu. Ia melihat bahu penyerang bergerak sebelum bilah berubah arah. Pada saat yang sama, kaki depan lawan bertahan tidak berpindah cukup jauh. Ia menulis bahwa perubahan serangan membuat jarak menyempit lebih cepat daripada yang tampak pada gerakan awal.
+
+Han meminta mereka menyampaikan pengamatan.
+
+Luo Peng berkata, “Penyerang memancing tangkisan dengan tebasan menurun, lalu mengubahnya menjadi dorongan.”
+
+“Apakah kamu tahu ia sengaja memancing?” tanya Han.
+
+“Perubahan itu terjadi sebelum bilah menyentuh pedang lawan.”
+
+“Itu menjelaskan urutan, bukan niat.”
+
+Lin Yue berkata, “Tebasan menurun berubah menjadi dorongan pendek sebelum terjadi benturan penuh. Pihak bertahan menarik tubuh ke belakang. Ujung pedang berhenti dekat bahunya.”
+
+Han mengangguk lagi. “Catatan itu dapat diperiksa oleh orang lain.”
+
+Qian menatap catatannya. Ia telah menulis bahwa penyerang mengubah lintasan untuk memanfaatkan kaki lawan yang tidak berpindah cukup jauh. Ia mencoret bagian terakhir. Kaki lawan memang tidak berpindah jauh, tetapi ia belum tahu apakah itu penyebab yang dipilih penyerang atau hanya keadaan yang kebetulan terjadi.
+
+Han memperhatikan coretan itu. “Mengapa kamu mengubah catatan?”
+
+“Saya menulis hubungan sebab-akibat yang belum dapat saya pastikan.”
+
+“Bagus. Catatan yang jujur lebih berguna daripada dugaan yang terdengar tajam.”
+
+Luo Peng mengerutkan dahi, tetapi tidak menyela.
+
+Han lalu meminta kedua murid senior mengulang rangkaian kedua dengan kecepatan lebih rendah. Kali ini penyerang melakukan gerakan awal yang sama, tetapi tidak mengubahnya menjadi dorongan. Ia meneruskan tebasan menurun. Lawannya menahan dengan pedang dan memaksa keduanya kembali ke jarak awal.
+
+“Apakah rangkaian kedua sama dengan yang tadi?” tanya Han.
+
+“Tidak,” jawab Lin Yue. “Awalnya serupa, tetapi penyerang tidak mengubah lintasan.”
+
+“Benar. Apa yang tidak dapat kalian simpulkan dari gerakan awal?”
+
+Qian menjawab, “Kita tidak dapat memastikan serangan akan berubah menjadi dorongan hanya karena bahu dan kaki bergerak dengan cara yang sama.”
+
+Han mengangguk. “Itulah batas pengamatan. Gerakan yang mirip dapat berakhir berbeda.”
+
+Ia meminta keempat peserta menuliskan satu kesalahan yang mungkin dilakukan pengamat. Lin Yue menulis terlalu cepat menyimpulkan maksud. Luo Peng menulis mengabaikan perubahan jarak. Murid bertubuh pendek menulis tidak memperhatikan kaki.
+
+Qian menulis: menganggap gerakan awal sebagai kepastian tentang gerakan berikutnya.
+
+Han membaca catatan mereka satu demi satu. Ia tidak langsung mengumumkan hasil. Ia membawa keempat calon peserta ke sisi halaman dan menunjukkan dua catatan lama yang dibuat murid lain. Keduanya menjelaskan latihan yang sama, tetapi satu mencatat gerakan, sedangkan yang lain mencatat dugaan tentang niat.
+
+“Catatan pengamatan akan digunakan pengajar untuk membandingkan perkembangan murid,” kata Han. “Jika kalian menulis dugaan seolah-olah fakta, orang yang membaca catatan itu bisa mengambil keputusan yang keliru. Dalam latihan, kesalahan itu mungkin hanya membuat seseorang salah memilih pasangan. Dalam tugas lapangan, kesalahan penilaian dapat membahayakan orang.”
+
+Qian membaca salah satu catatan. Penulisnya menyebut seorang murid sengaja membuka pertahanan untuk memancing serangan. Tidak ada keterangan yang menunjukkan bahwa gerakan itu memang disengaja.
+
+“Apakah catatan ini pernah dipakai untuk menilai murid?” tanya Qian.
+
+“Pernah. Karena itu, kami memperbaiki cara pencatatan.” Han mengambil kembali lembar tersebut. “Kalian belum diberi wewenang menilai orang. Kalian hanya membantu mencatat.”
+
+Ia mengembalikan papan kepada masing-masing peserta.
+
+“Untuk kegiatan berikutnya, saya membutuhkan dua pengamat. Satu akan mencatat urutan gerak, satu lagi perubahan jarak dan posisi. Kalian akan duduk di luar garis latihan. Tidak ada hak untuk menghentikan pasangan atau memberi arahan.”
+
+Han menunjuk Lin Yue. “Kamu mencatat urutan gerak.”
+
+Lalu ia menunjuk Qian. “Kamu mencatat perubahan jarak dan posisi.”
+
+Luo Peng tampak tidak puas. “Mengapa dia yang dipilih?”
+
+“Karena catatannya memisahkan kejadian dari dugaan, dan ia mengoreksi bagian yang belum dapat dipastikan,” jawab Han. “Kamu melihat beberapa perubahan dengan cepat, tetapi dua kali menuliskan maksud penyerang sebagai fakta. Itu dapat diperbaiki. Hari ini kamu belum mendapat tugas pengamatan.”
+
+Luo Peng menahan jawaban. Ia akhirnya membungkuk, meski gerakannya kaku.
+
+Han melanjutkan, “Kesempatan ini hanya untuk satu sesi. Setelah itu saya akan memeriksa catatan kalian. Jika tidak berguna, saya tidak akan memakai kalian lagi.”
+
+Qian menerima papan tugas. Ia tidak merasa telah mengalahkan Luo Peng. Ia hanya mendapat tanggung jawab yang berbeda, dan kesalahan dalam menjalankannya dapat membuat kesempatan itu berakhir.
+
+“Apakah saya boleh bertanya kepada pasangan yang berlatih jika ada gerakan yang tidak jelas?” tanya Lin Yue.
+
+“Tidak selama sesi. Catat yang terlihat. Setelah latihan selesai, saya akan menjelaskan bagian yang perlu diperiksa.”
+
+Han menatap Qian. “Dan kamu, jangan mencoba membaca serangan berikutnya hanya dari satu perubahan pijakan. Catat perubahan yang terjadi. Jika kamu ingin membuat dugaan, beri tanda bahwa itu dugaan.”
+
+“Baik, Pengajar.”
+
+Kegiatan pengamatan dimulai setelah kelompok berikutnya menyelesaikan pemanasan. Qian dan Lin Yue duduk di luar garis latihan. Dua murid senior berlatih dengan kecepatan terkendali. Qian mencatat jarak awal, langkah maju, mundur, dan perubahan sudut. Sesekali ia tertinggal ketika dua gerakan berlangsung berdekatan. Ia harus memilih bagian yang paling jelas daripada berusaha mencatat semuanya.
+
+Pada satu rangkaian, penyerang mengangkat pedang tinggi. Lawannya menggeser kaki ke kiri, tetapi penyerang tidak menyerang. Ia hanya mengubah posisi dan kembali ke garis tengah.
+
+Qian sempat menulis bahwa lawan terpancing menghindar. Ia berhenti, lalu mencoret kata “terpancing”. Yang dapat ia pastikan hanyalah satu murid bergeser ke kiri dan yang lain tidak melanjutkan serangan.
+
+Ketika sesi selesai, Han mengumpulkan catatan mereka.
+
+Ia membaca catatan Qian lebih lama pada bagian yang dicoret.
+
+“Kamu masih membuat dugaan,” katanya.
+
+“Ya, Pengajar. Saya menandainya setelah menyadari bahwa gerakan itu tidak membuktikan maksud penyerang.”
+
+“Lebih baik mengoreksi daripada mempertahankan kesimpulan yang salah. Namun, jangan terlalu takut membuat dugaan sampai catatanmu kehilangan kegunaan. Kamu boleh menulis kemungkinan, asalkan jelas bahwa itu belum pasti.”
+
+Han mengembalikan papan.
+
+“Besok kamu dan Lin Yue mendapat satu sesi lagi. Setelah itu saya putuskan apakah kalian dapat membantu pencatatan kelompok secara berkala. Ini bukan kenaikan tingkat, bukan izin latihan lapangan, dan bukan hak untuk mengajari murid lain.”
+
+Qian membungkuk. “Saya mengerti.”
+
+Di luar halaman, Lin Yue menyimpan arang tulis ke dalam kantong kecil.
+
+“Kamu sering mencoret tulisanmu,” katanya.
+
+“Saya tidak ingin menulis sesuatu yang belum saya pastikan.”
+
+“Itu baik, tetapi jangan sampai kamu hanya menulis hal yang sudah jelas bagi semua orang. Pengamat juga perlu menemukan bagian yang penting.”
+
+Qian memandang papan catatannya. “Bagaimana cara membedakannya?”
+
+“Dengan belajar dari pengajar dan membandingkan catatan setelah latihan. Kita belum cukup berpengalaman untuk menentukan semuanya sendiri.”
+
+Lin Yue mengikat kantongnya dan pergi menuju ruang penyimpanan.
+
+Qian tetap sebentar di depan pintu halaman. Ia mendapat kesempatan kedua untuk mengamati, tetapi bukan karena ia dapat menyalin gerakan atau mengetahui pikiran orang lain. Ia dipilih karena bersedia membedakan apa yang dilihat dari apa yang ia simpulkan.
+
+Perbedaan itu tampak kecil ketika ditulis di papan. Namun, jika ia keliru, catatannya dapat membuat orang lain memahami latihan secara salah.
+
+Ia menyimpan papan itu dan berjalan kembali ke asrama. Telapak kanannya belum cukup kuat untuk latihan penuh. Ia juga belum mengetahui bagaimana rasanya membaca gerakan ketika dirinya sendiri menjadi sasaran serangan.
+
+Untuk saat ini, ia hanya mendapat satu tugas: melihat dengan teliti, menulis dengan jujur, dan menerima koreksi ketika pengamatannya keliru.
+
+## Bab 18 — Catatan yang Bergerak
+
+Sesi lanjutan itu dijadwalkan setelah latihan pagi.
+
+Qian datang membawa papan catatan dan dua lembar kertas yang disediakan Balai Pengajaran. Telapak kanannya masih terasa kaku ketika ia mengikat tali papan dengan tangan kiri. Ia tidak membawa pedang. Tabib belum mengizinkan latihan yang melibatkan benturan, dan tugas hari ini memang hanya mengamati.
+
+Lin Yue sudah berada di sisi halaman. Ia memeriksa ujung arang tulisnya, lalu menyisihkan sepotong yang terlalu pendek.
+
+“Kamu mendapat lembar tambahan?” tanyanya.
+
+“Dua.”
+
+“Bagus. Han mengatakan kita harus mencatat dua pasangan. Satu pasangan akan mengulang rangkaian, pasangan lain menjalankan latihan dengan perubahan jarak.”
+
+Qian melihat ke tengah halaman. Empat murid senior sedang memasang pelindung lengan. Dua orang membawa pedang kayu, sementara dua lainnya memeriksa tongkat pendek yang digunakan untuk menandai batas gerak.
+
+“Apakah kita mencatat semuanya?” tanya Qian.
+
+“Tidak mungkin. Kita harus tahu apa yang diminta pengajar untuk diperiksa.”
+
+Han Zhenyu tiba beberapa saat kemudian. Ia membawa papan jadwal dan sebuah jam pasir kecil. Di belakangnya berjalan seorang murid senior bertubuh kurus dengan rambut yang disisir ke belakang. Sebuah bekas luka melintang di dagunya. Ia memperkenalkan diri sebagai Sun Ke, pengawas latihan hari itu.
+
+Han menunjuk dua pasangan yang telah bersiap.
+
+“Pasangan pertama mengulang serangan lurus dan perubahan sudut. Pasangan kedua akan melakukan latihan masuk-keluar jarak dengan tempo yang berubah. Kalian mencatat hal yang berbeda. Lin Yue, urutan gerak pasangan pertama. Qian, perubahan jarak pasangan kedua.”
+
+Qian mengangguk.
+
+“Jangan menulis setiap langkah,” lanjut Han. “Saya ingin tahu kapan jarak berubah, apa yang memaksanya berubah, dan apakah perubahan itu membuat salah satu pihak kehilangan pilihan gerak. Jangan mengarang sebab yang tidak terlihat.”
+
+Sun Ke menambahkan, “Jika kalian tidak sempat mencatat, tandai bagian yang terlewat. Jangan mengisi kekosongan dengan perkiraan.”
+
+Han membalik jam pasir. “Mulai.”
+
+Pasangan pertama bergerak lebih dahulu. Seorang murid menyerang dengan tebasan lurus, lalu menggeser kaki untuk mengubah sudut. Lawannya menahan bilah dan mundur. Lin Yue mencatat tanpa mengangkat kepala terlalu lama.
+
+Di sisi lain, pasangan kedua mengambil jarak lebih lebar. Murid yang memegang pedang kayu maju dua langkah, berhenti, lalu mundur setengah langkah. Lawannya tidak langsung mengejar. Ia menunggu sampai jarak kembali menyempit, kemudian mengubah arah masuk dari sisi kiri.
+
+Qian mencatat jarak awal, dua langkah maju, jeda, dan mundur setengah langkah. Ketika lawannya mengubah arah, ia menambahkan tanda pada sisi kertas.
+
+Rangkaian itu diulang. Kali ini Sun Ke memberi aba-aba agar pasangan kedua mempercepat perubahan tempo. Penyerang maju lebih cepat, tetapi lawannya tidak mundur. Ia memutar kaki depan dan keluar dari garis serang. Jarak mereka justru menyempit sesaat sebelum terbuka kembali.
+
+Qian menulis bahwa pihak bertahan memotong sudut masuk, lalu mengubah jarak. Ia mengangkat kepala untuk memastikan posisi kaki. Pada pengulangan berikutnya, ia melihat hal yang sama: pihak bertahan tidak selalu mundur ketika lawan mendekat.
+
+“Berhenti,” kata Sun Ke.
+
+Kedua pasangan menurunkan senjata.
+
+“Pasangan kedua, ulangi bagian terakhir. Kali ini pihak yang bertahan jangan keluar ke kiri. Pertahankan garis, tetapi jangan mundur lebih dari satu langkah.”
+
+Mereka mengambil posisi kembali. Penyerang maju. Pihak bertahan menahan garis, mundur satu langkah, lalu menggeser kaki belakang. Jarak tetap rapat. Ketika penyerang mengubah lintasan, pihak bertahan terlambat memindahkan bahu dan bilahnya menyentuh pelindung lengan lawan.
+
+Sun Ke menghentikan latihan.
+
+Qian segera menulis: jarak dipertahankan terlalu rapat; perubahan lintasan terlambat dihadapi; bilah menyentuh pelindung lengan.
+
+Ia menambahkan bahwa pihak bertahan gagal karena tidak cukup cepat menggeser kaki belakang.
+
+“Catatan sementara,” kata Han dari belakang mereka. “Jangan serahkan dulu.”
+
+Qian menoleh. Han sedang mengamati kertasnya.
+
+“Apa yang belum kamu pastikan?” tanya pengajar itu.
+
+Qian membaca kembali tulisannya. “Saya belum tahu apakah keterlambatan berasal dari kaki belakang atau posisi bahu.”
+
+“Bagus. Jangan putuskan sebelum ada pembanding.”
+
+Han meminta pasangan itu mengulang dengan keadaan awal yang sama. Kali ini pihak bertahan menggeser kaki belakang lebih awal, tetapi tetap menjaga bahu menghadap lawan. Ketika serangan berubah lintasan, bilahnya masih terlambat naik. Ujung pedang lawan menyentuh pelindung lengan sekali lagi.
+
+Qian memandang gerakan itu, lalu melihat catatannya. Dugaan tentang kaki belakang tidak cukup menjelaskan hasil. Ia mencoret bagian tersebut dan menulis bahwa perubahan kaki saja tidak menghilangkan keterlambatan tangkisan.
+
+Pada saat yang sama, Lin Yue mendekat setelah pasangan pertama menyelesaikan rangkaian.
+
+“Kamu mencatat sentuhan bilah sebagai akibat jarak yang terlalu rapat?” tanyanya.
+
+“Jaraknya memang tetap rapat.”
+
+“Tetapi lihat posisi tangan penyerang.” Lin Yue menunjuk ke arah dua murid senior. “Pada pengulangan kedua, tangannya sudah berada di sisi luar sebelum pihak bertahan menggeser kaki. Jaraknya hampir sama dengan pengulangan pertama, tetapi lintasan bilah berbeda.”
+
+Qian melihat kembali pasangan itu. Ia menyadari bahwa ia terlalu berfokus pada jarak dan mengabaikan posisi senjata saat perubahan lintasan dimulai.
+
+“Benar,” katanya. “Catatanku membuat jarak seolah-olah menjadi sebab utama.”
+
+“Jarak tetap penting,” kata Lin Yue. “Hanya saja, itu bukan satu-satunya perubahan.”
+
+Qian menambahkan keterangan di sisi catatan: posisi tangan penyerang mendahului perubahan lintasan; jarak rapat mempersempit waktu tanggapan, tetapi tidak menjelaskan seluruh keterlambatan.
+
+Han membaca tambahan itu. “Lebih tepat. Apa yang masih belum kamu ketahui?”
+
+“Apakah pihak bertahan akan terlambat jika posisi tangan penyerang berbeda.”
+
+“Bagaimana kamu dapat memeriksanya?”
+
+Qian tidak segera menjawab. Ia melihat Sun Ke sedang berbicara dengan pasangan kedua. Pengawas itu mengubah aturan latihan lagi.
+
+“Ulangi,” kata Sun Ke. “Penyerang boleh mengubah lintasan, tetapi harus memulai dari posisi tangan yang lebih rendah. Pihak bertahan tidak diberi tahu kapan perubahan dilakukan.”
+
+Pasangan itu bergerak. Penyerang maju dengan tebasan mendatar. Pihak bertahan menggeser kaki dan mengangkat bilah. Penyerang mengubah lintasan menjadi dorongan pendek. Kali ini pihak bertahan berhasil menggeser bahu dan menutup garis serang sebelum ujung pedang menyentuh pelindungnya.
+
+Qian mengamati posisi tangan, bahu, dan jarak. Ia tidak dapat memastikan apakah keberhasilan itu semata-mata karena posisi awal yang berbeda. Namun, ia dapat mencatat bahwa perubahan lintasan yang sama menghasilkan akibat berbeda ketika tangan penyerang memulai dari posisi lebih rendah.
+
+“Jangan simpulkan terlalu jauh,” kata Lin Yue pelan. “Satu pengulangan belum cukup.”
+
+Qian mengangguk. Ia menuliskan hasilnya sebagai perbedaan yang terlihat, bukan aturan umum.
+
+Sementara itu, pasangan pertama mengalami masalah lain. Salah seorang murid mengeluh bahwa lawannya selalu mengubah sudut setelah serangan pertama, sehingga ia tidak sempat menyelesaikan urutan yang diminta. Sun Ke meminta mereka bertukar peran. Ketika murid yang mengeluh menjadi penyerang, ia sendiri mengubah sudut sebelum rangkaian selesai.
+
+“Kamu melakukan hal yang sama,” kata Sun Ke.
+
+“Saya hanya menyesuaikan gerakan.”
+
+“Lawanmu juga sedang menyesuaikan gerakan. Jika kamu ingin menguji urutan, jalankan sesuai batas latihan. Jika ingin menguji perubahan sudut, katakan sejak awal.”
+
+Murid itu menunduk dan kembali ke posisi.
+
+Qian sempat menulis bahwa pasangan pertama tidak konsisten menjalankan instruksi. Ia lalu melihat Lin Yue menandai waktu perubahan peran dan aba-aba Sun Ke. Catatan itu membuatnya sadar bahwa perubahan tersebut bukan semata-mata kesalahan murid; instruksi awal memang tidak menetapkan apakah sudut boleh diubah setelah serangan pertama.
+
+Ia mencoret kata “tidak konsisten” dan menggantinya dengan keterangan bahwa batas rangkaian belum ditetapkan secara jelas sebelum pengulangan.
+
+Han membaca catatan itu tanpa komentar. Ia kemudian meminta kedua pasangan berhenti dan memanggil Sun Ke.
+
+“Bagian mana yang perlu kita perbaiki sebelum latihan berikutnya?” tanya Han.
+
+Sun Ke memeriksa catatan Lin Yue, lalu catatan Qian. “Instruksi untuk pasangan pertama harus menetapkan kapan perubahan sudut diperbolehkan. Untuk pasangan kedua, kita perlu memisahkan pengujian jarak dari pengujian perubahan lintasan. Jika keduanya berubah bersamaan, pengamat sulit mengetahui faktor yang memengaruhi hasil.”
+
+Han mengangguk. “Itu yang saya perlukan.”
+
+Ia mengambil papan catatan Qian dan membaca bagian yang telah dicoret.
+
+“Kamu sempat menulis bahwa jarak rapat menyebabkan tangkisan terlambat.”
+
+“Ya, Pengajar. Saya terlalu cepat menentukan sebab.”
+
+“Lalu kamu mengubahnya.”
+
+“Setelah melihat pengulangan berikutnya dan membandingkan posisi tangan penyerang.”
+
+“Bagaimana jika Lin Yue tidak menunjukkan bagian itu?”
+
+Qian memandang catatannya. “Saya mungkin tetap menganggap jarak sebagai sebab utama.”
+
+“Jadi pengamatanmu belum cukup lengkap.”
+
+“Belum.”
+
+Han mengembalikan papan itu. “Namun, kamu tidak mempertahankan kesimpulan hanya karena sudah menuliskannya. Itu lebih berguna daripada terlihat yakin.”
+
+Qian menerima papan tersebut. Ia tidak merasa telah menyelesaikan tugas dengan baik. Catatannya membantu menemukan satu kekurangan instruksi, tetapi ia juga hampir membuat kesimpulan yang salah tentang penyebab keterlambatan tangkisan. Tanpa pengulangan dan catatan Lin Yue, kesalahan itu mungkin ikut masuk ke laporan.
+
+“Apakah kami akan mendapat sesi berikutnya?” tanya Lin Yue.
+
+Han menutup jam pasir. “Kegiatan pengamatan khusus ini selesai. Kalian tidak akan terus duduk di tepi halaman. Catatan hari ini akan saya periksa, lalu saya tentukan tugas yang sesuai.”
+
+Luo Peng, yang ternyata ikut membantu mengembalikan senjata, mendengar jawaban itu. “Apakah berarti mereka akan mendapat latihan lapangan?”
+
+“Tidak,” kata Han. “Jangan menyamakan tugas pengamatan dengan izin lapangan.”
+
+Luo Peng mengangguk dan membawa pedang kayu ke rak.
+
+Han kembali menatap Qian. “Besok, Balai Pengajaran akan menguji pencatatan perlengkapan dan pemeriksaan sasaran latihan sebelum kelompok dimulai. Ada beberapa murid yang akan membantu. Kamu boleh mendaftar jika ingin mencoba.”
+
+Qian mengerutkan dahi. “Apakah itu masih bagian dari pengamatan?”
+
+“Bukan. Kamu akan memeriksa keadaan sasaran, penyangga, dan ruang gerak sebelum latihan. Jika menemukan sesuatu, laporkan. Jangan memperbaikinya sendiri dan jangan mengubah susunan tanpa izin.”
+
+Qian teringat pekerjaan gudang yang pernah dilakukannya. Saat itu ia keliru menganggap kayu kotor sebagai kayu rusak. Tugas baru ini memiliki tanggung jawab yang berbeda: kesalahan pemeriksaan dapat mengganggu latihan orang lain, tetapi ia juga tidak berwenang mengambil tindakan sendiri.
+
+“Saya akan mendaftar,” katanya.
+
+“Pendaftaran tidak menjamin kamu dipilih. Dan tugas itu bukan jalan pintas menuju latihan lapangan.”
+
+“Saya mengerti.”
+
+Han beralih kepada Lin Yue dan menjelaskan bahwa catatan urutan geraknya akan disimpan bersama laporan sesi. Lin Yue memasukkan lembar kertas ke dalam map tanpa menunggu Qian. Mereka tidak membuat janji untuk bertemu lagi.
+
+Qian merapikan papan catatannya. Telapak kanan masih terasa kaku ketika ia mengangkat tali pengikat dengan tangan kiri. Ia memeriksa kembali kalimat yang tadi dicoret. Di sana masih terlihat bekas tulisan tentang jarak yang terlalu rapat.
+
+Ia tidak menghapusnya sampai kertas robek. Ia membiarkan jejak koreksi itu tetap terlihat, lalu menambahkan satu catatan terakhir: perubahan yang terjadi bersamaan belum tentu memiliki hubungan sebab-akibat.
+
+Hari ini ia berhasil menemukan satu kekurangan dalam instruksi latihan. Namun, ia juga hampir menyesatkan laporan dengan menganggap satu faktor sebagai penyebab utama. Ia belum mampu membaca seluruh keadaan hanya dengan melihat gerakan.
+
+Untuk pertama kalinya, tugas berikutnya tidak meminta dirinya terus mengamati orang yang berlatih. Ia akan diminta memeriksa benda dan ruang yang dipakai orang lain, lalu bertanggung jawab atas ketepatan laporannya.
+
+Qian menyimpan papan catatan dan meninggalkan halaman bersama murid-murid lain. Ia belum mendapat izin bertarung di luar sekte. Namun, kesempatan kecil berikutnya menuntut sesuatu yang berbeda: bukan hanya melihat gerakan, melainkan memastikan bahwa apa yang ia laporkan benar-benar ada.
+
+## Bab 19 — Sebelum Bilah Diangkat
+
+Qian datang ke Balai Pengajaran sebelum lonceng pertama.
+
+Di papan pengumuman, ia menemukan daftar bantuan pemeriksaan sasaran latihan. Namanya belum tercantum. Ia menunggu sampai petugas selesai menempelkan jadwal kelompok, lalu menyampaikan maksudnya kepada Han Zhenyu yang sedang memeriksa kunci ruang penyimpanan.
+
+“Pengajar mengatakan saya boleh mendaftar.”
+
+Han menerima papan kecil dari meja. “Kamu tahu tugasnya?”
+
+“Memeriksa sasaran, penyangga, dan ruang gerak sebelum latihan dimulai. Jika menemukan masalah, saya harus melapor dan menunggu izin.”
+
+“Bagus. Itu batas kewenanganmu. Kamu tidak boleh mengencangkan tali, memindahkan sasaran, atau mengganti bagian yang rusak sendiri.”
+
+“Saya mengerti.”
+
+Han menulis nama Qian pada daftar. “Kamu bekerja bersama Sun Ke. Ikuti urutannya. Jika tidak yakin, tandai dan panggil dia. Jangan menganggap sesuatu rusak hanya karena terlihat kotor atau berbeda.”
+
+Qian teringat kesalahan di gudang. Ia mengangguk.
+
+Sun Ke sudah menunggu di sisi halaman beratap. Bekas luka di dagunya tampak lebih jelas di bawah cahaya pagi. Ia membawa tongkat pemeriksa dari kayu keras dan selembar daftar sasaran.
+
+“Kamu yang ikut hari ini?” tanyanya.
+
+“Ya.”
+
+“Pernah memeriksa sasaran?”
+
+“Belum.”
+
+“Kalau begitu, jangan terburu-buru. Kita tidak sedang mencari sebanyak mungkin kerusakan. Kita memastikan perlengkapan aman digunakan.”
+
+Sun Ke menunjukkan daftar. Ada enam sasaran kayu, empat penyangga bergerak, dan dua rangka latihan berpasangan. Setiap benda memiliki tanda nomor yang dicocokkan dengan catatan Balai Pengajaran.
+
+“Pertama, cocokkan nomor dan tempat. Kedua, lihat bagian yang menahan beban. Ketiga, periksa apakah ada gerakan yang tidak semestinya. Jangan menarik atau mendorong dengan tenaga penuh. Jika perlu pemeriksaan tekanan, saya yang melakukannya.”
+
+Qian mengikuti dari sisi kiri, menjaga telapak kanan agar tidak terkena bagian kasar. Ia membawa papan catatan dan arang tulis dengan tangan kiri.
+
+Sasaran pertama memiliki permukaan penuh bekas tebasan. Sun Ke memeriksa tepinya dan mengetuk bagian bawah dengan tongkat. Tidak ada bunyi retak. Mereka mencocokkan nomor, lalu berpindah ke sasaran kedua.
+
+Pada sasaran ketiga, Qian melihat garis kapur di lantai tidak lagi sejajar dengan kaki penyangga. Salah satu kaki tampak bergeser beberapa jari ke luar. Ia berhenti sebelum mendekat.
+
+“Sun Ke.”
+
+Pengawas itu menoleh. “Apa?”
+
+“Penanda lantai dan kaki penyangga tidak sejajar.”
+
+Sun Ke membandingkan keduanya. “Itu bisa terjadi ketika sasaran dipindahkan untuk membersihkan lantai. Belum tentu ada masalah. Apa lagi yang kamu lihat?”
+
+Qian memperhatikan bagian bawah rangka. Sebuah pasak kayu menonjol lebih jauh daripada pasak di sisi lain. Ia tidak menyentuhnya.
+
+“Pasak ini tampak lebih keluar. Saya belum tahu apakah memang begitu sejak awal.”
+
+Sun Ke berjongkok. Ia memeriksa sambungan, lalu meminta Qian menahan papan catatan sementara ia mengamati bagian bawah. “Catat sebagai perlu pemeriksaan. Jangan tulis rusak.”
+
+Qian menulis nomor sasaran dan letaknya.
+
+Sun Ke mengambil tongkat pemeriksa, menempatkan ujungnya pada sisi rangka, lalu memberi tekanan ringan. Penyangga bergeser sedikit. Ia mengulang dari arah berbeda. Kali ini terdengar bunyi pendek dari bagian sambungan.
+
+“Jangan mendekat,” katanya.
+
+Ia memeriksa pasak itu lebih dekat. Kayu di sekeliling lubangnya telah pecah memanjang. Pasak masih menahan sebagian beban, tetapi tidak lagi mengunci rangka dengan baik.
+
+“Ini tidak boleh dipakai,” kata Sun Ke.
+
+Qian menatap bagian yang retak. Dari luar, kerusakan itu hampir tertutup debu dan bekas minyak perawatan. Ia telah melihat pasak yang menonjol, tetapi belum dapat memastikan penyebabnya sampai Sun Ke menguji rangka.
+
+“Apakah sasaran ini harus dipindahkan?” tanya Qian.
+
+“Bukan tugas kita memindahkannya. Kita tandai dan laporkan. Pengurus perlengkapan yang akan menentukan cara melepasnya.”
+
+Sun Ke mengikat kain merah pada sisi penyangga, cukup jauh dari bagian yang retak agar tidak menyentuh sambungan. Ia lalu meminta Qian menulis bahwa sasaran ketiga dilarang digunakan sampai diperiksa pengurus perlengkapan.
+
+Qian menuliskan laporan sementara.
+
+“Apakah latihan akan tertunda?” tanyanya.
+
+“Mungkin. Kelompok yang memakai sisi ini harus menunggu atau berpindah tempat. Itu lebih baik daripada membiarkan sasaran jatuh ketika dipukul.”
+
+Mereka melanjutkan pemeriksaan. Pada sasaran keempat, Qian melihat tali pengikat tampak lebih gelap di dekat simpul. Ia mengira itu hanya minyak yang menempel, tetapi tidak langsung mencatatnya sebagai kotoran. Ia meminta Sun Ke memeriksa.
+
+Sun Ke menarik bagian tali yang bebas dengan dua jari, lalu mengamati serat di dekat simpul. Beberapa serat telah putus. Tali itu belum terlepas, tetapi kekuatannya berkurang.
+
+“Yang ini juga perlu diganti,” katanya.
+
+Qian mencatat nomor sasaran dan kondisi tali. Ia tidak merasa menemukan sesuatu yang hebat. Justru pemeriksaan kedua menunjukkan bahwa tanda kerusakan tidak selalu berupa bagian yang bergeser atau retak. Ada kerusakan yang tersembunyi di bawah lapisan minyak.
+
+Ketika mereka tiba di rangka latihan berpasangan, dua murid datang membawa pedang kayu. Salah satunya melihat kain merah pada sasaran ketiga.
+
+“Kenapa sasaran itu ditutup?” tanyanya.
+
+Sun Ke menjawab, “Penahan bawahnya retak. Gunakan sasaran di sisi timur.”
+
+“Kalau begitu, giliran kelompok kami akan terlambat. Kami sudah dijadwalkan di sini.”
+
+“Pindah ke sisi timur. Saya akan menyampaikan perubahan kepada pengajar.”
+
+Murid itu tampak tidak puas. “Sisi timur dipakai kelompok lain.”
+
+“Kalau begitu, tunggu sampai pengajar mengatur ulang giliran. Sasaran ini tidak boleh dipakai.”
+
+Kedua murid itu saling pandang. Salah satunya membawa pedang kembali ke rak, sementara yang lain pergi mencari pengajar.
+
+Qian memperhatikan halaman. Pemeriksaan yang mereka lakukan belum selesai, tetapi satu sasaran sudah mengubah jadwal kelompok. Ia memahami mengapa Sun Ke tidak ingin mereka mengambil keputusan sendiri. Jika mereka menutup terlalu banyak perlengkapan tanpa alasan, latihan akan terganggu. Jika mereka membiarkan perlengkapan yang tidak aman, seseorang dapat terluka.
+
+Sun Ke menyerahkan daftar kepadanya. “Bacakan nomor yang sudah diperiksa.”
+
+Qian menyebutkan satu per satu. Ia berhenti pada sasaran ketiga dan keempat, menjelaskan kondisi masing-masing.
+
+“Bagus. Sekarang periksa kembali nomor rangka latihan di ujung sana. Jangan menyentuh sambungannya.”
+
+Qian berjalan ke rangka terakhir. Ia mencocokkan tanda nomor, memeriksa garis lantai, lalu melihat bagian penahan. Tidak ada bagian yang tampak bergeser. Namun, ia melihat bekas goresan baru pada salah satu kaki rangka. Ia tidak tahu apakah goresan itu berasal dari pemindahan atau benturan.
+
+Ia menuliskannya sebagai tanda yang belum dapat dipastikan.
+
+Sun Ke membaca catatan itu. “Goresan ini tidak mengubah keadaan rangka. Tidak perlu masuk laporan kerusakan. Kamu boleh mencatatnya sebagai bekas pemindahan jika memang ada catatan pemindahan.”
+
+Qian mencari daftar perubahan tempat. Tidak ada keterangan bahwa rangka itu dipindahkan hari ini.
+
+“Kalau begitu, saya tidak tahu asalnya.”
+
+“Benar. Tidak semua hal yang tidak kamu ketahui harus dimasukkan sebagai masalah. Catat hanya hal yang relevan dengan keselamatan atau penggunaan.”
+
+Qian mencoret catatan itu. Ia tidak ingin laporan dipenuhi tanda yang tidak dapat dipertanggungjawabkan.
+
+Han datang setelah menerima laporan awal dari pengurus. Ia memeriksa sasaran ketiga bersama Sun Ke. Ketika melihat pasak yang retak, ia memerintahkan agar sasaran itu dipindahkan setelah pengurus perlengkapan tiba. Ia juga menyetujui penggantian tali pada sasaran keempat.
+
+“Berapa lama penggantian?” tanya Han.
+
+“Jika pasak cadangan tersedia, sebelum latihan siang,” jawab Sun Ke. “Tetapi rangka ketiga harus diperiksa ulang setelah diperbaiki.”
+
+Han mengangguk. “Kelompok pagi dipindahkan ke halaman tengah. Kelompok berikutnya menunggu sampai pengurus menyatakan sasaran aman.”
+
+Seorang murid yang sejak tadi menunggu mendekat. “Pengajar, apakah kami harus kehilangan seluruh giliran?”
+
+“Tidak. Giliran kalian akan digeser. Kalian akan mendapat waktu pengganti setelah pemeriksaan selesai.”
+
+Murid itu membungkuk, meski wajahnya masih menunjukkan kekecewaan.
+
+Han menatap Qian. “Kamu yang menemukan pergeseran penyangga?”
+
+“Saya melihat penanda lantai tidak sejajar dan pasak menonjol. Saya belum tahu sambungannya retak sampai Sun Ke memeriksa.”
+
+“Bagus karena kamu tidak langsung menyebutnya rusak. Apa yang kamu lewatkan?”
+
+Qian melihat daftar. “Saya tidak melihat serat tali yang putus pada sasaran keempat. Sun Ke yang menemukannya.”
+
+“Lalu apa yang kamu pelajari?”
+
+“Pemeriksaan tidak cukup hanya melihat apakah benda bergeser. Bagian yang menahan beban juga harus diperiksa. Namun, saya tidak boleh menguji kekuatannya sendiri.”
+
+Han mengangguk. “Itu batas yang benar. Kamu membantu menemukan masalah, tetapi pemeriksaan akhir tetap dilakukan orang yang berwenang.”
+
+Sun Ke menyerahkan daftar pemeriksaan kepada Han. “Catatan Qian cukup rapi. Ia tidak menuliskan dugaan sebagai kerusakan.”
+
+Han membaca laporan itu. “Kamu boleh membantu lagi pada pemeriksaan berikutnya, tetapi bukan berarti tugas ini menjadi milikmu. Hari ini kamu sudah selesai.”
+
+Qian membungkuk. “Baik, Pengajar.”
+
+Sebelum pergi, ia melihat pengurus perlengkapan tiba membawa kotak perkakas. Mereka menutup area sasaran ketiga dan mulai melepas bagian yang retak. Qian tidak mendekat. Ia telah melaporkan apa yang dilihatnya; pekerjaan berikutnya bukan kewenangannya.
+
+Tang Mu muncul dari sisi gudang membawa dua gulung kain pelapis. Ia berhenti ketika melihat kain merah pada sasaran.
+
+“Ada yang rusak?”
+
+“Pasak penyangga retak. Tali sasaran lain juga harus diganti.”
+
+Tang memandang rangka yang sedang dibongkar. “Berarti kelompok pagi dipindahkan?”
+
+“Ya.”
+
+Tang mengangguk. “Aku akan membantu membawa sasaran pengganti kalau pengurus meminta. Kalau tidak, aku harus mengembalikan kain ini.”
+
+Qian tidak memintanya tinggal. Tang berjalan ke gudang dan melanjutkan urusannya.
+
+Qian menyerahkan papan catatan kepada petugas Balai Pengajaran. Telapak kanannya terasa kaku setelah lama membawa papan dengan tangan kiri, tetapi ia tidak menggunakan tangan yang cedera untuk memindahkan beban. Ia melenturkan jari perlahan sebelum kembali ke asrama.
+
+Pekerjaan itu tidak memberinya uang tambahan atau hak latihan baru. Ia juga tidak memperbaiki satu pun perlengkapan. Namun, laporannya membantu menutup dua sasaran sebelum digunakan dan membuat jadwal pagi harus diatur ulang.
+
+Ia teringat kesalahan lama ketika mengira kayu kotor sebagai kayu rusak. Kali ini ia tidak memutuskan sendiri. Ia menemukan tanda, mencatatnya, lalu menunggu pemeriksaan orang yang lebih berpengalaman. Ia juga melewatkan kerusakan tali yang tidak terlihat dari sudut pandangnya.
+
+Pengamatan dapat menunjukkan bagian yang patut diperiksa. Pengamatan tidak selalu cukup untuk memastikan apa yang tersembunyi di dalam sambungan atau serat.
+
+Ketika lonceng latihan siang berbunyi, Qian tidak menuju halaman untuk mencari kesempatan tambahan. Ia telah menyelesaikan tugas yang diberikan. Untuk hari ini, itu cukup.
+
+Di papan pengumuman, jadwal kelompok telah berubah. Dua giliran dipindahkan dan satu sesi ditunda sampai sasaran diperiksa ulang. Nama Qian tidak tercantum di sana. Ia bukan pengatur jadwal dan bukan pengawas perlengkapan.
+
+Namun, ia mulai memahami bahwa kehidupan sekte tidak hanya bergerak melalui latihan dan pertarungan. Ada orang yang menjaga tempat latihan tetap aman, ada yang memperbaiki perlengkapan, dan ada keputusan kecil yang menentukan apakah orang lain dapat menggunakan waktu mereka.
+
+Ia belum tahu apakah pekerjaan seperti itu akan membawanya lebih dekat pada tugas luar. Untuk sekarang, ia hanya mengetahui satu hal: jika ingin dipercaya, ia harus belajar membedakan apa yang benar-benar ia lihat dari apa yang sekadar ia duga.
+
+
+## Bab 20 — Tanda yang Tidak Menjawab
+
+Laporan pemeriksaan sasaran diserahkan kepada Balai Pengajaran sebelum tengah hari. Qian mengira tugasnya selesai sampai Han Zhenyu memanggilnya kembali dari lorong penyimpanan.
+
+“Bawa papan ini ke Balai Tugas,” kata Han.
+
+Qian menerima papan kayu tipis yang diikat tali. Di permukaannya tertulis nomor dua sasaran latihan yang ditutup, alasan penutupan, dan perkiraan waktu pemeriksaan ulang. Tidak ada catatan pribadi atau keputusan yang belum disahkan.
+
+“Serahkan kepada petugas penerima. Jangan menjelaskan hal yang tidak tercantum. Jika mereka bertanya tentang kondisi penyangga, panggil Sun Ke atau minta mereka menghubungi Balai Pengajaran.”
+
+“Apakah saya perlu membawa jawaban kembali?”
+
+“Jika ada tanda terima, bawa. Kamu hanya menyampaikan laporan.”
+
+Qian mengangguk. Ia menyelipkan papan itu di bawah lengan kiri. Telapak kanan masih belum nyaman menggenggam benda dalam waktu lama, dan ia tidak berniat mengujinya.
+
+Balai Tugas berada di sisi barat kompleks utama. Berbeda dari Balai Pengajaran yang dipenuhi suara pedang kayu dan aba-aba, tempat itu lebih ramai oleh orang yang datang membawa gulungan, perlengkapan perjalanan, atau laporan dari luar. Beberapa murid luar berdiri di depan papan tugas. Seorang pelayan mengikat bungkusan obat ke punggung kuda kecil di halaman.
+
+Qian menunggu di meja penerimaan sampai petugas mengangkat kepala.
+
+“Keperluan?”
+
+“Laporan dari Balai Pengajaran. Mengenai dua sasaran latihan yang ditutup sementara.”
+
+Petugas itu memeriksa tulisan pada papan, lalu mencocokkan cap Balai Pengajaran di sudut bawah.
+
+“Letakkan di sini. Siapa yang mengirim?”
+
+“Pengajar Han Zhenyu.”
+
+Petugas mencatat penerimaan. “Tunggu sebentar. Ada permintaan yang berkaitan dengan laporan ini.”
+
+Ia membawa papan itu ke meja belakang. Qian tetap berdiri di dekat meja penerimaan. Ia tidak mencoba membaca gulungan yang terbuka di sana. Beberapa orang sedang membahas tugas masing-masing, dan tidak ada alasan baginya untuk mencampuri urusan mereka.
+
+Seorang pemuda yang membawa peta tergulung datang dari pintu samping. Tubuhnya tinggi dan berisi, kulitnya kecokelatan karena sering berada di luar, dan rambutnya diikat rendah. Sebuah bekas luka membelah ujung alis kirinya. Ia mengenakan pakaian murid luar yang telah kusam di bagian siku, dengan sarung pedang sederhana di pinggang.
+
+“Laporan dari pos penanda utara sudah diterima?” tanyanya kepada petugas lain.
+
+“Baru sampai. Balai Tugas sedang memeriksanya.”
+
+“Tidak ada jawaban sejak pengiriman terakhir. Kalau kita menunggu terlalu lama, pemeriksaan jalur harus ditunda.”
+
+Petugas itu menunjuk meja belakang. “Bicarakan dengan Pengurus Xu. Saya hanya menerima laporan.”
+
+Pemuda itu menggulung peta lagi. Saat berbalik, pandangannya bertemu Qian.
+
+“Kamu dari Balai Pengajaran?”
+
+“Ya. Saya mengantar laporan penutupan sasaran.”
+
+“Chen Qian?”
+
+Qian sedikit mengernyit. “Benar.”
+
+“Fang Jichuan.” Pemuda itu mengangguk singkat. “Aku pernah melihat namamu pada daftar murid luar baru. Kamu membantu pemeriksaan perlengkapan?”
+
+“Hanya hari ini.”
+
+“Kalau begitu, kamu tidak tahu urusan pos penanda.” Fang tidak menunggu jawaban. Ia meletakkan peta di meja dan berbicara kepada petugas penerima. “Saya ingin tahu apakah laporan dari utara sudah dicocokkan dengan jadwal pengiriman.”
+
+Qian mendengar nama tempat yang disebut Fang: jalur lama menuju Qinghe. Ia pernah melihat nama itu pada papan tugas, tetapi belum pernah pergi ke sana.
+
+Petugas kembali membawa papan laporan Qian. “Balai Tugas meminta salinan daftar sasaran latihan yang bisa dipakai untuk demonstrasi isyarat. Mereka sedang menyiapkan kelompok pemeriksaan pos penanda. Balai Pengajaran diminta menyediakan satu rangka latihan dan beberapa bendera isyarat.”
+
+“Rangka latihan yang mana?” tanya Qian.
+
+“Bukan urusanmu,” jawab petugas itu tanpa kasar. “Kami akan mengirim permintaan resmi kepada Balai Pengajaran.”
+
+Qian menunduk. “Baik.”
+
+Fang mengambil peta dari meja. “Kelompok pemeriksaan belum dibentuk lengkap. Kita perlu memastikan orang-orang yang ikut memahami isyarat dasar. Pos itu tidak menjawab panggilan dari jalur utama. Belum ada bukti bahwa jalurnya diserang, tetapi kita tidak bisa menganggapnya berfungsi.”
+
+“Apakah pos itu rusak?” tanya Qian.
+
+Fang menatapnya sesaat. “Itu yang belum diketahui. Laporan hanya menyebutkan tidak ada jawaban. Bisa jadi alat isyaratnya rusak, penjaganya meninggalkan tempat, atau pesan kita tidak sampai. Jangan mengubah satu gejala menjadi kesimpulan.”
+
+Qian teringat catatannya sendiri pada pemeriksaan sasaran. Ia pernah melihat pasak menonjol dan mengira itu mungkin masalah, tetapi Sun Ke yang harus memeriksa. Tidak adanya jawaban dari pos penanda juga hanya sebuah gejala.
+
+“Apakah kelompok pemeriksaan akan berangkat hari ini?”
+
+“Belum. Kami menunggu catatan pengiriman dan keputusan pengurus.” Fang menggulung peta. “Kalau pos itu memang tidak berfungsi, kita perlu tahu apakah jalur masih aman sebelum mengirim rombongan berikutnya.”
+
+Seorang murid lain mendekat membawa dua gulung tali. Ia lebih pendek daripada Fang, dengan bahu sempit dan rambut yang dipotong rata. Ketika melihat Qian, ia menyapa dengan anggukan.
+
+“Fang, perlengkapan isyarat belum tersedia. Balai Perlengkapan meminta daftar kebutuhan yang pasti.”
+
+“Kalau begitu, kita tidak bisa berlatih lengkap hari ini.” Fang menghela napas. “Gunakan papan contoh dan jelaskan urutan tanda. Jangan membuat isyarat baru hanya agar latihan tetap berjalan.”
+
+Murid itu mengangguk lalu pergi.
+
+Petugas penerima menyerahkan tanda terima kepada Qian. “Bawa ini kembali ke Han Zhenyu. Permintaan perlengkapan akan dikirim terpisah.”
+
+Qian menerima tanda itu. “Apakah ada jawaban lain untuk Balai Pengajaran?”
+
+“Tidak. Sampaikan bahwa laporan telah diterima.”
+
+Qian membungkuk dan bersiap pergi.
+
+“Chen Qian,” panggil Fang.
+
+Qian berhenti.
+
+“Kalau kamu kembali ke Balai Pengajaran, sampaikan bahwa kami membutuhkan rangka isyarat yang masih bisa dipakai untuk latihan. Jangan kirim rangka yang baru saja ditutup karena rusak.”
+
+“Saya akan menyampaikan permintaan itu, bukan memilih perlengkapannya.”
+
+Fang menatapnya sejenak, lalu mengangguk. “Benar. Sampaikan persis begitu.”
+
+Qian kembali melalui halaman barat. Di dekat gerbang, ia melihat Tang Mu sedang berbicara dengan seorang petugas sambil memegang lembar tugas kecil. Tang mengenakan tas kain di bahu dan sepasang sepatu yang telah dibersihkan dari lumpur.
+
+“Kamu juga ke Balai Tugas?” tanya Tang ketika melihatnya.
+
+“Aku mengantar laporan dari Balai Pengajaran.”
+
+Tang melirik tanda terima di tangan Qian. “Ada urusan dengan tugas luar?”
+
+“Balai Tugas meminta perlengkapan isyarat. Ada pos penanda di jalur utara yang tidak menjawab panggilan.”
+
+Tang segera memperhatikan. “Jalur menuju Qinghe?”
+
+“Fang Jichuan menyebut jalur lama menuju Qinghe.”
+
+Tang mengeluarkan peta kecil dari tasnya. Ia membuka lipatannya dan menelusuri satu garis dengan ujung jari.
+
+“Beberapa pedagang keluargaku melewati jalur itu. Tidak setiap hari, tetapi jalur tersebut masih dipakai ketika jalan utama terlalu ramai.”
+
+“Apakah kamu tahu apa yang terjadi di sana?”
+
+“Tidak. Aku hanya tahu jalur dagangnya. Kalau pos penanda tidak menjawab, pedagang mungkin memilih jalan lain sampai ada kabar.” Tang melipat peta. “Aku akan bertanya kepada petugas apakah ada tugas pengantaran yang melewati wilayah itu. Kalau ada, aku bisa mendapat upah sekaligus mengetahui keadaan jalur.”
+
+Qian tidak menyarankan apa pun. Tang memiliki alasan sendiri untuk mencari tugas, dan informasi yang dimilikinya tidak cukup untuk memastikan keadaan di utara.
+
+“Kamu akan ikut kelompok pemeriksaan?” tanya Tang.
+
+“Tidak. Aku hanya mengantar laporan.”
+
+Tang tersenyum tipis. “Aku belum bertanya apakah kamu akan ikut. Aku hanya ingin tahu apakah Balai Pengajaran membuka tugas.”
+
+Mereka berpisah di persimpangan. Tang kembali ke meja tugas, sedangkan Qian menuju Balai Pengajaran.
+
+Han Zhenyu membaca tanda terima, kemudian mendengarkan penyampaian Qian tentang permintaan rangka isyarat.
+
+“Fang Jichuan menyampaikan sendiri?”
+
+“Ya, Pengajar. Ia mengatakan kelompok pemeriksaan belum lengkap dan mereka membutuhkan rangka yang masih layak untuk demonstrasi. Ia juga menegaskan bahwa belum diketahui apakah pos itu rusak atau ditinggalkan.”
+
+Han mengangguk. “Setidaknya mereka tidak membuat kesimpulan sebelum memeriksa.”
+
+Ia meletakkan tanda terima di meja. “Kamu tidak diminta mencari tahu lebih jauh?”
+
+“Tidak. Saya hanya diminta menyampaikan laporan dan permintaan.”
+
+“Bagus. Jangan mengubah tugas sederhana menjadi alasan untuk masuk ke urusan yang belum menjadi tanggung jawabmu.”
+
+Qian menunduk. “Baik, Pengajar.”
+
+Han memanggil seorang murid senior dan memerintahkannya menghubungi Balai Perlengkapan untuk memeriksa rangka isyarat yang tersedia. Setelah murid itu pergi, Han kembali menatap Qian.
+
+“Pos penanda di jalur utara merupakan bagian dari jaringan peringatan sekte. Jika satu pos tidak menjawab, Balai Tugas harus memastikan apakah pos berikutnya masih dapat menerima tanda. Namun, itu bukan urusan yang dapat diselesaikan hanya dengan mengirim seseorang ke sana tanpa persiapan.”
+
+“Apakah jalur itu berbahaya?”
+
+“Belum diketahui. Karena itulah mereka perlu memeriksanya.”
+
+Han tidak menjelaskan lebih jauh. Ia mengambil daftar latihan dari meja dan kembali memeriksa jadwal kelompok siang.
+
+Qian berdiri sejenak sebelum meninggalkan ruangan. Ia mulai memahami hubungan antara pekerjaan yang tampak kecil di dalam sekte dan urusan di luar temboknya. Sasaran latihan yang rusak mengubah jadwal. Permintaan perlengkapan isyarat memengaruhi persiapan kelompok pemeriksaan. Satu pos yang tidak menjawab dapat membuat orang menunda perjalanan atau mengambil jalur lain.
+
+Namun, hubungan itu tidak memberinya hak untuk ikut campur.
+
+Di halaman, murid-murid mulai menyiapkan pedang kayu untuk latihan siang. Qian melihat mereka dari lorong, lalu memandang tanda terima yang sudah diserahkan kepada Han. Ia tidak memperoleh tugas baru, uang tambahan, atau izin keluar sekte.
+
+Untuk pertama kalinya, nama Qinghe tidak hanya muncul sebagai tujuan pada papan tugas. Ada jalur yang menghubungkannya dengan orang-orang yang berdagang, pos penanda yang seharusnya memberi kabar, dan kelompok yang belum berani berangkat sebelum mengetahui keadaan sebenarnya.
+
+Qian belum menjadi bagian dari urusan itu.
+
+Tetapi ia kini tahu bahwa suatu hari, jika ia ingin memahami apa yang terjadi di luar Lingjian, ia tidak cukup hanya menunggu kesempatan berlatih. Ia harus memahami bagaimana kabar bergerak, siapa yang membawanya, dan apa akibatnya ketika sebuah tanda tidak pernah sampai.
+
+
+## Bab 21 — Jalan yang Berubah
+
+Papan tugas di Balai Tugas telah berubah ketika Qian melewatinya selepas latihan pagi. Dua lembar pengumuman lama dicopot. Sebagai gantinya, petugas menempelkan pemberitahuan bahwa pengiriman barang ke jalur utara ditunda sampai pemeriksaan pos penanda selesai.
+
+Beberapa murid luar membaca pengumuman itu sambil berbicara pelan. Ada yang mengeluh karena tugas pengantaran mereka dibatalkan. Ada pula yang segera mencari tugas lain sebelum jatah harian habis.
+
+Tang Mu berdiri di depan meja penerimaan dengan lembar tugas di tangan. Ia tidak tampak kecewa, tetapi alisnya berkerut ketika petugas mengembalikan kertas tersebut.
+
+“Pengiriman ke Qinghe ditahan?” tanyanya.
+
+“Bukan seluruh pengiriman. Hanya barang yang harus melewati jalur lama di utara. Jalur utama masih terbuka, tetapi jadwalnya penuh. Kamu bisa mengambil tugas lain.”
+
+“Upahnya berbeda.”
+
+“Risikonya juga berbeda. Kami tidak akan membayar tugas yang belum dapat diberangkatkan.”
+
+Tang melipat lembar tugasnya. Ia melihat Qian yang baru tiba di ambang pintu.
+
+“Kamu datang untuk latihan atau urusan lain?”
+
+“Latihan. Aku hanya lewat.”
+
+Tang mengangkat kertas itu. “Tugas pengantaran yang kuincar ditahan. Keluargaku punya pedagang yang biasa memakai jalur lama. Jika jalan itu ditutup, barang harus memutar dan biayanya bertambah.”
+
+“Apakah barangnya sudah berangkat?”
+
+“Belum. Itu sebabnya aku masih bisa mencari tugas lain.” Tang melirik papan pengumuman. “Tetapi ada dua orang yang mengatakan hal berbeda tentang jalur itu.”
+
+“Siapa?”
+
+“Seorang kusir yang datang kemarin mengatakan gerobaknya diminta berbalik sebelum mencapai pos. Seorang pedagang lain berkata ia melihat bendera penanda masih terpasang ketika melewati percabangan. Mereka tidak menyebut hari yang sama.”
+
+Qian melihat kembali pengumuman. Di bagian bawah tertulis bahwa laporan terakhir belum cukup untuk menentukan keadaan pos. Tidak ada keterangan bahwa jalur telah diserang atau bahwa penjaga pos menghilang.
+
+“Kalau waktunya berbeda, keduanya mungkin benar,” kata Qian.
+
+Tang menoleh. “Mungkin. Tetapi petugas harus memutuskan apakah barang boleh dikirim. Mereka tidak bisa menunggu sampai semua orang sepakat.”
+
+Seorang petugas memanggil Tang dari balik meja. Ia meminta Tang menyerahkan kembali lembar tugas dan menunjukkan catatan rute yang diberikan oleh keluarganya. Tang mengeluarkan selembar kertas terlipat dari tas kain.
+
+Qian tidak ikut mendekat. Ia hendak meninggalkan Balai Tugas, tetapi petugas lain memanggilnya.
+
+“Chen Qian?”
+
+Qian berhenti. “Ya.”
+
+“Kamu dari Balai Pengajaran?”
+
+“Benar.”
+
+“Pengajar Han mengirim pemberitahuan bahwa rangka isyarat pengganti telah diperiksa. Kami perlu mencocokkan nomor rangka yang akan dipinjam dengan daftar perlengkapan. Kamu pernah mengantar laporan sebelumnya. Tolong bawa daftar ini ke meja sebelah dan tunggu petugas perlengkapan menandainya.”
+
+Qian menerima daftar itu. “Apakah saya perlu memeriksa rangkanya?”
+
+“Tidak. Petugas perlengkapan yang akan memeriksa. Kamu hanya membawa daftar dan mencocokkan nomor setelah mereka menyebutkannya.”
+
+Qian mengangguk. Tugas itu sederhana, tetapi berbeda dari sekadar membawa pesan. Ia harus memastikan nomor yang dicatat sama dengan nomor pada daftar, tanpa memutuskan apakah perlengkapan layak digunakan.
+
+Di meja sebelah, dua petugas sedang menyiapkan rangka isyarat. Salah satunya membawa sebuah papan kayu dengan tiga lubang tempat bendera kecil dipasang. Petugas lain memeriksa tali dan pasak pengikatnya.
+
+“Nomor dua belas,” kata petugas pertama.
+
+Qian melihat daftar. Nomor dua belas tercatat sebagai rangka demonstrasi yang dapat dipinjam.
+
+“Cocok.”
+
+Petugas itu menunjuk rangka berikutnya. “Nomor tujuh belas.”
+
+Qian mencari barisnya. Nomor itu tercatat di daftar yang sama, tetapi kolom peminjaman diberi tanda silang.
+
+“Nomor tujuh belas tidak tercantum sebagai perlengkapan yang dapat dipinjam.”
+
+Petugas pertama mendekat dan memeriksa kertas. “Benar. Itu rangka yang dikembalikan kemarin, tetapi belum selesai diperiksa.”
+
+Petugas kedua mengerutkan dahi. “Aku kira yang ini sudah diganti pasaknya.”
+
+“Belum ada tanda pemeriksaan ulang,” kata petugas pertama. “Jangan masukkan ke daftar.”
+
+Qian tidak menyentuh rangka tersebut. Ia hanya menunggu petugas memilih perlengkapan lain. Setelah nomor pengganti disebutkan, ia mencocokkan daftar dan menyerahkannya kembali.
+
+“Cukup,” kata petugas pertama. “Kamu boleh kembali.”
+
+Ketika Qian berbalik, ia melihat seorang pemuda kurus berdiri di dekat meja penerimaan. Usianya tampak tidak jauh di atas Qian, tetapi posturnya lebih tegak. Rambutnya diikat rendah dengan tali biru. Sebuah bekas luka pendek terlihat di dagunya. Ia mengenakan mantel kurir abu-abu dan membawa kantong surat yang disilang di dada.
+
+Pemuda itu menyerahkan gulungan kecil kepada petugas.
+
+“Dari pos persinggahan selatan,” katanya. “Catatan rute dan tanda terima pengiriman.”
+
+Petugas memeriksa segel gulungan. “Kamu Song Jue?”
+
+“Ya.”
+
+“Perjalananmu terlambat.”
+
+“Jalur utama padat setelah pengiriman dari utara ditahan. Saya harus menunggu rombongan gerobak lewat sebelum melanjutkan.”
+
+“Apakah kamu melewati jalur lama?”
+
+“Tidak. Saya mengikuti jalur selatan sesuai surat tugas.”
+
+Petugas membuka gulungan dan membaca isinya. Song Jue menunggu tanpa mendesak. Ketika petugas menanyakan satu tanda pada catatan, ia menjawab singkat dan menunjukkan tanda terima yang masih tersimpan di kantongnya.
+
+“Apakah kamu melihat keadaan pos penanda utara?” tanya petugas.
+
+“Tidak secara langsung. Saya tidak melewati pos itu.”
+
+“Tidak mendengar kabar dari pengemudi atau pedagang?”
+
+“Saya mendengar dua orang membicarakan penundaan. Salah satunya berkata ada bendera yang tidak terlihat dari percabangan. Yang lain mengatakan ia melihat kain penanda di dekat jalan. Saya tidak tahu kapan mereka melihatnya.”
+
+Qian memperhatikan bahwa jawaban Song Jue hampir sama dengan keterangan yang disampaikan Tang. Namun, Song Jue tidak mengaku melihat sendiri. Ia juga tidak menyatukan kedua cerita menjadi satu kesimpulan.
+
+Petugas menghela napas. “Keterangan seperti ini belum cukup untuk membuka jalur.”
+
+“Saya hanya menyampaikan apa yang saya dengar,” jawab Song Jue. “Saya tidak bisa memastikan keadaan pos.”
+
+Petugas menandai gulungan itu dan meminta Song Jue menunggu pemeriksaan tanda terima. Pemuda itu mundur ke sisi ruangan, lalu merapikan tali kantong surat yang bergeser di bahunya.
+
+Tang menghampirinya setelah selesai berbicara dengan petugas.
+
+“Kamu baru datang dari selatan?”
+
+“Ya.”
+
+“Apakah jalan memutar benar-benar lebih padat?”
+
+“Di persimpangan selatan, ya. Dua gerobak besar menunggu giliran lewat. Tetapi saya tidak tahu apakah itu karena penutupan jalur utara atau kebetulan.”
+
+Tang mengangguk. “Aku sedang mencari tugas pengantaran. Kalau jalur utama penuh, upahnya mungkin lebih baik, tetapi waktu tempuh juga bertambah.”
+
+“Pastikan surat tugas menyebutkan jalur yang boleh dilewati,” kata Song Jue. “Saya pernah melihat orang kehilangan hak upah karena mengambil jalan pintas yang tidak tercatat.”
+
+Tang tertawa pendek. “Itu nasihat yang mahal.”
+
+“Lebih murah daripada kehilangan upah.”
+
+Petugas memanggil Song Jue kembali. Ia menerima tanda terima baru dan memasukkannya ke kantong. Sebelum pergi, ia membungkuk singkat kepada Tang dan Qian, lalu keluar melalui pintu samping.
+
+Tang memperhatikan punggungnya. “Kurir itu tahu pekerjaannya.”
+
+“Ia tidak mengaku mengetahui hal yang tidak dilihatnya,” kata Qian.
+
+Tang melipat peta kecilnya. “Itu tidak selalu membuat urusan menjadi mudah.”
+
+“Tidak. Tetapi setidaknya orang lain tahu mana yang benar-benar ia ketahui.”
+
+Petugas meja penerimaan kembali memanggil Tang. Ia akhirnya memilih tugas pengantaran ke jalur selatan dengan upah lebih kecil, tetapi jadwal keberangkatan jelas. Ia menerima surat tugas dan memeriksa rute yang tercantum sebelum menyimpannya.
+
+“Aku tidak bisa menunggu jalur utara dibuka,” katanya kepada Qian. “Ada biaya yang harus kubayar, dan tugas ini masih memberi sedikit upah. Aku akan mencari tahu keadaan jalur dari orang yang benar-benar melewatinya, bukan dari kabar yang beredar.”
+
+Qian mengangguk. “Hati-hati.”
+
+Tang mengangkat satu tangan, lalu pergi ke gudang untuk mengambil bungkusan yang harus dibawanya.
+
+Qian kembali ke Balai Pengajaran setelah menyelesaikan pencocokan daftar. Ia melaporkan bahwa rangka nomor dua belas dan satu rangka pengganti telah dicatat, sedangkan nomor tujuh belas tidak dimasukkan karena belum ada tanda pemeriksaan ulang.
+
+Han Zhenyu menerima laporan itu tanpa banyak komentar.
+
+“Bagus. Kamu tidak perlu menilai kelayakan rangka. Itu urusan pengurus perlengkapan.”
+
+Qian mengangguk.
+
+“Apakah ada hal lain di Balai Tugas?”
+
+“Pengiriman ke jalur lama ditunda. Ada keterangan berbeda dari orang-orang yang melewati wilayah itu, tetapi waktunya tidak jelas.”
+
+“Apakah kamu tahu siapa yang benar?”
+
+“Tidak, Pengajar.”
+
+“Jangan mencoba memilih salah satu cerita hanya karena kamu ingin mendapat jawaban. Kita belum memiliki dasar untuk itu.”
+
+Qian menunduk. “Saya mengerti.”
+
+Han menutup daftar. “Balai Tugas akan mengirim kelompok pemeriksaan setelah perlengkapan dan laporan rute siap. Jika ada tugas yang sesuai dengan kemampuan murid luar, mereka akan mengajukan nama melalui jalur resmi. Sampai saat itu, kamu tetap mengikuti jadwal latihan dan tugas yang diberikan.”
+
+“Baik.”
+
+Qian keluar dari ruangan. Di halaman, beberapa murid sedang mengulang rangkaian tebasan dasar. Ia berhenti sebentar, mengamati posisi kaki seorang murid yang terlalu dekat dengan garis sasaran, lalu meneruskan langkah. Ia tidak memiliki alasan untuk mengoreksi latihan orang lain.
+
+Di luar tembok Lingjian, jalur perjalanan mulai berubah meski belum ada yang memastikan apa yang terjadi pada pos penanda. Pedagang menunda keberangkatan, kurir memilih rute yang tercantum dalam surat tugas, dan murid yang mencari upah harus menerima jalur yang lebih panjang.
+
+Tidak ada satu pun dari mereka yang memiliki gambaran lengkap.
+
+Qian juga tidak.
+
+Namun, ia mulai melihat akibat dari kabar yang tidak lengkap. Sebuah jalan tidak harus ditutup oleh pedang untuk membuat orang berhenti menggunakannya. Kadang-kadang, cukup satu tanda yang tidak menjawab dan terlalu banyak cerita yang belum dapat dibuktikan.
+
+
+## Bab 22 — Angka yang Tidak Bertemu
+
+Balai Tugas belum ramai ketika Qian kembali ke sana keesokan paginya.
+
+Ia datang membawa surat pengantar dari Han Zhenyu. Surat itu tidak memuat permintaan agar dirinya diberi tugas. Han hanya meminta Balai Tugas menerima catatan pemeriksaan perlengkapan dan mencocokkannya dengan daftar pengiriman yang baru diterima. Qian diminta menyerahkan surat, menunggu bila ada pertanyaan, lalu kembali ke Balai Pengajaran.
+
+Di meja penerimaan, petugas yang kemarin memeriksa rangka isyarat sedang membandingkan dua lembar catatan. Seorang lelaki berbahu lebar berdiri di sisi meja, mengenakan mantel perjalanan berwarna cokelat tua. Pedang pendek tergantung di pinggang kirinya. Bekas luka melintang dari dekat telinga hingga rahang membuat wajahnya tampak keras, tetapi ia tidak menunjukkan ketidaksabaran ketika petugas mengulang angka.
+
+Fang Jichuan berada beberapa langkah di belakang lelaki itu. Ia membawa tabung peta dan sebuah kantong kecil berisi alat tulis.
+
+Qian menyerahkan surat.
+
+Petugas membaca isinya, lalu menunjuk bangku di sisi ruangan. “Tunggu sebentar. Kami sedang mencocokkan catatan perlengkapan.”
+
+Qian duduk. Ia tidak mencoba melihat lembar yang sedang diperiksa. Dari tempatnya, ia hanya mendengar potongan percakapan.
+
+“Catatan keberangkatan menyebut tiga peti.”
+
+“Penerimaan di pos selatan hanya mencatat dua.”
+
+“Bisa jadi peti ketiga dibawa melalui jalur lain.”
+
+“Tidak ada perubahan rute yang disahkan.”
+
+Lelaki bermantel cokelat mengetuk meja dengan satu jari. “Jangan masukkan dugaan ke dalam laporan. Kita perlu tahu siapa yang menandatangani penerimaan dan di mana peti terakhir diperiksa.”
+
+Petugas menggeser dua lembar kertas. “Tanda terima ini menyebut dua peti rangka isyarat. Daftar dari gudang menyebut tiga. Nomor peti ketiga tidak tercatat pada lembar pengiriman.”
+
+Fang mendekat. “Apakah nomor rangka di dalamnya diketahui?”
+
+“Belum. Yang tercatat hanya nomor peti.”
+
+“Kalau begitu, kita belum tahu apakah isinya rangka pengganti, perlengkapan lama, atau barang lain.”
+
+Lelaki bermantel itu mengangguk. “Saya tidak akan mengirim orang untuk mencari barang yang bahkan belum dapat kita pastikan bentuknya. Periksa catatan gudang dan tanda terima lebih dahulu.”
+
+Qian menunduk pada surat di pangkuannya. Ketidaksesuaian itu mengingatkannya pada daftar rangka yang ia cocokkan kemarin, tetapi ia tidak memiliki cukup informasi untuk menghubungkan keduanya. Ia tidak tahu apakah peti tersebut berasal dari gudang yang sama atau apakah pengiriman itu berkaitan dengan pos penanda.
+
+Petugas akhirnya memanggilnya.
+
+“Kamu yang membawa catatan dari Balai Pengajaran?”
+
+“Benar.”
+
+“Apakah daftar ini dibuat sebelum atau sesudah rangka pengganti diperiksa?”
+
+“Sesudah pemeriksaan. Nomor dua belas dan satu rangka pengganti dicatat. Nomor tujuh belas tidak dimasukkan karena belum ada tanda pemeriksaan ulang.”
+
+Petugas mencocokkan surat pengantar. “Baik. Catatan ini tidak menyebut jumlah peti.”
+
+“Tidak, hanya nomor rangka yang dapat dipinjam.”
+
+Lelaki bermantel cokelat memandang Qian. “Kamu ikut memeriksa pengiriman?”
+
+“Tidak, Tuan. Saya hanya mencocokkan nomor perlengkapan berdasarkan daftar.”
+
+“Bagus. Jangan memperluas keteranganmu melampaui apa yang kamu kerjakan.”
+
+Qian mengangguk. Lelaki itu tidak sedang memujinya. Ia hanya memastikan batas tanggung jawab setiap orang.
+
+Petugas menyimpan surat pengantar, lalu membuka papan catatan yang terpasang di dinding. Di sana tertulis jadwal pemeriksaan pos penanda pada jalur lama menuju Qinghe. Baris terakhir masih kosong pada bagian jumlah perlengkapan dan nama anggota.
+
+“Balai Tugas akan membentuk kelompok pemeriksaan,” kata petugas. “Keterlambatan pengiriman dan ketidaksesuaian catatan membuat kita tidak bisa hanya menunggu kabar berikutnya. Namun, kelompok tidak berangkat sebelum daftar perlengkapan dan jalur perjalanan diperiksa.”
+
+Lelaki bermantel cokelat memperkenalkan diri sebagai Zhou Liang, petugas lapangan Balai Tugas yang ditunjuk mengatur pemeriksaan. Ia tidak menjelaskan pangkat atau riwayatnya. Ia hanya menyebut bahwa ia akan bertanggung jawab atas perjalanan dan laporan kelompok.
+
+“Fang Jichuan sudah ditetapkan sebagai pendamping lapangan,” lanjut Zhou. “Ia mengenal jalur sekitar Qinghe dan pernah mengantar laporan ke pos-pos penanda.”
+
+Fang mengangguk singkat.
+
+“Anggota lainnya?” tanya petugas.
+
+“Dua murid luar yang pernah mengikuti tugas pengawalan jalur dan satu petugas perlengkapan. Nama mereka sedang diperiksa. Saya juga meminta satu orang yang mampu mencatat barang, tanda, dan perubahan keadaan tanpa mencampur pengamatan dengan dugaan.”
+
+Qian tidak mengangkat kepala. Ia tidak merasa kalimat itu ditujukan kepadanya.
+
+Petugas menunjuk surat pengantar di meja. “Pengajar Han menyertakan catatan bahwa Chen Qian teliti saat mencocokkan nomor perlengkapan dan tidak mengambil keputusan di luar kewenangannya.”
+
+Qian menatap petugas.
+
+Zhou Liang memandangnya sekali lagi. “Kamu pernah bertugas di luar tembok sekte?”
+
+“Belum.”
+
+“Pernah mengikuti kelompok pemeriksaan?”
+
+“Belum.”
+
+“Pernah menghadapi orang bersenjata?”
+
+“Belum.”
+
+Jawaban itu membuat petugas di meja berhenti menulis. Fang tidak tampak terkejut.
+
+“Kalau begitu, kamu bukan orang yang akan saya tempatkan di barisan depan,” kata Zhou.
+
+“Saya mengerti.”
+
+“Jangan menjawab sebelum tahu apa yang saya tanyakan. Apakah kamu sanggup berjalan beberapa jam dengan perlengkapan ringan dan mencatat keadaan tanpa tertinggal dari kelompok?”
+
+Qian mempertimbangkan pertanyaan itu. Ia belum pernah menempuh perjalanan tugas, tetapi ia dapat berjalan jauh selama tidak diminta membawa beban berat. Telapak kanannya masih membatasi genggaman, terutama ketika harus menahan sesuatu dalam waktu lama.
+
+“Saya bisa berjalan, tetapi telapak kanan saya belum pulih untuk membawa beban atau menggunakan senjata dalam waktu lama.”
+
+“Cedera itu sudah diketahui Balai Pengajaran?”
+
+“Sudah. Tabib mengizinkan gerakan ringan, bukan latihan penuh.”
+
+Zhou mengangguk. “Itu harus diperiksa sebelum ada keputusan. Saya tidak membutuhkan orang yang menyembunyikan batas tubuhnya lalu membuat kelompok menanggung akibatnya.”
+
+Fang membuka tabung peta dan mengeluarkan selembar peta jalur. Ia meletakkannya di meja, lalu menahan sudutnya dengan batu kecil.
+
+“Rute menuju pos lama memiliki dua percabangan,” katanya. “Jika kita berangkat dari gerbang timur, kelompok dapat mencapai rumah singgah sebelum sore. Dari sana, jalur menuju pos menanjak dan melewati sisi hutan. Kita belum tahu apakah pos tidak menjawab karena rangkanya rusak, penjaganya meninggalkan tempat, atau panggilan kita tidak diterima.”
+
+“Apakah ada jalur yang lebih pendek?” tanya Zhou.
+
+“Ada, tetapi melewati tanah milik beberapa keluarga pengangkut. Jalan itu tidak tercantum dalam rute tugas. Kita tidak boleh menggunakannya tanpa izin.”
+
+Zhou mengamati peta. “Kita tetap memakai jalur resmi. Jangan membuat masalah baru hanya untuk menghemat waktu.”
+
+Qian memperhatikan garis pada peta dari tempatnya berdiri. Ia mengenali satu nama persimpangan yang disebut dalam keterangan kusir kemarin. Namun, ia tidak tahu letak tepat tempat kusir itu berbalik. Ia menahan diri untuk tidak menunjuk.
+
+Fang melihat arah pandangnya. “Kamu mengenali nama itu?”
+
+“Nama persimpangan disebut oleh seorang kusir di Balai Tugas. Saya tidak tahu titik ia berbalik.”
+
+“Apakah keterangannya dicatat?”
+
+“Tidak oleh saya. Saya hanya mendengar Tang Mu menyampaikan ceritanya.”
+
+Fang mengangguk. “Kalau begitu, jangan jadikan itu penanda rute. Kita perlu mencari keterangan langsung dari orang yang memberi laporan.”
+
+Zhou menarik peta mendekat. “Keterangan kusir harus diminta ulang. Kita juga perlu mencocokkan jadwal kurir dengan tanda terima. Jika ada peti yang tidak tiba, kita harus tahu apakah peti itu tertinggal sebelum atau sesudah percabangan.”
+
+Petugas mencatat instruksi tersebut.
+
+Pembicaraan beralih pada perlengkapan. Zhou meminta daftar barang yang harus dibawa: dua rangka isyarat yang sudah diperiksa, tali pengikat, persediaan air, alat penanda, dan catatan rute. Petugas perlengkapan akan menentukan siapa yang bertanggung jawab membawa masing-masing barang. Tidak seorang pun meminta Qian mengangkat atau memeriksa peti.
+
+“Untuk pencatatan, kita belum menetapkan nama,” kata Zhou. “Saya akan meminta Han Zhenyu menjelaskan kemampuan dan batas murid yang direkomendasikan. Setelah itu, tabib harus memastikan apakah cedera tangannya memungkinkan perjalanan. Keputusan akhir tetap pada Balai Tugas.”
+
+Qian berdiri. “Apakah saya perlu menunggu?”
+
+“Tidak. Kembali ke Balai Pengajaran. Jika kami memerlukan keterangan tambahan, kamu akan dipanggil melalui pengajar.”
+
+Qian membungkuk singkat dan meninggalkan meja.
+
+Ia baru melewati halaman depan ketika Fang menyusulnya.
+
+“Chen Qian.”
+
+Qian berhenti.
+
+Fang berdiri dengan peta terlipat di tangan. Dari dekat, tampak bahwa lengan kirinya memiliki bekas jahitan lama pada bagian siku. Ia tidak membawa pedang besar atau perlengkapan mencolok. Geraknya ringan, tetapi langkahnya terukur.
+
+“Aku ingin bertanya tentang catatan perlengkapan kemarin,” kata Fang. “Saat nomor tujuh belas tidak dapat dipinjam, apakah kamu melihat siapa yang pertama kali mengusulkan rangka itu?”
+
+“Petugas yang memeriksa daftar. Petugas lainnya mengira pasaknya sudah diganti.”
+
+“Apakah mereka berselisih?”
+
+“Tidak. Mereka hanya belum memiliki catatan pemeriksaan ulang.”
+
+Fang mengangguk. “Kamu tidak menganggap itu sebagai bukti bahwa seseorang mengambil rangka yang tidak layak?”
+
+“Tidak. Saya tidak tahu apakah rangka itu pernah dibawa keluar.”
+
+“Bagus. Dalam pemeriksaan lapangan, orang sering melihat satu tanda lalu mengisi bagian yang tidak diketahui dengan dugaan sendiri. Itu dapat membuat kelompok mengambil jalan yang salah.”
+
+Qian tidak menjawab. Ia teringat koreksi Han saat latihan pengamatan. Melihat gerak bukan berarti mengetahui niat. Melihat catatan yang tidak cocok juga bukan berarti mengetahui siapa yang bersalah.
+
+Fang memasukkan peta ke tabung. “Aku tidak tahu apakah kamu akan ikut. Jika namamu dipilih, jangan mengira tugas pencatatan lebih aman hanya karena kamu tidak berada di depan. Orang yang salah menulis arah atau jumlah dapat membawa seluruh kelompok ke tempat yang keliru.”
+
+“Saya akan mengingatnya.”
+
+“Jangan hanya mengingat. Pastikan setiap catatan memiliki sumber.”
+
+Fang kembali ke Balai Tugas.
+
+Qian melanjutkan perjalanan ke Balai Pengajaran. Surat pengantar Han sudah diterima, tetapi belum ada keputusan tentang dirinya. Ia juga belum tahu apa yang terjadi pada peti ketiga, siapa yang terakhir melihatnya, atau apakah ketidaksesuaian itu berhubungan dengan pos penanda.
+
+Di ruang pengajar, Han sedang memeriksa catatan latihan. Qian melaporkan percakapan di Balai Tugas tanpa menambahkan kesimpulan.
+
+Han mendengarkan sampai selesai.
+
+“Zhou Liang meminta keterangan tentang kemampuanmu?”
+
+“Ya, Pengajar. Ia belum menetapkan nama. Ia ingin memeriksa keadaan telapak saya dan meminta penjelasan tentang kemampuan saya.”
+
+“Bagaimana kamu menjawab?”
+
+“Saya mengatakan bahwa saya belum pernah bertugas di luar, belum pernah menghadapi orang bersenjata, dan belum dapat membawa beban atau menggunakan senjata dalam waktu lama.”
+
+Han menutup catatan. “Itu jawaban yang benar. Jangan mengurangi kekuranganmu hanya karena ingin mendapat kesempatan.”
+
+“Saya tidak tahu apakah saya akan dipilih.”
+
+“Memang belum waktunya tahu.”
+
+Han mengambil selembar kertas kecil dari laci. Ia menuliskan nama Qian dan beberapa keterangan singkat, lalu menambahkan tanda pengajar.
+
+“Saya akan mengirim penilaian kemampuanmu kepada Balai Tugas. Penilaian itu bukan izin berangkat. Gu Shouyuan juga harus mengetahui jika seorang murid dengan pembatasan khusus akan dibawa keluar untuk tugas yang berpotensi berbahaya.”
+
+Qian menerima penjelasan itu.
+
+“Untuk sekarang, lanjutkan latihan sesuai batas tabib. Jangan menganggap kelompok pemeriksaan sebagai jalan keluar dari kewajiban belajar.”
+
+“Baik, Pengajar.”
+
+Qian keluar membawa satu kepastian kecil: namanya telah dipertimbangkan, tetapi belum dipilih. Di Balai Tugas, tiga peti tercatat berangkat sementara hanya dua tanda terima ditemukan. Di jalur lama, pos penanda belum menjawab. Dua persoalan itu belum tentu berkaitan, tetapi kini keduanya akan diperiksa oleh kelompok yang sama.
+
+Ia tidak tahu apakah akan menjadi bagian dari kelompok tersebut.
+
+Untuk pertama kalinya sejak kabar tentang pos penanda muncul, ia menyadari bahwa sebuah tugas luar tidak dimulai ketika seseorang melangkah melewati gerbang. Tugas itu dimulai jauh sebelumnya, ketika orang-orang harus memutuskan apa yang mereka ketahui, apa yang belum mereka ketahui, dan siapa yang cukup layak untuk membawa keduanya ke jalan.
+
+
+## Bab 23 — Jejak pada Tanda Terima
+
+Panggilan dari Balai Tugas datang sebelum latihan pagi dimulai.
+
+Seorang petugas menyerahkan pesan kepada Han Zhenyu. Setelah membacanya, Han memanggil Qian ke sisi ruang pengajar.
+
+“Balai Tugas meminta kamu hadir untuk pemeriksaan catatan dan uji kesiapan ringan,” katanya. “Ini belum berarti kamu diterima dalam kelompok. Kamu hanya diminta membantu membandingkan salinan dokumen dan mengikuti pengujian yang sesuai dengan kemampuanmu.”
+
+Qian menerima pesan itu. “Apakah saya harus membawa perlengkapan?”
+
+“Tidak. Datang dengan pakaian latihan biasa. Jangan membawa pedang.”
+
+Qian mengangguk. Telapak kanannya masih terasa kaku ketika ia mengepalkan jari. Ia tidak mencoba memaksakan genggaman.
+
+Di Balai Tugas, Zhou Liang telah menunggu bersama Fang Jichuan dan dua petugas lain. Di atas meja terdapat tiga dokumen: daftar pengeluaran gudang, catatan keberangkatan, dan tanda terima dari rumah singgah di jalur Qinghe.
+
+“Duduk,” kata Zhou.
+
+Qian duduk di seberang meja. Han tidak ikut masuk; ia hanya mengantar Qian sampai pintu dan kembali ke Balai Pengajaran setelah memastikan petugas menerima kedatangannya.
+
+Zhou menunjuk dokumen pertama. “Baca judul dan tanggalnya. Jangan menyimpulkan apa pun dahulu.”
+
+Qian membaca dengan suara pelan. Daftar pengeluaran dibuat dua hari sebelum keberangkatan. Tiga peti perlengkapan tercatat keluar dari gudang, masing-masing diberi tanda nomor satu sampai tiga. Catatan keberangkatan dibuat pada hari yang sama dengan pengiriman. Tiga nomor peti disebut lagi, tetapi pada kolom pengangkut hanya ada dua nama.
+
+Ia beralih ke tanda terima. Dokumen itu mencatat dua peti, dengan nomor satu dan dua. Kolom penerima berisi tanda tangan penjaga rumah singgah.
+
+“Apakah ketiganya berasal dari satu pengiriman?” tanya Zhou.
+
+“Catatan pengeluaran dan keberangkatan menyebut nomor satu sampai tiga. Tanda terima hanya menyebut nomor satu dan dua.”
+
+“Apakah itu berarti peti ketiga tidak pernah tiba?”
+
+“Belum tentu. Saya belum melihat catatan lain.”
+
+Fang meletakkan sebuah lembar tambahan di samping dokumen. “Ini salinan catatan pengembalian gerobak. Coba cocokkan.”
+
+Qian membaca baris-barisnya. Ada keterangan bahwa dua gerobak kembali ke gudang pada hari berikutnya. Satu gerobak tercatat membawa peti kosong. Gerobak lainnya tidak memuat rincian muatan.
+
+“Catatan ini tidak menyebut nomor peti,” kata Qian.
+
+“Benar,” jawab Fang. “Apa yang dapat kamu pastikan?”
+
+“Dua gerobak kembali. Salah satunya membawa peti kosong. Catatan ini tidak memastikan peti mana yang kosong atau apakah peti ketiga berada di gerobak kedua.”
+
+Zhou mengangguk. “Lanjutkan.”
+
+Qian memeriksa tanda terima sekali lagi. Di bagian bawah terdapat nomor urut dokumen. Nomor itu berakhir dengan angka empat puluh dua, sedangkan catatan penerimaan sebelumnya berakhir dengan angka empat puluh. Ia mengira angka empat puluh satu mungkin merupakan tanda terima peti ketiga, tetapi tidak menemukan nomor itu pada lembar yang tersedia.
+
+“Nomor dokumen empat puluh satu tidak ada di sini,” katanya.
+
+Fang mendekat dan melihat bagian bawah kertas. “Itu temuan yang layak dicatat. Tetapi apakah kamu tahu bahwa nomor empat puluh satu berkaitan dengan pengiriman ini?”
+
+“Tidak. Saya hanya melihat nomor itu tidak ada di antara salinan yang diberikan.”
+
+Zhou meminta petugas mengambil buku penerimaan asli. Beberapa saat kemudian, buku bersampul kain diletakkan di meja. Petugas membuka halaman pada tanggal yang sama. Nomor empat puluh satu tercatat sebagai penerimaan dua gulung kain pembungkus, bukan peti perlengkapan.
+
+Qian menatap baris itu lebih lama.
+
+“Jadi nomor yang hilang tidak berhubungan dengan pengiriman,” katanya.
+
+“Benar,” ujar Zhou. “Kamu menemukan ketidaklengkapan pada salinan, tetapi belum mengetahui maknanya. Kamu tidak salah mencatat apa yang terlihat. Yang keliru adalah jika kamu menjadikan nomor itu petunjuk sebelum memeriksa buku aslinya.”
+
+Qian mengangguk. Ia tidak membantah.
+
+Fang mengambil tanda terima dan menunjuk bagian tanda tangan penerima. “Sekarang perhatikan ini.”
+
+Qian mengamati tulisan di bawah kolom penerima. Bentuk hurufnya mirip dengan tanda tangan pada dokumen lain, tetapi ia tidak dapat memastikan apakah ditulis oleh orang yang sama.
+
+“Apakah tanda tangan ini milik penjaga yang bertugas pada hari itu?” tanya Fang.
+
+“Saya tidak tahu.”
+
+“Bagaimana kamu akan memeriksanya?”
+
+“Meminta daftar petugas jaga atau tanda tangan pembanding.”
+
+Fang mengangguk. “Itu langkah yang tepat.”
+
+Zhou menyimpan satu lembar dokumen. “Tanda terima ini ditandatangani oleh penjaga rumah singgah yang bertugas pada hari pengiriman. Namun, ada satu masalah. Ia mulai bertugas setelah pergantian jaga. Orang yang memeriksa peti ketika gerobak tiba belum tentu orang yang menandatangani penerimaan.”
+
+Qian menelusuri kolom waktu. Ia melihat ada dua catatan: gerobak tiba menjelang pergantian jaga, sedangkan tanda terima ditulis setelahnya. Ia sebelumnya memperhatikan nomor dokumen, tetapi melewatkan perbedaan waktu itu.
+
+“Berarti tanda tangan tersebut hanya membuktikan penerimaan dicatat oleh penjaga berikutnya,” kata Qian. “Belum memastikan siapa yang melihat peti diturunkan.”
+
+“Ya,” jawab Zhou. “Itulah bagian yang harus ditelusuri.”
+
+Fang tidak menutupi kekeliruan Qian. “Kamu memeriksa angka lebih dahulu dan melewatkan hubungan waktu dengan pergantian jaga. Dalam tugas pencatatan, hal seperti itu bisa sama pentingnya dengan jumlah barang.”
+
+Qian menerima koreksi itu. Ia menulis ulang catatannya: tiga peti tercatat keluar; dua peti tercatat diterima; dua gerobak kembali; satu membawa peti kosong; identitas orang yang melihat pembongkaran belum dipastikan. Ia menambahkan sumber setiap keterangan, lalu memberi tanda bahwa hubungan antara peti ketiga dan gerobak yang kembali belum diketahui.
+
+Zhou membaca catatan tersebut.
+
+“Lebih baik. Kamu tidak menyelesaikan persoalan ini, tetapi sekarang orang lain dapat melihat bagian mana yang sudah diperiksa dan bagian mana yang masih kosong.”
+
+Ia menyerahkan catatan itu kepada petugas. “Minta keterangan dari penjaga yang bertugas sebelum pergantian dan pengemudi kedua gerobak. Jangan mengirim orang ke rumah singgah sebelum kita tahu apa yang harus ditanyakan.”
+
+Petugas membawa dokumen keluar.
+
+Zhou lalu beralih pada urusan lain. “Sekarang kita periksa apakah kamu mampu mengikuti perjalanan tanpa menjadi beban tambahan bagi kelompok.”
+
+Ia membawa Qian ke halaman belakang Balai Tugas. Dua petugas telah menyiapkan lintasan pendek yang melewati tangga batu, jalan berkerikil, dan halaman sempit di antara gudang. Tidak ada sasaran latihan atau senjata. Di sisi lintasan terdapat meja kecil dengan papan catatan dan beberapa benda yang harus dicatat setelah dilewati.
+
+“Ini bukan ujian bela diri,” kata Zhou. “Kamu akan berjalan mengikuti Fang. Jangan berlari. Perhatikan tiga tanda yang ditempatkan di sepanjang lintasan. Setelah kembali, sebutkan letak dan keadaan yang kamu lihat. Jika tidak yakin, katakan tidak yakin.”
+
+Fang berjalan lebih dahulu. Qian mengikutinya dengan jarak beberapa langkah.
+
+Pada bagian tangga, sebuah tali tipis terikat pada tiang di sisi kiri. Di jalan berkerikil, ada bekas roda yang melintas menuju gudang. Di halaman sempit, sebuah papan kecil tergeletak miring dekat dinding. Qian melihat semuanya, tetapi tidak berhenti untuk memeriksa.
+
+Mereka kembali ke meja.
+
+“Pertama?” tanya Zhou.
+
+“Tali terikat pada tiang kiri sebelum tangga kedua. Saya tidak tahu apakah tali itu penanda atau hanya pengikat.”
+
+“Kedua?”
+
+“Bekas roda melintasi jalan berkerikil menuju gudang. Ada dua garis yang tampak berbeda, tetapi saya tidak dapat memastikan apakah dibuat oleh gerobak yang sama.”
+
+“Ketiga?”
+
+“Papan kecil tergeletak miring dekat dinding halaman sempit. Saya tidak melihat tulisan atau tanda di permukaannya.”
+
+Zhou menunjuk papan catatan. “Gambarkan letaknya.”
+
+Qian membuat sketsa sederhana. Ia menempatkan tali terlalu dekat dengan ujung tangga. Fang kemudian menunjukkan bahwa tali itu terikat pada tiang sebelum anak tangga kedua, bukan di samping anak tangga. Perbedaan itu kecil, tetapi dapat membuat orang yang membaca catatan mencari di tempat yang keliru.
+
+“Saya salah memperkirakan jaraknya,” kata Qian.
+
+“Ya,” ujar Fang. “Kamu mengingat urutannya, tetapi tidak mengukur letaknya dengan cukup teliti.”
+
+Zhou tidak memperpanjang teguran. “Ulangi lintasan. Kali ini jangan hanya mengingat benda. Perhatikan hubungan benda dengan patokan yang tetap.”
+
+Mereka berjalan sekali lagi. Qian menghitung anak tangga dan memperhatikan jarak tali dari tiang sudut. Ia juga membandingkan bekas roda dengan batu besar di tepi jalan. Pada halaman sempit, ia menyadari papan itu tidak hanya miring; salah satu ujungnya terselip di bawah tumpukan kayu.
+
+Ketika kembali, ia menggambar ulang sketsa. Kali ini posisi tali lebih tepat. Ia tetap tidak dapat memastikan usia bekas roda atau alasan papan diletakkan di sana.
+
+Zhou memeriksa hasilnya. “Kamu memperbaiki kesalahan setelah diberi patokan. Itu berguna. Namun, di jalan, tidak selalu ada kesempatan mengulang.”
+
+Qian mengangguk.
+
+“Berapa lama kamu dapat berjalan sebelum telapakmu mulai sakit?”
+
+“Saya belum pernah mengukur dalam perjalanan panjang.”
+
+“Kalau begitu, kita tidak akan menganggap kamu sanggup menempuh seluruh rute.”
+
+Zhou memanggil tabib yang telah diminta datang untuk pemeriksaan singkat. Tabib itu memeriksa telapak kanan Qian, menekan bagian pangkal ibu jari, lalu meminta Qian membuka dan menutup jari beberapa kali. Qian menahan rasa ngilu ketika tekanan mencapai bagian yang belum pulih sepenuhnya.
+
+“Luka luarnya sudah menutup,” kata tabib, “tetapi jaringan di bawahnya belum kuat untuk menahan beban berulang. Berjalan tanpa membawa muatan masih mungkin. Jangan menggenggam tali penarik, mengangkat peti, atau menahan benturan. Jika nyeri meningkat, hentikan kegiatan dan periksa kembali.”
+
+Zhou bertanya, “Apakah ia boleh mengikuti perjalanan dengan tangan tetap bebas?”
+
+“Untuk perjalanan singkat dengan jeda, mungkin. Saya tidak memberi jaminan untuk perjalanan panjang atau keadaan darurat. Ia tidak boleh ditempatkan sebagai pembawa perlengkapan.”
+
+Tabib menuliskan batas tersebut pada secarik kertas dan menyerahkannya kepada Zhou.
+
+“Dengan pembatasan ini, apakah ia masih dapat menjalankan tugas pencatatan?” tanya Zhou.
+
+“Jika tugasnya hanya menulis dan berjalan ringan, mungkin. Tetapi jangan membuatnya berdiri terlalu lama atau menulis sambil membawa beban.”
+
+Zhou menyimpan keterangan tabib. “Keputusan tetap belum selesai. Saya harus membicarakannya dengan Gu Shouyuan dan Balai Tugas.”
+
+Qian berdiri di sisi meja. Ia tidak bertanya apakah dirinya akan dipilih.
+
+Fang melipat papan catatan. “Jika kamu ikut, jangan menganggap tugasmu sekadar menulis apa yang dilihat. Kamu harus mencatat siapa yang melihat, dari mana ia melihat, dan kapan keterangannya diperoleh. Kamu juga harus siap menerima bahwa catatanmu mungkin tidak lengkap.”
+
+“Saya mengerti.”
+
+“Belum tentu. Tetapi kamu sudah tahu bagian yang harus diperbaiki.”
+
+Zhou meminta Qian kembali ke Balai Pengajaran. Sebelum pergi, ia menyampaikan bahwa catatan hasil pemeriksaan akan diserahkan kepada Gu Shouyuan bersama keterangan tabib. Nama Qian dapat dimasukkan sebagai calon pencatat dengan pembatasan, tetapi persetujuan belum diberikan.
+
+Dalam perjalanan pulang, Qian memikirkan dua kesalahan yang dibuatnya. Ia terlalu cepat memperhatikan nomor dokumen dan melewatkan pergantian jaga. Ia juga mengingat urutan tanda pada lintasan, tetapi keliru menempatkan satu benda. Kedua kesalahan itu tidak besar di halaman latihan. Di jalan yang belum dikenalnya, kesalahan serupa dapat mengubah arah pencarian atau membuat kelompok mempercayai keterangan yang salah.
+
+Ketika sampai di Balai Pengajaran, Han sedang menunggu di dekat rak catatan.
+
+“Bagaimana pemeriksaannya?”
+
+Qian menjelaskan hasil pencocokan dokumen dan uji lintasan. Ia juga menyebut bahwa tabib tidak melarang perjalanan singkat, tetapi melarangnya membawa beban dan menahan benturan.
+
+Han mendengarkan tanpa menyela.
+
+“Apakah kamu menemukan peti ketiga?”
+
+“Tidak.”
+
+“Apakah kamu mengetahui siapa yang menerimanya?”
+
+“Belum. Tanda tangan pada dokumen dibuat setelah pergantian jaga. Orang yang melihat peti diturunkan belum dipastikan.”
+
+“Bagus. Kamu tahu apa yang belum kamu ketahui.”
+
+Han mengambil keterangan tabib dari tangan Qian dan membacanya. “Jika Gu menyetujui, kamu mungkin diberi tugas terbatas. Jangan menganggap itu sebagai pengakuan bahwa kemampuanmu sudah cukup untuk menghadapi semua keadaan.”
+
+“Saya tidak menganggapnya demikian.”
+
+Han mengembalikan kertas itu. “Kita tunggu keputusan resmi.”
+
+Qian kembali ke tempat latihan tanpa pedang. Murid-murid lain telah memulai rangkaian gerak pagi. Ia berdiri di tepi halaman dan memperhatikan sebentar, bukan untuk mencari jurus baru, melainkan untuk memastikan jalur berjalan tetap kosong sebelum kelompok berikutnya masuk.
+
+Kali ini ia tidak menyimpulkan lebih dari yang dilihatnya.
+
+Di Balai Tugas, catatan tentang peti ketiga sedang ditelusuri. Di Balai Pengajaran, laporan mengenai batas tubuhnya akan diteruskan kepada Gu Shouyuan. Dua keputusan berbeda sedang menunggunya: apakah ia layak dipercaya membawa catatan di luar sekte, dan apakah tubuhnya cukup aman untuk menempuh perjalanan itu.
+
+Untuk pertama kalinya, kesempatan keluar dari gerbang tidak hanya bergantung pada keberanian atau keinginannya. Ia harus menerima bahwa orang lain berhak menilai batas yang belum sanggup ia lewati sendiri.
+
+
+## Bab 24 — Nama di Bawah Keputusan
+
+Laporan Zhou Liang tiba di Balai Pengajaran menjelang tengah hari.
+
+Han Zhenyu membacanya sekali, lalu meminta Qian menunggu di luar ruang pengajar. Tidak ada penjelasan tambahan. Qian berdiri di sisi lorong, menjaga telapak kanannya tetap rileks. Ia dapat mendengar suara orang berbicara dari dalam, tetapi tidak cukup jelas untuk mengetahui isi pembicaraan.
+
+Beberapa saat kemudian, seorang petugas Balai Tugas datang membawa pesan agar Han dan Qian menghadap Gu Shouyuan.
+
+Mereka berjalan ke bangunan Dewan Tetua. Qian belum pernah masuk ke ruang kerja Gu sebelumnya. Ia hanya pernah menjalani pengujian dan menerima keputusan pembebasan serta penerimaan sebagai murid luar di tempat itu.
+
+Gu duduk di balik meja rendah. Jubah abu-abunya sederhana, tanpa hiasan mencolok. Rambut yang mulai memutih di pelipis diikat rapi. Di atas meja terletak laporan Zhou, catatan tabib, dan salinan daftar pengiriman.
+
+“Duduklah,” kata Gu.
+
+Han duduk di sisi kanan. Qian duduk agak jauh dari meja.
+
+Gu membuka laporan. “Zhou menilai kamu cukup teliti untuk membantu pencatatan, tetapi belum memiliki pengalaman lapangan. Ia juga mencatat bahwa kamu melewatkan hubungan antara waktu penerimaan dan pergantian jaga.”
+
+“Saya memang melewatkannya, Tetua.”
+
+“Apakah kamu tahu mengapa hal itu penting?”
+
+“Karena orang yang menandatangani penerimaan belum tentu orang yang melihat peti diturunkan.”
+
+“Dan jika kamu menulis bahwa orang yang menandatangani itulah yang menerima peti secara langsung?”
+
+“Catatan saya akan menyatakan sesuatu yang belum saya ketahui.”
+
+Gu mengangguk. “Itulah kesalahan yang harus kamu hindari.”
+
+Ia kemudian membaca keterangan tabib. “Telapak kananmu belum cukup kuat untuk membawa muatan atau menahan benturan. Perjalanan singkat dengan jeda mungkin dapat dilakukan. Perjalanan panjang belum dapat dipastikan aman.”
+
+“Benar, Tetua.”
+
+“Apakah kamu ingin ikut?”
+
+Qian tidak segera menjawab. Ia tahu kesempatan itu dapat membawanya keluar dari lingkungan sekte, tetapi ia juga tahu tangannya belum pulih. Ia tidak ingin kehilangan kesempatan hanya karena menjawab terlalu hati-hati. Namun, ia tidak akan mengatakan sanggup jika belum yakin.
+
+“Saya ingin mengetahui apa yang terjadi di jalur itu. Tetapi saya tidak dapat menjanjikan bahwa tangan saya mampu menghadapi keadaan darurat.”
+
+Gu menatapnya beberapa saat. “Kamu tidak diminta menjanjikan hal yang tidak dapat kamu kendalikan. Kamu diminta memahami tugas dan batasnya.”
+
+Han menambahkan, “Kemampuan mencatatnya masih perlu diuji dalam keadaan yang lebih rumit. Ia tidak layak diberi tanggung jawab sendiri.”
+
+“Saya tidak mengusulkan ia bertanggung jawab sendiri,” kata Gu.
+
+Gu meletakkan laporan Zhou. “Balai Tugas membutuhkan pencatat tambahan yang dapat membandingkan keterangan dan menyusun urutan kejadian. Zhou tetap memimpin kelompok. Fang Jichuan mendampinginya. Dua murid luar yang berpengalaman akan menjaga sisi depan dan belakang. Petugas perlengkapan bertanggung jawab atas barang bawaan. Chen Qian, jika diterima, hanya membantu mencatat pada titik pemeriksaan dan tidak membawa muatan.”
+
+Qian mendengarkan tanpa bergerak.
+
+“Namun, ada batas tambahan,” lanjut Gu. “Kamu tidak boleh berjalan di depan kelompok untuk memeriksa tanda sendirian. Kamu tidak boleh mengejar orang, meninggalkan barisan, atau mengambil bagian dalam pertempuran. Jika telapakmu sakit, kamu harus melapor. Zhou berhak menghentikan tugasmu dan mengirim kamu kembali bersama pengangkut atau kelompok yang kembali ke sekte.”
+
+“Jika kelompok diserang?” tanya Qian.
+
+“Kamu mundur bersama petugas yang ditugaskan menjagamu. Jangan menganggap keberanian sebagai alasan untuk mengabaikan perintah. Tugasmu adalah mencatat apa yang dapat dicatat, bukan membuktikan bahwa kamu mampu bertarung.”
+
+Gu menoleh kepada Han. “Apakah kamu menyetujui penempatan terbatas ini?”
+
+Han menjawab setelah jeda singkat. “Saya menyetujui dengan syarat latihan pedangnya tetap ditangguhkan sampai tabib memberi izin. Ia juga tidak boleh menerima tugas yang mengharuskannya menggenggam perlengkapan dalam waktu lama.”
+
+“Dicatat.”
+
+Gu menutup laporan. “Keputusan ini bukan kenaikan kedudukan. Kamu tetap murid luar dengan kewajiban yang sama. Kamu hanya diberi tugas terbatas dalam satu pemeriksaan. Setelah tugas selesai, Balai Tugas akan menilai apakah kamu layak menerima penugasan lain.”
+
+Qian membungkuk. “Saya mengerti, Tetua.”
+
+“Bagus. Jangan mengira keputusan ini berarti sekte mempercayaimu sepenuhnya. Kepercayaan diberikan sedikit demi sedikit, dan dapat ditarik jika kamu menyalahgunakannya.”
+
+Qian mengangkat kepala. “Saya akan menjalankan tugas sesuai perintah.”
+
+Gu menyerahkan salinan keputusan kepada Han. “Bawa ini ke Balai Tugas. Zhou harus menandatangani pembagian tugas dan memastikan petugas yang menjaga Qian mengetahui batas tangannya.”
+
+Pertemuan berakhir tanpa upacara.
+
+Di luar bangunan, Han menyerahkan salinan keputusan kepada Qian untuk dibaca. Namanya tercantum di bawah daftar anggota dengan keterangan: pembantu pencatatan, tanpa muatan, berada di bawah pengawasan Fang Jichuan. Di bagian bawah tertulis bahwa penugasan dapat dihentikan sewaktu-waktu berdasarkan penilaian tabib atau pemimpin kelompok.
+
+Qian membaca kertas itu dua kali. Ia telah mendapat izin keluar, tetapi bukan kebebasan tanpa batas. Ia tetap berada di bawah perintah sekte dan masih harus kembali setelah tugas selesai.
+
+“Jangan terlalu lama memandangi kertas itu,” kata Han. “Keputusan tidak membuat perjalanan menjadi lebih mudah.”
+
+“Saya tahu.”
+
+“Tidak. Kamu belum tahu. Karena itu, dengarkan orang yang sudah pernah melakukannya.”
+
+Han kembali ke Balai Pengajaran. Qian membawa keputusan menuju Balai Tugas.
+
+Zhou Liang sedang memeriksa daftar perlengkapan ketika Qian tiba. Fang berdiri di dekat meja bersama seorang petugas muda yang bertugas mengurus catatan perjalanan.
+
+“Keputusan Gu sudah keluar?” tanya Zhou.
+
+Qian menyerahkan salinannya.
+
+Zhou membaca, lalu mengangguk. “Kamu diterima sebagai pembantu pencatatan. Bukan pengintai dan bukan petarung. Fang bertanggung jawab memastikan kamu tetap bersama kelompok. Jika ia memerintahkanmu berhenti atau mundur, kamu patuh.”
+
+“Baik.”
+
+“Petugas perlengkapan akan membawa semua barang. Kamu hanya membawa alat tulis dan lembar catatan dalam kantong pinggang. Jangan menggantungkan kantong pada tangan kanan.”
+
+Petugas muda itu mengeluarkan kantong kain kecil dengan tali yang dapat diikat pada pinggang. Qian memeriksa ikatannya menggunakan tangan kiri. Ia tidak menarik tali dengan tangan kanan.
+
+“Untuk perjalanan,” lanjut Zhou, “kita berangkat setelah pemeriksaan terakhir. Hari pertama hanya sampai rumah singgah di jalur resmi. Di sana kita berhenti dan memeriksa keadaan. Jika tabib atau Fang menilai perjalanan berikutnya tidak aman bagimu, kamu kembali bersama gerobak perlengkapan yang kosong.”
+
+“Apakah saya harus mencatat selama berjalan?”
+
+“Tidak. Kamu mencatat setelah berhenti. Jangan menulis sambil bergerak dan jangan memaksakan tangan. Jika ada kejadian yang perlu dicatat segera, sampaikan secara lisan kepada Fang. Ia yang memutuskan apakah kelompok berhenti.”
+
+Zhou menunjuk daftar nama. “Dua murid luar yang ikut adalah Luo Peng dan Wei Shun. Keduanya pernah menjalankan tugas pengawalan. Mereka bukan pengawal pribadimu. Mereka menjaga kelompok sesuai pembagian posisi.”
+
+Luo Peng yang berdiri di dekat pintu mengangguk singkat. Ia bertubuh tinggi dengan rambut dipotong pendek dan bekas luka kecil pada dagu. Wei Shun lebih pendek, bahunya lebar, dengan alis kiri yang terbelah bekas luka lama. Keduanya mengenakan pakaian perjalanan sederhana dan membawa senjata masing-masing.
+
+“Jangan membuat mereka harus mengubah tugas hanya untuk mengurusmu,” kata Zhou.
+
+“Saya akan berusaha tidak menghambat kelompok.”
+
+“Bukan berusaha. Patuhi batas yang sudah ditetapkan.”
+
+Qian membungkuk. “Baik.”
+
+Sebelum Zhou melanjutkan pembagian perlengkapan, seorang petugas gudang masuk membawa lembar laporan baru.
+
+“Catatan pengembalian gerobak sudah dicocokkan dengan daftar pengeluaran,” katanya. “Pengemudi kedua, Du Liang, datang memberi keterangan. Ia mengingat peti ketiga diturunkan di pos timbang lama sebelum rumah singgah.”
+
+Zhou mengambil laporan. “Mengapa tidak tercatat pada tanda terima rumah singgah?”
+
+“Menurut pengemudi, seorang petugas gudang jalur meminta peti itu diturunkan di pos timbang. Ia menunjukkan surat pemindahan, tetapi pengemudi tidak memegang salinannya. Pengemudi pertama tidak melihat pemindahan karena ia membawa gerobak di depan.”
+
+Fang membaca keterangan tersebut. “Apakah pengemudi mengenali petugas itu?”
+
+“Tidak mengenali namanya. Ia mengingat lambang pada ikat pinggang dan warna pakaian. Ia juga mengatakan peti itu tidak dibuka.”
+
+“Apakah ia melihat suratnya dengan jelas?” tanya Zhou.
+
+“Tidak. Surat itu hanya diperlihatkan sekilas. Ia tidak memeriksa capnya.”
+
+Zhou meletakkan laporan di atas meja. “Jadi, kita tahu peti ketiga mungkin diturunkan di pos timbang lama atas permintaan seseorang yang mengaku membawa surat pemindahan. Kita belum tahu apakah surat itu sah, siapa petugas tersebut, atau apakah peti masih berada di sana.”
+
+Fang mengangguk. “Itu memberi kita tempat pertama untuk diperiksa.”
+
+“Jangan menyebutnya kehilangan sebelum kita melihat tempat itu,” kata Zhou. “Kita juga tidak boleh menuduh petugas gudang tanpa bukti.”
+
+Qian memperhatikan catatan yang baru datang. Ada satu bagian yang ingin ia tanyakan, tetapi ia menunggu sampai Zhou selesai berbicara.
+
+“Apakah pengemudi menyebut letak pos timbang?” tanyanya.
+
+“Di percabangan menuju jalur lama, sebelum rumah singgah,” jawab petugas. “Bangunannya sudah jarang digunakan, tetapi masih tercantum pada peta lama.”
+
+Qian melihat peta yang dibuka Fang. Pos timbang itu berada pada jalur yang sama dengan pos penanda yang tidak menjawab. Letaknya tidak jauh dari persimpangan tempat kusir sebelumnya mengaku berbalik, tetapi ia tidak dapat memastikan apakah kedua keterangan itu berasal dari titik yang sama.
+
+“Jangan hubungkan keduanya dahulu,” kata Fang, seolah membaca arah pikirannya. “Kita hanya akan memeriksa pos timbang karena pengemudi menyebutnya. Keterangan kusir tetap harus dicari secara terpisah.”
+
+Qian mengangguk.
+
+Zhou mengubah urutan pemeriksaan. “Kita periksa pos timbang lama sebelum melanjutkan ke pos penanda. Jika peti masih ada, kita cocokkan nomor dan segelnya. Jika tidak ada, kita cari catatan pemindahan dari pihak yang mengelola tempat itu. Kelompok tidak akan membuka atau mengambil barang tanpa kewenangan.”
+
+Ia membagi tugas. Petugas perlengkapan tetap mengurus gerobak dan muatan. Luo Peng serta Wei Shun akan menjaga sisi kelompok. Fang memimpin pemeriksaan rute bersama Zhou. Qian membantu mencatat keterangan, nomor, dan kondisi yang dapat diperiksa dari tempat aman.
+
+Tidak ada yang menyerahkan senjata kepada Qian. Tidak ada pula yang meminta telapak kanannya diuji sekali lagi.
+
+Zhou menutup daftar. “Kalian berangkat lusa setelah pemeriksaan akhir. Besok, masing-masing memeriksa perlengkapan pribadi dan melaporkan kekurangan. Qian, kamu kembali ke tabib jika rasa sakit meningkat. Surat keputusan tidak mengubah batas tubuhmu.”
+
+Qian menerima jadwal itu.
+
+Ketika ia meninggalkan Balai Tugas, ia membawa salinan keputusan dan kantong catatan yang belum terisi. Ia akan keluar dari gerbang sekte sebagai bagian dari kelompok pemeriksaan, tetapi kedudukannya paling rendah dan tugasnya paling terbatas. Ia tidak akan memimpin, tidak akan bertarung, dan tidak akan membawa perlengkapan kelompok.
+
+Peti ketiga mungkin berada di pos timbang lama. Seseorang pernah meminta peti itu diturunkan dengan memperlihatkan surat yang belum terbukti sah. Kini kelompok memiliki tempat untuk didatangi, tetapi belum memiliki orang yang dapat dipastikan bertanggung jawab.
+
+Qian berhenti sejenak di tepi jalan menuju asrama murid luar. Ia melihat telapak kanannya, lalu menggenggam jari-jari tangan kiri.
+
+Kesempatan keluar dari Lingjian akhirnya datang. Namun, ia tidak keluar untuk melarikan diri. Ia pergi karena sebuah tugas telah diberikan kepadanya, dengan aturan yang tetap mengikat dan risiko yang belum ia pahami sepenuhnya.
+
+Dua hari lagi, gerbang itu akan terbuka untuknya.
+
+
+## Bab 25 — Di Luar Gerbang
+
+Dua hari setelah keputusan Gu Shouyuan, Qian tiba di Balai Tugas sebelum matahari terbit.
+
+Udara masih dingin. Beberapa murid luar baru mulai membuka pintu asrama, sementara para pekerja mengangkut keranjang sayuran menuju dapur. Di halaman Balai Tugas, gerobak perlengkapan sudah menunggu. Dua ekor kuda penarik berdiri di depannya, sesekali mengibaskan ekor.
+
+Qian membawa kantong catatan di pinggang. Di dalamnya terdapat buku tipis, kuas pendek, batang tinta, dan beberapa lembar kertas. Ia sudah memeriksa ikatannya dua kali. Kantong itu tidak bergantung pada bahu atau pergelangan tangannya.
+
+Fang Jichuan sedang berbicara dengan petugas perlengkapan. Ia mengenakan pakaian perjalanan berwarna cokelat tua dan pedang bersarung di pinggang. Ketika melihat Qian, ia mengangkat tangan sebagai tanda agar pemuda itu mendekat.
+
+“Telapak kananmu bagaimana?”
+
+“Tidak lebih sakit daripada kemarin.”
+
+“Itu bukan jawaban yang cukup. Apakah terasa sakit saat berjalan?”
+
+“Tidak.”
+
+“Bagaimana jika gerobak berguncang?”
+
+“Saya belum tahu.”
+
+“Kalau begitu jangan menebak. Jika mulai sakit, katakan.”
+
+Qian mengangguk.
+
+Fang memeriksa kantong di pinggangnya. “Ikatannya tidak mengganggu?”
+
+“Tidak.”
+
+“Bagus. Jangan menyimpan benda lain di dalamnya. Semakin berat, semakin mudah bergeser.”
+
+Di sisi gerobak, Zhou Liang sedang memeriksa daftar perlengkapan. Ia mengenakan mantel perjalanan yang sama seperti ketika pertama kali Qian melihatnya, tetapi kini sebuah mantel hujan tipis terlipat di bagian belakang pelana. Zhou tidak menyukai barang yang tidak tercatat. Ia memeriksa tali pengikat, jumlah kantong makanan, wadah air, serta penutup peti perlengkapan satu demi satu.
+
+Luo Peng tiba dengan langkah cepat. Rambut pendeknya masih sedikit basah. Ia menyapa Zhou, kemudian berdiri di sisi kiri gerobak tanpa banyak bicara. Wei Shun datang beberapa saat kemudian sambil mengikat pelindung lengan. Ia membawa tombak pendek yang ujungnya tertutup kain.
+
+“Kita membawa senjata sebanyak ini untuk memeriksa peti?” tanya Qian tanpa sadar.
+
+Wei Shun menoleh. “Kita membawa senjata karena jalan tidak bertanya apa tujuan perjalanan kita.”
+
+Luo Peng menyeringai tipis. “Dan karena orang yang melihat gerobak penuh perlengkapan kadang mengira isinya mudah dijual.”
+
+“Jangan menakut-nakuti murid baru,” kata Fang.
+
+“Saya hanya menjawab.”
+
+Zhou menutup daftar. “Kalian boleh bercanda setelah tugas selesai. Sekarang periksa posisi.”
+
+Ia menunjuk tempat masing-masing. Luo Peng berjalan di sisi kiri gerobak, Wei Shun di sisi kanan dan sedikit ke belakang. Fang berada dekat Zhou di depan. Petugas perlengkapan duduk di bangku pengemudi. Qian berjalan di sisi gerobak, di antara Fang dan petugas perlengkapan, cukup dekat untuk mendengar perintah tetapi tidak menghalangi roda.
+
+“Jika ada sesuatu yang perlu dicatat, jangan berhenti sendiri,” kata Zhou. “Sampaikan kepada Fang. Jika kita perlu berhenti, saya yang memberi perintah.”
+
+Qian mengulang pembagian itu dalam hati.
+
+Mereka berangkat setelah gerbang dalam dibuka. Beberapa murid yang sedang menuju halaman latihan berhenti untuk melihat. Tidak ada yang melepas pedang atau mengucapkan selamat. Bagi sebagian besar orang di Lingjian, tugas pemeriksaan seperti itu bukan peristiwa penting.
+
+Ketika gerbang luar terbuka, jalan menurun ke arah permukiman di kaki bukit. Qian pernah melihat jalan itu dari kejauhan, tetapi belum pernah melewatinya sebagai bagian dari kelompok yang memiliki tujuan resmi. Di balik gerbang, deretan rumah beratap gelap mengikuti lekuk lereng. Asap dapur naik tipis. Pedagang mulai membuka lapak, dan beberapa orang mendorong gerobak menuju jalan utama.
+
+Tidak semua orang menyingkir ketika melihat lambang Lingjian pada pakaian Zhou. Ada yang memberi jalan, ada yang hanya melirik, dan ada pula yang tetap sibuk dengan urusannya. Seorang penjual sayur bahkan memanggil petugas perlengkapan untuk menawarkan lobak kering.
+
+Qian memperhatikan hal itu. Di dalam sekte, lambang Lingjian membuat orang berhenti bicara atau menundukkan kepala. Di sini, lambang itu hanya salah satu tanda di antara banyak hal yang dipikirkan orang.
+
+Mereka melewati pasar kecil dan bergabung dengan jalan utama. Arus perjalanan lebih ramai daripada yang Qian bayangkan. Gerobak berisi kain, dua penunggang kuda, rombongan pengangkut kayu, dan beberapa pejalan kaki bergerak dalam arah yang sama. Di tepi jalan, seorang lelaki tua menjual air panas dari tungku tanah liat.
+
+Zhou tidak mengizinkan kelompok berjalan terlalu rapat dengan gerobak lain. Ia menjaga jarak agar roda mereka tidak saling menghalangi. Sesekali ia memberi isyarat kepada Fang untuk memperlambat langkah ketika jalan menyempit.
+
+Qian mencoba mengingat setiap percabangan, tetapi segera menyadari bahwa ia tidak mungkin mencatat semuanya. Rumah, pohon, dan batu penanda tampak serupa setelah beberapa li perjalanan. Ia mulai memilih patokan yang lebih tetap: jembatan batu dengan satu sisi pagar retak, pohon besar yang tumbuh dekat sumur, dan papan petunjuk dengan cat merah yang hampir hilang.
+
+“Jangan menghafal seluruh jalan,” kata Fang ketika melihatnya memperhatikan papan penunjuk. “Catat hanya patokan yang berkaitan dengan tugas atau perubahan rute.”
+
+“Kalau patokan itu hilang?”
+
+“Cari patokan lain. Catatan bukan pengganti pengamatan.”
+
+Qian mengangguk dan menyimpan kuasnya kembali.
+
+Menjelang pertengahan pagi, kelompok tiba di sebuah persimpangan. Jalan utama terus ke timur, sedangkan jalan yang lebih sempit berbelok ke utara menuju jalur lama. Di dekat persimpangan berdiri sebuah papan penunjuk kayu. Salah satu sisinya miring, dan tulisan pada arah utara telah memudar.
+
+Zhou meminta gerobak berhenti di tempat yang tidak menghalangi lalu lintas.
+
+“Ini percabangan yang disebut dalam laporan?” tanya Qian.
+
+“Bukan pos timbangnya,” jawab Fang. “Tetapi jalur lama dimulai dari sini.”
+
+Seorang kusir yang sedang memperbaiki tali muatan menoleh. “Kalau kalian hendak ke utara, sebaiknya jangan lewat jalan itu.”
+
+Zhou mendekat beberapa langkah. “Mengapa?”
+
+“Jalan rusak. Pekan lalu roda gerobak saya terperosok dekat saluran air. Tidak ada yang memperbaikinya.”
+
+“Apakah kamu melewati pos timbang lama?”
+
+Kusir itu menggeleng. “Saya berbalik sebelum sampai sana. Saya tidak punya alasan mengambil risiko.”
+
+“Apakah kamu melihat petugas atau orang yang mengatur jalan?”
+
+“Tidak. Hanya papan penunjuk yang sudah miring itu.”
+
+Zhou tidak mendesaknya. Ia mengucapkan terima kasih dan kembali ke kelompok.
+
+Qian membuka buku catatan. “Apakah keterangan itu perlu saya tulis?”
+
+“Ya,” kata Zhou. “Tulis sebagai keterangan kusir di persimpangan, bukan sebagai laporan tentang pos timbang. Ia tidak sampai ke sana.”
+
+Qian mencatat nama yang diberikan kusir, arah perjalanan, dan batas keterangannya. Ia hampir menulis bahwa jalan utara tidak aman, tetapi berhenti sebelum menyelesaikan kalimat. Kusir itu hanya menyebut kerusakan saluran air dan keputusannya berbalik. Ia tidak mengetahui keadaan seluruh jalur.
+
+Fang membaca catatannya. “Lebih tepat.”
+
+Mereka melanjutkan perjalanan melalui jalur utama menuju rumah singgah yang telah ditetapkan. Zhou tidak ingin mengambil jalan lama sebelum mengetahui kondisi gerobak dan memastikan jalur tersebut dapat dilalui.
+
+Di sebuah jembatan sempit, arus kendaraan tersendat. Sebuah gerobak kayu dari arah berlawanan berhenti dengan roda depan miring. Pengemudinya berusaha mengangkat salah satu sisi, tetapi muatannya bergeser. Dua orang yang berjalan di belakangnya mundur untuk menghindari tumpukan papan.
+
+Luo Peng memberi isyarat agar gerobak mereka berhenti. Wei Shun turun dan membantu mengatur orang-orang di sekitar jembatan agar tidak berdesakan. Zhou tidak langsung memerintahkan kelompoknya ikut mengangkat. Ia terlebih dahulu melihat posisi roda dan muatan.
+
+“Jangan sentuh bagian atas,” katanya kepada petugas perlengkapan. “Papan itu bisa jatuh.”
+
+Qian berdiri di dekat sisi gerobak, jauh dari roda yang miring. Ia melihat salah satu tali penahan mulai terlepas. Ia hendak memberi tahu Fang, tetapi Wei Shun sudah menunjuk tali yang sama.
+
+“Talinya longgar!”
+
+Pengemudi gerobak segera menahan muatan dari sisi yang aman. Luo Peng membantu mengganjal roda dengan balok pendek yang dibawa pengemudi. Setelah beban stabil, dua orang menggeser papan yang paling dekat dengan tepi jembatan. Tidak ada yang terluka, tetapi perjalanan tertahan cukup lama.
+
+Qian tidak ikut mengangkat. Ia memperhatikan cara Zhou mengatur ruang agar orang tidak mendekati sisi muatan yang berbahaya. Ia juga melihat bahwa Luo Peng tidak terburu-buru menarik roda sebelum beban ditahan. Tindakan mereka tidak tampak seperti jurus atau gerakan latihan. Namun, setiap orang mengetahui tempat berdiri dan apa yang tidak boleh disentuh.
+
+Setelah gerobak kayu dapat bergerak, pengemudinya mengucapkan terima kasih. Ia menawarkan sekantong buah kering sebagai balasan, tetapi Zhou menolak dengan sopan.
+
+“Kami hanya membantu membuka jalan. Simpan untuk perjalananmu.”
+
+Mereka kembali bergerak. Qian menulis catatan singkat tentang keterlambatan dan kondisi jembatan setelah Zhou memerintahkan berhenti di tempat yang lebih lapang. Ia tidak mencatat nama pengemudi karena belum menanyakannya. Ia menandai bagian itu sebagai keterangan yang belum diperoleh.
+
+Menjelang siang, mereka tiba di rumah singgah pertama. Bangunannya berdiri di dekat aliran air dangkal, dengan halaman cukup luas untuk beberapa gerobak. Tidak ada lambang sekte di pintunya. Pengelola rumah singgah hanya memeriksa pembayaran dan menanyakan berapa lama mereka akan tinggal.
+
+Zhou memilih tempat di sisi halaman yang mudah diawasi. Gerobak diparkir dengan bagian belakang menghadap dinding, sementara kuda dibawa ke tempat teduh. Luo Peng dan Wei Shun memeriksa keadaan sekitar secara bergantian. Fang meminta Qian duduk di bangku dekat tiang halaman.
+
+“Sekarang catat,” katanya. “Jangan menulis sambil berdiri.”
+
+Qian mengeluarkan buku dan kuas. Ia mencatat waktu tiba, kondisi jalan, keterlambatan di jembatan, serta keterangan kusir yang ditemui di persimpangan. Ia menulis bahwa jalur utara memiliki laporan kerusakan saluran air dari seorang kusir yang berbalik sebelum mencapai pos timbang. Ia tidak menyebut pos timbang sebagai tempat yang telah diperiksa.
+
+Fang membaca seluruh catatan itu.
+
+“Tidak ada yang perlu dihapus,” katanya. “Tetapi tambahkan bahwa kondisi jembatan diperiksa setelah gerobak lain mengalami kemacetan, bukan karena jalur kita rusak.”
+
+Qian memperbaikinya.
+
+“Bagaimana tanganmu?”
+
+Qian baru menyadari bahwa ia telah menulis cukup lama. Pangkal ibu jarinya terasa kaku, tetapi belum nyeri.
+
+“Sedikit kaku.”
+
+“Berhenti. Lanjutkan setelah istirahat.”
+
+“Saya belum selesai menulis waktu keberangkatan dari gerbang.”
+
+“Catat nanti. Tidak ada gunanya menyelesaikan catatan jika tanganmu justru memburuk.”
+
+Qian menutup buku. Ia tidak membantah.
+
+Dari tempat duduknya, ia dapat melihat orang-orang yang datang dan pergi di halaman rumah singgah. Seorang pedagang kain berbicara dengan pengelola. Dua pengangkut kayu berdebat mengenai upah. Seorang perempuan membawa keranjang obat melewati pintu tanpa memperhatikan rombongan Lingjian.
+
+Tidak seorang pun menanyakan urusan sekte kepada mereka. Tidak seorang pun meminta mereka menyelesaikan perselisihan. Dunia di luar gerbang berjalan dengan urusannya sendiri.
+
+Zhou datang membawa semangkuk makanan hangat dan meletakkannya di dekat Qian.
+
+“Makan. Setelah itu kita periksa catatan rute sebelum berangkat lagi.”
+
+“Apakah kita akan menuju pos timbang hari ini?”
+
+“Tidak. Hari ini kita hanya mencapai rumah singgah dan memastikan keadaan kelompok. Besok kita menilai jalur utara. Jika keadaan tidak memungkinkan, kita mencari cara lain.”
+
+“Apakah peti itu mungkin sudah dipindahkan lagi?”
+
+“Mungkin. Tetapi kita tidak akan mengejar sesuatu yang belum kita pastikan berada di sana.”
+
+Zhou pergi untuk berbicara dengan Fang.
+
+Qian makan perlahan. Di luar Lingjian, ia tidak memiliki halaman latihan yang dikenal, tidak ada jadwal yang selalu sama, dan tidak ada orang yang otomatis memahami kedudukannya. Ia harus mendengar, mengamati, dan membedakan mana keterangan yang dapat dipercaya. Namun, di jalan ini, bahkan pengamatan yang benar tidak selalu memberinya kuasa untuk mengubah keadaan.
+
+Ia melihat tangan kanannya sekali lagi. Telapak itu masih membatasi apa yang dapat ia lakukan. Untuk saat ini, ia harus menerima bahwa tugasnya bukan mengalahkan siapa pun.
+
+Di halaman rumah singgah, Luo Peng sedang berbicara dengan seorang pengangkut kayu. Wei Shun memeriksa tali gerobak. Fang meneliti peta bersama Zhou.
+
+Qian membuka kembali buku catatannya dengan tangan kiri. Di bawah catatan perjalanan hari itu, ia menulis satu kalimat pendek:
+
+*Jalur utara belum diperiksa. Keterangan orang yang berbalik sebelum pos timbang tidak membuktikan keadaan di sana.*
+
+Ia membiarkan kalimat itu tetap terbuka, tanpa menambahkan dugaan.
+
+Perjalanan baru dimulai. Dan di luar gerbang Lingjian, tidak semua hal dapat diselesaikan dengan mengetahui apa yang sedang dilihat.
+
+
+## Bab 26 — Pos Timbang yang Tidak Kosong
+
+Pagi di rumah singgah dimulai dengan suara ember dan roda gerobak.
+
+Qian bangun sebelum petugas perlengkapan memanggil kelompok. Ia membasuh wajah di sumur halaman, lalu memeriksa telapak kanannya. Kekakuan di pangkal ibu jari sudah berkurang. Ia tidak mencoba menggenggam kuat-kuat untuk mengujinya. Tabib telah memperingatkan bahwa rasa sakit yang belum muncul bukan berarti jaringan di dalamnya telah pulih.
+
+Ketika ia kembali, Fang sedang membentangkan peta di atas meja kayu.
+
+“Jalur utara dapat dilewati gerobak,” kata Fang. “Tetapi ada bagian dekat saluran air yang menyempit. Kita harus memeriksa sebelum membawa gerobak masuk.”
+
+Zhou berdiri di sampingnya. “Kita tinggalkan gerobak di rumah singgah. Petugas perlengkapan tetap di sini bersama muatan. Kita berjalan ke pos timbang lebih dahulu.”
+
+“Berapa jauh?” tanya Qian.
+
+“Tidak sampai setengah perjalanan menuju pos penanda,” jawab Fang. “Kita akan melihat kondisi jalan dan kembali jika aksesnya buruk.”
+
+Zhou menunjuk peta. “Qian ikut bersama kami, tetapi tetap di tengah. Luo Peng dan Wei Shun menjaga sisi. Jangan mendahului Fang.”
+
+Mereka berangkat tanpa gerobak. Petugas perlengkapan tinggal di rumah singgah untuk menjaga kuda dan barang. Qian membawa kantong catatan di pinggang. Ia tidak membawa air tambahan atau perlengkapan kelompok.
+
+Jalur utara berawal dari persimpangan yang mereka lewati kemarin. Setelah beberapa li, jalan utama berubah menjadi jalur tanah yang diapit semak dan ladang kecil. Ada bekas roda yang mengeras di permukaan, tetapi beberapa bagian berlumpur akibat air yang mengalir dari lereng. Di sebelah kiri, saluran air dangkal memotong sisi jalan. Sebagian batu penahannya runtuh.
+
+Fang memperlambat langkah di tempat sempit. Ia memeriksa tanah di sisi saluran sebelum melanjutkan. Zhou mengamati bekas roda, sementara Luo Peng berjalan beberapa langkah di depan. Wei Shun tetap berada di belakang Qian.
+
+“Apakah gerobak dapat lewat?” tanya Zhou.
+
+“Bisa, jika roda tidak mengambil sisi saluran,” jawab Fang. “Tetapi kita perlu memperkuat bagian yang runtuh atau melewatinya dengan muatan ringan.”
+
+“Catat kondisi ini,” kata Zhou kepada Qian.
+
+Qian mengeluarkan buku. Ia menulis dengan tangan kiri, berhenti beberapa kali untuk memastikan keterangan yang dicatat sesuai dengan apa yang ditunjuk Fang. Ia tidak menggambarkan seluruh jalan, hanya bagian saluran yang runtuh dan posisi bekas roda.
+
+Mereka melanjutkan perjalanan sampai terlihat bangunan rendah beratap genting kusam di balik rumpun bambu. Sebuah papan kayu tergantung di depan halaman. Tulisan “Pos Timbang Utara” masih terbaca, tetapi sebagian catnya mengelupas.
+
+Bangunan itu tidak kosong.
+
+Di halaman terdapat dua gerobak kecil, tumpukan karung, dan rak kayu untuk menjemur alat. Seorang lelaki berusia sekitar lima puluh tahun sedang memindahkan karung dari ambang pintu. Tubuhnya kurus, rambutnya bercampur uban dan diikat dengan tali kain. Lengan bajunya digulung sampai siku. Ketika melihat rombongan datang, ia berhenti dan meletakkan karung.
+
+“Tempat ini sedang digunakan,” katanya.
+
+Zhou maju tanpa menghunus senjata. “Kami dari Sekte Lingjian. Kami hendak memeriksa catatan penurunan barang yang pernah dilakukan di sini.”
+
+Lelaki itu mengamati lambang pada pakaian mereka, kemudian menatap Zhou. “Saya tidak menerima pemberitahuan.”
+
+“Kami tidak meminta mengambil barang. Kami hanya ingin mengetahui apakah sebuah peti perlengkapan pernah diturunkan di sini.”
+
+“Banyak barang pernah diturunkan di sini.”
+
+“Peti itu dikirim dari Lingjian. Pengemudinya mengatakan seseorang menunjukkan surat pemindahan.”
+
+Lelaki itu mengerutkan dahi. “Kalau begitu, tanyakan kepada orang yang membawa surat. Saya hanya menjaga tempat ini.”
+
+“Siapa nama Anda?”
+
+“Xu Da.”
+
+Zhou menyebutkan namanya sendiri dan menjelaskan bahwa kelompoknya sedang menelusuri ketidaksesuaian daftar pengiriman. Ia tidak menyebut Xu Da sebagai orang yang dicurigai. Ia juga tidak menunjukkan sikap seolah lambang sekte memberinya hak untuk memeriksa semua barang.
+
+Xu Da tetap berdiri di ambang pintu. “Tempat ini dipakai oleh para pengangkut dari tiga desa. Mereka membayar untuk menyimpan hasil panen sementara. Saya tidak bisa membiarkan orang luar masuk dan mengacak barang mereka.”
+
+“Kami memahami itu,” kata Zhou. “Kami hanya meminta melihat buku penerimaan tempat ini. Jika tidak ada catatan yang berkaitan, kami tidak akan menyentuh barang.”
+
+Xu Da tidak langsung menjawab.
+
+Fang memperhatikan halaman. Salah satu gerobak kecil memiliki papan samping yang baru diganti. Di dekat roda terdapat tumpukan jerami basah. Luo Peng berdiri agak jauh dari pintu, memberi ruang bagi pembicaraan. Wei Shun mengamati jalan belakang bangunan.
+
+Qian memperhatikan papan nama pos timbang. Di bawah tulisan yang mengelupas, masih tampak bekas cat lain, lebih tua dan hampir hilang. Ia tidak dapat membacanya dari tempat berdiri.
+
+“Buku penerimaan bukan milik saya sendiri,” kata Xu Da akhirnya. “Ada catatan milik pengurus desa. Kalau kalian ingin melihatnya, saya harus meminta izin.”
+
+“Berapa lama?” tanya Zhou.
+
+“Orang yang memegang kunci rumah pengurus sedang berada di ladang. Bisa jadi kembali sebelum tengah hari.”
+
+Zhou mengangguk. “Kami menunggu di luar halaman. Kami tidak akan mengganggu pekerjaan Anda.”
+
+Xu Da tampak sedikit lebih tenang, tetapi belum mengundang mereka masuk. Ia kembali mengangkat karung bersama seorang pemuda yang muncul dari sisi bangunan.
+
+Pemuda itu bertubuh sedang, kulitnya gelap karena sering bekerja di luar, dan rambutnya dipotong tidak rata. Ia mengenakan rompi kain hijau kusam. Saat melewati Xu Da, ia berbisik sesuatu. Xu Da menjawab singkat tanpa menoleh kepada rombongan.
+
+Qian tidak mendengar percakapan itu.
+
+Mereka menunggu di bawah pohon di luar pagar. Zhou meminta Qian mencatat waktu kedatangan dan nama penjaga tempat. Qian menulis dua baris, kemudian menyimpan buku agar tidak terlalu lama menggenggam kuas.
+
+“Apakah kita harus percaya bahwa dia tidak tahu apa-apa?” tanya Luo Peng pelan.
+
+“Kita tidak perlu memutuskan itu sekarang,” jawab Fang. “Kita belum melihat catatannya.”
+
+“Tempat ini jelas masih digunakan,” kata Wei Shun. “Kalau ada peti di dalam, kita tidak bisa langsung membawanya.”
+
+“Benar,” kata Zhou. “Barang yang tidak tercatat sebagai milik kita tidak boleh diambil hanya karena pengemudi menyebut tempat ini.”
+
+Qian memandang halaman lagi. Ada bekas roda yang masuk dari gerbang samping, tetapi jalurnya tertutup sebagian oleh karung. Ia sempat mengira bekas itu berasal dari gerobak yang membawa peti. Namun, jejaknya bercampur dengan beberapa lintasan lain dan tidak menunjukkan kapan gerobak lewat.
+
+Ia tidak menyampaikan dugaan itu.
+
+Menjelang tengah hari, seorang perempuan paruh baya datang dari jalan ladang. Ia membawa ikatan kunci pada pinggang dan sebuah keranjang kecil. Rambutnya disanggul sederhana, dengan beberapa helai lepas di dekat telinga. Xu Da menyambutnya dan menjelaskan kedatangan kelompok Lingjian.
+
+Perempuan itu memperkenalkan diri sebagai Nyonya He, pengurus catatan penyimpanan milik tiga desa. Ia mendengarkan penjelasan Zhou, lalu bertanya, “Apakah peti itu berisi barang yang berbahaya?”
+
+“Perlengkapan sekte. Tidak ada keterangan bahwa isinya berbahaya,” jawab Zhou. “Kami hanya perlu memastikan apakah peti itu pernah diterima di sini dan siapa yang memerintahkannya diturunkan.”
+
+“Kalau begitu, saya dapat memperlihatkan buku penerimaan. Tetapi kalian tidak boleh menyalin nama penduduk yang tidak berkaitan dengan urusan ini.”
+
+Zhou menyetujuinya.
+
+Mereka masuk ke ruang depan. Nyonya He mengambil buku tebal dari lemari kecil. Sampulnya terbuat dari kulit tipis yang mulai retak. Ia membuka halaman sesuai bulan yang disebutkan Zhou.
+
+Qian berdiri di sisi meja, tetapi tidak langsung mendekat. Nyonya He menunjuk satu halaman dan membacakan catatan yang berkaitan dengan penurunan barang sementara. Ada beberapa kiriman kain, alat pertanian, dan dua peti perkakas milik pedagang setempat. Tidak ada catatan yang menyebut Lingjian.
+
+“Apakah semua barang yang diturunkan harus dicatat?” tanya Zhou.
+
+“Jika disimpan lebih dari satu malam, biasanya dicatat,” jawab Nyonya He. “Barang yang hanya dipindahkan dari satu gerobak ke gerobak lain kadang dicatat pada lembar harian, bukan buku ini.”
+
+“Apakah lembar harian masih ada?”
+
+Nyonya He mengeluarkan ikatan kertas dari laci. Beberapa lembar telah menguning. Ia memeriksa tanggal yang diminta, lalu menggeleng.
+
+“Catatan untuk hari itu tidak ada di sini. Pengurus sebelumnya membawa sebagian lembar ke balai desa ketika mereka memperbaiki atap. Saya tidak tahu apakah semuanya sudah dikembalikan.”
+
+Zhou tidak menyembunyikan kekecewaannya. “Apakah Anda ingat ada peti dari Lingjian?”
+
+“Saya tidak mengingat setiap barang yang lewat. Xu Da mungkin lebih tahu. Ia berada di sini hampir setiap hari.”
+
+Xu Da yang berdiri dekat pintu menggeleng. “Saya mengingat beberapa gerobak, tetapi tidak mengingat peti yang kalian maksud.”
+
+Qian memperhatikan buku yang terbuka. Di samping satu catatan pemindahan alat pertanian terdapat tanda kecil berbentuk dua garis silang. Tanda serupa terlihat pada catatan barang yang dipindahkan ke gerobak lain. Ia hampir menganggap tanda itu sebagai penanda pemindahan, tetapi belum mengetahui artinya.
+
+“Bolehkah saya bertanya tentang tanda ini?” katanya kepada Nyonya He.
+
+Perempuan itu mendekat. “Yang mana?”
+
+Qian menunjuk tanpa menyentuh halaman. “Dua garis silang di samping catatan.”
+
+“Itu tanda bahwa barang telah dipindahkan ke kendaraan lain. Bukan tanda bahwa barang sudah diterima oleh pemilik akhirnya.”
+
+Zhou menoleh kepada Qian. “Apakah kamu menemukan sesuatu?”
+
+“Belum, Zhou. Saya hanya ingin memastikan arti tanda ini.”
+
+Nyonya He membalik beberapa halaman dan menunjukkan contoh lain. Tanda yang sama muncul pada beberapa catatan lama, termasuk kiriman yang kemudian dibawa ke desa sebelah.
+
+“Jika peti itu pernah dipindahkan di sini, mungkin ada tanda semacam ini,” kata Qian. “Tetapi halaman untuk tanggal tersebut tidak lengkap.”
+
+“Benar,” jawab Nyonya He. “Tanpa lembar hariannya, kita tidak dapat memastikan.”
+
+Zhou meminta izin menyalin hanya keterangan umum mengenai tanda pemindahan dan tanggal lembar yang hilang. Nyonya He mengizinkan, tetapi meminta nama penduduk lain tidak disalin. Qian menulis catatan ringkas dengan tangan kiri.
+
+Ketika ia selesai, pangkal ibu jarinya terasa tegang lagi. Ia meletakkan kuas.
+
+Fang memperhatikannya. “Cukup. Kita sudah mendapatkan yang bisa diperoleh hari ini.”
+
+Zhou menutup pembicaraan dengan Nyonya He. Ia meminta agar pengurus desa menghubungi Balai Tugas jika lembar harian ditemukan. Ia tidak meninggalkan perintah atau ancaman. Sebagai gantinya, ia memberikan salinan surat tugas yang menjelaskan tujuan pemeriksaan dan tempat yang dapat dihubungi.
+
+Sebelum mereka keluar, Xu Da memanggil Zhou.
+
+“Ada satu hal yang mungkin perlu kalian ketahui,” katanya. “Beberapa pekan lalu, seorang pengangkut meminta tempat untuk menaruh peti sampai gerobak berikutnya tiba. Saya menolak karena tidak ada surat yang jelas. Ia pergi ke arah selatan.”
+
+“Apakah Anda melihat peti itu?”
+
+“Tidak. Ia hanya bertanya apakah bisa menitipkan barang.”
+
+“Apakah Anda mengenali orangnya?”
+
+Xu Da menggeleng. “Tidak. Ia memakai mantel abu-abu dan membawa tanda kayu kecil. Saya tidak tahu apakah ia orang yang sama dengan yang kalian cari.”
+
+Zhou meminta Xu Da mengulang perkiraannya mengenai waktu. Xu Da hanya dapat menyebut bahwa kejadian itu berlangsung beberapa pekan lalu, tidak pada hari yang tercantum dalam daftar pengiriman Lingjian.
+
+“Catat sebagai keterangan terpisah,” kata Zhou kepada Qian. “Jangan hubungkan dengan peti kita.”
+
+Qian mencatat nama pemberi keterangan, isi yang benar-benar dilihat, dan hal-hal yang tidak diketahui. Orang itu tidak melihat peti. Ia hanya mendengar permintaan penitipan.
+
+Ketika kelompok meninggalkan pos timbang, mereka belum menemukan peti ketiga. Buku penerimaan tidak memuat nama Lingjian, sementara lembar harian pada tanggal yang dibutuhkan tidak tersedia. Mereka juga mendapat keterangan tentang seseorang yang pernah bertanya mengenai penitipan peti, tetapi waktunya tidak cocok dan tidak ada bukti bahwa orang itu membawa barang yang sama.
+
+Di luar pagar, Zhou berhenti dan memeriksa peta.
+
+“Kita tidak punya dasar untuk mengatakan peti pernah masuk ke bangunan ini,” katanya. “Namun, tempat ini tetap berada di jalur yang disebut pengemudi. Kita perlu mencari lembar harian yang hilang dan memastikan siapa yang mengelola pemindahan barang pada hari itu.”
+
+“Bagaimana dengan pos penanda?” tanya Fang.
+
+“Kita lanjutkan pemeriksaan rute sesuai rencana. Tetapi sebelum itu, kita kembali ke rumah singgah dan menyusun laporan. Saya ingin Balai Tugas mengirim permintaan resmi kepada pengurus desa untuk mencari lembar tersebut.”
+
+Luo Peng menghela napas. “Kita datang jauh-jauh dan belum menemukan apa pun.”
+
+“Kita menemukan batas dari apa yang dapat dibuktikan,” kata Zhou. “Itu lebih berguna daripada pulang membawa tuduhan yang salah.”
+
+Qian memandang bangunan pos timbang sekali lagi. Tempat itu tidak kosong, tidak dikuasai orang Lingjian, dan tidak wajib membuka semua urusannya hanya karena sekte meminta. Orang-orang di sana memiliki barang, catatan, dan kepentingan sendiri.
+
+Ia telah menemukan arti sebuah tanda dalam buku, tetapi tanda itu tidak membuktikan peti ketiga pernah berada di sana. Ia juga mendengar keterangan baru, tetapi keterangan itu belum cukup untuk menghubungkan siapa pun dengan pengiriman mereka.
+
+Qian menyimpan buku catatan. Kali ini ia tidak mencoba menambahkan kesimpulan.
+
+Mereka kembali melalui jalur yang sama. Di belakang mereka, pos timbang kembali sibuk dengan karung dan gerobak kecil. Tidak ada yang mengejar, tidak ada yang menghalangi, dan tidak ada jawaban yang dapat dibawa pulang.
+
+Namun, ketika mereka mencapai bagian jalan yang menyempit di dekat saluran air, Fang berhenti dan menunjuk bekas roda baru yang melintas di atas tanah basah.
+
+“Gerobak berat melewati sini setelah hujan semalam,” katanya.
+
+Zhou memeriksa jejak itu. “Kita belum tahu dari mana atau ke mana.”
+
+Qian melihat bekas roda tersebut, lalu melihat saluran air yang runtuh. Kali ini ia menunggu sampai Fang dan Zhou selesai memeriksa sebelum menulis apa pun.
+
+Jalur utara menyimpan lebih banyak pertanyaan daripada yang mereka bawa saat berangkat.
+
+
+## Bab 27 — Jejak yang Tidak Menunjuk
+
+Mereka kembali ke rumah singgah menjelang sore.
+
+Zhou tidak langsung mengumpulkan semua orang. Ia meminta Fang menjelaskan kondisi jalan utara, sementara petugas perlengkapan memeriksa gerobak dan kuda. Qian duduk di bangku dekat tiang halaman, membuka buku catatan dengan tangan kiri, lalu menunggu sampai laporan disampaikan.
+
+“Bagian saluran air yang runtuh lebih panjang daripada yang terlihat dari jalan,” kata Fang. “Gerobak kosong mungkin dapat melewatinya dengan roda kanan dijaga di sisi dalam. Dengan muatan, risikonya terlalu besar.”
+
+“Apakah ada jalan lain?” tanya Zhou.
+
+“Ada jalan setapak di sisi ladang. Tetapi cukup untuk orang berjalan, bukan gerobak. Kita belum tahu apakah jalur itu tersambung sampai pos penanda.”
+
+Zhou melihat peta. “Kita tidak akan membawa gerobak ke sana sebelum jalurnya diperiksa.”
+
+Petugas perlengkapan menyela, “Kalau gerobak ditinggalkan di sini, saya harus tinggal menjaganya.”
+
+“Benar. Kamu tetap di rumah singgah bersama muatan. Kita hanya membawa perlengkapan pribadi dan bekal seperlunya.”
+
+Qian mengangkat kepala. “Apakah saya ikut berjalan?”
+
+“Jika jalur setapak dapat dilalui dengan aman,” jawab Zhou. “Fang akan memeriksanya lebih dahulu. Kondisi tanganmu juga harus diperhatikan. Kita tidak akan memaksakan seluruh rute dalam satu hari.”
+
+Zhou meminta Qian membacakan catatan mengenai bekas roda yang mereka lihat. Qian membuka halaman terakhir.
+
+“Bekas roda melintasi tanah basah dekat saluran yang runtuh. Fang memperkirakan gerobak berat melewatinya setelah hujan semalam. Kami belum mengetahui arah perjalanan atau muatannya.”
+
+“Apakah jejak itu menuju pos timbang?”
+
+“Saya tidak dapat memastikan. Jejaknya bercampur dengan lintasan lama sebelum mencapai bagian jalan yang lebih keras.”
+
+Fang mengangguk. “Itu yang saya lihat juga.”
+
+Zhou mengambil sepotong arang dan menandai peta. “Besok pagi kita kembali ke bagian itu. Kita periksa arah jejak sejauh masih terbaca, bukan untuk mengejar gerobak, melainkan untuk memastikan apakah jalur setapak terhubung ke pos penanda.”
+
+“Kalau jejaknya mengarah kembali ke pos timbang?” tanya Luo Peng.
+
+“Kita catat. Tidak ada alasan mengubah tujuan hanya berdasarkan jejak yang belum bisa dikaitkan dengan pengiriman kita.”
+
+Wei Shun duduk di ujung bangku dan membersihkan lumpur kering dari pelindung lengannya. “Kalau ada orang yang sengaja membawa peti lewat jalan rusak, ia tentu tidak ingin gerobaknya mudah diikuti.”
+
+“Bisa saja,” kata Zhou. “Bisa juga gerobak warga yang membawa hasil panen. Kita tidak akan memilih penjelasan hanya karena terdengar menarik.”
+
+Wei Shun tidak membantah.
+
+Malam itu, kelompok makan di ruang samping rumah singgah. Pengelola menyediakan bubur beras, sayuran asin, dan sup sederhana. Luo Peng duduk berhadapan dengan Qian, sementara Fang dan Zhou membicarakan rencana perjalanan.
+
+“Berapa lama kamu menjadi murid luar?” tanya Luo Peng.
+
+“Belum lama.”
+
+“Pernah keluar dari wilayah sekte sebelumnya?”
+
+“Belum.”
+
+Luo Peng mengangguk seolah jawaban itu menjelaskan beberapa hal. “Kalau begitu, jangan mengira semua orang yang bertanya kepada kita sedang mencari masalah. Ada yang hanya ingin tahu siapa yang lewat. Ada pula yang berharap kita membeli barang mereka.”
+
+“Dan ada yang ingin tahu apakah gerobak kita membawa sesuatu yang berharga,” tambah Wei Shun.
+
+“Jangan membuat semua orang tampak seperti pencuri,” kata Fang.
+
+“Saya tidak mengatakan semua orang.”
+
+Luo Peng tertawa pendek. “Dia memang selalu melihat kemungkinan terburuk lebih dahulu.”
+
+Wei Shun menatapnya. “Lebih baik bersiap daripada terkejut.”
+
+“Bersiap bukan berarti mencurigai setiap orang,” kata Zhou tanpa mengangkat suara. “Kita menjaga barang, tetapi tetap memperlakukan orang dengan wajar. Jangan mencari pertengkaran.”
+
+Qian mendengarkan. Di Lingjian, ia terbiasa menilai orang dari kedudukan mereka dalam sekte dan seberapa besar kuasa yang mereka miliki atas pekerja. Di jalan, ia belum tahu ukuran apa yang paling berguna. Orang yang tampak ramah dapat memiliki kepentingan sendiri. Orang yang berbicara keras belum tentu berniat buruk.
+
+Ia tidak menemukan jawaban malam itu.
+
+Keesokan paginya, Fang membawa Zhou, Qian, dan Luo Peng kembali ke bagian jalan yang menyempit. Wei Shun tetap di rumah singgah bersama petugas perlengkapan untuk menjaga gerobak dan muatan. Sebelum berangkat, Zhou memastikan Qian membawa kantong catatan saja dan telah beristirahat cukup.
+
+Mereka berhenti di tepi saluran air. Tanah masih lembap, tetapi permukaannya mulai mengeras. Jejak roda yang terlihat kemarin telah kehilangan sebagian bentuknya. Fang berjongkok untuk memeriksa alur di dekat batu penahan.
+
+“Roda kiri atau kanan?” tanya Qian.
+
+“Belum tentu bisa dibedakan,” jawab Fang. “Jangan tentukan sisi hanya dari kedalaman alur. Muatan dan kemiringan jalan bisa membuat satu roda menekan lebih kuat.”
+
+Fang berjalan menyusuri jejak sampai beberapa langkah ke arah utara. Di sana, tanah berubah menjadi lapisan kerikil padat. Bekas roda terputus, lalu bercampur dengan jejak kaki dan lintasan gerobak yang lebih lama.
+
+Zhou memeriksa sisi lain saluran. “Ada bekas roda yang lebih dangkal di sini.”
+
+“Bisa jadi gerobak yang sama saat kosong,” kata Luo Peng.
+
+“Bisa juga gerobak lain,” jawab Zhou.
+
+Qian memandang dua alur itu. Jarak di antara keduanya tampak hampir sama, tetapi ia tidak memiliki alat untuk mengukurnya dengan tepat. Ia juga tidak tahu lebar roda gerobak pengiriman Lingjian. Ia tidak menuliskan perkiraan angka.
+
+“Apakah kita perlu mengukur jaraknya?” tanyanya.
+
+“Tidak dengan perkiraan mata,” kata Fang. “Jika kita ingin membandingkan, kita perlu ukuran roda gerobak pengiriman yang sebenarnya. Kita belum membawanya, dan catatan pengiriman yang kita punya tidak mencantumkan ukuran.”
+
+Qian menutup buku yang sempat dibukanya. “Kalau begitu, jejak ini belum dapat dibandingkan.”
+
+“Benar.”
+
+Mereka mengikuti bagian jalan yang masih dapat dilewati sampai menemukan jalur setapak di sisi ladang. Jalur itu melewati rumpun bambu, kemudian menanjak ringan ke tanah yang lebih tinggi. Dari sana terlihat atap pos timbang lama di kejauhan, tetapi pos penanda tidak tampak.
+
+Fang memeriksa tanah di mulut jalur. Ada bekas langkah manusia dan tapak hewan kecil. Tidak terlihat alur gerobak.
+
+“Jalur ini mungkin menghubungkan ladang dengan pos timbang,” katanya. “Belum tentu menuju pos penanda.”
+
+Zhou memandang lereng. “Kita ikuti sampai titik pandang berikutnya. Jangan masuk terlalu jauh jika jalurnya menyempit.”
+
+Mereka berjalan perlahan. Qian berada di tengah, mengikuti jarak yang ditetapkan. Jalur itu melewati pagar kebun dan sebuah parit kecil. Di salah satu pagar, dua batang kayu baru dipasang menggantikan bagian yang patah. Tanah di sekitarnya menunjukkan bekas pekerjaan baru.
+
+Seorang lelaki sedang mengikat batang kayu dengan tali ijuk. Usianya sekitar tiga puluh tahun, bertubuh kurus dengan lengan berotot karena pekerjaan ladang. Ia mengenakan topi anyaman lebar dan baju biru yang pudar di bagian bahu.
+
+Ketika melihat rombongan, ia berhenti bekerja.
+
+“Jalur ini milik kebun,” katanya. “Kalau kalian hendak lewat, jangan merusak pagar.”
+
+“Kami tidak akan masuk ke kebun,” jawab Zhou. “Kami sedang memeriksa jalan menuju pos penanda.”
+
+Lelaki itu menatap pakaian mereka. “Pos penanda yang lama?”
+
+“Ya. Apakah ada jalan yang tersambung dari sini?”
+
+“Ada jalan setapak ke bukit kecil. Setelah itu kalian harus turun ke jalan utara. Tapi bagian dekat batu besar tertutup ranting sejak hujan.”
+
+“Apakah gerobak bisa lewat?”
+
+Lelaki itu tertawa singkat. “Gerobak? Bahkan dua orang harus berjalan bergantian di bagian itu.”
+
+Fang bertanya, “Apakah ada orang yang biasa melewatinya?”
+
+“Petani dari dua kebun di atas. Kadang pengangkut kayu. Tidak banyak orang dari jalan utama.”
+
+“Apakah Anda melihat gerobak lewat kemarin atau semalam?”
+
+“Tidak. Saya memperbaiki pagar sejak pagi. Semalam hujan, saya tidak keluar.”
+
+Zhou mengucapkan terima kasih dan bertanya apakah mereka boleh melihat mulut jalur dari luar pagar. Lelaki itu mengizinkan, dengan syarat mereka tidak melewati kebun.
+
+Dari tempat itu, Fang dapat melihat jalur menanjak menuju bukit kecil. Ranting dan tanah longsor ringan menutup sebagian lintasan. Tidak ada tanda bahwa gerobak berat baru saja melewatinya.
+
+Qian menulis keterangan lelaki itu, tetapi menandainya sebagai informasi mengenai jalur kebun, bukan bukti tentang pos penanda atau gerobak yang mereka cari. Ia juga mencatat bahwa orang tersebut tidak melihat gerobak pada malam sebelumnya karena berada di rumah saat hujan.
+
+Ketika mereka kembali ke jalan, Zhou meminta Qian membacakan catatan.
+
+Qian menyampaikan tiga hal: jejak roda terputus pada kerikil padat dan tidak dapat ditentukan arahnya; jalur setapak hanya dapat dilalui pejalan kaki dan belum terbukti tersambung langsung ke pos penanda; serta seorang pemilik kebun menyatakan bagian dekat batu besar tertutup ranting.
+
+“Cukup,” kata Zhou. “Kita punya informasi untuk menentukan rute, bukan untuk menentukan siapa yang membawa peti.”
+
+Fang menambahkan, “Jika kita memaksa gerobak melewati saluran yang runtuh, kita berisiko merusak roda. Jalur kebun juga tidak dapat dipakai membawa perlengkapan.”
+
+Zhou memandang peta. “Kita tinggalkan gerobak di rumah singgah. Petugas perlengkapan tetap menjaganya. Kelompok berjalan ke pos penanda melalui jalan utara yang lebih tinggi, setelah meminta izin kepada pengurus kebun untuk melewati jalur setapak. Jika tidak diizinkan, kita kembali dan mencari jalan lain. Kita tidak membagi kelompok.”
+
+“Bagaimana dengan pos timbang?” tanya Luo Peng.
+
+“Kita sudah meminta Nyonya He mencari lembar harian. Kita tidak akan kembali meminta hal yang sama hari ini. Jika catatan ditemukan, pengurus desa dapat mengirim kabar ke rumah singgah atau Balai Tugas.”
+
+Qian melihat jalur setapak sekali lagi. Keputusan itu berarti mereka akan meninggalkan gerobak dan berjalan lebih jauh tanpa perlengkapan besar. Ia tidak tahu berapa lama perjalanan ke pos penanda, tetapi ia memahami alasan mereka tidak membawa gerobak.
+
+“Apakah saya tetap ikut?” tanyanya.
+
+Zhou menatapnya. “Kamu ikut sampai titik yang dapat dicapai dengan aman. Fang akan memeriksa jalur. Jika perjalanan terlalu panjang atau tanganmu mulai sakit, kamu kembali bersama orang yang ditugaskan. Tidak ada perubahan pada batas tugasmu.”
+
+Qian mengangguk.
+
+Mereka kembali ke rumah singgah sebelum siang. Zhou memberi tahu petugas perlengkapan bahwa gerobak akan ditinggalkan di sana. Ia membayar tambahan penjagaan dan meminta pengelola rumah singgah mencatat bahwa barang tetap berada dalam tanggung jawab petugas Lingjian, bukan milik rumah singgah.
+
+Petugas perlengkapan tidak senang harus tinggal lebih lama, tetapi ia menerima perintah. Wei Shun juga ditugaskan tetap di rumah singgah untuk membantu menjaga muatan. Luo Peng akan berjalan bersama kelompok ke pos penanda. Fang tetap mendampingi Zhou dan mengawasi Qian.
+
+“Kenapa saya yang tinggal?” tanya Wei Shun.
+
+“Karena gerobak dan muatan perlu dijaga,” jawab Zhou. “Kamu lebih berpengalaman mengawasi barang dalam perjalanan daripada petugas perlengkapan. Luo Peng lebih berguna bersama kelompok berjalan.”
+
+Wei Shun memandang Luo Peng. “Jangan membuat masalah.”
+
+Luo Peng tersenyum. “Aku justru berharap kamu tidak membuat masalah di sini.”
+
+“Cukup,” kata Fang.
+
+Zhou lalu menulis surat singkat kepada Balai Tugas. Ia melaporkan bahwa pos timbang lama belum dapat memastikan keberadaan peti ketiga, lembar harian yang diperlukan tidak tersedia, dan jalur gerobak menuju utara memiliki bagian saluran air yang rusak. Ia meminta Balai Tugas meneruskan permintaan pencarian lembar harian melalui pengurus desa serta mengirimkan ukuran roda gerobak pengiriman jika tercatat dalam inventaris.
+
+Surat itu akan dibawa petugas rumah singgah yang menuju kota pada sore hari. Tidak ada alasan menunggu balasan sebelum memeriksa pos penanda, selama kelompok berjalan dengan perlengkapan terbatas.
+
+Qian menyalin nomor surat dan waktu pengiriman ke buku catatannya. Ia berhenti ketika pangkal ibu jarinya mulai terasa tegang, lalu menyerahkan kuas kepada Fang untuk menyelesaikan satu baris terakhir.
+
+Fang tidak mengomentarinya. Ia hanya menutup buku dan mengembalikannya.
+
+Sebelum berangkat, Zhou mengumpulkan kelompok di halaman. “Kita tidak mengejar jejak roda. Kita memeriksa pos penanda yang tidak menjawab. Jangan mengambil jalan yang belum diperiksa, jangan masuk ke kebun tanpa izin, dan jangan memisahkan diri. Jika jalur tertutup atau keadaan berubah, kita kembali.”
+
+Semua mengangguk.
+
+Qian berdiri di antara Fang dan Luo Peng. Ia tidak membawa pedang, tidak membawa muatan, dan tidak memegang keputusan tentang rute. Namun, ia telah ikut menyusun catatan yang membuat kelompok mengubah cara bergerak.
+
+Mereka akan meninggalkan gerobak di rumah singgah dan melanjutkan dengan berjalan kaki melalui jalur yang lebih tinggi. Peti ketiga masih belum ditemukan. Pos penanda masih belum diperiksa. Jejak roda tetap tidak menunjuk ke mana pun.
+
+Tetapi untuk pertama kalinya sejak meninggalkan Lingjian, kelompok itu harus memilih jalan bukan berdasarkan peta sekte, melainkan berdasarkan keadaan tanah, izin orang setempat, dan batas kemampuan mereka sendiri.
+
+
+## Bab 28 — Tiang yang Tidak Memberi Tanda
+
+Mereka tidak langsung memasuki jalur kebun.
+
+Pagi itu, Zhou meminta Fang menemui pemilik kebun lebih dahulu. Lelaki bertopi anyaman yang mereka temui sehari sebelumnya sedang menyiapkan keranjang di dekat pagar. Setelah mendengar bahwa rombongan hendak melewati jalur setapak menuju pos penanda, ia mengizinkan mereka melintas dengan syarat pagar tetap tertutup dan mereka tidak memetik hasil kebun.
+
+“Kami hanya akan melewati jalan setapak,” kata Zhou. “Jika ada bagian yang harus kami sentuh atau singkirkan, kami akan meminta izin.”
+
+“Jangan menebang apa pun,” jawab lelaki itu. “Ranting yang menutup jalan bisa kalian geser jika tidak merusak tanaman. Kalau terlalu berat, biarkan saja.”
+
+Zhou menyetujui syarat itu. Ia juga menanyakan apakah ada orang yang tinggal di sekitar pos penanda. Lelaki itu menggeleng.
+
+“Penjaganya biasanya datang dari dusun bawah. Saya tidak tahu apakah dia bermalam di sana.”
+
+Mereka melewati pagar satu per satu. Fang berjalan paling depan untuk memeriksa tanah dan ranting, Zhou menyusul, lalu Qian dan Luo Peng. Tidak ada yang membawa muatan. Qian membawa buku catatan yang disimpan dalam kantong kain, sementara pedangnya tetap berada di rumah singgah bersama perlengkapan lain.
+
+Jalur menanjak itu lebih sempit daripada yang tampak dari bawah. Di beberapa tempat, akar pohon melintang di atas tanah. Fang meminta mereka memperlambat langkah ketika melewati bagian yang lembap. Ranting yang menutup lintasan memang dapat digeser, tetapi mereka tidak mematahkan batang yang masih hidup.
+
+Setelah melewati rumpun bambu, jalur berbelok ke punggung bukit. Dari sana terlihat sebuah tiang kayu tinggi di tanah terbuka. Di bawahnya berdiri bangunan kecil beratap rendah, sebagian dindingnya tertutup tanaman merambat.
+
+“Pos penanda,” kata Fang.
+
+Tiang itu memiliki dua papan kayu yang dipasang pada poros melintang. Satu papan menghadap jalan utara, satu lagi menghadap ke arah pos timbang. Keduanya dapat dinaikkan atau diturunkan melalui tali yang melewati katrol di bagian atas tiang. Dari kejauhan, posisi papan seharusnya dapat dibaca oleh pos berikutnya.
+
+Namun kedua papan itu menggantung miring. Salah satunya hampir sejajar dengan tiang, sedangkan papan lain tertahan pada sudut yang tidak sama.
+
+Zhou berhenti sebelum memasuki tanah terbuka. Ia memeriksa sekeliling, kemudian memberi isyarat agar yang lain tetap bersama.
+
+“Tidak ada orang yang terlihat,” kata Luo Peng.
+
+“Jangan menyimpulkan pos ini kosong hanya karena penjaganya tidak tampak,” jawab Zhou. “Kita periksa bangunan dan perangkatnya dari luar lebih dahulu.”
+
+Fang berjalan mengitari tiang. Tanah di sekitar pangkalnya keras dan dipenuhi rumput pendek. Di sisi bangunan kecil, ia menemukan bekas pijakan yang lebih baru daripada tanah di sekitarnya. Ada juga sepotong tali ijuk pendek dekat batu datar.
+
+“Sepertinya ada orang yang bekerja di sini,” katanya.
+
+“Seberapa baru?” tanya Zhou.
+
+“Tidak bisa dipastikan. Tanahnya kering di bagian atas. Hujan kemarin mungkin mengubah bentuknya.”
+
+Qian tidak menulis kesimpulan. Ia mencatat lokasi tali dan bekas pijakan setelah Fang menunjukkan tempatnya.
+
+Pintu bangunan tidak terkunci. Zhou mengetuk dua kali dan memanggil penjaga pos. Tidak ada jawaban. Ia menunggu sejenak sebelum mendorong pintu dengan tangan terbuka.
+
+Ruangan itu sederhana. Sebuah meja pendek berdiri dekat dinding, dengan bangku, kendi air, dan rak untuk menyimpan tali serta alat perbaikan. Di atas meja terdapat buku catatan tipis, tetapi beberapa halaman awalnya lembap dan saling menempel. Tidak ada orang di dalam.
+
+Zhou tidak menyentuh buku itu. Ia memeriksa sudut ruangan dan melihat sebuah cangkir dengan sisa air yang sudah berdebu di permukaannya. Di dekat pintu terdapat sepasang sandal jerami. Salah satunya terbalik.
+
+“Penjaganya mungkin sedang pergi,” kata Luo Peng.
+
+“Ya. Kita belum tahu ke mana,” jawab Zhou.
+
+Fang menunjuk rak peralatan. Ada gulungan tali baru yang belum dibuka, tetapi tidak ada pasak kayu kecil yang biasanya digunakan untuk mengunci posisi tuas di bawah tiang.
+
+“Periksa perangkat dari bawah,” kata Zhou. “Jangan memanjat.”
+
+Fang keluar dan memeriksa pangkal tiang. Tali utama masih terhubung dengan tuas pengendali. Salah satu tali cabang tampak kendur dan seratnya terurai dekat katrol bawah. Pada tuas terdapat lubang tempat pasak pengunci seharusnya dipasang. Lubang itu kosong.
+
+“Papan tidak dapat ditahan pada posisi yang benar tanpa pasak,” kata Fang. “Tali cabang yang aus juga membuat gerakannya tidak seimbang.”
+
+“Apakah talinya putus?” tanya Zhou.
+
+“Belum. Seratnya terurai, tetapi masih menahan sebagian beban. Jika ditarik kuat, mungkin akan putus.”
+
+Zhou mengamati papan yang menggantung miring. “Jadi perangkat ini tidak dapat memberi tanda dengan benar.”
+
+“Tidak dalam keadaan sekarang.”
+
+Qian memandang tuas dan tali. “Apakah pasaknya hilang?”
+
+Fang memeriksa tanah di bawah tuas. “Tidak terlihat di sini. Bisa saja terlepas dan jatuh, dibawa penjaga untuk diganti, atau memang dilepas. Kita belum tahu.”
+
+Zhou mengangguk. “Catat kondisi yang bisa kita pastikan. Jangan tulis penyebabnya sebagai fakta.”
+
+Qian membuka buku dengan tangan kiri dan menuliskan: satu pasak pengunci tidak berada pada tempatnya; tali cabang aus dan seratnya terurai; kedua papan tidak berada pada posisi tanda yang dapat dibaca dengan jelas. Ia menambahkan bahwa penjaga tidak ditemukan saat pemeriksaan dan pintu bangunan tidak terkunci.
+
+Fang meminta izin kepada Zhou untuk memeriksa bagian luar katrol. Ia tidak menarik tali. Dengan menggunakan tongkat pendek yang dibawanya, ia mengangkat sedikit serat yang terurai untuk melihat apakah ada bekas potongan bersih.
+
+“Tidak ada bekas tebasan yang jelas,” katanya. “Seratnya aus dan pecah tidak beraturan. Tetapi saya tidak bisa menentukan sudah berapa lama.”
+
+“Apakah ini cukup untuk menjelaskan mengapa pos tidak menjawab?” tanya Luo Peng.
+
+“Cukup untuk menjelaskan mengapa papan tidak dapat dipasang pada posisi yang benar sekarang,” jawab Fang. “Belum cukup untuk mengetahui sejak kapan perangkat itu tidak berfungsi.”
+
+Zhou melihat ke arah jalan utara. Dari tanah terbuka itu, sebagian jalur terlihat melewati sela pepohonan. Tiang tersebut memang dapat dilihat dari kejauhan, tetapi papan yang menggantung miring tidak menyampaikan tanda yang jelas.
+
+“Jangan memperbaikinya dengan tali yang ada,” katanya. “Jika putus saat ditarik, papan bisa jatuh dan merusak poros. Kita tidak membawa bahan pengganti.”
+
+Luo Peng memandang bangunan kecil. “Kita bisa menunggu penjaganya.”
+
+“Kita bisa menunggu sebentar. Namun, kita juga perlu mencari tahu apakah ada tempat tinggal atau sumber air di dekat sini.”
+
+Fang memeriksa sisi belakang bangunan. Ada jalan menurun yang lebih lebar daripada jalur kebun. Jalan itu menuju lembah kecil, tetapi tertutup semak pada beberapa bagian.
+
+“Jejaknya menuju dusun bawah,” katanya. “Mungkin jalur yang biasa digunakan penjaga.”
+
+Zhou tidak langsung mengikuti. Ia meminta Fang memeriksa jarak dan kondisi jalan dari tempat mereka berdiri. Setelah beberapa saat, Fang kembali.
+
+“Jalan menurun masih bisa dilalui. Tidak ada tanda longsor. Tetapi kita tidak tahu berapa jauh sampai dusun.”
+
+“Kita tidak akan meninggalkan pos tanpa laporan,” kata Zhou. “Luo Peng, tetap di sini bersama Qian. Jangan menyentuh perangkat. Fang ikut saya memeriksa jalan sampai titik yang masih terlihat dari pos. Jika kami tidak kembali sebelum matahari mencapai puncak tiang, kalian kembali ke jalur kebun dan menunggu di rumah singgah.”
+
+Qian menatap Zhou. “Saya tidak ikut?”
+
+“Kamu tetap di sini untuk mencatat kondisi bersama Luo Peng. Jangan menyentuh perangkat, masuk ke jalan menurun, atau mengejar siapa pun.”
+
+Qian mengangguk.
+
+Zhou dan Fang berjalan menuruni jalan itu. Mereka tidak menghilang dari pandangan dengan segera. Dari tempat Qian berdiri, keduanya masih terlihat sampai melewati tikungan pertama. Luo Peng tetap di dekat pintu bangunan, sementara Qian duduk di batu datar yang cukup jauh dari tiang.
+
+Ia mengamati papan yang tergantung miring. Dari arah pos timbang, papan itu mungkin terlihat seperti tanda yang tidak selesai dipasang. Dari arah utara, salah satunya tertutup sebagian oleh batang pohon. Ia mencoba membayangkan bagaimana penjaga menggerakkan tuas, tetapi tidak berani menyimpulkan urutan geraknya hanya dari bentuk alat.
+
+“Jangan terlalu lama memandangi tali itu,” kata Luo Peng. “Kamu tidak perlu memperbaikinya.”
+
+“Saya sedang melihat posisi papan dari dua arah.”
+
+“Dan apa kesimpulanmu?”
+
+“Belum ada. Saya tidak tahu tanda apa yang seharusnya dipasang hari ini.”
+
+Luo Peng mengangguk. “Bagus. Setidaknya kamu tahu apa yang belum kamu ketahui.”
+
+Mereka menunggu. Angin menggerakkan daun-daun di sekitar pos, tetapi papan kayu itu hanya bergetar sedikit. Tidak ada tanda yang berubah.
+
+Qian memperhatikan bagian bawah tiang. Rumput di dekat tuas tertekan pada satu sisi, membentuk bidang kecil yang lebih rata. Ia tidak tahu apakah itu bekas orang berdiri atau akibat orang meletakkan peralatan. Ia mencatatnya sebagai kondisi tanah, bukan jejak seseorang.
+
+Tak lama kemudian, Zhou dan Fang kembali. Mereka belum mencapai dusun. Jalan menurun berbelok dan tertutup pepohonan setelah jarak yang tidak jauh.
+
+“Kita menemukan bekas roda kecil dan jejak kaki,” kata Fang. “Tetapi jalur itu sering dipakai warga. Tidak ada yang bisa kita ikuti dengan yakin.”
+
+“Apakah ada rumah di bawah?” tanya Luo Peng.
+
+“Belum terlihat. Kita perlu bertanya kepada pemilik kebun atau warga dusun, bukan menebak.”
+
+Zhou berdiri di depan tiang. “Kita sudah memastikan pos ini tidak dapat mengirim tanda dengan benar. Kita belum mengetahui keberadaan penjaga, kapan perangkat terakhir berfungsi, atau mengapa pasaknya tidak ada.”
+
+“Apakah kita perlu tinggal sampai penjaganya kembali?” tanya Qian.
+
+“Tidak. Kita catat keadaan dan melapor. Kita juga perlu meminta pemeriksaan oleh orang yang bertanggung jawab atas pemeliharaan pos. Jika penjaga tidak ditemukan, Balai Tugas dapat menghubungi pengurus dusun.”
+
+Zhou meminta Qian membacakan catatannya. Qian menyampaikan keadaan papan, tali, pasak, bangunan, dan jalan menurun. Ia tidak memasukkan dugaan bahwa seseorang sengaja melepas pasak.
+
+“Tambahkan satu hal,” kata Zhou. “Pos ini tidak dapat dibaca dengan jelas dari kedua arah. Itu dampak yang bisa kita pastikan.”
+
+Qian menambahkan kalimat tersebut.
+
+Mereka memutuskan kembali melalui jalur kebun. Sebelum pergi, Zhou menutup pintu bangunan tanpa mengunci, karena tidak ada kunci yang terlihat dan ia tidak ingin merusak pintu. Ia meletakkan sepotong kayu kecil di celah pintu sebagai penanda bahwa pintu telah diperiksa, bukan untuk menghalangi orang masuk. Ia juga meminta Luo Peng mengingat posisi papan agar dapat dilaporkan dengan tepat.
+
+Di pagar kebun, pemiliknya sedang membawa keranjang kosong. Zhou menyampaikan bahwa mereka telah melewati jalur dengan hati-hati dan tidak merusak tanaman. Ia juga bertanya apakah pemilik kebun mengetahui siapa yang bertanggung jawab atas pos penanda.
+
+“Biasanya seorang penjaga dari dusun bawah,” jawab lelaki itu. “Namanya Han Du. Dia tinggal bersama kakaknya. Kalau kalian turun dari jalan belakang, mungkin bisa menemukannya.”
+
+“Apakah Anda melihatnya hari ini?”
+
+“Tidak. Kemarin sore saya melihat dia membawa gulungan tali ke arah bukit. Saya tidak tahu apakah dia menuju pos atau pulang.”
+
+Zhou tidak segera bertanya lebih jauh. “Apakah Anda tahu apakah tali itu untuk memperbaiki perangkat?”
+
+“Tidak. Saya hanya melihat gulungannya.”
+
+Qian mencatat nama Han Du dan keterangan itu sebagai informasi dari pemilik kebun. Ia tidak menulis bahwa Han Du membawa tali untuk memperbaiki pos, karena lelaki itu sendiri tidak mengetahui tujuannya.
+
+Mereka kembali ke rumah singgah menjelang sore. Wei Shun menyambut mereka di halaman.
+
+“Gerobak aman,” katanya. “Tidak ada yang mencoba mendekat. Pengelola juga sudah mencatat barang yang kita titipkan.”
+
+Zhou meminta semua orang berkumpul setelah makan. Ia menyampaikan hasil pemeriksaan pos penanda dan memutuskan bahwa kelompok tidak akan turun ke dusun hari itu. Mereka akan mengirim laporan terlebih dahulu, lalu meminta petunjuk Balai Tugas mengenai kewenangan untuk menemui penjaga pos.
+
+“Kalau penjaganya memang Han Du, kita bisa mencarinya besok,” kata Luo Peng.
+
+“Jika Balai Tugas memberi izin dan kita tahu jalur yang benar,” jawab Zhou. “Kita tidak sedang melakukan penyelidikan pribadi.”
+
+Qian menutup buku catatannya. Pangkal ibu jarinya kembali terasa kaku, tetapi kali ini ia telah menyelesaikan bagian penting sebelum rasa itu muncul. Ia menyerahkan buku kepada Zhou untuk diperiksa.
+
+Di dalam laporan, ada satu hal yang sudah jelas: pos penanda tidak berfungsi sebagaimana mestinya. Namun penyebabnya belum diketahui. Pasak pengunci tidak berada di tempatnya, tali cabang aus, dan penjaga tidak ditemukan. Pemilik kebun menyebut nama Han Du, tetapi tidak mengetahui ke mana lelaki itu pergi.
+
+Mereka telah menemukan kerusakan, bukan pelaku.
+
+Dan selama pos itu tidak dapat memberi tanda, jalan utara tetap berjalan tanpa peringatan yang seharusnya diterimanya.
+
+
+## Bab 29 — Orang yang Membawa Gulungan Tali
+
+Pagi berikutnya, Zhou tidak mengirim siapa pun ke jalan menurun.
+
+Ia lebih dahulu meminta pengelola rumah singgah menunjukkan arah dusun yang biasa dilalui pedagang dan pengangkut hasil kebun. Setelah mencocokkan keterangan itu dengan peta, ia mengutus seorang pelayan rumah singgah untuk mengantar pesan singkat kepada kepala dusun. Pesan tersebut menyebutkan bahwa rombongan Lingjian sedang memeriksa jalur utara dan ingin berbicara dengan penjaga pos penanda, Han Du, mengenai pemeliharaan perangkat.
+
+“Kita tidak punya wewenang memaksa warga datang,” kata Zhou kepada kelompoknya. “Kita meminta bantuan kepala dusun. Jika Han Du bersedia menemui kita, kita dengarkan keterangannya. Jika tidak, kita laporkan keadaan pos dan menunggu arahan Balai Tugas.”
+
+Wei Shun menyilangkan tangan. “Kalau dia memang penjaganya, mengapa tidak berada di pos?”
+
+“Itu yang perlu kita tanyakan,” jawab Zhou. “Bukan kita putuskan sebelum mendengar.”
+
+Qian duduk di sisi meja, menyiapkan buku catatan. Ia tidak menulis dugaan tentang Han Du. Di halaman baru, ia mencatat waktu pengiriman pesan dan nama orang yang membawanya.
+
+Luo Peng memperhatikan. “Kamu selalu mencatat siapa yang membawa pesan?”
+
+“Zhou meminta catatan perjalanan dan laporan tetap jelas.”
+
+“Kalau begitu, jangan lupa mencatat siapa yang memakan bekal paling banyak.”
+
+Wei Shun mendengus. “Kalau itu dicatat, namamu akan memenuhi satu halaman.”
+
+Luo Peng tertawa, tetapi Zhou hanya mengingatkan mereka agar tidak membuang waktu. Mereka harus menunggu jawaban kepala dusun sebelum bergerak.
+
+Menjelang tengah hari, pelayan rumah singgah kembali bersama seorang pemuda yang membawa pesan dari kepala dusun. Han Du berada di dusun dan bersedia menemui rombongan di balai warga setelah urusannya selesai. Kepala dusun juga meminta agar pembicaraan dilakukan di hadapannya, karena pos penanda berada di jalur yang digunakan beberapa desa.
+
+Zhou menerima permintaan itu tanpa keberatan.
+
+Mereka berangkat dengan berjalan kaki. Gerobak tetap berada di rumah singgah. Wei Shun dan petugas perlengkapan tinggal menjaganya, sementara Luo Peng ikut bersama Zhou, Fang, dan Qian. Sebelum meninggalkan halaman, Fang memeriksa tangan Qian.
+
+“Masih kaku?”
+
+“Sedikit. Tidak bertambah sejak tadi malam.”
+
+“Kalau mulai sakit, katakan. Jangan menunggu sampai sulit menggenggam kuas.”
+
+Qian mengangguk.
+
+Dusun itu tidak jauh dari jalan utama, tetapi jalurnya melewati beberapa kebun dan rumah berpagar rendah. Orang-orang yang sedang bekerja berhenti sebentar untuk melihat pakaian rombongan. Sebagian memberi salam, sebagian kembali bekerja tanpa menyapa. Tidak ada yang menghalangi jalan mereka.
+
+Balai warga berupa bangunan kayu dengan atap genting tua. Di depannya terdapat bangku panjang dan dua tiang untuk menggantung pengumuman. Seorang lelaki berusia sekitar lima puluh tahun menunggu di ambang pintu. Tubuhnya sedang, rambutnya mulai memutih di pelipis, dan ia mengenakan jubah cokelat sederhana.
+
+“Saya Li Shun, kepala dusun,” katanya. “Silakan masuk.”
+
+Zhou memperkenalkan diri dan menyebut tugas kelompok. Ia tidak mengeluarkan surat perintah untuk menuntut keterangan. Ia menjelaskan bahwa Balai Tugas Lingjian mengirim mereka memeriksa barang yang belum sampai dan memastikan pos penanda di jalur utara berfungsi.
+
+“Pos itu memang berada di wilayah yang digunakan warga dusun,” kata Li Shun. “Tetapi pemeliharaannya tidak sepenuhnya menjadi urusan kami. Han Du menerima tugas dari pengurus jalur beberapa tahun lalu. Kami membantu menyediakan tempat tinggal dan kebutuhan dasarnya.”
+
+“Apakah ada catatan tentang tugas pemeliharaan?” tanya Zhou.
+
+“Ada catatan pembagian tugas dan permintaan bahan. Tidak semua pekerjaan dicatat dengan rinci. Saya dapat menunjukkan apa yang tersedia.”
+
+Li Shun mengambil buku besar dari lemari. Ia membukanya pada bagian yang diberi penanda kain. Di sana tercatat nama Han Du sebagai penjaga pos penanda dan penerima jatah bahan pemeliharaan. Ada beberapa catatan mengenai penggantian tali, minyak untuk katrol, dan perbaikan papan. Catatan terakhir menyebut permintaan tali pengganti, tetapi kolom tanggal penyerahan belum diisi.
+
+Zhou membaca baris itu dua kali. “Apakah tali sudah diberikan?”
+
+“Menurut penjaga gudang, gulungan tali sudah diambil. Namun, tanda penerimaannya belum ditulis karena Han Du belum mengembalikan catatan.”
+
+“Apakah ada pasak pengunci dalam daftar bahan?”
+
+Li Shun memeriksa halaman sebelumnya. “Tidak ada. Pasak kecil biasanya dibuat oleh tukang kayu setempat. Jika rusak, penjaga meminta penggantian sendiri dan menyampaikan biayanya kepada kami.”
+
+“Siapa tukang kayu yang biasa mengerjakannya?”
+
+“Duan Kui. Bengkelnya di ujung dusun.”
+
+Zhou tidak segera bertanya lebih jauh. “Bisakah kami berbicara dengan Han Du?”
+
+Li Shun mengangguk dan meminta seorang warga memanggilnya. Sambil menunggu, ia menjelaskan bahwa Han Du bukan orang yang banyak bergaul. Ia tinggal bersama kakak perempuannya setelah istrinya meninggal beberapa tahun lalu. Ia biasanya datang ke balai warga setiap beberapa hari untuk mengambil bahan atau menyampaikan keadaan jalur.
+
+“Apakah ia pernah menghilang selama beberapa hari?” tanya Fang.
+
+“Pernah, jika harus memperbaiki jalur setelah hujan. Tetapi biasanya ia memberi kabar.”
+
+“Apakah ia memberi kabar sebelum pos itu ditemukan rusak?”
+
+Li Shun menggeleng. “Saya belum menerima laporan.”
+
+Percakapan terhenti ketika seorang lelaki memasuki balai. Usianya sekitar empat puluh tahun, bahunya lebar tetapi sedikit membungkuk. Rambutnya dipotong pendek dan kulit lengannya gelap karena sering bekerja di luar. Ia mengenakan baju kelabu dengan noda minyak di bagian lengan. Di tangan kirinya terdapat bekas luka memanjang yang sudah menutup.
+
+“Saya Han Du,” katanya.
+
+Li Shun mempersilakannya duduk. Han Du melihat pakaian Lingjian, lalu menatap Zhou dengan hati-hati.
+
+“Saya mendengar kalian memeriksa pos.”
+
+“Benar,” kata Zhou. “Kami menemukan papan penanda tidak berada pada posisi yang benar. Pasak pengunci tidak ada, dan tali cabang aus. Kami ingin mengetahui kapan terakhir kali perangkat itu diperiksa.”
+
+Han Du mengerutkan kening. “Papan yang menghadap utara masih miring?”
+
+“Ya.”
+
+“Kalau begitu, belum diperbaiki.”
+
+Zhou tidak langsung menanggapi. “Anda tahu ada kerusakan?”
+
+Han Du menunduk sejenak. “Saya tahu pasaknya bermasalah. Saya belum tahu tali cabangnya separah itu.”
+
+“Ceritakan apa yang Anda kerjakan.”
+
+Han Du menggosok bekas luka di tangannya. “Beberapa hari lalu, ketika memeriksa tiang, saya melihat pasak kayu mulai retak. Kalau dibiarkan, pasak itu bisa patah saat papan ditarik. Saya melepasnya dan membawanya ke bengkel Duan Kui sebagai contoh ukuran. Saya bermaksud mengambil pengganti setelah dibuat.”
+
+“Apakah Anda meninggalkan tanda bahwa pasak sedang diperbaiki?”
+
+“Tidak.”
+
+“Apakah Anda melaporkan bahwa pos tidak dapat digunakan?”
+
+Han Du menggeleng. “Saya pikir pekerjaan itu selesai dalam sehari. Saya akan kembali memasangnya sebelum giliran tanda berikutnya.”
+
+Li Shun menatapnya tajam. “Kamu tidak memberi tahu saya.”
+
+“Saya tahu itu salah.”
+
+Zhou menunggu sejenak sebelum bertanya, “Kapan Anda membawa pasak itu ke bengkel?”
+
+“Empat hari lalu, menjelang sore.”
+
+“Dan gulungan tali?”
+
+“Saya mengambil tali pengganti dari gudang pada hari yang sama. Tali lama sudah mulai aus. Saya ingin menggantinya setelah pasak selesai dibuat.”
+
+“Namun, tali lama masih terpasang ketika kami memeriksa pos.”
+
+Han Du mengangkat wajah. “Saya belum sempat menggantinya.”
+
+“Kenapa?”
+
+“Saya pergi ke bengkel keesokan paginya. Duan Kui belum selesai. Katanya kayu yang saya bawa terlalu rapuh untuk dijadikan pasak baru. Ia meminta saya mencari potongan kayu yang lebih keras. Saya kembali ke gudang, tetapi bahan yang cocok tidak ada. Saya lalu pergi ke dusun sebelah untuk mencari kayu dari pengangkut.”
+
+“Apakah Anda kembali ke pos setelah itu?”
+
+“Tidak. Saya pikir lebih baik menunggu sampai pasaknya selesai daripada memasang tali baru tanpa pengunci.”
+
+Fang bertanya, “Apakah Anda mencoba mengikat papan sementara agar tidak bergerak?”
+
+“Tidak. Saya tidak ingin tali utama menerima beban yang tidak semestinya.”
+
+Fang mengangguk kecil. Jawaban itu masuk akal, tetapi belum menjelaskan mengapa tali cabang tampak lebih aus daripada yang diperkirakan Han Du.
+
+Zhou bertanya, “Apakah Anda membawa gulungan tali ketika terlihat oleh pemilik kebun?”
+
+Han Du mengangguk. “Mungkin. Saya melewati sisi bukit untuk menuju bengkel. Gulungan itu tali pengganti dari gudang.”
+
+“Apakah gulungan itu masih bersama Anda?”
+
+“Masih di rumah. Kemarin saya membawanya ke pos untuk mengukur panjang yang diperlukan, lalu membawanya pulang karena belum bisa memasangnya. Saya bisa menunjukkannya.”
+
+Li Shun menghela napas. “Mengapa kamu tidak menyampaikan semua ini sejak awal?”
+
+“Saya mengira bisa menyelesaikannya sebelum ada yang memeriksa. Saya tidak ingin orang menganggap saya tidak mampu menjaga pos.”
+
+“Sekarang pos itu tidak memberi tanda,” kata Li Shun. “Orang-orang di jalan tidak tahu apakah jalur utara aman atau apakah ada peringatan yang perlu mereka perhatikan.”
+
+Han Du menunduk. “Saya mengerti.”
+
+Zhou tidak meninggikan suara. “Kami belum dapat memastikan bahwa semua kerusakan terjadi karena pekerjaan yang Anda lakukan. Tetapi Anda mengakui melepas pasak dan tidak memberi tahu pengurus dusun. Itu cukup untuk menjelaskan mengapa pasak tidak berada di tempatnya, bukan untuk menjelaskan seluruh kondisi tali.”
+
+Han Du mengangguk lagi.
+
+Qian menulis dengan tangan kiri. Ia mencatat bahwa Han Du mengakui melepas pasak empat hari sebelumnya dan membawanya ke bengkel Duan Kui sebagai contoh ukuran. Ia juga mencatat bahwa Han Du mengambil tali pengganti dari gudang, tetapi belum memasangnya. Ia tidak menulis bahwa Han Du sengaja membuat pos tidak berfungsi.
+
+“Apakah kami boleh memeriksa bengkel dan pasak lama?” tanya Zhou kepada Han Du.
+
+Han Du menatap Li Shun terlebih dahulu.
+
+“Jika Duan Kui bersedia menerima kalian, saya tidak keberatan,” jawab Li Shun. “Namun, jangan mengambil barang tanpa persetujuan pemilik bengkel.”
+
+Zhou menyetujui. “Kami hanya ingin memastikan apakah pasak itu memang sedang dibuat dan apakah ukurannya sesuai. Kami tidak akan mengambilnya.”
+
+Han Du menawarkan diri mengantar mereka. Zhou menerima, tetapi meminta Li Shun ikut agar urusan itu tetap berada dalam pengawasan pengurus dusun. Sebelum berangkat, Qian membacakan ringkasan keterangannya kepada Zhou.
+
+“Catat bahwa ini keterangan Han Du,” kata Zhou. “Bukan hasil pemeriksaan kita.”
+
+Qian menambahkan penanda pada awal catatan.
+
+Bengkel Duan Kui berada di ujung dusun, dekat tempat penumpukan kayu. Bangunannya terbuka di bagian depan. Potongan papan, pasak, dan gagang alat tersusun pada rak dinding. Seorang lelaki pendek dengan lengan tebal sedang meraut kayu ketika mereka tiba.
+
+Duan Kui meletakkan pisaunya dan menyambut Li Shun. Setelah mendengar maksud kedatangan mereka, ia mengeluarkan sebuah pasak pendek dari kotak kayu.
+
+“Ini contoh yang dibawa Han Du,” katanya. “Retaknya sudah sampai ke bagian tengah. Kalau dipasang kembali, kemungkinan besar akan patah.”
+
+Zhou memeriksa pasak itu tanpa mengambilnya dari tangan Duan Kui. Retakan memang terlihat jelas. Bagian ujungnya juga aus pada satu sisi.
+
+“Apakah Anda sudah membuat penggantinya?”
+
+“Belum. Saya meminta kayu yang lebih keras. Bentuknya kecil, tetapi harus menahan tarikan papan. Kayu yang terlalu lunak akan cepat berubah bentuk.”
+
+“Apakah Han Du sudah membawa bahan?”
+
+“Belum. Ia datang kemarin untuk bertanya, tetapi belum membawa potongan yang sesuai.”
+
+Han Du tampak tidak nyaman. “Saya belum menemukannya.”
+
+Duan Kui mengangkat bahu. “Kalau dia membawa kayu hari ini, saya bisa mulai mengerjakannya. Tetapi tidak selesai dalam satu jam.”
+
+Zhou mengucapkan terima kasih. Ia tidak meminta Duan Kui mempercepat pekerjaan atau meminjam alat. Setelah keluar dari bengkel, ia berhenti bersama Li Shun dan Han Du di tepi jalan.
+
+“Sekarang kita punya satu hal yang dapat diperiksa,” kata Zhou. “Pasak lama memang retak dan berada di bengkel. Penggantinya belum dibuat. Namun, tali cabang yang aus masih perlu diperiksa oleh orang yang memahami perangkat itu.”
+
+Han Du berkata, “Saya bisa kembali ke pos dan mengganti talinya.”
+
+“Tidak sekarang,” jawab Zhou. “Pos itu berada dalam jalur tugas yang sedang kami periksa. Kita perlu melaporkan kondisi dan meminta petunjuk Balai Tugas. Jangan melakukan perubahan lagi sebelum pemeriksaan dicatat.”
+
+Han Du menerima jawaban itu, meskipun wajahnya menunjukkan rasa tidak puas terhadap dirinya sendiri.
+
+Li Shun menyatakan akan mengirim orang untuk memastikan pos diberi peringatan sementara kepada warga yang menggunakan jalur utara. Ia juga akan meminta Han Du tidak meninggalkan dusun sebelum urusan pemeliharaan dibicarakan lebih lanjut.
+
+Zhou tidak meminta Han Du ditahan. Ia juga tidak membebaskannya dari tanggung jawab. “Kami akan melaporkan keterangannya apa adanya. Keputusan mengenai tugas penjagaan berada pada pengurus jalur dan Balai Tugas.”
+
+Mereka kembali ke balai warga untuk mencatat waktu dan nama orang yang telah ditemui. Qian mulai merasakan pangkal ibu jarinya menegang, tetapi ia masih dapat menyelesaikan ringkasan. Setelah itu, ia menutup buku dan menyerahkannya kepada Fang.
+
+Dalam perjalanan pulang, Luo Peng berjalan di sampingnya.
+
+“Jadi, kita menemukan orang yang membawa tali.”
+
+“Ya.”
+
+“Dan ternyata dia memang melepas pasak.”
+
+“Dia mengaku melepasnya karena retak.”
+
+Luo Peng mengangguk. “Itu bukan hal yang sama dengan sengaja merusak pos.”
+
+Qian tidak menjawab segera. Ia teringat papan yang menggantung miring, tali yang terurai, dan lubang kosong pada tuas. Satu bagian kini memiliki penjelasan. Bagian lainnya belum.
+
+Ketika mereka tiba di rumah singgah, Zhou segera menyusun laporan. Ia mencantumkan pengakuan Han Du, pemeriksaan pasak retak di bengkel Duan Kui, serta fakta bahwa pengganti belum dibuat. Ia juga menegaskan bahwa kondisi tali cabang belum dapat dijelaskan oleh keterangan Han Du.
+
+Laporan itu diserahkan kepada pembawa pesan yang akan berangkat menuju kota pada sore hari. Zhou meminta Balai Tugas menentukan siapa yang berwenang memeriksa dan memperbaiki perangkat penanda. Ia juga meminta agar pos diberi tanda peringatan sementara melalui pengurus dusun, sehingga pengguna jalan tidak mengira perangkat masih berfungsi.
+
+Malam itu, kelompok tidak memperoleh peti ketiga atau jawaban mengenai lembar harian yang hilang. Mereka juga belum tahu apakah kerusakan tali terjadi karena usia, pemeliharaan yang tertunda, atau sebab lain.
+
+Namun, mereka kini memiliki keterangan yang dapat diperiksa: pasak lama berada di bengkel Duan Kui, retaknya terlihat, dan penggantinya belum dibuat. Han Du telah mengakui melepas pasak tanpa memberi kabar kepada pengurus dusun.
+
+Qian menutup buku catatan. Untuk pertama kalinya, satu bagian dari masalah itu tidak lagi sekadar dugaan. Tetapi satu jawaban yang terbukti tidak otomatis menjelaskan seluruh pertanyaan.
+
+Di luar rumah singgah, gerobak mereka tetap menunggu. Jalan utara masih belum memiliki tanda yang dapat dipercaya.
+
+
+# Bab 30 — Peringatan di Jalan Utara
+
+Pagi berikutnya, Zhou Liang tidak mengajak kelompok langsung kembali ke pos penanda.
+
+Ia lebih dahulu menemui Li Shun di balai dusun. Kepala dusun itu sudah mengumpulkan dua orang warga yang biasa membantu memelihara jalan. Di dekat pintu tergeletak dua papan kayu, seikat kain merah kusam, dan beberapa patok pendek.
+
+“Peringatan sementara akan dipasang di dua percabangan,” kata Li Shun. “Satu di jalan dari dusun, satu lagi di dekat jalur kebun. Orang yang datang dari utara harus melihatnya sebelum mencapai turunan.”
+
+Zhou memeriksa papan itu. “Apakah tulisannya sudah jelas?”
+
+“Sudah. Jalur penanda sedang diperiksa. Jangan mengandalkan isyarat dari tiang. Pengguna jalan diminta berhenti dan bertanya kepada warga sebelum melewati percabangan.”
+
+“Bagus. Jangan menulis bahwa jalan ditutup jika kalian masih mengizinkan warga lewat.”
+
+Li Shun mengangguk. “Jalur itu masih dapat dilewati dengan berjalan kaki. Gerobak kecil juga bisa melalui jalan bawah, tetapi harus dipandu. Yang berbahaya adalah orang mengira papan penanda masih bekerja.”
+
+Qian berdiri agak jauh dari meja. Buku catatannya terbuka di tangan kiri. Pangkal ibu jarinya terasa lebih baik setelah semalam tidak menulis, tetapi Fang Jichuan tetap mengingatkannya agar tidak mencatat sambil berjalan.
+
+“Catat setelah kita selesai,” kata Fang. “Jangan mengejar setiap perkataan.”
+
+Qian menutup buku.
+
+Mereka berangkat bersama Li Shun dan dua warga. Han Du tidak ikut. Li Shun mengatakan penjaga itu diminta tetap berada di dusun sampai pembicaraan mengenai kelalaiannya selesai. Tidak ada alasan untuk membawanya ke pos sebelum pemeriksaan perangkat ditentukan.
+
+Di percabangan pertama, dua warga menancapkan papan peringatan di sisi jalan. Mereka tidak menutup jalan dengan palang. Papan dipasang menghadap orang yang datang dari arah utara, sementara kain merah diikat pada patok agar mudah terlihat dari kejauhan.
+
+Zhou meminta salah seorang warga berdiri di seberang jalan dan memeriksa apakah tulisan dapat dibaca dari jarak beberapa puluh langkah. Warga itu menggeleng.
+
+“Dari sini hanya terlihat kainnya.”
+
+Mereka memindahkan papan lebih dekat ke tikungan, tetapi tidak sampai menghalangi jalur gerobak. Setelah itu, seorang warga berjalan kembali ke arah utara untuk memastikan peringatan terlihat sebelum orang harus memilih jalan.
+
+“Sekarang terbaca,” katanya.
+
+Di percabangan kedua, keadaan lebih sulit. Jalan kebun menurun dan sebagian tertutup pagar bambu. Orang yang datang dari arah dusun mungkin mengira jalur sempit itu jalan utama karena tanahnya lebih rata.
+
+Li Shun menyuruh warga memasang papan pada sisi luar pagar, bukan di tengah jalan. Mereka juga menancapkan patok kecil di tepi jalur yang tidak boleh dilalui gerobak. Pemasangan itu dilakukan tanpa menyentuh tiang penanda.
+
+Luo Peng memperhatikan patok yang baru ditanam. “Kalau hujan deras, patok ini bisa miring.”
+
+“Karena itu hanya peringatan sementara,” jawab Li Shun. “Saya akan meminta tukang jalan memeriksanya setiap pagi sampai perangkat penanda kembali berfungsi.”
+
+Zhou menyetujui keputusan itu. “Pastikan warga tahu bahwa kain merah bukan tanda jalur aman. Itu hanya tanda bahwa mereka harus berhenti dan bertanya.”
+
+Li Shun mengulangi pesan tersebut kepada dua warga. Salah seorang kemudian berjalan ke rumah terdekat untuk memberitahu keluarga yang tinggal di dekat percabangan.
+
+Setelah peringatan dipasang, Zhou meminta izin untuk memeriksa tali cabang sekali lagi. Kali ini Li Shun memanggil Duan Kui dari bengkel. Tukang kayu itu datang membawa pisau kecil dan sepotong tali yang biasa dipakai untuk menguji kekuatan serat. Ia tidak mengaku ahli perangkat penanda, tetapi pernah memperbaiki tali pengangkat pada gudang dusun.
+
+Fang menjelaskan bagian yang perlu diperiksa. Duan Kui mendekat tanpa menarik tuas atau menggerakkan papan. Ia melihat serat yang terurai, lalu memeriksa bagian tali yang masih utuh di dekat simpul.
+
+“Bagian ini tidak putus karena satu tarikan,” katanya setelah beberapa saat. “Seratnya aus bertahap. Ada bagian yang menipis lebih dulu, lalu serat luar mulai terurai.”
+
+“Apakah karena tali terlalu tua?” tanya Zhou.
+
+“Bisa jadi. Tetapi saya tidak tahu kapan tali ini dipasang atau seberapa sering digunakan. Ada bekas gesekan pada satu sisi. Jika tali terus bergesekan dengan tepi kayu atau pemandu yang kasar, bagian itu akan lebih cepat aus.”
+
+Fang memeriksa bagian yang ditunjuk tanpa mengubah posisi tali. “Apakah gesekan itu cukup untuk menjelaskan seluruh kerusakan?”
+
+“Saya tidak bisa memastikan. Saya hanya bisa mengatakan bekasnya ada di sini.” Duan Kui menunjuk sisi bawah pemandu. “Kalau kalian ingin menggantinya, jangan gunakan tali yang lebih tipis. Tali baru juga harus diperiksa ukurannya dan dipasang dengan simpul yang sesuai. Saya tidak akan memasangnya tanpa melihat seluruh jalur tarikan.”
+
+Zhou tidak meminta Duan Kui memperbaiki perangkat. “Keterangan itu akan kami laporkan. Apakah Anda bersedia menjelaskan hal yang sama kepada petugas Balai Tugas jika mereka datang?”
+
+“Bersedia, selama saya tidak diminta menyatakan sesuatu yang tidak saya ketahui.”
+
+“Tidak akan.”
+
+Qian mencatat beberapa kata setelah Fang memberi isyarat bahwa pemeriksaan telah selesai. Ia menulis bahwa Duan Kui melihat bekas gesekan pada satu sisi tali dan menilai seratnya aus bertahap. Ia tidak menulis bahwa gesekan tersebut merupakan penyebab pasti.
+
+Ketika Qian menutup buku, sebuah suara roda terdengar dari arah utara.
+
+Sebuah gerobak kecil muncul di tikungan. Pengemudinya seorang lelaki tua dengan topi jerami lebar. Ia memperlambat laju saat melihat kain merah, tetapi kemudian menoleh ke arah tiang penanda yang menggantung miring.
+
+“Apakah jalur atas masih bisa dilewati?” tanyanya.
+
+Salah seorang warga segera mendekat. “Jangan mengandalkan tiang itu. Jalur penanda sedang diperiksa. Jika hendak menuju dusun, ikuti jalan bawah. Gerobak harus dipandu melewati bagian sempit.”
+
+Pengemudi itu mengerutkan dahi. “Biasanya papan di tiang menunjukkan arah.”
+
+“Sekarang tidak berfungsi.”
+
+Lelaki tua itu turun dari tempat duduk dan memeriksa papan peringatan. Ia tidak mencoba melewati percabangan sebelum warga menunjukkan jalan yang benar.
+
+Zhou memperhatikan roda gerobak itu. “Apakah muatan Anda berat?”
+
+“Tidak banyak. Dua karung biji-bijian.”
+
+“Jangan melewati jalur kebun. Bagian sempitnya belum diperiksa untuk gerobak.”
+
+Pengemudi itu mengangguk. Dua warga kemudian memandunya ke jalan bawah. Gerobak berjalan perlahan, dan salah seorang warga menyingkirkan ranting yang menghalangi sisi roda. Tidak ada yang meminta kelompok Lingjian mengangkat muatan atau menarik kendaraan.
+
+Setelah gerobak lewat, Li Shun memandang papan peringatan. “Setidaknya sekarang orang tidak akan mengira tiang itu masih memberi petunjuk.”
+
+“Selama warga menjalankan tugasnya,” kata Zhou. “Peringatan tidak akan berguna jika dibiarkan tanpa pemeriksaan.”
+
+Li Shun menyetujui. Ia menunjuk dua warga yang memasang papan. Mereka akan bergantian memeriksa patok sampai petugas resmi datang.
+
+Fang kemudian meminta kelompok kembali ke sisi pos. Ia tidak ingin mereka meninggalkan lokasi tanpa memastikan bahwa papan dan tali tetap berada dalam kondisi yang sama seperti saat diperiksa. Mereka mencatat posisi tali, bekas gesekan, dan keadaan pasak yang belum diganti. Pasak lama masih berada di bengkel Duan Kui; tidak ada bagian baru yang dipasang.
+
+“Untuk sementara, perangkat tetap tidak boleh digunakan,” kata Fang kepada Zhou.
+
+“Benar. Kita tidak memiliki tali pengganti yang sudah diukur, dan belum ada petugas yang menyatakan seluruh mekanismenya aman.”
+
+Mereka tidak mencoba menggerakkan papan untuk menguji apakah tali masih sanggup menahan beban. Satu tarikan yang salah dapat membuat papan jatuh atau merusak bagian lain. Pemeriksaan lebih jauh harus dilakukan oleh orang yang ditugaskan dan memahami seluruh susunan perangkat.
+
+Dalam perjalanan kembali, Qian meminta waktu untuk menyalin catatan. Mereka berhenti di tempat teduh dekat pagar kebun. Ia menulis dengan tangan kiri, perlahan, sementara Fang memeriksa daftar temuan.
+
+“Jangan gabungkan keterangan Duan Kui dengan kesimpulan kita,” kata Fang. “Dia melihat bekas gesekan. Dia tidak memastikan penyebab seluruh kerusakan.”
+
+Qian mengangguk dan memisahkan dua baris catatan. Satu berisi pengamatan Duan Kui, satu lagi berisi keputusan kelompok untuk tidak menggunakan perangkat.
+
+Zhou membaca ringkasan itu sebelum mereka meninggalkan tempat. Ia meminta satu tambahan: peringatan sementara telah dipasang pada dua percabangan, tetapi penjagaan dan pemeriksaan hariannya menjadi tanggung jawab pengurus dusun. Lingjian tidak boleh menulis seolah-olah telah mengambil alih pemeliharaan jalan.
+
+Ketika mereka kembali ke rumah singgah, Wei Shun melaporkan bahwa gerobak dan muatan tetap aman. Tidak ada orang yang mencoba memindahkannya. Petugas perlengkapan juga menerima kabar bahwa jalan utara belum dapat dilalui gerobak tanpa pemeriksaan lebih lanjut.
+
+Zhou menyusun laporan tambahan untuk Balai Tugas. Ia mencantumkan pemasangan peringatan sementara, percobaan pengguna jalan yang berhasil diarahkan ke jalur bawah, serta pemeriksaan Duan Kui terhadap tali cabang. Ia menegaskan bahwa perangkat belum diperbaiki dan tidak boleh digunakan.
+
+Laporan itu diserahkan kepada pembawa pesan yang akan berangkat ke kota pada pagi berikutnya. Balai Tugas diminta mengirim petugas yang memahami mekanisme penanda, membawa tali dengan ukuran sesuai, dan memeriksa pemandu tempat tali bergesekan. Zhou juga meminta jawaban mengenai lembar harian yang hilang serta ukuran roda gerobak pengiriman.
+
+Malam turun ketika Qian selesai menyalin catatan. Pangkal ibu jarinya mulai menegang. Ia berhenti sebelum Fang perlu mengingatkannya.
+
+Di luar rumah singgah, gerobak mereka masih menunggu. Pos penanda tetap tidak berfungsi, tetapi warga kini memiliki peringatan yang dapat dibaca. Jalur itu belum aman untuk semua kendaraan, dan penyebab ausnya tali belum terbukti sepenuhnya.
+
+Qian memandang catatan terakhirnya. Hari itu mereka tidak menemukan peti ketiga, tidak memperoleh lembar harian, dan tidak mengetahui siapa yang pertama kali membiarkan tali menipis. Namun, satu bahaya telah dikurangi: orang yang datang dari utara tidak lagi harus menebak-nebak arti tiang yang rusak.
+
+Itu bukan penyelesaian penyelidikan. Setidaknya, untuk sementara, jalan tidak lagi dibiarkan tanpa peringatan.
+
+
+## Status prosa Era 2 — Bab 8–31
+
+Prosa Era 2 kini berlanjut sampai Bab 31 dalam `41-prosa-pembuka-era2.md`. Bab 31, **“Jalan yang Masih Terbuka”**, membawa kelompok berjalan kaki dari rumah singgah menuju pos penghubung di punggung bukit. Mereka memeriksa rute dan menemukan bagian tanah tergerus serta batu penahan yang harus dilewati hati-hati; jalur masih dapat dilalui pejalan kaki, tetapi tidak dinyatakan layak untuk gerobak. Pos penghubung kosong ketika diperiksa. Atap sisi timur turun, dinding memiliki bagian terlepas, papan penunjuk tidak ada, dan tali sisa pada tiang telah mengeras. Satu bidang meja tampak lebih bersih daripada sekitarnya, tetapi penyebabnya tidak diketahui dan tidak dianggap bukti dokumen diambil. Keterangan seorang warga bahwa pintu pos beberapa kali tertutup hanya perkiraan tanpa tanggal pasti. Zhou memisahkan temuan lapangan dari keterangan warga dan tidak menganggap kerusakan pos penghubung berkaitan dengan pos penanda pertama. Balai Tugas belum membalas karena pembawa pesan baru berangkat pagi itu. Gerobak tetap dijaga Wei Shun dan petugas perlengkapan di rumah singgah. Peti ketiga dan lembar harian belum ditemukan. Audit pembacaan internal tersedia di [64-audit-pembacaan-prosa-era2-bab31.md](./64-audit-pembacaan-prosa-era2-bab31.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–31 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
