@@ -1,6 +1,6 @@
 # Pembacaan Penuh Era 1 Setelah Penyuntingan
 
-> **Status: audit editorial internal atas tujuh bab prosa terbaru.** Pembacaan ini dilakukan oleh model, bukan pembaca manusia independen. Draf belum kanon dan belum dinyatakan masterpiece.
+> **Status: pembacaan penuh versi sebelum penyuntingan bahasa akhir.** Audit ini merupakan catatan historis internal oleh model, bukan pembaca manusia independen. Pembaruan setelah penyuntingan baris terakhir dicatat dalam `36-audit-penyuntingan-bahasa-akhir-era1.md`. Draf belum kanon dan belum dinyatakan masterpiece.
 
 ## 1. Putusan keseluruhan
 
