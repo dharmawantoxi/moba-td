@@ -223,7 +223,15 @@ Qian mengulanginya. Kali ini ia mengangkat lebih lambat. Beban tetap berat, teta
 
 “Kalau kamu sudah tahu jawaban yang ingin didengar, jangan bertanya.”
 
-Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menambahkan petunjuk lain saat itu.
+Lelaki tua mengambil keranjangnya. Pegangan anyamannya sudah aus dan hampir terlepas. Qian menahan salah satu sisinya ketika lelaki itu hendak mengangkat.
+
+“Pegang bagian bawahnya,” kata lelaki tua.
+
+“Saya tahu.” Qian menggeser keranjang agar beban tidak menarik pegangan yang rusak. “Kalau putus, kamu harus mengumpulkan isinya lagi.”
+
+Lelaki tua memeriksa pegangan itu, lalu mengangguk singkat. “Kamu mulai memperhatikan hal yang berguna.”
+
+Ia membawa keranjangnya pergi. Tidak ada ucapan terima kasih, dan Qian tidak menunggunya.
 
 Pada giliran berikutnya, Qian mencoba gerakan tersebut saat membawa keranjang. Pekerja tua melihat napasnya mulai tidak teratur, lalu menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu sambil menjaga irama gerak tubuh. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Petunjuk sederhana itu hanya membantu Qian bekerja lebih lama tanpa cepat pusing.
 
@@ -412,7 +420,7 @@ Qian menahan napas yang terasa sakit. Ia dapat mencoba meraih tongkat, tetapi ja
 
 “Dengar?”
 
-Qian mengangguk sekali.
+Qian mengangguk sekali. Ia tidak berniat mematuhi ancaman itu selamanya. Untuk saat ini, Ma Zhen hanya perlu percaya bahwa ancamannya berhasil.
 
 Ma Zhen menarik tongkatnya. “Bagus. Kembali bekerja.”
 
@@ -462,11 +470,23 @@ Qian menunggu.
 
 Lelaki tua meletakkan tali itu kembali. “Kalau petugas memanggil saya, saya akan mengatakan apa yang saya dengar. Saya tidak akan menambahkan apa pun.”
 
-Qian mengangguk. Itu bukan janji bahwa lelaki itu akan berdiri di sisinya dalam semua perkara. Ia hanya bersedia menceritakan satu kejadian yang dilihat dan didengarnya sendiri.
+Qian mengangguk. Ia tidak meminta lelaki itu membela dirinya atau menutupi kesalahannya sendiri. Ia hanya membutuhkan kesaksian tentang peringatan yang didengar sebelum kereta bergerak.
 
-“Terima kasih,” kata Qian.
+“Kalau petugas bertanya tentang ganjal, katakan juga saya yang memasangnya,” kata Qian. “Jangan mengubah keteranganmu demi saya.”
 
-“Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
+Lelaki tua memandangnya beberapa saat. “Kamu tidak takut keterangan itu merugikanmu?”
+
+“Kalau saya meminta kamu bicara, saya harus siap mendengar apa yang benar-benar kamu lihat.”
+
+“Nama saya He Shun,” katanya kemudian. “Kalau petugas memanggil, gunakan nama itu.”
+
+Qian mengangguk. “Saya akan mengingatnya.”
+
+“Tidak perlu mengingat lebih dari yang kamu butuhkan.”
+
+“Nama saksi termasuk yang saya butuhkan.”
+
+He Shun mengangkat keranjangnya. “Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
 
 Pekerja tua mengangkat keranjangnya dan pergi.
 
@@ -581,7 +601,7 @@ Pekerja tua bergerak maju. Dua pekerja lain menahannya.
 
 Pemuda itu mengarahkan pedang ke wajah Qian. “Kalau dia mengganggu latihan lagi, saya akan membuatnya tidak bisa bekerja.”
 
-Qian mengangkat mata. Ia masih memperhatikan posisi kaki pemuda itu, tetapi kini ia tidak memiliki ruang untuk mencoba apa pun. Perbedaan kemampuan mereka terlalu besar. Ia bahkan tidak sanggup berdiri dengan benar.
+Qian mengangkat mata. Ia masih memperhatikan posisi kaki pemuda itu. Ia menyimpan urutan gerak lawannya, tetapi tidak punya ruang untuk menguji pemahamannya. Perbedaan kemampuan mereka terlalu besar. Ia bahkan tidak sanggup berdiri dengan benar.
 
 Suara seorang instruktur terdengar dari tepi lapangan.
 
@@ -617,9 +637,13 @@ Di luar halaman, pekerja tua menahan lengan Qian agar ia tidak jatuh.
 
 Qian tidak membantah. Ia merasakan sakit pada rusuk dan perut. Setiap langkah membuat napasnya pendek.
 
-“Saya tidak bisa membiarkan dia memukulmu lagi,” katanya.
+“Saya tidak ingin kehilangan satu-satunya saksi yang bersedia mengatakan apa yang didengarnya,” katanya.
 
-Pekerja tua menatapnya, tetapi tidak memberi pujian. “Kalau begitu, lain kali pastikan kamu masih bisa berdiri setelahnya.”
+He Shun menatapnya. “Jadi saya hanya saksi?”
+
+Qian tidak segera menjawab. “Itu alasan yang bisa saya jelaskan.” Ia tidak mengatakan bahwa ia juga tidak ingin melihat lelaki tua itu dipukul lagi.
+
+He Shun tidak memberi pujian. “Kalau begitu, lain kali pastikan kamu masih bisa berdiri setelahnya.”
 
 Qian mengingat gerakan pemuda itu. Kaki depan yang menahan tubuh, bahu yang bergerak sebelum pedang, dan perubahan arah serangan setelah lawan mundur. Ia bisa mengingat urutannya. Ia bahkan dapat menunjukkan bagian ketika pemuda itu memindahkan berat tubuh sebelum menusuk.
 
@@ -718,7 +742,7 @@ Gu mengangkat pedang kayu. “Bagian mana yang membuatmu tidak bisa menghindar?�
 
 “Itu hanya hasilnya. Apa yang membuat langkahnya lebih cepat?”
 
-Qian mengingat kejadian di halaman. “Ia memindahkan berat tubuh ke kaki depan.”
+Qian mengingat kejadian di halaman. “Sebelum pedangnya bergerak, tumit belakangnya menekan lantai. Berat tubuh berpindah ke kaki depan.”
 
 Gu menggeleng sedikit. “Kamu melihat perpindahan itu, tetapi belum tentu memahami maksudnya.”
 
@@ -730,7 +754,7 @@ Gu menggeser kaki belakang dan menggerakkan bahu. Pedang bergerak lurus ke depan
 
 “Apa yang terjadi?”
 
-“Kaki belakang mendorong tubuh. Bahu bergerak sebelum pedang.”
+“Tumit belakang menekan lantai sebelum pinggang bergerak. Bahu menyusul, lalu pedang.”
 
 “Benar. Lalu?”
 
@@ -738,13 +762,9 @@ Gu menggeser kaki belakang dan menggerakkan bahu. Pedang bergerak lurus ke depan
 
 Gu mengulangi gerakan yang sama, tetapi kali ini ia menghentikan dorongan kaki belakang sebelum bahunya bergerak penuh. Pedang hanya bergeser sedikit.
 
-Qian mengamati lutut dan pinggangnya. “Gerakannya tidak selesai.”
+Qian mengamati lutut dan pinggangnya. “Tumit belakangmu tidak menekan lantai kali ini,” kata Qian. “Bahu bergerak, tetapi berat tubuhmu tidak berpindah. Gerakan itu tidak diteruskan ke pedang.”
 
-“Kenapa?”
-
-“Tenaganya tidak sampai ke pedang.”
-
-“Tidak sepenuhnya salah.” Gu menurunkan pedang. “Namun kamu menganggap setiap gerakan bahu sebagai awal serangan. Pada gerakan kedua, bahu saya sengaja bergerak untuk membuatmu bereaksi. Jika kamu menghindar terlalu cepat, kaki depanmu akan terbuka.”
+“Tidak sepenuhnya salah.” Gu menurunkan pedang. “Saya sengaja menggerakkan bahu untuk membuatmu bereaksi. Jika kamu menghindar hanya karena melihat bahu bergerak, kaki depanmu akan terbuka. Kamu mulai membandingkan bagian yang bergerak dengan bagian yang tetap, tetapi satu tanda belum cukup untuk memastikan maksud serangan.”
 
 Qian diam. Ia mengingat pemuda di halaman latihan. Ada gerakan bahu sebelum tusukan, tetapi ia tidak tahu apakah itu benar-benar awal serangan atau bagian dari rangkaian untuk memaksanya bergerak.
 
