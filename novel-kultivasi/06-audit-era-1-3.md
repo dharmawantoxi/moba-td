@@ -1,5 +1,7 @@
 # Audit Lintas Era 1–7 dan Persiapan Era 8 — Langit Kedua
 
+> **Catatan status:** seluruh penilaian dan kesimpulan dalam dokumen ini juga dapat direvisi. Audit ini adalah evaluasi rancangan, bukan putusan final atas kualitas naskah prosa.
+
 **Status:** Era 1–5 (Bab 1–220) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta dokumen pendamping. Era 6–8 telah dipisahkan sebagai tahapan pascaturnamen agar pengkhianatan dan kebangkitan Qian memiliki ruang yang cukup. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
