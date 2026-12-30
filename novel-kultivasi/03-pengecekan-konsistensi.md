@@ -510,3 +510,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian menulis dengan tangan kiri dan berhenti ketika pangkal ibu jari terasa tegang.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 26 tercatat di `59-audit-pembacaan-prosa-era2-bab26.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 32. Pemeriksaan tambahan prosa Era 2 — Bab 27
+
+- [ ] Bab 27 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Jejak roda di dekat saluran air terputus pada kerikil dan bercampur dengan jejak lain; arah, asal, serta muatannya belum diketahui.
+- [ ] Jejak roda tidak dikaitkan dengan peti ketiga tanpa bukti.
+- [ ] Ukuran roda gerobak pengiriman belum tersedia; Zhou meminta Balai Tugas memeriksa inventaris.
+- [ ] Jalur setapak di sisi kebun hanya dapat dilalui pejalan kaki dan memiliki bagian tertutup ranting.
+- [ ] Kelompok meminta izin pemilik kebun dan tidak masuk tanpa persetujuan.
+- [ ] Gerobak dan muatan ditinggalkan di rumah singgah.
+- [ ] Wei Shun dan petugas perlengkapan tinggal menjaga gerobak; Zhou, Fang, Qian, dan Luo Peng melanjutkan dengan berjalan kaki.
+- [ ] Qian tetap pembantu pencatatan, tidak membawa muatan, tidak menentukan rute, dan tetap berada di bawah pengawasan Fang.
+- [ ] Surat laporan serta permintaan pencarian lembar harian dan ukuran roda dikirim melalui pembawa pesan rumah singgah; belum ada balasan.
+- [ ] Pos penanda belum diperiksa pada akhir Bab 27 dan menjadi tujuan pemeriksaan berikutnya.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 27 tercatat di `60-audit-pembacaan-prosa-era2-bab27.md`; nilai model bukan pengganti uji pembaca manusia.
