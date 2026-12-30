@@ -4257,7 +4257,7 @@ Zhou tidak langsung mengikuti. Ia meminta Fang memeriksa jarak dan kondisi jalan
 
 Qian menatap Zhou. “Saya tidak ikut?”
 
-“Kamu tetap di sini untuk mencatat kondisi dan menjaga agar tidak ada orang yang menyentuh perangkat. Luo Peng mendampingimu. Jangan masuk ke jalan menurun dan jangan mengejar siapa pun.”
+“Kamu tetap di sini untuk mencatat kondisi bersama Luo Peng. Jangan menyentuh perangkat, masuk ke jalan menurun, atau mengejar siapa pun.”
 
 Qian mengangguk.
 
