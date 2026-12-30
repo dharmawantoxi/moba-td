@@ -1,12 +1,12 @@
-# Roadmap ±3400 Bab: LANGIT KEDUA
+# Roadmap Cerita: LANGIT KEDUA
 
-Roadmap ini adalah kerangka serial panjang. Angka per era/Langit bersifat fleksibel sesuai keputusan penulis: yang terkunci adalah urutan sebab-akibat, bukan jumlah bab persis tiap lapis.
+Roadmap ini adalah peta perkembangan cerita, bukan kontrak jumlah bab. Nomor bab yang sudah tercatat membantu menjaga kesinambungan naskah yang telah dirancang; semua rentang untuk bagian mendatang bersifat sementara dan boleh berubah. Tidak ada target jumlah bab keseluruhan, batas jumlah bab per era, atau jadwal tetap peralihan genre maupun akhir novel. Yang dijaga adalah sebab-akibat, kematangan build-up, perkembangan karakter, dan kebutuhan cerita.
 
-Total target: **±3400 bab** (2000–3000 kata/bab).
+Panjang bab kerja yang disarankan: sekitar 2.000–3.000 kata, dapat berubah sesuai kebutuhan adegan.
 
 ---
 
-## Bagian I — Wuxia (±1500 bab)
+## Perjalanan di Dunia Fana — Wuxia
 
 ### Arah Utama Bagian I
 
@@ -864,39 +864,33 @@ Setelah memperoleh satu Simpul Arus pada Bab 410, Qian kembali mengembara. Fase 
 
 **Hasil akhir arc:** tiga simpul yang telah dibentuk sebelum Bab 490 diklasifikasikan Qian sebagai tiga simpul inti berdasarkan fungsi penyangga yang dibuktikan melalui pengujian; ini bukan pengetahuan yang ia miliki sejak awal dan tidak menetapkan lokasi anatomi rinci. Ia menambahkan dua Simpul Cabang: satu untuk lengan pedang dan satu untuk tungkai. Untuk waktu singkat ia dapat membagi qi kecil ke kedua cabang secara bersamaan. Ia baru mencapai dua dari enam Simpul Cabang; kapasitas per cabang turun ketika dibagi, sambungan rentan, dan penggunaan panjang dapat melukai meridian. Ia belum menguasai Simpul Silang, belum mencapai Jiao Mai, dan belum dapat melepaskan qi eksternal.
 
-### Fase Puncak Jianghu dan Pendakian Sembilan Lapis (setelah fondasi kebangkitan; rentang ditetapkan berdasarkan perkembangan)
+### Cakrawala Lanjutan — Perkembangan Dunia Fana
 
-- Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
-- Pertarungan besar antar-sekte dan politik Kekaisaran Dacheng menguji garis moral anti-hero-nya.
-- Potongan-potongan ajaran Devan yang datang-pergi mulai terdengar seperti petunjuk tentang dunia di atas jianghu, bukan sekadar teknik bangkit.
-- Pembaca memahami pelan-pelan: napas terdegradasi yang menyelamatkan Qian bukan neigong — itu sisa dari ilmu langit.
+Bagian ini bukan jadwal bab atau daftar tahapan yang wajib diselesaikan dalam urutan waktu tertentu. Ia adalah cakrawala kemungkinan yang harus dibuka hanya ketika perjalanan Qian dan perkembangan Jianghu telah membangun landasannya.
 
-### Fase Puncak Wuxia & Transisi (mendekati Bab 1500 atau sesudahnya; tidak dipaksakan)
+- Qian dapat bergerak melalui lapisan kultivasi berikutnya, perguruan, keluarga bela diri, organisasi, wilayah berbahaya, konflik antarsekte, dan politik Kekaisaran Dacheng. Setiap perkembangan harus lahir dari pengalaman, sumber pengetahuan, latihan, kegagalan, dan konsekuensi yang terlihat.
+- Sembilan lapis wuxia tetap menjadi kerangka sistem kultivasi dunia fana, bukan tenggat untuk mencapai puncak. Qian tidak wajib mencapai lapis tertentu dalam era atau jumlah bab tertentu.
+- Misteri Devan, napas terdegradasi, segel antar-lapis, dan keberadaan dunia di atas Jianghu ditanam secara bertahap. Petunjuk tidak boleh berubah menjadi penjelasan lengkap sebelum pembaca dan Qian memiliki dasar untuk memahaminya.
+- Wuxia dapat berlangsung selama masih ada konflik, perkembangan, dan pengalaman bermakna di dunia fana. Peralihan menuju xianxia hanya terjadi ketika batas dunia fana, skala konflik, pengetahuan Qian, serta build-up misteri telah matang secara dramatik.
+- Jika unsur xianxia mulai hadir sebelum perjalanan wuxia selesai, kehadirannya harus berfungsi sebagai petunjuk atau gangguan yang relevan; jangan memaksa perubahan genre hanya karena satu rahasia terungkap atau satu tingkat kekuatan tercapai.
 
-- Qian mencapai **Lapis 9 Dian Feng — puncak wuxia** manusia fana.
-- Di puncak itu ia sadar batas jianghu bukan langit-langit dunia; ia baru menyentuh lantainya.
-- Misteri Devan sebagai buronan Saptaloka dan segel antar-lapis membuka.
-- **Cliffhanger transisi (sekitar Bab 1500 atau sesudahnya):** gerbang ke Saptaloka terbuka; wuxia berakhir dan xianxia dimulai. Jangan memulai perjalanan xianxia sebelum fase wuxia benar-benar mencapai penutupnya.
+## Cakrawala Dunia Atas — Saptaloka
+
+Saptaloka dan tujuh Langit tetap menjadi rancangan arah jangka panjang, bukan pembagian bab atau jadwal yang harus segera dipenuhi. Urutan konseptual dunia atas tetap:
+
+| Langit | Nama | Fungsi naratif yang mungkin |
+|---|---|---|
+| Langit Pertama | Prathama-loka | Gerbang xianxia; Qian menyadari bahwa kedudukan pendekar fana tidak menjamin keunggulan di dunia ini. |
+| Langit Kedua | Dwitiya-loka | Mengembangkan misteri utama yang berkaitan dengan judul *Langit Kedua* dan asal-usul Devan. |
+| Langit Ketiga | Tritiya-loka | Membuka pertanyaan tentang susunan dan hubungan antarlapis. |
+| Langit Keempat | Caturtha-loka | Menghadirkan ancaman dan kebenaran yang berkaitan dengan Devan. |
+| Langit Kelima | Pancama-loka | Menguji batas moral Qian melalui harga kekuatan dan pilihan yang semakin berat. |
+| Langit Keenam | Sastha-loka | Memperlihatkan bagian penting dari rahasia segel dan hubungan seluruh lapisan. |
+| Langit Ketujuh | Saptama-loka | Menjadi ruang penyelesaian konflik utama, asal-usul Saptaloka, kejahatan Devan, dan pilihan akhir Qian. |
+
+Urutan tujuh Langit adalah rancangan struktur dunia, tetapi isi, durasi, urutan pengungkapan rahasia, bahkan kebutuhan mempertahankan atau mengubah pembagian saga harus dievaluasi ketika cerita mendekatinya. Tidak ada jumlah bab yang ditetapkan untuk satu Langit. Akhir novel tidak ditentukan oleh angka: cerita selesai ketika konflik utama, perkembangan karakter, misteri yang dijanjikan, dan konsekuensi pilihan Qian memperoleh penyelesaian yang layak. Ending tertutup tetap menjadi arah yang diinginkan, bukan alasan untuk mempercepat cerita.
 
 ---
-
-## Bagian II — Xianxia Saptaloka (dimulai Bab 1500+, ±1900 bab atau lebih, fleksibel)
-
-Prinsip: setiap Langit adalah dunia dengan aturan, musuh, dan misterinya sendiri. Chen Qian tetap sendiri, tetap anti-hero, dan garis moralnya makin terkikis. Setelah menembus xianxia, tubuhnya berhenti menua secara fisik.
-
-| Langit | Perkiraan bab | Fungsi saga |
-|---|---:|---|
-| Prathama-loka | ±300 | Qian belajar kultivasi Sanskrit buatan dari nol di dunia yang menganggap pendekar fana remeh |
-| Dwitiya-loka | ±350 | Saga inti judul *Langit Kedua*; asal-usul Devan mulai terkuak |
-| Tritiya-loka | ±250 | Misteri kenapa lapis-lapis itu disusun |
-| Caturtha-loka | ±250 | Pemburu Devan dari Saptaloka muncul sebagai ancaman nyata |
-| Pancama-loka | ±250 | Titik kritis anti-hero: harga naik kelas mulai mengorbankan kemanusiaannya |
-| Sastha-loka | ±250 | Segel asal Saptaloka terlihat; konflik semua lapis bertemu |
-| Saptama-loka + epilog | ±300 | Final tertutup: asal Saptaloka, kejahatan Devan, dan pilihan akhir Qian menyelesaikan cerita |
-
-Jumlah bab per Langit boleh bergeser ratusan bab mengikuti kebutuhan cerita. Xianxia baru dimulai pada Bab 1500 atau sesudahnya; total keseluruhan tetap ditargetkan sekitar 3400 bab atau lebih, dan urutan tujuh Langit tidak boleh dibalik.
-
-
 
 ## Prinsip Pengembangan Fantasi dan Pertarungan
 
@@ -954,4 +948,4 @@ Aturan ini berlaku sejak Era 1 dan mengikat seluruh tokoh, bukan hanya Chen Qian
 
 ## Catatan Produksi
 
-Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Urutan besar yang harus dijaga adalah: masa budak → promosi Lingjian → pengalaman Jianghu → seleksi dan Turnamen Tujuh Sekte Bab 181–220 → pembangunan kecemburuan Luo Tian di Era 6 → pengkhianatan, fitnah, dan penghancuran dantian di Era 7 → pelarian dan pertemuan Xie San → kebangkitan tanpa dantian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup. Nomor bab dapat diperpanjang bila sebab-akibat belum matang.
+Roadmap ini tidak menetapkan umur atau jumlah bab saat transisi, dan tidak mengunci jumlah bab tiap Langit maupun total novel. Urutan besar yang harus dijaga adalah: masa budak → promosi Lingjian → pengalaman Jianghu → seleksi dan Turnamen Tujuh Sekte Bab 181–220 → pembangunan kecemburuan Luo Tian di Era 6 → pengkhianatan, fitnah, dan penghancuran dantian di Era 7 → pelarian dan pertemuan Xie San → kebangkitan tanpa dantian → perjalanan panjang di dunia fana → peralihan ke cakrawala yang lebih luas bila build-up matang → pengungkapan Saptaloka bila cerita membutuhkannya → penyelesaian yang layak. Tidak ada angka bab untuk transisi atau akhir.
