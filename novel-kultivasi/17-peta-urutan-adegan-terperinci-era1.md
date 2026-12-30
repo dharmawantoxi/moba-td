@@ -348,24 +348,15 @@ Penulisan ulang dimulai hanya setelah semua pertanyaan berikut terjawab dalam ra
 
 ## 10. Status penulisan ulang
 
-Draf prosa baru telah dimulai dalam `18-prosa-revisi-era1.md`:
-- Bab 1 — Jatah, Beban, dan Pedang: memperkenalkan rutinitas Qian, demonstrasi tenaga dalam, pola awal pengamatan, tujuan Deng Shun, dan kecelakaan kereta batu.
-- Bab 2 — Nama yang Dipakai: merawat luka, mencatat keterangan, memperlihatkan keputusan Qian menggunakan nama Deng tanpa izin, dan memecahkan kepercayaan di antara mereka.
+Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama telah digabung menjadi lima bab kerja yang mengikuti ritme dramatik dan pedoman panjang bab. Unit pemeriksaan berikutnya menjadi awal Bab 6.
 
-Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audit-prosa-revisi-era1-bab2.md`. Kedua bab dipertahankan sebagai draf kerja, bukan naskah final. Bab 3 harus mengembangkan pencarian bukti, tekanan kerja, dan konsekuensi sosial tanpa menghadirkan Gu terlalu cepat atau mengulang ancaman yang sama.
+| Bab kerja | Isi | Audit unit |
+|---|---|---|
+| Bab 1 — Jatah, Beban, dan Pedang | Rutinitas Qian, demonstrasi tenaga dalam, pola awal pengamatan, tujuan Deng, dan kecelakaan kereta batu | `19-audit-prosa-revisi-era1.md` |
+| Bab 2 — Nama dan Serat yang Disisihkan | Perawatan luka, Qian memakai nama Deng tanpa izin, hubungan retak, pencarian informasi tali, dan tekanan Ma melalui penugasan | `20-audit-prosa-revisi-era1-bab2.md`, `21-audit-prosa-revisi-era1-bab3.md` |
+| Bab 3 — Tanda Merah dan Tongkat Hitam | Potongan tali bertanda merah, Qian menjaga identitas sumber, Ma memaksa perubahan keterangan dan memukul Qian | `22-audit-prosa-revisi-era1-bab4.md`, `23-audit-prosa-revisi-era1-bab5.md` |
+| Bab 4 — Pijakan dan Halaman yang Belum Siap | Pemeriksaan pemukulan, dasar pijakan Deng, qinggong, bentrokan dengan murid luar, dan laporan Han | `24-audit-prosa-revisi-era1-bab6.md`, `25-audit-prosa-revisi-era1-bab7.md` |
+| Bab 5 — Laporan dari Halaman dan Dua Gerak | Gu memeriksa Qian dan menguji pengamatan melalui demonstrasi yang dapat dibandingkan | `26-audit-prosa-revisi-era1-bab8.md`, `27-audit-prosa-revisi-era1-bab9.md` |
+| Bab 6 — Kesaksian yang Tidak Dibeli | Deng bersaksi atas kehendaknya sendiri; pemeriksaan mengonfirmasi tanda merah dan tanggung jawab bersama | `28-audit-prosa-revisi-era1-bab10.md`; bab ini masih berlanjut |
 
-- Bab 3 — Serat yang Disisihkan: Qian mencari informasi tentang tali, menukar jatah untuk keterangan yang belum dapat dijadikan kesaksian, dan melihat Ma Zhen menekan Deng melalui penugasan kerja. Audit: `21-audit-prosa-revisi-era1-bab3.md`.
-
-- Bab 4 — Tanda Merah: Qian menemukan potongan tali bertanda kapur merah, menyerahkannya kepada petugas tanpa membuka identitas sumber, sementara Deng menanggung akibat penugasan di lereng timur. Audit: `22-audit-prosa-revisi-era1-bab4.md`.
-
-- Bab 5 — Tongkat Hitam: Ma Zhen mencoba memaksa Qian mengubah keterangannya; Qian menghindari satu ayunan, gagal membaca serangan berikutnya, terluka kembali, dan seorang pekerja melaporkan pemukulan. Audit: `23-audit-prosa-revisi-era1-bab5.md`.
-
-- Bab 6 — Pijakan yang Tertahan: laporan pemukulan diperiksa, Qian mulai bekerja ringan setelah perawatan, Deng menunjukkan dasar pijakan, dan Qian menyaksikan qinggong tanpa memahaminya sepenuhnya. Audit: `24-audit-prosa-revisi-era1-bab6.md`.
-
-- Bab 7 — Halaman yang Belum Siap: perlengkapan yang belum tersedia memicu bentrokan murid luar dengan pekerja; Qian menghindari satu serangan tetapi kalah setelah lawan mengubah jarak, dan Han Zhenyu melaporkan insiden ke Balai Pengajaran. Audit: `25-audit-prosa-revisi-era1-bab7.md`. Han kini tercatat sebagai tokoh yang pertama kali muncul pada Era 1, bukan hanya Era 2.
-
-- Bab 8 — Laporan dari Halaman: Han Zhenyu membawa laporan ke Gu Shouyuan; Gu memeriksa keterangan Qian dan menjaga batas bahwa perkara serta status budaknya belum diputuskan. Audit: `26-audit-prosa-revisi-era1-bab8.md`.
-
-- Bab 9 — Dua Gerak: Gu menguji pengamatan Qian melalui gerakan yang dapat dibandingkan; Qian membuat prediksi yang benar, salah membaca perubahan arah, dan tidak mampu membedakan gerakan Gu. Audit: `27-audit-prosa-revisi-era1-bab9.md`.
-
-- Bab 10 — Kesaksian yang Tidak Dibeli: Deng bersaksi atas kehendaknya sendiri, pekerja pengikat tali mengonfirmasi tanda merah, dan pemeriksaan menyimpulkan kerusakan juga disebabkan ganjal Qian yang terlalu tinggi. Gu memisahkan perkara Ma Zhen dari penilaian bakat Qian. Audit: `28-audit-prosa-revisi-era1-bab10.md`.
+Audit kesatuan sepuluh unit pertama tercatat di `29-audit-kesatuan-prosa-era1.md`. Penggabungan ini bersifat kerja dan dapat diubah setelah pembacaan menyeluruh. Lima bab pertama dan awal Bab 6 belum kanon. Bab berikutnya harus mengembangkan pertarungan kepentingan atas status Qian, bukan mengulang pemeriksaan fakta.
