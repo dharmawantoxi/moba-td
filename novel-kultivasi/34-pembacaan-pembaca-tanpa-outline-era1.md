@@ -59,7 +59,7 @@ Namun, saya belum akan menyebut tujuh bab ini masterpiece. Ia memiliki fondasi k
 
 ## 6. Pekerjaan berikutnya
 
-1. Sunting gestur dan dialog secara selektif, terutama pada Bab 2, 3, dan 6. Jangan menghapus sikap tertutup Qian; cari variasi tindakan yang lebih spesifik.
+1. Satu penyuntingan selektif telah mengurangi anggukan generik pada Bab 3 dan 6 tanpa mengubah watak tertutup Qian. Lanjutkan pemeriksaan dialog dan gestur pada Bab 2, 3, dan 6; cari variasi tindakan yang lebih spesifik tanpa menghapus jeda yang memang bermakna.
 2. Pastikan setiap pertanyaan dalam pemeriksaan membawa informasi baru, mengubah posisi tawar, atau membuka karakter. Jika tidak, padatkan.
 3. Pertahankan akhir yang tenang, tetapi pastikan detail tanda kayu, daftar murid, dan tempat tinggal benar-benar menjadi payoff atas kehidupan Qian sebagai budak.
 4. Jangan menambah duel, jurus bernama, atau kenaikan kultivasi demi membuat akhir lebih besar.
