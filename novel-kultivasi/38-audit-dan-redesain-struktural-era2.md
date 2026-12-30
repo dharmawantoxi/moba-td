@@ -1,0 +1,139 @@
+# Audit dan Redesain Struktural Era 2 — Jalan Pedang dan Darah
+
+> **Status: audit selesai; struktur pengganti disarankan sebagai jalur kerja.** Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk redesain, tetapi belum masuk penulisan prosa. Tidak ada jumlah bab atau rentang nomor bab yang dikunci.
+
+## 1. Titik awal yang benar
+
+Era 2 harus dimulai tepat setelah akhir naskah Era 1, bukan dari versi roadmap lama.
+
+Pada akhir Era 1, Qian sudah:
+- resmi dibebaskan dari status budak;
+- diterima sebagai murid luar tingkat rendah;
+- menerima tanda pengenal dan tempat tinggal di bangunan murid luar;
+- memperoleh izin mengikuti pengajaran dasar mulai hari berikutnya;
+- memiliki fondasi tubuh, pijakan, napas, dan kesadaran qi yang sangat samar;
+- belum menguasai pedang, belum memiliki metode kultivasi yang dapat dijalankan sendiri, dan belum mempunyai teknik pribadi.
+
+Karena itu, adegan lama **"Nama di Daftar Murid"** yang kembali menggambarkan penerimaan tanda dan penempatan asrama harus dihapus. Peristiwa tersebut sudah menjadi penutup Era 1. Era 2 langsung memperlihatkan kehidupan pertama Qian sebagai murid luar: aturan asrama, jadwal pengajaran, pembagian giliran latihan, dan kenyataan bahwa status barunya tidak membuat murid lain otomatis menerimanya.
+
+## 2. Putusan atas outline lama
+
+Outline lama memiliki beberapa bahan yang layak dipertahankan, tetapi belum layak dipakai tanpa perubahan.
+
+### Bahan yang dipertahankan
+- Han Zhenyu sebagai pengajar yang tegas dan menuntut dasar resmi.
+- Tang Mu sebagai kenalan praktis yang memiliki kepentingan sendiri.
+- Xu Cheng sebagai rival awal yang mengalahkan Qian secara tegas.
+- Tiga Belas Tebasan Dasar sebagai kurikulum resmi murid luar Lingjian, bukan teknik rahasia.
+- Gejala ketidakcocokan metode kultivasi Lingjian yang masih disalahartikan sebagai kendali qi belum matang.
+- Rangkaian tiga perubahan sudut sebagai prototipe tanpa nama.
+- Pengalaman lapangan yang memperlihatkan bahwa pertarungan Jianghu tidak mengikuti aturan halaman latihan.
+- Pertukaran bela diri terbatas dengan Yunjin dan kekalahan Qian dari Pei Zhaolin.
+
+### Masalah yang harus diperbaiki
+1. **Pengulangan akhir Era 1.** Penerimaan, tanda pengenal, dan asrama sudah terjadi; mengulangnya melemahkan momentum.
+2. **Terlalu banyak bab latihan yang berdiri sendiri.** Latihan, ujian, duel, peringkat, perebutan tempat, dan evaluasi Gu berisiko menjadi daftar materi. Latihan harus menyatu dengan konflik, tujuan, atau konsekuensi yang berbeda.
+3. **Dua perjalanan pengawalan berurutan.** Era 2 lama memuat pengawalan peti, sedangkan pembuka Era 3 juga berupa pengawalan muatan menuju Qinghe. Dua misi dengan bentuk serupa akan terasa berulang. Misi Era 2 sebaiknya bukan pengawalan kargo.
+4. **Alasan duel Xu terlalu bergantung pada gengsi.** Qian tidak seharusnya menerima tantangan hanya karena takut dianggap tidak pantas atau ingin membuktikan harga dirinya. Ia harus memiliki alasan praktis dan sesuai watak antihero.
+5. **Daftar awal Turnamen Tujuh Sekte terlalu dini.** Era 4 sudah memiliki seleksi resmi wakil Lingjian. Daftar turnamen pada akhir Era 2 tidak memberi manfaat dramatik sebanding dan berisiko membuat proses seleksi berulang. Hapus hasil ini.
+6. **Keputusan meninggalkan tawanan belum cukup terikat pada tokoh dan akibat.** Jika pilihan itu dipertahankan, orang yang ditinggalkan harus jelas, alasan mundur harus dapat dipahami, dan konsekuensinya harus muncul kembali. Jangan menjadikan pilihan itu sekadar catatan bahwa Qian pragmatis.
+7. **Luka telapak kanan belum cukup memengaruhi pembelajaran pedang.** Ini batas fisik yang sudah dibangun sejak Era 1 dan harus membentuk proses latihan, bukan hilang ketika Qian menerima pedang.
+8. **Perkembangan motivasi harus bertahap.** Qian belum ingin menjadi pendekar terkuat. Ia mulai belajar karena ingin memiliki kendali atas hidupnya; pengalaman Jianghu kelak membuatnya memahami bahwa kebebasan tanpa kekuatan juga rapuh.
+
+## 3. Struktur pengganti yang disarankan
+
+Gunakan empat rangkaian dramatik yang saling menyebabkan. Pembagian ini adalah urutan fungsi cerita, bukan jumlah bab.
+
+### Rangkaian A — Memasuki Barisan
+
+**Fungsi:** memperlihatkan kehidupan murid luar setelah kebebasan, bukan mengulang upacara penerimaan.
+
+- Qian menempati ranjang yang sudah ditunjukkan pada akhir Era 1 dan mempelajari aturan praktis asrama serta pembagian waktu latihan.
+- Tang Mu diperkenalkan melalui persoalan konkret: jadwal penggunaan halaman, giliran senjata, atau perlengkapan latihan. Ia membantu karena kerja sama praktis menguntungkan kedua pihak, bukan karena iba atau langsung bersahabat.
+- Han Zhenyu memulai pengajaran pedang resmi. Ia menjelaskan prinsip dasar Lingjian dan kurikulum Tiga Belas Tebasan Dasar.
+- Luka telapak kanan membatasi genggaman dan durasi latihan. Qian tidak boleh sembuh mendadak. Ia dapat mempelajari pijakan, jarak, posisi tubuh, dan urutan gerak sebelum mampu menggunakan pedang secara penuh.
+- Jika Qian sementara memakai tangan kiri atau mengubah cara memegang pedang, tunjukkan bahwa itu penyesuaian terbatas akibat luka, bukan penguasaan tangan kiri seketika. Setelah telapak pulih, keterbatasan genggaman tetap dapat muncul saat tekanan, benturan, atau latihan panjang.
+- Bakat pengamatan terlihat melalui hal yang spesifik—perpindahan berat, urutan kaki-pinggang-bahu, perubahan jarak—tetapi Qian belum dapat mengeksekusi semua yang ia pahami.
+- Latihan berpasangan menjadi ujian kendali: Qian membaca satu pola dengan benar, bergerak terlalu cepat, lalu hampir mencederai pasangan. Han menghentikan latihan dan menegaskan bahwa pemahaman tanpa kendali membahayakan orang lain.
+
+**Hasil rangkaian:** Qian mendapat tempat dalam rutinitas murid luar, tetapi belum diterima secara sosial atau unggul dalam latihan. Tang menjadi kenalan yang memiliki kepentingan sendiri; Han menjadi pengajar, bukan pelindung.
+
+### Rangkaian B — Kekalahan dan Batas Tubuh
+
+**Fungsi:** memaksa Qian mengukur jarak antara kemampuan mengamati dan kemampuan bertarung.
+
+- Xu Cheng muncul sebagai murid luar yang memiliki dasar pedang, kecepatan, dan dukungan sosial lebih baik. Ia meremehkan latar belakang Qian, tetapi tidak menjadi penjahat yang terus mengganggu setiap bab.
+- Konflik mereka harus tumbuh dari masalah nyata di halaman latihan atau penilaian kemampuan, bukan sekadar ejekan. Han dapat mengatur uji tanding terawasi setelah perselisihan mengganggu latihan.
+- Qian menerima uji tanding bukan demi kehormatan atau pujian. Ia memiliki alasan praktis untuk mengetahui batasnya dan mempertahankan hak mengikuti latihan bersama. Ia tidak boleh dipaksa oleh aturan duel yang belum pernah ditetapkan Bible.
+- Xu mengalahkan Qian dengan tegas melalui kecepatan, jarak, dan penguasaan pedang. Qian membaca beberapa tanda, tetapi terlambat menanggapi perubahan tempo dan kehilangan senjata. Tidak ada kemenangan moral yang menyamarkan kekalahan.
+- Qian meninjau kesalahannya dan memperbaiki satu aspek tertentu, bukan mengulang duel dalam pikirannya tanpa perubahan tindakan.
+- Metode kultivasi dasar Lingjian diperkenalkan melalui pengajaran resmi. Qian mengikuti pola yang diajarkan, tetapi mengalami aliran yang tersendat atau respons yang tidak seragam. Han menganggap kendalinya belum matang. Tidak seorang pun mengidentifikasi Jaringan Meridian Tiga Arus.
+- Latihan pedang dan qi tidak langsung disatukan. Qian harus belajar bahwa menyalurkan tenaga terlalu cepat dapat merusak pijakan, lintasan bilah, dan keseimbangan.
+- Satu latihan senjata bertangkai panjang dapat menguji jangkauan dan ruang sempit. Jangan menjadikannya duel kemenangan lain yang fungsinya sama dengan kekalahan dari Xu. Lebih baik ia menjadi latihan berpasangan atau simulasi yang memperlihatkan kelemahan jarak pedang.
+- Dari latihan, kegagalan, dan perubahan sudut, Qian mulai menyusun rangkaian tiga tahap yang belum stabil. Ia menguji garis serang, mengubah sudut atau tempo, lalu mencari celah yang benar-benar terbuka. Rangkaian itu tidak selalu harus terdiri dari tiga serangan dan mudah dipatahkan jika lawan tidak memberi respons yang diharapkan.
+- Gu Shouyuan dapat mengevaluasi hasil pada satu titik balik, tetapi tidak memberi manual rahasia, jurus, atau jalan pintas.
+
+**Hasil rangkaian:** Qian menguasai sebagian dasar pedang Lingjian dan kendali qi yang sangat awal. Ia memiliki prototipe tak bernama, bukan teknik pribadi matang. Luka telapak kanan masih membatasi genggaman.
+
+### Rangkaian C — Tugas Lapangan Pertama
+
+**Fungsi:** memperlihatkan perbedaan antara latihan resmi dan bahaya Jianghu, tanpa mengulang pengawalan kargo Era 3.
+
+- Ganti misi pengawalan peti Era 2 dengan tugas lapangan yang berbeda bentuk, misalnya pemeriksaan pos isyarat yang terputus atau pencarian kurir Lingjian yang tidak kembali. Tujuan, wilayah, dan batas tugas harus jelas sebelum Qian berangkat.
+- Qian ikut sebagai murid luar tingkat rendah, bukan pemimpin. Seorang murid senior atau petugas berpengalaman memegang komando.
+- Petunjuk yang diamati Qian harus terbatas pada jejak, posisi, kerusakan benda, atau perubahan jalur yang benar-benar terlihat. Ia tidak boleh langsung mengetahui jumlah, identitas, atau motif penyerang.
+- Penyergapan harus menguji jarak, medan, kerja sama, dan kemampuan mundur. Qian tidak menang sendirian dan tidak mengalahkan pendekar yang jauh lebih kuat.
+- Jika ada orang yang tertinggal atau tertawan, identitas dan hubungannya dengan rombongan harus jelas. Keputusan Qian untuk menyelamatkan kelompok yang masih dapat dibawa keluar daripada mengejar tawanan boleh dipertahankan hanya jika pilihan itu memiliki alasan taktis yang masuk akal dan akibat emosional/sosial yang nyata.
+- Qian boleh terluka, tetapi jenis luka dan masa pemulihannya harus konsisten. Tabib menggunakan ramuan, tenaga dalam, pemeriksaan nadi, dan metode yang sesuai dunia.
+- Setelah kembali, laporan dan reaksi rekan tidak boleh satu suara. Qian dapat dianggap membantu sebagian orang sekaligus meninggalkan orang lain. Ia tidak otomatis dipuji sebagai pahlawan.
+
+**Hasil rangkaian:** Qian mengalami bahaya nyata, mengetahui bahwa pengamatan tidak menjamin kemenangan, dan mulai memahami harga keputusan yang dibuat dalam waktu singkat. Ambisi menjadi yang terkuat belum muncul; keinginannya adalah agar ia tidak terus berada dalam keadaan tak berdaya.
+
+### Rangkaian D — Pedang dari Yunjin
+
+**Fungsi:** menguji adaptasi Qian terhadap prinsip bela diri yang berbeda tanpa membuatnya menjadi turnamen kecil.
+
+- Kunjungan Sekte Yunjin harus memiliki alasan hubungan antarsekte yang wajar: pertukaran terbatas, kunjungan pengajar, atau kegiatan bersama yang telah dijadwalkan. Mereka bukan musuh turun-temurun.
+- Pei Zhaolin diperkenalkan dengan ciri visual dan watak sesuai dokumen rupa tokoh. Ia ingin menguji kabar tentang Qian, bukan membalas dendam.
+- Pengajar menjelaskan perbedaan prinsip pedang Lingjian dan Yunjin. Qian hanya memahami hal yang diperagakan atau diterangkan.
+- Uji tanding Qian–Pei menjadi satu pertarungan penting. Pei unggul karena perubahan irama dan jangkauan. Qian membaca beberapa tanda, tetapi terlambat menyesuaikan jarak. Kekalahan harus bersih dan tidak dibatalkan oleh penilaian moral.
+- Simulasi kelompok boleh dipertahankan jika fungsinya berbeda: Qian harus menjaga rekan dan sasaran, bukan sekadar mengulang duel. Ia dapat membuat keputusan taktis yang berguna, tetapi juga terlambat memberi isyarat sehingga rekan terkena serangan.
+- Pertukaran tidak menghasilkan persahabatan instan, rivalitas abadi, atau permusuhan antarsekte.
+
+**Hasil rangkaian:** Qian mengetahui bahwa prinsip gerak dari perguruan lain dapat berbeda dan tidak bisa diselesaikan dengan meniru bentuk luar. Ia mulai menyesuaikan rangkaian tiga tahapnya, tetapi belum memberi nama.
+
+## 4. Titik akhir Era 2
+
+Era 2 berakhir ketika:
+- Qian menguasai dasar resmi pedang Lingjian secara cukup untuk menggunakannya dalam latihan dan pertarungan sederhana, tetapi masih kalah dari murid yang lebih matang.
+- Ia dapat mengumpulkan dan mengarahkan qi pada tingkat dasar, namun metode Lingjian sesekali memberi respons tidak seragam.
+- Luka telapak kanan telah pulih sejauh memungkinkan latihan, tetapi genggaman kuat, benturan, dan latihan panjang masih dapat memunculkan rasa sakit atau kelemahan.
+- Ia memiliki rangkaian tiga tahap yang masih prototipe, tanpa nama dan tanpa jaminan berhasil.
+- Ia telah mengalami kekalahan resmi, latihan yang hampir mencederai rekan, dan tugas lapangan yang memiliki risiko nyata.
+- Reputasinya masih terbatas dan bercampur penilaian. Ia belum menjadi tokoh terkenal atau calon wakil resmi turnamen.
+- Ia mulai menyadari bahwa kemampuan yang dimilikinya belum cukup menghadapi bahaya di luar sekte. Ia ingin menjadi lebih mampu menentukan nasibnya sendiri; cita-cita menjadi pendekar terkuat belum matang.
+
+**Jangan menutup Era 2 dengan daftar awal Turnamen Tujuh Sekte.** Seleksi wakil Lingjian yang sesungguhnya tetap ditempatkan pada era yang memang membangun turnamen.
+
+## 5. Jembatan menuju Era 3
+
+Era 3 tetap dapat dibuka melalui tugas pengawalan menuju Qinghe, tetapi alasan Qian menerimanya harus berangkat dari keadaan baru:
+- ia telah memperoleh dasar resmi dan pengalaman lapangan pertama;
+- ia membutuhkan bayaran, sumber daya, dan pengalaman di luar lingkungan sekte;
+- Tang Mu ikut karena urusan pasokan dagang keluarganya sendiri;
+- Qian tidak mengetahui sejak awal bahwa pengiriman itu berkaitan dengan konflik Perguruan Batu Sela.
+
+Dengan demikian, tugas Era 2 dan pengawalan Era 3 memiliki fungsi berbeda: Era 2 adalah pencarian/inspeksi lapangan yang menguji keputusan di bawah tekanan; Era 3 adalah kontrak pengawalan yang berkembang menjadi konflik pengiriman dan manual curian.
+
+## 6. Batas yang mengikat
+
+- Tidak ada nomor bab atau jumlah bab tetap. Setiap rangkaian dapat diperpanjang, dipadatkan, dipindah, atau digabung berdasarkan ritme dan kebutuhan.
+- Jangan mengulang penerimaan tanda murid dan penempatan asrama yang sudah terjadi pada akhir Era 1.
+- Jangan mengubah Tiga Belas Tebasan Dasar menjadi teknik rahasia. Qian mempelajarinya melalui pengajaran sah.
+- Jangan membuat Qian menyalin teknik eksklusif hanya dengan melihat.
+- Jangan membuat gejala Meridian Tiga Arus dikenali terlalu cepat atau memberi Qian kendali qi yang tidak dibangun.
+- Jangan menghilangkan luka telapak kanan ketika ia mulai berlatih pedang.
+- Jangan membuat Gu menyelesaikan konflik atau memberi Qian keistimewaan tanpa dasar.
+- Jangan membuat Xu Cheng, Tang Mu, atau Pei Zhaolin menjadi karakter satu fungsi yang terus mengulang reaksi sama.
+- Jangan menjadikan semua murid Lingjian arogan, semua pengajar baik, atau semua konflik selesai melalui prosedur sekte.
+- Jangan memberi Qian ambisi menjadi pendekar terkuat sebelum pengalaman Jianghu cukup mengubah keinginannya.
