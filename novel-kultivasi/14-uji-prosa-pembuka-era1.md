@@ -52,7 +52,7 @@ Ma Zhen menunjuk kereta tersebut.
 
 Lelaki tua dari ruang makan maju untuk memeriksa roda. Tubuhnya kurus, tetapi kedua lengannya masih berisi. Rambut putihnya diikat pendek di belakang kepala. Ada bekas luka lama di punggung tangan kirinya.
 
-“Kereta yang depan perlu diperbaiki,” katanya. “Rodanya miring.”
+“Kereta yang depan perlu diperbaiki,” katanya. “Rodanya miring. Tali atas juga sudah berbulu.”
 
 Ma Zhen menoleh. “Kamu ingin mengajar saya bekerja?”
 
@@ -100,7 +100,7 @@ Batu itu menghantam lantai. Sebagian sisinya pecah. Ujung kereta terangkat, lalu
 
 Beberapa saat tidak ada yang bergerak.
 
-Qian masih memegang lengan pekerja tua. Telapak tangan kanannya tersayat ketika menarik lelaki itu menjauh. Luka itu cukup dalam untuk membuka kulit di pangkal ibu jari dan mengalirkan darah ke pergelangan. Qian membalutnya dengan kain, tetapi gerakan menggenggam tetap terasa sakit.
+Qian masih memegang lengan pekerja tua. Telapak tangan kanannya tersayat ketika menarik lelaki itu menjauh. Luka itu cukup dalam untuk membuka kulit di pangkal ibu jari dan mengalirkan darah ke pergelangan. Telapak tangannya terseret pada ujung besi pengikat yang menonjol ketika ia menarik lelaki itu menjauh. Qian membalutnya dengan kain, tetapi gerakan menggenggam tetap terasa sakit.
 
 Ma Zhen memandang sasaran batu yang pecah. Wajahnya mengeras.
 
@@ -154,9 +154,7 @@ Pekerja tua melepaskan tali dan berdiri. “Ambil pecahannya. Jangan sampai ada 
 
 Qian mulai mengumpulkan serpihan batu. Bahunya terasa nyeri setiap kali ia membungkuk. Ia tidak tahu apakah malam itu jatahnya akan benar-benar dipotong. Ia juga belum tahu apa yang akan dilakukan Ma Zhen setelah laporan dibuat.
 
-Yang ia tahu, mulai hari itu Ma Zhen memiliki alasan untuk mengingat namanya.
-
-Dan Qian baru saja memberi pria itu alasan tersebut.
+Sejak hari itu, Ma Zhen memiliki alasan untuk mengingat namanya.
 
 
 ---
@@ -227,9 +225,9 @@ Qian mengulanginya. Kali ini ia mengangkat lebih lambat. Beban tetap berat, teta
 
 “Kalau kamu sudah tahu jawaban yang ingin didengar, jangan bertanya.”
 
-Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menawarkan pelajaran lain.
+Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menambahkan petunjuk lain saat itu.
 
-Qian mencoba gerakan itu saat membawa keranjang berikutnya. Pekerja tua itu kemudian menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu, lalu menjaga iramanya ketika tubuh bergerak. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Petunjuk sederhana itu hanya membantu Qian bekerja lebih lama tanpa cepat pusing.
+Pada giliran berikutnya, Qian mencoba gerakan tersebut saat membawa keranjang. Pekerja tua melihat napasnya mulai tidak teratur, lalu menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu sambil menjaga irama gerak tubuh. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Petunjuk sederhana itu hanya membantu Qian bekerja lebih lama tanpa cepat pusing.
 
 Menjelang tengah hari, seorang petugas Balai Urusan Dalam datang ke gudang. Ia membawa papan catatan yang sama seperti malam sebelumnya. Ma Zhen berdiri di sampingnya.
 
@@ -1109,7 +1107,7 @@ Pemimpin Sekte menatap Gu. “Mengapa kamu bersedia menjamin pengawasannya?”
 
 Pemimpin Sekte meminta lima tetua menyampaikan pendapat. Dua tetua mendukung pembebasan dan penilaian calon murid. Dua lainnya menolak karena khawatir keputusan itu menjadi preseden. Tetua kelima bersedia mendukung jika pembebasan tidak disertai hak istimewa sebelum Qian lulus penilaian. Pemimpin Sekte menyatakan dukungan dengan syarat yang sama.
 
-Pemungutan suara dilakukan. Empat suara mendukung pembebasan dengan syarat, dua menolak.
+Enam anggota yang hadir, termasuk Pemimpin Sekte, kemudian memberikan suara. Empat mendukung pembebasan dengan syarat, dua menolak.
 
 Pemimpin Sekte mengesahkan keputusan Dewan.
 
