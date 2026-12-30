@@ -257,3 +257,304 @@ Kali ini tumit belakangnya tidak terangkat terlalu cepat.
 Gerakannya masih lambat, tetapi ia tidak kehilangan keseimbangan.
 
 Itu belum cukup untuk disebut kemajuan besar. Untuk hari pertama, ia hanya memperoleh satu gerakan yang sedikit lebih benar daripada sebelumnya.
+
+
+## Bab 9 — Genggaman yang Belum Pulih
+
+Pagi berikutnya, Qian datang ke ruang perawatan sebelum lonceng latihan.
+
+Ia tidak datang karena rasa sakitnya bertambah. Ia datang karena kemarin Han Zhenyu melarangnya menggunakan pedang sampai tabib memberi izin. Jika ia menunggu sampai pelajaran dimulai, ia mungkin harus kembali berdiri di sisi halaman tanpa dapat mengikuti latihan berpasangan.
+
+Ruang perawatan berada di bangunan rendah di belakang halaman timur. Bau ramuan pahit tercium dari pintu yang terbuka. Dua murid duduk di bangku panjang. Seorang di antaranya menahan kain pada siku, sedangkan yang lain membiarkan tabib memeriksa pergelangan kakinya.
+
+Qian menunggu sampai namanya dipanggil.
+
+Tabib yang memeriksanya adalah lelaki berusia sekitar lima puluh tahun dengan janggut tipis dan kuku yang selalu dipotong pendek. Ia mengenakan jubah cokelat pucat. Sebuah kotak kayu berisi jarum, kain bersih, dan beberapa botol ramuan diletakkan di sisi meja.
+
+“Buka balutanmu.”
+
+Qian melepaskan ikatan kain dengan tangan kiri. Balutan bagian luar terlepas, memperlihatkan luka di telapak kanan. Kulitnya sudah menutup, tetapi bagian dekat pangkal ibu jari masih merah dan sedikit menebal. Ketika Qian mencoba merenggangkan ibu jari dari telunjuk, gerakannya tertahan.
+
+Tabib memegang pergelangan tangannya dan memeriksa denyut nadi. Setelah itu ia menekan beberapa titik di sekitar pangkal ibu jari dan sisi telapak. Qian merasakan nyeri yang menjalar ke pergelangan ketika tekanan diberikan pada satu titik.
+
+“Bagian ini masih kaku,” kata tabib.
+
+“Apakah saya boleh memakai pedang latihan?”
+
+“Untuk gerakan tanpa benturan dan tanpa genggaman kuat, boleh. Untuk menahan serangan, memukul, atau berlatih lama, belum.”
+
+Qian memandang luka itu. “Berapa lama lagi?”
+
+“Tidak ada hitungan yang bisa saya janjikan. Kulit sudah menutup, tetapi jaringan di bawahnya belum pulih sepenuhnya. Jika kamu memaksakan genggaman, bagian ini dapat terbuka kembali. Kalau itu terjadi, pemulihannya akan lebih lama.”
+
+Tabib mengambil sebuah botol kecil. Ia menuangkan cairan ramuan ke kain, lalu membersihkan bagian yang masih merah. Setelah itu ia mengoleskan pasta hangat berwarna hijau gelap di sekitar pangkal ibu jari. Aroma pahitnya semakin kuat.
+
+“Ramuan ini membantu mengurangi bengkak dan menjaga aliran darah di sekitar luka. Jangan menganggapnya membuat tanganmu pulih seketika.”
+
+Ia menempelkan dua jari pada pergelangan Qian dan mengalirkan sedikit tenaga dalam. Kehangatan menyebar sampai ke pangkal ibu jari. Rasa kaku berkurang sesaat, tetapi ketika tabib meminta Qian menekuk jari, gerakannya tetap terbatas.
+
+“Coba genggam kain ini.”
+
+Tabib meletakkan gulungan kain di telapak Qian. Ia menutup jari perlahan. Pada tekanan ringan, ia masih dapat menahan gulungan itu. Ketika tabib meminta tekanan ditambah, nyeri muncul di pangkal ibu jari dan jari manisnya kehilangan kekuatan.
+
+“Berhenti. Itu batasmu sekarang.”
+
+Tabib membalut tangannya kembali, kali ini dengan lapisan kain yang lebih tipis agar jari-jarinya tetap dapat bergerak.
+
+“Jangan melepas balutan saat latihan. Jika rasa panas atau nyeri bertambah, hentikan gerakan. Datang lagi setelah pelajaran.”
+
+Qian mengangguk. “Saya mengerti.”
+
+“Tidak. Kamu baru mendengar. Mengerti berarti kamu berhenti ketika tanganmu memberi tanda.”
+
+Qian tidak menjawab.
+
+Tabib menutup kotak kayunya. “Kamu boleh mengikuti latihan dasar. Katakan kepada pengajar bahwa saya mengizinkan genggaman ringan, bukan latihan penuh.”
+
+Qian meninggalkan ruang perawatan dengan tangan kanan terbalut. Ia dapat menggerakkan jari lebih leluasa, tetapi belum mampu menutupnya dengan kuat. Izin itu memberinya kesempatan mengikuti latihan, bukan menghapus batas yang ada.
+
+Di halaman timur, murid-murid sudah dibagi menjadi beberapa kelompok. Pedang kayu dibagikan dari meja rendah. Han Zhenyu berdiri di dekat sasaran latihan dan memeriksa jarak antarkelompok.
+
+Tang Mu melihat Qian datang.
+
+“Tabib mengizinkanmu?”
+
+“Genggaman ringan. Tidak boleh menahan benturan.”
+
+Tang melihat balutannya. “Berarti kamu masih harus berhati-hati.”
+
+“Han akan menentukan latihannya.”
+
+Tang tidak menjawab. Ia mengambil dua pedang kayu dari meja dan menyerahkan salah satunya kepada Qian.
+
+Qian menerima pedang itu dengan tangan kiri, lalu memindahkannya ke tangan kanan. Berat kayu terasa ringan, tetapi bagian gagangnya menekan pangkal ibu jari. Ia menyesuaikan posisi jari tanpa mengepalkannya rapat.
+
+Han berjalan mendekat.
+
+“Tabib sudah memeriksa?”
+
+“Sudah, Pengajar. Saya diizinkan menggenggam ringan, tetapi tidak boleh menahan benturan.”
+
+“Jelaskan batas itu kepadaku.”
+
+Qian mengulang keterangan tabib.
+
+Han mengamati cara Qian memegang pedang. “Jari telunjukmu terlalu tegang. Longgarkan. Kamu tidak sedang menguji seberapa kuat tanganmu.”
+
+Qian mengendurkan genggaman.
+
+“Latihan hari ini bukan duel. Satu orang menyerang dengan satu gerakan yang telah ditentukan. Pasangannya menghindar atau mengubah posisi. Tidak ada yang menahan bilah dengan tangan atau pedang. Jika salah satu kehilangan kendali, hentikan gerakan.”
+
+Han menunjuk Tang. “Kalian berdua satu pasangan. Mulai dengan jarak dua langkah. Tang menyerang mendatar dari sisi kanan. Qian menggeser kaki ke luar garis serang, lalu kembali ke posisi awal. Lakukan perlahan.”
+
+Tang berdiri menghadap Qian. Ia mengangkat pedang kayu setinggi pinggang.
+
+“Siap?” tanyanya.
+
+Qian mengangguk.
+
+Tang menggerakkan kaki depan. Berat tubuhnya berpindah sedikit ke kanan. Bahunya belum bergerak, tetapi pinggangnya mulai berputar.
+
+Qian melihat perubahan itu. Ia menggeser kaki sebelum pedang Tang bergerak.
+
+Tang menghentikan gerakannya.
+
+“Kamu bergerak terlalu cepat,” kata Han.
+
+Qian kembali ke posisi awal.
+
+“Serangan belum dimulai,” lanjut Han. “Kamu melihat persiapan tubuhnya dan menganggap itu sebagai pelepasan serangan. Jangan memutuskan sebelum gerakan lawan benar-benar berjalan.”
+
+Qian menatap kaki Tang.
+
+“Ulangi,” kata Han.
+
+Tang kembali mengambil posisi. Kali ini ia tidak menggerakkan pinggang lebih dahulu. Ia mengangkat pedang sedikit, menurunkan bahu, lalu menggeser kaki depan.
+
+Qian menunggu sampai bilah mulai bergerak. Ia menghindar, tetapi langkahnya terlalu panjang. Kaki belakangnya tertinggal dan tubuhnya berputar melewati posisi yang seharusnya ia pertahankan.
+
+“Berhenti,” kata Han.
+
+Qian menahan langkahnya.
+
+“Kamu berhasil keluar dari garis serang, tetapi kehilangan posisi untuk gerakan berikutnya. Kembali ke tempat semula. Kurangi jarak langkah.”
+
+Qian mengulang gerakan tanpa pedang. Ia menggeser kaki depan sedikit, menjaga tumit belakang tetap menyentuh tanah, lalu memindahkan berat tubuh. Gerakannya masih kaku.
+
+Tang menunggu sambil memegang pedang kayu di depan tubuhnya. Ia tidak terlihat tergesa-gesa, tetapi beberapa kali mengubah posisi jari pada gagang.
+
+Han memeriksa kelompok di sebelah mereka, kemudian kembali.
+
+“Sekarang lakukan lagi. Tang, jangan mempercepat serangan. Qian, jangan bergerak sebelum bilah mulai melintasi garis tengah.”
+
+Tang mengangguk.
+
+Serangan pertama berjalan lebih baik. Qian menunggu, menggeser kaki, dan tetap menghadap Tang. Ujung pedang kayu melewati bagian depan bajunya tanpa menyentuh tubuh.
+
+“Cukup,” kata Han. “Kembali ke posisi awal.”
+
+Mereka mengulanginya.
+
+Pada percobaan berikutnya, Tang mengangkat pedang dengan lintasan yang sama, tetapi menghentikannya sebelum mencapai garis tengah. Kaki depannya tetap bergerak. Bahunya tidak meneruskan putaran.
+
+Qian melihat kaki itu dan mulai menggeser tubuh. Ia mengira Tang sedang mengubah sudut serangan. Tang justru menarik pedang ke belakang dan melangkah masuk dengan bahu tetap rendah.
+
+Qian mencoba mengembalikan posisi. Gerakannya terlambat. Ia menarik tangan kanan untuk menjaga jarak, tetapi gagang pedang menekan bagian luka. Nyeri muncul seketika. Jari-jarinya terbuka tanpa dapat ia kendalikan.
+
+Pedang kayu terlepas.
+
+Tang menghentikan serangan, tetapi ujung pedangnya masih bergerak ke depan. Ia menarik pergelangan dengan cepat. Bilah kayu itu menyentuh lengan Qian dan meninggalkan benturan pendek di atas siku. Tang sendiri kehilangan keseimbangan satu langkah sebelum berhasil menahan tubuh.
+
+“Berhenti!”
+
+Suara Han membuat seluruh kelompok di dekat mereka menghentikan gerakan.
+
+Qian menunduk. Pedang kayunya tergeletak di tanah. Tangan kanannya bergetar. Rasa nyeri dari pangkal ibu jari menjalar sampai ke pergelangan.
+
+Tang menurunkan pedangnya. “Lenganmu?”
+
+“Tidak apa-apa.”
+
+Tang melihat balutan di tangan Qian. “Tanganmu terbuka?”
+
+Qian tidak segera menjawab. Ia mencoba menutup jari, tetapi rasa sakit membuatnya berhenti.
+
+Han mengambil pedang kayu dari tanah dan memeriksa gagangnya. Tidak ada bagian yang patah. Ia meletakkannya di meja, lalu memandang Qian.
+
+“Jangan gerakkan tangan itu.”
+
+Qian menahan lengannya di depan tubuh.
+
+Han memeriksa jarak antara mereka. “Tang menghentikan serangannya sebelum mengenai tubuhmu. Jika ia terlambat menarik pedang, ujung kayu itu dapat mengenai tanganmu atau rusukmu. Kamu bergerak sebelum mengetahui apakah serangan benar-benar dilepaskan.”
+
+“Saya melihat kakinya bergerak.”
+
+“Kamu melihat satu bagian gerakan. Kamu tidak melihat seluruh maksudnya.”
+
+Qian menunduk. “Saya salah.”
+
+“Kesalahanmu bukan hanya membaca gerakan. Kamu juga mencoba mengembalikan posisi dengan tangan yang belum mampu menahan tekanan. Kamu tahu batas tanganmu, tetapi tetap menggunakannya untuk menjaga jarak.”
+
+Qian tidak membantah.
+
+Han menoleh kepada Tang. “Kamu menghentikan serangan dengan benar. Namun, saat pasangan kehilangan pedang, kamu harus menarik bilah dan mundur, bukan menyelesaikan langkah masuk.”
+
+Tang menurunkan pandangannya. “Baik, Pengajar.”
+
+“Apakah lenganmu sakit?”
+
+“Hanya terkena benturan ringan.”
+
+“Periksa setelah latihan. Jangan lanjutkan gerakan berpasangan hari ini.”
+
+Tang meletakkan pedang kayunya di meja.
+
+Han kembali menatap Qian. “Kamu juga berhenti. Kembali ke ruang perawatan. Jangan mencoba membuktikan bahwa tanganmu masih dapat digunakan.”
+
+Qian mengambil pedang dengan tangan kiri dan meletakkannya di meja. Ia ingin mengulang gerakan itu tanpa menggunakan tangan kanan, tetapi Han melihat niatnya sebelum ia bergerak.
+
+“Tidak. Kamu sudah menerima instruksi.”
+
+Qian menahan diri.
+
+Tang berdiri di samping meja. Ia mengusap bagian lengan yang terkena benturan. “Aku tidak sengaja mengenai tanganmu.”
+
+“Aku yang bergerak lebih dahulu.”
+
+“Kalau kamu kehilangan kendali lagi, aku bisa terluka.”
+
+Qian menatapnya.
+
+Tang tidak meninggikan suara. Ia juga tidak berusaha menyenangkan Qian. “Aku bersedia berlatih denganmu, tetapi aku tidak mau menjadi sasaran gerakan yang tidak bisa kamu hentikan.”
+
+“Aku tidak akan mengulanginya.”
+
+“Kamu belum tahu apakah bisa menghentikannya.”
+
+Tang mengambil pedangnya dan mengembalikannya ke rak. Ia tidak pergi, tetapi juga tidak menawarkan untuk melanjutkan latihan. Ia memilih bergabung dengan kelompok yang sedang mengulang langkah dasar tanpa pasangan.
+
+Qian kembali ke ruang perawatan.
+
+Tabib membuka balutan tangan kanannya. Lapisan pasta hijau gelap masih menempel di sekitar pangkal ibu jari, tetapi kulit di bagian tepi luka tampak memerah. Tabib menekan sisi telapak dengan hati-hati. Qian menarik napas ketika rasa nyeri muncul.
+
+“Kamu menggunakan tangan itu untuk menahan sesuatu?”
+
+“Gagang pedang menekan luka ketika saya kehilangan keseimbangan.”
+
+“Apakah kulitnya terbuka?”
+
+“Tidak.”
+
+Tabib memeriksa sekali lagi, lalu menggeleng. “Belum terbuka. Namun, bagian dalamnya kembali meradang. Kamu tidak boleh menggenggam pedang sampai bengkaknya turun.”
+
+“Berapa lama?”
+
+“Setidaknya beberapa hari sebelum diperiksa lagi. Jika kamu memaksa, luka itu dapat terbuka dan pemulihannya akan dimulai dari awal.”
+
+Tabib membersihkan sisa pasta, mengoleskan ramuan baru, lalu menekan titik di pergelangan untuk membantu mengurangi ketegangan aliran tenaga. Kehangatan muncul di bawah kulit. Rasa nyeri berkurang, tetapi tidak hilang.
+
+“Untuk sementara, gerakkan jari tanpa beban. Jangan menguji kekuatan genggaman setiap beberapa saat.”
+
+Qian melihat balutan baru yang menutup telapak sampai pangkal pergelangan.
+
+“Apakah saya masih boleh mengikuti pelajaran?”
+
+“Pelajaran tanpa senjata. Kamu boleh mengamati dan mengulang gerak kaki. Tanganmu tidak boleh menahan bilah atau benturan.”
+
+Qian menerima penjelasan itu.
+
+Saat kembali ke halaman, sebagian kelompok telah selesai berlatih. Tang sedang mengembalikan perlengkapan. Ia melihat Qian, tetapi tidak menghampiri.
+
+Han berdiri di dekat meja pencatatan. Ia menulis sesuatu pada papan kecil, lalu menyerahkannya kepada seorang asisten pengajar.
+
+Qian menunggu sampai Han selesai.
+
+“Pengajar, apakah saya dikeluarkan dari latihan berpasangan?”
+
+“Untuk sementara, kamu tidak akan mengikuti latihan yang mengharuskan tangan kanan menahan serangan. Aku akan memeriksa kembali kemampuanmu setelah tabib memberi izin.”
+
+“Apakah saya masih boleh berlatih gerak kaki?”
+
+“Boleh. Tetapi jangan mengubah latihan menjadi alasan untuk menguji tanganmu diam-diam.”
+
+“Baik.”
+
+Han menutup papan catatannya. “Ada satu hal lagi. Kamu tidak boleh menganggap pengamatanmu selalu benar hanya karena kamu dapat mengingat gerakan. Lawan dapat menghentikan gerak, mengubah tujuan, atau sengaja memperlihatkan tanda yang membuatmu bergerak lebih dahulu. Kamu harus menunggu bukti yang cukup sebelum memilih tindakan.”
+
+Qian mengingat gerakan Tang. Ia telah melihat kaki, pinggang, dan bahu. Ia mengira urutan itu cukup untuk menentukan kapan serangan dimulai. Tang mengubah satu bagian gerak, dan Qian telah mengambil keputusan sebelum mengetahui kelanjutannya.
+
+“Saya akan memperbaikinya.”
+
+“Jangan menjanjikan hasil. Perbaiki gerakannya.”
+
+Han berjalan menuju kelompok lain.
+
+Qian berdiri di tepi halaman. Ia masih dapat mengikuti latihan tanpa senjata, tetapi kesempatan berpasangan telah ditangguhkan. Tang tidak lagi menjadi pasangannya untuk sementara. Tangan kanannya kembali dibatasi, dan ia tidak tahu berapa lama sampai tabib mengizinkannya memegang pedang.
+
+Di dekat rak, dua murid sedang membicarakan pembagian tempat latihan untuk pekan berikutnya. Salah seorang menyebut bahwa kelompok dengan kemampuan lebih baik akan mendapat giliran di halaman dalam. Kelompok yang belum mampu menjaga keselamatan akan tetap berlatih di sisi timur.
+
+Qian mendengarkan tanpa ikut bicara.
+
+Ia belum tahu bagaimana pembagian itu akan memengaruhi dirinya. Ia hanya tahu bahwa kesalahan hari ini dapat membuatnya kehilangan kesempatan latihan yang lebih baik.
+
+Tang mengangkat dua pedang kayu dan menyusunnya di rak. Ketika selesai, ia menoleh kepada Qian.
+
+“Kalau tanganmu sudah pulih, kita bisa mencoba lagi. Tetapi mulai dari gerakan yang bisa dihentikan.”
+
+Qian menjawab, “Baik.”
+
+Tang berjalan pergi bersama kelompoknya.
+
+Qian memandang tangan kanan yang terbalut. Ia telah melihat perubahan gerak Tang, tetapi tidak cukup memahami maksudnya. Ia juga tidak mampu mengendalikan tubuhnya ketika rasa sakit muncul. Kedua hal itu terjadi dalam satu gerakan yang sama, dan keduanya membuat latihan berhenti.
+
+Di ujung halaman, Han memanggil nama seorang murid lain untuk menggantikan tempat Qian dalam kelompok berpasangan.
+
+Qian tidak memprotes. Ia mengambil posisi dasar di ruang kosong dan mulai mengulang perpindahan kaki tanpa menggerakkan tangan kanan.
+
+Pada pengulangan pertama, ia masih terlalu cepat menggeser tubuh.
+
+Pada pengulangan kedua, ia menunggu lebih lama.
+
+Pada pengulangan ketiga, ia berhasil menjaga pijakan, tetapi tidak tahu apakah ia akan mampu melakukannya ketika seseorang benar-benar menyerang.
+
+Besok, latihan berpasangan akan berlanjut tanpa dirinya.
