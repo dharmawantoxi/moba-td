@@ -359,7 +359,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Hadiah khusus Lingjian adalah hak akses terbatas dan diawasi ke Manual Inti. Catatan akses yang kelak menunjukkan Qian pernah masuk secara sah menjadi salah satu alat Luo Tian untuk memfitnahnya; Qian tidak membawa manual keluar atau menyalinnya.
 - Luo Tian tidak mengawasi atau memperhatikan Qian secara pribadi pada Era 4. Perhatian pribadi dan dendamnya baru dimulai setelah Qian mengalahkan Shen Qingyuan di final Era 5.
 - Shen Qingyuan tidak bertemu atau berinteraksi dengan Qian sebelum turnamen. Ia diperkenalkan melalui daftar dan laporan yang dapat diakses Qian.
-- Naskah Pedang Tujuh Gema adalah nama kerja hadiah turnamen, bukan Manual Inti yang kelak dicuri Luo Tian. Hubungan hadiah dengan ambisi Luo Tian untuk memperoleh pengakuan ayahnya dijelaskan pada Era 5.
+- Nama kerja Naskah Pedang Tujuh Gema telah dihapus agar tidak menciptakan hadiah kedua. Hadiah khusus Lingjian adalah hak akses sah dan diawasi ke Manual Inti; manual yang sama itulah yang kelak dicuri Luo Tian. Motif pribadi Luo Tian dijelaskan kepada pembaca dalam rangkaian pengkhianatan pascaturnamen, bukan diketahui Qian pada Era 4.
 - Lima wakil Lingjian adalah peserta utama, bukan satu wakil tunggal. Rincian nama empat wakil selain Qian harus dikunci di panduan tokoh sebelum bab seleksi ditulis.
 - Setiap tokoh baru yang penting harus memiliki rupa, usia, watak, kemampuan, tujuan, dan sumber pengetahuan di panduan tokoh sebelum kemunculan babnya.
 
