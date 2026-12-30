@@ -1582,3 +1582,216 @@ Qian melihat halaman latihan sekali lagi. Perlengkapan di sana belum lengkap. Be
 Besok ia akan kembali ke tempat murid berlatih.
 
 Ia belum tahu bahwa keterlambatan pekerjaan itu akan membuat seorang murid luar kehilangan waktu latihannya.
+
+
+## Bab 7 — Halaman yang Belum Siap
+
+Pekerjaan Qian dimulai sebelum murid-murid memasuki halaman latihan.
+
+Ia dan tiga pekerja lain harus mengumpulkan pecahan sasaran batu, membersihkan debu, lalu memindahkan dua sasaran kayu dari gudang sementara. Telapak kanan Qian masih dibalut. Tabib mengizinkannya melakukan pekerjaan ringan, tetapi ia tidak boleh menggenggam kuat atau menahan beban dengan tangan itu.
+
+Deng Shun berada dalam kelompok yang sama. Lutut kanannya masih bengkak, sehingga ia bertugas menyapu pecahan kecil dan mengikat tali pada sasaran kayu. Ia tidak membawa beban berat.
+
+Qian memindahkan pecahan batu menggunakan sekop pendek. Setiap kali ia mendorong, rusuknya terasa sakit. Ia mengurangi tenaga dan membiarkan pekerja lain mengangkat pecahan yang lebih besar.
+
+"Lebih cepat," kata seorang pengawas halaman. "Murid akan datang."
+
+Qian tidak menjawab.
+
+Dua sasaran kayu telah dipasang. Satu sasaran batu yang masih utuh berada di sisi utara, tetapi penyangganya belum kembali dari tempat perbaikan. Bagian tengah halaman masih memiliki bekas roda kereta dan pecahan batu yang belum seluruhnya dibersihkan.
+
+Seorang murid luar masuk melalui gerbang samping.
+
+Usianya sekitar tujuh belas tahun. Tubuhnya tinggi dan tegap, rambutnya disanggul rapi, dan sebuah bekas luka pendek tampak di atas alis kanannya. Jubah biru tua yang dikenakannya bersih, dengan ikat pinggang hitam dan pedang latihan kayu di sisi kiri. Ia membawa gulungan kain untuk membersihkan bilah dan terlihat kesal ketika mendapati dua sasaran kayu berdiri di tempat yang tidak biasa.
+
+"Siapa yang bertanggung jawab menyiapkan halaman?"
+
+Pengawas halaman segera mendekat. "Ada kerusakan pada kereta pengangkut. Perlengkapan masih dipindahkan."
+
+"Latihan kelompokku dimulai pagi ini."
+
+"Kami sedang menyelesaikannya."
+
+Murid itu melihat pecahan batu di dekat garis latihan. "Kalian menyebut ini selesai?"
+
+Pengawas menunduk. "Tidak, Tuan Muda."
+
+"Di mana sasaran batu yang biasa dipakai?"
+
+"Masih di tempat perbaikan."
+
+"Ambil."
+
+Deng Shun mengangkat kepala. "Penyangga belum dipasang kembali. Sasaran itu belum aman dipindahkan."
+
+Murid luar menoleh kepadanya. "Aku bertanya di mana barangnya, bukan meminta pendapatmu."
+
+"Kalau dipindahkan tanpa penyangga, rodanya bisa bergeser."
+
+"Kamu pekerja. Lakukan yang diperintahkan."
+
+Deng Shun berdiri perlahan dengan tongkat di tangan kiri. "Lutut saya belum dapat menahan beban berat."
+
+Murid itu memandang kaki Deng, lalu wajahnya. "Kalau tidak sanggup bekerja, mengapa masih berada di halaman?"
+
+Pengawas halaman mencoba masuk. "Tuan Muda, kami akan mengirim pekerja lain."
+
+"Kalau begitu, kirim sekarang."
+
+Ia mengayunkan gulungan kain ke meja alat. Gulungan itu jatuh dan terbuka. Murid tersebut menarik napas, lalu memandang Qian.
+
+"Kamu. Bawa sasaran itu."
+
+Qian menurunkan sekop. "Sasaran batu belum memiliki penyangga, Tuan."
+
+Murid itu menyipitkan mata. "Kamu juga ingin memberi pendapat?"
+
+"Saya hanya menyampaikan kondisinya."
+
+"Kalau kamu bisa berbicara, kamu bisa mengangkat."
+
+Qian tidak bergerak.
+
+Murid itu melangkah mendekat. "Aku tidak akan menunggu seharian hanya karena para pekerja tidak sanggup menyelesaikan tugas."
+
+Deng Shun berdiri di antara murid itu dan sasaran batu. "Kami akan memindahkan setelah penyangga terpasang."
+
+Murid itu mendorong bahu Deng.
+
+Lutut kanan Deng tidak kuat menahan perubahan berat tubuh. Kakinya bergeser dan tongkatnya jatuh. Ia menahan tubuh pada sisi sasaran kayu, tetapi lututnya menekuk terlalu jauh.
+
+Qian menjatuhkan sekop dan bergerak mendekat.
+
+"Jangan sentuh dia," katanya.
+
+Murid luar menoleh. "Kamu menyuruhku?"
+
+Qian berdiri di antara mereka. Tangan kanannya tetap menempel pada dada. Ia menjaga jarak agar tidak perlu menggunakan telapak yang terluka.
+
+"Dia tidak bisa mengangkat sasaran itu."
+
+"Kalau begitu, kamu yang mengangkat."
+
+"Belum ada penyangga."
+
+Murid itu menarik pedang kayu dari sisi pinggang. Ia tidak mengarahkannya ke Qian dengan sikap latihan. Bilahnya berada di samping paha, sementara tangan kanannya memegang gagang dengan longgar.
+
+"Bergerak."
+
+Qian melihat kaki murid itu. Kaki depan berada sedikit di luar garis bahu. Berat tubuh belum berpindah. Bahu kanan turun, tetapi pinggangnya masih menghadap lurus.
+
+Qian tidak tahu apakah murid itu akan mengayun atau menusuk. Ia hanya tahu serangan belum dimulai.
+
+"Qian, mundur," kata Deng Shun.
+
+Qian tidak bergerak.
+
+Murid luar mengangkat pedang kayu dan melangkah masuk. Tumit kaki depannya menekan tanah. Pinggang berputar, lalu bahu kanan bergerak membawa bilah ke arah lengan kiri Qian.
+
+Qian melihat urutan itu dan melangkah ke luar garis serangan. Bilah melewati sisi tubuhnya.
+
+Ia berhasil menghindari pukulan pertama.
+
+Namun murid itu tidak meneruskan ayunan. Ia menarik bilah kembali, memindahkan kaki belakang setengah langkah, lalu mengubah arah serangan ke bagian dada Qian.
+
+Qian terlambat membaca perubahan jarak.
+
+Ia mencoba mundur, tetapi kaki kirinya menginjak pecahan batu yang belum dibersihkan. Telapak kakinya tergelincir. Pedang kayu menghantam sisi dada dan membuatnya jatuh ke satu lutut.
+
+Udara keluar dari paru-parunya. Rusuk yang belum pulih terasa sakit.
+
+Murid itu mengangkat pedang lagi.
+
+Qian menggeser tubuh ke samping. Ia tidak dapat menggunakan tangan kanan untuk menahan bilah. Tangan kirinya meraih ujung sasaran kayu, tetapi kayu itu belum terikat kuat dan bergeser ketika ia menariknya.
+
+Murid luar menyerang lagi. Bilah kayu mengenai bahu kiri.
+
+Qian jatuh ke tanah.
+
+Deng Shun bergerak maju dengan tongkatnya, tetapi lutut kanannya tidak mampu menahan langkah cepat. Ia berhenti sebelum mencapai mereka.
+
+"Sudah cukup," katanya.
+
+Murid luar menoleh. "Kembali bekerja."
+
+Qian mencoba bangkit. Kaki kirinya gemetar. Ia menekan telapak kiri ke tanah, menjaga tangan kanan tetap dekat dada.
+
+Murid itu maju satu langkah. Ujung pedang kayu diarahkan ke bahu Qian.
+
+"Jangan berdiri sebelum aku selesai bicara."
+
+"Dia sudah jatuh," kata Deng Shun.
+
+"Diam."
+
+Murid itu mengangkat bilah untuk memukul lagi.
+
+"Berhenti."
+
+Suara seorang pengajar terdengar dari sisi halaman.
+
+Seorang lelaki berjubah kelabu berdiri di dekat gerbang. Ia membawa pedang kayu dan memiliki bekas luka tipis di bawah telinga kanan. Tatapannya berpindah dari murid luar ke Qian, lalu ke Deng Shun dan pecahan batu di tanah.
+
+Murid luar menurunkan pedang.
+
+"Pengajar Han."
+
+"Letakkan pedang latihanmu."
+
+"Budak itu menghalangi pekerjaan."
+
+"Aku melihat kamu menyerang pekerja yang sudah jatuh."
+
+Murid luar menegakkan punggung. "Mereka tidak menyiapkan halaman tepat waktu."
+
+"Itu persoalan pengurus halaman. Bukan alasan untuk memukul pekerja."
+
+Pengajar itu memeriksa keadaan Qian tanpa menyentuh lukanya. "Bawa dia ke tabib. Jangan gunakan tangan kanan."
+
+Dua pekerja mendekat untuk membantu Qian berdiri. Ia menolak ketika salah seorang hendak menarik lengan kanannya.
+
+"Pegang bahu kiri," katanya.
+
+Mereka membantunya berdiri.
+
+Pengajar Han menatap murid luar. "Kamu akan memberi keterangan tentang kejadian ini setelah latihan selesai. Jangan meninggalkan halaman."
+
+Murid itu mengatupkan rahang, tetapi tidak membantah.
+
+Pengajar Han kemudian memanggil pengawas halaman. "Mengapa sasaran batu belum kembali?"
+
+"Kereta rusak saat pemindahan. Penyangga masih diperbaiki."
+
+"Siapa yang mengatur pemindahan?"
+
+Pengawas itu menoleh ke arah gudang. "Ma Zhen."
+
+"Catat. Aku ingin laporan kerusakan dan keterangan pekerja sebelum sore."
+
+Qian mendengar nama Ma Zhen disebut. Ia juga mendengar pengajar itu meminta daftar perlengkapan dan jadwal latihan. Insiden itu tidak lagi hanya menyangkut seorang budak yang dipukul. Keterlambatan perlengkapan telah mengganggu kegiatan Balai Pengajaran.
+
+Saat dibawa keluar halaman, Qian melihat Deng Shun mengambil tongkatnya sendiri. Lelaki itu berjalan tanpa meminta bantuan. Lututnya masih bengkak, tetapi ia tetap mengikuti mereka dari jarak beberapa langkah.
+
+Qian tidak menghindar ketika Deng mendekat.
+
+"Jangan bicara dulu," kata Deng. "Atur napas."
+
+Qian mencoba menarik napas perlahan. Rusuknya sakit.
+
+"Apakah Anda terluka?"
+
+"Lututku belum lebih buruk dari kemarin."
+
+"Itu bukan jawaban."
+
+Deng menatapnya. "Kamu juga belum menjawab ketika aku bertanya apakah kamu akan berhenti mencampuri urusan orang lain."
+
+Qian tidak menjawab.
+
+Di ruang tabib, ia akan kembali diperiksa. Luka telapak kanan mungkin terbuka lagi karena ia menahan tubuh dengan tangan kiri dan jatuh pada sisi kanan. Bahu kirinya menerima pukulan, sementara rusuknya kembali sakit.
+
+Di belakang mereka, pengajar Han masih berbicara dengan murid luar. Qian tidak mengetahui nama murid itu. Ia juga tidak tahu hukuman apa yang akan diberikan.
+
+Namun ia mendengar pengajar meminta laporan insiden dikirim ke Balai Pengajaran.
+
+Untuk pertama kalinya, perkara yang dimulai dari kereta batu akan diperiksa oleh orang yang bertanggung jawab atas pendidikan dan ketertiban murid.
