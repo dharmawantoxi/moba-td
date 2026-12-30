@@ -1075,7 +1075,7 @@ Qian memandang posisi kaki Tang. “Aku mengira putaran bahumu akan diikuti perp
 
 “Aku memang memutar bahu. Namun, kakiku belum berpindah. Kamu menganggap gerakan yang pernah kamu lihat akan berlanjut dengan urutan yang sama.”
 
-Qian menunduk melihat tanah. Ia telah menghafal beberapa tanda dari latihan sebelumnya: bahu, pinggang, tumit, lalu perpindahan berat. Ia menggunakan urutan itu seperti aturan tetap. Padahal, orang di hadapannya dapat mengubah urutan tersebut.
+Qian menunduk melihat tanah. Ia terlalu mengandalkan urutan yang pernah diamatinya, seolah bahu yang berputar pasti diikuti perpindahan berat. Tang baru saja menunjukkan bahwa urutan itu dapat diputus.
 
 Tang menancapkan kembali penanda yang bergeser.
 
@@ -1127,22 +1127,10 @@ Tang menatapnya sejenak, lalu mengangguk. “Bagus. Jangan menunggu orang lain m
 
 Ia mengambil botol air dan berjalan menuju bangunan penyimpanan. Qian tidak mengikutinya.
 
-Qian tetap berada di sisi halaman. Ia mengulang satu perpindahan tanpa lawan: menunggu pijakan lawan benar-benar berubah, menjaga jarak, lalu memindahkan kaki secukupnya agar tubuh tetap dapat berhenti. Gerakan itu lebih kecil daripada yang ia lakukan sebelumnya. Ia tidak lagi berusaha menghindari setiap gerakan yang terlihat.
+Qian tetap berada di sisi halaman. Ia mengulang perpindahan tadi tanpa lawan, tetapi ketika mencoba mempercepatnya, tumit belakangnya terangkat terlalu dini dan tubuhnya condong. Ia berhenti setelah tiga kali percobaan, sebelum gerakannya semakin buruk.
 
-Namun, ketika ia mencoba mempercepat perpindahan, tumit belakangnya terangkat terlalu dini. Tubuhnya condong dan ia harus mengulang dari awal.
+Di tepi halaman, Han Zhenyu sedang berbicara dengan seorang murid senior. Pengajar itu sempat melihat Qian, tetapi tidak memanggilnya. Qian pun tidak menghampiri. Ia belum memiliki hasil yang cukup untuk meminta penilaian baru.
 
-Ia berhenti setelah tiga kali percobaan. Bukan karena telah menguasainya, melainkan karena gerakan berikutnya mulai kehilangan bentuk.
+Sebelum pergi, Qian menghapus garis arang yang tidak diperlukan. Ia memahami satu hal lebih jelas daripada kemarin: gerakan yang terlihat bukan janji tentang gerakan berikutnya. Ia harus memperhatikan perubahan yang benar-benar terjadi, sementara tubuhnya sendiri masih dapat terlambat mengikuti pemahaman itu.
 
-Di tepi halaman, Han Zhenyu sedang berbicara dengan seorang murid senior. Pengajar itu sempat melihat Qian berlatih, tetapi tidak memanggilnya. Qian juga tidak menghampiri. Ia belum memiliki hasil yang cukup untuk meminta penilaian baru.
-
-Sebelum meninggalkan halaman, ia menghapus garis arang yang sudah tidak diperlukan. Dua penanda Tang telah dikembalikan. Tanah kembali tampak seperti semula, kecuali beberapa bekas pijakan yang akan hilang setelah orang-orang berlatih esok hari.
-
-Qian kini memiliki satu hal yang lebih jelas daripada kemarin: gerakan yang terlihat bukan janji tentang gerakan berikutnya. Ia harus memperhatikan apa yang benar-benar berubah, menjaga tubuh agar masih dapat berhenti, dan menerima bahwa lawan dapat membatalkan atau mengubah gerakannya.
-
-Pengetahuan itu belum memberinya keunggulan dalam pertarungan. Ia bahkan masih mudah kehilangan keseimbangan ketika dipaksa bergerak cepat.
-
-Namun, untuk pertama kalinya, ia menguji pengamatannya bersama orang lain tanpa mengandalkan pola yang telah ia susun sendiri. Hasilnya tidak sepenuhnya gagal, juga tidak cukup untuk disebut penguasaan.
-
-Besok, Tang akan kembali pada urusannya. Qian harus melanjutkan latihan tanpa menganggap satu sesi itu sebagai janji bantuan berikutnya.
-
-Ia meninggalkan halaman dengan langkah pelan. Telapak kanannya masih terbalut, dan ia belum memegang pedang. Jalan menuju penguasaan ilmu pedang tetap panjang.
+Tang akan kembali pada urusannya besok. Qian harus melanjutkan latihan tanpa menganggap satu sesi itu sebagai janji bantuan berikutnya. Telapak kanannya masih terbalut dan ia belum memegang pedang. Jalan menuju penguasaan ilmu pedang tetap panjang.
