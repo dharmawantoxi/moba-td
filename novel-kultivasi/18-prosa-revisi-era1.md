@@ -1788,7 +1788,7 @@ Deng menatapnya. "Kamu juga belum menjawab ketika aku bertanya apakah kamu akan 
 
 Qian tidak menjawab.
 
-Di ruang tabib, ia akan kembali diperiksa. Telapak kanan masih terasa nyeri, tetapi ia berhasil tidak menumpukan berat tubuh pada tangan itu. Bahu kirinya menerima pukulan, sementara rusuknya kembali sakit.
+Di ruang tabib, tabib kembali memeriksa lukanya. Telapak kanan masih terasa nyeri, tetapi Qian berhasil tidak menumpukan berat tubuh pada tangan itu. Bahu kirinya menerima pukulan, sementara rusuknya kembali sakit.
 
 Di belakang mereka, Han Zhenyu masih berbicara dengan murid luar. Qian tidak mengetahui nama murid itu. Ia juga tidak tahu hukuman apa yang akan diberikan.
 
