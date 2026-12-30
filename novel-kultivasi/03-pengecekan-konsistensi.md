@@ -302,3 +302,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Akhir Bab 120 menumbuhkan keinginan Qian memperoleh kekuatan lebih besar, bukan ambisi matang menjadi pendekar terkuat.
 - [ ] Qian menerima panggilan kembali melalui surat resmi Balai Pengajaran yang diantar kurir sekte; Era 3 berakhir di Qinghe dan Era 4 dimulai dengan perjalanan pulang menuju Lingjian.
 - [ ] Luo Tian tidak memberi perhatian pribadi kepada Qian sebelum kemenangan final atas Shen Qingyuan di Era 5.
+
+
+## Checklist Turnamen dan Pascaturnamen (Era 5–8)
+
+- [ ] Era 5 berlangsung Bab 181–220; 40 bab lengkap dan berurutan.
+- [ ] Turnamen berskala regional dengan tujuh delegasi yang disebutkan dalam Bible dan panduan tokoh.
+- [ ] Aturan gelanggang, seeding, babak pendahuluan, dan bagan 32 besar dijelaskan sebelum pertandingan Qian.
+- [ ] Qian menjalani enam pertandingan dengan lawan dan tantangan taktis berbeda; ia tidak menang dengan jurus baru yang muncul mendadak.
+- [ ] Luka dan kelelahan Qian memengaruhi pertandingan berikutnya; perawatan tidak menyembuhkan seketika.
+- [ ] Qian tidak menyalin teknik eksklusif Lin Qiaoyin, Zhao Tuo, Wei Shuang, Zhou Yiran, Guo Yanchuan, atau Shen Qingyuan.
+- [ ] Shen Qingyuan kalah secara terhormat dan tidak menjadi teman dekat atau musuh pribadi instan.
+- [ ] Luo Tian tidak memperhatikan Qian secara pribadi sebelum final. Perhatiannya dimulai setelah kemenangan final dan hadiah diumumkan pada Bab 220.
+- [ ] Hadiah adalah hak akses terbatas dan diawasi ke Manual Inti; tidak ada hak menyalin atau membawa manual keluar.
+- [ ] Era 6 (Bab 221–260) membangun perubahan hubungan, motivasi Luo Tian, serta sistem akses/penjagaan. Tidak ada pencurian atau pembunuhan instan.
+- [ ] Era 7 (Bab 261–320) membangun akses dan kesempatan Luo Tian, pencurian manual, pembunuhan tetua, fitnah, kegagalan pembelaan, hukuman, dan pelarian dengan sebab-akibat jelas.
+- [ ] Dantian Qian hancur permanen hanya setelah proses tuduhan dan keputusan sekte di Era 7. Tidak ada pemulihan atau dantian kedua.
+- [ ] Pertemuan dengan Xie San terjadi setelah pelarian. Jaringan Simpul Tiga Arus dibangun bertahap pada Era 8, bukan selesai seketika.
+- [ ] Bab dan era boleh diperpanjang jika pembangunan sebab-akibat, motivasi, atau konsekuensi belum cukup; jangan memaksa kejadian besar demi nomor bab.
