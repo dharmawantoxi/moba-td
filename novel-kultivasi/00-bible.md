@@ -424,3 +424,18 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Hukuman Qian adalah penghancuran dantian permanen dan pengusiran dari Lingjian. Penghancuran terjadi pada Bab 322. Tidak ada pemulihan dantian lama, dantian kedua, atau teknik qi baru setelahnya.
 - Pedang Eksekusi adalah pedang fisik milik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian. Pedang itu digunakan untuk menghancurkan dantian Qian; ia merebutnya saat melarikan diri pada Bab 324.
 - Qian bertemu Xie San pada Bab 330 setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Pemulihan meridian dan pembangunan Jaringan Simpul Tiga Arus berlangsung di Era 8 mulai Bab 331.
+
+
+### Ketentuan Kanon Era 8 — Lian Luo (Bab 451–490)
+
+- Qian menguji tiga simpul yang terbentuk pada Bab 410, 440, dan 446. Ia tidak menambah simpul baru dalam arc ini.
+- Tantangan utama adalah gangguan terhadap aliran qi melalui kontak senjata dan getaran, bukan sekadar lawan dengan tenaga lebih besar.
+- Getar Nadi adalah teknik umum dari buku latihan terbuka yang dijual di pasar bela diri, bukan teknik eksklusif perguruan. Jiang Huai dapat menggunakannya karena mempelajarinya dari sumber terbuka; Qian hanya mengamati prinsip dan tidak menyalin teknik.
+- Jiang Huai memakai penggaris besi yang dibuat untuk meneruskan getaran qi. Tekniknya memerlukan kontak senjata atau sentuhan dekat dan hantaran berulang; perubahan sudut, pemutusan kontak, dan pengalihan jalur dapat mengurangi dampaknya.
+- Qian tidak langsung mengetahui nama, asal, atau mekanisme penuh Getar Nadi. Ia memperoleh nama dari pengangkut dan memahami batas teknik melalui pengamatan, informasi pandai besi, dan pertarungan.
+- Qian membangun hubungan antara tiga simpul secara bertahap. Ia hanya dapat memindahkan qi dalam rangkaian pendek, satu bagian tubuh pada satu waktu; tidak dapat mengisi semua simpul sekaligus atau menggunakannya untuk serangan qi eksternal.
+- Bab 490 menandai Lian Luo: tiga simpul terhubung dalam rangkaian pendek yang dapat diulang dan tetap bekerja saat gerak serta gangguan sedang. Jaringan masih kecil, kapasitas rendah, dan dapat terganggu oleh tekanan berat atau kerusakan sambungan.
+- Qian belum mencapai Fen Zhi, belum memiliki 18 simpul, belum menguasai pembagian qi simultan, dan belum memulihkan kemampuan lama.
+- Kemenangan atas Jiang Huai harus mahal dan didapat melalui taktik, sudut, urutan aliran, pemutusan kontak, serta medan. Qian tidak menjadi lebih kuat secara mendadak.
+- Dantian tetap hancur permanen. Tidak ada dantian kedua atau serangan qi jarak jauh.
+
