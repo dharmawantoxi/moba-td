@@ -5909,3 +5909,187 @@ Hari ini ia belajar dua batas yang berbeda. Napas dapat dijaga ketika tubuh berg
 Ia tidak akan mengatasi keduanya dengan memaksa diri.
 
 Qian berjalan menuju ruang perawatan untuk memastikan jadwal pemeriksaan berikutnya. Di belakangnya, bilah kayu yang digantung Tang masih bergerak pelan, berayun sampai akhirnya berhenti.
+
+## Bab 38 — Dua Arah, Satu Keputusan
+
+Tabib memeriksa telapak kanan Qian sebelum lonceng latihan berbunyi.
+
+Ia membuka balutan, menekan pangkal ibu jari dengan ujung jari, lalu meminta Qian menekuk dan meluruskan jari-jari. Kekakuan masih ada, tetapi kemerahan telah berkurang.
+
+“Tidak ada tanda memburuk,” katanya. “Kamu boleh mengikuti latihan gerak dan menggenggam pedang dengan ringan. Tidak boleh menangkis, menerima benturan, atau melakukan gerakan yang memaksa ibu jari menahan beban.”
+
+“Jika latihan berpasangan?”
+
+“Pengajarmu harus memastikan tidak ada senjata yang menyentuh tanganmu. Kalau latihan berubah menjadi benturan, kamu berhenti.”
+
+Qian mengangguk. Tabib mengganti balutan dan mengoleskan ramuan pada pangkal ibu jari.
+
+Di halaman timur, Han Zhenyu telah membagi murid-murid menjadi kelompok kecil. Beberapa orang berdiri mengelilingi bidang latihan yang diberi garis kapur. Di tengah bidang terdapat sebuah tonggak pendek dengan kain merah terikat di puncaknya.
+
+Tang Mu sedang berbicara dengan seorang murid bertubuh tinggi yang membawa pedang kayu. Ketika Qian mendekat, Tang mengangkat tangan.
+
+“Kita satu kelompok,” katanya. “Han akan menjelaskan setelah semua berkumpul.”
+
+Han menunggu sampai murid-murid menempati sisi bidang. Ia menunjuk tonggak berkain merah.
+
+“Latihan hari ini bukan mencari siapa yang paling cepat menyentuh sasaran. Dua orang menjaga tonggak. Dua orang lain mencoba mendekat dari sisi berbeda. Penjaga harus bekerja sama, membaca gerak keduanya, dan menentukan ancaman mana yang perlu dihentikan lebih dahulu.”
+
+Ia mengambil dua pita kain berwarna putih dan mengikatkannya pada lengan para penyerang. Para penjaga tidak mengenakan tanda.
+
+“Penyerang boleh mengubah arah, berhenti, atau memancing penjaga bergerak. Mereka tidak boleh memukul tubuh. Cukup sentuh kain merah pada tonggak dengan ujung senjata. Penjaga tidak boleh membenturkan senjata. Jika ujung senjata bersentuhan, gerakan dihentikan dan hasilnya dinilai.”
+
+Han memandang Qian. “Kamu tetap menggunakan pedang kayu dengan genggaman ringan. Tidak ada tangkisan. Jika tanganmu terasa tertarik, letakkan pedang dan lanjutkan dengan gerak kaki saja.”
+
+“Baik, Pengajar.”
+
+“Pasanganmu Tang. Penyerang pertama Xu Cheng, penyerang kedua Luo Peng.”
+
+Qian melihat ke arah Xu. Murid itu berdiri dengan pedang kayu di tangan kanan. Wajahnya tenang, tetapi matanya sudah menilai jarak di antara tonggak dan kedua penjaga.
+
+Luo Peng mengambil posisi di sisi berlawanan. Ia tidak terlihat tergesa-gesa. Ia mengukur garis kapur dengan ujung sepatunya, lalu berdiri sedikit menyamping.
+
+Han memberi waktu kepada setiap kelompok untuk memeriksa posisi.
+
+“Jangan mengira dua penyerang akan selalu bergerak bersama,” katanya. “Mereka dapat membuat ancaman di satu sisi untuk membuka jalan di sisi lain. Penjaga tidak harus mengejar keduanya. Tugas kalian menjaga sasaran.”
+
+Tang menoleh kepada Qian. “Aku akan menjaga sisi dekat tonggak. Kamu ambil sisi luar.”
+
+Qian melihat jarak antara mereka. Jika ia berdiri terlalu jauh di luar, Xu dapat menariknya menjauh dengan gerak tipuan. Jika ia terlalu dekat dengan Tang, kedua penyerang bisa memisahkan mereka melalui sudut berbeda.
+
+“Jangan berdiri sejajar,” katanya. “Kalau kita sejajar, satu gerak menyamping bisa membuka garis tengah.”
+
+Tang menggeser posisi setengah langkah. “Begini?”
+
+“Sedikit lebih dekat ke tonggak.”
+
+Mereka menyesuaikan pijakan. Han melihat, tetapi tidak mengoreksi.
+
+“Mulai.”
+
+Xu bergerak lebih dahulu. Ia melangkah ke arah kanan, mengangkat pedang kayu seolah hendak menyentuh sisi tonggak. Qian tidak langsung maju. Ia melihat kaki Xu, tetapi juga menjaga Luo Peng dalam pandangan.
+
+Luo Peng belum bergerak.
+
+Xu mengubah arah mendadak dan bergerak ke sisi luar. Qian mengikuti dengan satu langkah. Ia hampir melewati garis yang menjaga jarak dengan Tang, tetapi menahan kaki sebelum terlalu jauh.
+
+“Jangan kejar aku,” kata Xu singkat.
+
+Qian tidak menjawab.
+
+Pada saat yang sama, Luo Peng bergerak dari sisi berlawanan. Ia mengambil dua langkah cepat menuju tonggak. Tang maju untuk menutup jalur, sementara Qian mengubah posisi agar dapat melihat keduanya.
+
+Xu berhenti sebelum mencapai garis kapur. Pedangnya tidak lagi mengarah ke tonggak. Ia hanya menunggu, seolah memberi ruang bagi Luo Peng.
+
+Qian melihat perubahan itu. Xu tidak sedang mencoba mencapai sasaran dari sisi luar. Gerakannya telah menarik perhatian dan menggeser posisi penjaga. Ancaman yang lebih dekat kini berada di sisi Tang.
+
+“Luo, dekat!” seru Qian.
+
+Tang sudah berbalik. Ia menempatkan pedangnya di depan garis serang Luo Peng, tanpa membenturkannya. Luo Peng menghentikan ujung pedangnya sebelum menyentuh senjata Tang, lalu memutar langkah untuk mencari sisi lain.
+
+Qian bergerak membantu menutup ruang. Ia memilih lintasan pendek agar tidak melewati posisi Tang. Namun, ketika ia mengangkat pedang untuk menandai garis yang harus dijaga, pangkal ibu jarinya terasa tertarik. Ia mengurangi tekanan genggaman dan ujung pedang terlambat berada di tempat yang tepat.
+
+Luo Peng menyentuh kain merah pada tonggak.
+
+Han mengangkat tangan. “Berhenti.”
+
+Tang menurunkan pedang. Qian segera meletakkan senjatanya di tanah dan membuka jari-jari kanan.
+
+“Nyeri?” tanya Han.
+
+“Sedikit tertarik. Tidak tajam.”
+
+“Jangan lanjutkan dengan pedang.”
+
+Qian mengangguk.
+
+Han memeriksa posisi mereka. “Qian, apa yang kamu lihat?”
+
+“Xu bergerak untuk menarik saya keluar. Luo yang benar-benar mendekati tonggak.”
+
+“Lalu kenapa kamu bergerak ke arah Xu?”
+
+“Saya ingin memastikan dia tidak memotong dari sisi luar setelah saya mengabaikannya.”
+
+“Keputusanmu untuk tidak mengejar gerak pertama sudah benar. Tetapi kamu masih mencoba menjaga dua jalur dengan tubuhmu sendiri. Kamu meninggalkan Tang tanpa bantuan pada saat Luo masuk.”
+
+Qian memandang tonggak. “Saya terlambat mengubah posisi.”
+
+“Bukan hanya terlambat. Kamu belum menentukan batas wilayah yang harus dijaga. Kalau kamu berdiri di tempat yang tepat, Tang tidak perlu menutup dua arah sekaligus.”
+
+Han meminta kelompok mengulang latihan tanpa pedang bagi Qian. Ia menempatkan dua penanda tambahan di tanah, membagi bidang menjadi dua jalur pendek yang bertemu di dekat tonggak.
+
+“Qian, kali ini kamu tidak boleh melewati garis ini,” katanya sambil menunjuk garis kapur di sisi luar. “Tugasmu bukan mengejar penyerang. Kamu menjaga jalur yang mengarah ke tonggak. Tang menutup sisi dekat. Kalian harus saling memberi tanda.”
+
+Xu dan Luo kembali ke posisi.
+
+“Mulai.”
+
+Xu mengulang gerak ke sisi luar, tetapi kali ini ia tidak berhenti di tempat yang sama. Ia bergerak lebih dekat, lalu mengubah arah seolah hendak masuk di belakang Qian.
+
+Qian tidak mengikutinya. Ia menjaga garis kapur dan melihat Tang dengan sudut mata.
+
+“Luar,” katanya singkat.
+
+Tang menggeser kaki, tidak mengejar Xu, tetapi menjaga ruang di antara mereka. Luo Peng segera bergerak ke tengah. Qian melihat kaki depan Luo menapak dan jarak menuju tonggak menyusut. Ia bergerak setengah langkah ke dalam, menempatkan tubuh pada jalur yang harus dilewati Luo.
+
+Luo mengubah arah sebelum mencapai garis itu. Ujung pedangnya menyentuh kain merah dari sisi lain.
+
+Han menghentikan latihan.
+
+“Lebih baik,” katanya. “Kamu tidak meninggalkan wilayahmu untuk mengejar gerak Xu. Tetapi kamu dan Tang belum menutup jalur tengah.”
+
+Tang mengusap dagu. “Aku terlalu jauh dari tonggak.”
+
+“Benar. Kalian berdua membaca ancaman yang sama, tetapi posisi awal kalian membuat jalur tengah terbuka.”
+
+Han memindahkan Tang satu langkah mendekati tonggak, sementara Qian tetap di garis luar. Ia meminta keduanya mengulang dengan kecepatan lebih rendah.
+
+Kali ini Xu membuat gerak tipuan ke luar. Qian tetap pada posisinya. Tang tidak bergerak mengejar. Luo masuk dari tengah, tetapi Tang menutup jalur dengan langkah pendek. Luo berbelok ke sisi Qian.
+
+Qian melihat perubahan itu dan bergerak menutup ruang. Ia tidak mengulurkan tangan atau pedang untuk menahan Luo. Ia hanya mengambil posisi yang memaksa Luo mengubah lintasan sekali lagi. Tang mendapat waktu untuk kembali ke garis tengah.
+
+Luo gagal menyentuh kain merah pada percobaan itu. Ia berhenti di luar batas dan menurunkan pedang.
+
+“Berhasil,” kata Han. “Bukan karena kalian lebih cepat. Kalian tidak membiarkan satu gerak menarik seluruh kelompok keluar dari posisi.”
+
+Qian menarik napas. Ia merasa keputusan tadi lebih jelas daripada percobaan pertama. Namun, ia juga tahu bahwa latihan berlangsung lambat dan penyerang tidak menggunakan benturan.
+
+Han meminta mereka berganti peran. Qian tidak menjadi penyerang karena tangan kanannya belum boleh menerima tekanan. Ia diminta mengamati kelompok lain dari sisi bidang dan mencatat perubahan posisi yang membuat jalur tengah terbuka.
+
+Dari tempatnya berdiri, ia melihat Xu menyerang kelompok lain. Xu tidak selalu menjadi pengalih perhatian. Pada satu giliran, ia langsung bergerak menuju tonggak ketika penjaga terlalu sibuk memperhatikan penyerang kedua. Pada giliran berikutnya, ia menunggu sampai penjaga mengubah pijakan sebelum masuk dari sisi kosong.
+
+Qian mencatat dua hal itu. Ia tidak menyimpulkan bahwa Xu memiliki pola tetap. Justru perubahan peran itulah yang membuatnya sulit dibaca.
+
+Ketika latihan berakhir, Han memanggil Qian dan Tang.
+
+“Kalian mendapat satu keberhasilan setelah mengubah jarak awal. Tetapi jangan menganggapnya sebagai formasi yang sudah kalian kuasai. Lawan yang berbeda akan memaksa kalian membuat keputusan berbeda.”
+
+Tang mengangguk. “Saya terlalu sering mengikuti orang yang paling dekat.”
+
+“Karena kamu mengira ancaman terdekat selalu paling berbahaya,” kata Han. “Padahal yang harus kalian jaga adalah sasaran dan jalur menuju sasaran.”
+
+Qian melihat kain merah yang masih terikat pada tonggak. “Kalau kami menjaga jalur, kami bisa membiarkan penyerang bergerak selama dia belum mengancam sasaran.”
+
+“Selama kamu masih mampu menutup jalan ketika dia benar-benar masuk,” jawab Han. “Jangan mengubah prinsip itu menjadi alasan untuk diam.”
+
+Han meminta Qian memeriksakan tangan kepada tabib sebelum latihan berikutnya. Qian mengambil pedang kayu dengan tangan kiri dan menyerahkannya ke rak. Ia tidak mencoba menggenggamnya lagi.
+
+Di ruang perawatan, tabib memeriksa pangkal ibu jari. Tidak ada pembengkakan baru, tetapi bagian itu masih kaku.
+
+“Kamu berhenti ketika terasa tertarik?” tanyanya.
+
+“Ya.”
+
+“Bagus. Jangan jadikan izin latihan sebagai alasan untuk menguji batas setiap hari.”
+
+Qian mengangguk.
+
+Dalam perjalanan kembali, ia memikirkan latihan tadi. Ia tidak mengalahkan Xu atau Luo. Bahkan pada percobaan pertama, mereka berhasil menyentuh sasaran. Namun, ia mulai memahami bahwa menjaga dua arah bukan berarti membagi perhatian secara sama rata. Ia harus mengetahui ruang yang menjadi tanggung jawabnya, membaca ancaman yang benar-benar menuju sasaran, dan memberi rekan waktu untuk bergerak.
+
+Keputusan yang tepat pun belum tentu menghasilkan gerakan yang tepat. Pada percobaan pertama, ia memahami tipuan Xu, tetapi posisi tubuhnya terlambat membantu Tang. Pada percobaan berikutnya, ia tidak mengejar Xu dan berhasil menjaga jalurnya, tetapi keberhasilan itu bergantung pada penyesuaian posisi Tang.
+
+Ia belum dapat melakukan hal yang sama sendirian.
+
+Qian meluruskan jari kanan. Kekakuan masih tertinggal di pangkal ibu jari. Ia tidak mencoba mengepalkan tangan.
+
+Di halaman, murid-murid mulai membereskan tonggak dan penanda. Kain merah dilepas dari puncaknya, sementara garis kapur perlahan terhapus oleh langkah mereka. Latihan selesai, tetapi Qian masih mengingat satu hal: jika ia bergerak hanya karena seseorang membuat gerakan, orang itu dapat menentukan ke mana ia pergi.
