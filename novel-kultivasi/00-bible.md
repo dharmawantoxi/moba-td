@@ -194,6 +194,8 @@ Teknik awal **Tiga Langkah Pemutus Irama** tetap merupakan percobaan pribadi yan
 
 Teknik sebelum dantian hancur tidak otomatis berfungsi setelahnya. Qian harus menyesuaikan atau mempelajarinya kembali menggunakan Jaringan Simpul. Teknik ciptaan Qian bukan teknik eksklusif perguruan lain; teknik Lingjian dan teknik pihak lain tetap mengikuti aturan kepemilikan, afiliasi, dan pewarisan pada Bagian 8B. Detail teknik dan kelemahannya tercatat dalam dokumen pendamping sistem kultivasi.
 
+Peta waktu pengenalan, percobaan, kegagalan, revisi, dan pematangan setiap teknik Qian diatur dalam [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md). Teknik tidak boleh muncul atau matang sebelum sumber pengetahuan, kemampuan tubuh, tingkat kultivasi, dan pengalaman yang diperlukan telah dibangun. Rincian tersebut melengkapi Bagian 8C–8D dan dokumen sistem kultivasi.
+
 ## 9. Antagonis dan Konflik Utama
 
 ### Konflik Era 1 — Sistem Perbudakan Lingjian
