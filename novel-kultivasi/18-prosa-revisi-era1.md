@@ -2685,3 +2685,192 @@ Han menatap balutan tangan kanannya. "Pulihkan tanganmu. Jangan mengira perubaha
 Qian berjalan kembali menuju gudang. Ia telah menyatakan keinginannya sendiri, tetapi keputusan masih berada di tangan orang-orang yang tidak pernah hidup sebagai budak di halaman itu.
 
 Ia tidak tahu apakah mereka akan menganggap kebebasannya lebih berharga daripada tenaga kerjanya.
+
+
+## Bab 7 — Keputusan Dewan
+
+Dewan Tetua berkumpul setelah laporan Balai Urusan Dalam dan Balai Pengajaran diterima.
+
+Pertemuan itu tidak dihadiri seluruh tetua. Hanya mereka yang memiliki kewenangan atas urusan pekerja, disiplin, dan penerimaan murid yang diminta hadir. Gu Shouyuan duduk di sisi kanan meja utama. Han Zhenyu berdiri di belakangnya sebagai penyampai laporan Balai Pengajaran.
+
+Di sisi seberang duduk seorang tetua pengelola berusia sekitar enam puluh tahun. Rambutnya putih dan disisir ke belakang, janggutnya dipotong pendek, dan jubah cokelat tuanya memiliki tanda Balai Urusan Dalam pada bagian dada. Ia membawa papan catatan dan beberapa lembar laporan.
+
+Gu menyampaikan ringkasan perkara tanpa membacakan seluruh keterangan.
+
+"Kereta rusak karena tali yang telah ditandai untuk diperiksa tetap digunakan. Ma Zhen mengetahui kondisi tali dan memerintahkan pekerjaan diteruskan. Chen Qian mengubah posisi ganjal tanpa izin dan memilih ganjal yang terlalu tinggi. Tindakan itu mencegah kereta menimpa dua pekerja, tetapi ikut menyebabkan muatan bergeser dan sasaran batu rusak."
+
+Ia meletakkan laporan pemukulan di sampingnya.
+
+"Setelah Qian menolak mengubah keterangan, Ma Zhen memukulnya dengan tongkat. Seorang pekerja melihat kejadian dan memberi keterangan. Seorang murid luar juga menggunakan kekerasan terhadap pekerja di halaman latihan. Han Zhenyu menghentikan insiden dan melaporkannya."
+
+Tetua pengelola membuka catatan. "Pelanggaran Ma Zhen dapat ditangani melalui pemeriksaan disiplin. Itu tidak otomatis mengubah status Chen Qian."
+
+"Benar," kata Gu. "Karena itu saya mengajukan dua keputusan yang terpisah."
+
+"Apa yang kamu usulkan?"
+
+"Pertama, pembebasan permanen Chen Qian dari status budak. Kedua, setelah pembebasan disahkan, ia boleh mengikuti penilaian sebagai calon murid luar. Saya tidak meminta agar ia langsung diterima."
+
+Tetua pengelola menutup papan catatan. "Sekte membeli tenaga kerjanya. Ia telah bekerja selama bertahun-tahun dan tercatat dalam pengelolaan Balai Urusan Dalam. Jika ia dibebaskan, satu tenaga kerja hilang. Jika kemudian ia gagal dalam penilaian murid, siapa yang menanggung akibatnya?"
+
+"Qian sendiri," jawab Gu. "Pembebasan tidak bergantung pada kelulusan penilaian. Jika ia gagal, ia tetap orang bebas. Ia dapat mengajukan pekerjaan berupah atau meninggalkan sekte setelah memiliki bekal yang cukup."
+
+"Dan jika setiap budak yang terlibat perkara meminta hal serupa?"
+
+"Permintaan mereka harus dinilai berdasarkan bukti dan keadaan masing-masing. Saya tidak mengusulkan pembebasan seluruh pekerja."
+
+Tetua pengelola menatap laporan. "Qian merusak perlengkapan."
+
+"Ia mengakui bagian kesalahannya. Kerusakan tidak dibebankan seluruhnya kepada Ma Zhen, tetapi juga tidak dapat dipakai untuk menutup perintah yang mengabaikan tanda pemeriksaan."
+
+"Apakah tindakan mencegah kecelakaan cukup untuk membebaskannya?"
+
+"Jika hanya itu, belum tentu. Namun ada beberapa hal lain. Ia memberi keterangan yang dapat diperiksa, ia tidak mengarang kesaksian, ia mengakui kesalahannya sendiri, dan pengujian Balai Pengajaran menunjukkan cara pengamatannya layak dikembangkan. Saya bersedia menjamin bahwa ia layak menjalani penilaian murid luar."
+
+"Menjamin bahwa ia akan menjadi murid?"
+
+"Tidak. Menjamin bahwa ia layak diuji."
+
+Seorang tetua lain yang sejak tadi diam membuka laporan pemukulan. Ia mengenakan jubah biru tua tanpa tanda Balai Urusan Dalam. Rambutnya mulai memutih di pelipis, dan bekas luka kecil tampak di punggung tangan kanannya.
+
+"Jika pengawas dapat memukul pekerja karena mereka menolak mengubah keterangan, maka laporan kerja tidak lagi dapat dipercaya," katanya. "Perkara ini bukan hanya soal kehilangan seorang budak. Ini menyangkut apakah pengawas dapat menggunakan jabatan untuk menutupi kesalahan."
+
+Tetua pengelola menjawab, "Saya tidak membela Ma Zhen. Saya menilai dampak keputusan."
+
+"Kalau begitu, nilai juga dampak jika kita membiarkan pengawas mempertahankan pekerja dengan cara seperti itu."
+
+Gu membiarkan keduanya selesai berbicara.
+
+Pemimpin Sekte tidak hadir. Dewan memiliki kewenangan mengambil keputusan pembebasan dalam perkara yang diajukan. Gu tidak meminta mereka mengubah aturan perbudakan atau membebaskan pekerja lain. Ia hanya meminta keputusan atas satu kasus dengan bukti yang telah diperiksa.
+
+"Di mana Qian?" tanya salah seorang tetua.
+
+Han menjawab, "Menunggu di luar."
+
+"Suruh masuk."
+
+Qian masuk dengan langkah hati-hati. Telapak kanan masih dibalut, dan bahunya belum pulih sepenuhnya. Ia memberi hormat kepada para tetua, lalu berdiri di hadapan meja.
+
+"Chen Qian," kata tetua pengelola. "Kamu tahu mengapa dipanggil?"
+
+"Untuk mendengar keputusan tentang status saya."
+
+"Belum ada keputusan. Kami ingin mendengar jawabanmu. Jika dibebaskan, apa yang akan kamu lakukan?"
+
+Qian menatap meja. Ia telah memikirkan pertanyaan itu, tetapi belum pernah menyampaikan jawabannya kepada orang-orang yang dapat mengubah hidupnya.
+
+"Saya ingin belajar bela diri."
+
+"Jika kamu tidak diterima sebagai murid?"
+
+"Saya tetap ingin bebas. Saya akan mencari pekerjaan berupah sampai memiliki bekal untuk menentukan tempat tinggal."
+
+"Apakah kamu akan meninggalkan Lingjian?"
+
+"Saya belum tahu."
+
+"Apakah kamu membenci sekte ini?"
+
+Qian tidak langsung menjawab.
+
+"Saya membenci perlakuan yang saya terima selama menjadi budak," katanya. "Saya tidak mengenal semua orang di Lingjian. Ada orang yang membantu saya, dan ada orang yang menyakiti saya. Saya tidak akan mengatakan semuanya sama."
+
+Tetua pengelola menatapnya. "Jika kamu diterima sebagai murid, kamu harus mengikuti aturan sekte."
+
+"Saya akan mengikuti aturan pengajaran dan disiplin."
+
+"Apakah kamu bersedia menerima hukuman jika melanggar aturan?"
+
+"Jika pelanggarannya terbukti dan hukumannya sesuai aturan, saya akan menerimanya."
+
+"Dan jika kamu tidak menyukai keputusan pengajar?"
+
+"Saya dapat mengajukan keberatan melalui jalur yang tersedia. Saya tidak akan menganggap setiap perintah sebagai sesuatu yang harus saya patuhi tanpa bertanya."
+
+Tetua pengelola menutup catatan. "Kamu masih banyak belajar tentang hidup di luar tempat kerja."
+
+"Saya tahu."
+
+Gu tidak menambahkan jawaban untuk Qian. Ia membiarkan anak itu berdiri dengan kata-katanya sendiri.
+
+Dewan meminta Qian menunggu di luar.
+
+Pintu ditutup. Para tetua kembali membahas pengajuan. Tetua pengelola tetap keberatan terhadap hilangnya tenaga kerja dan risiko preseden. Tetua lain menilai bukti penyalahgunaan cukup kuat dan rekomendasi Gu dapat dipertanggungjawabkan. Mereka tidak membahas pembebasan pekerja lain karena perkara itu tidak diajukan.
+
+Keputusan diambil setelah perbedaan pendapat dicatat.
+
+Qian dipanggil masuk kembali.
+
+Gu berdiri. "Dewan menyetujui pembebasan permanenmu dari status budak Sekte Lingjian."
+
+Qian tidak langsung bergerak.
+
+"Statusmu akan diubah dalam catatan Balai Urusan Dalam. Mulai hari ini, kamu tidak lagi berada di bawah pengawasan Ma Zhen sebagai budak."
+
+Qian menatap Gu. Ia telah menunggu kata itu selama bertahun-tahun, tetapi tidak ada kegembiraan yang langsung membuatnya lupa pada semua yang terjadi.
+
+"Apakah saya sudah diterima sebagai murid luar?"
+
+"Belum," jawab Gu. "Itu keputusan terpisah. Kamu akan menjalani penilaian setelah tabib menyatakan tubuhmu cukup pulih."
+
+Qian menundukkan kepala. "Saya mengerti."
+
+"Pembebasanmu tidak membebaskan pekerja lain. Perkara Ma Zhen juga akan dilanjutkan melalui jalur disiplin. Jangan menganggap keputusan ini sebagai perubahan seluruh aturan Lingjian."
+
+"Saya mengerti, Tetua."
+
+Tetua pengelola menyerahkan satu keping kayu bertanda cap Balai Urusan Dalam kepada petugas. Petugas itu mencatat perubahan status Qian, lalu menyerahkan tanda tersebut kepadanya.
+
+Tidak ada upacara. Tidak ada pengumuman di seluruh sekte. Hanya sebuah catatan yang diubah dan satu tanda yang berpindah tangan.
+
+Namun ketika Qian keluar dari ruangan, seorang penjaga yang biasa memerintahnya berhenti di dekat pintu.
+
+"Chen Qian."
+
+Qian menoleh.
+
+Penjaga itu membuka mulut, lalu mengubah panggilannya. "Tuan Chen."
+
+Qian tidak menjawab. Ia melanjutkan langkah.
+
+Di luar, Han Zhenyu menunggu. "Kamu sudah bebas. Jangan kembali ke tempat tinggal budak malam ini. Balai Pengajaran akan mengatur tempat sementara sampai penilaian."
+
+"Apakah saya boleh menemui Deng Shun?"
+
+"Dia masih pekerja. Kamu boleh menemuinya selama tidak mengganggu tugasnya."
+
+Qian berjalan menuju gudang perbaikan.
+
+Deng Shun sedang duduk di meja kerja. Ia mengangkat kepala ketika melihat Qian datang. Matanya berhenti pada tanda kayu di tangan Qian.
+
+"Sudah diputuskan?"
+
+Qian mengangguk. "Saya bebas."
+
+Deng memandangnya beberapa saat, lalu kembali mengikat tali yang sedang diperbaiki.
+
+"Bagus."
+
+Qian berdiri di samping meja. "Anda masih menunggu penempatan?"
+
+"Ya. Aku belum menjadi pekerja bagian perbaikan tetap."
+
+"Saya berharap Anda mendapatkannya."
+
+Deng mengangguk kecil. "Sekarang kamu bisa mengurus dirimu sendiri."
+
+Qian tahu Deng tidak sedang mengusirnya. Lelaki itu hanya mengingatkan bahwa kebebasan Qian tidak mengubah status orang lain.
+
+"Terima kasih karena bersaksi," kata Qian.
+
+"Aku bersaksi karena itu yang kulihat. Jangan membuatnya menjadi utang yang harus kubayar kembali."
+
+Qian menunduk. "Saya mengerti."
+
+Ia meninggalkan gudang sebelum Deng kembali bekerja.
+
+Di halaman luar, para murid mulai berkumpul untuk latihan sore. Mereka membawa pedang kayu, mengikat ikat pinggang, dan berdiri di tempat masing-masing. Qian melihat mereka dari jalur pekerja.
+
+Ia telah dibebaskan dari status budak. Namun ia belum menjadi bagian dari barisan itu.
+
+Untuk masuk ke sana, ia masih harus diuji.
