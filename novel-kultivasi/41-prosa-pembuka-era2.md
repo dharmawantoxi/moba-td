@@ -4571,3 +4571,130 @@ Namun, mereka kini memiliki keterangan yang dapat diperiksa: pasak lama berada d
 Qian menutup buku catatan. Untuk pertama kalinya, satu bagian dari masalah itu tidak lagi sekadar dugaan. Tetapi satu jawaban yang terbukti tidak otomatis menjelaskan seluruh pertanyaan.
 
 Di luar rumah singgah, gerobak mereka tetap menunggu. Jalan utara masih belum memiliki tanda yang dapat dipercaya.
+
+
+# Bab 30 — Peringatan di Jalan Utara
+
+Pagi berikutnya, Zhou Liang tidak mengajak kelompok langsung kembali ke pos penanda.
+
+Ia lebih dahulu menemui Li Shun di balai dusun. Kepala dusun itu sudah mengumpulkan dua orang warga yang biasa membantu memelihara jalan. Di dekat pintu tergeletak dua papan kayu, seikat kain merah kusam, dan beberapa patok pendek.
+
+“Peringatan sementara akan dipasang di dua percabangan,” kata Li Shun. “Satu di jalan dari dusun, satu lagi di dekat jalur kebun. Orang yang datang dari utara harus melihatnya sebelum mencapai turunan.”
+
+Zhou memeriksa papan itu. “Apakah tulisannya sudah jelas?”
+
+“Sudah. Jalur penanda sedang diperiksa. Jangan mengandalkan isyarat dari tiang. Pengguna jalan diminta berhenti dan bertanya kepada warga sebelum melewati percabangan.”
+
+“Bagus. Jangan menulis bahwa jalan ditutup jika kalian masih mengizinkan warga lewat.”
+
+Li Shun mengangguk. “Jalur itu masih dapat dilewati dengan berjalan kaki. Gerobak kecil juga bisa melalui jalan bawah, tetapi harus dipandu. Yang berbahaya adalah orang mengira papan penanda masih bekerja.”
+
+Qian berdiri agak jauh dari meja. Buku catatannya terbuka di tangan kiri. Pangkal ibu jarinya terasa lebih baik setelah semalam tidak menulis, tetapi Fang Jichuan tetap mengingatkannya agar tidak mencatat sambil berjalan.
+
+“Catat setelah kita selesai,” kata Fang. “Jangan mengejar setiap perkataan.”
+
+Qian menutup buku.
+
+Mereka berangkat bersama Li Shun dan dua warga. Han Du tidak ikut. Li Shun mengatakan penjaga itu diminta tetap berada di dusun sampai pembicaraan mengenai kelalaiannya selesai. Tidak ada alasan untuk membawanya ke pos sebelum pemeriksaan perangkat ditentukan.
+
+Di percabangan pertama, dua warga menancapkan papan peringatan di sisi jalan. Mereka tidak menutup jalan dengan palang. Papan dipasang menghadap orang yang datang dari arah utara, sementara kain merah diikat pada patok agar mudah terlihat dari kejauhan.
+
+Zhou meminta salah seorang warga berdiri di seberang jalan dan memeriksa apakah tulisan dapat dibaca dari jarak beberapa puluh langkah. Warga itu menggeleng.
+
+“Dari sini hanya terlihat kainnya.”
+
+Mereka memindahkan papan lebih dekat ke tikungan, tetapi tidak sampai menghalangi jalur gerobak. Setelah itu, seorang warga berjalan kembali ke arah utara untuk memastikan peringatan terlihat sebelum orang harus memilih jalan.
+
+“Sekarang terbaca,” katanya.
+
+Di percabangan kedua, keadaan lebih sulit. Jalan kebun menurun dan sebagian tertutup pagar bambu. Orang yang datang dari arah dusun mungkin mengira jalur sempit itu jalan utama karena tanahnya lebih rata.
+
+Li Shun menyuruh warga memasang papan pada sisi luar pagar, bukan di tengah jalan. Mereka juga menancapkan patok kecil di tepi jalur yang tidak boleh dilalui gerobak. Pemasangan itu dilakukan tanpa menyentuh tiang penanda.
+
+Luo Peng memperhatikan patok yang baru ditanam. “Kalau hujan deras, patok ini bisa miring.”
+
+“Karena itu hanya peringatan sementara,” jawab Li Shun. “Saya akan meminta tukang jalan memeriksanya setiap pagi sampai perangkat penanda kembali berfungsi.”
+
+Zhou menyetujui keputusan itu. “Pastikan warga tahu bahwa kain merah bukan tanda jalur aman. Itu hanya tanda bahwa mereka harus berhenti dan bertanya.”
+
+Li Shun mengulangi pesan tersebut kepada dua warga. Salah seorang kemudian berjalan ke rumah terdekat untuk memberitahu keluarga yang tinggal di dekat percabangan.
+
+Setelah peringatan dipasang, Zhou meminta izin untuk memeriksa tali cabang sekali lagi. Kali ini Li Shun memanggil Duan Kui dari bengkel. Tukang kayu itu datang membawa pisau kecil dan sepotong tali yang biasa dipakai untuk menguji kekuatan serat. Ia tidak mengaku ahli perangkat penanda, tetapi pernah memperbaiki tali pengangkat pada gudang dusun.
+
+Fang menjelaskan bagian yang perlu diperiksa. Duan Kui mendekat tanpa menarik tuas atau menggerakkan papan. Ia melihat serat yang terurai, lalu memeriksa bagian tali yang masih utuh di dekat simpul.
+
+“Bagian ini tidak putus karena satu tarikan,” katanya setelah beberapa saat. “Seratnya aus bertahap. Ada bagian yang menipis lebih dulu, lalu serat luar mulai terurai.”
+
+“Apakah karena tali terlalu tua?” tanya Zhou.
+
+“Bisa jadi. Tetapi saya tidak tahu kapan tali ini dipasang atau seberapa sering digunakan. Ada bekas gesekan pada satu sisi. Jika tali terus bergesekan dengan tepi kayu atau pemandu yang kasar, bagian itu akan lebih cepat aus.”
+
+Fang memeriksa bagian yang ditunjuk tanpa mengubah posisi tali. “Apakah gesekan itu cukup untuk menjelaskan seluruh kerusakan?”
+
+“Saya tidak bisa memastikan. Saya hanya bisa mengatakan bekasnya ada di sini.” Duan Kui menunjuk sisi bawah pemandu. “Kalau kalian ingin menggantinya, jangan gunakan tali yang lebih tipis. Tali baru juga harus diperiksa ukurannya dan dipasang dengan simpul yang sesuai. Saya tidak akan memasangnya tanpa melihat seluruh jalur tarikan.”
+
+Zhou tidak meminta Duan Kui memperbaiki perangkat. “Keterangan itu akan kami laporkan. Apakah Anda bersedia menjelaskan hal yang sama kepada petugas Balai Tugas jika mereka datang?”
+
+“Bersedia, selama saya tidak diminta menyatakan sesuatu yang tidak saya ketahui.”
+
+“Tidak akan.”
+
+Qian mencatat beberapa kata setelah Fang memberi isyarat bahwa pemeriksaan telah selesai. Ia menulis bahwa Duan Kui melihat bekas gesekan pada satu sisi tali dan menilai seratnya aus bertahap. Ia tidak menulis bahwa gesekan tersebut merupakan penyebab pasti.
+
+Ketika Qian menutup buku, sebuah suara roda terdengar dari arah utara.
+
+Sebuah gerobak kecil muncul di tikungan. Pengemudinya seorang lelaki tua dengan topi jerami lebar. Ia memperlambat laju saat melihat kain merah, tetapi kemudian menoleh ke arah tiang penanda yang menggantung miring.
+
+“Apakah jalur atas masih bisa dilewati?” tanyanya.
+
+Salah seorang warga segera mendekat. “Jangan mengandalkan tiang itu. Jalur penanda sedang diperiksa. Jika hendak menuju dusun, ikuti jalan bawah. Gerobak harus dipandu melewati bagian sempit.”
+
+Pengemudi itu mengerutkan dahi. “Biasanya papan di tiang menunjukkan arah.”
+
+“Sekarang tidak berfungsi.”
+
+Lelaki tua itu turun dari tempat duduk dan memeriksa papan peringatan. Ia tidak mencoba melewati percabangan sebelum warga menunjukkan jalan yang benar.
+
+Zhou memperhatikan roda gerobak itu. “Apakah muatan Anda berat?”
+
+“Tidak banyak. Dua karung biji-bijian.”
+
+“Jangan melewati jalur kebun. Bagian sempitnya belum diperiksa untuk gerobak.”
+
+Pengemudi itu mengangguk. Dua warga kemudian memandunya ke jalan bawah. Gerobak berjalan perlahan, dan salah seorang warga menyingkirkan ranting yang menghalangi sisi roda. Tidak ada yang meminta kelompok Lingjian mengangkat muatan atau menarik kendaraan.
+
+Setelah gerobak lewat, Li Shun memandang papan peringatan. “Setidaknya sekarang orang tidak akan mengira tiang itu masih memberi petunjuk.”
+
+“Selama warga menjalankan tugasnya,” kata Zhou. “Peringatan tidak akan berguna jika dibiarkan tanpa pemeriksaan.”
+
+Li Shun menyetujui. Ia menunjuk dua warga yang memasang papan. Mereka akan bergantian memeriksa patok sampai petugas resmi datang.
+
+Fang kemudian meminta kelompok kembali ke sisi pos. Ia tidak ingin mereka meninggalkan lokasi tanpa memastikan bahwa papan dan tali tetap berada dalam kondisi yang sama seperti saat diperiksa. Mereka mencatat posisi tali, bekas gesekan, dan keadaan pasak yang belum diganti. Pasak lama masih berada di bengkel Duan Kui; tidak ada bagian baru yang dipasang.
+
+“Untuk sementara, perangkat tetap tidak boleh digunakan,” kata Fang kepada Zhou.
+
+“Benar. Kita tidak memiliki tali pengganti yang sudah diukur, dan belum ada petugas yang menyatakan seluruh mekanismenya aman.”
+
+Mereka tidak mencoba menggerakkan papan untuk menguji apakah tali masih sanggup menahan beban. Satu tarikan yang salah dapat membuat papan jatuh atau merusak bagian lain. Pemeriksaan lebih jauh harus dilakukan oleh orang yang ditugaskan dan memahami seluruh susunan perangkat.
+
+Dalam perjalanan kembali, Qian meminta waktu untuk menyalin catatan. Mereka berhenti di tempat teduh dekat pagar kebun. Ia menulis dengan tangan kiri, perlahan, sementara Fang memeriksa daftar temuan.
+
+“Jangan gabungkan keterangan Duan Kui dengan kesimpulan kita,” kata Fang. “Dia melihat bekas gesekan. Dia tidak memastikan penyebab seluruh kerusakan.”
+
+Qian mengangguk dan memisahkan dua baris catatan. Satu berisi pengamatan Duan Kui, satu lagi berisi keputusan kelompok untuk tidak menggunakan perangkat.
+
+Zhou membaca ringkasan itu sebelum mereka meninggalkan tempat. Ia meminta satu tambahan: peringatan sementara telah dipasang pada dua percabangan, tetapi penjagaan dan pemeriksaan hariannya menjadi tanggung jawab pengurus dusun. Lingjian tidak boleh menulis seolah-olah telah mengambil alih pemeliharaan jalan.
+
+Ketika mereka kembali ke rumah singgah, Wei Shun melaporkan bahwa gerobak dan muatan tetap aman. Tidak ada orang yang mencoba memindahkannya. Petugas perlengkapan juga menerima kabar bahwa jalan utara belum dapat dilalui gerobak tanpa pemeriksaan lebih lanjut.
+
+Zhou menyusun laporan tambahan untuk Balai Tugas. Ia mencantumkan pemasangan peringatan sementara, percobaan pengguna jalan yang berhasil diarahkan ke jalur bawah, serta pemeriksaan Duan Kui terhadap tali cabang. Ia menegaskan bahwa perangkat belum diperbaiki dan tidak boleh digunakan.
+
+Laporan itu diserahkan kepada pembawa pesan yang akan berangkat ke kota pada pagi berikutnya. Balai Tugas diminta mengirim petugas yang memahami mekanisme penanda, membawa tali dengan ukuran sesuai, dan memeriksa pemandu tempat tali bergesekan. Zhou juga meminta jawaban mengenai lembar harian yang hilang serta ukuran roda gerobak pengiriman.
+
+Malam turun ketika Qian selesai menyalin catatan. Pangkal ibu jarinya mulai menegang. Ia berhenti sebelum Fang perlu mengingatkannya.
+
+Di luar rumah singgah, gerobak mereka masih menunggu. Pos penanda tetap tidak berfungsi, tetapi warga kini memiliki peringatan yang dapat dibaca. Jalur itu belum aman untuk semua kendaraan, dan penyebab ausnya tali belum terbukti sepenuhnya.
+
+Qian memandang catatan terakhirnya. Hari itu mereka tidak menemukan peti ketiga, tidak memperoleh lembar harian, dan tidak mengetahui siapa yang pertama kali membiarkan tali menipis. Namun, satu bahaya telah dikurangi: orang yang datang dari utara tidak lagi harus menebak-nebak arti tiang yang rusak.
+
+Itu bukan penyelesaian penyelidikan. Setidaknya, untuk sementara, jalan tidak lagi dibiarkan tanpa peringatan.
