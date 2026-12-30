@@ -1134,3 +1134,274 @@ Di tepi halaman, Han Zhenyu sedang berbicara dengan seorang murid senior. Pengaj
 Sebelum pergi, Qian menghapus garis arang yang tidak diperlukan. Ia memahami satu hal lebih jelas daripada kemarin: gerakan yang terlihat bukan janji tentang gerakan berikutnya. Ia harus memperhatikan perubahan yang benar-benar terjadi, sementara tubuhnya sendiri masih dapat terlambat mengikuti pemahaman itu.
 
 Tang akan kembali pada urusannya besok. Qian harus melanjutkan latihan tanpa menganggap satu sesi itu sebagai janji bantuan berikutnya. Telapak kanannya masih terbalut dan ia belum memegang pedang. Jalan menuju penguasaan ilmu pedang tetap panjang.
+
+## Bab 13 — Harga Sebuah Kesempatan
+
+Pagi itu, Qian tidak langsung menuju halaman timur.
+
+Setelah membasuh wajah dan merapikan balutan telapak kanan, ia berdiri sebentar di depan rak perlengkapan. Pedang kayu yang dipakai murid luar masih disusun di bagian atas. Beberapa gagang dibungkus kain agar tidak melukai tangan, sementara dua bilah yang retak diletakkan terpisah di sudut.
+
+Ia tidak mengambil apa pun.
+
+Latihan kemarin bersama Tang tidak mengubah izin tabib. Ia boleh melakukan gerakan ringan, tetapi belum boleh menggunakan pedang dalam latihan berpasangan. Han juga belum mengatakan kapan ia dapat kembali mengikuti kelompok.
+
+Qian memandang rak itu, lalu beralih ke papan jadwal di dekat pintu. Nama kelompok dan jam latihan tertulis di sana. Di bawahnya ada catatan singkat tentang pengembalian perlengkapan dan pengumuman dari Balai Tugas.
+
+Ia membaca baris-baris yang dapat dikenalnya. Beberapa pekerjaan kecil tersedia untuk murid luar: mengantar catatan, membantu pemeriksaan persediaan, membersihkan ruang penyimpanan, atau mengangkut barang ringan. Imbalannya berbeda-beda. Tugas yang membutuhkan perjalanan keluar sekte mencantumkan syarat pengalaman dan persetujuan pengawas.
+
+Tang datang sambil memasang ikat pinggang.
+
+“Kamu mencari jadwal?”
+
+“Melihat pekerjaan yang tersedia.”
+
+Tang mengikuti arah pandangnya. “Mau mengambil tugas?”
+
+“Aku ingin tahu bagaimana caranya.”
+
+“Kalau begitu, jangan hanya melihat papan. Datang ke Balai Tugas dan tanyakan syaratnya. Tulisan di sana tidak selalu menjelaskan semua batas.”
+
+Qian menoleh kepadanya. “Kamu akan mengambil tugas?”
+
+“Ada satu pengantaran catatan persediaan ke Balai Perlengkapan. Tidak jauh. Aku ingin tahu apakah pengiriman kain pelapis dan minyak perawatan masih datang melalui jalur yang sama.” Tang merapikan simpul ikat pinggangnya. “Keluargaku pernah memasok barang serupa ke beberapa tempat. Aku bisa membandingkan cara mereka mengemas dan mencatatnya.”
+
+“Kamu mengambilnya karena upah?”
+
+“Upah juga. Aku tidak datang ke sini hanya untuk mengumpulkan pengalaman tanpa hasil.” Tang mengangkat bahu. “Kita bisa ke Balai Tugas bersama. Tugas kita belum tentu sama.”
+
+Mereka meninggalkan bangunan murid luar setelah lonceng pertama.
+
+Balai Tugas berada di sisi halaman tengah, tidak jauh dari bangunan urusan dalam. Di depan pintunya, beberapa murid luar berdiri membaca papan pengumuman. Ada yang membawa gulungan kertas, ada yang berbicara dengan petugas, dan dua orang sedang memperdebatkan pembagian tugas pengangkutan.
+
+Qian memperhatikan suasana itu sebelum masuk. Tidak ada barisan latihan atau pengajar yang memberi perintah serentak. Setiap orang datang dengan urusan berbeda. Sebagian menanyakan imbalan, sebagian memastikan waktu penyelesaian, dan yang lain mengembalikan tanda tugas.
+
+Di balik meja panjang duduk seorang petugas berusia sekitar empat puluh tahun. Rambutnya mulai menipis di bagian depan, dan lengan jubahnya digulung hingga siku. Ia sedang memeriksa dua lembar catatan ketika Tang meletakkan tanda murid luarnya di atas meja.
+
+“Saya ingin mengambil pengantaran catatan persediaan ke Balai Perlengkapan,” kata Tang.
+
+Petugas itu memeriksa papan di sampingnya. “Yang dari gudang kain dan minyak perawatan?”
+
+“Benar.”
+
+“Catatannya harus diserahkan langsung kepada pengurus gudang. Jangan ditinggalkan di meja penerimaan. Tugas selesai setelah tanda terima dibawa kembali.”
+
+Tang mengangguk. Petugas itu mengambil selembar tanda tugas dan menuliskan nama Tang.
+
+Qian menunggu sampai urusan tersebut selesai.
+
+“Ada pekerjaan yang dapat saya ambil?” tanyanya.
+
+Petugas itu menatap tanda kayu di pinggang Qian, lalu balutan tangan kanannya.
+
+“Nama?”
+
+“Chen Qian.”
+
+“Kelompok latihan?”
+
+Qian menyebutkan kelompoknya.
+
+Petugas itu memeriksa satu lembar daftar. “Kamu baru menjadi murid luar?”
+
+“Ya.”
+
+“Sudah pernah mengikuti tugas?”
+
+“Belum.”
+
+“Kalau begitu, jangan mengambil pekerjaan yang mengharuskanmu meninggalkan wilayah sekte. Ada beberapa tugas dalam yang tidak memerlukan pengalaman lapangan.”
+
+Ia menunjuk papan di sisi kiri meja.
+
+Qian membaca beberapa baris. Satu tugas meminta bantuan membersihkan saluran air. Tugas lain memerlukan dua orang untuk memindahkan peti kain. Ada pula pekerjaan menghitung dan memisahkan perlengkapan latihan yang rusak di gudang timur.
+
+“Yang terakhir itu,” kata Qian.
+
+Petugas melihat tangannya. “Pekerjaan tersebut tidak berat, tetapi kamu harus memilah barang dan memindahkan beberapa perlengkapan. Tanganmu terluka?”
+
+“Masih dalam pemulihan. Saya tidak boleh menahan benturan atau mengangkat beban berat.”
+
+“Kalau begitu, sampaikan batas itu kepada pengurus gudang sebelum mulai. Jika pekerjaannya tidak cocok, jangan memaksakan diri. Imbalan diberikan setelah jumlah barang dan catatan cocok.”
+
+Qian mengangguk.
+
+Petugas menuliskan namanya pada tanda tugas. Ia tidak menjanjikan bahwa pekerjaan itu akan mudah atau bahwa Qian pasti mendapat imbalan penuh.
+
+“Gudang timur. Serahkan tanda ini kepada pengurusnya. Jangan memindahkan barang sebelum diperiksa.”
+
+Qian menerima tanda tugas dengan tangan kiri.
+
+Tang telah menyimpan catatannya. “Kita searah sampai halaman tengah.”
+
+Mereka berjalan keluar.
+
+“Apakah semua pekerjaan memberi imbalan?” tanya Qian.
+
+“Tidak semua. Ada tugas yang dihitung sebagai kewajiban kelompok, ada yang memberi imbalan, dan ada yang hanya dibuka untuk murid dengan kemampuan tertentu.” Tang melirik tanda di tangan Qian. “Baca syaratnya. Jangan mengira semua yang tertulis di papan bisa diambil siapa saja.”
+
+“Apakah imbalannya cukup untuk membeli perlengkapan?”
+
+“Tergantung perlengkapannya dan tugasnya. Jangan berharap satu pekerjaan kecil membuatmu bisa membeli pedang pribadi.”
+
+Qian melihat tanda tugasnya. Ia memang belum membutuhkan pedang pribadi. Bahkan pedang kayu pun belum boleh ia gunakan dalam latihan penuh.
+
+“Aku hanya ingin memiliki uang yang dapat kuatur sendiri.”
+
+Tang tidak menertawakannya. “Kalau begitu, pilih pekerjaan yang dapat kamu selesaikan. Jangan mengejar imbalan lebih besar sebelum tahu risikonya.”
+
+Mereka berpisah di persimpangan halaman. Tang menuju Balai Perlengkapan, sedangkan Qian melanjutkan perjalanan ke gudang timur.
+
+Bangunan gudang itu lebih rendah daripada Balai Tugas. Pintu kayunya terbuka setengah. Di dalam, rak-rak panjang menampung pedang latihan, tongkat, pelindung lengan, tali pengikat, dan beberapa sasaran kayu yang sudah aus. Bau minyak perawatan bercampur dengan aroma kayu tua.
+
+Seorang lelaki bertubuh lebar sedang memeriksa gagang pedang di dekat meja. Rambutnya dipotong pendek, dan sebuah bekas luka bakar tampak pada punggung tangan kirinya. Ia mengenakan celemek kulit di atas jubah sederhana.
+
+Qian menyerahkan tanda tugas.
+
+Lelaki itu memeriksanya. “Kamu yang dikirim untuk memilah perlengkapan rusak?”
+
+“Benar.”
+
+“Namaku tidak perlu kamu ketahui untuk pekerjaan ini. Panggil saja Pengurus Gudang.” Ia menunjuk meja kosong. “Letakkan tanda itu di sana. Sebelum mulai, jelaskan tanganmu.”
+
+Qian mengulangi batas yang disampaikan tabib.
+
+Pengurus Gudang memandang balutan tersebut. “Kamu tidak perlu mengangkat peti. Tugasmu memisahkan perlengkapan yang masih dapat digunakan, yang perlu diperbaiki, dan yang harus dibuang. Barang kecil boleh dipindahkan dengan tangan kiri. Kalau ada yang terlalu berat, panggil saya.”
+
+Ia mengambil tiga papan kecil dan meletakkannya di lantai. Pada papan pertama tertulis *layak pakai*, papan kedua *perlu diperbaiki*, dan papan ketiga *tidak layak*.
+
+“Jangan menilai hanya dari rupa. Periksa sambungan, retakan, dan bagian yang dapat melukai pemakai. Kalau tidak yakin, letakkan di bagian perbaikan. Jangan mengambil keputusan sendiri untuk membuang barang.”
+
+Qian mengangguk.
+
+Pengurus Gudang mengeluarkan beberapa pedang kayu dari rak rendah. Ia meletakkannya satu per satu di atas meja.
+
+“Mulai dari sini. Setelah selesai, hitung jumlah setiap kelompok. Saya akan memeriksa ulang.”
+
+Qian mengambil pedang pertama dengan tangan kiri. Permukaannya penuh goresan, tetapi tidak ada retakan. Ia memeriksa gagang, sambungan, dan ujung bilah. Pedang itu masih dapat digunakan.
+
+Pedang kedua memiliki bagian kayu yang terkelupas dekat pangkal gagang. Qian meletakkannya pada papan perbaikan.
+
+Pedang ketiga tampak lebih baik daripada yang kedua. Permukaannya hanya memiliki satu garis gelap. Qian memutar bilah dan melihat garis itu tidak berubah ketika terkena cahaya dari sisi berbeda. Ia menekan kayu dengan ibu jari kiri secara perlahan.
+
+Ada retakan tipis di bawah permukaan.
+
+Ia hendak meletakkannya pada papan perbaikan, tetapi teringat peringatan pengurus. Ia tidak tahu seberapa dalam retakan itu.
+
+“Pengurus.”
+
+Lelaki itu mendekat.
+
+“Bagian ini tampak utuh, tetapi ada garis di bawah lapisan kayu. Saya tidak dapat memastikan apakah masih aman.”
+
+Pengurus mengambil pedang itu, menekannya pada bagian dekat retakan, lalu memeriksa sambungannya. Ia menggeleng.
+
+“Ini tidak layak. Jika dipakai untuk menangkis, bagian ini bisa patah.”
+
+Ia meletakkan pedang pada papan ketiga.
+
+“Bagus karena kamu tidak menebak. Tetapi lain kali, jangan menekan terlalu kuat. Kamu dapat memperbesar retakannya.”
+
+Qian mengangguk.
+
+Pekerjaan berlangsung tanpa banyak percakapan. Ia memeriksa satu demi satu perlengkapan. Beberapa tongkat hanya kotor dan perlu dibersihkan. Dua pelindung lengan kehilangan tali pengikat. Satu gagang pedang longgar, sedangkan bilah kayunya masih baik. Ada pula sasaran kecil yang retak di bagian kaki penyangga.
+
+Qian mulai memahami bahwa barang rusak tidak selalu harus dibuang. Ada yang dapat diperbaiki dengan mengganti tali, mengencangkan sambungan, atau menghaluskan permukaan. Namun, ia tidak tahu cara melakukan semua itu. Tugasnya hanya memilah dan mencatat jumlah.
+
+Ketika ia memindahkan tiga tongkat pendek ke papan perbaikan, tangan kanannya tanpa sadar ikut menahan ujung salah satunya. Rasa tertarik muncul di pangkal ibu jari. Qian segera melepaskan tekanan dan membiarkan tangan kiri menyelesaikan pekerjaan.
+
+Pengurus Gudang melihat gerakan itu.
+
+“Jangan gunakan tangan yang belum pulih. Kalau kamu membuat luka itu terbuka lagi, pekerjaanmu hari ini tidak akan bernilai.”
+
+“Saya mengerti.”
+
+“Berhenti sebentar. Gerakkan jari perlahan. Kalau nyerinya meningkat, selesai sampai di sini.”
+
+Qian menunggu beberapa saat. Rasa sakit tidak bertambah, tetapi ia tidak mencoba menguji genggaman. Ia melanjutkan pekerjaan dengan tangan kiri dan mengurangi kecepatan.
+
+Menjelang tengah hari, semua perlengkapan di meja telah dipilah. Pengurus Gudang menghitung ulang jumlahnya, memeriksa beberapa barang yang masuk kategori perbaikan, lalu membandingkannya dengan catatan awal.
+
+“Ada satu yang salah,” katanya.
+
+Qian melihat tiga papan. “Yang mana?”
+
+“Tongkat pendek. Kamu memasukkan enam ke bagian perbaikan, tetapi hanya lima yang perlu diperbaiki. Yang satu hanya kotor.”
+
+Qian menghampiri papan pertama. Ia mengambil tongkat itu dan mengamati permukaannya. Ada lapisan debu dan bekas minyak yang membuat sambungannya terlihat lebih gelap. Setelah dibersihkan dengan kain, permukaan kayunya tampak utuh.
+
+“Saya salah menilai lapisan kotor sebagai kerusakan.”
+
+“Benar. Karena itu barang harus diperiksa, bukan hanya dilihat sekilas.”
+
+Pengurus Gudang memindahkan tongkat tersebut ke kelompok layak pakai. Ia lalu memeriksa seluruh hitungan sekali lagi.
+
+“Jumlahnya cocok sekarang.”
+
+Qian tidak merasa malu karena kesalahan itu diketahui. Ia lebih tertarik pada alasan kesalahannya. Ia telah memperhatikan garis, warna, dan bentuk, tetapi tidak memeriksa apakah perbedaan itu benar-benar kerusakan.
+
+Pengurus Gudang menandatangani tanda tugas. “Kamu menyelesaikannya tanpa merusak barang. Ada satu kesalahan, tetapi kamu memperbaikinya setelah diperiksa. Imbalanmu bisa diambil di Balai Tugas.”
+
+Qian menerima tanda yang telah disahkan.
+
+“Apakah pekerjaan seperti ini sering tersedia?”
+
+“Jika perlengkapan banyak dikembalikan atau ada pemeriksaan persediaan. Tidak selalu. Kalau kamu ingin pekerjaan lain, lihat papan. Jangan datang ke sini dan menganggap saya harus selalu menyediakan tugas.”
+
+“Saya mengerti.”
+
+“Dan satu lagi. Jangan mengira karena kamu bisa mengamati kerusakan, kamu sudah mengerti cara memperbaikinya. Ada pekerjaan yang membutuhkan keahlian tangan, bukan sekadar mata.”
+
+Qian menyimpan tanda tugas.
+
+Ketika ia keluar dari gudang, matahari sudah melewati puncak atap. Ia berjalan menuju Balai Tugas untuk mengambil imbalan. Di halaman tengah, ia melihat Tang sedang berbicara dengan petugas yang tadi menerima catatannya.
+
+Tang memegang tanda terima dan sebuah gulungan kecil.
+
+“Sudah selesai?” tanya Tang ketika melihat Qian.
+
+“Sudah. Aku memilah perlengkapan latihan.”
+
+“Dapat imbalan?”
+
+“Setelah tanda ini diperiksa.”
+
+Tang melirik balutan tangan kanan Qian. “Kamu tidak mengangkat barang berat?”
+
+“Tidak. Aku hanya memilah dan menghitung.”
+
+“Bagus. Kalau tanganmu kembali cedera, kamu justru kehilangan lebih banyak waktu latihan.”
+
+Qian menyerahkan tanda tugas kepada petugas. Setelah memeriksa cap gudang, petugas mengambil beberapa keping perunggu dari kotak kecil dan meletakkannya di atas meja.
+
+“Imbalan pekerjaan ini,” katanya.
+
+Qian menghitungnya sebelum memasukkan keping-keping itu ke kantong kain. Jumlahnya tidak banyak. Tidak cukup untuk membeli senjata atau perlengkapan mahal, tetapi semuanya berasal dari pekerjaan yang telah ia selesaikan.
+
+Tang menyimpan tanda terimanya sendiri.
+
+“Besok aku harus mengembalikan catatan ke gudang pemasok. Kalau mereka memberi pekerjaan pengantaran lain, mungkin aku ambil.”
+
+Qian mengangguk. “Aku akan melihat papan tugas.”
+
+Tang menatapnya sejenak. “Jangan mengambil tugas hanya karena ada imbalan. Periksa syarat dan waktunya. Latihan juga punya jadwal.”
+
+“Aku tahu.”
+
+Mereka berjalan kembali ke bangunan murid luar, tetapi berpisah sebelum pintu masuk. Tang menuju ruang penyimpanan, sedangkan Qian berhenti di dekat papan pengumuman.
+
+Ia melihat daftar tugas yang sama seperti pagi tadi. Beberapa tanda telah diambil. Dua pekerjaan baru ditempelkan, satu untuk membersihkan saluran air dan satu untuk membantu mengirim bahan makanan ke dapur sekte.
+
+Qian tidak mengambil keduanya.
+
+Ia meraba kantong kain di pinggang. Keping perunggu di dalamnya berbunyi pelan ketika ia bergerak. Jumlahnya kecil, tetapi tidak ada orang yang memberikannya karena kasihan. Ia telah menyelesaikan pekerjaan, membuat kesalahan, memperbaikinya, lalu menerima imbalan sesuai hasil.
+
+Statusnya sebagai murid luar memberinya hak untuk belajar. Namun, hak itu tidak berarti semua yang ia butuhkan akan tersedia begitu saja.
+
+Ia masih harus mengatur waktu, menjaga tubuh, memilih pekerjaan, dan mengumpulkan sumber daya sedikit demi sedikit.
+
+Qian meninggalkan papan pengumuman.
+
+Sore itu ia tidak berlatih pedang. Ia kembali ke halaman untuk melakukan gerak kaki ringan sesuai batas yang telah ditetapkan Han. Telapak kanannya tetap terbalut. Keping perunggu di kantongnya tidak membuat luka itu pulih, tidak pula memberinya kemampuan baru.
+
+Namun, sekarang ia mengetahui satu cara lain untuk memperoleh sesuatu yang dibutuhkannya: bukan dengan menunggu belas kasihan, melainkan dengan memilih pekerjaan yang mampu ia selesaikan dan menerima hasilnya sendiri.
+
