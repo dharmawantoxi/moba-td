@@ -114,12 +114,12 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 - Pedang hanya digunakan dengan kemampuan fisik yang tersisa. Qian dapat bertahan melalui pengalaman, taktik, dan alat, tetapi bukan dengan jurus qi.
 - Tabib/ahli meridian dan petunjuk Devan membantu dari sisi berbeda; tidak satu pun memulihkan dantian.
 
-### Kai Xuan — Simpul Pertama
+### Kai Xuan — Simpul Pertama (berhasil pada Bab 410)
 
-- Qian membentuk satu Simpul Arus yang mampu menahan qi sangat sedikit.
-- Ia baru dapat melakukan penguatan setempat dalam durasi singkat jika simpul dan jalurnya stabil.
+- Qian membentuk satu Simpul Arus yang mampu menahan qi sangat sedikit setelah dua percobaan awal gagal, satu percobaan terhenti oleh Lu Wenxiu, dan satu percobaan menyebabkan aliran balik serta cedera.
+- Ia baru dapat melakukan penguatan setempat dalam durasi sangat singkat jika simpul dan jalurnya stabil; pada akhir Bab 410 kemampuan ini belum teruji dalam pertarungan.
 - **Penjagaan Simpul** mulai terbentuk sebagai cara melindungi bagian tubuh tertentu, tetapi masih sempit dan berisiko.
-- Tidak ada serangan energi jarak jauh, Jaring Tiga Arus, atau teknik puncak.
+- Tidak ada serangan energi jarak jauh, Jaring Tiga Arus, atau teknik puncak. Qian belum dapat memakai teknik lama secara normal dan belum setara dengan pendekar yang memiliki dantian.
 
 ### Lian Luo — Jaringan Penyangga
 
