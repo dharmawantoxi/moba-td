@@ -54,11 +54,11 @@ Pada tahap awal, sepuluh unit yang telah ditulis disusun ulang menjadi lima bab 
 | Bab kerja | Unit prosa yang digabung | Hitungan draf terbaru | Fungsi |
 |---|---|---:|---|
 | Bab 1 | Jatah, Beban, dan Pedang | 2.401 | Kehidupan budak, dunia bela diri, pengamatan awal, kecelakaan |
-| Bab 2 | Nama dan Serat yang Disisihkan | 3.085 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
-| Bab 3 | Tanda Merah dan Tongkat Hitam | 2.780 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
+| Bab 2 | Nama dan Serat yang Disisihkan | 3.131 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
+| Bab 3 | Tanda Merah dan Tongkat Hitam | 2.786 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
 | Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.677 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
 | Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.419 | Gu memeriksa dan menguji pengamatan Qian |
-| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.506 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
+| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.281 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
 | Bab 7 | Keputusan dan Hak untuk Memulai | 2.593 | Keputusan Dewan, pembebasan, dan penerimaan sebagai murid luar |
 
 Angka adalah hitungan draf terbaru saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Bab 7 bertambah setelah penutup diperkuat dengan verifikasi status Qian di pintu tempat tinggal murid luar. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan.
@@ -100,6 +100,15 @@ Bab 6 kini menggabungkan unit kesaksian dan pertimbangan harga tenaga kerja. Has
 
 Naskah terbaru kini memuat tujuh bab kerja utuh. Bab 7 menyelesaikan pertarungan kepentingan atas status Qian dan menerima Qian sebagai murid luar tingkat rendah dengan pembatasan. Lima koreksi dari audit kesatuan—agensi Deng ketika menghadapi murid luar, variasi kekalahan Qian melalui feint dan perubahan sasaran, penegasan riwayat Deng sebagai pengikut perguruan bela diri kecil, penanaman alasan Qian tidak melarikan diri ke dalam detail gerbang dan pengalaman budak yang dikembalikan, serta penguatan penutup melalui verifikasi identitas Qian sebagai murid luar—telah diterapkan.
 
-Hitungan terbaru tujuh bab: Bab 1 2.401 kata; Bab 2 3.085; Bab 3 2.777; Bab 4 2.677; Bab 5 2.419; Bab 6 2.496; Bab 7 2.480. Bab 2 sedikit di atas pedoman, tetapi tidak perlu dipangkas hanya demi angka.
+Hitungan tersebut merupakan catatan historis dan telah diperbarui dalam bagian 10 setelah penyuntingan dialog Bab 2, 3, dan 6.
 
 Audit ini tetap historis. Penilaian akhir atas draf terbaru dicatat dalam `32-audit-kesatuan-final-era1-tujuh-bab.md`. Draf belum kanon dan Era 2 tetap tertutup.
+
+
+## 10. Pembaruan setelah penyuntingan dialog Bab 2, 3, dan 6
+
+Bab 6 telah dipadatkan dengan menghapus satu pengulangan penuh percakapan Gu–Han tentang laporan dan pengajuan pembebasan. Pertimbangan Gu kini berlangsung satu kali dan memuat seluruh dasar yang diperlukan. Bab 2 disunting untuk mengurangi dialog tanya-jawab yang hanya mengulang risiko; keputusan Deng untuk bersaksi tetap belum ditetapkan pada Bab 2 dan baru dibuat secara mandiri pada Bab 6. Bab 3 mendapat variasi respons kecil agar gestur Qian tidak selalu berupa anggukan.
+
+Hitungan draf setelah penyuntingan: Bab 1 2.401; Bab 2 3.131; Bab 3 2.786; Bab 4 2.677; Bab 5 2.419; Bab 6 2.281; Bab 7 2.593. Total sekitar 18.288 kata menurut hitungan berbasis pemisahan spasi. Bab 2 sedikit melewati panduan 3.000 kata; tidak dipangkas secara mekanis karena adegannya masih memuat fungsi berbeda.
+
+Draf tetap belum kanon. Era 2 tetap tertutup.
