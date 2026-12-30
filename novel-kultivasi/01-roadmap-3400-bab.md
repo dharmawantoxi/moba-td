@@ -29,7 +29,7 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 
 ### Era 2: Jalan Pedang dan Darah
 
-**Status: struktur kerja lulus audit internal dan siap masuk tahap prosa.** Alasan perubahan, rincian adegan, dan putusan pembaca tercatat dalam [38-audit-dan-redesain-struktural-era2.md](./38-audit-dan-redesain-struktural-era2.md), [39-peta-urutan-adegan-era2.md](./39-peta-urutan-adegan-era2.md), dan [40-putusan-audit-struktur-era2.md](./40-putusan-audit-struktur-era2.md). Outline lama bukan lagi urutan bab yang mengikat. Tidak ada jumlah bab atau rentang nomor bab yang ditetapkan; rangkaian dapat dipadatkan, diperpanjang, atau digabung sesuai kebutuhan cerita.
+**Status: struktur kerja lulus audit internal dan siap masuk tahap prosa.** Alasan perubahan, rincian adegan, dan putusan pembaca tercatat dalam [38-audit-dan-redesain-struktural-era2.md](./38-audit-dan-redesain-struktural-era2.md), [39-peta-urutan-adegan-era2.md](./39-peta-urutan-adegan-era2.md), [40-putusan-audit-struktur-era2.md](./40-putusan-audit-struktur-era2.md), serta draf pembuka [41-prosa-pembuka-era2.md](./41-prosa-pembuka-era2.md). Outline lama bukan lagi urutan bab yang mengikat. Tidak ada jumlah bab atau rentang nomor bab yang ditetapkan; rangkaian dapat dipadatkan, diperpanjang, atau digabung sesuai kebutuhan cerita.
 
 **Titik awal:** Qian telah menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Era 2 tidak mengulang pendaftaran atau penyerahan tanda. Ia langsung masuk ke kehidupan murid luar, belajar aturan latihan, dan mulai mempelajari pedang Lingjian secara resmi. Ia masih memiliki luka telapak kanan yang membatasi genggaman, belum menguasai jurus, dan baru merasakan qi secara samar.
 
