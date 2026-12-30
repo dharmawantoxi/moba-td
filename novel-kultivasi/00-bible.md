@@ -243,7 +243,7 @@ Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang me
 - Pada misi pertama di luar sekte, Qian mengalami pertarungan yang tidak mengikuti aturan latihan. Ia mengambil keputusan pragmatis untuk mengamankan bahan dan jalur mundur ketika seorang anggota rombongan tertinggal. Keputusan itu menimbulkan pertentangan dan memperlihatkan sisi antihero-nya.
 - Qian mulai dikenal oleh sebagian pendekar luar, tetapi belum menjadi nama besar Jianghu. Pada akhir Bab 75 ia baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi Lingjian.
 - Pengajar Balai Pengajaran harus tegas dan adil; rival murid luar arogan dan memiliki hubungan keluarga dengan lingkungan sekte; seorang murid luar lain memperlakukannya dengan wajar tanpa langsung menjadi sahabat; murid tamu dari sekte lain membuka kontak eksternal. Nama dan rupa mereka telah dikunci dalam panduan tokoh.
-- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 5.
+- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2, Era 3, atau Era 4; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 5.
 - Jangan memaksakan kenaikan lapis kultivasi. Perkembangan Era 2 berfokus pada penguasaan dasar pedang, kendali qi, ketepatan langkah, kemampuan bertarung, dan pengalaman.
 
 
