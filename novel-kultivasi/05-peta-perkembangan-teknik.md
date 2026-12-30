@@ -406,3 +406,13 @@ Tidak ada teknik baru yang otomatis mengalahkan seluruh lawan. Tiga Langkah Pemu
 ### Perubahan pascaturnamen
 
 Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konflik pribadi Luo Tian. Era 7 menampung pencurian, pembunuhan, fitnah, penghancuran dantian, dan pelarian. Teknik pascadantian serta Jaringan Simpul Tiga Arus tidak boleh muncul sebelum dantian dihancurkan permanen.
+
+
+## Era 6 — Manual Inti dan Perkembangan Qian (Bab 221–260)
+
+- **Akses Manual Inti:** Qian memperoleh hak membaca bagian yang disetujui dan diawasi. Ia mempelajari prinsip hubungan napas dan bilah, bukan teknik instan atau metode baru yang langsung cocok dengan meridiannya.
+- **Penyesuaian sirkulasi:** Qian menguji perubahan kecil pada waktu pengaliran tenaga, tetapi hasilnya belum stabil untuk rangkaian panjang. Ia belum mengubah metode Lingjian secara bebas dan belum mengetahui Jaringan Meridian Tiga Arus.
+- **Tiga Langkah Pemutus Irama:** tetap menjadi teknik eksperimental yang bisa dibaca lawan. Qian membatalkan atau gagal menggunakannya ketika kondisi tidak cocok; tidak ada peningkatan mendadak menjadi teknik sempurna.
+- **Perkembangan lain:** prinsip napas-bilah dapat membantu Qian mengatur tenaga dalam serangan pendek, tetapi ia belum mampu mempertahankan aliran saat arah dan tempo berubah berulang. Kapasitas, kendali, dan efisiensi tetap menjadi batas berbeda.
+- **Lawan yang lebih kuat:** Xu Cheng dan Luo Tian tetap memiliki keunggulan dalam kematangan teknik atau tenaga. Qian dapat membaca sebagian gerak mereka tanpa mampu mengeksekusi balasan yang setara.
+- **Batas Manual Inti:** Qian tidak boleh menyalin atau mengajarkan bagian yang dibaca. Pengetahuan yang ia peroleh harus dibedakan dari teknik eksklusif yang belum diwariskan atau diizinkan untuk dipelajari.
