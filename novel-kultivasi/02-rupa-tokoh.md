@@ -1,5 +1,7 @@
 # Rupa Tokoh: LANGIT KEDUA
 
+> **Status revisable:** rupa dan watak di sini adalah acuan versi kerja, bukan borgol kreatif. Tokoh boleh dikembangkan atau didesain ulang jika karakterisasi, konflik, atau dinamika cerita membutuhkannya. Pertahankan konsistensi hanya setelah versi yang lebih kuat dipilih.
+
 > Panduan visual tertulis untuk tokoh yang telah ditetapkan. Tokoh yang hanya muncul dalam draf Bab 2–9 lama tidak lagi dianggap bagian dari kesinambungan aktif. Tidak ada gambar — rupa setiap tokoh sengaja ditulis sebagai prosa, agar hidup saat dibaca dan menjadi acuan konsisten bagi bab-bab berikutnya.
 >
 > Cepat-cepatan membaca: **garis tebal di bawah judul tokoh** adalah ciri yang selalu muncul kembali setiap kali tokoh itu tampil.
