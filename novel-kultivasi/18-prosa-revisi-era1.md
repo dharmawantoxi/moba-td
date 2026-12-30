@@ -937,7 +937,7 @@ Qian memperhatikan wajahnya. Lelaki itu tidak terlihat ingin membantu, tetapi ju
 
 "Aku melihat tanda pada tali yang sudah rusak. Aku tidak melihat kapan tanda itu dibuat."
 
-Qian mengangguk. Jawaban itu tidak memberi lebih banyak daripada yang benar-benar diketahui lelaki tersebut.
+Ia menerima batas keterangan itu. Jawaban tersebut tidak memberi lebih banyak daripada yang benar-benar diketahui lelaki itu.
 
 Ia membawa potongan tali ke meja petugas Balai Urusan Dalam. Petugas yang sama dari hari sebelumnya sedang memeriksa daftar perlengkapan. Qian meletakkan tali di hadapannya.
 
@@ -961,7 +961,7 @@ Petugas menatap Qian, lalu memeriksa tali sekali lagi. "Kamu tahu bahwa keterang
 
 Petugas menulis nomor barang dan tempat penemuan pada catatannya. "Aku akan meminta pemeriksaan gudang. Jangan membawa barang lain tanpa melapor."
 
-Qian mengangguk. Ia tidak mendapatkan pengesahan bahwa tanda itu membuktikan kelalaian Ma Zhen. Namun potongan tali itu tidak lagi berada di tempat pembuangan dan tidak dapat dibuang tanpa catatan.
+Ia tidak meminta petugas mengesahkan kesimpulannya. Tanda itu belum membuktikan kelalaian Ma Zhen, tetapi potongan tali tersebut tidak lagi berada di tempat pembuangan dan tidak dapat dibuang tanpa catatan.
 
 Saat Qian kembali ke halaman, Ma Zhen sudah menunggunya.
 
@@ -2363,7 +2363,7 @@ Qian menatapnya.
 
 "Dia akan diminta memberi keterangan. Kamu tidak perlu mencarinya lagi."
 
-Qian mengangguk. Ia tidak bertanya siapa orang itu.
+Ia tidak bertanya siapa orang itu.
 
 Petugas menelusuri daftar giliran gudang untuk mengetahui siapa yang bertugas memeriksa dan memberi tanda pada tali. Dari catatan itu, ia menemukan pekerja yang memasang tanda kapur merah. Pemeriksaan berikutnya dilakukan di gudang perlengkapan. Petugas memanggil Ma Zhen, pekerja pengikat tali, dan Deng Shun secara terpisah. Qian tidak hadir saat semua keterangan diberikan. Ia hanya dipanggil untuk menjelaskan kembali posisi ganjal dan keadaan kereta.
 
@@ -2413,7 +2413,7 @@ Petugas meminta Ma Zhen menunggu di luar. Ia lalu membacakan ringkasan sementara
 
 "Catatan ini belum menjadi keputusan akhir," kata petugas. "Pelanggaran terhadap keselamatan dan penggunaan wewenang akan diteruskan kepada pihak yang berwenang. Kerusakan perlengkapan juga akan dinilai terpisah."
 
-Qian mengangguk.
+Qian tetap diam.
 
 "Apakah kamu ingin menambahkan sesuatu?"
 
@@ -2556,7 +2556,7 @@ Deng lebih dahulu berbicara.
 
 "Belum. Aku hanya dipindahkan sementara."
 
-Qian mengangguk.
+Qian membiarkan jawaban itu berhenti di sana.
 
 Deng memeriksa simpul yang dibuatnya. "Kamu tidak perlu terus menanyakan urusanku."
 
@@ -2674,7 +2674,7 @@ Ketika keluar, ia melihat Han Zhenyu menunggu di lorong.
 
 "Jika pembebasan disetujui, penilaian dilakukan setelahnya."
 
-Qian mengangguk.
+Qian menunduk pada balutan tangan kanannya.
 
 Han menatap balutan tangan kanannya. "Pulihkan tanganmu. Jangan mengira perubahan status akan membuat tubuhmu siap berlatih."
 
