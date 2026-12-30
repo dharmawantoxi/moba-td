@@ -36,7 +36,7 @@ Outline lama memiliki beberapa bahan yang layak dipertahankan, tetapi belum laya
 3. **Dua perjalanan pengawalan berurutan.** Era 2 lama memuat pengawalan peti, sedangkan pembuka Era 3 juga berupa pengawalan muatan menuju Qinghe. Dua misi dengan bentuk serupa akan terasa berulang. Misi Era 2 sebaiknya bukan pengawalan kargo.
 4. **Alasan duel Xu terlalu bergantung pada gengsi.** Qian tidak seharusnya menerima tantangan hanya karena takut dianggap tidak pantas atau ingin membuktikan harga dirinya. Ia harus memiliki alasan praktis dan sesuai watak antihero.
 5. **Daftar awal Turnamen Tujuh Sekte terlalu dini.** Era 4 sudah memiliki seleksi resmi wakil Lingjian. Daftar turnamen pada akhir Era 2 tidak memberi manfaat dramatik sebanding dan berisiko membuat proses seleksi berulang. Hapus hasil ini.
-6. **Keputusan meninggalkan tawanan belum cukup terikat pada tokoh dan akibat.** Jika pilihan itu dipertahankan, orang yang ditinggalkan harus jelas, alasan mundur harus dapat dipahami, dan konsekuensinya harus muncul kembali. Jangan menjadikan pilihan itu sekadar catatan bahwa Qian pragmatis.
+6. **Keputusan meninggalkan tawanan belum cukup terikat pada tokoh dan akibat.** Pilihan mundur kini berpusat pada Song Jue yang ditawan. Alasan taktis, proses penyelamatan lanjutan, dan akibat bagi hubungan Qian dengan kurir telah ditetapkan dalam peta adegan. Jangan menjadikan pilihan itu sekadar catatan bahwa Qian pragmatis.
 7. **Luka telapak kanan belum cukup memengaruhi pembelajaran pedang.** Ini batas fisik yang sudah dibangun sejak Era 1 dan harus membentuk proses latihan, bukan hilang ketika Qian menerima pedang.
 8. **Perkembangan motivasi harus bertahap.** Qian belum ingin menjadi pendekar terkuat. Ia mulai belajar karena ingin memiliki kendali atas hidupnya; pengalaman Jianghu kelak membuatnya memahami bahwa kebebasan tanpa kekuatan juga rapuh.
 
@@ -79,7 +79,7 @@ Gunakan empat rangkaian dramatik yang saling menyebabkan. Pembagian ini adalah u
 
 **Fungsi:** memperlihatkan perbedaan antara latihan resmi dan bahaya Jianghu, tanpa mengulang pengawalan kargo Era 3.
 
-- Ganti misi pengawalan peti Era 2 dengan tugas lapangan yang berbeda bentuk, misalnya pemeriksaan pos isyarat yang terputus atau pencarian kurir Lingjian yang tidak kembali. Tujuan, wilayah, dan batas tugas harus jelas sebelum Qian berangkat.
+- Ganti misi pengawalan peti Era 2 dengan pemeriksaan pos isyarat yang terputus dan pencarian kurir Lingjian bernama Song Jue. Song Jue adalah kurir muda nonpetarung; ia ditawan perampok lokal yang ingin mencegah laporan gangguan jalur sampai ke sekte. Kelompok Qian mundur karena Tang dan anggota lain terluka; tim lanjutan kemudian membebaskan Song Jue, tetapi pesan yang dibawanya telah dirampas. Rincian ada di `39-peta-urutan-adegan-era2.md`.
 - Qian ikut sebagai murid luar tingkat rendah, bukan pemimpin. Seorang murid senior atau petugas berpengalaman memegang komando.
 - Petunjuk yang diamati Qian harus terbatas pada jejak, posisi, kerusakan benda, atau perubahan jalur yang benar-benar terlihat. Ia tidak boleh langsung mengetahui jumlah, identitas, atau motif penyerang.
 - Penyergapan harus menguji jarak, medan, kerja sama, dan kemampuan mundur. Qian tidak menang sendirian dan tidak mengalahkan pendekar yang jauh lebih kuat.
