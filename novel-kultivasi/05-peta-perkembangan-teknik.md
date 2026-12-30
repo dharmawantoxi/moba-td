@@ -50,7 +50,7 @@ Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantia
 | Tugas lapangan pertama | Qian ikut pemeriksaan pos isyarat atau pencarian kurir yang hilang. Ia menghadapi bahaya nyata, keputusan mundur, dan akibat yang tidak disukai semua pihak. | Bukan pengawalan kargo; pengawalan menuju Qinghe menjadi pembuka Era 3. Qian bukan pemimpin misi dan tidak menang sendiri. |
 | Pertukaran Yunjin | Qian menghadapi gaya pedang dengan perubahan irama dan jangkauan. Ia kalah dalam uji tanding dan membuat kesalahan dalam simulasi kelompok. | Pei Zhaolin mengungguli Qian. Pertukaran bukan turnamen kecil dan tidak memberi reputasi besar atau persahabatan instan. |
 
-**Hasil Era 2:** dasar resmi Lingjian, kendali qi tingkat awal, pengalaman menghadapi bahaya lapangan, dan prototipe rangkaian tiga tahap tanpa nama. Qian belum memiliki teknik pribadi matang, belum memahami struktur meridiannya, belum menjadi wakil turnamen, dan belum memiliki reputasi besar.
+**Hasil Era 2:** dasar resmi Lingjian, kendali qi tingkat awal, pengalaman menghadapi bahaya lapangan, dan prototipe rangkaian tiga tahap tanpa nama. Qian belum memiliki teknik pribadi matang, belum memahami struktur meridiannya, belum menjadi wakil turnamen, dan belum memiliki reputasi besar. Urutan adegan dan syarat perkembangan terperinci mengikuti `39-peta-urutan-adegan-era2.md`.
 
 
 ## Era 3 — Menjelajahi Jianghu
