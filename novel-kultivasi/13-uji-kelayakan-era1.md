@@ -138,3 +138,10 @@ Jika dua adegan berturut-turut hanya mengulang pertanyaan yang sama tanpa memper
 Lima bab pembuka telah ditulis dan diperiksa lintas bab. Pembacaan independen terakhir memberi nilai kerja **7,4/10**. Struktur sebab-akibat terbukti dapat dijalankan dalam prosa: kecelakaan, tuduhan, pencarian saksi, bentrokan, laporan, pemeriksaan, pembebasan, dan penerimaan murid luar memiliki jalur yang terbaca.
 
 Hasil ini tidak berarti semua kalimat final atau draf telah menjadi kanon. Draf masih menunggu persetujuan pengguna. Kelanjutan setelah penerimaan sebagai murid luar—pendidikan pedang resmi, latihan, dan tugas murid—merupakan wilayah Era 2 dan tidak dimulai sebelum Era 1 disetujui.
+
+
+## 8. Status setelah redesain struktural terbaru
+
+Putusan kelayakan pada bagian 6–7 di atas hanya berlaku untuk rancangan terdahulu dan prototipe lima bab. Audit yang lebih ketat menemukan bahwa kelayakan sebab-akibat belum cukup menjamin pengalaman pembaca yang kuat. Struktur lama terlalu cepat membawa Qian menuju pembebasan.
+
+Rancangan kerja terbaru kini berada di `16-audit-kritis-dan-redesain-struktural-era1.md` dan `17-peta-urutan-adegan-terperinci-era1.md`. Peta 17 memperjelas tujuan mandiri Deng Shun, tindakan Qian yang memindahkan risiko kepada Deng tanpa izin, akibat hubungan yang retak, perkembangan pengamatan Qian, variasi pengalaman bela diri, dan jalur keputusan sekte. Rancangan ini belum dinyatakan lolos; ia harus diuji melalui penulisan prosa dan pembacaan ulang. Nilai 7,4/10 dari prototipe lima bab tidak berlaku sebagai penilaian struktur baru. Era 2 tetap tertutup.
