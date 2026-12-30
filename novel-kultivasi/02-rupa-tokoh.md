@@ -344,3 +344,28 @@ Meng Zhen memimpin kelompok kecil pencari bahan meridian yang bekerja di sekitar
 **Laki-laki sekitar tiga puluh enam tahun, berbahu lebar, bekas luka di dagu, dan membawa kapak bertangkai panjang.**
 
 Qin Zhaowu memimpin kelompok pencari bahan yang bersaing di Lembah Nadi Biru. Ia mengandalkan jangkauan dan bobot kapak untuk menutup ruang gerak lawan. Ia bukan anggota perguruan besar dan tidak memiliki hubungan dengan Luo Tian. Motifnya adalah menguasai jalur serta bahan bernilai tinggi. Ia tidak memiliki teknik rahasia yang dipelajari Qian; Qian hanya mengamati jangkauan, ritme, dan cara kapak menguasai ruang.
+
+
+## Tokoh Rancangan Era 8 — Konflik Sumpah Batu Hitam
+
+> Profil berikut adalah rancangan kerja untuk konflik Jianghu pertama. Rupa, motivasi, dan peran dapat disesuaikan sebelum outline bab ditetapkan. Tidak satu pun tokoh otomatis menjadi sekutu atau musuh permanen Qian.
+
+### Jia Mo — Perantara Kota Yanshui
+
+**Pria sekitar 40 tahun, bertubuh kurus dengan pipi cekung, rambut disisir rapi ke belakang, dan kuku jari yang selalu bersih meski ia sering berada di pasar belakang.** Ia berbicara tenang dan jarang memberi informasi lengkap sekaligus. Ia mengatur pekerjaan pengantaran Gu Yan untuk Qian, menawarkan tanda lintas serta identitas sementara, tetapi menjual informasi kepada lebih dari satu pihak. Ia bukan petarung utama; kekuatannya terletak pada jaringan transaksi dan kemampuannya membuat pihak-pihak saling membutuhkan.
+
+### Gu Yan — Saksi Pertikaian Beiting
+
+**Pria sekitar 31 tahun, bertubuh kurus tetapi berotot, rambut hitam yang mulai beruban di pelipis, dan bekas luka panjang dari telinga kiri ke rahang.** Ia bergerak seperti orang yang terbiasa menjaga jarak dari kerumunan dan selalu memperhatikan jalan keluar. Mantan anggota Perguruan Tombak Beiting, ia menjadi saksi serangan yang memulai pertikaian Klan Wen dan Beiting. Ingatannya hanya mencakup bagian yang ia lihat sendiri. Ia juga menyembunyikan keputusan buruknya sendiri ketika meninggalkan seorang rekan yang terluka. Ia tidak sepenuhnya jujur dan tidak ingin menjadi alat perdamaian.
+
+### Wen Shuqing — Wakil Muda Klan Wen
+
+**Perempuan sekitar 35 tahun, tinggi sedang, bahu tegak, rambut hitam disanggul rendah dengan satu jepit perak, serta bekas luka kecil di pangkal ibu jari kanan.** Ia berpakaian sederhana tetapi rapi, mengendalikan emosi di hadapan orang banyak, dan selalu meminta penjelasan sebelum menyetujui keputusan. Ia ingin menghentikan pertikaian karena memahami kerugian yang ditanggung anggota klan, tetapi tidak bersedia mengorbankan seluruh keluarganya demi membuka semua kesalahan masa lalu. Ia bukan tokoh suci dan bukan petarung terkuat Klan Wen.
+
+### He Zhen — Tetua Perguruan Tombak Beiting
+
+**Pria sekitar 52 tahun, bertubuh tinggi dengan bahu menurun, rambut kelabu diikat ketat, dan dua ruas jari tangan kiri yang kaku akibat luka lama.** Ia berbicara singkat dan menjaga jarak dari orang yang tidak dipercaya. Ia menginginkan pengakuan kesalahan Klan Wen dan ganti rugi, tetapi menyembunyikan bahwa sebagian murid Beiting melakukan serangan balasan terhadap orang-orang tak bersenjata. Ia menguasai tombak dengan disiplin jarak dan garis serang; teknik khususnya tidak boleh diberi nama atau dipakai pihak luar tanpa jalur pewarisan yang sah.
+
+### Zhu Ke — Kepala Balai Sumpah Tiga Sungai
+
+**Pria sekitar 57 tahun, tubuh sedang dengan perut sedikit membesar, janggut pendek yang mulai memutih, dan bekas luka bakar di sisi leher.** Ia berbicara dengan nada datar, terbiasa menimbang dampak politik sebelum mengambil keputusan, dan jarang memperlihatkan kemarahan. Ia ingin mempertahankan wibawa lembaga netral dan mencegah kota menjadi medan perang. Ia bersedia menekan sebagian kebenaran demi mempertahankan gencatan senjata. Ia memiliki pengawal dan pengaruh, tetapi tidak memiliki kuasa mutlak atas kedua kelompok.
