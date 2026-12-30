@@ -2776,3 +2776,192 @@ Untuk pertama kalinya, nama Qinghe tidak hanya muncul sebagai tujuan pada papan 
 Qian belum menjadi bagian dari urusan itu.
 
 Tetapi ia kini tahu bahwa suatu hari, jika ia ingin memahami apa yang terjadi di luar Lingjian, ia tidak cukup hanya menunggu kesempatan berlatih. Ia harus memahami bagaimana kabar bergerak, siapa yang membawanya, dan apa akibatnya ketika sebuah tanda tidak pernah sampai.
+
+
+## Bab 21 — Jalan yang Berubah
+
+Papan tugas di Balai Tugas telah berubah ketika Qian melewatinya selepas latihan pagi. Dua lembar pengumuman lama dicopot. Sebagai gantinya, petugas menempelkan pemberitahuan bahwa pengiriman barang ke jalur utara ditunda sampai pemeriksaan pos penanda selesai.
+
+Beberapa murid luar membaca pengumuman itu sambil berbicara pelan. Ada yang mengeluh karena tugas pengantaran mereka dibatalkan. Ada pula yang segera mencari tugas lain sebelum jatah harian habis.
+
+Tang Mu berdiri di depan meja penerimaan dengan lembar tugas di tangan. Ia tidak tampak kecewa, tetapi alisnya berkerut ketika petugas mengembalikan kertas tersebut.
+
+“Pengiriman ke Qinghe ditahan?” tanyanya.
+
+“Bukan seluruh pengiriman. Hanya barang yang harus melewati jalur lama di utara. Jalur utama masih terbuka, tetapi jadwalnya penuh. Kamu bisa mengambil tugas lain.”
+
+“Upahnya berbeda.”
+
+“Risikonya juga berbeda. Kami tidak akan membayar tugas yang belum dapat diberangkatkan.”
+
+Tang melipat lembar tugasnya. Ia melihat Qian yang baru tiba di ambang pintu.
+
+“Kamu datang untuk latihan atau urusan lain?”
+
+“Latihan. Aku hanya lewat.”
+
+Tang mengangkat kertas itu. “Tugas pengantaran yang kuincar ditahan. Keluargaku punya pedagang yang biasa memakai jalur lama. Jika jalan itu ditutup, barang harus memutar dan biayanya bertambah.”
+
+“Apakah barangnya sudah berangkat?”
+
+“Belum. Itu sebabnya aku masih bisa mencari tugas lain.” Tang melirik papan pengumuman. “Tetapi ada dua orang yang mengatakan hal berbeda tentang jalur itu.”
+
+“Siapa?”
+
+“Seorang kusir yang datang kemarin mengatakan gerobaknya diminta berbalik sebelum mencapai pos. Seorang pedagang lain berkata ia melihat bendera penanda masih terpasang ketika melewati percabangan. Mereka tidak menyebut hari yang sama.”
+
+Qian melihat kembali pengumuman. Di bagian bawah tertulis bahwa laporan terakhir belum cukup untuk menentukan keadaan pos. Tidak ada keterangan bahwa jalur telah diserang atau bahwa penjaga pos menghilang.
+
+“Kalau waktunya berbeda, keduanya mungkin benar,” kata Qian.
+
+Tang menoleh. “Mungkin. Tetapi petugas harus memutuskan apakah barang boleh dikirim. Mereka tidak bisa menunggu sampai semua orang sepakat.”
+
+Seorang petugas memanggil Tang dari balik meja. Ia meminta Tang menyerahkan kembali lembar tugas dan menunjukkan catatan rute yang diberikan oleh keluarganya. Tang mengeluarkan selembar kertas terlipat dari tas kain.
+
+Qian tidak ikut mendekat. Ia hendak meninggalkan Balai Tugas, tetapi petugas lain memanggilnya.
+
+“Chen Qian?”
+
+Qian berhenti. “Ya.”
+
+“Kamu dari Balai Pengajaran?”
+
+“Benar.”
+
+“Pengajar Han mengirim pemberitahuan bahwa rangka isyarat pengganti telah diperiksa. Kami perlu mencocokkan nomor rangka yang akan dipinjam dengan daftar perlengkapan. Kamu pernah mengantar laporan sebelumnya. Tolong bawa daftar ini ke meja sebelah dan tunggu petugas perlengkapan menandainya.”
+
+Qian menerima daftar itu. “Apakah saya perlu memeriksa rangkanya?”
+
+“Tidak. Petugas perlengkapan yang akan memeriksa. Kamu hanya membawa daftar dan mencocokkan nomor setelah mereka menyebutkannya.”
+
+Qian mengangguk. Tugas itu sederhana, tetapi berbeda dari sekadar membawa pesan. Ia harus memastikan nomor yang dicatat sama dengan nomor pada daftar, tanpa memutuskan apakah perlengkapan layak digunakan.
+
+Di meja sebelah, dua petugas sedang menyiapkan rangka isyarat. Salah satunya membawa sebuah papan kayu dengan tiga lubang tempat bendera kecil dipasang. Petugas lain memeriksa tali dan pasak pengikatnya.
+
+“Nomor dua belas,” kata petugas pertama.
+
+Qian melihat daftar. Nomor dua belas tercatat sebagai rangka demonstrasi yang dapat dipinjam.
+
+“Cocok.”
+
+Petugas itu menunjuk rangka berikutnya. “Nomor tujuh belas.”
+
+Qian mencari barisnya. Nomor itu tercatat di daftar yang sama, tetapi kolom peminjaman diberi tanda silang.
+
+“Nomor tujuh belas tidak tercantum sebagai perlengkapan yang dapat dipinjam.”
+
+Petugas pertama mendekat dan memeriksa kertas. “Benar. Itu rangka yang dikembalikan kemarin, tetapi belum selesai diperiksa.”
+
+Petugas kedua mengerutkan dahi. “Aku kira yang ini sudah diganti pasaknya.”
+
+“Belum ada tanda pemeriksaan ulang,” kata petugas pertama. “Jangan masukkan ke daftar.”
+
+Qian tidak menyentuh rangka tersebut. Ia hanya menunggu petugas memilih perlengkapan lain. Setelah nomor pengganti disebutkan, ia mencocokkan daftar dan menyerahkannya kembali.
+
+“Cukup,” kata petugas pertama. “Kamu boleh kembali.”
+
+Ketika Qian berbalik, ia melihat seorang pemuda kurus berdiri di dekat meja penerimaan. Usianya tampak tidak jauh di atas Qian, tetapi posturnya lebih tegak. Rambutnya diikat rendah dengan tali biru. Sebuah bekas luka pendek terlihat di dagunya. Ia mengenakan mantel kurir abu-abu dan membawa kantong surat yang disilang di dada.
+
+Pemuda itu menyerahkan gulungan kecil kepada petugas.
+
+“Dari pos persinggahan selatan,” katanya. “Catatan rute dan tanda terima pengiriman.”
+
+Petugas memeriksa segel gulungan. “Kamu Song Jue?”
+
+“Ya.”
+
+“Perjalananmu terlambat.”
+
+“Jalur utama padat setelah pengiriman dari utara ditahan. Saya harus menunggu rombongan gerobak lewat sebelum melanjutkan.”
+
+“Apakah kamu melewati jalur lama?”
+
+“Tidak. Saya mengikuti jalur selatan sesuai surat tugas.”
+
+Petugas membuka gulungan dan membaca isinya. Song Jue menunggu tanpa mendesak. Ketika petugas menanyakan satu tanda pada catatan, ia menjawab singkat dan menunjukkan tanda terima yang masih tersimpan di kantongnya.
+
+“Apakah kamu melihat keadaan pos penanda utara?” tanya petugas.
+
+“Tidak secara langsung. Saya tidak melewati pos itu.”
+
+“Tidak mendengar kabar dari pengemudi atau pedagang?”
+
+“Saya mendengar dua orang membicarakan penundaan. Salah satunya berkata ada bendera yang tidak terlihat dari percabangan. Yang lain mengatakan ia melihat kain penanda di dekat jalan. Saya tidak tahu kapan mereka melihatnya.”
+
+Qian memperhatikan bahwa jawaban Song Jue hampir sama dengan keterangan yang disampaikan Tang. Namun, Song Jue tidak mengaku melihat sendiri. Ia juga tidak menyatukan kedua cerita menjadi satu kesimpulan.
+
+Petugas menghela napas. “Keterangan seperti ini belum cukup untuk membuka jalur.”
+
+“Saya hanya menyampaikan apa yang saya dengar,” jawab Song Jue. “Saya tidak bisa memastikan keadaan pos.”
+
+Petugas menandai gulungan itu dan meminta Song Jue menunggu pemeriksaan tanda terima. Pemuda itu mundur ke sisi ruangan, lalu merapikan tali kantong surat yang bergeser di bahunya.
+
+Tang menghampirinya setelah selesai berbicara dengan petugas.
+
+“Kamu baru datang dari selatan?”
+
+“Ya.”
+
+“Apakah jalan memutar benar-benar lebih padat?”
+
+“Di persimpangan selatan, ya. Dua gerobak besar menunggu giliran lewat. Tetapi saya tidak tahu apakah itu karena penutupan jalur utara atau kebetulan.”
+
+Tang mengangguk. “Aku sedang mencari tugas pengantaran. Kalau jalur utama penuh, upahnya mungkin lebih baik, tetapi waktu tempuh juga bertambah.”
+
+“Pastikan surat tugas menyebutkan jalur yang boleh dilewati,” kata Song Jue. “Saya pernah melihat orang kehilangan hak upah karena mengambil jalan pintas yang tidak tercatat.”
+
+Tang tertawa pendek. “Itu nasihat yang mahal.”
+
+“Lebih murah daripada kehilangan upah.”
+
+Petugas memanggil Song Jue kembali. Ia menerima tanda terima baru dan memasukkannya ke kantong. Sebelum pergi, ia membungkuk singkat kepada Tang dan Qian, lalu keluar melalui pintu samping.
+
+Tang memperhatikan punggungnya. “Kurir itu tahu pekerjaannya.”
+
+“Ia tidak mengaku mengetahui hal yang tidak dilihatnya,” kata Qian.
+
+Tang melipat peta kecilnya. “Itu tidak selalu membuat urusan menjadi mudah.”
+
+“Tidak. Tetapi setidaknya orang lain tahu mana yang benar-benar ia ketahui.”
+
+Petugas meja penerimaan kembali memanggil Tang. Ia akhirnya memilih tugas pengantaran ke jalur selatan dengan upah lebih kecil, tetapi jadwal keberangkatan jelas. Ia menerima surat tugas dan memeriksa rute yang tercantum sebelum menyimpannya.
+
+“Aku tidak bisa menunggu jalur utara dibuka,” katanya kepada Qian. “Ada biaya yang harus kubayar, dan tugas ini masih memberi sedikit upah. Aku akan mencari tahu keadaan jalur dari orang yang benar-benar melewatinya, bukan dari kabar yang beredar.”
+
+Qian mengangguk. “Hati-hati.”
+
+Tang mengangkat satu tangan, lalu pergi ke gudang untuk mengambil bungkusan yang harus dibawanya.
+
+Qian kembali ke Balai Pengajaran setelah menyelesaikan pencocokan daftar. Ia melaporkan bahwa rangka nomor dua belas dan satu rangka pengganti telah dicatat, sedangkan nomor tujuh belas tidak dimasukkan karena belum ada tanda pemeriksaan ulang.
+
+Han Zhenyu menerima laporan itu tanpa banyak komentar.
+
+“Bagus. Kamu tidak perlu menilai kelayakan rangka. Itu urusan pengurus perlengkapan.”
+
+Qian mengangguk.
+
+“Apakah ada hal lain di Balai Tugas?”
+
+“Pengiriman ke jalur lama ditunda. Ada keterangan berbeda dari orang-orang yang melewati wilayah itu, tetapi waktunya tidak jelas.”
+
+“Apakah kamu tahu siapa yang benar?”
+
+“Tidak, Pengajar.”
+
+“Jangan mencoba memilih salah satu cerita hanya karena kamu ingin mendapat jawaban. Kita belum memiliki dasar untuk itu.”
+
+Qian menunduk. “Saya mengerti.”
+
+Han menutup daftar. “Balai Tugas akan mengirim kelompok pemeriksaan setelah perlengkapan dan laporan rute siap. Jika ada tugas yang sesuai dengan kemampuan murid luar, mereka akan mengajukan nama melalui jalur resmi. Sampai saat itu, kamu tetap mengikuti jadwal latihan dan tugas yang diberikan.”
+
+“Baik.”
+
+Qian keluar dari ruangan. Di halaman, beberapa murid sedang mengulang rangkaian tebasan dasar. Ia berhenti sebentar, mengamati posisi kaki seorang murid yang terlalu dekat dengan garis sasaran, lalu meneruskan langkah. Ia tidak memiliki alasan untuk mengoreksi latihan orang lain.
+
+Di luar tembok Lingjian, jalur perjalanan mulai berubah meski belum ada yang memastikan apa yang terjadi pada pos penanda. Pedagang menunda keberangkatan, kurir memilih rute yang tercantum dalam surat tugas, dan murid yang mencari upah harus menerima jalur yang lebih panjang.
+
+Tidak ada satu pun dari mereka yang memiliki gambaran lengkap.
+
+Qian juga tidak.
+
+Namun, ia mulai melihat akibat dari kabar yang tidak lengkap. Sebuah jalan tidak harus ditutup oleh pedang untuk membuat orang berhenti menggunakannya. Kadang-kadang, cukup satu tanda yang tidak menjawab dan terlalu banyak cerita yang belum dapat dibuktikan.
