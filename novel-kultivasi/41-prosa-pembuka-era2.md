@@ -5675,3 +5675,237 @@ Qian memberi hormat.
 Ia tetap duduk sampai kelompok terakhir menyelesaikan latihan. Tidak ada jurus baru yang ia bawa pulang. Tidak ada kemenangan yang dapat diceritakan. Namun, ia kini memiliki satu ukuran yang lebih jelas: bukan seberapa jauh bilah dapat dijangkau, melainkan apakah pijakan, jarak, dan lintasan pedang tiba pada saat yang sama.
 
 Ketika ia berdiri, telapak kanannya terasa kaku. Ia tidak menggenggam apa pun untuk menguji rasa itu. Ia hanya meluruskan jari, lalu meninggalkan halaman sebelum rasa kaku berubah menjadi nyeri.
+
+## Bab 37 — Napas di Balik Bilah
+
+Tabib memeriksa tangan Qian ketika halaman perawatan baru dibuka.
+
+Ia melepas balutan, memeriksa bagian pangkal ibu jari, lalu meminta Qian menggerakkan jari dan memutar pergelangan perlahan. Bekas kemerahan dari latihan kemarin sudah berkurang. Tidak ada bengkak baru, tetapi ketika tabib menekan bagian bawah ibu jari, Qian masih merasakan nyeri tumpul.
+
+“Tidak memburuk,” kata tabib. “Kamu boleh menggenggam ringan dan melakukan gerakan tanpa benturan. Jangan menangkis, jangan menahan beban, dan jangan mengulang gerakan sampai tanganmu lelah.”
+
+“Apakah saya boleh berlatih dengan sasaran bergerak?”
+
+“Jika yang bergerak adalah sasaran, bukan benturan yang harus kamu tahan. Pengajarmu harus mengatur latihannya.”
+
+Qian mengangguk.
+
+Tabib mengoleskan ramuan tipis, kemudian membalut kembali telapak tangannya. “Jika rasa nyeri bertambah, hentikan. Jangan menunggu sampai jari terbuka sendiri.”
+
+Di halaman timur, Han Zhenyu telah menyiapkan dua tiang pendek dan sebuah bilah kayu tipis yang digantung pada tali. Di dekatnya terdapat beberapa penanda jarak dari kain merah. Murid-murid lain berkumpul dalam kelompok kecil. Sebagian membawa pedang kayu, sebagian berlatih tanpa senjata.
+
+Tang Mu sedang memeriksa simpul tali pada bilah gantung. Ia menariknya sekali, memastikan ikatannya tidak lepas, lalu mundur.
+
+“Pengajar membuat sasaran baru?” tanya Qian.
+
+“Bukan sasaran baru. Hanya bilah penanda yang bisa digeser,” jawab Tang. “Kami akan mengubah jaraknya saat pasangan bergerak.”
+
+Han mendengar percakapan itu dan menghampiri mereka.
+
+“Tabib sudah memberi izin?”
+
+“Genggaman ringan dan gerakan tanpa benturan.”
+
+“Bagus. Kamu tidak akan memukul bilah itu. Tugasmu menjaga jarak dan lintasan pedang ketika sasaran berpindah. Kalau tanganmu mulai sakit, letakkan senjata.”
+
+Han menunjuk tali yang menggantung di antara dua tiang. Bilah kayu tipis itu dapat digeser ke kiri atau kanan melalui simpul pada tali. Di tanah, tiga penanda kain menunjukkan jarak dekat, sedang, dan jauh.
+
+“Latihan hari ini bukan tentang kecepatan menebas,” jelas Han. “Sasaran akan berpindah sebelum atau sesudah kamu mengambil langkah. Kamu harus menentukan apakah masih perlu maju, mengubah sudut, atau menghentikan gerakan. Jangan mengejar sasaran dengan mengulurkan bahu.”
+
+Ia menunjuk Tang. “Kamu mengatur perpindahannya. Jangan membuat gerakan yang sama dua kali berturut-turut. Tetapi jangan pula mempercepatnya sampai Qian tidak punya kesempatan membaca perubahan.”
+
+Tang mengangguk.
+
+Han menyerahkan pedang kayu kepada Qian. “Pegang seperti kemarin. Jangan mengunci gagang dengan seluruh jari.”
+
+Qian menerima pedang itu. Ia menyesuaikan telapak kanan pada gagang, sementara jari-jari kirinya hanya menyentuh bagian bawah untuk membantu menjaga keseimbangan. Ia tidak menggunakan tangan kiri untuk mengayunkan bilah.
+
+“Posisi awal,” kata Han.
+
+Qian berdiri pada penanda jarak sedang. Tang menggeser bilah gantung ke kiri.
+
+“Mulai.”
+
+Qian memindahkan kaki depan dan membawa pedang ke garis sasaran. Bilah kayu itu berhenti sebelum mencapai penanda. Ia tidak memaksa jangkauan.
+
+“Kenapa berhenti?” tanya Han.
+
+“Jaraknya berubah sebelum saya selesai memindahkan berat tubuh. Kalau saya teruskan, bahu akan maju.”
+
+“Benar. Kembali.”
+
+Tang menggeser bilah ke kanan, lalu menurunkannya sedikit. Qian mengubah pijakan, tetapi arah pedangnya tertinggal. Ujung bilah melewati tempat sasaran tadi berada.
+
+“Jangan mengejar tempat yang sudah kosong,” kata Han. “Lihat posisi sekarang, bukan posisi yang kamu ingat.”
+
+Qian kembali ke garis awal.
+
+Mereka mengulanginya. Tang memindahkan bilah ke kiri, menahannya sejenak, lalu menggesernya ke kanan. Qian sempat mengikuti gerak pertama, tetapi terlambat menghentikan langkah ketika sasaran berubah. Kaki belakangnya terangkat dan ia harus memperlebar pijakan agar tidak jatuh.
+
+Han mengangkat tangan. “Berhenti. Kamu sudah memutuskan arah sebelum perpindahan kedua selesai.”
+
+“Saya mengira bilah akan terus bergerak ke kiri.”
+
+“Dugaanmu masuk akal, tetapi bukan bukti. Kalau sasaran bergerak, kamu harus memperbarui keputusan. Jangan menikahi dugaan pertama.”
+
+Tang menurunkan tali. “Aku juga bisa mengubahnya lebih cepat.”
+
+“Jangan dulu,” kata Han. “Kita sedang menguji keputusan Qian, bukan membuatnya gagal karena tidak mungkin mengikuti.”
+
+Qian mengatur napas. Ia memandang bilah gantung yang bergerak pelan tertiup udara. Sasaran itu tidak memiliki niat atau kecerdikan. Namun, perubahan sederhana pada arah dan jarak sudah cukup membuatnya kehilangan ketepatan.
+
+Han mengambil pedang kayu lain dan memperagakan satu rangkaian. Ia tidak menebas sasaran. Ia melangkah, mengubah sudut, lalu menghentikan bilah beberapa jari dari kayu gantung.
+
+“Perhatikan kapan saya menarik napas dan kapan saya mengembuskannya.”
+
+Qian memperhatikan dada dan perut Han. Pengajar itu tidak menahan napas ketika memindahkan kaki. Hembusan napasnya tidak keras, hanya mengikuti gerakan.
+
+“Dalam latihan pedang, napas tidak boleh menjadi beban tambahan,” kata Han. “Jika kamu menahannya saat mengubah arah, bahu dan pinggang akan ikut menegang. Kamu boleh menggunakan irama napas untuk menjaga gerakan, tetapi jangan memaksa napas mengikuti hitungan yang kaku.”
+
+Han menyerahkan pedang kepada murid senior yang berdiri di dekatnya. “Pengajar Luo akan memeriksa latihan pernapasan kelompok setelah sesi ini. Untuk sekarang, jangan mencoba mengalirkan qi ke bilah. Kamu belum mampu menjaga sirkulasi saat bergerak.”
+
+Qian menunduk. “Saya mengerti.”
+
+Latihan dilanjutkan. Kali ini Han meminta Qian mengembuskan napas ketika memindahkan berat tubuh, lalu membiarkan tarikan berikutnya berlangsung tanpa dipaksakan. Ia tidak diminta menghitung atau memperpanjang napas.
+
+Tang menggeser bilah ke kanan.
+
+Qian bergerak. Ia mengembuskan napas terlalu cepat dan menggerakkan pedang sebelum kaki depan menapak. Ujung bilah melewati sisi sasaran.
+
+“Gerakanmu mendahului tumpuan,” kata Han. “Jangan mengubah napas menjadi aba-aba yang membuatmu terburu-buru.”
+
+Qian mengulang.
+
+Pada percobaan berikutnya, ia menunggu kaki depan menapak sebelum menggerakkan pedang. Napas keluar lebih teratur. Bilah kayu bergerak mengikuti lintasan yang diajarkan, tetapi Tang menggeser sasaran sedikit menjauh. Ujung pedang berhenti di depannya tanpa menyentuh apa pun.
+
+Qian menurunkan bilah.
+
+“Jaraknya bertambah,” katanya.
+
+“Benar,” jawab Han. “Kamu tidak harus memaksakan serangan hanya karena gerakan sudah dimulai.”
+
+Tang menggeser bilah kembali ke jarak sedang. Kali ini ia mengubah arah setelah Qian mulai melangkah. Qian menyesuaikan kaki, tetapi bahunya tertinggal. Bilah bergerak terlalu lebar dan membuat telapak kanan terasa tertarik.
+
+Ia segera berhenti.
+
+Han mendekat. “Ada nyeri?”
+
+“Sedikit tertarik.”
+
+“Letakkan pedang.”
+
+Qian meletakkannya di meja. Han tidak meminta ia mencoba sekali lagi.
+
+“Kamu sudah cukup menggunakan tangan itu. Kita lanjutkan tanpa senjata.”
+
+Tang mengembalikan bilah gantung ke tengah. “Aku bisa tetap menggeser sasaran.”
+
+Han mengangguk. “Qian akan bergerak tanpa pedang. Ia harus menjaga jarak dan mengatur napas ketika arah berubah. Jangan membuatnya mengejar bilah.”
+
+Qian kembali ke garis awal. Kedua tangannya dibiarkan rileks di sisi tubuh.
+
+Tang menggeser bilah ke kiri. Qian melangkah ke luar garis, menjaga tubuh tetap menghadap sasaran. Ketika bilah bergerak ke kanan, ia mengubah pijakan tanpa menyilangkan kaki. Ia berhasil mengikuti perubahan itu, tetapi berhenti terlalu jauh dari jarak sedang.
+
+“Jangan mundur hanya karena arah berubah,” kata Han. “Kamu harus tahu apakah perubahan itu benar-benar memotong ruangmu atau hanya memindahkan sasaran.”
+
+Qian kembali ke posisi awal.
+
+Tang menggeser bilah ke kanan, menahannya, lalu menariknya sedikit ke belakang. Qian hampir maju. Ia menahan langkah ketika menyadari jarak tidak menyusut. Sesaat kemudian Tang menggeser bilah ke kiri. Qian bergerak terlambat dan penanda kain di dekat kakinya tersenggol tumit.
+
+“Terkena batas,” kata Han.
+
+Qian melihat penanda yang bergeser. Ia tidak kehilangan keseimbangan, tetapi sudah keluar dari ruang yang ditentukan.
+
+“Kenapa kamu menahan langkah tadi?” tanya Han.
+
+“Sasaran tidak mendekat. Saya tidak ingin masuk sebelum jaraknya berubah.”
+
+“Keputusan itu benar. Tetapi ketika arah berubah lagi, kamu terlambat memindahkan tumpuan. Kamu berhasil menolak satu gerak palsu, lalu kehilangan waktu untuk menghadapi gerak berikutnya.”
+
+Qian mengangguk.
+
+Latihan berlangsung beberapa putaran. Tang mengubah arah dan jarak dengan pola yang tidak berulang. Qian beberapa kali terlambat, tetapi ia mulai berhenti mengejar posisi sasaran yang sudah ditinggalkan. Pada satu percobaan, ia bergerak ke luar garis, menahan langkah ketika bilah tidak mendekat, lalu memindahkan kaki ketika jarak benar-benar berubah. Ia tetap berada di antara dua penanda.
+
+Han mengangkat tangan. “Cukup. Itu keputusan yang lebih baik.”
+
+Qian mengatur napas. Ia tidak merasa telah menguasai latihan tersebut. Namun, untuk pertama kalinya, ia tidak menganggap setiap perubahan arah sebagai perintah untuk segera bergerak.
+
+Setelah kelompok menyelesaikan sesi, Pengajar Luo datang membawa papan kayu kecil. Lelaki itu meminta beberapa murid duduk di sisi halaman. Ia memeriksa cara mereka bernapas setelah bergerak, lalu meminta mereka kembali pada irama yang diajarkan dalam pelajaran kultivasi.
+
+“Jangan langsung mengarahkan qi setelah latihan gerak,” kata Luo. “Tenangkan napas lebih dahulu. Pastikan tubuh tidak menahan ketegangan.”
+
+Qian duduk bersama murid lain. Telapak kanannya diletakkan di atas paha tanpa tekanan.
+
+“Siapa yang tadi mencoba mempertahankan aliran ketika bergerak?” tanya Luo.
+
+Qian mengangkat tangan kiri sedikit.
+
+“Jelaskan.”
+
+“Saya mencoba menjaga napas tetap teratur ketika memindahkan kaki. Saat gerakan berubah, bagian tengah tubuh terasa menegang. Saya tidak meneruskan aliran.”
+
+“Bagus karena kamu berhenti. Kamu tidak perlu mempertahankan sirkulasi ketika tubuh belum siap. Metode dasar Lingjian mengajarkan urutan yang harus dijaga. Gerak luar tidak boleh membuatmu memaksa aliran.”
+
+Luo memperagakan posisi duduk dan meletakkan kedua tangan di atas paha. “Tenangkan napas. Rasakan bagian awal jalur. Jangan mengejar putaran penuh.”
+
+Qian mengikuti. Sensasi hangat muncul samar di bawah pusar. Ia membiarkan napas tetap teratur, lalu mencoba mengarahkan aliran sedikit mengikuti jalur yang telah diajarkan. Sensasi itu bergerak sebentar, kemudian terasa tidak merata di bagian tengah.
+
+Ia tidak meneruskannya.
+
+“Tekanannya muncul lagi?” tanya Luo ketika melihat Qian membuka mata.
+
+“Ya, Pengajar. Tidak sakit, tetapi alirannya tidak sama seperti sebelumnya.”
+
+“Kalau begitu, kembali ke napas biasa. Jangan mencoba memperbaiki jalur sendiri.”
+
+Qian menurut.
+
+Luo memeriksa posisi bahu dan punggungnya. “Kamu masih menahan bagian tengah tubuh ketika perhatianmu berpindah ke qi. Itu membuat napas menjadi pendek. Latih satu bagian yang stabil. Belum waktunya menggabungkan sirkulasi dengan gerakan pedang.”
+
+“Apakah saya harus memisahkan keduanya?”
+
+“Untuk sekarang, ya. Kamu boleh belajar menjaga napas saat bergerak. Itu tidak sama dengan mengalirkan qi melalui gerakan. Jangan menyatukan dua hal yang belum kamu kuasai.”
+
+Qian mengangguk.
+
+Setelah pelajaran selesai, Tang menghampirinya sambil membawa pedang kayu.
+
+“Gerakanmu tadi lebih baik ketika tidak mengejar bilah.”
+
+“Masih terlambat pada perubahan kedua.”
+
+“Memang. Tapi setidaknya kamu tidak melangkah ke tempat yang sudah kosong.”
+
+Qian melihat bilah gantung yang kini diam. “Kalau sasaran itu lawan, dia tidak akan menunggu sampai aku selesai berpikir.”
+
+Tang menyarungkan pedang kayu ke tempat penyimpanan. “Karena itu kita berlatih. Tetapi kalau kamu bergerak pada setiap tanda, orang lain bisa membuatmu bergerak sesuka hati.”
+
+Qian tidak menjawab. Ia mengingat bagaimana Tang mengubah arah setelah ia mulai melangkah. Bukan kecepatan yang membuatnya gagal, melainkan keputusan yang terlalu cepat dianggap pasti.
+
+Di sisi halaman, Xu Cheng sedang berlatih dengan seorang murid senior. Mereka menggunakan pedang kayu dan bergerak dalam jarak yang lebih dekat. Xu mengubah arah bilah setelah lawannya menggeser kaki. Ia tidak mengejar gerakan pertama. Ia menunggu sampai lawan benar-benar memindahkan berat tubuh, lalu mengambil ruang yang terbuka.
+
+Qian memperhatikan beberapa rangkaian, tetapi tidak mencoba menebak seluruh maksudnya.
+
+Han berdiri di dekat rak. “Kamu melihat sesuatu?”
+
+“Xu menunggu sampai pijakan lawannya berubah sebelum mengambil ruang.”
+
+“Kadang-kadang. Tetapi jangan simpulkan bahwa ia selalu menunggu. Ada saatnya ia memaksa lawan mengubah pijakan lebih dahulu.”
+
+Qian mengamati lagi. Han benar. Dalam satu rangkaian, Xu bergerak lebih dahulu dan membuat lawannya mundur. Pada rangkaian berikutnya, ia menunggu lalu masuk ketika lawan mengubah posisi.
+
+“Jarak bukan hanya sesuatu yang kamu baca,” kata Han. “Kamu juga dapat memengaruhinya. Tetapi untuk melakukannya, kamu harus mampu mengendalikan gerak sendiri. Hari ini kamu masih belajar agar tidak kehilangan ruang karena keputusan yang terlalu cepat.”
+
+“Saya mengerti.”
+
+“Besok kamu kembali ke latihan sesuai izin tabib. Jangan menggunakan pedang jika tanganmu belum diperiksa.”
+
+Qian memberi hormat.
+
+Sebelum meninggalkan halaman, ia melihat telapak kanannya. Rasa kaku masih ada, tetapi tidak bertambah. Ia tidak menganggapnya sebagai tanda bahwa tangan itu telah pulih.
+
+Hari ini ia belajar dua batas yang berbeda. Napas dapat dijaga ketika tubuh bergerak, tetapi qi belum dapat diarahkan bersamaan dengan gerakan pedang. Jarak dapat dibaca, tetapi perubahan berikutnya masih dapat membuatnya terlambat.
+
+Ia tidak akan mengatasi keduanya dengan memaksa diri.
+
+Qian berjalan menuju ruang perawatan untuk memastikan jadwal pemeriksaan berikutnya. Di belakangnya, bilah kayu yang digantung Tang masih bergerak pelan, berayun sampai akhirnya berhenti.
