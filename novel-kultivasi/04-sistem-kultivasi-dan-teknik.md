@@ -86,7 +86,7 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 
 ### 4.1 Ketetapan yang Tidak Boleh Diubah
 
-- Dantian Chen Qian dihancurkan setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Nomor bab pastinya belum ditetapkan.
+- Dantian Chen Qian dihancurkan permanen pada Bab 322 setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian.
 - Dantian lama rusak permanen dan tidak dipulihkan.
 - Qian tidak membentuk atau menerima dantian kedua.
 - Jaringan Simpul Tiga Arus bukan dantian baru dan tidak boleh ditulis sebagai dantian yang tersebar di seluruh tubuh.
