@@ -37,41 +37,41 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 
 ## 4. Urutan Bab Era 1
 
-1. Bab 1 — Anak yang Tidak Memiliki Nama Keluarga
-2. Bab 2 — Di Bawah Panji Lingjian
-3. Bab 3 — Harga Sebuah Kesalahan
-4. Bab 4 — Pekerja Tua
-5. Bab 5 — Gerakan yang Salah
-6. Bab 6 — Orang yang Tidak Menolong
-7. Bab 7 — Pedang di Halaman Latihan
-8. Bab 8 — Satu Langkah yang Terlupakan
-9. Bab 9 — Nasihat Pekerja Tua
-10. Bab 10 — Tubuh yang Tidak Terlatih
-11. Bab 11 — Dasar Pernapasan
-12. Bab 12 — Kesalahan Seorang Murid
-13. Bab 13 — Hukuman di Halaman Belakang
-14. Bab 14 — Bukan Sekadar Meniru
-15. Bab 15 — Masa Lalu yang Sederhana
-16. Bab 16 — Menguatkan Tubuh
-17. Bab 17 — Napas dan Tenaga
-18. Bab 18 — Murid yang Terluka
-19. Bab 19 — Latihan yang Terputus
-20. Bab 20 — Mempertahankan Hasil
+1. Bab 1 — Jatah Makan
+2. Bab 2 — Pedang di Atas Halaman
+3. Bab 3 — Pengawas Ma Zhen
+4. Bab 4 — Orang Tua di Gudang Kayu
+5. Bab 5 — Pijakan yang Terlambat
+6. Bab 6 — Lorong yang Tertutup
+7. Bab 7 — Lompatan di Dinding Timur
+8. Bab 8 — Tubuh yang Menolak
+9. Bab 9 — Pelajaran Tanpa Pedang
+10. Bab 10 — Luka di Telapak
+11. Bab 11 — Catatan Kekurangan
+12. Bab 12 — Tongkat Ma Zhen
+13. Bab 13 — Bentrokan di Gudang
+14. Bab 14 — Harga Sebuah Diam
+15. Bab 15 — Perguruan yang Telah Hilang
+16. Bab 16 — Tenaga dari Pekerjaan
+17. Bab 17 — Napas yang Tidak Sejalan
+18. Bab 18 — Tabib di Halaman Belakang
+19. Bab 19 — Larangan Berlatih
+20. Bab 20 — Gerakan dalam Pekerjaan
 21. Bab 21 — Aliran Pertama
-22. Bab 22 — Gerakan yang Tidak Diajarkan
-23. Bab 23 — Langkah Menyamping
-24. Bab 24 — Pertarungan Pertama
-25. Bab 25 — Harga Sebuah Kemenangan
-26. Bab 26 — Pedang dan Keseimbangan
-27. Bab 27 — Rangkaian yang Belum Sempurna
-28. Bab 28 — Perselisihan di Halaman Latihan
-29. Bab 29 — Orang yang Memperhatikan
-30. Bab 30 — Pertanyaan Sang Tetua
-31. Bab 31 — Tiga Gerakan
-32. Bab 32 — Bukan Peniru Biasa
+22. Bab 22 — Gerak yang Berubah
+23. Bab 23 — Tiga Sudut
+24. Bab 24 — Perkelahian di Sumur
+25. Bab 25 — Lawan yang Belajar
+26. Bab 26 — Pedang di Balik Pagar
+27. Bab 27 — Malam Pengangkutan
+28. Bab 28 — Budak di Hadapan Murid
+29. Bab 29 — Tiga Serangan
+30. Bab 30 — Saksi dari Balai Pengajaran
+31. Bab 31 — Ujian Sang Tetua
+32. Bab 32 — Gerakan yang Diubah
 33. Bab 33 — Catatan Seorang Budak
-34. Bab 34 — Keputusan Dewan Tetua
-35. Bab 35 — Murid Luar Lingjian
+34. Bab 34 — Perlawanan atas Pembebasan
+35. Bab 35 — Nama sebagai Murid Luar
 
 ## 5. Fakta Kanon Era 2
 
@@ -94,7 +94,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–220.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
-- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
+- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Dantian Qian dihancurkan permanen pada Bab 322. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330.
 - Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang: Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, serta Sanliu Tongtian; rincian ada di dokumen sistem kultivasi.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
 - Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis kultivasi umum.
@@ -105,7 +105,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 ## 7. Daftar Cek Setiap Bab
 
 - [ ] Umur, status, nama, rupa, hubungan, dan lokasi tokoh konsisten.
-- [ ] Qian tetap berstatus budak sampai pembebasan resmi pada Bab 34–35.
+- [ ] Qian tetap berstatus budak sampai pembebasan resmi pada Bab 35.
 - [ ] Qian tidak mengikuti latihan resmi sebelum menjadi murid luar; latihan awalnya berasal dari pekerja tua dan pengamatan diam-diam.
 - [ ] Tidak ada ingatan tentang keluarga, orang tua, pembantaian keluarga, atau dendam keluarga.
 - [ ] Bakat Qian diperlihatkan melalui pengamatan, percobaan, kegagalan, adaptasi, dan hasil; tidak ada peniruan sempurna instan.
@@ -363,3 +363,17 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian bertemu Xie San pada Bab 330. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal, bukan menyembuhkan dantian.
 - [ ] Era 8 dimulai pada Bab 331. Pemulihan meridian dan pembentukan Jaringan Simpul Tiga Arus memerlukan proses panjang.
 - [ ] Bila sidang, penghukuman, atau pelarian belum memiliki ruang cukup saat penulisan naskah, Era 7 boleh diperpanjang dan awal Era 8 digeser lagi.
+
+
+## 14. Hasil Audit Lintas Era 1–7 dan Prasyarat Era 8
+
+- Roadmap menjadi sumber tunggal untuk judul dan urutan bab. Daftar Era 1 di dokumen ini telah disamakan dengan roadmap; daftar lama yang menyebut Bab 1 sebagai “Anak yang Tidak Memiliki Nama Keluarga” sudah tidak berlaku.
+- Kronologi pascaturnamen dikunci: Era 5 Bab 181–220; Era 6 Bab 221–260; Era 7 Bab 261–330; dantian hancur pada Bab 322; pertemuan Xie San pada Bab 330; Era 8 dimulai Bab 331.
+- Catatan lama yang menyebut nomor penghancuran dantian atau pertemuan Xie San belum ditetapkan harus dianggap usang.
+- Fase wuxia berlangsung hingga sekitar Bab 1500 atau lebih, bukan berhenti sekitar Bab 1000. Peralihan ke Saptaloka tidak boleh dipaksakan oleh angka bab.
+- Sistem umum tetap sembilan lapis wuxia. Enam jenjang Jaringan Simpul adalah ukuran kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis tersebut.
+- Jaringan Meridian Tiga Arus (struktur bawaan), Sirkulasi Tiga Arus (metode sebelum dantian hancur), dan Jaringan Simpul Tiga Arus (sistem pascadantian) adalah tiga hal berbeda.
+- Shen Qingyuan tetap hidup setelah turnamen dan kelak mati dalam pengkhianatan/perang sekte; peristiwa dan penyebab kematiannya belum diberi nomor bab.
+- Usia Qian harus ditentukan melalui waktu yang berlalu dalam cerita, bukan dengan menganggap satu bab sama dengan satu hari. Tidak ada romance sebelum usia dewasa dinyatakan jelas dalam naskah; usia 18 tahun atau lebih harus ditegaskan sebelum romance dimulai.
+- Era 8 belum boleh memulai kultivasi normal, memakai qi, atau membentuk simpul sebelum pendarahan, kondisi tubuh, dan kestabilan meridian ditangani. Upaya awal tanpa dantian harus gagal atau berisiko, dan Xie San tidak memberi metode lengkap.
+
