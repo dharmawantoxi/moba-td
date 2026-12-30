@@ -253,34 +253,15 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 5. **Era 5, Bab 181–220:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh hak akses sah serta diawasi ke Manual Inti Lingjian. Luo Tian baru mulai memperhatikan Qian setelah kemenangan tersebut.
 6. **Era 6, Bab 221–260:** Qian kembali ke Lingjian, menggunakan hak akses Manual Inti, dan menghadapi perubahan hubungan serta tekanan di dalam sekte. Luo Tian mengembangkan kecemburuan dan mulai mencari jalan memperoleh pengakuan serta akses; belum ada pencurian atau pembunuhan.
 7. **Era 7, Bab 261–330:** Luo Tian membangun akses dan bantuan orang dalam, mencuri Manual Inti, membunuh Tetua Penjaga Manual, dan memanfaatkan catatan akses Qian serta saksi palsu untuk memfitnahnya. Dantian Qian dihancurkan permanen pada Bab 322; ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San/Devan pada Bab 330.
-8. **Era 8, mulai Bab 331:** Pengembaraan dan kebangkitan Qian. Ia menjaga meridian, mempelajari petunjuk Devan, lalu membangun Jaringan Simpul Tiga Arus secara bertahap. Pembangunan sistem baru tidak selesai seketika.
+8. **Era 8, setelah Bab 330:** Pengembaraan Qian setelah dantian hancur. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena pola pengembangan simpul dan konflik lokalnya repetitif. Struktur baru mengikuti `08-redesain-era8.md`; mekanisme kultivasi pascadantian masih dievaluasi.
 9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
 Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
 
-### Ketentuan Kanon Era 8 — Pembentukan Simpul Pertama (Bab 331–410)
+### Status Revisi Era 8 — Menggantikan Outline Lama Bab 331–450
 
-- Bab 331–370 adalah fase bertahan hidup dan stabilisasi meridian. Qian belum memiliki Simpul Arus dan belum dapat menggunakan qi dalam pertarungan.
-- Bab 371–410 adalah arc Persimpangan yang Bertahan. Qian mencari sumber pengetahuan kedua di Qingshi dan bertemu Lu Wenxiu, tabib meridian yang memahami anatomi serta kerusakan jalur, tetapi tidak mengetahui struktur bawaan Qian dan tidak memiliki metode kultivasi tanpa dantian.
-- Pengetahuan Qian berasal dari tiga sumber yang berbeda: dasar pemurnian qi yang pernah ia pelajari secara sah di Lingjian, petunjuk napas Xie San/Devan yang tidak lengkap, serta pemeriksaan dan bagan umum Lu Wenxiu. Qian menghubungkan ketiganya melalui pengamatan dan eksperimennya sendiri. Catatan pasien lama hanya menunjukkan kegagalan kasus terdahulu, bukan jawaban.
-- Lu Wenxiu tidak memulihkan dantian, tidak memberikan manual rahasia, dan tidak membentuk simpul bagi Qian. Ia hanya membantu memeriksa kondisi meridian, menjelaskan fungsi persimpangan, dan mengawasi percobaan agar tidak langsung fatal.
-- Bahan spiritual yang diperoleh Qian hanya membantu penguatan jaringan meridian selama percobaan. Bahan itu bukan sumber qi, bukan obat pemulih dantian, dan bukan solusi otomatis.
-- **Simpul Arus pertama berhasil dibentuk pada Bab 410.** Tahap ini disebut Kai Xuan. Kapasitasnya sangat kecil dan hanya dapat menahan qi untuk waktu singkat. Qian belum memiliki jaringan penghubung, tidak dapat melepaskan serangan qi, dan belum siap menghadapi pendekar bertenaga dalam.
-- Dantian Qian tetap hancur permanen. Tidak ada dantian kedua, pemulihan dantian, atau pemulihan kemampuan lama secara otomatis.
-- Qian berusia sekitar 17 tahun dalam fase ini; catatan waktu naskah harus memastikan pertambahan usia melalui durasi perjalanan dan pemulihan. Tidak ada romance sebelum ia dewasa.
-
-### Ketentuan Kanon Era 8 — Tiga Simpul dan Hubungan Awal (Bab 411–450)
-
-- Bab 411–415 menguji Simpul Arus pertama. Qian hanya dapat menguatkan bagian tubuh tertentu sesaat; qi terlambat, cepat habis, tidak dapat langsung dialirkan ke bilah, dan tidak mengembalikan kemampuan lama.
-- Qian meninggalkan Qingshi setelah perawatan Lu Wenxiu selesai. Lu tidak menjadi guru tetap dan tidak ikut mengembara.
-- Bab 417–431 membawa Qian ke jalur perdagangan Yanshi melalui kontrak pengawalan. Konflik dengan Guo Biao adalah konflik lokal perampasan muatan, bukan bagian konspirasi Luo Tian.
-- Qian memakai simpul pertama untuk penguatan setempat, tetapi pola itu terbaca dan tidak cukup untuk mengalahkan pengguna qi. Ia mengandalkan pedang, medan, taktik, dan kerja sama sementara.
-- Simpul kedua berhasil pada Bab 440 dan simpul ketiga pada Bab 446. Ketiganya belum ditetapkan sebagai kelompok Inti, Cabang, atau Silang; pengelompokan mengikuti rancangan jaringan yang lebih lengkap.
-- Pada Bab 450 hanya sebagian qi yang dapat berpindah antara simpul pertama dan kedua dalam kondisi tenang. Hubungan belum stabil ketika bergerak atau bertarung; simpul ketiga belum tersambung.
-- Qian belum mencapai Lian Luo pada Bab 450. Ia masih pada Kai Xuan dengan tiga simpul awal dan prototipe jalur penghubung.
-- Dantian tetap hancur permanen. Tidak ada dantian kedua, pemulihan dantian, serangan qi jarak jauh, atau pemulihan teknik lama secara otomatis.
-- Usia Qian harus dicatat sesuai durasi perjalanan dan pemulihan. Tidak ada romance sebelum ia dewasa.
+Outline terperinci Era 8 Bab 331–450 yang sebelumnya menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Dantian tetap hancur permanen; Qian tetap bertemu Xie San setelah pelarian; rincian konflik, tokoh, kemampuan, serta sistem pascadantian mengikuti `08-redesain-era8.md`.
 
 ### Ketentuan Kanon Era 2
 
@@ -441,7 +422,11 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Qian bertemu Xie San pada Bab 330 setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Pemulihan meridian dan pembangunan Jaringan Simpul Tiga Arus berlangsung di Era 8 mulai Bab 331.
 
 
-### Ketentuan Kanon Era 8 — Lian Luo (Bab 451–490)
+### Status Revisi Era 8 — Menggantikan Outline Lama Bab 451–530
+
+Ketentuan lama mengenai Getar Nadi sebagai konflik utama, pencapaian Lian Luo pada Bab 490, Lembah Nadi Biru, Serat Nadi Biru, pembentukan dua Simpul Cabang, dan Fen Zhi pada Bab 530 telah **ditarik dari jalur aktif**. Unsur tertentu dapat dipakai kembali jika cocok dengan cerita baru, tetapi tidak ada yang wajib terjadi. Jumlah simpul, enam jenjang, dan jadwal peningkatan tidak lagi menjadi target. Lihat `08-redesain-era8.md`.
+
+
 
 - Qian menguji tiga simpul yang terbentuk pada Bab 410, 440, dan 446. Ia tidak menambah simpul baru dalam arc ini.
 - Tantangan utama adalah gangguan terhadap aliran qi melalui kontak senjata dan getaran, bukan sekadar lawan dengan tenaga lebih besar.
