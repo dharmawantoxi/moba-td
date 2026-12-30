@@ -247,7 +247,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 
 | Bab | Judul | Peristiwa dan fungsi |
 |---|---|---|
-| 121 | Jalan Pulang dari Qinghe | Setelah memutuskan melanjutkan hidup di Jianghu, Qian memilih kembali ke Lingjian melalui jalur perdagangan. Ia menerima pekerjaan pengawalan singkat untuk menambah bekal dan memperoleh biaya perjalanan, bukan karena terikat pada kelompok tertentu. |
+| 121 | Jalan Pulang dari Qinghe | Qian mulai menempuh jalur pulang menuju Lingjian. Melalui Balai Tugas, ia menerima kontrak pengawalan singkat yang searah dengan rute pulangnya untuk menambah bekal dan memperoleh biaya perjalanan; pekerjaan itu tercatat sebagai tugas luar resmi, bukan pekerjaan gelap atau pelarian dari kewajibannya. |
 | 122 | Biro Pengawal Jiyun | Qian bertemu Ren Zhaokui, kepala Biro Pengawal Jiyun, yang sedang mengumpulkan pengawal untuk perjalanan melewati Changfeng. Ren menilai Qian dari hasil tugas dan menawarkan bayaran dengan syarat yang jelas. |
 | 123 | Tombak dari Canghe | Qian bertemu Duan Yingshu, murid Perguruan Tombak Canghe yang ikut mengawasi jalur. Ia melihat cara tombak mengendalikan jarak, tetapi belum memahami teknik atau tingkatan perguruannya. |
 | 124 | Jarak Ujung Tombak | Dalam latihan singkat dan insiden di jalan, Qian salah memperkirakan jangkauan tombak. Ujung senjata nyaris menembus bahunya. Ia menyadari bahwa perubahan langkah yang berhasil melawan pedang tidak otomatis aman melawan senjata panjang. |
