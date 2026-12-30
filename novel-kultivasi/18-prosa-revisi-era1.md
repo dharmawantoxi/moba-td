@@ -393,7 +393,7 @@ Lelaki itu mengangkat bahu. "Tanyakan sendiri."
 
 Ia pergi sebelum Qian sempat bertanya lebih jauh.
 
-Ma Zhen menunggu di gudang alat. Dua pekerja berdiri di dekatnya, sementara seorang petugas Balai Urusan Dalam duduk di depan meja dengan buku catatan terbuka. Petugas itu masih muda, berjubah kelabu, dan membawa kuas kecil di balik telinga. Ia tidak tampak seperti pendekar. Tugasnya mencatat kerusakan dan keterangan awal.
+Ma Zhen menunggu di gudang alat. Dua pekerja berdiri di dekatnya, sementara seorang petugas Balai Urusan Dalam duduk di depan meja dengan buku catatan terbuka. Petugas itu masih muda, berjubah kelabu, dan membawa kuas kecil di balik telinga. Ia tidak memiliki postur atau pembawaan seorang pendekar. Tugasnya mencatat kerusakan dan keterangan awal.
 
 Ma Zhen memandang balutan tangan Qian.
 
@@ -523,7 +523,7 @@ Qian tidak menjawab.
 
 "Anda tidak membantah perintahnya. Anda hanya memperingatkan bahwa tali itu rusak."
 
-"Menurutmu orang seperti Ma Zhen membedakan keduanya?"
+"Apakah Ma Zhen membedakan keduanya?"
 
 Qian melihat lutut Deng yang diluruskan. Lelaki itu tidak sedang beristirahat karena ingin bermalas-malasan. Ia menahan rasa sakit agar dapat menyelesaikan pekerjaan kecil yang mungkin menjadi bukti keterampilannya.
 
