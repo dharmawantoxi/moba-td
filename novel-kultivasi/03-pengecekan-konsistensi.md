@@ -446,3 +446,19 @@ Checklist ini berlaku untuk outline, naskah, tokoh, teknik, sistem kultivasi, da
 - [ ] Qian terlibat demi kepentingannya sendiri; keputusan akhirnya memiliki harga.
 - [ ] Konflik tidak wajib menghasilkan peningkatan kultivasi.
 - [ ] Pedang Eksekusi, identitas sementara, nasib Gu Yan, dan hasil gencatan senjata diputuskan berdasarkan konsekuensi terbaik, bukan demi penutupan yang mudah.
+
+
+## Uji Tambahan — Sirkulasi Tanpa Pusat dan Yanshui
+
+- [ ] Qian memulai Era 8 tanpa cadangan qi yang dapat digunakan; dantian hancur permanen dan tidak ada penyimpanan pengganti.
+- [ ] Penyerapan melalui napas dan pori-pori hanya membawa qi ke jalur meridian; itu belum berarti qi berhasil dimurnikan atau dipertahankan.
+- [ ] Struktur Meridian Tiga Arus memberi jalur yang mungkin masih terhubung, tetapi Qian harus menemukannya melalui sumber pengetahuan dan percobaan.
+- [ ] Pemurnian melalui penyelarasan berulang tidak menghasilkan cadangan yang dapat disimpan; qi harus terus bergerak dan dapat tercerai ketika aliran terputus.
+- [ ] Aliran Inti adalah lintasan berputar, bukan pusat. Cabang mengalihkan sebagian arus dan harus kembali ke lintasan. Silang tidak tersedia sebelum jalur dipahami.
+- [ ] Uji diam, gerak, pengalihan satu cabang, gangguan pertarungan, pembagian arus, dan lingkungan qi memiliki hasil serta harga berbeda.
+- [ ] Qian dan Gu Yan berada di rumah aman yang sama karena Jia Mo sengaja menempatkan keduanya di sana dan menjual lokasi mereka; pertemuan bukan kebetulan.
+- [ ] Qian terlibat melalui transaksi dan kepentingannya sendiri, bukan pekerjaan pengawalan atau dorongan menjadi penyelamat.
+- [ ] Qian benar-benar membunuh penjaga saat melarikan diri; tuduhan Zhu Ke memiliki dasar sebagian, tetapi narasi publik menyembunyikan sebab dan pelaku lain.
+- [ ] Gu Yan melarikan diri melalui jalur berbeda; Qian tidak otomatis menyelamatkan atau mengikutinya.
+- [ ] Qian gagal memperoleh identitas resmi dan tanda lintas. Konflik menambah masalah, bukan memberi hadiah penyelesaian instan.
+- [ ] Konflik Yanshui tidak menghasilkan peningkatan kultivasi; percobaan Sirkulasi Tanpa Pusat berlangsung terpisah dan boleh gagal.
