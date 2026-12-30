@@ -682,3 +682,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada kemajuan kultivasi, pelepasan qi tempur, teknik pribadi bernama, atau kemenangan Qian.
 - [ ] Kekakuan pangkal ibu jari kanan tetap menjadi batas; Qian berhenti ketika rasa kaku muncul.
 - [ ] Audit pembacaan internal Bab 35 tercatat di `68-audit-pembacaan-prosa-era2-bab35.md`; nilai model bukan pengganti uji pembaca manusia.
+
+## 41. Pemeriksaan tambahan prosa Era 2 — Bab 36
+
+- [ ] Bab 36 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Tabib memeriksa tangan Qian sebelum latihan; ia hanya mengizinkan genggaman ringan dan gerakan pedang lambat tanpa benturan.
+- [ ] Qian tidak melakukan tangkisan, menerima benturan senjata, atau tebasan dengan tenaga penuh.
+- [ ] Han Zhenyu menghubungkan satu gerakan resmi Tiga Belas Tebasan Dasar Lingjian dengan jarak, pijakan, dan lintasan pedang; tidak memperkenalkan jurus baru.
+- [ ] Qian berhasil mencapai sasaran setelah memperbaiki posisi awal, tetapi percobaan awal menghasilkan lintasan bilah miring.
+- [ ] Qian menghentikan gerakan ketika pangkal ibu jari tertarik; Han tidak memaksanya menyelesaikan latihan.
+- [ ] Tang Mu menjadi pasangan pengukur jarak dengan tongkat, tetapi tidak menyerang atau menyentuh Qian.
+- [ ] Qian melakukan beberapa kesalahan yang berbeda: menghindar terlalu jauh, membuka sisi tubuh, bereaksi pada gerak persiapan, dan terlambat membaca langkah yang benar-benar mengubah jarak.
+- [ ] Qian berhasil pada satu percobaan ketika ia menunggu kaki Tang menapak, menggeser pijakan secukupnya, dan mempertahankan keseimbangan.
+- [ ] Keberhasilan Qian tidak dianggap sebagai kemampuan bertarung yang matang; ia belum melakukan serangan balasan atau menguji prinsip itu dalam duel.
+- [ ] Han mengingatkan bahwa pengamatan terhadap Tang dan Xu tidak cukup untuk menyimpulkan kemampuan penuh mereka.
+- [ ] Xu Cheng dan Tang Mu tetap memiliki kemampuan dan ritme latihan berbeda; keduanya bukan sekadar alat untuk memuji Qian.
+- [ ] Luka telapak kanan tetap membatasi gerakan dan Qian tidak menguji genggaman setelah latihan.
+- [ ] Tidak ada kemajuan kultivasi, pelepasan qi tempur, teknik pribadi bernama, atau kemenangan Qian.
+- [ ] Audit pembacaan internal Bab 36 tercatat di `69-audit-pembacaan-prosa-era2-bab36.md`; penilaian model bukan pengganti uji pembaca manusia.
