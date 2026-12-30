@@ -245,3 +245,8 @@ Kehancuran dantian mengubah tubuh, metode kultivasi, teknik, dan kehidupan Qian.
 ## 10. Peta Perkembangan Teknik per Era
 
 Urutan kemunculan, sumber pengetahuan, prototipe, kegagalan, revisi, syarat kultivasi, dan bentuk matang setiap teknik diatur dalam [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md). Dokumen itu menjadi acuan saat menentukan kapan teknik diperkenalkan dan kapan boleh digunakan. Rancangan Era 4 dan detail teknik Turnamen Era 5 tetap mengikuti status outline masing-masing; jangan menganggap nomor bab teknik sebagai kanon sebelum outline terkait disetujui.
+
+
+### 4.7 Gerbang Uji Adegan
+
+Sirkulasi Tanpa Pusat tidak berfungsi hanya karena prinsipnya telah dijelaskan. Qian harus melewati uji terpisah: merasakan qi masuk tanpa mampu menahannya; menemukan lintasan meridian yang masih terhubung; mempertahankan putaran tipis saat diam; gagal mempertahankannya saat bergerak; mengalihkan satu cabang dengan hasil kecil; lalu menghadapi gangguan lawan yang dapat memutus aliran. Pembagian dua cabang dan Aliran Silang bukan kemampuan awal. Rincian hasil dan harga setiap uji terdapat pada Bagian III dokumen Sirkulasi Pascadantian dan Konflik Jianghu.
