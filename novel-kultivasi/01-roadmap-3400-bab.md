@@ -85,81 +85,89 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 
 ### Era 2: Jalan Pedang dan Darah (Bab 36–75)
 
-**Tujuan era**
-- Qian mulai menjalani kehidupan sebagai pendekar muda Lingjian. Ia mempelajari ilmu pedang resmi, mengembangkan kendali tenaga dalam, dan membuktikan bakatnya melalui latihan serta pertarungan.
-- Bakat Qian harus tampil khas: ia membaca prinsip gerakan, menemukan celah, lalu mengadaptasi teknik sesuai tubuh dan kemampuannya. Ia tidak menyalin jurus sempurna hanya dengan sekali melihat. Kesalahan membaca, keterbatasan fisik, dan kekalahan tetap mungkin terjadi.
-- Persaingan murid, perebutan sumber daya, duel, misi berbahaya, dan benturan dengan pendekar luar menjadi penggerak utama. Intrik sekte harus memperbesar taruhan aksi, bukan menggantikan aksi.
-- Qian mulai dikenal di luar Lingjian melalui hasil nyata, tetapi belum menjadi nama besar Jianghu. Ia belum menjadi wakil resmi Lingjian dalam Turnamen Tujuh Sekte.
-- Ambisi menjadi pendekar terkuat belum menjadi tujuan matang. Qian masih mengejar kemampuan, kebebasan menentukan jalan, dan sumber daya yang dapat memperkuat dirinya.
+**Status: outline direvisi setelah audit.** Era ini tidak lagi dibangun sebagai deretan latihan dan duel yang berdiri sendiri. Perkembangan Qian bergerak melalui tiga rangkaian yang saling menyebabkan: pembentukan dasar pedang dan kekalahan pertamanya, tugas pengawalan yang menguji keputusan hidup-mati, lalu pertukaran bela diri antarsekte dan penilaian awal calon peserta turnamen.
 
-**Rangkaian bab kanon**
+**Tujuan era**
+- Qian memulai Era 2 sebagai murid luar yang baru dibebaskan. Ia belum memiliki ilmu pedang resmi, kendali qi yang matang, reputasi, atau teknik pribadi.
+- Ia harus menguasai dasar resmi Lingjian sebelum mengembangkan cara bertarungnya sendiri. Bakat pengamatan membantunya memahami prinsip gerak, tetapi tubuh, kecepatan, tenaga, pengalaman, dan pemahaman qi tetap membatasi hasil.
+- Setiap latihan utama harus memiliki ujian atau akibat yang berbeda. Jangan mengulang adegan Qian melihat gerakan, mencoba menirunya, lalu gagal tanpa mengubah keadaan.
+- Ketidakcocokan metode kultivasi Lingjian ditanam sebagai gejala kecil. Pengajar menilainya sebagai kendali qi yang belum matang. Qian belum mengetahui struktur meridiannya dan tidak boleh mengubah metode resmi secara sembarangan.
+- Tugas luar harus menjadi pengalaman hidup-mati pertama yang memperlihatkan bahwa pertarungan Jianghu tidak mengikuti aturan halaman latihan. Keputusan Qian harus membawa harga, bukan selalu dipuji.
+- Pertukaran dengan Sekte Yunjin memperlihatkan perbedaan prinsip pedang dan menguji adaptasi Qian. Ini bukan turnamen kecil atau permusuhan antarsekte yang diwariskan.
+- Pada akhir Era 2, Qian memiliki dasar pedang Lingjian, kendali qi dasar, pengalaman pertarungan nyata, dan rangkaian tiga langkah yang masih berupa prototipe. Ia hanya masuk daftar awal seleksi Turnamen Tujuh Sekte.
+
+**Rangkaian bab revisi**
 
 | Bab | Judul | Peristiwa dan fungsi |
 |---|---|---|
-| 36 | Hari Pertama sebagai Murid | Qian menerima tanda pengenal dan pakaian murid luar, lalu ditempatkan di asrama. Sebagian murid mempertanyakan penerimaan mantan budak itu. |
-| 37 | Halaman Seribu Pedang | Qian mengikuti latihan resmi untuk pertama kalinya. Pengajar memperagakan dasar ilmu pedang Lingjian; Qian menyadari bahwa melihat gerakan tidak sama dengan melatihnya. |
-| 38 | Pedang Pertama | Qian menerima pedang latihan dan kesulitan mengendalikan berat, jarak, serta lintasan tebasan. Pemahamannya belum sejalan dengan kemampuan tubuh. |
-| 39 | Aturan Murid Luar | Qian mempelajari aturan peringkat, jatah latihan, sumber daya, dan seleksi. Ia melihat bahwa hubungan keluarga dan kedudukan dapat memberi keuntungan. |
-| 40 | Murid dari Keluarga Baik | Qian bertemu murid luar yang memperlakukannya dengan wajar dan tidak merendahkannya. Hubungan mereka masih sebatas saling mengenal, bukan persahabatan dekat. |
-| 41 | Tiga Belas Tebasan Dasar | Qian mempelajari rangkaian dasar pedang Lingjian. Ia mengingat urutan gerak, tetapi menemukan beberapa bagian yang belum cocok dengan kemampuan tubuhnya. |
-| 42 | Kesalahan dalam Gerakan | Qian melihat kelemahan pada salah satu gerakan dasar. Ketika diminta memperagakan pemahamannya, ia gagal melakukannya dengan benar dan mendapat teguran pengajar. |
-| 43 | Murid yang Menantang | Murid luar arogan yang memiliki hubungan keluarga dengan lingkungan sekte menantang Qian. Qian menerima setelah menilai bahwa terus menghindar hanya akan memperburuk kedudukannya. |
-| 44 | Kekalahan Pertama | Qian kalah dalam duel resmi. Lawannya unggul dalam kecepatan, kekuatan, dan pengalaman. Qian membaca beberapa pola serangan, tetapi tubuhnya belum mampu merespons tepat waktu. |
-| 45 | Membaca Kekalahan | Qian mengurai penyebab kekalahannya. Pengamatan saja tidak cukup; ia harus membangun kecepatan, kekuatan, ketepatan keputusan, dan pengalaman. |
-| 46 | Dasar Tenaga Dalam | Qian mulai mempelajari metode pengumpulan dan pengendalian qi Lingjian secara resmi. Aliran tenaganya masih tipis dan tidak stabil; pada pola tertentu ia merasakan aliran tersendat atau menyimpang, tetapi belum memahami penyebabnya. Pengajar menilai kendalinya belum matang. |
-| 47 | Jalur yang Berbeda | Qian menyadari bahwa murid-murid yang mempelajari jurus sama memiliki kebiasaan dan aliran tenaga berbeda. Ia mulai memahami bahwa bentuk luar bukan satu-satunya dasar teknik. Ia juga menyadari metode sirkulasi Lingjian tidak selalu terasa alami baginya, tetapi belum berani mengubahnya dan belum mengetahui struktur meridiannya. |
-| 48 | Tebasan Kedua | Qian berlatih mengubah arah tebasan di tengah gerakan. Percobaannya membuat keseimbangan tubuh rusak dan pedangnya terlepas. Ketika mencoba mengalirkan qi mengikuti perubahan gerak, aliran terasa terlambat. Ia kembali mengulang dasar dan tidak mengubah metode kultivasi Lingjian secara sepihak. |
-| 49 | Ujian Batu Besi | Murid luar menjalani ujian kekuatan dan kendali. Qian belum unggul dalam tenaga, tetapi menunjukkan ketepatan serta pengendalian gerak yang mulai membaik. |
-| 50 | Peringkat Halaman Luar | Hasil ujian menentukan peringkat dan akses sumber daya. Qian berada di kelompok bawah-menengah dan memakai hasil itu untuk mengukur jarak kemampuannya dari murid lain. |
-| 51 | Perebutan Tempat Latihan | Sekelompok murid menguasai tempat latihan yang lebih baik. Qian menggunakan aturan dan mengajukan tantangan resmi, bukan menyerang secara gegabah. |
-| 52 | Pedang Melawan Tongkat | Qian menghadapi pengguna tongkat yang memiliki jangkauan lebih panjang. Ia menang dengan memancing serangan, masuk ke jarak dekat, dan memanfaatkan celah, tetapi bahunya terluka. |
-| 53 | Harga Sebuah Teknik | Qian mencoba mengadaptasi gerakan yang pernah diamatinya. Ia salah memperkirakan jarak dan hampir mengalami cedera lebih berat. Ia memahami bahwa teknik orang lain tidak selalu cocok untuk tubuhnya. |
-| 54 | Rangkaian Tiga Langkah | Qian menyusun pola awal berupa langkah menyamping, perubahan sudut, dan serangan balasan. Ini masih rangkaian percobaan, bukan jurus rahasia atau teknik matang. |
-| 55 | Penilaian Gu Shouyuan | Gu menguji perkembangan Qian. Ia menegaskan bahwa Qian harus menguasai dasar Lingjian, bukan hanya mencari kelemahan jurus orang lain. Qian menerima penilaian itu, meski tetap mempertahankan cara berpikirnya sendiri. |
-| 56 | Penugasan Pertama | Qian ikut murid luar lain mengawal bahan spiritual dari wilayah sekitar. Ini tugas resmi pertamanya di luar lingkungan sekte. |
-| 57 | Jalan Pegunungan | Rombongan melewati jalur pegunungan yang sering dilalui pendekar pengembara. Qian melihat perbedaan antara latihan teratur dan pertarungan yang dapat berakhir dengan kematian. |
-| 58 | Serangan di Ngarai | Rombongan disergap. Qian membaca arah serangan dan posisi pemimpin penyerang dari gerakan serta susunan lawan. |
-| 59 | Pedang Tanpa Aturan | Qian bertarung melawan pendekar yang memakai gaya tidak terikat aliran Lingjian. Dasar resmi yang dipelajarinya belum cukup untuk menghadapi pola serangan tersebut. |
-| 60 | Luka di Bahu | Qian menerima luka tebas dalam ketika membantu membuka jalur mundur. Tabib menggunakan tenaga dalam dan ramuan spiritual untuk menstabilkan serta memulihkan lukanya. |
-| 61 | Pilihan yang Kejam | Seorang anggota rombongan tertinggal dalam bahaya. Qian memilih mengamankan bahan dan jalur mundur, bukan mempertaruhkan seluruh rombongan untuk penyelamatan yang peluangnya kecil. Keputusannya memicu pertentangan. |
-| 62 | Pemimpin Para Penyerang | Qian menemukan bahwa serangan itu bukan perampokan biasa. Pemimpin penyerang mengincar bahan spiritual tertentu yang dibawa Lingjian. |
-| 63 | Pertarungan di Tebing | Qian dan anggota rombongan menghadapi pemimpin penyerang. Qian tidak mampu mengalahkannya sendirian; ia memanfaatkan medan, kerja sama terbatas, dan saat lawan kehilangan keseimbangan. |
-| 64 | Nama di Jianghu | Rombongan kembali ke sekte. Laporan mengakui pengamatan dan keputusan Qian, tetapi juga mencatat sikapnya yang dingin. Beberapa pendekar luar mulai mengetahui namanya. |
-| 65 | Orang dari Sekte Lain | Murid dari sekte lain mendengar kisah Qian dan meragukan kemampuannya. Perselisihan kecil berkembang menjadi tantangan antarmurid. |
-| 66 | Tantangan Antarperguruan | Murid-murid sekte tamu menantang murid Lingjian. Qian ikut untuk menguji kemampuannya menghadapi aliran berbeda. |
-| 67 | Pedang yang Berbeda | Qian menghadapi gaya pedang dengan irama dan jangkauan yang tidak biasa baginya. Ia kesulitan membaca pola lawan pada awal pertarungan. |
-| 68 | Tiga Langkah yang Berubah | Qian mengubah rangkaian tiga langkahnya di tengah duel dan berhasil merusak irama serangan lawan. Ia menunjukkan kemampuan adaptasi, bukan jurus sempurna. |
-| 69 | Kemenangan yang Tidak Bersih | Qian menang dengan memanfaatkan pasir, pijakan, dan waktu serangan. Cara itu dianggap tidak indah, tetapi tidak melanggar aturan. Qian tidak peduli pada penilaian tersebut. |
-| 70 | Harga Nama | Sebagian murid Lingjian mulai mengakuinya, sementara yang lain semakin tidak menyukainya. Qian menyadari bahwa reputasi dapat menarik tantangan dan orang yang ingin memanfaatkannya. |
-| 71 | Ujian Murid Luar | Lingjian mengadakan ujian untuk menentukan akses sumber daya dan calon peserta seleksi. Qian menghadapi lawan yang lebih tua dan berpengalaman. |
-| 72 | Batas Kemampuan | Qian menghadapi murid dengan penguasaan ilmu pedang Lingjian yang sangat baik. Ia tidak dapat mengandalkan kejutan atau rangkaian tiga langkah saja; ia harus memahami struktur jurus lawan saat berada di bawah tekanan. |
-| 73 | Pedang yang Menemukan Celah | Qian menemukan celah, tetapi harus menerima luka untuk menciptakan kesempatan menyerang. Ia menang tipis dan mulai menyatukan dasar resmi Lingjian dengan pemahamannya sendiri. |
-| 74 | Nama dalam Daftar Seleksi | Qian masuk daftar awal calon peserta Turnamen Tujuh Sekte. Ia belum menjadi wakil resmi; masih ada murid yang lebih senior dan lebih diunggulkan. |
-| 75 | Sebelum Tujuh Sekte | Gu mengingatkan bahwa seleksi berikutnya jauh lebih berat. Qian menerima tantangan itu untuk menguji kemampuannya dan memperoleh akses pada sumber daya bela diri tingkat lanjut, bukan demi kebanggaan sekte. |
+| 36 | Nama di Daftar Murid | Qian menerima tanda pengenal dan tempat di asrama murid luar. Status barunya memberinya hak belajar, tetapi tidak membuat murid lain otomatis menerimanya. Ia memilih mengamati aturan sebelum menuntut perlakuan khusus. |
+| 37 | Pedang Resmi Lingjian | Han Zhenyu memimpin pelajaran pertama. Ia memperagakan dasar pedang Lingjian dan menjelaskan bahwa urutan gerak, pijakan, serta aliran tenaga harus bekerja bersama. Qian belum mengetahui seluruh prinsip hanya dari demonstrasi. |
+| 38 | Berat Sebilah Pedang | Qian berlatih dengan pedang latihan. Ia kesulitan menjaga lintasan bilah ketika mengubah arah dan kehilangan keseimbangan saat memaksakan kecepatan. Kemampuan membaca gerak belum sejalan dengan kemampuan tubuh. |
+| 39 | Tiga Belas Tebasan Dasar | Qian mempelajari rangkaian pengantar ilmu pedang Lingjian yang diajarkan kepada murid luar. Rangkaian ini adalah materi dasar resmi, bukan teknik rahasia. Ia mengingat urutan, tetapi belum mampu menjaga tenaga dan jarak secara konsisten. |
+| 40 | Tangan yang Terulur | Tang Mu, murid luar berusia 15 tahun, membantu Qian memahami pembagian giliran latihan setelah melihatnya hampir kehilangan waktu berlatih. Tang tidak menjadi sahabat atau pelindung; ia hanya menganggap kerja sama kecil lebih berguna daripada permusuhan yang tidak perlu. |
+| 41 | Ujian Berpasangan | Han mengatur latihan berpasangan untuk menguji jarak dan kendali bilah. Qian mampu membaca satu pola serangan, tetapi gagal menghadapi perubahan tempo dan hampir melukai pasangannya. Han menghentikan latihan dan menegaskan bahwa pemahaman tanpa kendali justru membahayakan. |
+| 42 | Anak Keluarga Xu | Xu Cheng, murid luar berusia 16 tahun yang tinggi dan ramping, dengan tahi lalat dekat alis kiri, memperlihatkan keunggulan teknik serta dukungan keluarganya. Ia meremehkan latar belakang Qian dan mempertanyakan kelayakan mantan budak itu berada di halaman latihan. Perselisihan muncul dari perebutan kedudukan, bukan kebencian rahasia. |
+| 43 | Tantangan di Halaman | Xu menantang Qian dalam duel resmi. Qian menerima karena penolakan akan membuatnya terus dipandang sebagai murid yang hanya memperoleh tempat karena campur tangan Gu. Han menetapkan batas duel agar pertarungan tidak berubah menjadi penghukuman. |
+| 44 | Kalah di Depan Halaman | Xu mengalahkan Qian dengan kecepatan, ketepatan, dan penguasaan pedang yang lebih baik. Qian membaca beberapa gerakan, tetapi terlambat merespons dan kehilangan pedangnya. Kekalahan ini harus tegas; jangan menyamarkannya sebagai kemenangan moral. |
+| 45 | Harga Kekalahan | Qian memeriksa kembali duel dan menemukan bahwa ia terlalu terpaku pada bahu serta arah bilah Xu, sehingga terlambat membaca perubahan pijakan. Ia memperbaiki latihan kaki dan jarak, bukan sekadar mengulang duel dalam pikirannya. Xu tidak perlu terus mengganggunya setiap bab. |
+| 46 | Napas Lingjian | Qian mulai mempelajari metode kultivasi dasar Lingjian secara resmi. Ia belajar mengumpulkan qi melalui napas, menstabilkan aliran, dan mengarahkannya ke tubuh. Tenaganya masih tipis dan belum cukup untuk memperkuat tebasan secara berarti. |
+| 47 | Aliran yang Tersendat | Saat mengikuti pola sirkulasi yang diajarkan, Qian merasakan sebagian aliran terlambat atau bergerak tidak seperti yang ia harapkan. Han menganggap kendalinya belum matang dan menyuruhnya kembali ke pola dasar. Tidak ada tokoh yang mengidentifikasi Jaringan Meridian Tiga Arus. |
+| 48 | Pedang dan Tenaga | Qian mencoba menyelaraskan aliran qi dengan perubahan lintasan pedang. Ketika ia memindahkan tenaga terlalu cepat, keseimbangannya rusak dan bilah terlepas. Ia dilarang mengubah metode kultivasi sendiri; untuk sementara ia memisahkan latihan kendali qi dan latihan pedang. |
+| 49 | Ujian Batu Besi | Murid luar menjalani ujian daya tahan, kendali tubuh, dan ketepatan serangan terhadap sasaran latihan. Qian tidak unggul dalam kekuatan, tetapi hasilnya menunjukkan perbaikan pada pijakan dan pengendalian bilah. Ujian ini mengukur kemajuan fisik, bukan duel lain. |
+| 50 | Peringkat Halaman Luar | Hasil ujian menentukan peringkat serta akses pada waktu dan fasilitas latihan. Qian berada di kelompok bawah-menengah. Ia menerima hasil itu sebagai ukuran posisi sebenarnya dan mulai menghitung sumber daya yang perlu diperolehnya. |
+| 51 | Tempat Latihan yang Direbut | Beberapa murid menguasai tempat latihan yang lebih baik dan mengusir murid berperingkat rendah. Qian menggunakan aturan tantangan resmi untuk memperoleh giliran, tetapi harus menghadapi lawan yang memilih senjata bertangkai panjang. Konflik sumber daya langsung berujung pada pertarungan. |
+| 52 | Tongkat di Ruang Sempit | Qian menghadapi pengguna tongkat yang unggul dalam jangkauan. Ia tidak dapat masuk dengan serangan lurus; ia memancing ayunan ke ruang sempit, menggeser pijakan, lalu masuk setelah tongkat tertahan. Qian menang tipis, tetapi bahunya memar dan pergelangan tangannya terkilir. |
+| 53 | Gerak yang Tidak Cocok | Ketika memulihkan cedera, Qian mencoba mengadaptasi satu perubahan sudut yang pernah dilihatnya. Gerakan itu gagal karena panjang lengan, kekuatan bahu, dan jarak senjatanya berbeda dari pemilik gerak semula. Ia memahami bahwa prinsip dapat dipelajari, tetapi bentuk teknik harus disesuaikan. |
+| 54 | Tiga Perubahan Sudut | Qian merangkai tiga perubahan posisi sederhana: menggeser garis serang, memutar sudut tubuh, lalu membalas ketika lawan memulihkan pijakan. Rangkaian ini masih lambat, tidak memiliki nama, dan mudah dipatahkan jika lawan menjaga jarak atau tidak mengikuti umpan. |
+| 55 | Penilaian Gu Shouyuan | Gu menguji dasar pedang, kendali tubuh, dan cara Qian menjelaskan rangkaian geraknya. Ia mengakui kemajuan Qian, tetapi menunjukkan bahwa Qian masih terlalu bergantung pada reaksi lawan. Gu tidak memberinya jurus rahasia atau jalan pintas; ia menyarankan agar Qian membuktikan dasar itu dalam tugas nyata. |
+| 56 | Misi Bukan Latihan | Qian ditugaskan bersama beberapa murid luar mengawal peti bahan spiritual bernilai tinggi menuju pos sekutu Lingjian. Tugas memiliki tujuan pengiriman dan batas waktu yang jelas. Qian menerima karena imbalan serta pengalaman, bukan karena ingin mencari bahaya. |
+| 57 | Jejak di Jalur Pegunungan | Rombongan menemukan tanda bahwa jalur telah diamati orang lain: bekas pijakan baru, tali penanda yang dipotong, dan tempat istirahat yang ditinggalkan tergesa-gesa. Qian menyampaikan temuannya, tetapi tidak dapat memastikan jumlah atau kekuatan penyerang. |
+| 58 | Ngarai Tertutup | Rombongan disergap dari dua sisi. Qian berusaha menjaga peti dan membaca susunan serangan, tetapi serangan dari ketinggian memaksanya bertahan. Seorang pengawal senior mengambil komando; Qian bukan pemimpin rombongan. |
+| 59 | Pedang Tanpa Aturan | Qian berhadapan dengan pendekar yang menggunakan pedang tanpa mengikuti pola latihan Lingjian. Serangannya tidak teratur, beberapa gerakannya merupakan tipuan, dan Qian salah membaca satu perubahan hingga terdesak. Ia lolos karena bantuan anggota rombongan, bukan karena menemukan kelemahan sempurna. |
+| 60 | Bahu Terbelah | Saat membuka jalur mundur, Qian terkena tebasan dalam di bahu. Tabib rombongan menggunakan tenaga dalam dan ramuan spiritual untuk menghentikan perdarahan serta menstabilkan luka. Cedera membatasi gerak lengan dan membuatnya tidak dapat bertarung dengan kekuatan penuh. |
+| 61 | Siapa yang Ditinggalkan | Seorang anggota rombongan tertinggal dan ditawan ketika penyerang memisahkan kelompok. Qian memilih mempertahankan peti dan membawa anggota yang terluka keluar dari kepungan, bukan mengejar tawanan dengan peluang keberhasilan yang kecil. Pilihan itu menyelamatkan sebagian rombongan, tetapi meninggalkan orang dalam bahaya dan memicu kebencian salah satu rekan. |
+| 62 | Peti yang Diincar | Setelah mundur ke tempat aman, rombongan memeriksa peti dan menyadari satu kompartemen khusus telah menjadi sasaran utama. Informasi tentang isi peti diperoleh dari penanggung jawab pengiriman; Qian tidak menebak sendiri. Ia mulai memahami bahwa serangan itu direncanakan untuk mengambil barang tertentu, bukan merampok seluruh muatan. |
+| 63 | Tebing dan Jalan Keluar | Para penyerang kembali menekan rombongan di jalur tebing. Qian tidak mampu mengalahkan pemimpin mereka. Ia membantu mengunci jalur sempit dan menciptakan kesempatan bagi pengawal senior untuk memukul mundur lawan. Kemenangan rombongan dibayar dengan kehilangan sebagian muatan dan seorang anggota yang belum ditemukan. |
+| 64 | Nama dengan Catatan | Rombongan kembali ke Lingjian. Laporan mengakui bahwa Qian membantu mempertahankan jalur, tetapi juga mencatat keputusannya meninggalkan tawanan. Reputasinya mulai terdengar di kalangan tertentu, dengan penilaian yang terbelah; ia bukan pahlawan yang dipuji semua orang. |
+| 65 | Utusan dari Yunjin | Sekte Yunjin mengirim murid tamu untuk pertukaran bela diri terbatas. Pei Zhaolin, pemuda 17 tahun berwajah panjang, bermata sipit, dengan bekas luka pada buku jari telunjuk kanan, diperkenalkan sebagai salah satu peserta. Ia tenang dan ingin menguji kabar tentang Qian, bukan membalas permusuhan lama. |
+| 66 | Dua Dasar Pedang | Pengajar Lingjian dan tamu Yunjin memperlihatkan perbedaan dasar gerak kedua perguruan. Lingjian menekankan kestabilan garis serang dan penguasaan ruang; Yunjin memakai perubahan irama serta jangkauan yang khas. Penjelasan berasal dari pengajar yang mewakili perguruannya, bukan pengetahuan mendadak Qian. |
+| 67 | Jarak Yunjin | Qian menghadapi Pei dalam uji tanding terbatas. Ia kesulitan membaca perubahan jarak dan irama Yunjin, lalu menerima beberapa serangan bersih. Pei unggul dalam pertukaran ini; Qian tidak mendapat kemenangan hanya karena mampu mengamati. |
+| 68 | Membayar Sebuah Celah | Dalam latihan lanjutan, Qian mengubah posisi untuk menutup satu jalur serangan Pei, tetapi harus mengorbankan keseimbangan dan menerima benturan pada lengan. Ia berhasil memaksa jeda, bukan membalikkan hasil duel. Pengalaman ini memperlihatkan bahwa celah dapat dibayar dengan cedera. |
+| 69 | Ujian Berkelompok | Pertukaran bela diri beralih ke simulasi pertarungan berkelompok. Qian dan Tang Mu ditempatkan dalam kelompok yang tidak sepenuhnya serasi. Mereka harus menjaga sasaran dan rekan, bukan mengejar kemenangan pribadi. |
+| 70 | Kemenangan yang Tidak Bersih | Qian menggunakan perubahan posisi dan medan latihan untuk memecah formasi lawan. Kelompoknya menang, tetapi satu rekan terkena serangan karena Qian terlambat memberi isyarat. Qian menerima kemenangan itu tanpa menganggapnya bukti bahwa ia lebih unggul dari Pei. |
+| 71 | Ujian Calon Seleksi | Lingjian mengadakan penilaian awal yang menggabungkan kendali qi, ketepatan pedang, ketahanan, dan keputusan saat menghadapi tekanan. Qian lolos tahap pertama, tetapi hasilnya belum menempatkannya di antara calon teratas. |
+| 72 | Pedang yang Lebih Matang | Qian diuji oleh murid senior yang menguasai ilmu pedang Lingjian dengan lebih utuh. Ia mampu membaca susunan serangan, tetapi lawan mengubah tempo dan menutup celah sebelum Qian dapat memanfaatkannya. Qian kalah dalam tahap ini, namun menunjukkan kemajuan dibanding kekalahannya dari Xu Cheng. |
+| 73 | Celah yang Dibayar | Pada ujian terakhir, Qian menghadapi lawan lain dalam kondisi yang menuntut keputusan cepat. Ia tidak menang dengan mengulang rangkaian tiga langkah; ia menggunakan dasar Lingjian, perubahan jarak, dan satu serangan balasan yang telah dilatih. Ia menang tipis dengan luka yang membuatnya harus dirawat. |
+| 74 | Nama dalam Daftar Awal | Hasil keseluruhan menempatkan Qian dalam daftar awal calon peserta Turnamen Tujuh Sekte. Ia belum menjadi wakil resmi dan masih harus melewati seleksi yang lebih berat. |
+| 75 | Sebelum Tujuh Sekte | Gu menjelaskan bahwa daftar awal hanya memberi hak mengikuti tahap berikutnya. Qian menerima karena ingin menguji batas kemampuannya dan memperoleh akses ke sumber daya bela diri tingkat lanjut, bukan demi kebanggaan sekte. |
 
 **Perkembangan Qian pada akhir Era 2**
-- **Pedang:** dari belum memiliki ilmu pedang resmi menjadi menguasai dasar Lingjian dan mampu menerapkannya secara adaptif. Ia belum memiliki jurus khas matang.
-- **Pengamatan:** berkembang dari membaca prinsip gerak sederhana menjadi membaca pola serangan, jarak, irama, dan celah lawan.
-- **Tenaga dalam:** dari aliran tipis yang tidak stabil menjadi kendali dasar yang dapat menopang gerakan dan tebasan. Jangan memaksakan kenaikan lapis kultivasi hanya demi penanda bab.
-- **Langkah:** keseimbangan dasar berkembang menjadi kemampuan mengubah sudut, jarak, dan posisi saat bertarung.
-- **Pengalaman:** dari pengalaman bentrokan terbatas menjadi duel resmi dan pertarungan hidup-mati di luar sekte.
-- **Rangkaian tiga langkah:** tetap merupakan pola pribadi yang belum matang, dapat dibaca lawan, dan perlu terus diubah.
+- **Pedang:** menguasai materi dasar resmi Lingjian dan dapat menggunakannya dalam pertarungan, tetapi belum menguasai teknik tingkat tinggi atau memiliki jurus khas matang.
+- **Pengamatan:** mampu membaca pijakan, jarak, irama, dan beberapa pola serangan. Ia masih dapat salah membaca tipuan, perubahan tempo, atau teknik yang berada di luar pengalamannya.
+- **Tenaga dalam:** mampu mengumpulkan dan mengarahkan qi dasar untuk menopang gerak dan tebasan sederhana. Ketidakcocokan dengan metode Lingjian baru berupa gejala; Qian belum memahami penyebabnya dan belum mengubah metode secara mandiri.
+- **Langkah:** mampu mengubah sudut dan posisi dalam pertarungan, tetapi rangkaian tiga langkah masih lambat, bersyarat, dan dapat dipatahkan.
+- **Pengalaman:** mengalami kekalahan resmi, cedera, pertarungan kelompok, keputusan meninggalkan tawanan, dan bentrokan hidup-mati di luar sekte.
+- **Reputasi:** namanya mulai dikenal oleh sebagian murid, pengawal, dan tamu Yunjin. Reputasinya masih kecil dan bercampur penilaian positif maupun negatif.
 
 **Tokoh dan batas hubungan**
-- **Han Zhenyu:** pengajar Balai Pengajaran yang tegas dan teliti. Ia menuntut Qian menguasai dasar resmi dan menilai hasil latihan, bukan menjadi antagonis yang sengaja menghalangi.
-- **Xu Cheng:** rival murid luar berusia 16 tahun yang arogan dan memiliki hubungan keluarga dengan lingkungan sekte. Ia meremehkan latar belakang Qian, tetapi bukan penjahat yang selalu merancang jebakan.
-- **Tang Mu:** kenalan murid luar berusia 15 tahun yang memperlakukan Qian dengan wajar. Hubungan mereka tumbuh perlahan; ia bukan sahabat instan atau anggota tim tetap.
-- **Pei Zhaolin:** murid tamu berusia 17 tahun dari Sekte Yunjin, perguruan pedang regional dengan gaya berbeda. Ia menguji kabar tentang Qian, bukan datang sebagai musuh turun-temurun.
+- **Han Zhenyu:** pengajar Balai Pengajaran yang tegas dan teliti. Ia menuntut Qian menguasai dasar resmi, menghentikan latihan yang berbahaya, dan menilai hasil tanpa memberi jalan pintas.
+- **Xu Cheng:** rival murid luar berusia 16 tahun yang arogan dan memiliki hubungan keluarga dengan lingkungan sekte. Ia mengalahkan Qian pada Bab 44. Persaingan mereka tidak boleh berubah menjadi penghinaan berulang di setiap bab.
+- **Tang Mu:** murid luar berusia 15 tahun yang praktis dan berhati-hati. Ia membantu Qian secara terbatas, tetapi tetap memiliki kepentingan serta batas keselamatan sendiri.
+- **Pei Zhaolin:** murid tamu berusia 17 tahun dari Sekte Yunjin, perguruan pedang regional dengan irama dan jangkauan khas. Ia mengungguli Qian dalam uji tanding; hubungan mereka tetap sebatas saling menguji dan menghormati kemampuan.
 - Gu Shouyuan tetap penting, tetapi tidak hadir untuk menyelesaikan setiap masalah Qian.
 - Ciri visual dan watak keempat tokoh sudah dikunci dalam `02-rupa-tokoh.md`. Jangan mengubahnya tanpa revisi kanon.
 
 **Batas kesinambungan**
 - Qian memulai Era 2 pada usia 14 tahun, baru dibebaskan dan diterima sebagai murid luar pada Bab 35.
-- Ia tidak langsung menjadi pendekar unggul. Kekalahan Bab 44 wajib bermakna dan memengaruhi cara berlatih serta bertarung.
+- Qian harus mempelajari dasar resmi Lingjian secara sah. Materi Tiga Belas Tebasan Dasar adalah pelajaran pengantar murid luar, bukan manual rahasia yang dapat digunakan sembarang orang.
+- Kekalahan Bab 44 dan Pei yang unggul pada Bab 67 harus terasa berbeda: Xu mengalahkannya melalui kecepatan serta pengalaman, sedangkan Pei menguasai perubahan jarak dan irama.
+- Cedera bahu Bab 60 memengaruhi pertarungan dan pemulihan sesudahnya; jangan hilangkan konsekuensinya dalam satu bab.
+- Keputusan Bab 61 meninggalkan tawanan harus memengaruhi hubungan dan penilaian terhadap Qian. Jangan mengubahnya menjadi keputusan yang ternyata tanpa kerugian.
+- Rangkaian tiga langkah belum bernama dan belum matang. Nama **Tiga Langkah Pemutus Irama** baru digunakan ketika Qian mengembangkannya sebagai teknik pribadi pada Era 3.
+- Qian belum mengidentifikasi Jaringan Meridian Tiga Arus, belum mengubah metode Lingjian, dan belum mencapai penguasaan qi tingkat tinggi.
 - Qian belum menjadi wakil resmi Lingjian dalam Turnamen Tujuh Sekte pada akhir Bab 75; ia baru masuk daftar awal seleksi.
 - Luo Tian belum memberi perhatian pribadi kepada Qian pada Era 2, Era 3, maupun Era 4. Perhatian dan dendam pribadinya baru muncul setelah kemenangan Qian atas Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5.
-- Jangan mengubah rangkaian tiga langkah menjadi teknik rahasia legendaris atau jurus sempurna.
-- Era 2 harus tetap berpusat pada ilmu pedang, qi, duel, pertarungan, dan pembukaan dunia Jianghu. Urusan administrasi hanya boleh muncul sebagai pemicu konflik, bukan isi utama.
+- Era 2 tetap berpusat pada ilmu pedang, qi, pertarungan, keputusan keras, dan perluasan pengalaman Jianghu. Administrasi sekte hanya menjadi pemicu atau akibat konflik, bukan isi utama.
 
 ### Era 3: Menjelajahi Jianghu (Bab 76–120)
 
