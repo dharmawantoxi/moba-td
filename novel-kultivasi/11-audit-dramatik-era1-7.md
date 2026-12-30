@@ -293,3 +293,8 @@ Era 2 hanya dimulai setelah keputusan ini. Qian belum mengenal pengajar, rival, 
 Rancangan struktur dan sebab-akibat Era 1 kini selesai. Audit prosa belum dilakukan: repository hanya menyediakan naskah Bab 1 versi lama yang tidak sesuai premis baru; belum ada prosa baru untuk menilai kalimat, dialog, ritme paragraf, atau eksekusi adegan.
 
 **Status: rancangan Era 1 selesai pada tingkat struktur. Era 1 belum lolos uji prosa dan belum boleh dianggap siap terbit. Era 2 belum dibuka untuk redesain.**
+
+
+### Hasil uji kelayakan Era 1
+
+Struktur Era 1 telah melalui uji sebab-akibat dan motivasi. Kecelakaan kerja, pembalasan Ma Zhen, kesaksian pekerja tua, jalur laporan kepada Gu, dan pertimbangan pembebasan dipertegas dalam `13-uji-kelayakan-era1.md`. Struktur layak menjadi dasar penulisan, tetapi prosa dan daya tarik pembaca aktual belum diuji. Era 2 tetap belum dibuka untuk redesain.
