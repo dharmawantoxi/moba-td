@@ -3180,3 +3180,210 @@ Qian keluar membawa satu kepastian kecil: namanya telah dipertimbangkan, tetapi 
 Ia tidak tahu apakah akan menjadi bagian dari kelompok tersebut.
 
 Untuk pertama kalinya sejak kabar tentang pos penanda muncul, ia menyadari bahwa sebuah tugas luar tidak dimulai ketika seseorang melangkah melewati gerbang. Tugas itu dimulai jauh sebelumnya, ketika orang-orang harus memutuskan apa yang mereka ketahui, apa yang belum mereka ketahui, dan siapa yang cukup layak untuk membawa keduanya ke jalan.
+
+
+## Bab 23 — Jejak pada Tanda Terima
+
+Panggilan dari Balai Tugas datang sebelum latihan pagi dimulai.
+
+Seorang petugas menyerahkan pesan kepada Han Zhenyu. Setelah membacanya, Han memanggil Qian ke sisi ruang pengajar.
+
+“Balai Tugas meminta kamu hadir untuk pemeriksaan catatan dan uji kesiapan ringan,” katanya. “Ini belum berarti kamu diterima dalam kelompok. Kamu hanya diminta membantu membandingkan salinan dokumen dan mengikuti pengujian yang sesuai dengan kemampuanmu.”
+
+Qian menerima pesan itu. “Apakah saya harus membawa perlengkapan?”
+
+“Tidak. Datang dengan pakaian latihan biasa. Jangan membawa pedang.”
+
+Qian mengangguk. Telapak kanannya masih terasa kaku ketika ia mengepalkan jari. Ia tidak mencoba memaksakan genggaman.
+
+Di Balai Tugas, Zhou Liang telah menunggu bersama Fang Jichuan dan dua petugas lain. Di atas meja terdapat tiga dokumen: daftar pengeluaran gudang, catatan keberangkatan, dan tanda terima dari rumah singgah di jalur Qinghe.
+
+“Duduk,” kata Zhou.
+
+Qian duduk di seberang meja. Han tidak ikut masuk; ia hanya mengantar Qian sampai pintu dan kembali ke Balai Pengajaran setelah memastikan petugas menerima kedatangannya.
+
+Zhou menunjuk dokumen pertama. “Baca judul dan tanggalnya. Jangan menyimpulkan apa pun dahulu.”
+
+Qian membaca dengan suara pelan. Daftar pengeluaran dibuat dua hari sebelum keberangkatan. Tiga peti perlengkapan tercatat keluar dari gudang, masing-masing diberi tanda nomor satu sampai tiga. Catatan keberangkatan dibuat pada hari yang sama dengan pengiriman. Tiga nomor peti disebut lagi, tetapi pada kolom pengangkut hanya ada dua nama.
+
+Ia beralih ke tanda terima. Dokumen itu mencatat dua peti, dengan nomor satu dan dua. Kolom penerima berisi tanda tangan penjaga rumah singgah.
+
+“Apakah ketiganya berasal dari satu pengiriman?” tanya Zhou.
+
+“Catatan pengeluaran dan keberangkatan menyebut nomor satu sampai tiga. Tanda terima hanya menyebut nomor satu dan dua.”
+
+“Apakah itu berarti peti ketiga tidak pernah tiba?”
+
+“Belum tentu. Saya belum melihat catatan lain.”
+
+Fang meletakkan sebuah lembar tambahan di samping dokumen. “Ini salinan catatan pengembalian gerobak. Coba cocokkan.”
+
+Qian membaca baris-barisnya. Ada keterangan bahwa dua gerobak kembali ke gudang pada hari berikutnya. Satu gerobak tercatat membawa peti kosong. Gerobak lainnya tidak memuat rincian muatan.
+
+“Catatan ini tidak menyebut nomor peti,” kata Qian.
+
+“Benar,” jawab Fang. “Apa yang dapat kamu pastikan?”
+
+“Dua gerobak kembali. Salah satunya membawa peti kosong. Catatan ini tidak memastikan peti mana yang kosong atau apakah peti ketiga berada di gerobak kedua.”
+
+Zhou mengangguk. “Lanjutkan.”
+
+Qian memeriksa tanda terima sekali lagi. Di bagian bawah terdapat nomor urut dokumen. Nomor itu berakhir dengan angka empat puluh dua, sedangkan catatan penerimaan sebelumnya berakhir dengan angka empat puluh. Ia mengira angka empat puluh satu mungkin merupakan tanda terima peti ketiga, tetapi tidak menemukan nomor itu pada lembar yang tersedia.
+
+“Nomor dokumen empat puluh satu tidak ada di sini,” katanya.
+
+Fang mendekat dan melihat bagian bawah kertas. “Itu temuan yang layak dicatat. Tetapi apakah kamu tahu bahwa nomor empat puluh satu berkaitan dengan pengiriman ini?”
+
+“Tidak. Saya hanya melihat nomor itu tidak ada di antara salinan yang diberikan.”
+
+Zhou meminta petugas mengambil buku penerimaan asli. Beberapa saat kemudian, buku bersampul kain diletakkan di meja. Petugas membuka halaman pada tanggal yang sama. Nomor empat puluh satu tercatat sebagai penerimaan dua gulung kain pembungkus, bukan peti perlengkapan.
+
+Qian menatap baris itu lebih lama.
+
+“Jadi nomor yang hilang tidak berhubungan dengan pengiriman,” katanya.
+
+“Benar,” ujar Zhou. “Kamu menemukan ketidaklengkapan pada salinan, tetapi belum mengetahui maknanya. Kamu tidak salah mencatat apa yang terlihat. Yang keliru adalah jika kamu menjadikan nomor itu petunjuk sebelum memeriksa buku aslinya.”
+
+Qian mengangguk. Ia tidak membantah.
+
+Fang mengambil tanda terima dan menunjuk bagian tanda tangan penerima. “Sekarang perhatikan ini.”
+
+Qian mengamati tulisan di bawah kolom penerima. Bentuk hurufnya mirip dengan tanda tangan pada dokumen lain, tetapi ia tidak dapat memastikan apakah ditulis oleh orang yang sama.
+
+“Apakah tanda tangan ini milik penjaga yang bertugas pada hari itu?” tanya Fang.
+
+“Saya tidak tahu.”
+
+“Bagaimana kamu akan memeriksanya?”
+
+“Meminta daftar petugas jaga atau tanda tangan pembanding.”
+
+Fang mengangguk. “Itu langkah yang tepat.”
+
+Zhou menyimpan satu lembar dokumen. “Tanda terima ini ditandatangani oleh penjaga rumah singgah yang bertugas pada hari pengiriman. Namun, ada satu masalah. Ia mulai bertugas setelah pergantian jaga. Orang yang memeriksa peti ketika gerobak tiba belum tentu orang yang menandatangani penerimaan.”
+
+Qian menelusuri kolom waktu. Ia melihat ada dua catatan: gerobak tiba menjelang pergantian jaga, sedangkan tanda terima ditulis setelahnya. Ia sebelumnya memperhatikan nomor dokumen, tetapi melewatkan perbedaan waktu itu.
+
+“Berarti tanda tangan tersebut hanya membuktikan penerimaan dicatat oleh penjaga berikutnya,” kata Qian. “Belum memastikan siapa yang melihat peti diturunkan.”
+
+“Ya,” jawab Zhou. “Itulah bagian yang harus ditelusuri.”
+
+Fang tidak menutupi kekeliruan Qian. “Kamu memeriksa angka lebih dahulu dan melewatkan hubungan waktu dengan pergantian jaga. Dalam tugas pencatatan, hal seperti itu bisa sama pentingnya dengan jumlah barang.”
+
+Qian menerima koreksi itu. Ia menulis ulang catatannya: tiga peti tercatat keluar; dua peti tercatat diterima; dua gerobak kembali; satu membawa peti kosong; identitas orang yang melihat pembongkaran belum dipastikan. Ia menambahkan sumber setiap keterangan, lalu memberi tanda bahwa hubungan antara peti ketiga dan gerobak yang kembali belum diketahui.
+
+Zhou membaca catatan tersebut.
+
+“Lebih baik. Kamu tidak menyelesaikan persoalan ini, tetapi sekarang orang lain dapat melihat bagian mana yang sudah diperiksa dan bagian mana yang masih kosong.”
+
+Ia menyerahkan catatan itu kepada petugas. “Minta keterangan dari penjaga yang bertugas sebelum pergantian dan pengemudi kedua gerobak. Jangan mengirim orang ke rumah singgah sebelum kita tahu apa yang harus ditanyakan.”
+
+Petugas membawa dokumen keluar.
+
+Zhou lalu beralih pada urusan lain. “Sekarang kita periksa apakah kamu mampu mengikuti perjalanan tanpa menjadi beban tambahan bagi kelompok.”
+
+Ia membawa Qian ke halaman belakang Balai Tugas. Dua petugas telah menyiapkan lintasan pendek yang melewati tangga batu, jalan berkerikil, dan halaman sempit di antara gudang. Tidak ada sasaran latihan atau senjata. Di sisi lintasan terdapat meja kecil dengan papan catatan dan beberapa benda yang harus dicatat setelah dilewati.
+
+“Ini bukan ujian bela diri,” kata Zhou. “Kamu akan berjalan mengikuti Fang. Jangan berlari. Perhatikan tiga tanda yang ditempatkan di sepanjang lintasan. Setelah kembali, sebutkan letak dan keadaan yang kamu lihat. Jika tidak yakin, katakan tidak yakin.”
+
+Fang berjalan lebih dahulu. Qian mengikutinya dengan jarak beberapa langkah.
+
+Pada bagian tangga, sebuah tali tipis terikat pada tiang di sisi kiri. Di jalan berkerikil, ada bekas roda yang melintas menuju gudang. Di halaman sempit, sebuah papan kecil tergeletak miring dekat dinding. Qian melihat semuanya, tetapi tidak berhenti untuk memeriksa.
+
+Mereka kembali ke meja.
+
+“Pertama?” tanya Zhou.
+
+“Tali terikat pada tiang kiri sebelum tangga kedua. Saya tidak tahu apakah tali itu penanda atau hanya pengikat.”
+
+“Kedua?”
+
+“Bekas roda melintasi jalan berkerikil menuju gudang. Ada dua garis yang tampak berbeda, tetapi saya tidak dapat memastikan apakah dibuat oleh gerobak yang sama.”
+
+“Ketiga?”
+
+“Papan kecil tergeletak miring dekat dinding halaman sempit. Saya tidak melihat tulisan atau tanda di permukaannya.”
+
+Zhou menunjuk papan catatan. “Gambarkan letaknya.”
+
+Qian membuat sketsa sederhana. Ia menempatkan tali terlalu dekat dengan ujung tangga. Fang kemudian menunjukkan bahwa tali itu terikat pada tiang sebelum anak tangga kedua, bukan di samping anak tangga. Perbedaan itu kecil, tetapi dapat membuat orang yang membaca catatan mencari di tempat yang keliru.
+
+“Saya salah memperkirakan jaraknya,” kata Qian.
+
+“Ya,” ujar Fang. “Kamu mengingat urutannya, tetapi tidak mengukur letaknya dengan cukup teliti.”
+
+Zhou tidak memperpanjang teguran. “Ulangi lintasan. Kali ini jangan hanya mengingat benda. Perhatikan hubungan benda dengan patokan yang tetap.”
+
+Mereka berjalan sekali lagi. Qian menghitung anak tangga dan memperhatikan jarak tali dari tiang sudut. Ia juga membandingkan bekas roda dengan batu besar di tepi jalan. Pada halaman sempit, ia menyadari papan itu tidak hanya miring; salah satu ujungnya terselip di bawah tumpukan kayu.
+
+Ketika kembali, ia menggambar ulang sketsa. Kali ini posisi tali lebih tepat. Ia tetap tidak dapat memastikan usia bekas roda atau alasan papan diletakkan di sana.
+
+Zhou memeriksa hasilnya. “Kamu memperbaiki kesalahan setelah diberi patokan. Itu berguna. Namun, di jalan, tidak selalu ada kesempatan mengulang.”
+
+Qian mengangguk.
+
+“Berapa lama kamu dapat berjalan sebelum telapakmu mulai sakit?”
+
+“Saya belum pernah mengukur dalam perjalanan panjang.”
+
+“Kalau begitu, kita tidak akan menganggap kamu sanggup menempuh seluruh rute.”
+
+Zhou memanggil tabib yang telah diminta datang untuk pemeriksaan singkat. Tabib itu memeriksa telapak kanan Qian, menekan bagian pangkal ibu jari, lalu meminta Qian membuka dan menutup jari beberapa kali. Qian menahan rasa ngilu ketika tekanan mencapai bagian yang belum pulih sepenuhnya.
+
+“Luka luarnya sudah menutup,” kata tabib, “tetapi jaringan di bawahnya belum kuat untuk menahan beban berulang. Berjalan tanpa membawa muatan masih mungkin. Jangan menggenggam tali penarik, mengangkat peti, atau menahan benturan. Jika nyeri meningkat, hentikan kegiatan dan periksa kembali.”
+
+Zhou bertanya, “Apakah ia boleh mengikuti perjalanan dengan tangan tetap bebas?”
+
+“Untuk perjalanan singkat dengan jeda, mungkin. Saya tidak memberi jaminan untuk perjalanan panjang atau keadaan darurat. Ia tidak boleh ditempatkan sebagai pembawa perlengkapan.”
+
+Tabib menuliskan batas tersebut pada secarik kertas dan menyerahkannya kepada Zhou.
+
+“Dengan pembatasan ini, apakah ia masih dapat menjalankan tugas pencatatan?” tanya Zhou.
+
+“Jika tugasnya hanya menulis dan berjalan ringan, mungkin. Tetapi jangan membuatnya berdiri terlalu lama atau menulis sambil membawa beban.”
+
+Zhou menyimpan keterangan tabib. “Keputusan tetap belum selesai. Saya harus membicarakannya dengan Gu Shouyuan dan Balai Tugas.”
+
+Qian berdiri di sisi meja. Ia tidak bertanya apakah dirinya akan dipilih.
+
+Fang melipat papan catatan. “Jika kamu ikut, jangan menganggap tugasmu sekadar menulis apa yang dilihat. Kamu harus mencatat siapa yang melihat, dari mana ia melihat, dan kapan keterangannya diperoleh. Kamu juga harus siap menerima bahwa catatanmu mungkin tidak lengkap.”
+
+“Saya mengerti.”
+
+“Belum tentu. Tetapi kamu sudah tahu bagian yang harus diperbaiki.”
+
+Zhou meminta Qian kembali ke Balai Pengajaran. Sebelum pergi, ia menyampaikan bahwa catatan hasil pemeriksaan akan diserahkan kepada Gu Shouyuan bersama keterangan tabib. Nama Qian dapat dimasukkan sebagai calon pencatat dengan pembatasan, tetapi persetujuan belum diberikan.
+
+Dalam perjalanan pulang, Qian memikirkan dua kesalahan yang dibuatnya. Ia terlalu cepat memperhatikan nomor dokumen dan melewatkan pergantian jaga. Ia juga mengingat urutan tanda pada lintasan, tetapi keliru menempatkan satu benda. Kedua kesalahan itu tidak besar di halaman latihan. Di jalan yang belum dikenalnya, kesalahan serupa dapat mengubah arah pencarian atau membuat kelompok mempercayai keterangan yang salah.
+
+Ketika sampai di Balai Pengajaran, Han sedang menunggu di dekat rak catatan.
+
+“Bagaimana pemeriksaannya?”
+
+Qian menjelaskan hasil pencocokan dokumen dan uji lintasan. Ia juga menyebut bahwa tabib tidak melarang perjalanan singkat, tetapi melarangnya membawa beban dan menahan benturan.
+
+Han mendengarkan tanpa menyela.
+
+“Apakah kamu menemukan peti ketiga?”
+
+“Tidak.”
+
+“Apakah kamu mengetahui siapa yang menerimanya?”
+
+“Belum. Tanda tangan pada dokumen dibuat setelah pergantian jaga. Orang yang melihat peti diturunkan belum dipastikan.”
+
+“Bagus. Kamu tahu apa yang belum kamu ketahui.”
+
+Han mengambil keterangan tabib dari tangan Qian dan membacanya. “Jika Gu menyetujui, kamu mungkin diberi tugas terbatas. Jangan menganggap itu sebagai pengakuan bahwa kemampuanmu sudah cukup untuk menghadapi semua keadaan.”
+
+“Saya tidak menganggapnya demikian.”
+
+Han mengembalikan kertas itu. “Kita tunggu keputusan resmi.”
+
+Qian kembali ke tempat latihan tanpa pedang. Murid-murid lain telah memulai rangkaian gerak pagi. Ia berdiri di tepi halaman dan memperhatikan sebentar, bukan untuk mencari jurus baru, melainkan untuk memastikan jalur berjalan tetap kosong sebelum kelompok berikutnya masuk.
+
+Kali ini ia tidak menyimpulkan lebih dari yang dilihatnya.
+
+Di Balai Tugas, catatan tentang peti ketiga sedang ditelusuri. Di Balai Pengajaran, laporan mengenai batas tubuhnya akan diteruskan kepada Gu Shouyuan. Dua keputusan berbeda sedang menunggunya: apakah ia layak dipercaya membawa catatan di luar sekte, dan apakah tubuhnya cukup aman untuk menempuh perjalanan itu.
+
+Untuk pertama kalinya, kesempatan keluar dari gerbang tidak hanya bergantung pada keberanian atau keinginannya. Ia harus menerima bahwa orang lain berhak menilai batas yang belum sanggup ia lewati sendiri.
