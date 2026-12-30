@@ -82,11 +82,11 @@ Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih darip
 
 Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia bukan pemimpin sekte dan tidak perlu digambarkan sebagai pendekar paling kuat. Penampilannya mencerminkan kedudukan dan pengalaman: gerakannya hemat, posturnya tegak, dan ia tidak perlu meninggikan suara untuk membuat murid memperhatikannya. Ia tegas, tenang, berintegritas, dan menilai kemampuan melalui pengamatan serta pengujian, bukan pujian kosong.
 
-### Pekerja Tua
+### He Shun — Pekerja Tua Lingjian
 
-**Lelaki lanjut usia dengan tubuh yang telah melemah karena kerja, tetapi masih memiliki kuda-kuda dan kebiasaan bernapas teratur.**
+**Lelaki lanjut usia dengan tubuh yang telah melemah karena kerja, rambut putih yang diikat pendek, bekas luka lama di punggung tangan kiri, tetapi masih memiliki kuda-kuda dan kebiasaan bernapas teratur.**
 
-Nama dan rupa rinci pekerja tua belum dikunci. Ia pernah menjadi pengikut perguruan bela diri kecil ketika muda dan hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
+He Shun pernah menjadi pengikut perguruan bela diri kecil ketika muda. Ia hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Ia berhati-hati karena pernah melihat akibat kesaksian yang berujung pada pembalasan; kepeduliannya kepada Qian tumbuh melalui pertukaran bantuan kecil, bukan rasa iba seketika. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
 
 ### Ma Zhen — Pengawas Budak Lingjian
 
