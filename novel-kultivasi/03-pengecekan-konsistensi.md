@@ -41,7 +41,7 @@ Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tuj
 
 ## 5. Rancangan Era 2 — Audit Struktural Terbuka
 
-Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk audit dan redesain struktural, tetapi prosa Era 2 belum boleh ditulis sebelum struktur penggantinya selesai diperiksa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md` dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama di bawah tidak lagi menjadi instruksi aktif.
+Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk audit dan redesain struktural, tetapi prosa Era 2 belum boleh ditulis sebelum struktur penggantinya selesai diperiksa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama di bawah tidak lagi menjadi instruksi aktif.
 
 - Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda.
 - Qian mempelajari pedang Lingjian dan metode kultivasi dasar melalui pengajaran sah. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
