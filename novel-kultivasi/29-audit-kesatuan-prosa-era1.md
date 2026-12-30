@@ -55,10 +55,10 @@ Pada tahap awal, sepuluh unit yang telah ditulis disusun ulang menjadi lima bab 
 |---|---|---:|---|
 | Bab 1 | Jatah, Beban, dan Pedang | 2.385 | Kehidupan budak, dunia bela diri, pengamatan awal, kecelakaan |
 | Bab 2 | Nama dan Serat yang Disisihkan | 3.133 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
-| Bab 3 | Tanda Merah dan Tongkat Hitam | 2.786 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
+| Bab 3 | Tanda Merah dan Tongkat Hitam | 2.783 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
 | Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.760 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
 | Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.405 | Gu memeriksa dan menguji pengamatan Qian |
-| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.281 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
+| Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.265 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
 | Bab 7 | Keputusan dan Hak untuk Memulai | 2.582 | Keputusan Dewan, pembebasan, dan penerimaan sebagai murid luar |
 
 Angka adalah hitungan draf terbaru saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Bab 7 bertambah setelah penutup diperkuat dengan verifikasi status Qian di pintu tempat tinggal murid luar. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan.
