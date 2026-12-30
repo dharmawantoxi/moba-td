@@ -9,19 +9,30 @@ Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah di
 | Aspek | Keputusan |
 |---|---|
 | Judul | *Langit Kedua* |
-| Skala | 3000+ bab, target ±3400 bab |
+| Skala | Tidak ditentukan; mengikuti kebutuhan alur dan build-up |
 | Panjang bab | 2000–3000 kata per bab |
 | Genre | Tragedi martial arts fantasy, revenge, antihero, cultivation, intrik, dan romance tragis saat Qian dewasa |
 | Nada | Gelap, keras, dan berdarah; kekerasan memiliki sebab-akibat dan konsekuensi |
-| Transisi genre | Wuxia sekitar 1500 bab → xianxia Saptaloka |
+| Transisi genre | Wuxia menuju xianxia Saptaloka hanya ketika build-up cerita matang; tanpa patokan bab |
 | Fase wuxia | Tiongkok klasik fiktif |
 | Fase xianxia | Sanskrit buatan untuk Saptaloka |
-| Dunia atas | Tujuh Langit, pembagian bab fleksibel |
+| Dunia atas | Tujuh Langit sebagai rancangan cakrawala dunia; isi dan durasinya mengikuti cerita |
 | Tokoh utama | Chen Qian, mulai usia 14 tahun |
 | Sifat | Antihero pragmatis yang dibentuk pengalaman; garis moral terus diuji |
 | Pendamping | Mayoritas perjalanan sendiri; guru datang-pergi; romance hanya saat Qian dewasa |
 | Senjata sejati | Pedang; tetap mahir senjata lain dan tangan kosong |
-| Akhir | Tertutup di Langit Ketujuh |
+| Akhir | Penyelesaian tertutup saat konflik utama dan perkembangan karakter telah matang; Langit Ketujuh tetap rancangan arah akhir |
+
+
+## Prinsip Tempo, Build-up, dan Akhir Cerita
+
+- Tidak ada target jumlah bab keseluruhan, target jumlah bab per era, atau jadwal tetap untuk peralihan Wuxia ke Xianxia.
+- Pembagian era dan arc adalah alat bantu pengorganisasian. Rentangnya boleh diperpanjang, dipersingkat, dipecah, digabung, atau disusun ulang jika kebutuhan sebab-akibat dan kematangan cerita menuntutnya.
+- Peristiwa besar tidak boleh terjadi hanya karena roadmap mencapai nomor tertentu. Persiapannya harus terlihat melalui motivasi, informasi, konflik, pilihan, kemampuan, dan konsekuensi yang telah dibangun.
+- Perkembangan kekuatan tidak wajib mengikuti tempo tetap. Qian dapat tertahan, gagal, mundur, mengubah pendekatan, atau berkembang pesat jika penyebabnya meyakinkan dan dampaknya konsisten.
+- Peralihan genre terjadi ketika dunia, skala konflik, kemampuan, misteri, dan perjalanan karakter telah menyediakan landasan yang cukup. Petunjuk xianxia boleh muncul lebih awal, tetapi tidak otomatis berarti genre harus segera berubah.
+- Novel berakhir ketika konflik utama, misteri yang dijanjikan, perkembangan karakter, dan konsekuensi pilihan tokoh memperoleh penyelesaian yang layak. Tidak ada target bab atau tenggat untuk mencapai ending.
+- Roadmap adalah peta yang dapat direvisi, bukan kewajiban untuk memaksa cerita mengikuti angka. Kanon kejadian yang sudah disetujui tetap dijaga sampai ada revisi eksplisit.
 
 ## 2. Premis
 
@@ -100,7 +111,7 @@ Istilah, nama orang, dan nama tempat di Saptaloka memakai bunyi Sanskrit buatan.
 
 ## 6. Sistem Wuxia — 9 Lapis
 
-Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaikan terasa lambat dalam sekitar 1500 bab atau lebih (*nama lapis adalah usulan bible, struktur 9 lapisnya terkunci*):
+Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis adalah kerangka kultivasi dunia fana. Kecepatan kenaikan tidak ditentukan oleh jumlah bab; setiap tahap harus memiliki proses, pengalaman, dan konsekuensi yang cukup (*nama lapis adalah usulan bible, struktur 9 lapisnya terkunci*):
 
 | Lapis | Istilah | Makna |
 |---|---|---|
