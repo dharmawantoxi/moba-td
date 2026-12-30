@@ -324,17 +324,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 
 ## Checklist Era 6 — Pemenang di Dalam Sekte (Bab 221–260)
 
-- [ ] Era 6 memiliki 40 bab berurutan, 221–260.
+- [ ] Era 6 memiliki 40 bab berurutan, 221–260; bila sebab-akibat belum cukup, rentang boleh diperpanjang.
 - [ ] Qian berusia sekitar tujuh belas tahun; tidak ada romance sebelum dewasa.
-- [ ] Luo Tian baru menemui dan memperhatikan Qian secara pribadi setelah final turnamen.
-- [ ] Manual Inti memiliki bagian dasar, hubungan napas-bilah, dan catatan lanjutan dengan izin khusus.
-- [ ] Qian hanya membaca bagian yang diizinkan, di bawah pengawasan; tidak membawa, menyalin, atau mengajarkan naskah.
+- [ ] Luo Tian baru memberi perhatian pribadi kepada Qian setelah final Turnamen Tujuh Sekte.
+- [ ] Hadiah Qian hanya akses terbatas ke bagian Manual Inti yang disetujui; ia tidak boleh membawa, menyalin, atau mengajarkan isi naskah.
+- [ ] Akses Luo ke catatan lanjutan adalah izin berbeda dan memerlukan penilaian kendali tenaga; jangan menggambarkan Qian mendapat akses lanjutan penuh.
 - [ ] Qian tidak langsung memahami atau menguasai metode Manual Inti. Ketidakcocokan aliran tenaga tidak membuatnya langsung mengidentifikasi Jaringan Meridian Tiga Arus.
-- [ ] Han Zhenyu dan Gu Shouyuan memberi nasihat sesuai pengetahuan dan kewenangan mereka; tidak ada yang tiba-tiba mengetahui struktur meridian Qian.
-- [ ] Qian tetap aktif: latihan, evaluasi, tugas lapangan, pertarungan, dan keputusan taktis mengubah kemampuannya.
-- [ ] Kemenangan Qian tidak membuatnya mengalahkan Xu Cheng atau Luo Tian secara otomatis. Kesenjangan pengalaman, tenaga, dan teknik tetap terlihat.
-- [ ] Luo Tian mengajukan akses lanjutan melalui jalur resmi; penundaan memiliki alasan penilaian yang jelas.
-- [ ] Pemimpin sekte tetap dingin dan berpihak pada kepentingan sekte serta putranya secara bertahap, bukan langsung melakukan kejahatan terbuka.
-- [ ] Tetua Wei Jingshan diperkenalkan dan profilnya konsisten. Ia menjaga catatan izin, waktu, bagian manual, pendamping, dan pengembalian.
-- [ ] Sistem penjagaan tidak dibuat lalai. Setiap manipulasi pada Era 7 harus punya pelaku, kewenangan, bantuan, dan celah yang telah ditanam.
+- [ ] Qian tetap mengalami kegagalan, kekalahan, luka, dan konsekuensi saat menerapkan prinsip napas-bilah.
+- [ ] Han Zhenyu, Gu Shouyuan, dan Wei Jingshan bertindak sesuai pengetahuan serta kewenangan masing-masing.
+- [ ] Wei Jingshan menjaga ruang Manual Inti dengan catatan lebih dari satu pihak; izin, waktu, bagian naskah, pendamping, dan pengembalian diperiksa silang.
+- [ ] Penjagaan koridor, pengesahan izin, dan pengawasan ruang baca merupakan kewenangan berbeda; murid tidak otomatis mengetahui jadwal dan akses petugas.
+- [ ] Kesalahan pencatatan kecil dapat terjadi, tetapi diselesaikan dengan pemeriksaan catatan dan kesaksian. Jangan membuat satu orang dapat mengubah seluruh bukti.
+- [ ] Luo mengajukan permohonan resmi, gagal dalam penilaian, dan mengalami rasa tersaingi melalui peristiwa konkret; jangan membuatnya langsung menjadi penjahat terbuka.
+- [ ] Pemimpin Sekte tetap memiliki kepentingan dan bias keluarga, tetapi belum melakukan kejahatan terbuka atau mengorbankan Qian pada Era 6.
 - [ ] Era 6 berakhir tanpa pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, atau pelarian Qian.
+- [ ] Era 7 harus menjelaskan bantuan orang dalam, kepentingan mereka, akses fisik dan administratif, kematian Wei, manipulasi catatan, saksi palsu, serta alasan bukti dipercaya meskipun ada sistem pemeriksaan berlapis.
