@@ -379,87 +379,25 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 
 
 
-## 15. Checklist Arc Pembuka Era 8 (Bab 331–370)
+## 15. Gerbang Audit Ulang Era 8 — Struktur Terbuka
 
-- [ ] Qian memulai Era 8 setelah dantian hancur permanen pada Bab 322 dan pertemuan awal dengan Xie San pada Bab 330.
-- [ ] Qian tidak memiliki cadangan qi yang dapat digunakan, tidak berkultivasi normal, dan tidak memakai teknik yang membutuhkan qi.
-- [ ] Prioritas awal adalah menghentikan pendarahan, bertahan hidup, menjaga meridian, dan menghindari pengejar; bukan langsung membangun jaringan baru.
-- [ ] Xie San memberi petunjuk terputus-putus. Hubungan mereka belum langsung menjadi guru-murid dan Qian tidak mempercayainya begitu saja.
-- [ ] Bai Shulan hanya menstabilkan luka dan jalur meridian yang masih dapat ditangani. Ia tidak memulihkan dantian atau mengenali struktur bawaan Qian.
-- [ ] Catatan pengobatan lama hanya memberi petunjuk tentang kerusakan jalur dan aliran balik; bukan manual Jaringan Simpul.
-- [ ] Percobaan napas awal gagal dan menimbulkan akibat. Tidak ada Simpul Arus yang terbentuk sampai fondasi, sumber pengetahuan, dan kestabilan meridian cukup.
-- [ ] Pertarungan Qian menggunakan tubuh, pedang, medan, dan taktik; ia dapat kalah, terluka, atau harus melarikan diri.
-- [ ] Pedang Eksekusi adalah senjata fisik, tidak memilih Qian, tidak menyembuhkan, dan tidak menyimpan qi.
-- [ ] Pada akhir Bab 370, Qian belum membentuk Simpul Arus dan belum kembali menggunakan qi dalam pertarungan.
-- [ ] Usia Qian harus konsisten dengan durasi cerita. Romance tetap dilarang sebelum kedewasaan dinyatakan jelas dalam naskah.
+Checklist ini menggantikan checklist lama per arc Bab 331–530. Nomor bab dan hasil perkembangan lama tidak lagi menjadi kewajiban.
 
-
-## 16. Checklist Arc Kedua Era 8 (Bab 371–410)
-
-- [ ] Qian menuju Qingshi berdasarkan petunjuk yang benar-benar ia peroleh, bukan pengetahuan tiba-tiba.
-- [ ] Lu Wenxiu adalah tabib meridian, bukan pendekar mahakuasa, guru rahasia, atau pemulih dantian.
-- [ ] Lu hanya mengenali kerusakan yang dapat diperiksa. Ia tidak mengidentifikasi Jaringan Meridian Tiga Arus atau mengetahui sejarahnya.
-- [ ] Pengetahuan Qian berasal dari petunjuk Devan, pemeriksaan/bagan umum Lu, dan eksperimen sendiri; ketiganya tidak saling menggantikan.
-- [ ] Bagan meridian adalah pengetahuan pengobatan umum, bukan teknik eksklusif atau manual kultivasi.
-- [ ] Bahan spiritual hanya membantu penguatan jaringan meridian; bukan sumber qi atau obat pemulih dantian.
-- [ ] Qian kalah dari Huo Cheng dalam bentrokan langsung karena tidak memiliki qi. Ia mundur dengan taktik, bukan tiba-tiba mengungguli lawan.
-- [ ] Percobaan pertama dan kedua gagal; percobaan berikutnya juga memiliki risiko nyata dan konsekuensi.
-- [ ] Simpul Arus pertama baru berhasil pada Bab 410 dan hanya menampung qi sangat sedikit untuk waktu singkat.
-- [ ] Pada akhir Bab 410 Qian belum memiliki jaringan penghubung, tidak dapat melepaskan serangan qi, dan belum mampu memakai teknik lama secara normal.
-- [ ] Dantian tetap hancur permanen. Tidak ada dantian kedua.
-- [ ] Usia Qian dan lama perjalanan harus dicatat dalam naskah. Tidak ada romance sebelum dewasa.
-
-
-## 17. Checklist Arc Ketiga Era 8 (Bab 411–450)
-
-- [ ] Simpul pertama diuji dalam gerak dan pertarungan; kapasitas, durasi, waktu aktivasi, dan biaya qi tetap kecil.
-- [ ] Qian tidak langsung menyalurkan qi ke pedang atau seluruh tubuh.
-- [ ] Penggunaan simpul pertama terbaca oleh lawan dan tidak cukup untuk mengalahkan pengguna qi yang lebih kuat.
-- [ ] Konflik Yanshi muncul dari kontrak pengawalan dan perampasan muatan, bukan konspirasi Luo Tian.
-- [ ] Qian kalah atau mundur dari bentrokan langsung dengan Guo Biao; ia selamat melalui taktik, medan, dan bantuan sementara.
-- [ ] Ma Lianyu, Wei Shun, dan Guo Biao memiliki fungsi, pengetahuan, serta batas yang jelas.
-- [ ] Simpul kedua berhasil pada Bab 440 dan simpul ketiga pada Bab 446 setelah percobaan dan pemulihan.
-- [ ] Tiga simpul belum otomatis menjadi jaringan. Hubungan pertama hanya berhasil sebagian pada Bab 449–450.
-- [ ] Pada akhir Bab 450, hanya dua simpul yang memiliki hubungan awal; simpul ketiga belum tersambung.
-- [ ] Qian belum mencapai Lian Luo. Ia masih pada Kai Xuan dengan prototipe jalur penghubung.
-- [ ] Tidak ada dantian kedua, serangan qi jarak jauh, atau pemulihan kemampuan lama.
-- [ ] Lu Wenxiu tidak menjadi guru tetap dan tidak mengetahui struktur bawaan Qian.
-- [ ] Tidak ada romance sebelum Qian dewasa; durasi perjalanan dan usia dicatat.
-
-
-## 18. Checklist Arc Keempat Era 8 (Bab 451–490)
-
-- [ ] Tiga simpul yang terbentuk pada Bab 410, 440, dan 446 menjadi dasar; tidak ada penambahan simpul baru.
-- [ ] Qian tidak langsung mampu menghubungkan ketiga simpul dalam gerak atau pertarungan.
-- [ ] Getar Nadi diperkenalkan sebagai teknik umum dari buku terbuka, bukan teknik eksklusif perguruan.
-- [ ] Sumber pengetahuan Qian tentang nama dan prinsip Getar Nadi dijelaskan; pengamatan tidak memberinya penguasaan teknik.
-- [ ] Jiang Huai menggunakan penggaris besi sebagai penghantar getaran; kontak dan hantaran berulang adalah syarat penting.
-- [ ] Qian terluka dan mengalami kegagalan saat jalur penghubung terganggu.
-- [ ] Qian menemukan cara mengubah sudut, memutus kontak, dan mengalihkan urutan aliran tanpa menyalin Getar Nadi.
-- [ ] Du Shiqi hanya menjelaskan sifat logam dan hantaran getaran, bukan jaringan qi.
-- [ ] Kemenangan Qian atas Jiang Huai mahal dan didapat melalui taktik serta pemanfaatan medan.
-- [ ] Bab 490 mencapai Lian Luo: tiga simpul terhubung dalam rangkaian pendek, dapat diulang saat bergerak dan menghadapi gangguan sedang.
-- [ ] Jaringan masih kecil, kapasitas rendah, dan tidak tahan gangguan berat atau kerusakan sambungan.
-- [ ] Qian belum mencapai Fen Zhi, belum memiliki 18 simpul, belum dapat membagi qi simultan, dan tidak memiliki serangan qi eksternal.
-- [ ] Dantian tetap hancur permanen; tidak ada pemulihan kemampuan lama atau dantian kedua.
-- [ ] Durasi perjalanan, pemulihan, dan usia Qian dicatat. Tidak ada romance sebelum dewasa.
-
-
-## 19. Checklist Arc Kelima Era 8 (Bab 491–530)
-
-- [ ] Lian Luo diuji dalam pertarungan; rangkaian qi berurutan terbukti terlambat untuk menguatkan kaki dan lengan secara bersamaan.
-- [ ] Tiga simpul awal baru diklasifikasikan sebagai simpul inti setelah Qian menguji fungsi penyangganya; tidak diasumsikan sejak pembentukan.
-- [ ] Qian memperoleh Serat Nadi Biru melalui konflik dan pekerjaan di Lembah Nadi Biru; bahan bukan sumber qi atau obat pemulih dantian.
-- [ ] Meng Zhen memiliki motif kerja dan pembagian hasil yang jelas; bukan penyelamat atau guru Qian.
-- [ ] Qin Zhaowu memiliki motif perebutan jalur dan bahan; tidak terhubung dengan Luo Tian.
-- [ ] Simpul Cabang pertama untuk lengan pedang dibentuk pada Bab 520 melalui proses dan bahan yang telah diperkenalkan.
-- [ ] Simpul Cabang kedua untuk tungkai dibentuk pada Bab 526; tidak terjadi seketika saat bertarung.
-- [ ] Pembagian qi bersamaan ke lengan dan tungkai baru berhasil singkat pada Bab 527–529 dan mengurangi kapasitas di masing-masing cabang.
-- [ ] Fen Zhi Bab 530 hanya tahap awal dengan dua dari enam Simpul Cabang.
-- [ ] Qian belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan tidak memiliki serangan qi eksternal.
-- [ ] Kemenangan akhir bergantung pada pembagian qi singkat, taktik, medan, serta bantuan kelompok; bukan tenaga mentah Qian.
-- [ ] Dantian tetap hancur permanen; tidak ada dantian kedua atau pemulihan ajaib.
-- [ ] Durasi pemulihan, perjalanan, dan usia Qian dicatat; tidak ada romance sebelum dewasa.
+- [ ] Dantian Qian tetap hancur permanen; tidak ada pemulihan dantian lama atau dantian kedua.
+- [ ] Qian memulai pascapelarian tanpa cadangan qi yang dapat digunakan; kemampuan fisik, luka, pedang, dan taktik harus terlihat.
+- [ ] Xie San, Bai Shulan, dan Lu Wenxiu hanya mengetahui hal yang dapat mereka periksa atau alami; tidak ada yang memberi jawaban lengkap.
+- [ ] Pengejaran dan konflik tidak mengulang bentrokan kecil dengan fungsi sama. Setiap set-piece mengubah risiko, hubungan, atau arah perjalanan.
+- [ ] Konflik utama bukan sekadar pekerjaan pengawalan, perebutan bahan, pemalak jalan, atau misi klinik.
+- [ ] Tokoh dan kelompok Jianghu memiliki agenda sendiri, termasuk ketika Qian tidak hadir.
+- [ ] Qian terlibat karena tujuan, kepentingan, kesalahan, atau pilihan sendiri; ia bukan hanya mengikuti tugas orang lain.
+- [ ] Setiap arc menawarkan struktur konflik dan pengalaman pertarungan yang berbeda.
+- [ ] Pengetahuan kultivasi memiliki sumber yang jelas; tidak ada tokoh yang langsung mengenali struktur Meridian Tiga Arus tanpa bukti.
+- [ ] Sistem pascadantian tidak diperlakukan sebagai dantian kedua atau kumpulan wadah qi mini.
+- [ ] Rancangan Sirkulasi Tanpa Pusat masih berupa hipotesis kerja; mekanisme penarikan, pemurnian, pemeliharaan, dan kehilangan qi harus diuji sebelum menjadi ketetapan.
+- [ ] Tidak ada jumlah simpul, enam jenjang kematangan, atau tanggal pencapaian yang wajib dipenuhi.
+- [ ] Kenaikan kemampuan boleh tertunda, berubah bentuk, gagal, atau tidak terjadi dalam satu arc.
+- [ ] Usia Qian dan durasi perjalanan konsisten; tidak ada romance sebelum ia dewasa.
+- [ ] Setelah struktur konflik baru disetujui, sinkronkan Bible, roadmap, sistem kultivasi, peta teknik, profil tokoh, dan checklist.
 
 
 ## 20. Gerbang Build-up dan Perubahan Roadmap
