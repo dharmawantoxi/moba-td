@@ -16,7 +16,7 @@ Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pe
 
 ### Era 1: Budak di Bawah Pedang Lingjian
 
-**Status: rancangan dramatik dan draf lima bab pembuka telah selesai diuji.** Struktur 35 bab lama ditarik dari jalur aktif. Lima bab pembuka telah disunting dan dinilai melalui pembacaan independen; nilai kerja terakhir 7,4/10. Draf belum kanon dan menunggu persetujuan pengguna. Rancangan serta hasil pengujian ada di [Rancangan Final Kerja Era 1](./12-redesain-era1.md), [Uji Kelayakan](./13-uji-kelayakan-era1.md), dan [Audit Prosa](./15-audit-prosa-era1.md). Tidak ada jumlah bab yang ditetapkan.
+**Status: draf prosa tujuh bab kerja telah terbentuk, belum kanon.** Struktur 35 bab lama ditarik dari jalur aktif. Prototipe lima bab dan nilai 7,4/10 telah disisihkan sebagai bahan serta penilaian historis. Versi kerja terbaru berada di [18-prosa-revisi-era1.md](./18-prosa-revisi-era1.md); lima koreksi dramatik telah diterapkan dan audit kesatuan, bahasa, kesinambungan mikro, serta simulasi pembacaan tercatat pada dokumen 32–34. Draf masih memerlukan penyuntingan selektif dan, bila memungkinkan, uji baca manusia. Era 2 tetap tertutup sampai Era 1 disetujui pengguna. Tidak ada jumlah bab yang ditetapkan.
 
 Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan kerja → Ma Zhen membalas dan menimpakan kesalahan → Qian mencari saksi dan bukti → pekerja tua menentukan apakah bersaksi → bentrokan di area latihan membuat persoalan sampai ke Balai Pengajaran → Gu menguji dan menyelidiki → pengajuan pembebasan ditentang → Qian dibebaskan dan diterima sebagai murid luar.
 
