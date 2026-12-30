@@ -603,6 +603,8 @@ Pemuda itu mengatupkan rahang. “Dia membantah perintah.”
 
 “Dia pekerja. Urusan disiplin pekerja bukan wewenangmu.”
 
+Instruktur itu menoleh kepada murid tersebut. “Setelah latihan, datang ke Balai Pengajaran dan berikan keterangan.”
+
 Instruktur itu memberi isyarat kepada pengawas kerja untuk membawa para pekerja keluar dari lapangan. Ia tidak memuji Qian atau menanyakan kemampuannya. Perhatiannya kembali kepada murid yang sedang berlatih.
 
 Qian dibantu pekerja tua untuk berdiri. Kakinya gemetar. Ia tidak mampu menegakkan tubuh sepenuhnya.
@@ -1105,10 +1107,6 @@ Pemimpin Sekte menatap Gu. “Mengapa kamu bersedia menjamin pengawasannya?”
 
 “Pembebasannya tetap berlaku. Ia harus mencari penghidupan sendiri.”
 
-Liang mengajukan satu keberatan terakhir. “Jika dibebaskan, siapa yang menggantikan pekerjaannya?”
-
-“Balai Urusan Dalam dapat mengatur pengganti dari tenaga kerja yang tersedia,” jawab Pemimpin Sekte. “Kekurangan satu pekerja bukan alasan yang cukup untuk menahan seseorang yang telah memenuhi pertimbangan khusus.”
-
 Pemimpin Sekte meminta lima tetua menyampaikan pendapat. Dua tetua mendukung pembebasan dan penilaian calon murid. Dua lainnya menolak karena khawatir keputusan itu menjadi preseden. Tetua kelima bersedia mendukung jika pembebasan tidak disertai hak istimewa sebelum Qian lulus penilaian. Pemimpin Sekte menyatakan dukungan dengan syarat yang sama.
 
 Pemungutan suara dilakukan. Empat suara mendukung pembebasan dengan syarat, dua menolak.
@@ -1125,7 +1123,7 @@ Setelah sidang, seorang petugas membawa Qian ke Balai Urusan Dalam. Ia diminta m
 
 “Mulai hari ini, kamu bukan lagi budak Lingjian,” kata petugas itu. “Namun sampai penilaian selesai, kamu tidak memiliki kedudukan sebagai murid. Tempat tinggalmu akan dipindahkan ke ruang calon murid sementara.”
 
-Qian membaca namanya pada lembar itu. Ia tidak pernah memiliki dokumen yang menyatakan dirinya bebas. Kini ada satu lembar yang mengubah statusnya, tetapi tidak menghapus sepuluh tahun yang telah berlalu.
+Qian membaca namanya pada lembar itu. Sepuluh tahun hidupnya tidak berubah, tetapi statusnya kini tercatat berbeda.
 
 Ia keluar dari Balai Urusan Dalam dengan tangan kosong selain surat tersebut.
 
