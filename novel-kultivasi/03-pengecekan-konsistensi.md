@@ -9,7 +9,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - Naskah prosa Era 1 telah membentuk tujuh bab kerja, tetapi belum dinyatakan lolos audit dan belum menjadi kanon. Struktur 35 bab lama telah ditarik dari jalur aktif; gunakan peta adegan `17-peta-urutan-adegan-terperinci-era1.md` dan audit terbaru `32-audit-kesatuan-final-era1-tujuh-bab.md`.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
 
-## 2. Fakta Kanon Era 1
+## 2. Fakta Kerja Era 1 (Draf Belum Kanon)
 
 | Unsur | Fakta yang terkunci |
 |---|---|
