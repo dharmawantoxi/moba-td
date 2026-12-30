@@ -1,6 +1,6 @@
 # Audit Struktur Era 1–3 — Langit Kedua
 
-**Status:** Era 1 (Bab 1–35) dan Era 2 (Bab 36–75) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 (Bab 76–120) masih menunggu revisi outline. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
+**Status:** Era 1 (Bab 1–35) dan Era 2 (Bab 36–75) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 (Bab 76–120) telah direvisi pada tingkat outline dan diselaraskan dengan dokumen pendamping. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
 
@@ -55,37 +55,41 @@ Temuan audit Era 1 telah ditindaklanjuti dalam roadmap. Perubahan utama: konflik
 ### Hasil akhir Era 2 yang harus dipertahankan
 Qian menguasai dasar pedang Lingjian dan kendali qi dasar, tetapi belum menjadi pendekar unggul. Ia memiliki pengalaman duel, pertarungan kelompok, cedera, dan keputusan hidup-mati. Ia mulai dikenal secara terbatas, dengan reputasi yang tidak sepenuhnya baik. Rangkaian tiga langkahnya masih bersyarat dan mudah dipatahkan. Ia belum mengetahui struktur meridiannya, belum mengembangkan metode kultivasi sendiri, dan belum memiliki ambisi matang untuk menjadi pendekar terkuat.
 
-## Era 3 — Bab 76–120: memasuki Jianghu lebih luas
+## Era 3 — Bab 76–120: konflik Qinghe dan pembentukan teknik pribadi
 
-### Yang sudah kuat
-- Konflik pengiriman hilang, manual perguruan kecil, dan perdagangan gelap sudah dirancang sebagai satu jaringan lokal.
-- Aturan sumber pengetahuan dan pewarisan teknik sudah jauh lebih ketat.
-- Qian dapat kalah, salah membaca, mengalami cedera, dan menang melalui kerja sama atau medan.
-- Tiga Langkah Pemutus Irama mulai memperoleh identitas dan kelemahan.
+**Status: outline direvisi dan diselaraskan dengan roadmap, Bible, panduan tokoh, peta teknik, serta daftar konsistensi.** Naskah bab belum ditulis ulang.
 
-### Masalah yang ditemukan
-1. Bab 76–92 memuat beberapa pertemuan dan serangan berurutan dengan pengguna tombak, belati, tongkat, telapak, serta rantai. Tanpa satu tujuan konflik yang berkembang, bagian ini berisiko terasa seperti katalog lawan.
-2. Bab 93–105 menahan Qian pada konflik manual dan pemulihan dalam rentang panjang. Taruhannya perlu meningkat dari perebutan barang menjadi konflik kepentingan perguruan, pengkhianatan, dan keselamatan orang.
-3. Bab 106–111 membentuk teknik pribadi, tetapi kaitan teknik dengan pengalaman sebelumnya harus lebih kuat. Qian tidak boleh tiba-tiba menemukan jurus baru hanya karena beberapa kali bertarung.
-4. Bab 112–120 mengarah ke rumah lelang dan jaringan perdagangan, tetapi hubungan antara manual yang hilang, perantara, kelompok penyerang, dan tawaran pekerjaan harus dibuktikan melalui petunjuk konkret.
-5. Dua bakat Qian belum saling bersinggungan dalam pengalaman nyata. Pengamatan gerak sudah dominan; keunikan sirkulasi qi belum memberi gejala cerita.
-6. Perubahan motivasi pada Bab 120 masih abstrak. Keinginan memperoleh kekuatan perlu lahir dari kerugian spesifik dan pilihan yang ia sesali atau tidak ia sesali.
+### Temuan audit
+1. Bab 76–92 sebelumnya memperkenalkan banyak pengguna senjata dan bentrokan yang tidak selalu mengubah arah konflik. Bagian awal terasa seperti parade lawan.
+2. Hubungan antara pengiriman hilang, manual perguruan, perpecahan internal, dan rumah lelang belum memiliki rantai sebab-akibat yang cukup tegas.
+3. Konflik manual berlangsung terlalu lama tanpa perubahan posisi atau kepentingan tokoh yang cukup jelas.
+4. Cedera Bab 101 dan pemulihan belum cukup mengubah kemampuan Qian dalam beberapa bab berikutnya.
+5. Perkembangan Tiga Langkah Pemutus Irama berisiko terasa seperti teknik yang muncul karena Qian telah mengamati banyak lawan, bukan hasil dari kegagalan spesifik.
+6. Tawaran perantara pada Bab 114 perlu memiliki pemicu yang dapat dilihat dan didengar langsung.
+7. Petunjuk tentang Jaringan Meridian Tiga Arus harus tetap samar; tabib tidak boleh mengenali struktur langka itu secara mendadak.
 
-### Arah revisi yang disarankan
-- Ubah bagian awal menjadi rangkaian satu perjalanan dan satu konflik, bukan parade senjata. Setiap lawan harus menghalangi tujuan, melindungi sesuatu, atau mengungkap satu bagian jaringan.
-- Perjelas siapa yang mengirim barang, siapa yang menghilangkannya, mengapa manual ikut diperebutkan, dan apa yang didapat tiap pihak.
-- Jadikan cedera Bab 101 berdampak pada cara Qian bergerak dan bertarung setelah pulih; pemulihan fantasi boleh mempercepat penyembuhan, tetapi tidak menghapus konsekuensi.
-- Bentuk Tiga Langkah Pemutus Irama dari masalah yang berulang: perubahan ritme, distribusi tenaga, pijakan, dan reaksi lawan. Bab 108–111 harus berisi pengujian dan revisi yang jelas, bukan sekadar penamaan.
-- Sisipkan petunjuk pertama tentang pola qi Qian melalui pemeriksaan tabib atau catatan yang tidak lengkap. Petunjuk hanya menunjukkan kejanggalan, bukan mengidentifikasi struktur atau memberi metode kultivasi baru.
-- Akhiri Era 3 dengan kerugian dan keputusan konkret yang menjelaskan mengapa Qian menerima pekerjaan/perjalanan berikutnya pada Bab 121. Keinginan memperoleh kekuatan harus muncul dari pengalaman itu, bukan pidato mendadak.
+### Perubahan yang diterapkan
+- Seluruh konflik disatukan: pengalihan muatan → peti Perguruan Batu Sela → perpecahan perguruan → pencurian manual oleh mantan murid yang memiliki akses sah → kerja sama dengan broker He Shun → penjualan melalui rumah lelang.
+- He Shun hanya broker lokal yang mengambil keuntungan dari perpecahan dan dokumen pengiriman palsu, bukan pengendali organisasi besar.
+- Duan He memiliki motif yang dapat dipahami terkait ketidakadilan pembagian sumber daya, tetapi tindakannya mencuri manual, mengalihkan muatan, dan mengorbankan pengangkut tetap menjadi tanggung jawabnya.
+- Jumlah bentrokan utama dipadatkan menjadi penyergapan jalur, pengepungan perguruan, bentrokan dengan Duan, dan kekacauan rumah lelang. Senjata muncul sesuai fungsi dan karakter, bukan sebagai daftar demonstrasi.
+- Cedera Qian dipindahkan ke Bab 97 dan menjadi patah tulang rusuk serta cedera lengan. Bab 98–100 khusus menangani perawatan dan pemulihan; Qian tidak langsung kembali bertarung penuh.
+- Tiga Langkah Pemutus Irama berkembang dari prototipe Era 2 yang gagal menghadapi Duan. Qian mengubah teknik agar tidak memaksa tiga gerakan tetap dan tidak bergantung pada respons lawan yang diharapkan. Uji pertama berhasil terbatas pada Bab 110; teknik tetap gagal menghadapi pengguna tombak yang menjaga jarak pada Bab 117.
+- Tawaran He Shun pada Bab 114 dipicu oleh komentar Qian yang terdengar langsung tentang perbedaan ilustrasi manual dan gerakan Duan yang pernah ia saksikan. He Shun bertanya langsung; ia tidak mengetahui bakat Qian secara ajaib.
+- Shen Yao mendeteksi respons qi tidak seragam setelah cedera dan menunjukkan catatan lama yang terpotong pada Bab 119. Tidak ada identifikasi Jaringan Meridian Tiga Arus atau pemberian metode kultivasi baru.
+- Akhir Era 3 memberikan kerugian nyata: muatan tidak kembali, seorang pengawal karavan tewas, Tang Mu kehilangan peluang kontrak, Qian gagal memperoleh imbalan yang dijanjikan, dan He Shun menghilang. Keinginan Qian memperoleh kekuatan lebih besar tumbuh dari pengalaman itu.
+- Era 3 berakhir di Qinghe sehingga Era 4 dapat dimulai dengan perjalanan pulang menuju Lingjian, sesuai arah outline Era 4.
+
+### Hasil akhir Era 3 yang harus dipertahankan
+Qian telah menciptakan teknik pribadi pertamanya yang bernama, Tiga Langkah Pemutus Irama, tetapi teknik itu masih eksperimental dan memiliki kelemahan jelas. Ia memperoleh pengalaman Jianghu yang lebih luas, mengalami kekalahan dan cedera berat, serta mulai menginginkan kekuatan lebih besar. Ia belum memahami Jaringan Meridian Tiga Arus, belum membangun Sirkulasi Tiga Arus, dan belum bercita-cita menjadi pendekar terkuat.
 
 ## Urutan revisi sebelum menulis naskah
 
-1. Revisi outline Era 1: padatkan pengulangan, tanamkan dua bakat, dan kuatkan aksi awal.
-2. Revisi outline Era 2: variasikan fungsi latihan/pertarungan dan tanamkan ketidakcocokan metode Lingjian.
-3. Revisi outline Era 3: satukan konflik, perjelas kausalitas jaringan, dan hubungkan dua bakat Qian.
-4. Perbarui panduan tokoh Era 3 dan peta teknik sesuai hasil revisi.
-5. Setelah outline disetujui, tulis ulang naskah Bab 1 dan lanjut berurutan. Jangan menganggap naskah lama otomatis kanon.
+1. Revisi outline Era 1: selesai.
+2. Revisi outline Era 2: selesai.
+3. Revisi outline Era 3: selesai; konflik Qinghe, perkembangan teknik pribadi, dan petunjuk meridian telah diselaraskan.
+4. Panduan tokoh Era 3, peta teknik, Bible, dan daftar konsistensi telah diperbarui.
+5. Tahap berikutnya adalah meninjau hasil outline Era 3, lalu menyiapkan penulisan ulang naskah Bab 1 secara berurutan setelah struktur disetujui. Jangan menganggap naskah lama otomatis kanon.
 
 ## Batas yang tidak boleh berubah saat revisi
 - Qian mulai usia 14 tahun; dibeli Lingjian sekitar usia empat tahun; tidak ingat keluarga atau asal-usul.
