@@ -343,7 +343,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 
 ## Checklist Era 7 — Pedang Eksekusi (Bab 261–330)
 
-- [ ] Era 7 memiliki 70 bab berurutan, 261–330. Jangan memaksa Era 8 dimulai pada Bab 321.
+- [ ] Era 7 memiliki 70 bab berurutan, 261–330. Awal Era 8 mengikuti Bab 331; jangan memakai lagi nomor awal lama.
 - [ ] Luo baru mulai memperhatikan Qian setelah final Turnamen Tujuh Sekte pada Bab 220.
 - [ ] Luo lulus penilaian ulang dan memperoleh akses terbatas ke catatan lanjutan; ia tetap tidak memiliki hak membawa atau menyalin Manual Inti.
 - [ ] Zhao Wenliang hanya mengubah salinan administrasi dan mengatur dokumen pemeriksaan; ia tidak memiliki kunci ruang naskah.
