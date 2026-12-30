@@ -324,3 +324,160 @@ Untuk pertama kalinya sejak kecelakaan, Qian melihat bahwa ia tidak bisa menyele
 Qian menyelipkan potongan tali ke dalam kain di pinggangnya.
 
 Ia belum memiliki cara untuk memaksa mereka bicara. Ia hanya bisa memastikan bahwa bukti yang ada tidak hilang sebelum kesempatan berikutnya datang.
+
+
+---
+
+## Adegan lanjutan: Orang yang Melihat
+
+Qian menunggu sampai pergantian kerja sebelum mendekati pemuda yang tadi berdiri di dekat roda. Pemuda itu bertubuh kurus, rambutnya dicukur tidak rata, dan ada bekas luka bakar kecil di sisi leher. Sejak pagi ia menghindari tatapan Qian.
+
+Pemuda itu sedang mengikat karung kain di belakang gudang. Qian berhenti beberapa langkah darinya.
+
+“Kamu melihat tali itu sebelum kereta ditarik?”
+
+Pemuda itu mengencangkan ikatan. “Saya tidak tahu apa yang kamu bicarakan.”
+
+“Kamu berdiri di dekat roda.”
+
+“Saya hanya bekerja.”
+
+“Ma Zhen menyuruh mereka terus menarik setelah pekerja tua memperingatkan.”
+
+Pemuda itu akhirnya menoleh. Matanya bergerak ke arah pintu gudang sebelum kembali kepada Qian.
+
+“Jangan libatkan saya.”
+
+“Saya belum meminta kamu melakukan apa pun.”
+
+“Kamu sudah melakukannya dengan datang ke sini.”
+
+Pemuda itu mengangkat karung dan berjalan melewati Qian. Ia tidak berlari, tetapi langkahnya semakin cepat.
+
+Qian tidak mengejar. Ia tahu pemuda itu takut. Memaksanya bicara di tempat terbuka hanya akan membuatnya semakin menjauh.
+
+Ia kembali ke gudang untuk mengambil potongan tali yang disimpannya. Tali itu sudah tidak ada.
+
+Qian memeriksa tumpukan kayu, lalu mencari di sekitar kereta. Tidak ditemukan. Seseorang telah mengambilnya.
+
+Ia baru saja berdiri ketika suara Ma Zhen terdengar dari belakang.
+
+“Kamu kehilangan sesuatu?”
+
+Ma Zhen berdiri di pintu gudang. Tongkat kayu hitamnya berada di tangan kanan. Dua pekerja yang sedang mengangkut keranjang segera menyingkir.
+
+“Potongan tali,” jawab Qian.
+
+“Untuk apa?”
+
+“Bagian itu sudah aus sebelum kereta bergerak.”
+
+Ma Zhen masuk. Ia berjalan mengitari kereta yang rusak, lalu berhenti di depan Qian.
+
+“Kamu masih belum mengerti. Kerusakan itu terjadi karena kamu mengubah penyangga.”
+
+“Talinya sudah rusak.”
+
+“Siapa yang mengajarimu memeriksa tali?”
+
+“Saya melihatnya.”
+
+Ma Zhen mengayunkan tongkat ke arah kereta. Ujung kayu menghantam sisi roda dan menimbulkan bunyi keras.
+
+“Kamu melihat terlalu banyak untuk seorang budak.”
+
+Qian tidak menjawab. Ia mengamati tangan kanan Ma Zhen, posisi kaki, dan jarak di antara mereka. Tongkat itu cukup panjang untuk menjangkau tubuhnya sebelum ia bisa mendekat.
+
+Ma Zhen mengangkat tongkat.
+
+“Mulai sekarang, kamu bekerja di gudang belakang. Tidak ada lagi tugas di dekat halaman latihan. Kalau ada yang bertanya, katakan bahwa kamu dipindahkan karena merusak perlengkapan.”
+
+“Itu bukan keputusan petugas.”
+
+“Petugas mencatat laporan saya. Mereka tidak akan datang setiap kali saya mengatur pekerjaan.”
+
+Ma Zhen memukul.
+
+Qian bergerak ke kanan. Ia terlambat. Ujung tongkat menghantam lengan kirinya, tepat di bawah bahu yang sudah cedera. Rasa sakit membuat jari-jarinya terbuka. Ia mundur dan menabrak tumpukan keranjang.
+
+Ma Zhen maju satu langkah. Tongkat kembali bergerak, kali ini menyapu ke arah lutut.
+
+Qian menarik kaki ke belakang. Ujung tongkat menghantam keranjang di sampingnya hingga anyamannya pecah. Qian mengambil keranjang itu dan mengangkatnya di depan tubuh. Bukan untuk menyerang, melainkan menahan jarak.
+
+“Letakkan.”
+
+Qian tidak bergerak.
+
+Ma Zhen menendang bagian bawah keranjang. Anyamannya terlepas. Sebelum Qian sempat mundur, tongkat menghantam rusuk kanannya. Napasnya terputus. Ia jatuh pada satu lutut.
+
+Ma Zhen menekan ujung tongkat ke bahu Qian.
+
+“Kamu akan mengatakan kepada petugas bahwa kamu salah memasang ganjal. Kamu akan berhenti mencari saksi. Kalau saya mendengar kamu bertanya lagi, pekerja tua itu yang akan menerima hukuman berikutnya.”
+
+Qian menahan napas yang terasa sakit. Ia dapat mencoba meraih tongkat, tetapi jaraknya terlalu jauh dan lengan kirinya tidak sanggup mengangkat beban. Jika ia bergerak, Ma Zhen bisa memukul kepalanya.
+
+“Dengar?”
+
+Qian mengangguk sekali.
+
+Ma Zhen menarik tongkatnya. “Bagus. Kembali bekerja.”
+
+Ia pergi tanpa tergesa.
+
+Qian tetap berlutut sampai rasa sakit di rusuknya sedikit berkurang. Ia tidak menang, tidak mendapatkan potongan tali, dan sekarang Ma Zhen mengancam pekerja tua secara langsung. Pemindahan ke gudang belakang juga akan menjauhkannya dari orang-orang yang melihat kecelakaan.
+
+Seorang pekerja yang sedang menyusun keranjang pura-pura tidak melihat. Qian bangkit dengan bertumpu pada tangan kanan. Setiap tarikan napas terasa menusuk di rusuk.
+
+Ia baru memahami bahwa Ma Zhen tidak perlu membuat semua orang percaya pada laporannya. Cukup membuat mereka takut untuk membantah.
+
+Menjelang akhir giliran kerja, Qian ditempatkan di gudang belakang seperti yang diperintahkan Ma Zhen. Di sana ia harus memilah perlengkapan rusak dan membawa potongan kayu ke tempat pembakaran. Pekerjaan itu lebih sepi, jauh dari halaman dan kelompok pemindahan.
+
+Pekerja tua datang membawa satu keranjang berisi tali bekas. Ia melihat cara Qian menahan sisi tubuhnya.
+
+“Dia memukulmu lagi.”
+
+Qian mengambil keranjang. “Dia bilang akan menghukummu kalau saya terus mencari saksi.”
+
+“Jadi kamu akan berhenti?”
+
+Qian tidak menjawab.
+
+Pekerja tua meletakkan keranjang di lantai. “Kamu tidak tahu apa yang pernah terjadi pada orang yang bersaksi melawan pengawas.”
+
+“Tidak.”
+
+“Saya pernah melihat seorang pekerja dibuang dari tempat tinggalnya setelah menuduh pengawas mencuri jatah. Tidak ada yang menerima dia. Beberapa hari kemudian, orang menemukannya di luar gerbang dalam keadaan mati. Saya tidak tahu siapa yang membunuhnya. Saya hanya tahu tidak seorang pun mau menanyakan.”
+
+Qian menatap lelaki itu. “Itu sebabnya kamu diam?”
+
+“Itu salah satu alasannya.”
+
+“Dan alasan lainnya?”
+
+Pekerja tua tidak menjawab. Ia mengambil tali bekas dan mulai memilahnya. Jemarinya berhenti pada bagian yang seratnya terurai.
+
+“Waktu kereta itu bergerak, saya sudah mengatakan rodanya miring,” katanya. “Saya juga mendengar Ma Zhen menyuruh mereka menarik.”
+
+Qian menunggu.
+
+“Saya tidak akan bersaksi hanya karena kamu memintanya.”
+
+“Saya tidak akan memaksa.”
+
+“Kalau saya bicara, bukan untuk menyelamatkanmu. Saya bicara karena saya tidak mau namaku dimasukkan ke dalam laporan yang menyatakan saya membiarkan orang lain celaka.”
+
+Lelaki tua meletakkan tali itu kembali. “Kalau petugas memanggil saya, saya akan mengatakan apa yang saya dengar. Saya tidak akan menambahkan apa pun.”
+
+Qian mengangguk. Itu bukan janji bahwa lelaki itu akan berdiri di sisinya dalam semua perkara. Ia hanya bersedia menceritakan satu kejadian yang dilihat dan didengarnya sendiri.
+
+“Terima kasih,” kata Qian.
+
+“Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
+
+Pekerja tua mengangkat keranjangnya dan pergi.
+
+Qian kembali memilah kayu. Ia masih harus menghadapi pemindahan tugas, luka di bahu dan rusuk, serta tuduhan yang belum dicabut. Namun kini ada satu orang yang bersedia menyebutkan perintah Ma Zhen jika diminta memberi keterangan.
+
+Itu belum cukup untuk membebaskannya.
+
+Tetapi untuk pertama kalinya, Ma Zhen tidak sepenuhnya mengendalikan apa yang akan dikatakan semua orang.
