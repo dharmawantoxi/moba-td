@@ -1,0 +1,114 @@
+# Redesain Era 8 — Langit Kedua
+
+## Status Keputusan
+
+Audit ini menggantikan outline Era 8 lama Bab 331–530 yang terdiri dari lima arc pembentukan simpul. Outline lama tidak lagi menjadi jalur cerita aktif. Jika ada naskah prosa dari rentang tersebut, evaluasi setiap bagian secara terpisah; jangan otomatis menghapus seluruh naskah atau menganggapnya wajib dipertahankan.
+
+Dantian Qian tetap hancur permanen. Tidak ada pemulihan dantian lama atau dantian kedua. Yang dibatalkan adalah pola cerita dan mekanisme peningkatan pascadantian yang terlalu terikat pada jumlah simpul, jenjang, bahan, dan nomor bab.
+
+## 1. Diagnosis Pola Monoton
+
+Lima arc lama menggunakan pola yang terlalu mirip: Qian mengalami keterbatasan atau cedera; mencari tabib, bahan, pekerjaan, atau informasi; bertemu kelompok lokal yang menguasai jalan, muatan, obat, tambang, atau bahan; mengamati teknik lawan dan menguji jaringan meridian; lalu konflik berakhir dengan kemunduran/kemenangan dan peningkatan simpul atau jenjang.
+
+Pola ini sendiri tidak salah. Masalahnya adalah pengulangan lima kali berturut-turut membuat pembaca dapat menebak fungsi arc sebelum konflik berkembang. Dunia Jianghu terasa sebagai rangkaian misi sampingan yang mengantar Qian ke level kultivasi berikutnya.
+
+## 2. Audit Lima Arc Lama
+
+| Arc lama | Yang masih bernilai | Yang harus dipangkas atau ditarik |
+|---|---|---|
+| Bab 331–370 — Darah yang Belum Kering | Dampak penghancuran dantian, kondisi Qian sebagai buronan, Pedang Eksekusi, Xie San yang tidak stabil, perawatan awal Bai Shulan, satu pilihan antihero yang bermakna. | Terlalu banyak pengejaran kecil, pengumpulan bahan obat, bentrokan kecil, dan percobaan gagal yang mengulang fakta bahwa Qian tidak memiliki qi. Empat puluh bab tidak perlu dipertahankan. |
+| Bab 371–410 — Persimpangan yang Bertahan | Lu Wenxiu sebagai tabib meridian yang membatasi pengetahuannya; diagnosis bahwa dantian tidak dapat dipulihkan; Qian menggabungkan pengetahuan dari sumber berbeda. | Rutinitas klinik, pekerjaan gudang, pemalakan obat, gudang kapur, pengawalan tambang, dan bahan penguat sebagai syarat wajib. Huo Cheng tidak perlu menjadi antagonis lokal. Simpul pertama tidak wajib terbentuk pada Bab 410. |
+| Bab 411–450 — Tiga Simpul, Satu Jalur | Qian merasakan perbedaan antara membaca serangan dan memiliki kemampuan fisik/qi untuk menahannya; keterbatasan pertarungan tanpa dantian. | Karavan, Guo Biao, pencarian bahan, dan target simpul kedua/ketiga. Jangan membangun arc hanya untuk menambah wadah qi. |
+| Bab 451–490 — Jalur yang Diguncang | Getar Nadi sebagai contoh teknik umum yang dapat mengganggu aliran tenaga; pelajaran bahwa teknik lawan memiliki syarat dan kelemahan. | Jiang Huai dan pemerasan pos sebagai konflik utama sepanjang arc; latihan sambungan berulang; Lian Luo pada nomor bab tetap. Getar Nadi dapat muncul sebagai satu tantangan, bukan seluruh plot. |
+| Bab 491–530 — Cabang yang Belum Seimbang | Gagasan bahwa pertarungan memerlukan distribusi tenaga yang lebih kompleks daripada satu aliran berurutan. | Lembah Nadi Biru, Serat Nadi Biru, kelompok Meng Zhen dan Qin Zhaowu, perebutan bahan, dua Simpul Cabang, dan Fen Zhi Bab 530 sebagai kewajiban. |
+
+## 3. Keputusan atas Tokoh dan Unsur Lama
+
+- **Xie San/Devan:** dipertahankan. Ia sumber petunjuk yang terputus-putus dan memiliki agenda serta misteri sendiri. Jangan menjadikannya guru yang menetap dan menyelesaikan masalah Qian.
+- **Bai Shulan:** dapat dipertahankan untuk perawatan awal dan satu catatan terbatas. Ia tidak perlu muncul berulang kali.
+- **Lu Wenxiu:** dapat dipertahankan sebagai tabib yang membantu diagnosis, menjelaskan batas anatomi, dan menguji kondisi. Ia bukan guru kultivasi atau pusat plot.
+- **Huo Cheng, Guo Biao, Jiang Huai, Meng Zhen, Qin Zhaowu:** tidak lagi menjadi tokoh wajib. Gunakan kembali hanya jika peran mereka cocok dengan konflik baru.
+- **Ma Lianyu, Wei Shun, Han Deyi, Du Shiqi:** juga tidak wajib. Jangan mempertahankan mereka hanya karena profilnya sudah ditulis.
+- **Serat Nadi Biru dan Lembah Nadi Biru:** bukan bahan atau lokasi wajib. Jika bahan spiritual baru dibutuhkan, ia harus memiliki fungsi lebih menarik daripada sekadar membuka simpul.
+- **Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, Sanliu Tongtian:** tidak lagi menjadi jenjang wajib. Nama-nama tersebut dapat diarsipkan atau digunakan kembali hanya jika sistem baru benar-benar membutuhkannya.
+
+## 4. Rekomendasi Sistem Pascadantian
+
+### Hentikan tangga 18 simpul
+
+Susunan 3 Simpul Inti, 6 Simpul Cabang, 9 Simpul Silang dan enam jenjang kematangan memberi kesan bahwa cerita harus mengumpulkan komponen satu per satu. Itu mendorong konflik dibuat demi kenaikan tahap. Sistem ini sebaiknya tidak dipakai lagi sebagai rancangan aktif.
+
+### Uji Sirkulasi Tanpa Pusat
+
+Nama kerja yang direkomendasikan adalah **Sirkulasi Tanpa Pusat**. Ini bukan dantian baru dan bukan penyimpanan qi di banyak titik kecil.
+
+- **Aliran Inti:** menjaga satu siklus sirkulasi yang berkesinambungan melalui jalur meridian.
+- **Aliran Cabang:** mengarahkan sebagian aliran ke anggota tubuh atau senjata sesuai kebutuhan.
+- **Aliran Silang:** mengalihkan, membagi, atau menyatukan jalur ketika aliran utama terganggu.
+- **Persimpangan meridian:** bila perlu diperkuat, fungsinya mengatur dan menghubungkan arus, bukan menyimpan qi seperti wadah.
+- **Keterbatasan awal:** aliran sangat kecil, hanya dapat dipertahankan sebentar, memerlukan konsentrasi dan ritme napas, mudah putus oleh gangguan, serta tidak dapat langsung dilepaskan sebagai serangan jarak jauh.
+- **Biaya:** mempertahankan sirkulasi menguras tenaga dan perhatian. Jika aliran diputus, qi yang belum terpakai dapat tercerai atau kembali menekan jalur. Qian tidak dapat mengisi ulang secara instan.
+- **Perkembangan:** bukan jumlah simpul atau nama tingkat, melainkan kemampuan nyata yang diperoleh melalui konflik: mempertahankan arus saat bergerak, mengubah jalur, membagi tenaga, menggabungkan aliran, dan pada tingkat yang sesuai melepaskan qi.
+
+### Pertanyaan mekanisme yang harus dijawab sebelum sistem disahkan
+
+1. Bagaimana Qian menarik dan memurnikan qi tanpa dantian?
+2. Bagian mana dari siklus yang menstabilkan energi, dan mengapa tidak menjadi dantian kedua?
+3. Apakah qi terus bergerak atau dapat bertahan sesaat ketika aliran berhenti?
+4. Apa akibat jika jalur utama terputus, dan bagaimana Aliran Cabang/Silang dapat menyelamatkan atau justru memperburuk keadaan?
+5. Bagaimana sistem ini berkembang dari wuxia ke xianxia tanpa mengganti aturan secara mendadak?
+
+Jangan menetapkan nama teknik atau tahap baru sebelum pertanyaan ini memiliki jawaban yang konsisten dan dramatis.
+
+## 5. Struktur Cerita Pengganti
+
+Struktur berikut adalah arah dramatik, bukan pembagian bab atau panjang arc.
+
+### A. Pelarian dan Harga Sebuah Nama
+
+Fokus pada akibat hukuman, luka, hilangnya dantian, Pedang Eksekusi, dan status Qian sebagai buronan. Narasi resmi Lingjian tentang pencurian serta pembunuhan mulai menyebar. Qian harus menyadari bahwa ia bukan hanya dikejar orang bersenjata; reputasinya juga sedang dihancurkan.
+
+Pilih satu rangkaian pengejaran yang intens dan memiliki konsekuensi. Hindari tiga atau empat bentrokan kecil yang hanya menunjukkan ia belum memiliki qi. Xie San datang-pergi sesuai kondisi mentalnya; perpisahan mereka harus mengubah pilihan Qian.
+
+### B. Kota yang Menjual Nama
+
+Qian mencari tempat aman dan informasi. Lu Wenxiu dapat memeriksa tubuhnya dan memastikan batas kerusakan, tetapi klinik tidak menjadi panggung utama puluhan bab.
+
+Konflik utama bergerak melalui perdagangan informasi buronan dan kepentingan faksi Jianghu. Seseorang dapat memanfaatkan hadiah atas kepala Qian untuk menyingkirkan rival; pihak lain mungkin ingin menangkapnya hidup-hidup karena mengetahui sesuatu tentang Lingjian. Qian tidak boleh langsung mengetahui siapa yang mengatur semuanya. Ia harus menyelidiki melalui tindakan, kesalahan, dan risiko.
+
+### C. Konflik yang Tidak Bisa Diselesaikan dengan Satu Tebasan
+
+Bangun satu konflik besar yang melibatkan beberapa tokoh dengan tujuan mandiri. Qian masuk karena kepentingannya sendiri—perlindungan, identitas, informasi, atau kesempatan memperoleh sesuatu—lalu menemukan bahwa pihak yang ia manfaatkan juga sedang memanfaatkannya.
+
+Konflik harus menghasilkan perubahan hubungan, keputusan yang tidak dapat ditarik kembali, dan pertarungan dengan persoalan taktis berbeda. Qian dapat menang dalam satu bentrokan tetapi kalah dalam tujuan yang lebih besar. Jangan menjadikan semua lawan sebagai pemalak atau perampok.
+
+### D. Cara Hidup Tanpa Dantian
+
+Penelitian kultivasi menjadi jalur kedua yang berkembang ketika cerita membutuhkannya. Pengetahuan berasal dari pengalaman Lingjian, petunjuk Devan, pemeriksaan tabib, catatan, dan eksperimen Qian. Tidak satu sumber pun memberi jawaban lengkap.
+
+Keberhasilan pertama harus muncul dari masalah konkret yang telah dibangun, bukan karena sebuah arc perlu ditutup dengan peningkatan tahap. Qian boleh lama tidak memperoleh kemampuan baru, asalkan ia berkembang dalam strategi, hubungan, reputasi, atau pemahaman dunia.
+
+### E. Jianghu yang Lebih Luas
+
+Tokoh dan kelompok lain bergerak tanpa menunggu Qian. Konflik antarsekte, keluarga, organisasi, pendekar pengembara, dan kekuatan wilayah harus memiliki sebab serta agenda sendiri. Dendam terhadap Luo Tian tetap ada, tetapi tidak boleh menjadi satu-satunya alasan setiap perjalanan.
+
+## 6. Prinsip Tempo dan Variasi
+
+- Jangan menetapkan panjang arc sebelum konflik dan konsekuensinya jelas.
+- Jangan menulis bab hanya untuk mengulang keterbatasan Qian yang sudah dipahami pembaca.
+- Jangan mengulang formula pekerjaan → kelompok lokal → pertarungan → bahan → peningkatan kemampuan.
+- Setiap pertarungan harus menguji sesuatu yang berbeda: jarak, jumlah lawan, medan, tipu daya, kecepatan, teknik, atau keputusan moral.
+- Setiap kemenangan harus mengubah sesuatu; setiap kekalahan harus memaksa pilihan baru.
+- Qian bukan pusat semua peristiwa. Faksi lain harus mengambil keputusan yang mengubah dunia.
+- Jangan mempercepat xianxia hanya karena Devan berasal dari Saptaloka. Wuxia tetap menjadi dunia yang harus dieksplorasi sampai konflik dan misterinya matang.
+
+## 7. Langkah Kerja Berikutnya
+
+Sebelum membuat outline bab baru:
+1. Putuskan mekanisme Sirkulasi Tanpa Pusat melalui pengujian logika, bukan langsung mengesahkannya.
+2. Rancang konflik utama pertama di Jianghu dan pihak-pihak yang terlibat.
+3. Tentukan agenda, rahasia, kelemahan, dan hubungan tokoh utama konflik tersebut.
+4. Susun akibat dari pilihan Qian dan perubahan reputasinya.
+5. Baru pecah menjadi bab dengan panjang fleksibel.
+
+Kesimpulan: Qian tidak harus melanjutkan dari Fen Zhi. Status kultivasi aktif setelah Bab 330 perlu dirancang ulang dari keadaan dantian hancur dan pengalaman yang benar-benar dipertahankan. Cerita baru dimulai dari kebutuhan dramatik, bukan dari angka Bab 530.
