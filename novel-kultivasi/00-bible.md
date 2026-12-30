@@ -239,7 +239,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 6. **Era 6, Bab 221–260:** Qian kembali ke Lingjian, menggunakan hak akses Manual Inti, dan menghadapi perubahan hubungan serta tekanan di dalam sekte. Luo Tian mengembangkan kecemburuan dan mulai mencari jalan memperoleh pengakuan serta akses; belum ada pencurian atau pembunuhan.
 7. **Era 7, Bab 261–330:** Luo Tian membangun akses dan bantuan orang dalam, mencuri Manual Inti, membunuh Tetua Penjaga Manual, dan memanfaatkan catatan akses Qian serta saksi palsu untuk memfitnahnya. Dantian Qian dihancurkan permanen pada Bab 322; ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San/Devan pada Bab 330.
 8. **Era 8, mulai Bab 331:** Pengembaraan dan kebangkitan Qian. Ia menjaga meridian, mempelajari petunjuk Devan, lalu membangun Jaringan Simpul Tiga Arus secara bertahap. Pembangunan sistem baru tidak selesai seketika.
-8. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
+9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
 Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
@@ -272,8 +272,8 @@ Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tid
 - **Nama asli dari Saptaloka:** **Devan** (Sanskrit).
 - **Siapa dia:** Kultivator jatuh buronan dari Saptaloka yang kultivasinya hancur sebagian. Buronannya terkait misteri segel Saptaloka (*usulan bible: ia melarikan diri setelah membantu/meretakkan segel antar-lapis, dan Saptaloka memburunya karena ia tahu asal-usul susunan tujuh langit*).
 - **Kondisi mental:** Rusak setelah jatuh dari langit. Bicara dan perilakunya tidak menentu; ia bisa brilian sesaat lalu hilang akal.
-- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan, dalam rangkaian peristiwa setelah Turnamen Tujuh Sekte. Nomor bab pastinya belum dikunci.
-- **Peran setelah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Karena itu Qian tetap berjalan sendirian.
+- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan, dalam rangkaian peristiwa setelah Turnamen Tujuh Sekte. Pertemuan pertama berlangsung pada Bab 330, setelah Qian keluar dari wilayah Lingjian.
+- **Peran setelah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Pertemuan awal tidak langsung membentuk hubungan guru-murid; Qian tetap curiga dan harus menilai sendiri apakah petunjuk Devan dapat dipercaya.
 - **Ajaran:** **Napas xianxia yang terdegradasi**, disesuaikan agar tubuh wuxia Qian yang dantiannya hancur bisa bangkit dan mendaki jianghu lagi.
 - **Fungsi jangka panjang:** Suara dan ingatan ajarannya menemani Qian sampai puncak wuxia, lalu menjadi benih transisi ke Saptaloka. Kebenaran Devan adalah salah satu misteri utama yang ditutup di Langit Ketujuh.
 
