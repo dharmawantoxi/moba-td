@@ -81,7 +81,7 @@ Hitungan kata setelah penyuntingan dialog:
 - Bab 1: 2.401
 - Bab 2: 3.131
 - Bab 3: 2.786
-- Bab 4: 2.677
+- Bab 4: 2.742
 - Bab 5: 2.419
 - Bab 6: 2.281
 - Bab 7: 2.593
