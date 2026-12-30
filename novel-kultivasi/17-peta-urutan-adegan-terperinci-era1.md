@@ -355,3 +355,5 @@ Draf prosa baru telah dimulai dalam `18-prosa-revisi-era1.md`:
 Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audit-prosa-revisi-era1-bab2.md`. Kedua bab dipertahankan sebagai draf kerja, bukan naskah final. Bab 3 harus mengembangkan pencarian bukti, tekanan kerja, dan konsekuensi sosial tanpa menghadirkan Gu terlalu cepat atau mengulang ancaman yang sama.
 
 - Bab 3 — Serat yang Disisihkan: Qian mencari informasi tentang tali, menukar jatah untuk keterangan yang belum dapat dijadikan kesaksian, dan melihat Ma Zhen menekan Deng melalui penugasan kerja. Audit: `21-audit-prosa-revisi-era1-bab3.md`.
+
+- Bab 4 — Tanda Merah: Qian menemukan potongan tali bertanda kapur merah, menyerahkannya kepada petugas tanpa membuka identitas sumber, sementara Deng menanggung akibat penugasan di lereng timur. Audit: `22-audit-prosa-revisi-era1-bab4.md`.
