@@ -4,7 +4,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 ## 1. Status Kanon dan Naskah
 
-- Draf prosa Era 1 terbaru kini memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`. Lima koreksi utama dari audit kesatuan telah diterapkan. Dialog Bab 2–3 dan deliberasi Gu–Han Bab 6 juga telah disunting; pembacaan ulang penuh pascapenyuntingan telah dilakukan dan draf belum kanon. Era 2 tetap tertutup sampai pengguna menyetujui Era 1. Era 3 dan seterusnya tetap berupa rancangan revisable yang tidak boleh mengalahkan kebutuhan revisi fondasi.
+- Draf prosa Era 1 terbaru memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`. Koreksi struktural, penyuntingan dialog, pemadatan deliberasi Gu–Han, dan satu putaran penyuntingan bahasa akhir telah diterapkan. Audit terbaru tercatat dalam `36-audit-penyuntingan-bahasa-akhir-era1.md`. Draf belum kanon dan belum diuji pembaca manusia independen; Era 2 tetap tertutup sampai pengguna menyetujui Era 1. Era 3 dan seterusnya tetap berupa rancangan revisable yang tidak boleh mengalahkan kebutuhan revisi fondasi.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
 - Naskah prosa Era 1 telah membentuk tujuh bab kerja, tetapi belum dinyatakan lolos audit dan belum menjadi kanon. Struktur 35 bab lama telah ditarik dari jalur aktif; gunakan peta adegan `17-peta-urutan-adegan-terperinci-era1.md` dan audit terbaru `32-audit-kesatuan-final-era1-tujuh-bab.md`.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
