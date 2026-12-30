@@ -1,6 +1,6 @@
-# Audit Struktur Era 1–4 — Langit Kedua
+# Audit Struktur Era 1–5 — Langit Kedua
 
-**Status:** Era 1–4 (Bab 1–180) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta dokumen pendamping. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
+**Status:** Era 1–5 (Bab 1–220) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta dokumen pendamping. Era 6–8 telah dipisahkan sebagai tahapan pascaturnamen agar pengkhianatan dan kebangkitan Qian memiliki ruang yang cukup. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
 
@@ -131,3 +131,33 @@ Qian telah menciptakan teknik pribadi pertamanya yang bernama, Tiga Langkah Pemu
 
 ### Hasil akhir Era 4 yang harus dipertahankan
 Qian kembali ke Lingjian setelah menyelesaikan konflik wilayah, lolos seleksi sebagai wakil kelima berdasarkan penilaian gabungan, dan berangkat ke Turnamen Tujuh Sekte. Ia telah mengembangkan beberapa prototipe teknik yang saling melengkapi, tetapi belum memiliki aliran bela diri matang atau metode kultivasi pribadi. Ia belum mengetahui bahwa Luo Tian menginginkan Manual Inti dan belum menarik perhatian pribadi Luo Tian. Shen Qingyuan hanya dikenal dari laporan dan terlihat dari kejauhan pada Bab 180; belum ada interaksi sebelum turnamen.
+
+
+## Audit Era 5 — Bab 181–220: Turnamen Tujuh Sekte
+
+**Status: outline rinci disusun dan disinkronkan.**
+
+### Temuan dan keputusan
+1. Rancangan 30 bab sebelumnya terlalu padat jika sekaligus memuat turnamen, kemenangan Qian, pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pertemuan Xie San.
+2. Kemenangan atas Shen Qingyuan hanya cukup untuk memicu perhatian pribadi Luo Tian. Kemenangan itu tidak otomatis memberi Luo Tian waktu, akses, bantuan, atau alasan yang matang untuk melakukan kejahatan besar pada bab berikutnya.
+3. Turnamen membutuhkan lawan beragam yang menguji persoalan taktis berbeda, bukan parade senjata atau duel tanpa konsekuensi.
+4. Hadiah Manual Inti harus tetap berupa hak akses terbatas dan diawasi. Akses dicatat, tetapi tidak memberi Qian hak menyalin atau membawa manual keluar.
+
+### Perubahan yang diterapkan
+- Era 5 diperpanjang menjadi 40 bab, Bab 181–220.
+- Turnamen regional memiliki tujuh delegasi dan 35 peserta. Enam peserta berperingkat awal terendah menjalani tiga pertandingan pendahuluan untuk melengkapi bagan 32 besar.
+- Qian menjalani enam pertandingan: rantai, tongkat, dua bilah, telapak, tombak, dan pedang Shen Qingyuan. Setiap pertarungan menguji jarak, garis tengah, ritme, pijakan, atau keputusan yang berbeda.
+- Cedera Qian dan pemulihannya memengaruhi pertandingan berikutnya. Kemenangan final bukan hasil jurus baru, melainkan gabungan pengalaman, pengamatan, keputusan, dan perubahan rencana.
+- Luo Tian baru memperhatikan Qian setelah final dan pengumuman hadiah pada Bab 220. Ia belum melakukan pencurian atau pembunuhan.
+
+## Audit Kronologi Pascaturnamen — Era 6–8
+
+### Masalah yang ditemukan
+Pengkhianatan, pembunuhan Tetua Penjaga Manual, fitnah, penghancuran dantian, pelarian, dan pertemuan Xie San sebelumnya diletakkan segera setelah turnamen tanpa ruang yang cukup untuk membangun kecemburuan Luo Tian, kesempatan melakukan kejahatan, tata cara penjagaan, bukti palsu, atau kegagalan pembelaan Qian.
+
+### Keputusan revisi
+- **Era 6, Bab 221–260 — Pemenang di Dalam Sekte:** Qian menjalani hadiah Manual Inti, hubungan di Lingjian berubah, dan Luo Tian membangun kecemburuan serta mencari jalan memperoleh pengakuan. Tidak ada pencurian atau pembunuhan pada era ini.
+- **Era 7, Bab 261–320 — Pedang Eksekusi:** Luo Tian menyiapkan akses dan bantuan, mencuri Manual Inti, membunuh Tetua Penjaga Manual, menyusun fitnah dengan catatan akses Qian dan saksi palsu, lalu mendorong hukuman sekte. Dantian Qian dihancurkan permanen setelah proses tuduhan dan keputusan. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San setelah pelarian.
+- **Era 8, mulai Bab 321 — Pengembaraan dan Kebangkitan:** Qian menjaga meridian dan membangun Jaringan Simpul Tiga Arus melalui proses panjang. Devan tidak menyembuhkan atau memberi metode lengkap secara instan.
+
+Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, motivasi, atau konsekuensi belum cukup. Nomor bab tidak boleh mengalahkan kebutuhan sebab-akibat cerita.
