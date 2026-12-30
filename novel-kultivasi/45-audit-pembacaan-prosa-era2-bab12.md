@@ -4,7 +4,7 @@
 
 ## Putusan pembaca
 
-**Nilai sementara: 8,0/10. Layak dipertahankan sebagai draf, dengan satu penyuntingan pemadatan sebelum bab dianggap matang.**
+**Nilai sementara: 8,0/10. Layak dipertahankan sebagai draf setelah pemadatan ringan diterapkan.**
 
 Saya akan melanjutkan membaca. Bab ini memenuhi janji Bab 11: Qian akhirnya menguji pengamatan terhadap gerak orang lain yang tidak mengikuti pola buatannya. Ia memperoleh keberhasilan kecil yang dapat dipercaya, tetapi dua kali terpancing oleh gerak yang tidak diteruskan dan sekali terlambat menghadapi perubahan tempo. Hasil latihan tidak mengubahnya menjadi petarung yang unggul.
 
@@ -34,13 +34,9 @@ Saya akan melanjutkan membaca. Bab ini memenuhi janji Bab 11: Qian akhirnya meng
 - Qian tidak menguasai teknik atau jurus baru dan tidak memperoleh peningkatan qi.
 - Tidak ada kontradiksi baru terhadap struktur Era 2 yang telah diaudit.
 
-## Rekomendasi penyuntingan
+## Penyuntingan yang diterapkan
 
-Sebelum bab dikunci, lakukan satu pemadatan ringan pada dua bagian:
-- Kurangi satu pengulangan penjelasan setelah Qian terpancing oleh gerak bahu.
-- Padatkan penutup agar satu kesimpulan utama—pengamatan adalah pembacaan atas perubahan yang benar-benar terjadi, bukan ramalan pasti—cukup disampaikan sekali.
-
-Jangan menambah duel, senjata, atau bahaya buatan untuk memperbesar bab. Panjang sekitar 1.300 kata masih dapat diterima bila fungsi adegannya selesai dan tidak dipanjangkan dengan repetisi. Namun, bila bab berikutnya juga pendek dan statis, evaluasi ulang ritme rangkaian Bab 11–13 sebagai satu kesatuan.
+Dua pengulangan telah dipadatkan: penjelasan setelah Qian terpancing oleh gerak bahu kini lebih langsung, dan penutup menyampaikan batas hasil latihan satu kali tanpa mengulang kesimpulan yang sama dalam beberapa paragraf. Tidak ditambahkan duel, senjata, atau bahaya buatan. Panjang bab tetap sekitar 1.300 kata; itu dapat diterima karena fungsi adegannya selesai dan tidak perlu dipanjangkan dengan repetisi. Jika bab berikutnya juga pendek dan statis, evaluasi ulang ritme rangkaian Bab 11–13 sebagai satu kesatuan.
 
 ## Arahan bab berikutnya
 
