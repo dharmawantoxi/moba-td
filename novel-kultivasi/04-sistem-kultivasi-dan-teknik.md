@@ -291,3 +291,8 @@ Urutan besar berikut terkunci, tetapi nomor bab setelah Turnamen Tujuh Sekte bel
 - Pertarungan harus sinematik, jelas koreografinya, intens, dan sesuai skala martial arts fantasy.
 - Cedera dan pemulihan mengikuti sistem tabib serta metode fantasi yang berlaku.
 - Tidak ada kekuatan tanpa proses, tetapi potensi Qian tidak boleh dikecilkan demi realisme sehari-hari.
+
+
+## 10. Peta Perkembangan Teknik per Era
+
+Urutan kemunculan, sumber pengetahuan, prototipe, kegagalan, revisi, syarat kultivasi, dan bentuk matang setiap teknik diatur dalam [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md). Dokumen itu menjadi acuan saat menentukan kapan teknik diperkenalkan dan kapan boleh digunakan. Rancangan Era 4 dan detail teknik Turnamen Era 5 tetap mengikuti status outline masing-masing; jangan menganggap nomor bab teknik sebagai kanon sebelum outline terkait disetujui.
