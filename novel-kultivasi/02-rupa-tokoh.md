@@ -310,3 +310,22 @@ Wei Shun adalah pengawal karavan berpengalaman menjaga gerobak dan melawan peram
 **Laki-laki sekitar empat puluh satu tahun, bahu lebar, jari kelingking kiri hilang, dan menggunakan golok kait.**
 
 Guo Biao memimpin kelompok perampas yang mengincar karavan di jalur Yanshi. Ia menggunakan tenaga dalam untuk memperkuat tarikan dan benturan senjata, tetapi bukan tokoh besar Jianghu atau bagian dari konspirasi Luo Tian. Ia mengalahkan Qian dalam bentrokan langsung karena perbedaan tenaga dan pengalaman. Ia mundur ketika medan dan susunan karavan membuat risiko kehilangan anak buah lebih besar daripada hasil rampasan.
+
+
+## Jiang Huai — Pengawal Kelompok Pemeras Jalur
+
+**Laki-laki sekitar tiga puluh tujuh tahun, bertubuh liat, berjanggut pendek, dengan bagian atas telinga kiri terpotong. Ia membawa penggaris besi pendek.**
+
+Jiang Huai bekerja sebagai penagih dan pengawal kelompok pemeras yang menguasai sebuah pos lintasan menuju Shuanghe. Ia mempelajari Getar Nadi dari buku latihan umum yang dijual di pasar bela diri; teknik itu bukan warisan perguruan atau rahasia keluarga. Ia menyalurkan getaran qi melalui kontak senjata atau sentuhan dekat, terutama untuk mengganggu kendali dan aliran tenaga lawan. Penggaris besinya dibuat agar getaran lebih mudah diteruskan, bukan senjata pusaka. Tekniknya memerlukan kontak dan hantaran berulang; perubahan sudut, pemutusan kontak, serta pengalihan jalur dapat mengurangi dampaknya. Ia bukan tokoh besar Jianghu dan tidak memiliki hubungan dengan Luo Tian.
+
+## Du Shiqi — Pandai Besi Shuanghe
+
+**Laki-laki sekitar enam puluh tahun, bahu bungkuk, rambut abu-abu dipotong pendek, dan dua jari tangan kanan kaku.**
+
+Du Shiqi mengelola bengkel kecil di Shuanghe. Ia memahami sifat logam, bentuk bilah, dan cara gagang atau senjata dapat meneruskan getaran. Ia tidak memahami jaringan qi Qian dan tidak memberi pelajaran kultivasi. Informasinya hanya membantu Qian memahami sifat penggaris besi Jiang Huai.
+
+## Han Deyi — Pemilik Bengkel Perkakas
+
+**Laki-laki sekitar empat puluh lima tahun, bertubuh sedang, berkumis tipis, dan memiliki bekas luka bakar pada lengan kiri.**
+
+Han Deyi mengelola bengkel perkakas yang mempekerjakan pengangkut barang antara jalur Yanshi dan Shuanghe. Ia membayar Qian untuk mengawal pekerja dan barang, serta menghitung upah berdasarkan kontrak dan kerugian. Ia bukan pendekar atau tokoh politik Jianghu. Ia terlibat dalam konflik karena kelompok pemeras menguasai jalur pengiriman.
