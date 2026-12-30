@@ -140,13 +140,13 @@ Sekte Yunjin adalah perguruan pedang regional yang berbeda dari Lingjian dalam s
 
 Ren mengenakan pakaian perjalanan cokelat tua dengan pelindung kulit pada bahu dan lengan. Ia membawa pedang lebar yang lebih sering digunakan untuk menjaga jarak daripada mencari duel. Ia berbicara langsung, menghitung risiko sebelum menerima pekerjaan, dan tidak suka pengawal yang menganggap keberanian sebagai pengganti perhitungan. Ia memimpin Biro Pengawal Jiyun, biro pengawalan regional yang hidup dari kontrak pedagang dan bengkel senjata.
 
-Ren menerima Qian sebagai pengawal berdasarkan kemampuan yang terlihat dan kesepakatan bayaran. Ia tidak menjadi mentor, sahabat, atau pelindung tetap Qian. Dalam konflik Changfeng, kepentingannya adalah menyelesaikan kontrak, menjaga orang yang dibayar untuk dilindungi, dan mempertahankan nama biro. Ia bersedia bekerja sama dengan Canghe jika syaratnya adil, tetapi tidak akan menanggung biaya yang tidak disepakati.
+Ren menerima Qian sebagai pengawal berdasarkan catatan tugas luar yang dapat diperiksa, kemampuan yang terlihat, dan kesepakatan bayaran. Ia tidak menjadi mentor, sahabat, atau pelindung tetap Qian. Dalam konflik Changfeng, ia mengawal juru ukur, pekerja perbaikan, dan wakil desa untuk membuka kembali jalur. Kepentingannya adalah menyelesaikan kontrak, menjaga orang yang dibayar untuk dilindungi, dan mempertahankan nama biro. Ia bersedia bekerja sama dengan Canghe jika syaratnya adil, tetapi tidak akan menanggung pungutan yang tidak disepakati.
 
 ### Duan Yingshu — Murid Perguruan Tombak Canghe
 
 **Perempuan berusia sekitar sembilan belas tahun dengan tubuh atletis, kulit kecokelatan, rambut hitam yang diikat tinggi, dan bekas luka tipis pada dagu.**
 
-Duan memakai pakaian latihan hijau gelap dengan pelindung lengan kulit dan membawa tombak panjang berujung baja yang dirawat dengan baik. Ia disiplin, terus terang, dan lebih percaya pada hasil latihan daripada reputasi. Ia memahami dasar serta beberapa teknik resmi Perguruan Tombak Canghe, tetapi bukan ahli tertinggi perguruan. Ia ikut mengawasi jalur Changfeng karena perguruan memiliki kepentingan menjaga keamanan rute.
+Duan memakai pakaian latihan hijau gelap dengan pelindung lengan kulit dan membawa tombak panjang berujung baja yang dirawat dengan baik. Ia disiplin, terus terang, dan lebih percaya pada hasil latihan daripada reputasi. Ia memahami dasar serta beberapa teknik resmi Perguruan Tombak Canghe, tetapi bukan ahli tertinggi perguruan. Ia ikut mengawasi jalur Changfeng karena perguruan memiliki perjanjian penjagaan lama dengan pedagang dan desa di sekitar lembah.
 
 Duan mengenali sebagian kebiasaan tombak yang digunakan Panji Retak karena pernah berlatih bersama anggota cabang yang memisahkan diri. Pengetahuannya terbatas pada gerakan dan sejarah yang ia alami atau diajarkan. Ia tidak mengetahui semua rencana Gao Jinyu. Hubungannya dengan Qian dimulai sebagai hubungan kerja dan saling menguji kemampuan; jangan menjadikannya pasangan romantis atau sekutu setia secara otomatis.
 
@@ -156,17 +156,17 @@ Duan mengenali sebagian kebiasaan tombak yang digunakan Panji Retak karena perna
 
 Gao membawa tombak dengan gagang gelap dan mengenakan pakaian perjalanan abu-abu dengan sehelai kain merah kusam terikat pada lengan. Ia tenang ketika bernegosiasi, tetapi keras ketika merasa kedudukannya direndahkan. Ia pernah menjadi murid senior Perguruan Tombak Canghe dan mempelajari teknik perguruan secara sah sebelum dikeluarkan. Setelah perpecahan, ia membawa sebagian anggota cabang dan membentuk Panji Retak.
 
-Gao merasa pimpinan Canghe memanfaatkan cabangnya untuk menjaga jalur berbahaya tetapi menolak memberi bagian keuntungan serta kedudukan yang setara. Ia ingin menguasai jalur Changfeng dan memaksa Canghe mengakui kekuatan kelompoknya. Keluhannya memiliki dasar, tetapi ia memilih membocorkan rute dan bekerja sama dengan broker yang mengorbankan pengawal serta pedagang. Ia bukan penjahat mahakuasa dan tidak memiliki hubungan dengan konspirasi nasional.
+Gao merasa pimpinan Canghe memanfaatkan cabangnya untuk menjaga jalur berbahaya tetapi menolak memberi bagian keuntungan serta kedudukan yang setara. Ia ingin menguasai sebagian pos penjagaan Changfeng dan memaksa Canghe mengakui kedudukan kelompoknya. Keluhannya memiliki dasar, tetapi ia memilih memaksa pungutan, menghalangi perbaikan jalur, dan bekerja sama dengan broker yang menjual jadwal patroli. Ia bukan penjahat mahakuasa dan tidak memiliki hubungan dengan konspirasi nasional.
 
 Gao boleh menggunakan teknik tombak Canghe yang dahulu ia pelajari secara sah. Statusnya sebagai mantan murid tidak menghapus pengetahuan yang telah ia peroleh, tetapi ia tidak lagi memiliki hak mengajarkan manual atau mengatasnamakan perguruan. Qian tidak mengetahui nama teknik eksklusif yang digunakan Gao kecuali nama itu disebut atau dijelaskan kepadanya.
 
-### Qiao Liansheng — Broker Jalur dan Muatan
+### Qiao Liansheng — Broker Informasi Jalur
 
 **Lelaki berusia sekitar tiga puluh sembilan tahun dengan tubuh kurus, kumis tipis, jari-jari panjang, dan dua cincin tembaga kusam pada tangan kanan.**
 
-Qiao memakai jubah pedagang berwarna biru kelabu yang tampak sederhana, tetapi selalu membawa buku catatan kecil berisi jadwal, nama pengangkut, dan harga jalur. Ia berbicara sopan, menghindari pertarungan langsung, dan lebih suka membuat dua pihak saling membutuhkan daripada memihak salah satu. Ia menjadi perantara informasi rute, muatan, dan pembeli di wilayah Changfeng.
+Qiao memakai jubah pedagang berwarna biru kelabu yang tampak sederhana, tetapi selalu membawa buku catatan kecil berisi jadwal patroli, nama penjaga pos, peta jalur alternatif, dan harga pungutan. Ia berbicara sopan, menghindari pertarungan langsung, dan lebih suka membuat dua pihak saling membutuhkan daripada memihak salah satu. Ia menjadi perantara informasi penjagaan dan rute di wilayah Changfeng.
 
-Qiao menjual informasi kepada pihak yang membayar dan mengambil keuntungan dari perselisihan Canghe dengan Panji Retak. Ia tidak menciptakan perpecahan kedua pihak dan tidak mengendalikan mereka; ia hanya memperbesar konflik demi keuntungan. Ia bukan anggota organisasi rahasia besar dan tidak mengetahui urusan Luo Tian, Lingjian, atau Turnamen Tujuh Sekte.
+Qiao menjual jadwal patroli dan rute pemeriksaan kepada pihak yang membayar, lalu mengambil keuntungan dari perselisihan Canghe dengan Panji Retak. Ia tidak menciptakan perpecahan kedua pihak dan tidak mengendalikan mereka; ia memperbesar konflik demi keuntungan. Setelah bukti catatannya diserahkan kepada pejabat wilayah, ia ditahan. Ia bukan anggota organisasi rahasia besar dan tidak mengetahui urusan Luo Tian, Lingjian, atau Turnamen Tujuh Sekte.
 
 ### Perguruan Tombak Canghe
 
