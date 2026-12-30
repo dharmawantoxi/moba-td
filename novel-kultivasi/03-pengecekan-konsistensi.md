@@ -180,7 +180,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 1 tidak memiliki teknik pribadi bernama atau penguasaan jurus resmi.
 - [ ] Era 2 membangun fondasi teknik Lingjian secara sah dan rangkaian tiga langkah masih berupa prototipe.
 - [ ] Tiga Langkah Pemutus Irama baru diberi nama sebagai teknik pribadi pada Era 3 dan tetap memiliki kelemahan.
-- [ ] Teknik target Era 4 tidak dianggap kanon bab sebelum outline Era 4 disetujui.
+- [ ] Teknik Era 4 mengikuti outline kanon Bab 121–180 dan status prototipe/matang pada peta teknik.
 - [ ] Turnamen Era 5 menguji teknik yang telah dibangun; tidak menjadi alasan untuk memberi Qian jurus matang secara mendadak.
 - [ ] Setelah dantian hancur, teknik qi lama tidak otomatis dapat digunakan dan harus dibangun ulang sesuai kematangan Jaringan Simpul.
 - [ ] Teknik pelepasan qi eksternal hanya digunakan setelah tingkat kultivasi umum memungkinkan atau mekanisme xianxia setara telah dijelaskan.
@@ -204,7 +204,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tiga Arus Menembus Langit baru muncul setelah Qian menguasai hubungan ketiga pola sirkulasi dan tetap memiliki biaya serta kelemahan.
 - [ ] Setelah dantian hancur, teknik lama yang bergantung pada qi dihentikan atau dibangun ulang; tidak ada pemulihan otomatis.
 - [ ] Reputasi atas teknik Qian hanya menyebar melalui saksi, laporan, pertarungan terbuka, atau penyelidikan yang memiliki jalur informasi.
-- [ ] Nomor bab perkembangan teknik Era 4, Era 5, dan pascaturnamen tidak dianggap kanon sebelum outline terkait disetujui.
+- [ ] Nomor bab perkembangan teknik Era 4 mengikuti outline kanon; penempatan teknik Era 5 dan pascaturnamen tetap menunggu outline terkait disetujui.
 
 ## 12. Pemeriksaan Konsistensi Era 4 (Bab 121–180)
 
