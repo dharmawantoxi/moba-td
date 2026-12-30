@@ -476,3 +476,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Keberangkatan dijadwalkan dua hari kemudian; kelompok belum berangkat pada akhir Bab 24.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 24 tercatat di `57-audit-pembacaan-prosa-era2-bab24.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 30. Pemeriksaan tambahan prosa Era 2 — Bab 25
+
+- [ ] Bab 25 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Kelompok berangkat dua hari setelah keputusan Bab 24; Zhou Liang tetap memimpin dan Fang Jichuan mengawasi Qian.
+- [ ] Luo Peng dan Wei Shun menjaga sisi kelompok; petugas perlengkapan mengurus gerobak dan muatan.
+- [ ] Qian membawa alat tulis saja, berjalan pada posisi yang ditentukan, tidak membawa muatan, dan tidak melakukan pemeriksaan sendiri.
+- [ ] Catatan dibuat setelah kelompok berhenti; Qian tidak dipaksa menulis sambil berjalan.
+- [ ] Keterangan kusir dibatasi: ia berbalik sebelum pos timbang dan hanya mengetahui kondisi jalan/saluran air yang dilewatinya.
+- [ ] Kejadian gerobak bermasalah di jembatan merupakan kejadian terpisah, bukan bukti serangan atau sabotase.
+- [ ] Qian tidak ikut mengangkat atau menangani muatan; ia mengamati prosedur kelompok dari posisi aman.
+- [ ] Pangkal ibu jari Qian terasa kaku setelah menulis; Fang menghentikannya untuk beristirahat.
+- [ ] Kelompok mencapai rumah singgah pertama; pos timbang lama dan pos penanda belum diperiksa.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 25 tercatat di `58-audit-pembacaan-prosa-era2-bab25.md`; nilai model bukan pengganti uji pembaca manusia.
