@@ -960,3 +960,88 @@ Itu belum cukup untuk menjamin masa depan Qian.
 Namun cukup untuk membuat Gu mempertimbangkan satu pertanyaan lain: apakah Lingjian akan terus menggunakan anak itu sebagai tenaga kerja, padahal ada kemungkinan ia dapat menjadi murid yang berguna bagi sekte?
 
 Gu belum mengajukan pembebasan. Ia terlebih dahulu meminta data masa kerja Qian, catatan pelanggaran, dan siapa yang memiliki kewenangan mengubah statusnya. Jika ia hendak mengajukan sesuatu kepada Dewan Tetua, ia harus tahu apa yang akan ditentang dan oleh siapa.
+
+
+---
+
+## Adegan lanjutan: Harga Seorang Budak
+
+Catatan masa kerja Qian tiba di Balai Pengajaran dua hari kemudian. Gu membacanya bersama kepala Balai Urusan Dalam, seorang pria berusia akhir lima puluhan dengan tubuh kurus, janggut pendek yang mulai memutih, dan bekas luka bakar di punggung tangan kanan. Namanya Liang Shude. Ia berbicara tenang dan memeriksa setiap lembar sebelum memberikan jawaban.
+
+“Chen Qian dibeli sekte sekitar sepuluh tahun lalu,” kata Liang. “Tidak ada catatan pelarian, pencurian, atau penolakan kerja sebelum perkara ini. Catatan pelanggarannya hanya berasal dari laporan Ma Zhen.”
+
+“Dan laporan itu sedang diperiksa,” kata Gu.
+
+“Benar. Namun pemeriksaan tidak mengubah statusnya.”
+
+Gu meletakkan lembar catatan di meja. “Saya ingin mengajukan pembebasan permanen dan penerimaan sebagai murid luar setelah ia melewati penilaian dasar.”
+
+Liang mengangkat mata. “Atas dasar apa?”
+
+“Dia mencegah pekerja tertimpa sasaran batu. Dia mengingatkan kelompok tentang bahaya yang sudah terlihat, lalu mengubah penyangga ketika pengawas tetap memerintahkan pekerjaan dilanjutkan. Kesaksiannya didukung sebagian oleh pekerja lain dan kondisi tali. Dia juga tidak menyerang murid luar yang memukulnya.”
+
+“Dia tetap mengubah penyangga tanpa izin dan merusak perlengkapan sekte.”
+
+“Karena penyangga sebelumnya tidak stabil. Kita belum membuktikan bahwa tindakannya menjadi penyebab tunggal kerusakan.”
+
+Liang menyatukan kedua tangannya. “Saya tidak sedang membela Ma Zhen. Pengawas itu sudah diperiksa. Tetapi budak bukan murid. Mereka dicatat sebagai tenaga kerja milik sekte. Jika seorang budak dibebaskan setiap kali menunjukkan keberanian atau kemampuan, siapa yang akan menanggung kekurangan tenaga di gudang dan halaman?”
+
+“Tidak semua budak akan memenuhi syarat menjadi murid.”
+
+“Justru itu. Kalau pengecualian dibuat tanpa ukuran yang jelas, setiap pengawas akan dituduh menahan calon murid. Setiap pekerja akan menganggap satu tindakan berani cukup untuk menuntut kebebasan.”
+
+Gu tidak segera menjawab. Ia tahu keberatan itu bukan sekadar dalih. Balai Urusan Dalam mengatur ratusan pekerja dan budak. Pembebasan satu orang tidak akan melumpuhkan sekte, tetapi keputusan tanpa alasan yang dapat dipertanggungjawabkan akan menjadi preseden.
+
+“Saya tidak mengusulkan pembebasan untuk semua orang,” kata Gu. “Saya mengusulkan pemeriksaan khusus terhadap seorang anak yang selama sepuluh tahun tidak memiliki catatan pelanggaran berarti, yang mencegah korban jiwa, dan yang menunjukkan kemampuan mengamati gerakan bela diri tanpa pernah mendapat pelatihan resmi.”
+
+“Pengamatan belum tentu bakat bela diri.”
+
+“Saya setuju. Karena itu saya meminta penilaian, bukan pengangkatan langsung.”
+
+Liang membaca kembali catatan tersebut. “Jika Dewan Tetua menyetujui pembebasan, tenaga kerja itu harus diganti. Balai Urusan Dalam tidak bisa menghapus satu nama dari daftar tanpa mengatur pekerjaannya.”
+
+“Catat kebutuhan penggantinya. Jangan jadikan kekurangan satu pekerja sebagai alasan untuk menahan seseorang seumur hidup.”
+
+Liang menutup berkas. “Saya akan menyampaikan keberatan dan kebutuhan tenaga kerja dalam laporan. Keputusan bukan di tangan saya.”
+
+“Saya juga tidak meminta keputusan darimu.”
+
+Pertemuan itu berakhir tanpa persetujuan.
+
+Pada sore hari, Gu meminta Qian datang kembali. Qian masih bergerak hati-hati karena rusuknya belum pulih. Ia berdiri di depan meja dan tidak duduk sebelum dipersilakan.
+
+“Catatan kerjamu sudah diperiksa,” kata Gu. “Saya sedang mempertimbangkan pengajuan pembebasanmu.”
+
+Qian tidak langsung menjawab.
+
+“Jika dibebaskan, kamu tidak lagi menjadi tenaga kerja milik sekte. Namun itu tidak berarti kamu otomatis menjadi murid. Kamu harus menjalani penilaian dasar, dan penerimaan sebagai murid luar merupakan keputusan terpisah.”
+
+“Kalau saya tidak diterima?”
+
+“Kamu tetap bebas. Tetapi kamu harus mencari tempat tinggal dan penghidupan sendiri. Lingjian tidak berkewajiban menanggungmu.”
+
+Qian memahami akibatnya. Kebebasan tanpa tempat tinggal, makanan, atau perlindungan tetap dapat membuatnya kelaparan di luar gerbang. Namun kembali menjadi budak juga berarti hidupnya tetap berada di tangan orang seperti Ma Zhen.
+
+“Apa yang harus saya lakukan agar dibebaskan?” tanyanya.
+
+“Tidak ada tindakan yang dapat menjamin hasilnya. Saya hanya ingin tahu apakah kamu bersedia menjalani penilaian jika Dewan Tetua menyetujui pembebasan.”
+
+“Jika saya diterima sebagai murid, apakah saya harus kembali bekerja untuk Ma Zhen?”
+
+“Tidak. Murid berada di bawah aturan dan pengawasan yang berbeda. Tetapi kamu tetap harus menaati aturan sekte.”
+
+Qian menatap meja. Ia tidak tahu apakah semua orang di Lingjian akan memperlakukannya lebih baik setelah statusnya berubah. Ia juga tidak menganggap Gu sebagai orang yang dapat menjamin keselamatannya.
+
+“Saya bersedia menjalani penilaian,” katanya. “Saya tidak ingin kembali menjadi budak.”
+
+Gu mengangguk. “Itu cukup untuk saya sampaikan. Jangan menganggap keputusan sudah dibuat.”
+
+Qian dibawa kembali ke ruang pekerja. Ia tidak mendapat janji, pakaian baru, atau hak untuk meninggalkan wilayah sekte. Statusnya belum berubah.
+
+Malam itu, Liang Shude menyampaikan laporan keberatan kepada beberapa anggota Dewan Tetua. Ia tidak menentang karena membenci Qian. Ia menilai sekte harus memiliki alasan yang jelas untuk melepaskan tenaga kerja yang dibeli dengan sumber daya sekte, terutama jika keputusan itu dapat ditiru oleh pekerja lain.
+
+Di sisi lain, laporan Gu menyertakan hasil pemeriksaan tali, kesaksian pekerja tua, catatan kerja Qian, dan laporan instruktur halaman latihan. Gu juga menyatakan bersedia menjamin pengawasan awal Qian jika ia diterima sebagai murid luar.
+
+Untuk pertama kalinya, nasib Qian tidak hanya diputuskan oleh pengawas yang mengatur pekerjaannya. Namanya akan dibawa ke hadapan Dewan Tetua.
+
+Namun sebelum sidang berlangsung, Ma Zhen masih memiliki kesempatan untuk membela laporannya. Dan orang-orang yang menganggap pembebasan Qian akan mengurangi tenaga kerja sekte belum memberikan persetujuan.
