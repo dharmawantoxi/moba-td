@@ -58,11 +58,11 @@ Hitungan berdasarkan pemisahan spasi pada draf terakhir:
 | 1 | 2.385 |
 | 2 | 3.133 |
 | 3 | 2.783 |
-| 4 | 2.760 |
-| 5 | 2.406 |
+| 4 | 2.768 |
+| 5 | 2.405 |
 | 6 | 2.265 |
 | 7 | 2.582 |
-| **Total** | **18.313** |
+| **Total** | **18.321** |
 
 Bab 2 masih sedikit melewati panduan 3.000 kata. Saya tidak memangkasnya secara mekanis karena tidak semua bagian yang tersisa merupakan pengulangan; pemangkasan lanjutan harus berdasarkan pembacaan ritme dan fungsi adegan.
 
@@ -76,4 +76,4 @@ Hal yang masih terbuka bukan kesalahan yang harus diselesaikan paksa di akhir tu
 - keputusan permanen tentang penempatan Deng;
 - perkembangan Qian setelah memulai pendidikan resmi.
 
-Jangan membuka Era 2 sebelum pengguna menyetujui Era 1. Jika uji baca manusia belum tersedia, lakukan pembacaan berikutnya dengan fokus khusus pada kebosanan, kebingungan, dan keinginan pembaca untuk melanjutkan, bukan sekadar pemeriksaan kesinambungan.
+Era 1 kemudian lulus pembacaan internal model sebagai pembaca. Audit struktural Era 2 telah dibuka; lihat `37-putusan-pembaca-era1-dan-pembukaan-era2.md` dan `38-audit-dan-redesain-struktural-era2.md`.
