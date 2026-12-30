@@ -132,3 +132,34 @@ Untuk setiap era atau arc:
 7. Baru setelah struktur arc kuat, lanjutkan penulisan prosa.
 
 Tidak perlu merevisi semua era secara serentak. Kerjakan bertahap, tetapi jangan menganggap satu era lolos hanya karena sebelumnya pernah disetujui. Jika pemeriksaan naskah prosa menemukan masalah yang tidak terlihat di outline, naskah prosa menjadi bahan evaluasi utama dan rancangan harus mengikuti kebutuhan perbaikannya.
+
+
+## 6. Audit Lanjutan dan Keputusan Redesain Era 8
+
+Audit rinci Bab 331–530 menemukan lima arc dengan pola yang terlalu mirip. Outline lama kini **ditarik dari jalur cerita aktif**; bukan berarti setiap ide atau tokoh harus dihapus dari arsip, tetapi tidak ada lagi yang wajib terjadi.
+
+### Penilaian per arc lama
+
+| Bagian lama | Masalah utama | Keputusan revisi |
+|---|---|---|
+| Bab 331–370 | Terlalu banyak pengejaran, luka, tabib, tugas mencari bahan, percobaan gagal, dan bentrokan kecil. Banyak adegan mengulang pesan bahwa Qian tidak memiliki qi. | Pertahankan akibat pelarian, kondisi tubuh, Xie San, satu tabib, satu rangkaian pengejaran kuat, dan keputusan antihero. Padatkan atau buang tugas bahan obat dan bentrokan kecil berulang. |
+| Bab 371–410 | Klinik, pekerjaan, pemalak obat, gudang, pengawalan tambang, bahan penguat, lalu eksperimen simpul. Konflik terasa sebagai alat menyediakan bahan bagi peningkatan kultivasi. | Pertahankan Lu Wenxiu dan diagnosis dantian permanen. Hapus rutinitas klinik, Huo Cheng sebagai antagonis wajib, dan pekerjaan tambang sebagai jalur wajib menuju simpul. |
+| Bab 411–450 | Pengawalan karavan dan perampok jalan kembali; dua simpul tambahan muncul sebagai target perkembangan, bukan kebutuhan dramatik. | Pertahankan pengalaman bertarung tanpa qi dan kelemahan Qian. Hapus jadwal simpul kedua/ketiga serta konflik Guo Biao sebagai kewajiban. |
+| Bab 451–490 | Konflik pengawalan/pemerasan muncul lagi. Getar Nadi dan Jiang Huai menghabiskan arc untuk menguji sambungan dan mencapai Lian Luo. | Getar Nadi boleh dipakai sebagai satu teknik lawan, bukan tulang punggung arc. Hapus pencapaian Lian Luo pada nomor bab tetap. |
+| Bab 491–530 | Perebutan bahan di lembah, dua kelompok saingan, dan pembentukan dua simpul cabang mengulang formula sumber daya → konflik lokal → kenaikan jenjang. | Tarik Lembah Nadi Biru, Serat Nadi Biru, Meng Zhen, Qin Zhaowu, dan Fen Zhi Bab 530 dari jalur aktif. |
+
+### Keputusan sistem pascadantian
+
+Rancangan 18 simpul dan enam jenjang terlalu menyerupai tangga level. Ia mendorong setiap arc mencari simpul berikutnya dan menciptakan konflik hanya demi peningkatan. Rekomendasi baru adalah menguji **Sirkulasi Tanpa Pusat**: qi tidak disimpan dalam dantian mini atau wadah-wadah terpisah, tetapi dipertahankan dalam aliran berkelanjutan melalui jaringan meridian.
+
+Aliran Inti menjaga kesinambungan, Aliran Cabang mengarahkan tenaga ke bagian yang diperlukan, dan Aliran Silang mengubah atau menggabungkan jalur. Pada awalnya aliran kecil, sulit dipertahankan, mudah terputus, dan tidak dapat dilepaskan ke luar. Persimpangan yang diperkuat berfungsi sebagai pengatur atau penghubung, bukan tempat penyimpanan. Nama dan mekanisme ini masih usulan; proses menyerap, memurnikan, mempertahankan, dan kehilangan qi wajib diuji sebelum ditetapkan.
+
+### Struktur cerita pengganti
+
+1. **Pelarian dan Harga Sebuah Nama:** akibat hukuman, pengejaran terfokus, narasi palsu Lingjian, pilihan Qian atas identitas dan Pedang Eksekusi, serta perpisahan bermakna dari Xie San.
+2. **Kota yang Menjual Nama:** Qian mencari perlindungan dan informasi. Lu Wenxiu memastikan kondisi tubuh, tetapi konflik utama adalah perdagangan informasi buronan dan benturan kepentingan kelompok Jianghu, bukan rutinitas klinik.
+3. **Konflik yang Tidak Bisa Diselesaikan dengan Satu Tebasan:** konflik dengan tokoh dan faksi beragenda mandiri, pengkhianatan atau salah penilaian, perubahan hubungan, dan pertarungan dengan taruhan berbeda. Qian bukan sekadar pengawal.
+4. **Cara Hidup Tanpa Dantian:** pengembangan sistem baru berjalan sebagai jalur kedua; keberhasilan muncul dari kebutuhan konflik, bukan target jumlah simpul atau nomor bab.
+5. **Jianghu yang Lebih Luas:** reputasi Qian tumbuh melalui keputusan dan konsekuensi; dendam terhadap Lingjian menjadi benang jangka panjang, bukan konflik tunggal setiap arc.
+
+Tidak ada rentang bab, jumlah arc, atau hasil pertarungan yang ditetapkan untuk struktur baru. Outline bab baru dibuat setelah konflik utama, agenda tokoh, dan mekanisme kultivasi pengganti diuji.
