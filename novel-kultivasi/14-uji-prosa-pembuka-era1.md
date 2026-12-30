@@ -159,3 +159,170 @@ Qian mulai mengumpulkan serpihan batu. Bahunya terasa nyeri setiap kali ia membu
 Yang ia tahu, mulai hari itu Ma Zhen memiliki alasan untuk mengingat namanya.
 
 Dan Qian baru saja memberi pria itu alasan tersebut.
+
+
+---
+
+## Adegan lanjutan: Harga dari Satu Keputusan
+
+Pecahan sasaran batu memenuhi lantai gudang. Para pekerja mengumpulkannya ke dalam keranjang, sementara dua orang lain berusaha mengangkat kembali kereta yang miring. Tidak ada yang membicarakan tali putus atau perintah Ma Zhen.
+
+Qian bekerja dengan satu tangan. Bahu kirinya berdenyut setiap kali ia mengangkat pecahan besar. Ia bisa saja meminta pekerjaan yang lebih ringan, tetapi permintaan seperti itu hanya akan memberi Ma Zhen alasan untuk menambah hukumannya.
+
+Ketika lonceng makan malam berbunyi, keranjang terakhir belum dibawa ke gudang belakang.
+
+Penjaga yang datang membawa sebuah papan catatan. Ia membaca nama kelompok mereka, lalu mengumumkan bahwa jatah tambahan hari itu dibatalkan. Makan malam tetap dibagikan, tetapi setiap orang menerima satu potong ubi lebih sedikit.
+
+Seorang pekerja muda mengumpat pelan. Penjaga mengangkat tongkat, dan umpatan itu langsung berhenti.
+
+Qian menerima mangkuknya tanpa protes. Ia menghitung potongan ubi seperti pagi tadi. Dua potong. Buburnya lebih encer daripada biasanya.
+
+Pekerja tua duduk tidak jauh darinya. Ia makan perlahan dan tidak menatap Qian.
+
+“Kau kehilangan jatah karena saya,” kata Qian setelah penjaga menjauh.
+
+“Jatah saya sudah sering dipotong.”
+
+“Itu bukan jawaban.”
+
+Pekerja tua menghabiskan buburnya. “Kamu ingin saya mengatakan bahwa tindakanmu benar?”
+
+Qian tidak menjawab.
+
+“Kalau kamu ingin mendengar itu, cari orang lain.” Lelaki tua itu meletakkan mangkuk. “Kamu melihat bahaya dan bertindak. Itu saja. Jangan menganggap orang yang kamu tarik dari bawah batu akan selalu berdiri di pihakmu.”
+
+Qian menatap bahunya yang mulai membengkak. “Saya tidak meminta kamu membela saya.”
+
+“Bagus.”
+
+Pekerja tua berdiri dan membawa mangkuknya. Qian mengira percakapan selesai, tetapi lelaki itu berhenti beberapa langkah darinya.
+
+“Jangan tidur dengan bahu itu tertindih. Kalau sendinya membengkak, besok kamu tidak akan bisa mengangkat apa pun.”
+
+“Itu saja?”
+
+“Itu yang bisa saya katakan.”
+
+Lelaki tua pergi sebelum Qian sempat bertanya lebih jauh.
+
+Malam itu Qian tidur miring ke kanan. Ia menggunakan gulungan kain sebagai penyangga agar bahu kirinya tidak tertekan. Rasa sakit membuatnya terbangun beberapa kali. Ia tidak memiliki salep atau tabib yang bisa dipanggil sesuka hati. Jika lengannya tidak dapat digunakan, ia tetap harus bekerja dengan tangan yang lain.
+
+Sebelum fajar, ia melihat pekerja tua itu sudah berada di halaman belakang. Lelaki itu sedang memindahkan dua keranjang kosong. Cara ia mengangkat berbeda dari kebanyakan pekerja: kaki dibuka secukupnya, punggung tidak membungkuk berlebihan, dan beban didekatkan ke tubuh sebelum diangkat.
+
+Qian memperhatikannya dari pintu gudang.
+
+“Kalau kamu terus menatap, keranjang itu tidak akan terangkat sendiri,” kata lelaki tua tanpa menoleh.
+
+Qian mengambil satu keranjang. Bahunya terasa sakit saat ia menunduk.
+
+“Jangan menariknya dengan bahu,” kata lelaki tua. “Turunkan pinggang sedikit. Dekatkan beban ke tubuh. Dorong lantai dengan kaki.”
+
+Qian mencoba. Gerakannya lebih stabil, tetapi ia masih mengangkat terlalu cepat. Keranjang itu miring dan hampir menyentuh lututnya.
+
+“Ulangi.”
+
+Qian mengulanginya. Kali ini ia mengangkat lebih lambat. Beban tetap berat, tetapi bahunya tidak menerima seluruh tarikan.
+
+“Dari mana kamu belajar cara itu?” tanya Qian.
+
+“Dari pekerjaan yang lebih berat.”
+
+“Itu bukan jawaban.”
+
+“Kalau kamu sudah tahu jawaban yang ingin didengar, jangan bertanya.”
+
+Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menawarkan pelajaran lain.
+
+Qian mencoba gerakan itu lagi saat membawa keranjang berikutnya. Ia tidak menganggapnya latihan bela diri. Gerakan tersebut hanya membuat pekerjaannya sedikit lebih mudah dan mengurangi rasa sakit di bahu.
+
+Menjelang tengah hari, seorang petugas Balai Urusan Dalam datang ke gudang. Ia membawa papan catatan yang sama seperti malam sebelumnya. Ma Zhen berdiri di sampingnya.
+
+Petugas itu meminta kelompok pemindahan berkumpul.
+
+“Kerusakan sasaran batu dan kereta angkut telah dicatat,” katanya. “Pengawas melaporkan bahwa seorang pekerja mengubah penyangga tanpa izin sehingga muatan jatuh. Pekerja bernama Chen Qian akan dimintai keterangan.”
+
+Qian maju.
+
+Petugas itu memandang balutan di telapak tangannya, lalu bahunya yang sulit digerakkan. “Kamu mengubah penyangga?”
+
+“Ya.”
+
+“Tanpa perintah?”
+
+“Ya.”
+
+Ma Zhen menyela. “Dia juga mengabaikan perintah untuk menarik kereta. Saya sudah memperingatkan agar dia tidak menyentuh muatan.”
+
+Qian menoleh kepadanya. “Tali pengikat sudah terurai sebelum saya menyentuh ganjal.”
+
+“Jadi sekarang kamu menyalahkan tali?”
+
+“Saya mengatakan apa yang saya lihat.”
+
+Petugas itu mengangkat tangan agar keduanya berhenti. “Ada saksi?”
+
+Beberapa pekerja menunduk. Seorang pemuda yang berdiri di dekat roda menggeser kakinya, tetapi tidak mengangkat kepala.
+
+Pekerja tua berada di barisan belakang. Ia tidak bergerak.
+
+Petugas itu mencatat jawaban Qian. “Kamu akan tetap bekerja sampai pemeriksaan selesai. Jangan meninggalkan area kerja tanpa izin.”
+
+Ma Zhen tersenyum tipis. “Kamu dengar? Jangan membuat masalah lagi.”
+
+Petugas pergi setelah mengambil keterangan singkat dari dua pekerja lain. Tidak ada yang berani membantah Ma Zhen di hadapannya.
+
+Qian kembali ke kereta yang rusak. Ia memeriksa bagian tali yang masih terikat pada sasaran lain. Seratnya tidak putus, tetapi di dekat simpul terdapat bagian yang menipis dan berbulu. Permukaannya sudah aus. Ia menggosoknya dengan ibu jari, lalu melihat bekas gesekan pada sisi kayu tempat tali melingkar.
+
+Kerusakan itu tidak terjadi hanya karena ia memasang ganjal. Tali tersebut sudah melemah sebelum kereta bergerak.
+
+Namun Qian tidak tahu apakah petugas akan menganggapnya cukup sebagai bukti. Ia juga tidak tahu apakah ada orang yang mau mengatakan bahwa Ma Zhen memerintahkan mereka terus menarik setelah peringatan diberikan.
+
+Ia menatap pemuda yang tadi menggeser kaki. Pemuda itu sedang mengangkat roda kecil di sisi lain gudang. Saat menyadari Qian melihatnya, ia segera memalingkan muka.
+
+Qian tidak mendekat. Jika ia memaksa pemuda itu bicara, Ma Zhen mungkin akan mengetahui siapa yang sedang ia cari.
+
+Ia menyimpan potongan tali yang terlepas di balik tumpukan kayu, bukan untuk menyembunyikannya dari pemeriksaan, melainkan agar tidak dibuang sebelum seseorang memeriksa kerusakannya.
+
+Saat ia berbalik, pekerja tua berdiri di ambang gudang.
+
+“Kamu mulai mencari saksi?” tanyanya.
+
+“Saya mencari orang yang melihat.”
+
+“Tidak semua orang yang melihat akan bicara.”
+
+“Saya tahu.”
+
+“Belum. Kamu baru tahu mereka diam.”
+
+Qian menatap lelaki itu. “Kamu melihat Ma Zhen memerintahkan mereka menarik.”
+
+Pekerja tua tidak segera menjawab. Matanya beralih ke potongan tali di tangan Qian.
+
+“Saya juga mendengar peringatanmu,” kata Qian.
+
+“Saya tahu apa yang saya dengar.”
+
+“Kalau begitu, katakan kepada petugas.”
+
+Lelaki tua menggeleng. “Saya tidak akan menjanjikan itu.”
+
+Qian mengepalkan potongan tali. “Kalau Ma Zhen terus menyalahkan saya, dia bisa menghukum kelompok ini lagi.”
+
+“Dia bisa melakukannya meski saya bicara.”
+
+“Setidaknya dia tidak bisa mengatakan semua orang diam.”
+
+Pekerja tua menatapnya beberapa saat. “Kamu pikir kebenaran selalu cukup untuk melindungi orang yang mengatakannya?”
+
+“Tidak.”
+
+“Bagus. Setidaknya kamu mulai memahami keadaan.”
+
+Lelaki tua pergi. Qian tidak mengejarnya.
+
+Untuk pertama kalinya sejak kecelakaan, Qian melihat bahwa ia tidak bisa menyelesaikan masalah hanya dengan menunjukkan bagian tali yang rusak. Ia membutuhkan seseorang yang bersedia menyebutkan perintah Ma Zhen. Orang itu mungkin pekerja tua, mungkin pemuda yang menghindari tatapannya, atau mungkin tidak ada seorang pun.
+
+Qian menyelipkan potongan tali ke dalam kain di pinggangnya.
+
+Ia belum memiliki cara untuk memaksa mereka bicara. Ia hanya bisa memastikan bahwa bukti yang ada tidak hilang sebelum kesempatan berikutnya datang.
