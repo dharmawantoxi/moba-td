@@ -1,5 +1,7 @@
 # Roadmap Cerita: LANGIT KEDUA
 
+> **Status revisable:** seluruh outline dan kejadian yang pernah disebut kanon adalah versi kerja terakhir, bukan ketetapan kebal revisi. Jika evaluasi pembaca menunjukkan bagian monoton, lemah, atau tidak masuk akal, ubah atau buang bagian tersebut. Nomor bab, pembagian era, hasil pertarungan, kematian, teknik, bahkan urutan peristiwa dapat disusun ulang; setelah itu perbarui Bible dan dokumen kesinambungan.
+
 Roadmap ini adalah peta perkembangan cerita, bukan kontrak jumlah bab. Nomor bab yang sudah tercatat membantu menjaga kesinambungan naskah yang telah dirancang; semua rentang untuk bagian mendatang bersifat sementara dan boleh berubah. Tidak ada target jumlah bab keseluruhan, batas jumlah bab per era, atau jadwal tetap peralihan genre maupun akhir novel. Yang dijaga adalah sebab-akibat, kematangan build-up, perkembangan karakter, dan kebutuhan cerita.
 
 Panjang bab kerja yang disarankan: sekitar 2.000–3.000 kata, dapat berubah sesuai kebutuhan adegan.
