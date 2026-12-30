@@ -606,3 +606,23 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian mencatat dengan tangan kiri dan memisahkan pengamatan langsung dari keterangan warga.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 31 tercatat di `64-audit-pembacaan-prosa-era2-bab31.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 37. Pemeriksaan tambahan prosa Era 2 — Bab 32
+
+- [ ] Bab 32 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Kelompok tidak mengulang pemeriksaan fisik pos penghubung; mereka mencari keterangan tentang tanggung jawab dan catatan pergantian petugas.
+- [ ] Shen Yulan diperkenalkan sebagai pencatat pembagian jaga dan persediaan dusun; ciri fisiknya konsisten: rambut disanggul sederhana, noda tinta di dua jari, kaki kiri agak kaku, dan tongkat pendek.
+- [ ] Pos Penghubung Beili tidak dijaga menetap sepanjang waktu; ketiadaan petugas saat pemeriksaan tidak otomatis berarti pos ditinggalkan.
+- [ ] Buku dusun mencatat Guo Liang menerima kunci utama dua belas hari sebelumnya; tidak ada catatan serah terima berikutnya.
+- [ ] Guo Liang tidak dinyatakan hilang, lalai, pelaku, atau penjaga tetap; status dan tugasnya harus dikonfirmasi di kantor jalur.
+- [ ] Catatan persediaan menunjukkan penyerahan minyak lampu, kertas, dan air minum kering kepada Guo Liang, bukan bukti barang sampai ke pos atau digunakan.
+- [ ] Tanggung jawab dusun dibatasi pada persediaan dasar dan pengawasan bangunan; kantor jalur mengatur pergantian petugas dan papan arah.
+- [ ] Qian mencatat sumber informasi dan tidak menyamakan buku dusun dengan pengamatan langsung.
+- [ ] Qian tetap pembantu pencatatan, menulis dengan tangan kiri, dan berhenti ketika pangkal ibu jari menegang.
+- [ ] Gerobak dan muatan tetap dijaga Wei Shun serta petugas perlengkapan di rumah singgah.
+- [ ] Kelompok memutuskan mendatangi kantor jalur pada pagi berikutnya; mereka belum berangkat ke sana pada akhir bab.
+- [ ] Balai Tugas belum membalas; tidak ada balasan instan.
+- [ ] Peti ketiga dan lembar harian belum ditemukan serta tidak dikaitkan dengan pos penghubung.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 32 tercatat di `65-audit-pembacaan-prosa-era2-bab32.md`; nilai model bukan pengganti uji pembaca manusia.
