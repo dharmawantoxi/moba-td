@@ -141,10 +141,23 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 
 ### Fen Zhi — Jaringan Cabang
 
+- Tahap awal dimulai pada Bab 530 dengan dua dari enam Simpul Cabang: lengan pedang dan tungkai. Qian dapat membagi qi kecil ke keduanya secara bersamaan untuk waktu singkat.
 - Distribusi qi ke bagian tubuh dan senjata menjadi lebih terarah.
 - **Pedang Arus Bersilang** dan **Langkah Pindah Arus** dapat dibangun ulang dengan prinsip jaringan baru, bukan dipulihkan begitu saja dari teknik lama.
 - Qian dapat membagi fokus antara kaki dan lengan, tetapi pembagian membuat tenaga pada masing-masing bagian berkurang.
 - Jika salah satu simpul cabang atau jalurnya rusak, teknik yang bergantung padanya terganggu.
+
+### Fen Zhi — Jaringan Cabang (dimulai Bab 530)
+
+- Bab 491–496: Qian membuktikan kelemahan Lian Luo: qi hanya dapat dialirkan berurutan sehingga penguatan kaki dan lengan terlambat ketika dua ancaman datang beruntun.
+- Bab 497: tiga simpul yang dibentuk pada Bab 410, 440, dan 446 diklasifikasikan sebagai simpul inti setelah fungsi penyangganya diuji. Penetapan ini bersifat fungsional; lokasi anatomi rinci tidak dikunci.
+- Bab 498–519: Qian memperoleh Serat Nadi Biru di Lembah Nadi Biru dan menyusun percobaan dari bagan meridian umum serta pengalamannya. Serat hanya membantu penguatan persimpangan, bukan memberi energi atau metode lengkap.
+- Bab 520: Simpul Cabang pertama untuk lengan pedang berhasil dibentuk. Pengisian terlalu cepat menimbulkan nyeri dan membuat kendali bilah terganggu.
+- Bab 521–525: Qian menyadari satu cabang belum cukup karena kaki tetap tidak mendapat penguatan saat qi diarahkan ke lengan.
+- Bab 526: Simpul Cabang kedua untuk tungkai berhasil dibentuk setelah jalur disiapkan dan bahan cukup.
+- Bab 527–529: dua cabang menerima qi kecil secara bersamaan untuk waktu singkat. Pembagian mengurangi tenaga tiap cabang dan tidak dapat dipertahankan lama.
+- Bab 530: Fen Zhi tahap awal tercapai. Qian memiliki dua dari enam Simpul Cabang dan dapat memperkuat lengan pedang serta tungkai bersamaan dalam rentang pendek.
+- Belum ada Simpul Silang, belum ada Jiao Mai, belum ada pembagian ke seluruh tubuh, dan belum ada serangan qi eksternal. Empat Simpul Cabang lain belum terbentuk.
 
 ### Jiao Mai — Jaringan Silang
 
