@@ -336,7 +336,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 **Konsekuensi kronologi**
 - Penempatan turnamen pada Bab 181–210 menggantikan rancangan lama Turnamen Tujuh Sekte Bab 76–95.
 - Rancangan lama yang menempatkan penghancuran dantian Qian sekitar Bab 100 dan pertemuannya dengan Xie San pada kisaran yang sama tidak lagi berlaku. Peristiwa pengkhianatan, penghancuran dantian, pelarian, dan pertemuan Xie San harus dipindahkan ke setelah turnamen dan dirancang ulang agar sebab-akibatnya utuh.
-- Rincian Era 4, Era 5, dan rentang baru setelah turnamen belum boleh dianggap selesai sebelum outline babnya disusun dan disetujui.
+- Era 4 Bab 121–180 telah memiliki outline lengkap. Era 5 Bab 181–210 dan rentang baru setelah turnamen masih memerlukan outline bab tersendiri.
 
 ### Fase Pengembaraan dan Kebangkitan di Jianghu (rentang bab ditetapkan ulang setelah Era 5)
 
@@ -420,7 +420,7 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 
 - Urutan teknik per era, sumber pengetahuan, bentuk awal, kegagalan, revisi, syarat kultivasi, dan bentuk matang mengikuti dokumen [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md).
 - Era 1 tidak memberi Qian teknik pribadi bernama; Era 2 membangun fondasi Lingjian dan prototipe rangkaian tiga langkah; Era 3 memperkenalkan Tiga Langkah Pemutus Irama sebagai teknik pribadi eksperimental.
-- Rancangan teknik Era 4 masih mengikuti status outline Era 4 yang belum dikunci. Teknik Era 5 harus menggunakan fondasi yang sudah dibangun, bukan muncul sebagai jurus matang mendadak.
+- Teknik Era 4 mengikuti outline kanon Bab 121–180 dan peta perkembangan teknik. Teknik Era 5 harus menggunakan fondasi yang sudah dibangun, bukan muncul sebagai jurus matang mendadak.
 - Setelah dantian hancur, teknik berbasis qi tidak langsung dapat digunakan. Teknik harus disesuaikan dan dibangun ulang sejalan dengan pembentukan Jaringan Simpul.
 
 ### Batas Pengetahuan Tokoh dan Kepemilikan Teknik
