@@ -21,7 +21,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 | Status awal | Budak, bukan murid luar. Tidak memiliki hak mengikuti latihan bela diri resmi. |
 | Kebebasan | Tidak melarikan diri. Pada Bab 34–35, Gu Shouyuan memperjuangkan pembebasan resmi dan penerimaan Qian sebagai murid luar. |
 | Dasar bela diri | Diajarkan pekerja tua, mantan pengikut perguruan kecil. Pengetahuannya terbatas pada pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal tenaga. |
-| Bakat | Memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Bukan meniru sempurna secara instan. |
+| Bakat pertama | Jaringan Meridian Tiga Arus adalah struktur bawaan yang sangat langka. Pada Era 1 belum dikenali dan hanya boleh ditanam melalui gejala samar respons/aliran qi. |\n| Bakat kedua | Memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Bakat ini terpisah dari struktur meridian. Bukan meniru sempurna secara instan. |
 | Batas bakat | Pengamatan dapat tidak lengkap atau keliru; pemahaman tidak otomatis menjadi kemampuan fisik; tingkat tenaga dalam dan pengalaman membatasi hasil; teknik tersembunyi sulit dibaca; penciptaan teknik memerlukan percobaan dan kegagalan. |
 | Gu Shouyuan | Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Berpengaruh, tetapi bukan pemimpin sekte atau pemegang kuasa mutlak. |
 | Akhir Era 1 | Qian resmi bebas dan menjadi murid luar pada Bab 35. Ia menghormati Gu, tetapi belum mempercayai Lingjian sepenuhnya. |
@@ -86,7 +86,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Qian tidak otomatis mengenali nama, asal, pemilik, atau mekanisme teknik. Informasi harus memiliki sumber yang terlihat.
 - Teknik ciptaan Qian harus berkembang melalui pengamatan terbatas, adaptasi, percobaan, kegagalan, dan pengujian. Teknik eksklusif perguruan lain tidak boleh disalin begitu saja.
 - Tang Mu dan Pei Zhaolin boleh muncul kembali hanya jika alasan pertemuan dan kepentingan masing-masing masuk akal.
-- Luo Tian belum memperhatikan Qian secara pribadi selama Era 2.
+- Luo Tian belum memperhatikan Qian secara pribadi selama Era 2, Era 3, atau Era 4. Perhatian dan dendam pribadinya baru dimulai setelah Qian mengalahkan Shen Qingyuan di final Era 5.
 - Nama dan rupa rinci pengajar, rival murid luar, kenalan murid luar, serta murid tamu dari sekte lain belum dikunci. Tetapkan dan masukkan ke panduan tokoh sebelum menulis bab yang menampilkan mereka.
 
 ## 6. Fakta Lanjutan yang Tetap Berlaku
@@ -230,3 +230,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Luo Tian tidak memantau atau memperhatikan Qian secara pribadi selama Era 4. Perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final.
 - [ ] Usia Qian sekitar enam belas pada awal Era 4 dan mendekati tujuh belas saat turnamen; jangan memulai romance sebelum dewasa.
 - [ ] Bab 180 berakhir saat delegasi tiba dan turnamen belum dimulai; pertandingan berlangsung pada Era 5.
+
+## 13. Audit dan Revisi Era 1–3
+
+- [ ] Audit struktur Era 1–3 mengikuti dokumen `06-audit-era-1-3.md`.
+- [ ] Era 1: padatkan adegan pengamatan/latihan yang berulang; setiap adegan harus mengubah kemampuan, risiko, hubungan, atau keadaan Qian.
+- [ ] Era 1: tanam gejala samar Jaringan Meridian Tiga Arus tanpa menyebut nama, asal-usul, atau diagnosis.
+- [ ] Era 1: hadirkan aksi bela diri yang memiliki efek nyata sejak awal, tetapi Qian tetap tidak memiliki hak mengikuti latihan resmi sebagai budak.
+- [ ] Era 2: tunjukkan ketidakcocokan halus metode kultivasi Lingjian dengan respons tubuh Qian; Qian dan pengajarnya belum mengetahui sebab sebenarnya.
+- [ ] Era 2: variasikan fungsi pertarungan. Jangan semua kemenangan berasal dari membaca celah; gunakan perbedaan jangkauan, stamina, kendali qi, medan, aturan, kerja sama, dan kesalahan keputusan.
+- [ ] Era 2: misi luar memiliki tujuan, pihak berkepentingan, risiko, serta akibat keputusan Qian yang jelas.
+- [ ] Era 3: konflik pengiriman hilang, manual perguruan kecil, dan perdagangan gelap harus terhubung melalui bukti serta sebab-akibat.
+- [ ] Era 3: pertemuan senjata dan aliran tidak menjadi parade lawan; setiap pertarungan harus mengubah konflik atau perkembangan Qian.
+- [ ] Era 3: cedera berat dan pemulihan memengaruhi cara Qian bergerak dan bertarung setelahnya.
+- [ ] Era 3: tabib atau catatan tua hanya memberi petunjuk samar tentang respons qi yang tidak biasa. Tidak ada tokoh yang langsung mengidentifikasi Jaringan Meridian Tiga Arus.
+- [ ] Era 3: motivasi memperoleh kekuatan pada Bab 120 lahir dari kerugian/pengalaman konkret, bukan pernyataan mendadak.
+- [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
+- [ ] Jangan menulis ulang naskah bab sebelum revisi outline Era 1–3 disetujui; naskah lama yang bertentangan tetap non-kanon.
