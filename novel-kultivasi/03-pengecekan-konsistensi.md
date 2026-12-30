@@ -736,3 +736,22 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Han menegaskan bahwa menjaga sasaran dan jalur lebih penting daripada mengejar setiap penyerang.
 - [ ] Tidak ada teknik bernama baru, penyalinan teknik eksklusif, kemajuan kultivasi, atau qi tempur.
 - [ ] Audit pembacaan internal Bab 38 tercatat di `71-audit-pembacaan-prosa-era2-bab38.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 44. Pemeriksaan tambahan prosa Era 2 — Bab 39
+
+- [ ] Bab 39 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Tabib memeriksa telapak kanan; tidak ada pembengkakan baru, tetapi kekakuan pangkal ibu jari masih ada.
+- [ ] Izin latihan hanya untuk gerakan tanpa senjata; Qian tidak menggenggam tongkat/pedang, menahan benturan, atau menopang berat tubuh dengan telapak kanan.
+- [ ] Han mengadakan simulasi beberapa jalur dengan pembawa tanda dan dua penyerang yang boleh mengubah sasaran.
+- [ ] Aturan keselamatan jelas: tongkat lunak hanya menyentuh kain penanda, gerakan berhenti jika pembawa tanda kehilangan keseimbangan, dan tidak ada tarikan atau dorongan tubuh.
+- [ ] Qian dan Tang menjaga dua jalur; Xu dan Luo menjadi penyerang, sementara Luo menjadi pembawa tanda pada putaran awal.
+- [ ] Qian membaca perubahan jalur dan menahan diri agar tidak terpancing oleh gerak awal Xu.
+- [ ] Pada putaran kedua, Qian memilih membantu Tang yang kehilangan pijakan; jalur luar terbuka dan Luo menyentuh penanda.
+- [ ] Pilihan Qian dipahami sebagai upaya mencegah rekan jatuh/bertabrakan, tetapi tetap memiliki konsekuensi taktis; tidak dipuji sebagai jawaban yang selalu benar.
+- [ ] Han menjelaskan bahwa Qian belum menilai tingkat bahaya dan bahwa komunikasi antarrekan merupakan bagian dari tanggung jawab menjaga jalur.
+- [ ] Tang memiliki agensi dan mengakui ia tidak memberi tanda; ia bukan sekadar alat untuk menonjolkan Qian.
+- [ ] Pada putaran berikutnya, Qian dan Tang menyepakati wilayah serta tanda peringatan; mereka berhasil menjaga jalur dalam simulasi terkendali.
+- [ ] Qian tidak melakukan serangan, duel, teknik bernama, penyalinan jurus eksklusif, atau qi tempur.
+- [ ] Tidak ada kemajuan kultivasi atau perubahan metode kultivasi.
+- [ ] Audit pembacaan internal Bab 39 tercatat di `72-audit-pembacaan-prosa-era2-bab39.md`; nilai model bukan pengganti uji pembaca manusia.
