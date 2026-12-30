@@ -60,6 +60,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`30-audit-prosa-revisi-era1-bab6.md`](./30-audit-prosa-revisi-era1-bab6.md) | Audit editorial Bab 6: kesaksian, pemeriksaan, dan pengajuan pembebasan |
 | [`31-audit-prosa-revisi-era1-bab7.md`](./31-audit-prosa-revisi-era1-bab7.md) | Audit editorial Bab 7: keputusan Dewan, pembebasan, dan penerimaan murid luar |
 | [`32-audit-kesatuan-final-era1-tujuh-bab.md`](./32-audit-kesatuan-final-era1-tujuh-bab.md) | Audit kesatuan tujuh bab dan daftar revisi wajib yang kini telah diterapkan |
+| [`33-audit-bahasa-dan-kontinuitas-mikro-era1.md`](./33-audit-bahasa-dan-kontinuitas-mikro-era1.md) | Audit urutan waktu, cedera, tokoh, kata ganti, pilihan istilah, dan repetisi gestur |
 ## Aturan penting proyek
 
 > Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
