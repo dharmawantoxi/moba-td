@@ -1,6 +1,6 @@
 # Audit Prosa Revisi Era 1 — Bab 6: Kesaksian dan Harga Tenaga Kerja
 
-> **Status: audit editorial internal; belum diuji pembaca manusia dan belum kanon.**
+> **Status: snapshot audit editorial sebelum penghapusan deliberasi berulang Gu–Han; belum diuji pembaca manusia dan belum kanon.** Acuan draf terkini dan perubahan ada di `18-prosa-revisi-era1.md` serta `33-audit-bahasa-dan-kontinuitas-mikro-era1.md`.
 
 ## 1. Putusan pembaca
 
