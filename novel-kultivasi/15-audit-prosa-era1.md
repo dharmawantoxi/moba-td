@@ -268,9 +268,9 @@ Pembacaan berikutnya dilakukan dengan posisi pembaca yang tidak menganggap keput
 
 ### Empat revisi yang diterapkan
 
-1. **He Shun memperoleh identitas yang dapat diingat.** Nama He Shun kini muncul melalui percakapan yang wajar ketika ia bersedia memberikan kesaksian. Profilnya diperbarui di 02-rupa-tokoh.md; tidak ditambahkan masa lalu rahasia atau kemampuan tersembunyi.
-2. **Hubungan Qian–He Shun dibangun lewat tindakan kecil dan batas yang jelas.** Qian membantu mengatur keranjang yang pegangannya hampir putus; He Shun mengajarkan cara mengangkat beban dan mengatur napas. Qian meminta kesaksian tanpa memaksa, bahkan meminta He Shun tidak menutupi kesalahan pemasangan ganjal. Perpisahan mereka menyebut nama dan mengakui bantuan tanpa mengubah He Shun menjadi penyelamat atau keluarga pengganti.
-3. **Sisi pragmatis Qian diperjelas tanpa memaksanya menjadi kejam.** Qian mengangguk kepada ancaman Ma Zhen untuk membeli waktu, bukan karena menyerah. Ketika ditanya mengapa melindungi He Shun, ia menyebut kepentingan mempertahankan satu-satunya saksi yang bersedia bicara, tetapi narasi memperlihatkan bahwa itu bukan seluruh alasan emosionalnya. Ini memberi lapisan antihero tanpa membuat anak empat belas tahun bertindak seperti penjahat dewasa.
+1. **Deng Shun memperoleh identitas yang dapat diingat.** Nama Deng Shun kini muncul melalui percakapan yang wajar ketika ia bersedia memberikan kesaksian. Profilnya diperbarui di 02-rupa-tokoh.md; tidak ditambahkan masa lalu rahasia atau kemampuan tersembunyi.
+2. **Hubungan Qian–Deng Shun dibangun lewat tindakan kecil dan batas yang jelas.** Qian membantu mengatur keranjang yang pegangannya hampir putus; Deng Shun mengajarkan cara mengangkat beban dan mengatur napas. Qian meminta kesaksian tanpa memaksa, bahkan meminta Deng Shun tidak menutupi kesalahan pemasangan ganjal. Perpisahan mereka menyebut nama dan mengakui bantuan tanpa mengubah Deng Shun menjadi penyelamat atau keluarga pengganti.
+3. **Sisi pragmatis Qian diperjelas tanpa memaksanya menjadi kejam.** Qian mengangguk kepada ancaman Ma Zhen untuk membeli waktu, bukan karena menyerah. Ketika ditanya mengapa melindungi Deng Shun, ia menyebut kepentingan mempertahankan satu-satunya saksi yang bersedia bicara, tetapi narasi memperlihatkan bahwa itu bukan seluruh alasan emosionalnya. Ini memberi lapisan antihero tanpa membuat anak empat belas tahun bertindak seperti penjahat dewasa.
 4. **Bakat pengamatan dibuat lebih khas.** Dalam pengujian Gu, Qian tidak hanya menyebut bahu dan kaki. Ia membandingkan tekanan tumit, perpindahan berat, dan gerak bahu untuk membedakan serangan yang diteruskan dari gerak pancingan. Ia tetap tidak mengetahui maksud lawan dengan pasti dan tetap belum mampu melaksanakan gerakan itu.
 
 ### Pemadatan Bab 3–4
@@ -278,11 +278,11 @@ Pembacaan berikutnya dilakukan dengan posisi pembaca yang tidak menganggap keput
 - Dialog awal Gu–Duan Rui dipadatkan menjadi penugasan pemeriksaan yang jelas.
 - Hasil pemeriksaan tidak lagi dibacakan ulang dalam percakapan panjang; temuan, keterbatasan bukti, dan kewenangan dicatat sekali.
 - Refleksi Gu yang mengulang alasan mempertimbangkan Qian dihapus karena sudah terlihat dari tindakan dan laporan.
-- Adegan pemeriksaan lapangan, kesaksian He Shun, keberatan Liang, keputusan Dewan, dan pemisahan pembebasan dari penerimaan murid tetap dipertahankan.
+- Adegan pemeriksaan lapangan, kesaksian Deng Shun, keberatan Liang, keputusan Dewan, dan pemisahan pembebasan dari penerimaan murid tetap dipertahankan.
 
 ### Putusan pembaca setelah revisi
 
-Draf kini lebih kuat dalam tiga hal: He Shun terasa sebagai manusia dengan pilihan dan batas sendiri; Qian memperlihatkan kecenderungan pragmatis dan pengamatan komparatif yang lebih mudah diingat; proses administratif lebih padat tanpa menghilangkan sebab-akibat atau kewenangan. Struktur lima bab tetap dipertahankan. Bab 4 masih merupakan bab paling lambat karena memang memuat keputusan pembebasan, tetapi tidak lagi perlu menanggung pengulangan laporan yang sama.
+Draf kini lebih kuat dalam tiga hal: Deng Shun terasa sebagai manusia dengan pilihan dan batas sendiri; Qian memperlihatkan kecenderungan pragmatis dan pengamatan komparatif yang lebih mudah diingat; proses administratif lebih padat tanpa menghilangkan sebab-akibat atau kewenangan. Struktur lima bab tetap dipertahankan. Bab 4 masih merupakan bab paling lambat karena memang memuat keputusan pembebasan, tetapi tidak lagi perlu menanggung pengulangan laporan yang sama.
 
 **Status:** revisi substantif ini tetap merupakan draf kerja, belum kanon. Era 1 belum dinyatakan selesai dan Era 2 tetap tertutup. Pembacaan independen berikutnya perlu memeriksa apakah perubahan ini terasa alami di dalam keseluruhan lima bab, bukan sekadar memeriksa apakah daftar revisi sudah dipenuhi.
 
@@ -293,8 +293,8 @@ Saya membaca ulang bagian yang berubah bersama konteks lima bab sebelum menilai 
 
 **Nilai pembuka setelah revisi: 7,4/10** (sebelumnya 6,8/10).
 
-- Qian kini lebih mudah diingat: ia menahan diri ketika perlu, mengangguk kepada ancaman untuk membeli waktu, jujur tentang kesalahan ganjal ketika meminta kesaksian, dan mengakui motif praktisnya ketika melindungi He Shun. Ia belum menjadi antihero matang; pada usia empat belas tahun, ia masih penyintas yang sedang dibentuk oleh keadaan. Itu lebih meyakinkan daripada memaksakan kekejaman.
-- He Shun kini memiliki nama, pilihan, kehati-hatian, dan pertukaran bantuan kecil dengan Qian. Hubungan mereka belum sentimental, tetapi sudah memiliki dasar emosional yang lebih manusiawi.
+- Qian kini lebih mudah diingat: ia menahan diri ketika perlu, mengangguk kepada ancaman untuk membeli waktu, jujur tentang kesalahan ganjal ketika meminta kesaksian, dan mengakui motif praktisnya ketika melindungi Deng Shun. Ia belum menjadi antihero matang; pada usia empat belas tahun, ia masih penyintas yang sedang dibentuk oleh keadaan. Itu lebih meyakinkan daripada memaksakan kekejaman.
+- Deng Shun kini memiliki nama, pilihan, kehati-hatian, dan pertukaran bantuan kecil dengan Qian. Hubungan mereka belum sentimental, tetapi sudah memiliki dasar emosional yang lebih manusiawi.
 - Bakat pengamatan Qian kini punya pola yang dapat diingat: membandingkan pijakan, tekanan tumit, perpindahan berat, bahu, dan kelanjutan gerak. Ia tetap dapat salah membaca dan tidak mampu mengeksekusi.
 - Bab 3–4 lebih ringkas. Bab 4 masih menjadi bagian paling lambat karena keputusan pembebasan memang memerlukan pemeriksaan dan Dewan, tetapi pengulangan laporan telah dikurangi. Saya tidak menyarankan pemotongan lebih jauh yang akan mengaburkan alasan keputusan.
 - Tidak ada kebutuhan untuk menambahkan pertarungan, jurus bernama, atau latihan dasar tambahan.
@@ -302,3 +302,12 @@ Saya membaca ulang bagian yang berubah bersama konteks lima bab sebelum menilai 
 **Putusan pembaca:** saya akan terus membaca. Pembuka belum mencapai tingkat yang sangat kuat, tetapi sekarang memiliki karakter pendukung yang lebih hidup, protagonis dengan motif yang lebih berlapis, dan ciri bakat yang lebih khas. Revisi besar pada struktur lima bab tidak diperlukan saat ini. Perbaikan berikutnya sebaiknya dilakukan ketika naskah Era 1 dilanjutkan, bukan dengan terus mengutak-atik pembuka tanpa masalah konkret.
 
 Status tetap draf kerja, belum kanon. Era 1 secara keseluruhan belum ditutup; Era 2 tetap tertutup.
+
+
+## 14. Pemeriksaan akhir lintas dokumen dan kesiapan Era 1
+
+Pemeriksaan akhir menemukan benturan nama: pekerja tua yang membantu Qian pada Era 1 sebelumnya bernama He Shun, sama dengan broker Rumah Lelang Qinghe pada Era 3. Untuk menjaga identitas tokoh tetap jelas, pekerja tua Era 1 kini bernama **Deng Shun**. Nama **He Shun** tetap dipakai khusus untuk broker Era 3. Draf prosa, rupa tokoh, Bible, audit, dan README diselaraskan dengan pembedaan ini.
+
+**Putusan akhir pembaca:** lima bab pembuka membentuk satu lengkung dramatik lengkap dari kehidupan budak sampai kebebasan dan penerimaan sebagai murid luar. Saya tidak merekomendasikan menambah bab atau adegan latihan setelah penerimaan hanya untuk memperpanjang Era 1. Pendidikan pedang resmi dan pengalaman sebagai murid luar adalah perkembangan Era 2.
+
+**Status proyek:** draf pembuka Era 1 selesai untuk diajukan kepada pengguna; belum kanon dan belum disetujui. Era 2 tidak dibuka dalam pembaruan ini. Kelanjutan hanya dimulai setelah persetujuan Era 1.
