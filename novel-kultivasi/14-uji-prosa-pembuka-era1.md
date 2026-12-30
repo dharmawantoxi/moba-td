@@ -1045,3 +1045,110 @@ Di sisi lain, laporan Gu menyertakan hasil pemeriksaan tali, kesaksian pekerja t
 Untuk pertama kalinya, nasib Qian tidak hanya diputuskan oleh pengawas yang mengatur pekerjaannya. Namanya akan dibawa ke hadapan Dewan Tetua.
 
 Namun sebelum sidang berlangsung, Ma Zhen masih memiliki kesempatan untuk membela laporannya. Dan orang-orang yang menganggap pembebasan Qian akan mengurangi tenaga kerja sekte belum memberikan persetujuan.
+
+
+---
+
+## Adegan lanjutan: Keputusan Dewan Tetua
+
+Sidang berlangsung di ruang samping Balai Urusan Dalam. Tidak semua anggota Dewan Tetua hadir; beberapa sedang menangani urusan cabang sekte. Pemimpin Sekte memimpin pertemuan bersama lima tetua yang memiliki kewenangan membahas status pekerja dan penerimaan murid.
+
+Qian dibawa masuk setelah laporan dibacakan. Ia berdiri di tengah ruangan dengan pakaian kerja yang masih kasar. Bahu kirinya belum pulih sepenuhnya. Pekerja tua tidak diizinkan masuk karena sidang hanya mendengar keterangan yang sudah dicatat petugas.
+
+Ma Zhen berdiri di sisi lain ruangan. Tongkat hitamnya tidak dibawa. Ia mengenakan pakaian pengawas yang bersih, tetapi bekas patah pada hidungnya tampak jelas ketika ia menunduk memberi hormat.
+
+Seorang tetua meminta Ma Zhen menjelaskan kembali kecelakaan kereta batu.
+
+“Saya memerintahkan kelompok memindahkan sasaran sesuai jadwal,” katanya. “Chen Qian mengubah penyangga tanpa izin. Muatan jatuh dan merusak perlengkapan sekte.”
+
+“Apakah ada peringatan tentang kondisi kereta sebelum pekerjaan dimulai?” tanya salah satu tetua.
+
+“Tidak ada laporan tertulis kepada saya.”
+
+“Pertanyaannya bukan apakah ada laporan tertulis.”
+
+Ma Zhen diam sejenak. “Ada pekerja yang mengatakan roda miring. Saya menilai pekerjaan masih bisa dilanjutkan.”
+
+“Bagaimana dengan tali?”
+
+“Saya tidak melihat kerusakan.”
+
+Petugas Balai Urusan Dalam membacakan hasil pemeriksaan. Tali menunjukkan keausan sebelum kecelakaan. Kesaksian pekerja tua menyatakan ia telah memperingatkan Ma Zhen tentang roda dan tali. Dua pekerja lain menguatkan peringatan mengenai roda, tetapi tidak dapat memastikan percakapan mengenai tali.
+
+Gu kemudian menyampaikan laporan dari halaman latihan. Instruktur menyaksikan Qian mundur dan tidak menyerang murid luar, sementara murid itu tetap memukulnya. Pengawas kerja tidak membantah bahwa Qian berada di halaman atas perintah pemindahan perlengkapan.
+
+“Apakah Qian melanggar perintah ketika mengubah penyangga?” tanya Pemimpin Sekte.
+
+“Ya,” jawab Gu. “Tetapi pelanggaran itu harus dinilai bersama keadaan yang memaksanya bertindak. Ia melihat muatan tidak stabil dan memilih mencegah pekerja tertimpa. Kerusakan perlengkapan tidak dapat dibebankan seluruhnya kepadanya.”
+
+Liang Shude maju satu langkah. “Saya tidak membantah bahwa tindakannya mencegah kemungkinan korban. Namun statusnya adalah budak milik sekte. Pembebasan berarti sekte kehilangan tenaga kerja yang telah dibeli dan harus menggantinya. Jika pembebasan dilakukan tanpa ukuran, urusan pekerja akan sulit dikendalikan.”
+
+“Apakah ada ukuran yang dapat dipakai?” tanya Pemimpin Sekte.
+
+Liang menyerahkan catatan masa kerja. “Sepuluh tahun tanpa pelanggaran berat. Tidak pernah melarikan diri. Tidak ada catatan pencurian. Namun itu tidak dengan sendirinya membuktikan ia layak menjadi murid.”
+
+“Tidak ada yang mengusulkan pengangkatan langsung,” kata Gu. “Saya mengusulkan pembebasan, lalu penilaian murid dilakukan secara terpisah.”
+
+Salah satu tetua memandang Qian. “Kamu mengubah penyangga tanpa izin. Mengapa kami harus percaya bahwa kamu akan menaati aturan sekte jika dibebaskan?”
+
+Qian menahan napas sebelum menjawab. “Saya melihat roda miring dan tali hampir putus. Saya sudah memperingatkan orang di dekat saya. Kalau saya tidak mengubah penyangga, muatan bisa menimpa pekerja.”
+
+“Apakah kamu tahu bahwa penyangga yang kamu pasang akan menahan beban?”
+
+“Tidak sepenuhnya. Saya memilih bagian yang menurut saya paling stabil.”
+
+“Jadi kamu mengambil keputusan tanpa mengetahui hasilnya.”
+
+“Ya.”
+
+Jawaban itu membuat ruangan hening sesaat. Qian tidak mencoba menyebut tindakannya sempurna. Ia tahu penyangga yang dipilihnya tidak menyelamatkan perlengkapan, hanya memberi waktu bagi pekerja untuk menjauh.
+
+Pemimpin Sekte menatap Gu. “Mengapa kamu bersedia menjamin pengawasannya?”
+
+“Karena ia memiliki kemampuan mengamati gerakan dan keadaan sekitarnya. Saya belum tahu batas kemampuannya. Saya ingin memberinya kesempatan menjalani penilaian sebagai calon murid, bukan menjanjikan hasil yang belum terbukti.”
+
+“Dan jika ia gagal?”
+
+“Pembebasannya tetap berlaku. Ia harus mencari penghidupan sendiri.”
+
+Liang mengajukan satu keberatan terakhir. “Jika dibebaskan, siapa yang menggantikan pekerjaannya?”
+
+“Balai Urusan Dalam dapat mengatur pengganti dari tenaga kerja yang tersedia,” jawab Pemimpin Sekte. “Kekurangan satu pekerja bukan alasan yang cukup untuk menahan seseorang yang telah memenuhi pertimbangan khusus.”
+
+Pemimpin Sekte meminta para tetua menyampaikan pendapat. Dua orang mendukung pembebasan dan penilaian calon murid. Satu orang menolak karena khawatir keputusan itu menjadi preseden. Dua lainnya meminta agar pembebasan tidak disertai hak istimewa sebelum Qian lulus penilaian.
+
+Pemungutan suara dilakukan. Empat suara mendukung pembebasan dengan syarat, dua menolak.
+
+Pemimpin Sekte mengesahkan keputusan Dewan.
+
+Status budak Chen Qian dicabut secara permanen. Balai Urusan Dalam diperintahkan menghapus namanya dari daftar tenaga kerja dan menyerahkan catatan pembebasan resmi. Qian kemudian dapat mengikuti penilaian dasar sebagai calon murid luar. Kedua keputusan itu dicatat terpisah.
+
+Ma Zhen kehilangan kedudukan sebagai pengawas kelompok pemindahan. Ia dikenai hukuman pengurangan tunjangan dan larangan memegang pengawasan pekerja selama satu tahun karena mengabaikan peringatan keselamatan dan memberikan laporan yang tidak lengkap. Ia tidak dipenjara atau diusir dari sekte. Sebelum meninggalkan ruangan, ia menatap Qian dengan kebencian yang tidak disembunyikan.
+
+Qian tidak membalas tatapan itu. Ia belum memiliki kekuatan untuk menghadapi Ma Zhen jika lelaki itu memilih menyerangnya lagi.
+
+Setelah sidang, seorang petugas membawa Qian ke Balai Urusan Dalam. Ia diminta menyerahkan tanda pengenal pekerja dan menerima lembar pembebasan. Tidak ada upacara. Tidak ada pakaian murid yang langsung diberikan.
+
+“Mulai hari ini, kamu bukan lagi budak Lingjian,” kata petugas itu. “Namun sampai penilaian selesai, kamu tidak memiliki kedudukan sebagai murid. Tempat tinggalmu akan dipindahkan ke ruang calon murid sementara.”
+
+Qian membaca namanya pada lembar itu. Ia tidak pernah memiliki dokumen yang menyatakan dirinya bebas. Kini ada satu lembar yang mengubah statusnya, tetapi tidak menghapus sepuluh tahun yang telah berlalu.
+
+Ia keluar dari Balai Urusan Dalam dengan tangan kosong selain surat tersebut.
+
+Pekerja tua menunggunya di luar gudang. Ia telah mendengar keputusan dari pekerja lain. Untuk beberapa saat, keduanya hanya berdiri saling memandang.
+
+“Kamu sudah bebas,” kata lelaki tua itu.
+
+“Ya.”
+
+“Jangan kira semua orang akan memperlakukanmu lebih baik.”
+
+“Saya tahu.”
+
+Pekerja tua mengangguk. Ia tidak ikut pindah, tidak meminta Qian membawanya, dan tidak mengucapkan janji untuk bertemu lagi. Ia masih harus menjalani hidupnya sendiri di Lingjian.
+
+Qian menyimpan surat pembebasan di bagian dalam bajunya. Ia berjalan menuju ruang calon murid. Di sana, ia akan dinilai bukan sebagai pekerja yang mengangkat beban, melainkan sebagai seseorang yang mungkin layak mempelajari bela diri.
+
+Untuk pertama kalinya, ia memiliki kesempatan memilih jalan hidupnya sendiri.
+
+Kesempatan itu belum menjamin ia akan berhasil.
