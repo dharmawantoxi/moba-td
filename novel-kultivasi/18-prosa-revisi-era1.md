@@ -2253,7 +2253,7 @@ Di belakangnya, Gu meminta Han mengirim salinan hasil pengujian kepada petugas B
 Gu tidak akan mengajukan pembebasan hanya karena Qian mampu mengamati dua tebasan.
 
 
-## Bab 6 — Kesaksian yang Tidak Dibeli
+## Bab 6 — Kesaksian dan Harga Tenaga Kerja
 
 Deng Shun datang ke Balai Urusan Dalam sebelum tugas pagi dimulai.
 
@@ -2482,7 +2482,7 @@ Namun ia belum bebas.
 Ma Zhen masih mengawasi pekerjaan. Sistem yang membiarkan seorang pengawas menentukan jatah dan hukuman masih berdiri. Dan Gu Shouyuan belum memutuskan apakah ia bersedia mempertaruhkan kedudukannya untuk seorang budak.
 
 
-## Bab 11 — Harga Tenaga Kerja
+### Harga Tenaga Kerja
 
 Gu Shouyuan membaca ringkasan pemeriksaan untuk kedua kalinya.
 
