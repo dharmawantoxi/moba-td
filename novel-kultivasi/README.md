@@ -33,7 +33,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-lintas-era.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan gerbang kesinambungan Era 8 |
+| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan gerbang kesinambungan Era 8 |
 
 ## Aturan penting proyek
 
