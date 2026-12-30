@@ -365,3 +365,5 @@ Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audi
 - Bab 7 — Halaman yang Belum Siap: perlengkapan yang belum tersedia memicu bentrokan murid luar dengan pekerja; Qian menghindari satu serangan tetapi kalah setelah lawan mengubah jarak, dan Han Zhenyu melaporkan insiden ke Balai Pengajaran. Audit: `25-audit-prosa-revisi-era1-bab7.md`. Han kini tercatat sebagai tokoh yang pertama kali muncul pada Era 1, bukan hanya Era 2.
 
 - Bab 8 — Laporan dari Halaman: Han Zhenyu membawa laporan ke Gu Shouyuan; Gu memeriksa keterangan Qian dan menjaga batas bahwa perkara serta status budaknya belum diputuskan. Audit: `26-audit-prosa-revisi-era1-bab8.md`.
+
+- Bab 9 — Dua Gerak: Gu menguji pengamatan Qian melalui gerakan yang dapat dibandingkan; Qian membuat prediksi yang benar, salah membaca perubahan arah, dan tidak mampu membedakan gerakan Gu. Audit: `27-audit-prosa-revisi-era1-bab9.md`.
