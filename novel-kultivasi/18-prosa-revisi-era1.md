@@ -2687,7 +2687,7 @@ Qian berjalan kembali menuju gudang. Ia telah menyatakan keinginannya sendiri, t
 Ia tidak tahu apakah mereka akan menganggap kebebasannya lebih berharga daripada tenaga kerjanya.
 
 
-## Bab 7 — Keputusan Dewan
+## Bab 7 — Keputusan dan Hak untuk Memulai
 
 Dewan Tetua berkumpul setelah laporan Balai Urusan Dalam dan Balai Pengajaran diterima.
 
@@ -2876,7 +2876,7 @@ Ia telah dibebaskan dari status budak. Namun ia belum menjadi bagian dari barisa
 Untuk masuk ke sana, ia masih harus diuji.
 
 
-## Bab 8 — Hak untuk Memulai
+### Hak untuk Memulai
 
 Penilaian dilakukan beberapa hari setelah pembebasan Qian.
 
