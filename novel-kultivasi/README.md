@@ -26,12 +26,12 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 
 | File | Isi |
 |---|---|
-| [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, tokoh Xie San/Devan dan petunjuknya, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap cerita: outline Era 1–8, prinsip build-up, dan cakrawala Saptaloka tanpa target jumlah bab atau jadwal transisi |
+| [`00-bible.md`](./00-bible.md) | Bible kerja: fondasi dan keputusan sementara yang dapat direvisi, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, tokoh Xie San/Devan dan petunjuknya, senjata, dan aturan konsistensi |
+| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap cerita: outline yang telah dirancang, redesain Era 8, prinsip build-up, dan cakrawala Saptaloka tanpa target jumlah bab atau jadwal transisi |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
-| [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
+| [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, dan evaluasi sistem pascadantian; rincian Jaringan Simpul lama berstatus arsip |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
 | [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit kesinambungan dan build-up lintas era yang sudah dirancang |
 | [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka dan audit kualitas lintas era |
