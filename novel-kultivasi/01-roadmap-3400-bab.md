@@ -486,7 +486,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Qian mengalami kekalahan dari Xu Cheng dan Luo Tian, kegagalan menerapkan prinsip manual dalam tugas lapangan, luka, serta hukuman halaman. Kemenangan turnamen tidak mengubahnya menjadi pendekar yang tak terkalahkan.
 - Luo Tian mulai memperhatikan Qian setelah final, lalu merasa tersaingi karena akses terbatas Qian dan perbandingan para murid. Ia telah mencoba jalur resmi, gagal dalam penilaian, dan mengetahui batas kewenangan ruang Manual Inti. Ia belum mencuri, membunuh, memfitnah, atau menyusun rencana matang.
 - Wei Jingshan dan sistem penjagaan telah diperkenalkan dengan kekuatan serta kelemahan prosedural yang wajar. Era 7 harus memperlihatkan siapa yang membantu Luo, apa kepentingan mereka, bagaimana akses diperoleh, bagaimana Wei memergoki pencurian, dan bagaimana bukti palsu dapat dipercaya meskipun ada catatan berlapis.
-- Jika pembangunan akses, bantuan orang dalam, atau motivasi Luo pada Era 7 belum cukup, rentang bab harus diperpanjang. Jangan memaksakan pencurian hanya karena Era 7 sudah diberi nomor 261–320.
+- Jika pembangunan akses, bantuan orang dalam, atau motivasi Luo pada Era 7 belum cukup, rentang bab harus diperpanjang. Jangan memaksakan pencurian atau hukuman hanya demi mempertahankan nomor bab; Era 7 kini dirancang pada Bab 261–330 dan dapat diperpanjang lagi bila diperlukan.
 
 
 ### Era 7: Pedang Eksekusi (Bab 261–330)
