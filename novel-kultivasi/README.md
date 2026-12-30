@@ -63,6 +63,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`33-audit-bahasa-dan-kontinuitas-mikro-era1.md`](./33-audit-bahasa-dan-kontinuitas-mikro-era1.md) | Audit urutan waktu, cedera, tokoh, kata ganti, pilihan istilah, dan repetisi gestur |
 | [`34-pembacaan-pembaca-tanpa-outline-era1.md`](./34-pembacaan-pembaca-tanpa-outline-era1.md) | Simulasi pembacaan sebagai pembaca baru: daya tarik, tempo lambat, dan keputusan lanjut/tidak |
 | [`35-pembacaan-penuh-era1-setelah-penyuntingan.md`](./35-pembacaan-penuh-era1-setelah-penyuntingan.md) | Snapshot pembacaan penuh sebelum penyuntingan bahasa akhir |
+| [`36-audit-penyuntingan-bahasa-akhir-era1.md`](./36-audit-penyuntingan-bahasa-akhir-era1.md) | Audit penyuntingan baris terakhir tujuh bab, gaya, kesinambungan, dan putusan editorial |
 ## Aturan penting proyek
 
 > Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
