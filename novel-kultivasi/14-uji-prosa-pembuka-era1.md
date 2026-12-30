@@ -80,7 +80,7 @@ Orang-orang di depan ragu. Qian melihat tali itu kembali menegang. Simpulnya ber
 
 Qian melepaskan kedua tangannya dari kereta.
 
-“Roda kiri harus diganjal. Bebannya akan jatuh ke sana.”
+“Roda kiri harus ditahan. Bebannya akan jatuh ke sana.”
 
 Ma Zhen menatapnya. “Siapa yang menyuruhmu bicara?”
 
@@ -94,13 +94,13 @@ Ma Zhen melangkah mendekat. Tongkatnya terangkat.
 
 Tali pengikat mengeluarkan bunyi serat putus.
 
-Qian menarik pekerja tua menjauh dari roda. Ia tidak sempat menarik orang lain. Kereta berguncang ketika roda kiri naik ke atas ganjal. Muatan batu bergeser. Tali atas putus, dan sasaran silinder jatuh dari kereta.
+Qian menarik pekerja tua menjauh dari roda. Ia tidak sempat menarik orang lain. Balok itu terlalu tinggi untuk menahan roda yang sedang bergerak. Roda kiri naik ke atasnya dan mengangkat sisi kereta secara mendadak. Muatan batu bergeser. Tali atas yang sudah aus putus, dan sasaran silinder jatuh dari kereta.
 
 Batu itu menghantam lantai. Sebagian sisinya pecah. Ujung kereta terangkat, lalu jatuh kembali dengan suara keras. Seorang pekerja terlempar ke belakang dan membentur tumpukan kayu, tetapi tidak tertimpa muatan.
 
 Beberapa saat tidak ada yang bergerak.
 
-Qian masih memegang lengan pekerja tua. Telapak tangan kanannya tersayat ketika menarik lelaki itu menjauh. Luka itu cukup dalam untuk membuka kulit di pangkal ibu jari dan mengalirkan darah ke pergelangan. Telapak tangannya terseret pada ujung besi pengikat yang menonjol ketika ia menarik lelaki itu menjauh. Qian membalutnya dengan kain, tetapi gerakan menggenggam tetap terasa sakit.
+Qian masih memegang lengan pekerja tua. Telapak tangan kanannya terseret pada ujung besi pengikat yang menonjol. Kulit di pangkal ibu jari terbuka dan darah mengalir hingga pergelangan. Qian membalutnya dengan kain, tetapi gerakan menggenggam tetap terasa sakit.
 
 Ma Zhen memandang sasaran batu yang pecah. Wajahnya mengeras.
 
@@ -483,7 +483,7 @@ Dua hari setelah pemukulan itu, Ma Zhen mengirim Qian kembali ke halaman latihan
 
 Pekerja tua ikut dalam kelompok tersebut. Ia membawa dua batang penyangga di bahunya, sedangkan Qian mendorong kereta kecil berisi papan.
 
-Halaman latihan sedang digunakan oleh murid luar. Beberapa sasaran kayu telah dipasang di sisi utara. Di tengah lapangan, seorang pemuda berjubah biru muda berlatih pedang di bawah pengawasan seorang instruktur. Tubuhnya tinggi dan ramping, rambutnya diikat dengan pita hitam, dan sebuah bekas luka kecil tampak di dagu. Gerakannya teratur. Setiap tebasan berhenti tepat di depan sasaran sebelum pedangnya kembali ke posisi awal.
+Halaman latihan sedang digunakan oleh murid luar. Beberapa sasaran kayu telah dipasang di sisi utara. Di tengah lapangan, seorang pemuda berjubah biru muda berlatih dengan pedang kayu di bawah pengawasan seorang instruktur. Tubuhnya tinggi dan ramping, rambutnya diikat dengan pita hitam, dan sebuah bekas luka kecil tampak di dagu. Gerakannya teratur. Setiap tebasan berhenti tepat di depan sasaran sebelum pedangnya kembali ke posisi awal.
 
 Qian tidak mengenal namanya. Ia hanya tahu pemuda itu murid luar dari tanda kain di lengan bajunya.
 
@@ -513,7 +513,7 @@ Wajahnya berubah.
 
 Pekerja muda itu segera berlutut. “Maaf, Tuan.”
 
-Pemuda tersebut mengayunkan sisi pedangnya. Punggung bilah menghantam bahu pekerja itu hingga ia terjatuh. Batang kayu berguling menjauh.
+Pemuda tersebut mengayunkan sisi pedang kayunya. Punggung bilah menghantam bahu pekerja itu hingga ia terjatuh. Batang kayu berguling menjauh.
 
 “Berdiri. Ambil barangmu.”
 
@@ -646,7 +646,7 @@ Nama Chen Qian kini tercatat dalam dua perkara yang berbeda.
 
 ## Bab 3 — Pertanyaan di Balai Pengajaran
 
-Pemeriksaan tabib hanya memastikan bahwa tidak ada tulang Qian yang patah. Bahu kirinya mengalami memar berat, rusuk kanannya bengkak, dan bagian dalam bibirnya robek akibat benturan. Tabib memberinya salep untuk luka luar dan meminta agar ia tidak mengangkat beban berat selama beberapa hari.
+Pemeriksaan tabib memastikan tidak ada tulang Qian yang patah. Bahu kirinya memar berat, rusuk kanannya bengkak, dan bagian dalam bibirnya robek akibat benturan. Luka telapak tangan kanan yang terbuka kembali dibersihkan dan dibalut ulang. Tabib mengoleskan salep pada luka luar dan melarangnya mengangkat beban berat selama beberapa hari.
 
 Qian tidak diberi waktu istirahat penuh. Ia ditempatkan di ruang penyimpanan dekat halaman, dengan tugas memilah perlengkapan ringan. Pengawas kerja menyebut itu sebagai keringanan sementara. Qian tahu ia tetap harus bekerja selama tubuhnya mampu bergerak.
 
@@ -1152,15 +1152,11 @@ Tatapannya berhenti pada Qian.
 
 Qian mengangguk. Ia tidak ingin gagal karena memaksakan tubuh, tetapi ia juga tidak ingin meminta pengecualian lebih dari yang diperlukan.
 
-Ujian pertama adalah ketahanan tubuh. Para calon murid diminta berjalan mengitari halaman sambil membawa beban kayu yang tidak terlalu berat. Qian memilih beban paling ringan setelah instruktur menyatakan pilihan itu diperbolehkan bagi peserta yang sedang pulih.
+Ujian pertama menggabungkan ketahanan tubuh dan keseimbangan. Para calon murid membawa beban kayu ringan mengitari halaman, melewati deretan balok rendah, lalu mengubah arah pada tanda sebelum meletakkan beban di garis akhir. Qian memilih beban paling ringan, pilihan yang diizinkan bagi peserta yang sedang pulih.
 
-Ia menyelesaikan putaran tanpa berhenti, tetapi langkahnya lebih lambat daripada empat peserta lain. Pada putaran terakhir, rusuknya mulai sakit. Ia mengatur napas pendek dan menjaga beban tetap dekat dengan tubuh, mengikuti cara mengangkat yang pernah diajarkan pekerja tua. Ketika tiba di garis akhir, ia meletakkan beban dengan hati-hati.
+Ia menyelesaikan lintasan tanpa berhenti, tetapi lebih lambat daripada empat peserta lain. Pada belokan kedua, bahu kirinya terasa nyeri dan rusuk kanannya mulai berdenyut. Ia memperpendek langkah, menjaga beban dekat ke tubuh, dan mengatur napas seperti yang pernah diajarkan pekerja tua. Ia berhasil mencapai garis akhir tanpa kehilangan keseimbangan.
 
-Han Zhenyu mencatat hasilnya tanpa komentar.
-
-Ujian kedua mengukur keseimbangan dan pijakan. Para calon murid harus melintasi deretan balok rendah, berpindah arah pada tanda, lalu berhenti tanpa kehilangan keseimbangan. Qian tidak cepat. Namun ia menempatkan kaki dengan cermat dan tidak mengayunkan tubuh berlebihan. Pada belokan kedua, bahu kirinya terasa nyeri ketika ia mencoba menahan gerakan. Ia mengubah arah dengan langkah lebih pendek dan berhasil menyelesaikan lintasan.
-
-Salah satu calon murid mendengus melihat kecepatannya. Qian tidak menoleh.
+Salah satu calon murid mendengus melihat kecepatannya. Qian tidak menoleh. Han Zhenyu mencatat hasilnya tanpa komentar.
 
 Ujian ketiga adalah pengaturan napas. Han Zhenyu memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
 
@@ -1184,7 +1180,29 @@ Han menatap catatannya. “Apa yang dia ajarkan?”
 
 Han tidak bertanya lagi.
 
-Setelah istirahat singkat, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
+Setelah istirahat singkat, Han menguji pengaturan napas para calon murid. Ia memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
+
+Qian mengikuti. Pada tarikan kedua, napasnya tersendat karena rusuk yang cedera. Ia mengurangi kedalaman tarikan dan menyesuaikan hitungan. Hasilnya tidak sempurna, tetapi iramanya kembali stabil.
+
+“Siapa yang mengajarimu?” tanya Han.
+
+“Seorang pekerja tua.”
+
+“Dia murid Lingjian?”
+
+“Saya tidak tahu. Dia tidak pernah mengatakan begitu.”
+
+Han menatap catatannya. “Apa yang dia ajarkan?”
+
+“Cara berdiri, mengangkat beban, dan mengatur napas supaya tenaga tidak cepat habis.”
+
+“Pernah dia mengajarimu mengalirkan tenaga dalam?”
+
+“Tidak.”
+
+Han tidak bertanya lagi.
+
+Setelah itu, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
 
 Asisten memperagakannya dua kali. Para calon murid diminta mengulang urutannya.
 
@@ -1248,11 +1266,11 @@ Qian menunggu keputusan berikutnya.
 
 Qian menerima tanda itu tanpa tersenyum. Satu lembar penerimaan tidak menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
 
-Han menyerahkan selembar tanda penerimaan sementara. “Besok kamu akan menerima pakaian murid luar dan ditempatkan di ruang dasar. Latihan pedang belum dimulai sampai tabib menyatakan bahumu cukup pulih.”
+Han menyerahkan selembar tanda hasil penilaian sementara. “Keputusan penerimaan akan dicatat Balai Pengajaran setelah pemeriksaan administrasi selesai. Sampai itu dilakukan, kamu belum boleh mengikuti latihan murid luar.”
 
 Qian menerima lembar itu dengan kedua tangan.
 
-Di luar halaman, Gu Shouyuan menunggu bersama petugas Balai Pengajaran. Ia tidak bertanya apakah Qian menang atau mengalahkan peserta lain.
+Menjelang sore, pemeriksaan administrasi selesai. Gu Shouyuan datang bersama seorang petugas Balai Pengajaran yang membawa tanda penerimaan resmi. Gu tidak bertanya apakah Qian menang atau mengalahkan peserta lain.
 
 “Bagaimana hasilnya?” tanyanya.
 
@@ -1268,7 +1286,7 @@ Gu memandang Qian. “Kamu mendengar penjelasannya?”
 
 “Belum tentu. Tetapi kamu akan punya kesempatan untuk membuktikannya.”
 
-Gu menyerahkan tanda penerimaan resmi yang telah disahkan Balai Pengajaran. Nama Chen Qian tercatat sebagai murid luar tingkat awal Sekte Lingjian. Tidak ada gelar khusus, hak istimewa, atau teknik warisan yang diberikan kepadanya.
+Petugas itu menyerahkan tanda penerimaan resmi yang telah disahkan Balai Pengajaran. Nama Chen Qian tercatat sebagai murid luar tingkat awal Sekte Lingjian. Tidak ada gelar khusus, hak istimewa, atau teknik warisan yang diberikan kepadanya.
 
 Qian membaca namanya sekali, lalu menyimpan tanda itu.
 
