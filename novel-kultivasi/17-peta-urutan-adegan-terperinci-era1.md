@@ -357,3 +357,5 @@ Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audi
 - Bab 3 — Serat yang Disisihkan: Qian mencari informasi tentang tali, menukar jatah untuk keterangan yang belum dapat dijadikan kesaksian, dan melihat Ma Zhen menekan Deng melalui penugasan kerja. Audit: `21-audit-prosa-revisi-era1-bab3.md`.
 
 - Bab 4 — Tanda Merah: Qian menemukan potongan tali bertanda kapur merah, menyerahkannya kepada petugas tanpa membuka identitas sumber, sementara Deng menanggung akibat penugasan di lereng timur. Audit: `22-audit-prosa-revisi-era1-bab4.md`.
+
+- Bab 5 — Tongkat Hitam: Ma Zhen mencoba memaksa Qian mengubah keterangannya; Qian menghindari satu ayunan, gagal membaca serangan berikutnya, terluka kembali, dan seorang pekerja melaporkan pemukulan. Audit: `23-audit-prosa-revisi-era1-bab5.md`.
