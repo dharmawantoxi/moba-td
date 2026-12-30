@@ -64,7 +64,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 
 ## Sistem Kultivasi dan Identitas Bela Diri Qian
 
-Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur. Sistem kultivasi pascadantian masih dirancang ulang. Rancangan Jaringan Simpul 18 simpul dan enam jenjang telah ditarik dari jalur aktif. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md) dan [redesain Era 8](./08-redesain-era8.md).
+Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Sirkulasi Tanpa Pusat adalah rancangan kerja sistem pascadantian. Rancangan Jaringan Simpul 18 simpul dan enam jenjang telah ditarik dari jalur aktif. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md) dan [rancangan Sirkulasi Tanpa Pusat serta konflik Jianghu](./09-sirkulasi-dan-konflik-jianghu.md).
 
 
 Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik tidak boleh muncul atau matang tanpa proses dan prasyarat yang telah dibangun.
@@ -72,7 +72,7 @@ Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik t
 
 ## Perubahan kronologi pascaturnamen
 
-Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Qian bertemu Xie San pada Bab 330. Outline Era 8 Bab 331–530 yang lama telah ditarik dari jalur aktif; struktur pengganti belum dipecah menjadi bab dan mengikuti dokumen `08-redesain-era8.md`.
+Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Qian bertemu Xie San pada Bab 330. Outline Era 8 Bab 331–530 yang lama telah ditarik dari jalur aktif. Struktur baru mengembangkan Sirkulasi Tanpa Pusat dan konflik Sumpah Batu Hitam di Kota Yanshui; belum dipecah menjadi bab dan mengikuti dokumen `09-sirkulasi-dan-konflik-jianghu.md`.
 
 
 ## Status Era 6
@@ -91,4 +91,4 @@ Tidak ada bagian cerita yang wajib dipertahankan hanya karena pernah disebut kan
 
 Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untuk peralihan Wuxia ke Xianxia. Era dan arc adalah alat bantu yang boleh diperpanjang, dipersingkat, dipecah, digabung, atau dirombak. Peristiwa besar harus menunggu motivasi, informasi, konflik, kemampuan, dan konsekuensi yang cukup. Novel berakhir ketika konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang layak, bukan ketika mencapai angka tertentu. Roadmap menjadi panduan yang terus diperbarui, bukan jadwal kaku.
 
-**Catatan status:** outline lama Era 8 Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian juga sedang dievaluasi ulang. Arah pengganti tercatat di `08-redesain-era8.md`; outline bab baru belum ditetapkan.
+**Catatan status:** outline lama Era 8 Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian telah ditarik dari jalur aktif. Arah pengganti adalah Sirkulasi Tanpa Pusat dan konflik Sumpah Batu Hitam; rincian ada di `09-sirkulasi-dan-konflik-jianghu.md`. Outline bab baru belum ditetapkan.
