@@ -16,7 +16,7 @@ Bagian wuxia harus terasa sebagai dunia **martial arts fantasy**, bukan kisah pe
 
 ### Era 1: Budak di Bawah Pedang Lingjian
 
-**Status: draf prosa tujuh bab kerja telah terbentuk, belum kanon.** Struktur 35 bab lama ditarik dari jalur aktif. Prototipe lima bab dan nilai 7,4/10 telah disisihkan sebagai bahan serta penilaian historis. Versi kerja terbaru berada di [18-prosa-revisi-era1.md](./18-prosa-revisi-era1.md); lima koreksi dramatik telah diterapkan dan audit kesatuan, bahasa, kesinambungan mikro, serta simulasi pembacaan tercatat pada dokumen 32–34. Draf masih memerlukan penyuntingan selektif dan, bila memungkinkan, uji baca manusia. Era 2 tetap tertutup sampai Era 1 disetujui pengguna. Tidak ada jumlah bab yang ditetapkan.
+**Status: lulus pembacaan internal model sebagai pembaca; fondasi Era 1 disetujui untuk membuka audit Era 2.** Struktur 35 bab lama ditarik dari jalur aktif. Prototipe lima bab dan nilai 7,4/10 telah disisihkan sebagai bahan serta penilaian historis. Versi kerja terbaru berada di [18-prosa-revisi-era1.md](./18-prosa-revisi-era1.md); penyuntingan bahasa akhir dan koreksi kesinambungan telah diterapkan. Putusan pembaca tercatat dalam [37-putusan-pembaca-era1-dan-pembukaan-era2.md](./37-putusan-pembaca-era1-dan-pembukaan-era2.md). Kelulusan ini bukan klaim masterpiece atau larangan revisi. Audit struktural Era 2 kini dibuka; prosa Era 2 belum boleh ditulis sebelum audit selesai. Tidak ada jumlah bab yang ditetapkan.
 
 Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan kerja → Ma Zhen membalas dan menimpakan kesalahan → Qian mencari saksi dan bukti → pekerja tua menentukan apakah bersaksi → bentrokan di area latihan membuat persoalan sampai ke Balai Pengajaran → Gu menguji dan menyelidiki → pengajuan pembebasan ditentang → Qian dibebaskan dan diterima sebagai murid luar.
 
@@ -29,7 +29,7 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 
 ### Era 2: Jalan Pedang dan Darah (Bab 36–75)
 
-**Status: outline revisable, tetapi tertutup.** Jangan mengembangkan atau menulis Era 2 sebelum Era 1 disetujui pengguna. Era ini tidak lagi dibangun sebagai deretan latihan dan duel yang berdiri sendiri. Perkembangan Qian bergerak melalui tiga rangkaian yang saling menyebabkan: pembentukan dasar pedang dan kekalahan pertamanya, tugas pengawalan yang menguji keputusan hidup-mati, lalu pertukaran bela diri antarsekte dan penilaian awal calon peserta turnamen.
+**Status: terbuka untuk audit dan redesain struktural; belum boleh masuk penulisan prosa.** Era 1 telah lulus pembacaan internal model sebagai pembaca. Outline ini adalah bahan kerja, bukan kewajiban nomor bab atau jumlah bab. Periksa ulang seluruh rangkaian berdasarkan titik akhir naskah Era 1 yang aktual sebelum menetapkan struktur final. Era ini tidak boleh dibangun sebagai deretan latihan dan duel yang berdiri sendiri. Perkembangan Qian bergerak melalui tiga rangkaian yang saling menyebabkan: pembentukan dasar pedang dan kekalahan pertamanya, tugas pengawalan yang menguji keputusan hidup-mati, lalu pertukaran bela diri antarsekte dan penilaian awal calon peserta turnamen.
 
 **Tujuan era**
 - Qian memulai Era 2 sebagai murid luar yang baru dibebaskan. Ia belum memiliki ilmu pedang resmi, kendali qi yang matang, reputasi, atau teknik pribadi.
