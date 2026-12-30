@@ -1,6 +1,6 @@
 # Audit Prosa Era 1 — Langit Kedua
 
-> **Status: audit struktur dan draf prosa.** Dokumen ini menilai rangkaian dalam `14-uji-prosa-pembuka-era1.md`. Hasilnya belum mengesahkan prosa sebagai kanon atau naskah final. Audit dilakukan terhadap sebab-akibat, kesinambungan, karakter, ketegangan, aturan dunia, dan pengalaman pembaca.
+> **Status: audit akhir menyeluruh selesai; draf tetap belum kanon.** Dokumen ini menilai rangkaian dalam `14-uji-prosa-pembuka-era1.md` dari awal sampai akhir, termasuk pemeriksaan silang terhadap Bible, rupa tokoh, konsistensi, redesain, dan uji kelayakan Era 1. Audit tidak otomatis mengesahkan prosa sebagai naskah kanon atau final.
 
 ## 1. Kesimpulan umum
 
@@ -106,3 +106,39 @@ Penyuntingan putaran pertama telah memangkas beberapa pengulangan, menegaskan ba
 Yang masih diperlukan adalah pembacaan penyuntingan akhir dari awal sampai akhir untuk memeriksa kelancaran transisi, konsistensi cedera, pilihan kata, dan kualitas kalimat pada tingkat paragraf. Draf tetap berstatus uji prosa, bukan naskah kanon.
 
 **Era 2 belum dibuka.**
+
+## 7. Hasil pembacaan akhir menyeluruh
+
+Pembacaan kedua dilakukan secara berurutan dari adegan pembuka sampai penilaian calon murid, lalu dicocokkan dengan `00-bible.md`, `02-rupa-tokoh.md`, `03-pengecekan-konsistensi.md`, `12-redesain-era1.md`, dan `13-uji-kelayakan-era1.md`.
+
+### Koreksi yang diterapkan setelah pembacaan akhir
+
+1. **Peringatan pekerja tua kini konsisten.** Adegan awal menyebut ia memperingatkan roda miring sekaligus tali atas yang sudah berbulu. Kesaksiannya kepada Duan Rui tidak lagi muncul sebagai informasi baru yang tidak pernah ditanam sebelumnya.
+2. **Penyebab luka telapak kanan diperjelas.** Telapak tangan Qian terseret ujung besi pengikat yang menonjol ketika ia menarik pekerja tua menjauh. Luka itu tetap terbuka kembali saat ia menahan tubuh di halaman latihan dan masih membatasi genggaman saat penilaian pedang.
+3. **Urutan petunjuk pekerja tua diperbaiki.** Ia tidak lagi dikatakan menolak memberi pelajaran lain tepat sebelum adegan menunjukkan ia mengajarkan pengaturan napas. Kini ia tidak menambahkan petunjuk saat itu, lalu memberi koreksi napas pada giliran kerja berikutnya.
+4. **Pemungutan suara Dewan diperjelas.** Enam suara berasal dari lima tetua dan Pemimpin Sekte yang hadir; hasil empat mendukung dan dua menolak kini terbaca tanpa ambiguitas.
+5. **Pengulangan penutup pembuka dipangkas.** Kalimat yang mengulang bahwa Ma Zhen kini mengingat Qian dihapus.
+6. **Nomor bab tetap di acuan Era 1 dibersihkan.** Rujukan akhir Era 1 sebagai Bab 35 di Bible, panduan rupa tokoh, dan pengecekan konsistensi diganti menjadi akhir Era 1 tanpa nomor tetap. Era 2 tetap belum dibuka; rentang babnya harus mengikuti build-up, bukan diasumsikan dari nomor lama.
+
+### Hasil pemeriksaan silang
+
+- Usia 14 tahun, pembelian sekitar usia empat tahun, dan sepuluh tahun perbudakan konsisten.
+- Qian tidak mengingat keluarga dan tidak memiliki motivasi dendam keluarga.
+- Status awal sebagai budak dan tidak adanya hak pendidikan resmi terjaga.
+- Pekerja tua memberi pengetahuan praktis yang terbatas. Draf belum mengungkap riwayat perguruan kecilnya secara langsung; hal itu dapat disampaikan kemudian jika memang berguna, tanpa menjadikannya guru rahasia.
+- Ma Zhen tetap pengawas lokal yang mengandalkan jabatan, jatah, dan intimidasi; ia bukan pendekar besar atau dalang konflik Jianghu.
+- Gu memperoleh informasi melalui laporan instruktur, menguji Qian, dan menggunakan jalur pemeriksaan serta Dewan. Ia tidak membebaskan Qian seorang diri.
+- Pembebasan permanen dan penerimaan murid luar tetap dua keputusan berurutan.
+- Murid luar yang menyerang Qian tetap insidental dan tidak otomatis menjadi Xu Cheng. Instruktur meminta keterangannya, sehingga pelanggaran itu memiliki tindak lanjut.
+- Pengamatan Qian tidak mengungkap nama jurus, asal aliran, atau metode qi; ia dapat salah membaca dan tidak mampu mengeksekusi gerakan yang dipahaminya.
+- Cedera bahu dan rusuk memengaruhi pekerjaan serta penilaian. Luka telapak kanan tetap menjadi batas yang terlihat.
+- Tidak ada jurus eksklusif yang dipakai tanpa jalur perolehan, tidak ada teknik instan, dan ambisi menjadi yang terkuat belum muncul.
+- Dunia bela diri tampil melalui pedang bercahaya, demonstrasi tenaga, latihan, serta jurang kemampuan. Prosa tidak mengubah cerita menjadi drama administrasi biasa.
+
+### Catatan yang tidak menghalangi fondasi
+
+- Riwayat pekerja tua sebagai mantan pengikut perguruan kecil belum diungkapkan dalam adegan ini. Itu bukan kontradiksi; draf sengaja membatasi pengetahuan yang ia berikan. Jika latar itu akan dipakai untuk membangun hubungan atau dasar bela diri Qian, ungkapkan secara wajar pada adegan berikutnya.
+- Draf ini merupakan rangkaian adegan uji, belum dibagi menjadi bab dengan panjang dan ritme bab final. Jangan menetapkan jumlah bab hanya agar cocok dengan struktur lama.
+- Pengalaman Qian tentang qi masih berupa pengamatan terhadap fenomena pada pedang dan pengenalan bahwa tenaga dalam ada, bukan pemahaman atau pengendalian qi. Perkembangan lebih jauh harus muncul melalui pengajaran dan pengalaman yang jelas.
+
+**Putusan akhir:** tidak ditemukan masalah kesinambungan besar yang mengharuskan tulang punggung Era 1 dibongkar. Draf layak menjadi dasar penyusunan naskah Era 1, tetapi belum berstatus kanon dan belum siap dianggap naskah final sebelum dipecah serta disunting sebagai bab-bab yang utuh. **Era 2 tetap tertutup sampai pekerjaan Era 1 diselesaikan dan disetujui.**
