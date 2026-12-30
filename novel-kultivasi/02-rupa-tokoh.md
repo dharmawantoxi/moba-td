@@ -84,6 +84,12 @@ Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia buk
 
 Nama dan rupa rinci pekerja tua belum dikunci. Ia pernah menjadi pengikut perguruan bela diri kecil ketika muda dan hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
 
+### Ma Zhen — Pengawas Budak Lingjian
+
+**Pria berusia sekitar empat puluh tahun, bertubuh kekar, berhidung pernah patah, berleher tebal, dan hampir selalu membawa tongkat kayu hitam untuk menghukum pekerja.**
+
+Ma Zhen mengawasi pembagian jatah, catatan hasil kerja, serta giliran para budak. Ia menyalahgunakan jabatan untuk menahan jatah dan memaksa pekerja menutup kekurangan yang sering kali ia ciptakan sendiri. Ia bukan pendekar besar atau tokoh penting Jianghu; kekuasaannya terbatas pada lingkungan kerja dan bergantung pada rasa takut serta catatan administrasi. Ia licik ketika berhadapan dengan orang yang lebih tinggi kedudukannya, tetapi kasar kepada budak yang tidak memiliki perlindungan. Ma Zhen menjadi tekanan antagonistik lokal Era 1, bukan musuh utama sepanjang novel.
+
 ---
 
 ## Tokoh Era 2 — Kanon
