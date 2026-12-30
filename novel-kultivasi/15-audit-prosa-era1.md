@@ -1,6 +1,6 @@
 # Audit Prosa Era 1 — Langit Kedua
 
-> **Status: audit akhir menyeluruh selesai; draf tetap belum kanon.** Dokumen ini menilai rangkaian dalam `14-uji-prosa-pembuka-era1.md` dari awal sampai akhir, termasuk pemeriksaan silang terhadap Bible, rupa tokoh, konsistensi, redesain, dan uji kelayakan Era 1. Audit tidak otomatis mengesahkan prosa sebagai naskah kanon atau final.
+> **Status: pembacaan akhir dari sudut pengalaman pembaca selesai; draf tetap belum kanon.** Dokumen ini menilai rangkaian dalam `14-uji-prosa-pembuka-era1.md` dari awal sampai akhir, termasuk pemeriksaan silang terhadap Bible, rupa tokoh, konsistensi, redesain, dan uji kelayakan Era 1. Audit tidak otomatis mengesahkan prosa sebagai naskah kanon atau final.
 
 ## 1. Kesimpulan umum
 
@@ -103,7 +103,7 @@ Tidak ditemukan alasan untuk membongkar ulang tulang punggung Era 1. Konflik uta
 
 Penyuntingan putaran pertama telah memangkas beberapa pengulangan, menegaskan bahwa pekerja tua adalah orang yang sama sejak adegan ruang makan, memberi tindak lanjut kepada murid luar yang menyerang Qian tanpa memaksanya menjadi tokoh penting, serta memadatkan keberatan berulang dalam sidang. Luka telapak tangan kanan tetap menjadi batas fisik yang berlanjut.
 
-Yang masih diperlukan adalah pembacaan penyuntingan akhir dari awal sampai akhir untuk memeriksa kelancaran transisi, konsistensi cedera, pilihan kata, dan kualitas kalimat pada tingkat paragraf. Draf tetap berstatus uji prosa, bukan naskah kanon.
+Pembacaan akhir dari sudut pengalaman pembaca telah dilakukan dan menghasilkan beberapa koreksi terarah. Draf tetap berstatus uji prosa, bukan naskah kanon atau naskah final.
 
 **Era 2 belum dibuka.**
 
@@ -149,11 +149,11 @@ Sembilan adegan uji telah disusun menjadi lima bab. Batas bab mengikuti perkemba
 
 | Bab | Judul kerja | Isi utama | Perkiraan jumlah kata |
 |---|---|---|---:|
-| 1 | Jatah dan Kesalahan | Kehidupan budak, kecelakaan sasaran batu, tuduhan dan akibat awal | 2.461 |
-| 2 | Orang yang Melihat | Qian mencari saksi, Ma Zhen menekan pekerja tua, bentrokan di halaman latihan | 2.180 |
-| 3 | Pertanyaan di Balai Pengajaran | Laporan instruktur, pemeriksaan Gu, penyelidikan awal dan kesaksian | 2.050 |
-| 4 | Harga Seorang Budak | Nilai tenaga kerja Qian, perlawanan kepentingan Balai Urusan Dalam, keputusan pembebasan Dewan | 1.723 |
-| 5 | Hak untuk Memulai | Penilaian calon murid luar dan perubahan status Qian | 1.326 |
+| 1 | Jatah dan Kesalahan | Kehidupan budak, kecelakaan sasaran batu, tuduhan dan akibat awal | 2.484 |
+| 2 | Orang yang Melihat | Qian mencari saksi, Ma Zhen menekan pekerja tua, bentrokan di halaman latihan | 2.152 |
+| 3 | Pertanyaan di Balai Pengajaran | Laporan instruktur, pemeriksaan Gu, penyelidikan awal dan kesaksian | 2.028 |
+| 4 | Harga Seorang Budak | Nilai tenaga kerja Qian, perlawanan kepentingan Balai Urusan Dalam, keputusan pembebasan Dewan | 1.713 |
+| 5 | Hak untuk Memulai | Penilaian calon murid luar dan perubahan status Qian | 1.270 |
 
 Jumlah kata adalah perkiraan dari draf saat ini, bukan kuota final. Bab 1–3 sudah berada di kisaran panjang kerja yang diinginkan. Bab 4 dan 5 sengaja dipisahkan: pembebasan tidak otomatis menjadikan Qian murid luar, dan penilaian calon murid adalah klimaks tahap berikutnya. Panjang keduanya boleh bertambah jika penyuntingan menemukan kebutuhan dramatik nyata, tetapi jangan dipanjangkan dengan pengulangan atau adegan pengisi.
 
@@ -189,3 +189,47 @@ Perbaikan yang diterapkan:
 - Tidak ada tambahan jurus, warisan, hubungan keluarga, atau kemampuan baru yang mengubah kanon.
 
 **Putusan:** draf lima bab kini telah melalui satu putaran penyuntingan lintas bab. Draf masih belum kanon. Tahap berikutnya adalah pembacaan akhir khusus untuk menguji daya tarik pembuka sebagai pengalaman pembaca, bukan langsung membuka Era 2.
+
+## 10. Pembacaan akhir dari sudut pengalaman pembaca
+
+Pembacaan ini menilai bukan hanya apakah alur masuk akal, tetapi apakah pembaca memiliki alasan untuk meneruskan setiap bab, memahami perubahan keadaan, dan ingin mengikuti Chen Qian setelah pembuka selesai.
+
+### Daya tarik dan ritme per bab
+
+| Bab | Efek bagi pembaca | Putusan |
+|---|---|---|
+| 1 — Jatah dan Kesalahan | Kekurangan makan dan kedudukan budak memberi tekanan konkret. Kilasan pedang bercahaya memperlihatkan bahwa dunia ini memiliki bela diri fantastis sebelum kecelakaan kereta menjadi konflik utama. | Pembuka efektif dan tidak perlu diganti dengan pertarungan paksa. Alasan Qian tidak melarikan diri kini dinyatakan singkat: gerbang dijaga, budak buron diburu, dan ia tidak punya sumber daya untuk bertahan di luar. |
+| 2 — Orang yang Melihat | Qian mencari saksi, kehilangan bukti yang disimpan, menghadapi intimidasi, lalu kalah telak ketika melindungi pekerja tua. | Bab paling kuat dalam eskalasi aksi dan karakter. Kekalahan harus tetap sepihak; jangan menambahkan kemenangan balasan agar Qian tampak keren terlalu dini. |
+| 3 — Pertanyaan di Balai Pengajaran | Pembaca melihat bakat Qian diuji dan perkara Ma Zhen diperiksa melalui jalur yang sah. | Fungsional, tetapi merupakan bagian paling lambat karena informasi pemeriksaan. Pertahankan hanya dialog yang mengubah bukti, kewenangan, atau keputusan; jangan menambah sidang atau laporan berulang. |
+| 4 — Harga Seorang Budak | Kebebasan Qian menjadi persoalan nyata: ia bisa bebas tetapi kehilangan tempat tinggal dan penghidupan, atau tetap menjadi budak. | Taruhan emosional jelas. Perdebatan Liang dan Gu perlu tetap singkat pada penyuntingan akhir karena alasan mereka sudah dipahami pembaca. |
+| 5 — Hak untuk Memulai | Penilaian membuktikan bahwa Qian punya pengamatan tajam tetapi belum memiliki dasar pedang atau kemampuan qi. | Penutup tepat. Ujian ketahanan dan keseimbangan digabung agar tidak terasa seperti daftar latihan dasar. Adegan pengamatan dan kegagalan memegang pedang menjadi pembeda utama. |
+
+### Karakterisasi Qian
+
+Qian memiliki daya tarik sebagai protagonis karena ia menghitung risiko, menahan informasi, mencari bukti, dan tidak percaya pada janji. Ia tidak membagikan makanan atau memaksa saksi. Intervensinya terhadap pekerja tua tetap dapat dipercaya karena hubungan mereka berkembang melalui bantuan praktis, percakapan, dan kesediaan pekerja tua menjadi saksi. Jangan mengubahnya menjadi penyelamat yang selalu mengorbankan diri; pertahankan campuran kepentingan pribadi, rasa berutang, dan batas moral yang mulai terbentuk.
+
+Bakat pengamatan sudah cukup jelas tanpa terasa seperti kemampuan menyalin jurus. Qian membaca pijakan dan perubahan berat, tetapi salah menafsirkan gerak tipuan, gagal menyelesaikan penghindaran, dan tidak mampu menggunakan pedang. Ini fondasi yang baik untuk perkembangan teknik ciptaannya kelak.
+
+### Keseimbangan genre
+
+Pembuka ini lebih banyak menampilkan kekerasan struktural Lingjian daripada pertarungan. Itu sesuai fungsi Era 1: pembaca perlu memahami mengapa Qian membenci sekte dan mengapa ia tetap membutuhkan kesempatan belajar di sana. Unsur martial arts fantasy tetap hadir melalui demonstrasi pedang bercahaya, gerak murid luar, pengamatan Qian, dan penilaian bela diri. Jangan menambah pertarungan besar hanya untuk memenuhi kuota aksi; pastikan bab-bab berikutnya, jika ada, memperluas pengalaman bela diri secara nyata.
+
+### Koreksi pembacaan akhir yang diterapkan
+
+1. Penyebab kecelakaan dibuat lebih terbaca: ganjal yang dipilih Qian terlalu tinggi untuk roda yang sedang bergerak, sehingga roda naik dan mengangkat sisi kereta secara mendadak. Tali memang sudah aus, tetapi keputusan Qian ikut memengaruhi kerusakan. Ia mencegah pekerja tertimpa tanpa menjadi sepenuhnya benar.
+2. Luka telapak tangan kanan yang terbuka kembali kini ditangani tabib secara eksplisit sebelum Qian dipanggil Gu. Perawatan tidak menghilangkan bekas luka atau batas genggamannya.
+3. Senjata murid luar yang memukul pekerja diperjelas sebagai pedang kayu.
+4. Penilaian ketahanan dan keseimbangan digabung agar Bab 5 tidak berubah menjadi rangkaian ujian dasar yang monoton.
+5. Tahap penerimaan diperjelas: Han memberikan hasil penilaian sementara, pemeriksaan administrasi selesai kemudian, dan petugas Balai Pengajaran menyerahkan tanda penerimaan resmi. Tidak ada keputusan resmi yang muncul tanpa proses.
+6. Alasan Qian tidak kabur dari Lingjian dinyatakan melalui penjagaan gerbang, ancaman diburu, dan ketiadaan sumber daya untuk hidup di luar. Tidak ada segel ajaib atau ikatan mistis.
+
+### Hal yang sengaja tidak diubah
+
+- Bab 1 tetap dibuka dengan jatah makan, bukan pertarungan. Ini memberi pembaca ukuran konkret tentang kehidupan Qian sebelum memperlihatkan bela diri.
+- Bab 3 dan 4 tetap memiliki unsur pemeriksaan dan keputusan, sebab pembebasan budak tidak boleh bergantung pada kemurahan hati Gu seorang diri.
+- Bab 4 dan 5 tetap terpisah walaupun lebih pendek daripada panduan 2.000–3.000 kata. Keduanya memiliki klimaks berbeda: kebebasan dari status budak dan penerimaan sebagai murid luar. Menggabungkannya akan mengaburkan dua keputusan tersebut; memanjangkannya dengan adegan pengisi lebih buruk.
+- Tidak ditambahkan kemenangan, jurus, penguasaan qi, atau hubungan rahasia untuk membuat Qian lebih menarik.
+
+**Putusan pembacaan pembaca:** pembuka sudah memiliki alasan yang cukup untuk diteruskan: tekanan hidup Qian, bakat yang belum matang, konflik dengan Ma Zhen, dan perubahan status yang diperoleh dengan harga. Kelemahan utamanya adalah bagian pemeriksaan pada Bab 3–4 berpotensi terasa administratif jika diperpanjang. Pada versi sekarang, hal itu masih dapat diterima dan tidak memerlukan pembongkaran struktur.
+
+**Status kerja:** lima bab pembuka layak dipertahankan sebagai draf kerja Era 1 setelah koreksi di atas. Belum kanon dan belum menutup seluruh pekerjaan Era 1 sampai pengguna menyetujui hasilnya. Era 2 tetap tertutup.
