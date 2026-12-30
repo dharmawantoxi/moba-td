@@ -1730,7 +1730,7 @@ Murid itu mengangkat bilah untuk memukul lagi.
 
 Suara seorang pengajar terdengar dari sisi halaman.
 
-Seorang lelaki berjubah kelabu berdiri di dekat gerbang. Ia membawa pedang kayu dan memiliki bekas luka tipis di bawah telinga kanan. Tatapannya berpindah dari murid luar ke Qian, lalu ke Deng Shun dan pecahan batu di tanah.
+Han Zhenyu, pengajar Balai Pengajaran, berdiri di dekat gerbang. Tubuhnya tegap, rambut hitamnya mulai memutih di pelipis, dan bekas luka tipis tampak di bawah telinga kanannya. Ia membawa pedang kayu. Tatapannya berpindah dari murid luar ke Qian, lalu ke Deng Shun dan pecahan batu di tanah.
 
 Murid luar menurunkan pedang.
 
@@ -1754,11 +1754,11 @@ Dua pekerja mendekat untuk membantu Qian berdiri. Ia menolak ketika salah seoran
 
 Mereka membantunya berdiri.
 
-Pengajar Han menatap murid luar. "Kamu akan memberi keterangan tentang kejadian ini setelah latihan selesai. Jangan meninggalkan halaman."
+Han Zhenyu menatap murid luar. "Kamu akan memberi keterangan tentang kejadian ini setelah latihan selesai. Jangan meninggalkan halaman."
 
 Murid itu mengatupkan rahang, tetapi tidak membantah.
 
-Pengajar Han kemudian memanggil pengawas halaman. "Mengapa sasaran batu belum kembali?"
+Han Zhenyu kemudian memanggil pengawas halaman. "Mengapa sasaran batu belum kembali?"
 
 "Kereta rusak saat pemindahan. Penyangga masih diperbaiki."
 
@@ -1788,9 +1788,9 @@ Deng menatapnya. "Kamu juga belum menjawab ketika aku bertanya apakah kamu akan 
 
 Qian tidak menjawab.
 
-Di ruang tabib, ia akan kembali diperiksa. Luka telapak kanan mungkin terbuka lagi karena ia menahan tubuh dengan tangan kiri dan jatuh pada sisi kanan. Bahu kirinya menerima pukulan, sementara rusuknya kembali sakit.
+Di ruang tabib, ia akan kembali diperiksa. Telapak kanan masih terasa nyeri, tetapi ia berhasil tidak menumpukan berat tubuh pada tangan itu. Bahu kirinya menerima pukulan, sementara rusuknya kembali sakit.
 
-Di belakang mereka, pengajar Han masih berbicara dengan murid luar. Qian tidak mengetahui nama murid itu. Ia juga tidak tahu hukuman apa yang akan diberikan.
+Di belakang mereka, Han Zhenyu masih berbicara dengan murid luar. Qian tidak mengetahui nama murid itu. Ia juga tidak tahu hukuman apa yang akan diberikan.
 
 Namun ia mendengar pengajar meminta laporan insiden dikirim ke Balai Pengajaran.
 
