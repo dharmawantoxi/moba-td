@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat: batas akses Manual Inti, kekalahan dan kegagalan Qian, motivasi Luo Tian, serta sistem pencatatan dan penjagaan kini lebih jelas. Era 7 Bab 261–330 tetap menjadi kerangka pengkhianatan Luo Tian dan wajib diperpanjang bila bantuan orang dalam, akses, manipulasi bukti, atau kegagalan pembelaan belum memiliki sebab-akibat yang cukup. Era 8 dimulai setelah pelarian Qian dan berfokus pada kebangkitan tanpa dantian. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon. Audit lintas era telah menemukan serta memperbaiki sejumlah catatan pendamping yang tertinggal dari versi kanon lama; outline belum sama dengan naskah bab final.
+ > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat: batas akses Manual Inti, kekalahan dan kegagalan Qian, motivasi Luo Tian, serta sistem pencatatan dan penjagaan kini lebih jelas. Era 7 Bab 261–330 tetap menjadi kerangka pengkhianatan Luo Tian dan wajib diperpanjang bila bantuan orang dalam, akses, manipulasi bukti, atau kegagalan pembelaan belum memiliki sebab-akibat yang cukup. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Arc pembuka Bab 331–370 telah dirinci; Qian menjaga meridian, belum membentuk Simpul Arus, dan belum menggunakan qi. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon. Audit lintas era telah menemukan serta memperbaiki sejumlah catatan pendamping yang tertinggal dari versi kanon lama; outline belum sama dengan naskah bab final.
 
 ---
 
@@ -33,7 +33,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-lintas-era.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan prasyarat Era 8 |
+| [`06-audit-lintas-era.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan gerbang kesinambungan Era 8 |
 
 ## Aturan penting proyek
 
@@ -67,7 +67,7 @@ Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik t
 
 ## Perubahan kronologi pascaturnamen
 
-Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330 dan berfokus pada kebangkitan tanpa dantian. Rentang ini dapat diperpanjang jika pembangunan cerita memerlukannya.
+Turnamen berakhir pada Bab 220. Pengkhianatan Luo Tian tidak langsung terjadi sesudah final: Era 6 (Bab 221–260) membangun perubahan hubungan dan kesempatan, sedangkan Era 7 (Bab 261–330) menampung pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, dan pelarian. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Arc pembuka Bab 331–370 berfokus pada bertahan hidup, stabilisasi meridian, pengejaran, dan percobaan napas yang gagal; belum ada Simpul Arus. Rentang berikutnya fleksibel.
 
 
 ## Status Era 6
