@@ -58,7 +58,7 @@ Agar pedoman 2.000–3.000 kata lebih terjaga tanpa menambah pengisi, sepuluh un
 | Bab 3 | Tanda Merah + Tongkat Hitam | 2.775 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
 | Bab 4 | Pijakan yang Tertahan + Halaman yang Belum Siap | 2.625 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
 | Bab 5 | Laporan dari Halaman + Dua Gerak | 2.417 | Gu memeriksa dan menguji pengamatan Qian |
-| Bab 6 | Kesaksian yang Tidak Dibeli + unit berikutnya | Belum ditentukan | Kesaksian, keputusan perkara, dan awal pertimbangan status |
+| Bab 6 | Kesaksian yang Tidak Dibeli + Harga Tenaga Kerja | 2.496 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan; keputusan Dewan belum terjadi |
 
 Angka adalah perkiraan hitungan draf, bukan target kaku. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan. Judul bab dapat diganti setelah prosa dibaca ulang sebagai satu rangkaian.
 
@@ -88,3 +88,8 @@ Tahap selanjutnya adalah mengubah hasil pemeriksaan menjadi pertarungan kepentin
 **Sepuluh unit prosa pertama dipertahankan sebagai fondasi revisi.** Tidak perlu menulis ulang semuanya dari nol. Batas bab sementara akan digabung sesuai tabel. Fokus berikutnya adalah menyelesaikan konflik status dan klimaks Era 1 tanpa memperpanjang administrasi atau memberi Qian kemenangan yang belum ia peroleh.
 
 Era 2 tetap tertutup sampai seluruh Era 1 selesai, diaudit, dan disetujui pengguna.
+
+
+## 8. Pembaruan setelah Bab 6 selesai
+
+Bab 6 kini menggabungkan unit kesaksian dan pertimbangan harga tenaga kerja. Hasil pemeriksaan menunjukkan tanggung jawab bersama: Ma Zhen mengetahui kondisi tali dan memerintahkan pekerjaan diteruskan, sedangkan Qian memilih ganjal terlalu tinggi. Gu bersedia mengajukan pembebasan permanen dan penilaian murid luar yang terpisah, tetapi keputusan masih harus melalui Dewan/Pemimpin Sekte. Pejabat Balai Urusan Dalam mengajukan keberatan yang beralasan mengenai kehilangan tenaga kerja dan preseden. Rincian prosa dan audit terdapat pada `18-prosa-revisi-era1.md` dan `30-audit-prosa-revisi-era1-bab6.md`.
