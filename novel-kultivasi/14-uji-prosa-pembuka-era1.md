@@ -1,6 +1,6 @@
 # Uji Prosa Pembuka Era 1 — Langit Kedua
 
-> **Status: draf pengujian, belum menjadi naskah kanon.** Adegan ini menguji pembukaan baru Era 1 berdasarkan rancangan pada `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`. Tujuannya menilai suara narasi, pengenalan Qian, tekanan hidup sebagai budak, serta daya tarik awal. Adegan ini belum mencakup kecelakaan pemindahan sasaran latihan yang menjadi pemicu konflik utama.
+> **Status: draf pengujian, belum menjadi naskah kanon.** Adegan ini menguji pembukaan baru Era 1 berdasarkan rancangan pada `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`. Tujuannya menilai suara narasi, pengenalan Qian, tekanan hidup sebagai budak, serta daya tarik rangkaian pembuka. Draf kini mencakup kecelakaan pemindahan sasaran latihan, intimidasi Ma Zhen, bentrokan di halaman latihan, pemeriksaan Gu Shouyuan, proses pembebasan, dan penilaian calon murid luar. Seluruh adegan masih berstatus draf pengujian, belum menjadi naskah kanon.
 
 ## Adegan pembuka: Jatah yang Tidak Cukup
 
@@ -100,7 +100,7 @@ Batu itu menghantam lantai. Sebagian sisinya pecah. Ujung kereta terangkat, lalu
 
 Beberapa saat tidak ada yang bergerak.
 
-Qian masih memegang lengan pekerja tua. Telapak tangannya tergores ketika menarik lelaki itu menjauh. Darah mengalir dari luka dangkal di dekat pangkal ibu jari.
+Qian masih memegang lengan pekerja tua. Telapak tangan kanannya tersayat ketika menarik lelaki itu menjauh. Luka itu cukup dalam untuk membuka kulit di pangkal ibu jari dan mengalirkan darah ke pergelangan. Qian membalutnya dengan kain, tetapi gerakan menggenggam tetap terasa sakit.
 
 Ma Zhen memandang sasaran batu yang pecah. Wajahnya mengeras.
 
@@ -585,7 +585,7 @@ Ia jatuh telungkup.
 
 “Jangan bergerak,” kata pemuda itu.
 
-Qian menahan tubuhnya dengan tangan kanan. Ia mencoba bangkit, tetapi tendangan mengenai rusuknya. Rasa sakit membuat pandangannya sesaat kabur.
+Qian menahan tubuhnya dengan tangan kanan. Luka di telapak tangannya kembali terbuka ketika ia menekan lantai. Ia mencoba bangkit, tetapi tendangan mengenai rusuknya. Rasa sakit membuat pandangannya sesaat kabur.
 
 Pekerja tua bergerak maju. Dua pekerja lain menahannya.
 
@@ -1115,7 +1115,7 @@ Liang mengajukan satu keberatan terakhir. “Jika dibebaskan, siapa yang menggan
 
 “Balai Urusan Dalam dapat mengatur pengganti dari tenaga kerja yang tersedia,” jawab Pemimpin Sekte. “Kekurangan satu pekerja bukan alasan yang cukup untuk menahan seseorang yang telah memenuhi pertimbangan khusus.”
 
-Pemimpin Sekte meminta para tetua menyampaikan pendapat. Dua orang mendukung pembebasan dan penilaian calon murid. Satu orang menolak karena khawatir keputusan itu menjadi preseden. Dua lainnya meminta agar pembebasan tidak disertai hak istimewa sebelum Qian lulus penilaian.
+Pemimpin Sekte meminta lima tetua menyampaikan pendapat. Dua tetua mendukung pembebasan dan penilaian calon murid. Dua lainnya menolak karena khawatir keputusan itu menjadi preseden. Tetua kelima bersedia mendukung jika pembebasan tidak disertai hak istimewa sebelum Qian lulus penilaian. Pemimpin Sekte menyatakan dukungan dengan syarat yang sama.
 
 Pemungutan suara dilakukan. Empat suara mendukung pembebasan dengan syarat, dua menolak.
 
@@ -1246,7 +1246,7 @@ Qian tidak membantah.
 
 Ujian terakhir adalah pengenalan dasar senjata. Para calon murid diminta memegang pedang kayu, mengambil posisi awal, lalu mengikuti tiga instruksi sederhana: menjaga ujung pedang tetap mengarah ke sasaran, memindahkan kaki tanpa menyilangkan pijakan, dan mengembalikan pedang ke posisi aman.
 
-Qian pernah melihat pedang digunakan dari luar halaman, tetapi belum pernah memegangnya untuk berlatih. Genggamannya terlalu kaku. Ketika diminta memindahkan kaki, ujung pedangnya turun. Ia mencoba memperbaiki posisi, tetapi bahu kirinya membatasi gerakan.
+Qian pernah melihat pedang digunakan dari luar halaman, tetapi belum pernah memegangnya untuk berlatih. Genggamannya terlalu kaku. Bekas luka di telapak tangan kanan terasa tertarik ketika ia mengencangkan jari. Ketika diminta memindahkan kaki, ujung pedangnya turun. Ia mencoba memperbaiki posisi, tetapi bahu kiri yang belum pulih juga membatasi gerakan.
 
 Han mengambil pedang kayu itu sebelum Qian memaksakan diri.
 
