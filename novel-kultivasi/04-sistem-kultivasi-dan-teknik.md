@@ -176,13 +176,26 @@ Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Keg
 
 **Batas Lian Luo awal:** tidak ada pembagian qi simultan ke beberapa bagian tubuh, tidak ada pengaliran qi eksternal, tidak ada 18 simpul, dan tidak ada ketahanan terhadap semua teknik pengganggu. Qian belum mencapai Fen Zhi.
 
+### 5.2D Perkembangan Fen Zhi Awal (Bab 491–530)
+
+- Bab 491–496: Qian menguji Lian Luo dan membuktikan bahwa perpindahan qi secara berurutan terlalu lambat untuk menghadapi serangan yang menuntut pijakan dan serangan pada saat bersamaan.
+- Bab 497: setelah menguji fungsi tiga simpul yang dibentuk pada Bab 410, 440, dan 446, Qian mengklasifikasikannya sebagai tiga simpul inti yang menyangga jaringan. Ini penetapan fungsional berdasarkan hasil percobaan, bukan asumsi awal atau penetapan lokasi anatomi.
+- Bab 498–519: Qian memperoleh Serat Nadi Biru dan mempelajari jalur cabang melalui bagan umum. Bahan hanya membantu penguatan persimpangan; ia tidak memberi qi atau metode lengkap.
+- Bab 520: Simpul Cabang pertama dibentuk untuk jalur lengan pedang. Kapasitas kecil dan pengisian terlalu cepat menimbulkan nyeri.
+- Bab 521–525: Qian menguji simpul lengan, tetapi kekurangan penguatan tungkai tetap membuatnya rentan saat lawan mengubah jarak dan pijakan.
+- Bab 526: Simpul Cabang kedua dibentuk untuk jalur tungkai setelah bahan dan jalurnya disiapkan.
+- Bab 527–529: Qian menguji pembagian qi kecil ke lengan dan tungkai secara bersamaan. Aliran hanya bertahan singkat dan kapasitas pada tiap cabang berkurang.
+- Bab 530: Qian mencapai Fen Zhi tahap awal dengan dua dari enam Simpul Cabang. Ia dapat memperkuat lengan pedang dan tungkai secara bersamaan dalam waktu singkat, tetapi jaringan belum seimbang dan mudah cedera bila dipaksa.
+
+**Batas Fen Zhi awal:** baru dua dari enam Simpul Cabang terbentuk; belum ada Simpul Silang; pembagian simultan hanya untuk lengan pedang dan tungkai, dengan qi kecil dan durasi pendek. Qian belum mencapai Jiao Mai dan belum dapat melepaskan qi eksternal.
+
 ### 5.3 Enam Jenjang Kematangan Jaringan
 
 Enam jenjang berikut adalah tingkat kematangan sistem pribadi Qian, bukan tingkatan kultivasi umum.
 
 1. **Kai Xuan (开枢) — Pembukaan Simpul.** Qian membentuk simpul pertama pada Bab 410, simpul kedua pada Bab 440, dan simpul ketiga pada Bab 446. Pada akhir Bab 450 ketiganya masih berkapasitas kecil; hanya dua simpul yang memiliki hubungan awal yang mudah terputus. Kai Xuan belum berakhir sampai beberapa simpul dapat terhubung dan memindahkan qi secara terkendali. Tidak ada serangan qi eksternal.
 2. **Lian Luo (连络) — Jaringan Penyangga.** Dicapai pada Bab 490 ketika tiga simpul terhubung dalam rangkaian pendek yang dapat diulang saat bergerak dan menghadapi gangguan sedang. Qian hanya memindahkan qi secara berurutan dan memperkuat satu bagian tubuh pada satu waktu. Kapasitas rendah, jalur terbatas, dan kerusakan penghubung dapat mengisolasi simpul. Tahap ini belum memberi pembagian qi simultan atau serangan qi eksternal.
-3. **Fen Zhi (分支) — Jaringan Cabang.** Distribusi qi ke bagian tubuh dan senjata menjadi lebih terarah. Membagi qi terlalu banyak mengurangi tenaga pada tiap bagian dan menuntut kendali lebih tinggi.
+3. **Fen Zhi (分支) — Jaringan Cabang.** Dimulai pada Bab 530 dalam tahap awal: dua dari enam Simpul Cabang terbentuk, masing-masing melayani lengan pedang dan tungkai. Qian dapat membagi qi kecil ke keduanya secara bersamaan untuk waktu singkat. Kapasitas per cabang turun saat dibagi; penggunaan panjang atau pengisian berlebihan dapat melukai meridian. Empat Simpul Cabang lain dan seluruh Simpul Silang belum terbentuk. Fen Zhi belum matang dan belum memberi pelepasan qi eksternal.
 4. **Jiao Mai (交脉) — Jaringan Silang.** Qian menguasai hubungan silang yang lebih rumit, pengalihan, pembagian, penggabungan, serta pelepasan bertahap. Kesalahan koordinasi dapat merusak beberapa jalur atau simpul.
 5. **Zhou Luo (周络) — Jaringan Utuh.** Jaringan menjadi sistem sirkulasi mandiri dengan beberapa jalur yang saling mendukung. Kerusakan satu jalur tidak selalu melumpuhkan seluruh sistem, tetapi kerusakan luas tetap berbahaya.
 6. **Sanliu Tongtian (三流通天) — Sirkulasi Sempurna.** Qian mencapai penguasaan tinggi atas tiga pola sirkulasi dan mampu menyesuaikan jaringan dengan energi berkualitas lebih tinggi. Ini bukan berarti ia otomatis mencapai puncak seluruh kultivasi atau memiliki energi tak terbatas.
