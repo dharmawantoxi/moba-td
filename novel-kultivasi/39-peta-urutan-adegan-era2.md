@@ -94,41 +94,42 @@
 ## C. Tugas lapangan pertama
 
 ### 15. Tujuan tugas
-- Balai Tugas menerima laporan bahwa seorang kurir Lingjian tidak kembali dari pos isyarat di jalur luar. Pos itu juga gagal mengirim tanda rutin.
-- Tugas kelompok adalah memeriksa pos, mencari kurir, dan membawa pulang catatan atau pesan yang masih dapat ditemukan. Ini bukan pengawalan peti atau kargo.
-- Qian ikut sebagai murid luar tingkat rendah. Seorang murid senior atau petugas berpengalaman memegang komando.
+- Balai Tugas menerima laporan bahwa pos isyarat Lingjian di jalur luar tidak mengirim tanda rutin dan kurir bernama **Song Jue** belum kembali.
+- Song Jue adalah kurir berusia sekitar tujuh belas tahun, bertubuh kurus, berambut disanggul rendah dengan tali biru, memiliki bekas sayatan pendek di dagu, dan mengenakan baju pengantar kelabu dengan kantong surat di dada. Ia bukan murid bela diri dan tidak memiliki kemampuan bertarung yang berarti.
+- Tugas kelompok adalah memeriksa pos, mencari Song Jue, dan membawa pulang pesan atau catatan yang masih dapat ditemukan. Ini bukan pengawalan peti atau kargo.
+- Qian ikut sebagai murid luar tingkat rendah. Seorang murid senior memegang komando. Tang Mu ikut karena menginginkan upah tugas luar dan ingin memahami jalur dagang di wilayah tersebut, bukan karena harus mengikuti Qian.
 - Qian menerima tugas karena bayaran, pengalaman, dan kesempatan mendapat tugas luar berikutnya. Ia tidak berangkat untuk menjadi penyelamat.
 
 ### 16. Anggota kelompok dan batas peran
-- Kelompok berisi pemimpin berpengalaman, Qian, Tang Mu bila jadwal dan kepentingannya masuk akal, serta satu atau dua murid luar lain.
-- Setiap anggota harus memiliki kemampuan dan alasan berada di sana. Tidak semua harus menjadi teman Qian.
-- Jika seseorang kelak tertinggal atau tertawan, identitasnya harus jelas sebelum prosa ditulis. Nasibnya tidak boleh hanya menjadi alat untuk menyebut Qian pragmatis.
+- Kelompok berisi pemimpin berpengalaman, Qian, Tang Mu, dan satu atau dua murid luar lain. Pemimpin menentukan rute dan keputusan mundur.
+- Setiap anggota memiliki kemampuan dan alasan berada di sana. Tidak semua harus menjadi teman Qian.
+- Tang bukan pemimpin dan tidak selalu mengikuti penilaian Qian. Ia dapat takut, terluka, atau memilih keselamatan dirinya.
 - Qian tidak menentukan strategi kelompok dan harus mengikuti komando selama tidak ada alasan kuat untuk menyimpang.
 
 ### 17. Petunjuk di jalur
-- Qian melihat tanda yang dapat diamati: pijakan baru, tali penanda terpotong, bekas roda atau jejak yang berhenti mendadak.
+- Qian melihat tanda yang dapat diamati: pijakan baru, tali penanda terpotong, bekas roda, atau jejak yang berhenti mendadak.
 - Ia menyampaikan pengamatan, tetapi tidak mengetahui jumlah, identitas, atau motif orang yang meninggalkan jejak.
 - Pemimpin kelompok menilai bukti dan memutuskan rute. Jika ia mengabaikan satu petunjuk, alasannya harus masuk akal—misalnya waktu, medan, atau informasi yang belum cukup.
 - Hasil: pengamatan Qian membantu, tetapi tidak membuatnya menjadi penyelidik yang selalu benar.
 
-### 18. Pos isyarat dan kurir
-- Kelompok menemukan pos yang rusak atau ditinggalkan. Mereka menemukan tanda bahwa kurir sempat berada di sana, tetapi tidak menemukan seluruh pesan.
-- Kurir ditemukan dalam keadaan terancam atau ditawan oleh kelompok penyerang. Penyerang memiliki tujuan terbatas dan tidak perlu menjadi organisasi besar.
+### 18. Pos isyarat dan Song Jue
+- Kelompok menemukan pos yang rusak atau ditinggalkan. Mereka menemukan tanda bahwa Song Jue sempat berada di sana dan membawa pesan yang berkaitan dengan gangguan keamanan jalur.
+- Mereka menemukan Song Jue ditawan kelompok perampok lokal yang ingin mencegah laporan patroli sampai ke Lingjian. Kelompok itu menguasai satu jalur dan bukan bagian dari organisasi rahasia besar.
 - Qian membaca gerak lawan berdasarkan hal yang terlihat, tetapi tidak memahami teknik atau aliran qi mereka secara utuh.
-- Pertarungan harus memperlihatkan perbedaan antara latihan terawasi dan bahaya di luar: serangan dari sudut berbeda, medan buruk, komunikasi terputus, dan rekan yang tidak selalu siap.
+- Pertarungan memperlihatkan perbedaan antara latihan terawasi dan bahaya di luar: serangan dari sudut berbeda, medan buruk, komunikasi terputus, dan rekan yang tidak selalu siap.
 
 ### 19. Pilihan untuk mundur
-- Kelompok mengalami kerugian: satu atau lebih anggota terluka, jalur keluar terancam, dan kurir masih belum berhasil dibebaskan.
-- Pemimpin memerintahkan mundur untuk menyelamatkan anggota yang masih dapat dibawa keluar. Qian harus memilih apakah akan mematuhi perintah atau mengejar dengan peluang kecil.
-- Jika ia memilih mundur, tunjukkan alasan taktis yang konkret, bukan sekadar takut. Pilihan itu tetap meninggalkan kurir dalam bahaya dan dapat dianggap sebagai kegagalan oleh orang lain.
-- Jika ada anggota yang tertinggal, nasibnya harus tercatat dan ditindaklanjuti. Jangan menambahkan tawanan hanya untuk memberi Qian rasa bersalah tanpa akibat cerita.
+- Dalam bentrokan, Tang terluka dan satu anggota lain kehilangan kemampuan bertarung. Pemimpin memerintahkan mundur untuk membawa mereka keluar dan kembali dengan bantuan yang lebih kuat.
+- Qian melihat peluang sempit untuk mendekati Song Jue, tetapi jalur itu dijaga dua penyerang. Ia sempat mencoba membuka jalan, lalu harus memilih menarik Tang dan anggota yang terluka ke jalur mundur.
+- Song Jue tertinggal dan kembali dibawa para perampok. Keputusan Qian bukan tindakan heroik dan bukan pula pengkhianatan sederhana; ia memilih keselamatan orang yang masih dapat diselamatkan dengan peluang yang tersedia.
+- Qian mematuhi perintah mundur. Ia tidak mengejar sendirian karena kemungkinan tertangkap atau menambah korban lebih besar daripada peluang membebaskan kurir.
 
 ### 20. Akibat tugas
-- Kelompok kembali tanpa menyelesaikan seluruh tujuan. Laporan mencatat apa yang berhasil diketahui dan siapa yang terluka atau tertinggal.
-- Sebagian anggota memahami alasan mundur; pihak yang kehilangan orang atau kepentingan dapat menyalahkan Qian dan pemimpin.
-- Qian tidak mendapat pujian umum. Ia juga tidak perlu menyesali setiap keputusan secara melodramatis.
+- Kelompok kembali dengan luka dan pesan yang tidak lengkap. Pemimpin mengajukan permintaan agar tim yang lebih kuat dikirim untuk mencari Song Jue.
+- Tim lanjutan berhasil menemukan dan membebaskan Song Jue, tetapi kurir itu terluka dan pesan yang dibawanya telah dirampas. Ia tidak menganggap Qian sebagai penyelamat; ia ingat bahwa Qian sempat mundur.
+- Laporan menyatakan keputusan mundur dapat dipertanggungjawabkan secara taktis, tetapi kegagalan membawa pulang pesan tetap menjadi kerugian. Tang memahami alasan Qian menariknya keluar, sementara Song Jue memiliki alasan sendiri untuk kecewa.
 - Tabib merawat luka dengan metode dunia: pemeriksaan nadi, ramuan spiritual, tenaga dalam, dan masa pemulihan yang terlihat.
-- Hasil: Qian mengalami pertarungan nyata pertama dan memahami bahwa keputusan yang masuk akal tetap dapat meninggalkan kerugian.
+- Hasil: Qian mengalami pertarungan nyata pertama dan memahami bahwa keputusan yang masuk akal tetap dapat meninggalkan kerugian serta rasa tidak puas pada orang yang terdampak.
 
 ## D. Pedang dari Yunjin
 
