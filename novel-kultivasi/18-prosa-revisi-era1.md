@@ -642,7 +642,7 @@ Ia pergi ke barisan pekerja berikutnya.
 
 Qian kembali memilah. Ia tidak mencoba membantah. Ma Zhen telah menemukan cara untuk membuatnya bekerja tanpa melanggar perintah tabib secara langsung. Jika Qian gagal menyelesaikan tugas, kekurangan itu akan dicatat sebagai kelambanan.
 
-Ketika giliran makan tiba, ia menerima semangkuk bubur encer dan sepotong ubi. Ia makan di tempat yang sama seperti kemarin. Bangku di sebelahnya kosong. Dua pekerja yang biasanya duduk dekat Deng Shun memilih tempat lain.
+Ketika giliran makan tiba, ia menerima semangkuk bubur encer dan dua potong ubi. Ia menyimpan satu potong di lipatan kain untuk nanti, lalu mencoba makan dengan tangan kiri. Potongan yang lain dua kali terlepas dari jarinya sebelum berhasil ia habiskan. Ia makan di tempat yang sama seperti kemarin. Bangku di sebelahnya kosong. Dua pekerja yang biasanya duduk dekat Deng Shun memilih tempat lain.
 
 Qian tidak mencari Deng.
 
