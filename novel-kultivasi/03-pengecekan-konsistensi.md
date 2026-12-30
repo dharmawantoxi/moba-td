@@ -427,3 +427,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Telapak kanan tetap membatasi genggaman; tidak ada latihan senjata, benturan, atau pertarungan.
 - [ ] Tidak ada qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 21 tercatat di `54-audit-pembacaan-prosa-era2-bab21.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 27. Pemeriksaan tambahan prosa Era 2 — Bab 22
+
+- [ ] Bab 22 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Ketidaksesuaian catatan keberangkatan tiga peti dan tanda terima dua peti menjadi persoalan yang perlu diperiksa, bukan bukti otomatis pencurian, serangan, atau pengkhianatan.
+- [ ] Zhou Liang diperkenalkan sebagai petugas lapangan Balai Tugas yang mengatur pemeriksaan; Fang Jichuan menjadi pendamping lapangan karena pengalaman rute, bukan mentor pribadi Qian.
+- [ ] Kelompok pemeriksaan dibentuk dengan prosedur dan pembagian tanggung jawab yang jelas; keberangkatan belum dilakukan.
+- [ ] Qian dipertimbangkan sebagai pencatat karena ketelitian mencocokkan nomor dan kepatuhan pada batas kewenangan, bukan karena pengamatan membuatnya serba tahu.
+- [ ] Qian secara jujur menyatakan belum memiliki pengalaman tugas luar atau menghadapi orang bersenjata.
+- [ ] Qian belum dipilih sebagai anggota tetap dan belum memperoleh izin tugas lapangan; rekomendasi Han bukan keputusan Balai Tugas atau persetujuan Gu Shouyuan.
+- [ ] Pemeriksaan tabib atas telapak kanan masih menjadi prasyarat. Qian tidak dianggap mampu membawa beban atau menggunakan senjata dalam waktu lama.
+- [ ] Peti ketiga belum ditemukan dan asal ketidaksesuaian belum diketahui; sumber catatan dan tanda terima harus ditelusuri sebelum kesimpulan.
+- [ ] Song Jue tetap kurir yang telah menyelesaikan pengantaran pada Bab 21; tidak ada perubahan status mendadak.
+- [ ] Gangguan pos penanda belum dipastikan sebagai serangan atau tindakan organisasi besar.
+- [ ] Tidak ada latihan pedang, benturan, pertarungan, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 22 tercatat di `55-audit-pembacaan-prosa-era2-bab22.md`; nilai model bukan pengganti uji pembaca manusia.
