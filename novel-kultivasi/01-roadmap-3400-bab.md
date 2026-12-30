@@ -159,29 +159,101 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Jangan mengubah rangkaian tiga langkah menjadi teknik rahasia legendaris atau jurus sempurna.
 - Era 2 harus tetap berpusat pada ilmu pedang, qi, duel, pertarungan, dan pembukaan dunia Jianghu. Urusan administrasi hanya boleh muncul sebagai pemicu konflik, bukan isi utama.
 
-### Era 3: Turnamen Tujuh Sekte (Bab 76–95)
+### Era 3: Menjelajahi Jianghu (Bab 76–120)
 
-- Turnamen besar antar tujuh sekte di Zhongyuan.
-- Qian menyingkirkan lawan demi lawan dan mengalahkan **Shen Qingyuan** — pendekar muda terkenal dari klan pedang — di final.
-- Kemenangan itu membuat malu Luo Tian di depan jianghu, membuat nama Qian meledak, dan untuk pertama kalinya menarik perhatian pribadi Luo Tian kepada Qian.
-- Hadiah kemenangan: Qian diberi akses sah ke manual/harta sekte. Manual itu adalah manual yang memang diinginkan Luo Tian untuk menaikkan tingkat pedangnya dan mendapatkan pengakuan ayahnya.
-- Sesudah turnamen, perbandingan para tetua dan tekanan suksesi dari ayah Luo Tian membuat Qian terlihat sebagai ancaman pengganti pewaris.
-- Kejadian berulang sesudah turnamen memperdalam rasa malu Luo Tian: pujian, tugas penting, dan kepercayaan yang semula diharapkan Luo Tian beralih kepada Qian.
+**Tujuan era**
+- Qian menjalani perjalanan yang lebih luas dan lebih mandiri setelah pengalaman tugas luar Lingjian pada Bab 56–64. Ini bukan kunjungan pertamanya ke luar sekte, melainkan awal keterlibatan panjangnya dengan kehidupan Jianghu.
+- Konflik utama berpusat pada hilangnya pengiriman barang dan perdagangan gelap perlengkapan serta manual bela diri. Peristiwa-peristiwa di Qinghe, jalur pegunungan, perguruan kecil, dan rumah lelang tersembunyi harus terhubung melalui sebab-akibat, bukan menjadi kumpulan pertarungan acak.
+- Jaringan perdagangan gelap ini bersifat lokal dan terdiri dari kelompok dengan kepentingan berbeda. Jangan menjadikannya organisasi mahakuasa yang mengendalikan seluruh Jianghu.
+- Qian bertemu beragam pendekar, senjata, dan aliran. Tidak semua orang yang ditemuinya menjadi lawan; ada yang bersikap netral, bersahabat sementara, menipu, atau sama sekali tidak peduli kepadanya.
+- Pertarungan harus memiliki hasil beragam: Qian dapat menang karena pengamatan, medan, atau kerja sama; kalah karena salah membaca, perbedaan tenaga dalam, atau lawan beradaptasi; dan menang dengan kerugian.
+- Perkembangan bela diri Qian bergerak dari mengamati, mengadaptasi, lalu menciptakan teknik sendiri. Teknik baru harus melalui percobaan, kegagalan, dan pengujian. Jangan memberinya banyak jurus matang sekaligus.
+- Karakter pendamping memiliki tujuan dan kepentingan sendiri. Mereka tidak otomatis menjadi teman setia atau selalu membantu Qian. Tang Mu dan Pei Zhaolin dapat muncul kembali jika hubungan dan alasan pertemuannya masuk akal.
+- Pada akhir era, Qian mulai memahami bahwa kemampuan dan kebebasan yang dimilikinya belum cukup untuk menghadapi Jianghu. Keinginannya memperoleh kekuatan lebih besar mulai tumbuh, tetapi ambisi menjadi pendekar terkuat belum menjadi tujuan matang.
 
-### Era 4: Fitnah, Kehancuran Dantian & Pelarian (Bab 96–150)
+**Rangkaian bab kanon rancangan**
+| Bab | Judul sementara | Peristiwa dan fungsi |
+|---|---|---|
+| 76 | Setelah Daftar Seleksi | Setelah masuk daftar awal calon peserta turnamen, Qian melihat kesenjangan kemampuannya dengan murid senior. Ia menerima tugas pengawalan bahan spiritual menuju wilayah Qinghe. |
+| 77 | Jalan Menuju Qinghe | Rombongan menempuh perjalanan yang lebih jauh. Qian menyadari tugas ini berbeda dari misi singkat sebelumnya; ia harus berhadapan dengan orang dan aturan wilayah yang belum dikenalnya. |
+| 78 | Orang-Orang Bersenjata | Rombongan berjumpa pedagang, pendekar pengembara, dan orang dari perguruan lain. Qian mengamati senjata serta perilaku mereka, tetapi tidak langsung mengetahui identitas atau aliran mereka. |
+| 79 | Perselisihan di Penginapan | Perselisihan pecah. Qian melihat pengguna tombak mengendalikan jarak, tetapi salah memperkirakan jangkauannya ketika mencoba ikut campur dan nyaris terkena serangan. |
+| 80 | Nama Sebuah Jurus | Seorang petarung menyebut nama tekniknya sendiri ketika bertarung. Qian hanya mengetahui nama itu karena mendengarnya; keterangan mengenai latar teknik datang dari rekan seperjalanan yang memang mengetahui informasi tersebut. |
+| 81 | Kota Qinghe | Rombongan tiba di kota yang memiliki pasar senjata, tabib, perguruan kecil, dan pendekar pengembara. Qian mulai melihat kegiatan Jianghu di luar lingkungan Lingjian. |
+| 82 | Dua Bilah Pendek | Qian terlibat bentrokan dengan pengguna dua belati. Ia hampir terkena serangan kedua karena terlalu berfokus pada tangan utama lawan. |
+| 83 | Kesalahan Membaca Gerakan | Qian meninjau pertarungan dan menyadari bahwa ia salah memahami koordinasi kedua bilah. Ia belum mengetahui apakah gerakan itu teknik perguruan atau kebiasaan pribadi petarung tersebut. |
+| 84 | Barang yang Hilang | Rombongan mendapati beberapa pengiriman barang di wilayah itu menghilang. Petunjuk awal mengarah pada jalur pegunungan yang sama. |
+| 85 | Jalur yang Dikuasai | Qian ikut menyelidiki jalur pengiriman. Informasi tentang jalur berasal dari pedagang dan pengawal yang pernah melewatinya, bukan pengetahuan mendadak Qian. |
+| 86 | Hantaman Tongkat | Rombongan diserang pengguna tongkat yang menguasai jarak dan ruang gerak. Qian mengamati jangkauan serangannya tetapi belum menemukan cara aman untuk mendekat. |
+| 87 | Kesalahan Kedua | Qian memaksa masuk ke jarak dekat dan terluka. Ia mundur setelah menyadari bahwa lawan sengaja memancingnya. |
+| 88 | Orang yang Selamat | Rombongan menemukan seorang pengangkut yang selamat. Ia menjelaskan bahwa para penyerang mencari peti tertentu selain merampas barang. |
+| 89 | Telapak yang Menghantam | Qian menyaksikan petarung tingkat lebih tinggi memakai serangan telapak yang disertai tenaga dalam. Ia dapat melihat dampaknya, tetapi tidak memahami mekanisme qi di baliknya. |
+| 90 | Serangan dari Belakang | Rombongan kembali disergap. Salah satu anggota terluka berat. Qian memilih membuka jalur mundur daripada mengejar penyerang yang belum diketahui kekuatannya. |
+| 91 | Senjata yang Tidak Tetap | Seorang pengguna rantai menyerang dari jarak yang berubah-ubah. Qian kesulitan membaca lintasan dan hampir terjerat. |
+| 92 | Celah di Antara Bebatuan | Medan berbatu membatasi ayunan rantai. Dengan bantuan anggota rombongan, Qian memanfaatkan ruang sempit untuk mematahkan tekanan lawan. |
+| 93 | Peti yang Diperebutkan | Peti yang dicari berisi sebuah manual bela diri. Kepemilikan manual belum jelas dan pihak-pihak yang mengaku memilikinya memberikan keterangan berbeda. |
+| 94 | Pemilik Manual | Qian tidak langsung mempercayai siapa pun. Ia membedakan apa yang dilihatnya sendiri dari klaim para pihak yang berselisih. |
+| 95 | Perguruan yang Terpecah | Seorang utusan perguruan kecil datang dan menjelaskan bahwa manual tersebut merupakan warisan perguruan mereka. Keterangan ini menjadi sumber pertama Qian mengenai status manual. |
+| 96 | Murid yang Berkhianat | Perguruan menduga mantan muridnya menjual manual. Qian hanya mengetahui dugaan itu dari penjelasan pihak perguruan; ia belum mengetahui kebenaran seluruh konflik. |
+| 97 | Gerakan yang Dikenali | Seorang petarung luar menggunakan gerakan yang mirip dengan ilustrasi manual. Qian melihat kemiripan, tetapi tidak menyimpulkan bahwa orang itu pasti pencuri atau pewaris teknik. |
+| 98 | Keterangan Sang Tetua | Tetua perguruan menjelaskan bahwa teknik dalam manual adalah warisan internal dan tidak diajarkan kepada orang luar. Qian mempelajari aturan pewarisan melalui penjelasan langsung ini. |
+| 99 | Malam Pengepungan | Pihak yang mengincar manual menyerbu perguruan. Qian membantu mempertahankan halaman luar, tetapi kekuatan lawan membuatnya terdesak. |
+| 100 | Lima Serangan Beruntun | Seorang ahli tangan kosong menekan Qian dengan rangkaian serangan. Qian tidak mengetahui nama atau asal tekniknya; ia hanya berusaha membaca arah, tempo, dan celah yang terlihat. |
+| 101 | Tulang yang Retak | Qian mengalami patah tulang dan luka berat. Tabib perguruan menggunakan tenaga dalam serta ramuan untuk menstabilkan cedera. Pemulihan memerlukan waktu dan memengaruhi kemampuan bertarungnya. |
+| 102 | Harga Sebuah Warisan | Konflik mereda, tetapi manual belum ditemukan. Qian melihat bahwa perebutan ilmu bela diri dapat memecah perguruan dan menimbulkan korban. |
+| 103 | Pemulihan | Qian menjalani tahap pemulihan dan mengulang kesalahan yang membuatnya terluka. Ia tidak langsung kembali bertarung dengan kemampuan penuh. |
+| 104 | Ilmu yang Tidak Dikenal | Qian menyaksikan serangan jari yang memusatkan tenaga dalam. Seorang murid perguruan menjelaskan bahwa teknik semacam itu memerlukan latihan khusus, tetapi tidak mengetahui seluruh rahasianya. |
+| 105 | Batas Kemampuan | Qian mengakui bahwa ia tidak dapat menyimpulkan bagaimana qi dialirkan ke ujung jari hanya dari pengamatan. Ia mencari penjelasan, tetapi tidak semua orang bersedia memberikannya. |
+| 106 | Dua Golok | Qian menghadapi petarung bergolok ganda dalam bentrokan baru yang terkait dengan jalur perdagangan gelap. Lawan mengubah sudut dan irama, sehingga pengamatan Qian kembali diuji. |
+| 107 | Membaca dan Menjawab | Qian mulai menemukan pola lawan, tetapi lawan juga menyesuaikan gerakannya. Qian bertahan dengan dasar Lingjian dan pengalaman, bukan menyalin teknik lawan. |
+| 108 | Tiga Langkah yang Berubah | Qian mengubah rangkaian tiga langkahnya untuk mengatasi perubahan irama. Percobaan itu berhasil sekali, tetapi belum stabil. |
+| 109 | Rangkaian yang Gagal | Lawan tidak mengambil umpan yang diharapkan Qian. Rangkaian tiga langkah gagal dan Qian harus mencari jalan keluar tanpa mengulang pola yang sama. |
+| 110 | Teknik Milik Sendiri | Setelah beberapa percobaan, Qian mulai menyusun teknik pribadi dari dasar Lingjian dan pengalamannya. Nama sementara teknik ini **Tiga Langkah Pemutus Irama**; nama dan mekanismenya harus ditetapkan sebagai ciptaan Qian, bukan teknik perguruan lain. |
+| 111 | Kelemahan Tiga Langkah | Qian menguji teknik tersebut dan menemukan kelemahannya terhadap jangkauan panjang, pertahanan kokoh, serta lawan yang mampu membaca perubahan irama. |
+| 112 | Jejak Perdagangan Gelap | Petunjuk dari pengiriman yang hilang dan manual yang diperebutkan mengarah ke jalur perdagangan gelap setempat. Hubungan petunjuk harus ditunjukkan melalui bukti dan keterangan saksi. |
+| 113 | Rumah Lelang Tersembunyi | Qian dan rombongan menyusup ke tempat transaksi. Ia melihat manual dengan tanda berbeda, tetapi tidak mengetahui isi, pemilik, atau asalnya tanpa keterangan. |
+| 114 | Tawaran kepada Qian | Seorang perantara mendengar Qian menjelaskan ketidaksesuaian yang benar-benar ia amati antara ilustrasi manual dan gerakan yang sebelumnya diperagakan di hadapannya. Perantara bertanya langsung bagaimana Qian menyadarinya sebelum menawarkan pekerjaan. Qian tidak langsung percaya dan tidak dianggap mampu mengidentifikasi semua manual. |
+| 115 | Orang yang Memburu Manual | Transaksi terbongkar. Kelompok bersenjata menyerang untuk merebut manual dan mengamankan kepentingannya sendiri. Motif kelompok harus ditunjukkan melalui tindakan atau informasi yang diperoleh, bukan tebakan Qian. |
+| 116 | Tombak Sang Ahli | Qian menghadapi pengguna tombak yang jauh lebih berpengalaman. Ia tidak mengetahui nama atau asal teknik lawan kecuali diberi tahu. |
+| 117 | Serangan yang Tidak Terbaca | Qian salah membaca perubahan arah serangan dan kalah dalam pertukaran langsung. Ia bertahan dengan memanfaatkan medan dan bantuan yang masuk akal. |
+| 118 | Kerugian | Rombongan kehilangan sesuatu yang penting—barang, sumber daya, kepercayaan, atau keselamatan anggota. Kerugian harus nyata dan berpengaruh pada keputusan berikutnya. |
+| 119 | Luasnya Jianghu | Seorang tokoh yang memang memiliki pengalaman menjelaskan hubungan beberapa perguruan dan aturan pewarisan yang telah Qian temui. Penjelasan dibatasi pada pengetahuan tokoh tersebut; tidak menjadi kuliah tentang seluruh Jianghu. |
+| 120 | Jalan yang Dipilih | Qian melanjutkan perjalanan dengan pemahaman bahwa kebebasan saja tidak cukup untuk melindunginya. Keinginannya memperoleh kekuatan lebih besar mulai tumbuh, tetapi ambisi menjadi pendekar terkuat belum menjadi tujuan matang. |
 
-- Dendam Luo Tian sudah menumpuk berlapis: harga diri tersentuh oleh kemenangan Qian, manual yang diinginkannya diperoleh Qian lebih dulu, tekanan suksesi ayahnya, dan kejadian berulang sesudah turnamen.
-- Luo Tian masuk ruang dalam perpustakaan dan mengambil Manual Inti yang ditolak ayahnya. Tetua Penjaga Manual memergokinya. Luo Tian membunuh tetua itu.
-- Luo Tian memakai catatan akses sah Qian dan saksi palsu orang-orangnya. Tuduhan resmi kepada Qian adalah membunuh Tetua Penjaga Manual, mencuri Manual Inti, dan mengkhianati sekte.
-- Karena latar belakang tambangnya, tidak ada tetua/murid yang berani atau mau membelanya.
-- Pemimpin Sekte Lingjian bersikap kejam dan diam: ia mengorbankan Qian demi putranya, Luo Tian.
-- Hukuman dijatuhkan: **dantian Qian dihancurkan** di ±Bab 100, dengan Pedang Eksekusi sekte sebagai simbol hukuman.
-- **Sekitar Bab 100:** dantian Qian dihancurkan dan ia melarikan diri dengan Pedang Eksekusi. Dalam pelarian, ia bertemu Xie San yang rusak mental. Titik ini tetap menjadi puncak pengkhianatan, bukan akhir dari seluruh dampaknya.
-- Bab 101–150 memperlihatkan akibat langsung kehancuran dantian: pelarian yang berbahaya, usaha bertahan hidup, benturan dengan pemburu sekte, serta hubungan ganjil Qian dan Xie San yang berkembang perlahan.
-- Xie San mulai memperkenalkan napas xianxia terdegradasi sebagai jalan yang belum dipahami Qian. Pengajaran awal tidak langsung menyembuhkan dantian atau memberinya kekuatan besar; ia membuka kemungkinan baru dan menyiapkan perjalanan panjang berikutnya.
-- Era ini menutup fase pengkhianatan dan pelarian dengan Qian memilih jalan hidup sebagai pendekar tanpa sekte.
+**Catatan tokoh, pengetahuan, dan teknik Era 3**
+- Setiap tokoh baru yang memiliki peran penting harus memperoleh nama, ciri visual, watak, kemampuan, tujuan, serta sumber pengetahuannya di panduan tokoh sebelum bab ditulis.
+- Jangan menganggap semua teknik yang terlihat sebagai jurus perguruan. Tentukan apakah teknik itu umum, milik pribadi, teknik perguruan, teknik keluarga, atau warisan rahasia.
+- Teknik eksklusif tidak boleh digunakan orang luar tanpa jalur perolehan yang dijelaskan. Kemiripan gerakan saja bukan bukti bahwa seseorang mencuri manual.
+- Qian tidak mengetahui nama, pemilik, sejarah, atau mekanisme teknik tanpa sumber. Pengamatan hanya memberinya informasi yang benar-benar tampak.
+- Perantara pada Bab 114 hanya mengetahui ketelitian Qian setelah mendengar pengamatan spesifiknya secara langsung. Ia tidak memiliki pengetahuan ajaib tentang kemampuan Qian.
+- Tang Mu dan Pei Zhaolin tidak harus hadir dalam seluruh perjalanan. Kemunculan kembali harus memiliki alasan perjalanan dan kepentingan masing-masing.
 
-### Era 5: Pengembaraan dan Kebangkitan di Jianghu (Bab 151–700)
+### Era 4: Memperluas Nama dan Pengalaman (Bab 121–180)
+
+**Arah sementara, belum menjadi outline bab kanon**
+- Qian melanjutkan perjalanan dan berhadapan dengan konflik beberapa wilayah, perguruan, keluarga bela diri, kelompok pengembara, serta kepentingan perdagangan.
+- Skala ancaman meningkat secara bertahap. Qian bertemu pendekar yang lebih kuat darinya, tetapi juga memperoleh kemenangan yang dibangun melalui pengalaman dan keputusan taktis.
+- Teknik pribadi Qian diuji dan diperbaiki. Ia harus mengembangkan cara menghadapi lebih dari satu jenis senjata dan gaya bertarung tanpa berubah menjadi ahli semua aliran secara instan.
+- Reputasi Qian berkembang melalui kejadian yang benar-benar disaksikan atau dilaporkan. Kabar tentang dirinya dapat berubah, dilebih-lebihkan, atau disalahpahami.
+- Hubungan dengan karakter pendamping berkembang melalui kepentingan, pertentangan, dan pertemuan yang memiliki sebab.
+- Era ini menyiapkan jalan menuju Turnamen Tujuh Sekte, tetapi Qian belum boleh tiba-tiba menjadi pendekar paling unggul. Seleksi, persiapan, dan alasan Lingjian mengirimnya harus dibangun.
+
+### Era 5: Turnamen Tujuh Sekte (Bab 181–210)
+
+**Arah kanon yang disepakati; rincian bab perlu disusun terpisah**
+- Turnamen besar antar tujuh sekte berlangsung setelah Qian memiliki pengalaman Jianghu yang cukup, bukan segera setelah menjadi murid luar.
+- Qian harus melalui seleksi dan memperoleh kedudukan sebagai wakil Lingjian melalui hasil yang jelas.
+- Lawan berasal dari latar dan aliran bela diri yang beragam. Tidak semua peserta menggunakan pedang dan tidak semua teknik mereka diketahui Qian.
+- Qian mengalahkan **Shen Qingyuan** di final. Kemenangan ini menjadi pemicu perhatian pribadi Luo Tian dan awal dendamnya.
+- Hadiah turnamen adalah akses sah ke manual atau harta sekte yang memang diinginkan Luo Tian. Alasan manual itu penting bagi Luo Tian dan cara Qian memperoleh hak atasnya harus dijelaskan.
+- Kemenangan tidak membuat Qian langsung menjadi pendekar terkuat Jianghu. Reputasinya meningkat, tetapi juga mendatangkan tekanan, kecemburuan, dan kepentingan baru.
+
+**Konsekuensi kronologi**
+- Penempatan turnamen pada Bab 181–210 menggantikan rancangan lama Turnamen Tujuh Sekte Bab 76–95.
+- Rancangan lama yang menempatkan penghancuran dantian Qian sekitar Bab 100 dan pertemuannya dengan Xie San pada kisaran yang sama tidak lagi berlaku. Peristiwa pengkhianatan, penghancuran dantian, pelarian, dan pertemuan Xie San harus dipindahkan ke setelah turnamen dan dirancang ulang agar sebab-akibatnya utuh.
+- Rincian Era 4, Era 5, dan rentang baru setelah turnamen belum boleh dianggap selesai sebelum outline babnya disusun dan disetujui.
+
+### Fase Pengembaraan dan Kebangkitan di Jianghu (rentang bab ditetapkan ulang setelah Era 5)
 
 Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada arc tambang/sekte.
 
@@ -195,14 +267,14 @@ Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada ar
 - **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.
 - Luo Tian dan bayang-bayang Sekte Lingjian sesekali muncul sebagai utang dendam yang belum lunas.
 
-### Era 6: Puncak Jianghu dan Pendakian Sembilan Lapis (Bab 701–1200)
+### Fase Puncak Jianghu dan Pendakian Sembilan Lapis (rentang bab ditetapkan ulang)
 
 - Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
 - Pertarungan besar antar-sekte dan politik Kekaisaran Dacheng menguji garis moral anti-hero-nya.
 - Potongan-potongan ajaran Devan yang datang-pergi mulai terdengar seperti petunjuk tentang dunia di atas jianghu, bukan sekadar teknik bangkit.
 - Pembaca memahami pelan-pelan: napas terdegradasi yang menyelamatkan Qian bukan neigong — itu sisa dari ilmu langit.
 
-### Era 7: Puncak Wuxia & Transisi (Bab 1201–1500)
+### Fase Puncak Wuxia & Transisi (rentang bab ditetapkan ulang)
 
 - Qian mencapai **Lapis 9 Dian Feng — puncak wuxia** manusia fana.
 - Di puncak itu ia sadar batas jianghu bukan langit-langit dunia; ia baru menyentuh lantainya.
@@ -265,4 +337,4 @@ Aturan ini berlaku sejak Era 1 dan mengikat seluruh tokoh, bukan hanya Chen Qian
 
 ## Catatan Produksi
 
-Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → dantian hancur sekitar Bab 100 → bertemu Xie San saat pelarian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup.
+Roadmap ini sengaja tidak mengunci umur Qian saat transisi dan tidak mengunci jumlah bab persis tiap Langit. Yang tidak boleh berubah tanpa revisi desain baru: urutan tambang → promosi Lingjian → turnamen → fitnah Luo Tian → turnamen Tujuh Sekte Bab 181–210 → pengkhianatan Luo Tian → dantian dihancurkan → bertemu Xie San saat pelarian → fase wuxia panjang hingga sekitar Bab 1500 → puncak wuxia → Saptaloka → ending tertutup.
