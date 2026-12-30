@@ -379,3 +379,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Telapak kanan tetap dalam pemulihan; Qian tidak mengikuti latihan senjata, benturan, atau pertarungan dalam bab ini.
 - [ ] Tidak ada qi tempur, sirkulasi qi saat bergerak, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
 - [ ] Audit pembacaan internal Bab 18 tercatat di `51-audit-pembacaan-prosa-era2-bab18.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 24. Pemeriksaan tambahan prosa Era 2 — Bab 19
+
+- [ ] Bab 19 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian mendaftar untuk tugas pemeriksaan sesuai tawaran Han pada akhir Bab 18 dan bekerja di bawah pengawasan Sun Ke.
+- [ ] Tugas Bab 19 berbeda dari pekerjaan inventaris Bab 13 dan pengamatan gerak Bab 17–18; fokusnya keselamatan sasaran, penyangga, dan ruang latihan sebelum digunakan.
+- [ ] Qian menemukan ketidaksejajaran penanda lantai dan kaki penyangga serta pasak yang menonjol, tetapi hanya menandainya untuk pemeriksaan.
+- [ ] Sun Ke mengonfirmasi retakan pada sambungan penyangga melalui pemeriksaan langsung; Qian tidak dianggap mampu mendiagnosis kerusakan teknis hanya dengan melihat.
+- [ ] Qian melewatkan serat tali pengikat yang putus; Sun Ke menemukannya. Pengamatan Qian tetap memiliki batas dan sudut pandang.
+- [ ] Qian sempat mencatat goresan yang tidak relevan, lalu menghapusnya karena tidak memiliki bukti hubungan dengan keselamatan atau penggunaan.
+- [ ] Sasaran ketiga dan keempat ditutup sementara; kelompok pagi dipindahkan dan jadwal latihan diatur ulang. Konsekuensi tetap proporsional dan tidak menimbulkan kecelakaan buatan.
+- [ ] Qian tidak membongkar, mengencangkan, memperbaiki, atau memindahkan perlengkapan. Keputusan dan tindakan teknis berada pada Sun Ke, Han, serta pengurus perlengkapan.
+- [ ] Tang Mu tetap memiliki urusan sendiri dan tidak menjadi asisten tetap Qian.
+- [ ] Telapak kanan tetap membatasi genggaman; Qian tidak mengangkat beban atau menguji kekuatan perlengkapan dengan tangannya.
+- [ ] Tidak ada latihan senjata, benturan, pertarungan, qi tempur, teknik bernama, atau kemajuan kultivasi.
+- [ ] Qian belum mendapat izin tugas lapangan dari Gu Shouyuan.
+- [ ] Audit pembacaan internal Bab 19 tercatat di `52-audit-pembacaan-prosa-era2-bab19.md`; nilai model bukan pengganti uji pembaca manusia.
