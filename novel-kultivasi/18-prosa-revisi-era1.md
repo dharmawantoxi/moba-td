@@ -22,7 +22,9 @@ Anak itu tidak meminta. Qian tidak menawarkan.
 
 Di tempat ini, makanan yang diberikan hari ini tidak menjamin jatah esok. Orang yang menghabiskan tenaga untuk menyenangkan orang lain bisa saja menerima pekerjaan mereka ketika orang itu jatuh sakit. Qian telah melihatnya cukup sering untuk tidak menganggap berbagi sebagai kebajikan yang selalu aman.
 
-Ia dibeli Sekte Lingjian ketika berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki bekal untuk hidup di luar, dan tidak ada tempat yang dapat ia tuju.
+Ia dibeli Sekte Lingjian ketika berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Dari bangku panjang itu, ia dapat melihat menara jaga di atas gerbang. Setiap kereta yang keluar diperiksa, dan pekerja harus tercatat dalam daftar pengawas.
+
+Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki bekal untuk hidup di luar, dan tidak ada tempat yang dapat ia tuju.
 
 Tongkat kayu mengetuk tiang dua kali.
 
@@ -1483,7 +1485,7 @@ Deng kembali duduk. "Dasar tubuh tidak berguna jika kamu mengabaikan keadaan tub
 
 "Apakah Anda dulu belajar seperti itu di perguruan?"
 
-"Lebih banyak. Tetapi itu sudah lama."
+"Aku pernah menjadi pengikut perguruan bela diri kecil di luar kota. Aku hanya belajar dasar. Tidak pernah menjadi murid penting. Itu sudah lama."
 
 "Kenapa Anda berhenti?"
 
@@ -1662,13 +1664,15 @@ Murid itu mendorong bahu Deng.
 
 Lutut kanan Deng tidak kuat menahan perubahan berat tubuh. Kakinya bergeser dan tongkatnya jatuh. Ia menahan tubuh pada sisi sasaran kayu, tetapi lututnya menekuk terlalu jauh.
 
-Qian menjatuhkan sekop dan bergerak mendekat.
+Qian menjatuhkan sekop dan mendekat, lalu berhenti sebelum menyentuh Deng.
+
+"Anda bisa mundur ke belakang?" tanyanya.
+
+Deng mengatur napas dan meraih tongkatnya. "Aku bisa berdiri. Aku tidak akan mengangkat sasaran tanpa penyangga."
+
+Murid luar mengangkat pedang kayu. Qian melihat Deng masih berusaha berdiri dengan lutut yang sakit. Ia melangkah ke antara mereka, menjaga tangan kanan tetap menempel pada dada agar tidak menggunakan telapak yang terluka.
 
 "Jangan sentuh dia," katanya.
-
-Murid luar menoleh. "Kamu menyuruhku?"
-
-Qian berdiri di antara mereka. Tangan kanannya tetap menempel pada dada. Ia menjaga jarak agar tidak perlu menggunakan telapak yang terluka.
 
 "Dia tidak bisa mengangkat sasaran itu."
 
@@ -1688,17 +1692,11 @@ Qian tidak tahu apakah murid itu akan mengayun atau menusuk. Ia hanya tahu seran
 
 Qian tidak bergerak.
 
-Murid luar mengangkat pedang kayu dan melangkah masuk. Tumit kaki depannya menekan tanah. Pinggang berputar, lalu bahu kanan bergerak membawa bilah ke arah lengan kiri Qian.
+Murid luar mengangkat pedang kayu setinggi bahu. Kaki depannya bergerak masuk, tetapi tumit tidak menekan penuh. Bahunya turun, seolah bilah akan menyapu lengan kiri Qian. Qian menggeser tubuh ke luar garis itu dan mengangkat lengan kiri untuk menghindar.
 
-Qian melihat urutan itu dan melangkah ke luar garis serangan. Bilah melewati sisi tubuhnya.
+Gerakan itu ternyata umpan. Murid itu tidak memindahkan berat ke kaki depan. Ia memutar pinggang dari posisi belakang dan mengayunkan pedang rendah ke arah kaki Qian. Qian terlambat menurunkan pusat berat. Bilah menghantam sisi paha, kakinya kehilangan tumpuan, dan ia jatuh ke satu lutut.
 
-Ia berhasil menghindari pukulan pertama.
-
-Namun murid itu tidak meneruskan ayunan. Ia menarik bilah kembali, memindahkan kaki belakang setengah langkah, lalu mengubah arah serangan ke bagian dada Qian.
-
-Qian terlambat membaca perubahan jarak.
-
-Ia mencoba mundur, tetapi kaki kirinya menginjak pecahan batu yang belum dibersihkan. Telapak kakinya tergelincir. Pedang kayu menghantam sisi dada dan membuatnya jatuh ke satu lutut.
+Sebelum Qian dapat bangkit, murid itu maju satu langkah dan menghantam sisi dadanya dengan pangkal pedang kayu.
 
 Udara keluar dari paru-parunya. Rusuk yang belum pulih terasa sakit.
 
