@@ -202,6 +202,8 @@ Peta waktu pengenalan, percobaan, kegagalan, revisi, dan pematangan setiap tekni
 
 Musuh langsung Qian pada masa awal adalah orang-orang yang menyalahgunakan kedudukan untuk menindas budak dan pekerja. Nama pengawas utama belum dikunci dan tidak boleh otomatis memakai Hu Biao, Yan Qingshan, atau Tuan Zhou dari rancangan tambang lama. Kebencian Qian kepada Lingjian berasal dari perlakuan kejam yang dialaminya sebagai budak, bukan dari pembantaian keluarganya atau fitnah politik.
 
+**Ma Zhen** adalah pengawas budak yang menjadi tekanan antagonistik lokal pada Era 1. Ia menyalahgunakan kendali atas jatah, catatan kerja, dan giliran pekerja. Kekuatannya berasal dari jabatan, bukan tingkat bela diri tinggi. Rupa serta perilakunya mengikuti panduan tokoh. Ia bukan musuh utama seluruh novel.
+
 Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan adalah tokoh baik yang memperjuangkan kebebasan Qian, tetapi keberadaannya tidak menghapus tanggung jawab institusi atas sistem perbudakan.
 
 ### Gu Shouyuan
@@ -231,7 +233,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 7. **Setelah Era 5:** Pengkhianatan Luo Tian, penghancuran dantian, pelarian dan pertemuan Xie San, dilanjutkan pengembaraan serta kebangkitan Qian di Jianghu. Rentang bab dan pembagian era berikutnya harus disusun ulang; puncak wuxia dan transisi Saptaloka tetap direncanakan sekitar Bab 1500.
 8. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
-Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
+Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
 
 ### Ketentuan Kanon Era 2
