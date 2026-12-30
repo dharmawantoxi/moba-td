@@ -418,3 +418,15 @@ Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konfl
 - **Konsekuensi tugas lapangan:** penerapan prinsip napas-bilah gagal ketika lawan mengubah arah. Qian selamat karena keputusan mundur dan menjaga jalur, bukan karena tekniknya berhasil.
 - **Manual dan akses:** catatan akses lebih dari satu pihak dan pemeriksaan silang menjadi bagian kesinambungan. Tidak boleh ada teknik rahasia yang dikuasai Qian hanya karena melihat atau membaca bagian yang tidak diizinkan.
 
+
+
+## Era 7 — Penghancuran Dantian dan Batas Teknik (Bab 261–330)
+
+- **Luo Tian:** memperoleh akses terbatas ke catatan lanjutan melalui penilaian ulang. Ia tidak otomatis menguasai seluruh Manual Inti. Pencurian terjadi karena ia menginginkan waktu dan kebebasan belajar yang tidak diberikan oleh sesi resmi.
+- **Qian selama penyelidikan:** masih dapat menggunakan teknik wuxia yang telah dipelajari, tetapi cedera, pengawasan, dan pembatasan ruang menghambat geraknya. Ia menggunakan pengamatan untuk menguji kesaksian dan urutan kejadian, bukan membaca pikiran atau mengetahui pelaku secara ajaib.
+- **Tiga Langkah Pemutus Irama:** tidak menjadi solusi untuk penyelidikan atau pertarungan melawan banyak penjaga. Qian tidak menggunakan teknik ini dengan qi setelah dantian hancur.
+- **Bab 322 — dantian hancur:** cadangan dan pusat pengolahan qi hilang permanen. Semua teknik yang membutuhkan pengumpulan, penyimpanan, atau pelepasan qi berhenti berfungsi secara normal. Tidak ada dantian kedua atau pemulihan instan.
+- **Bab 324–328 — pelarian:** Qian mengandalkan kekuatan tubuh yang tersisa, teknik pedang fisik, pijakan, medan, dan keputusan taktis. Ia tidak mengeluarkan tebasan qi, tidak memulihkan tenaga secara ajaib, dan tidak menang karena lawan mendadak lemah.
+- **Pedang Eksekusi:** pedang fisik perlengkapan hukuman Lingjian. Ia tidak memiliki kesadaran, tidak memilih Qian, dan tidak memulihkan kemampuan kultivasi. Qian merebutnya saat melarikan diri.
+- **Bab 330 — Xie San:** pertemuan pertama hanya memberi pertolongan untuk pendarahan dan petunjuk awal. Tidak ada teknik pascadantian yang langsung dikuasai. Pembangunan Jaringan Simpul Tiga Arus dimulai melalui proses panjang pada Era 8, Bab 331 dan seterusnya.
+
