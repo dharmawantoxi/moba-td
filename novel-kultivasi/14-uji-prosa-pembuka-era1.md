@@ -12,7 +12,7 @@ Di sebelahnya, seorang budak tua mengikis sisa bubur dari dasar mangkuk dengan d
 
 Qian tidak menawarkan makanannya.
 
-Orang yang tidak sanggup menyimpan jatahnya sendiri biasanya tidak akan bertahan lama di tempat itu. Qian telah mempelajarinya sebelum ia cukup tinggi untuk mengangkat keranjang batu. Ia juga tahu bahwa memberi makanan sekali dapat membuat orang lain berharap mendapatkannya lagi.
+Orang yang tidak sanggup menyimpan jatahnya sendiri biasanya tidak akan bertahan lama di tempat itu. Qian telah mempelajarinya sebelum ia cukup tinggi untuk mengangkat keranjang batu. Ia juga tahu bahwa memberi makanan sekali dapat membuat orang lain berharap mendapatkannya lagi. Gerbang luar dijaga, dan budak yang melarikan diri akan diburu lalu dikembalikan untuk menerima hukuman. Qian tidak punya uang, tempat berlindung, atau kekuatan untuk bertahan di luar. Melarikan diri hanya akan menukar satu bentuk penderitaan dengan hukuman yang lebih cepat.
 
 Dari ujung ruang makan terdengar tongkat menghantam meja.
 
@@ -1240,11 +1240,11 @@ Qian menunggu keputusan berikutnya.
 
 “Jadi saya diterima?”
 
-“Rekomendasi penilaian menyatakan kamu lulus dengan pembatasan. Keputusan penerimaan akan dicatat Balai Pengajaran setelah pemeriksaan administrasi selesai. Jangan menganggap status ini memberimu hak untuk menantang murid lain atau memilih pelajaran sesukamu.”
+“Penilaian merekomendasikanmu lulus dengan pembatasan. Keputusan resmi tetap menunggu pemeriksaan administrasi. Jangan menganggap rekomendasi ini memberimu hak untuk menantang murid lain atau memilih pelajaran sesukamu.”
 
-Qian menerima tanda itu tanpa tersenyum. Satu lembar penerimaan tidak menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
+Qian menerima hasil itu tanpa tersenyum. Penilaian yang baik tidak menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
 
-Han menyerahkan selembar tanda hasil penilaian sementara. “Keputusan penerimaan akan dicatat Balai Pengajaran setelah pemeriksaan administrasi selesai. Sampai itu dilakukan, kamu belum boleh mengikuti latihan murid luar.”
+Han menyerahkan selembar tanda hasil penilaian sementara. “Sampai keputusan resmi dicatat, kamu belum boleh mengikuti latihan murid luar.”
 
 Qian menerima lembar itu dengan kedua tangan.
 
