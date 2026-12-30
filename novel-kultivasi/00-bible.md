@@ -214,7 +214,9 @@ Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, 
 
 Putra Pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian tidak memperhatikan Qian secara pribadi dan tidak memerintahkan orang mengawasinya. Dendam Luo Tian baru tumbuh setelah Qian memenangkan turnamen dan mengalahkan Shen Qingyuan di final, memperoleh hak akses sah dan diawasi ke Manual Inti yang telah lama diinginkan Luo Tian untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya, serta mulai dibandingkan dan dipuji oleh para tetua.
 
-Luo Tian kemudian mengambil Manual Inti dari ruang dalam, membunuh Tetua Penjaga Manual yang memergokinya, lalu mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Setelah Turnamen Tujuh Sekte, dantian Qian dihancurkan sebagai hukuman; nomor bab pastinya belum dikunci. Pemimpin sekte mengorbankan Qian demi putranya.
+Pada Era 6, Luo Tian mengajukan akses resmi ke bagian lanjutan Manual Inti, tetapi permohonannya ditunda sampai ia lulus penilaian kendali tenaga. Qian menjalankan hadiah aksesnya secara sah, terbatas, dan diawasi. Kecemburuan Luo Tian tumbuh melalui penolakan prosedural, perbandingan hasil, dan rasa bahwa Qian memperoleh pengakuan yang ia inginkan.
+
+Pada Era 7, setelah bantuan, kesempatan, dan penyalahgunaan kewenangan dibangun, Luo Tian mencuri Manual Inti dari ruang dalam dan membunuh Tetua Wei Jingshan yang memergokinya. Ia mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses yang sah dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Setelah proses tuduhan dan keputusan sekte, dantian Qian dihancurkan permanen sebagai hukuman. Pemimpin sekte mengorbankan Qian demi putranya.
 
 Urutan emosi Luo Tian: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkannya. Jangan membuatnya memantau Qian sejak Era 1.
 
@@ -369,3 +371,12 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Era 5 berakhir pada Bab 220. Luo Tian baru mulai memperhatikan Qian setelah kemenangan final dan pengumuman hak akses Manual Inti. Tidak ada pencurian, pembunuhan, fitnah, atau penghancuran dantian pada Era 5.
 - Era 6 memberi ruang bagi Qian menikmati dan menjalankan hadiah, serta bagi Luo Tian membangun kecemburuan, kepentingan, dan kesempatan. Era 7 menampung pencurian Manual Inti, pembunuhan Tetua Penjaga Manual, fitnah, proses hukuman, dan penghancuran dantian. Peristiwa ini tidak boleh dipadatkan hanya demi mempertahankan nomor bab lama.
 - Dantian Qian hancur permanen pada Era 7. Ia tidak memulihkannya dan tidak membentuk dantian kedua. Pertemuan dengan Xie San terjadi setelah pelarian; pembangunan Jaringan Simpul Tiga Arus berlangsung pada Era 8 dan memerlukan proses panjang.
+
+
+### Kanon Manual Inti dan Penjagaan (Era 6–7)
+
+- Manual Inti memiliki bagian dasar sirkulasi tenaga, hubungan napas dan bilah, serta catatan lanjutan yang memerlukan izin khusus. Bagian lanjutan menjadi sasaran Luo Tian karena ia ingin menyempurnakan pedangnya dan memperoleh pengakuan ayahnya.
+- Qian memperoleh akses terbatas sebagai hadiah turnamen: sesi dan bagian yang disetujui, selalu diawasi, tidak boleh membawa naskah keluar, menyalin, atau mengajarkan isinya.
+- Luo Tian telah mempelajari bagian dasar, tetapi akses ke bagian lanjutan ditunda sampai ia memenuhi penilaian kendali tenaga. Ia menganggap penundaan itu sebagai penghinaan setelah Qian memperoleh akses melalui kemenangan.
+- Tetua Wei Jingshan adalah penjaga Manual Inti. Izin, waktu masuk, bagian yang dibaca, pendamping, dan pengembalian dicatat. Catatan diperiksa berkala dan tidak dapat diubah oleh satu orang.
+- Pada Era 6 belum terjadi pencurian atau pembunuhan. Era 7 harus menunjukkan bagaimana prosedur ketat itu dimanipulasi melalui penyalahgunaan kewenangan, bantuan orang dalam, dan bukti palsu; jangan membuat penjaga mendadak lalai atau catatan hilang tanpa sebab.
