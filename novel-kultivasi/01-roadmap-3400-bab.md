@@ -29,7 +29,7 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 
 ### Era 2: Jalan Pedang dan Darah (Bab 36–75)
 
-**Status: outline direvisi setelah audit.** Era ini tidak lagi dibangun sebagai deretan latihan dan duel yang berdiri sendiri. Perkembangan Qian bergerak melalui tiga rangkaian yang saling menyebabkan: pembentukan dasar pedang dan kekalahan pertamanya, tugas pengawalan yang menguji keputusan hidup-mati, lalu pertukaran bela diri antarsekte dan penilaian awal calon peserta turnamen.
+**Status: outline revisable, tetapi tertutup.** Jangan mengembangkan atau menulis Era 2 sebelum Era 1 disetujui pengguna. Era ini tidak lagi dibangun sebagai deretan latihan dan duel yang berdiri sendiri. Perkembangan Qian bergerak melalui tiga rangkaian yang saling menyebabkan: pembentukan dasar pedang dan kekalahan pertamanya, tugas pengawalan yang menguji keputusan hidup-mati, lalu pertukaran bela diri antarsekte dan penilaian awal calon peserta turnamen.
 
 **Tujuan era**
 - Qian memulai Era 2 sebagai murid luar yang baru dibebaskan. Ia belum memiliki ilmu pedang resmi, kendali qi yang matang, reputasi, atau teknik pribadi.
