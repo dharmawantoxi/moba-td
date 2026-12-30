@@ -232,3 +232,19 @@ Era 8 hanya boleh bergerak ke pembentukan simpul pertama setelah Qian dapat bert
 ## Pembaruan Audit: Arc Pembuka Era 8 (Bab 331–370)
 
 Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa qi yang dapat digunakan. Bai Shulan menjadi sumber pemeriksaan dan perawatan terbatas; Xie San memberi petunjuk tidak lengkap dan pergi; catatan lama hanya memberi petunjuk pengobatan. Qian mengalami pengejaran, pertarungan fisik tanpa qi, percobaan napas yang gagal, dan memilih perjalanan berikutnya. Bab 370 berakhir tanpa pembentukan Simpul Arus. Ini menjaga perbedaan antara pemulihan luka, kestabilan meridian, dan pembangunan sistem kultivasi baru.
+
+
+## Audit Arc Kedua Era 8 (Bab 371–410)
+
+**Keputusan kesinambungan:** Simpul Arus pertama berhasil dibentuk pada Bab 410, bukan pada awal Era 8. Ini menjaga jarak yang cukup antara penghancuran dantian (Bab 322), pemulihan darurat (Bab 331–370), dan percobaan kultivasi baru.
+
+- Qian menuju Qingshi berdasarkan petunjuk yang ia miliki. Ia tidak mengetahui lokasi ahli meridian secara ajaib.
+- Lu Wenxiu menjadi sumber pengetahuan kedua. Ia tabib meridian dengan pengetahuan anatomi dan pemeriksaan, bukan guru kultivasi atau pemulih dantian.
+- Petunjuk Devan, bagan umum Lu, dan pengamatan Qian tetap merupakan sumber yang berbeda. Tidak ada satu sumber yang memberikan metode lengkap.
+- Konflik Huo Cheng adalah konflik lokal distribusi obat, bukan bagian dari konspirasi Luo Tian. Qian kalah dalam bentrokan langsung karena tidak memiliki qi.
+- Bahan spiritual hanya membantu penguatan jaringan meridian dan tidak memasok qi atau memulihkan dantian.
+- Dua percobaan awal gagal. Percobaan berikutnya menimbulkan aliran balik dan cedera. Keberhasilan Bab 410 hanya menghasilkan satu simpul kecil yang belum teruji dalam pertarungan.
+- Pada akhir Bab 410, Qian belum memiliki jaringan penghubung, belum dapat melepaskan qi ke luar tubuh, dan belum menggunakan teknik lama secara normal.
+- Tidak ada dantian kedua. Dantian tetap hancur permanen.
+
+**Risiko yang harus diawasi pada bab berikutnya:** jangan membuat satu simpul pertama memberi cadangan besar; jangan membuat Lu Wenxiu mengetahui struktur bawaan Qian; jangan membuat Xie San kembali dengan jawaban lengkap; jangan memperkenalkan Lian Luo sebelum Qian membentuk beberapa simpul dan jalur penghubung yang stabil.
