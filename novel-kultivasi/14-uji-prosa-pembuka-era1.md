@@ -478,7 +478,7 @@ Lelaki tua memandangnya beberapa saat. “Kamu tidak takut keterangan itu merugi
 
 “Kalau saya meminta kamu bicara, saya harus siap mendengar apa yang benar-benar kamu lihat.”
 
-“Nama saya He Shun,” katanya kemudian. “Kalau petugas memanggil, gunakan nama itu.”
+“Nama saya Deng Shun,” katanya kemudian. “Kalau petugas memanggil, gunakan nama itu.”
 
 Qian mengangguk. “Saya akan mengingatnya.”
 
@@ -486,7 +486,7 @@ Qian mengangguk. “Saya akan mengingatnya.”
 
 “Saya perlu tahu nama orang yang akan saya sebut kepada petugas.”
 
-He Shun mengangkat keranjangnya. “Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
+Deng Shun mengangkat keranjangnya. “Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
 
 Qian kembali memilah kayu. Luka di bahu dan rusuknya belum pulih, tuduhan terhadapnya belum dicabut, dan kesaksian pekerja tua belum tentu cukup. Namun setidaknya, satu orang telah memilih untuk bicara.
 
@@ -637,11 +637,11 @@ Qian tidak membantah. Ia merasakan sakit pada rusuk dan perut. Setiap langkah me
 
 “Saya tidak ingin kehilangan satu-satunya saksi yang bersedia mengatakan apa yang didengarnya,” katanya.
 
-He Shun menatapnya. “Jadi saya hanya saksi?”
+Deng Shun menatapnya. “Jadi saya hanya saksi?”
 
 Qian tidak segera menjawab. “Itu alasan yang bisa saya jelaskan.” Ia tidak mengatakan bahwa ia juga tidak ingin melihat lelaki tua itu dipukul lagi.
 
-He Shun tidak memberi pujian. “Kalau begitu, lain kali pastikan kamu masih bisa berdiri setelahnya.”
+Deng Shun tidak memberi pujian. “Kalau begitu, lain kali pastikan kamu masih bisa berdiri setelahnya.”
 
 Qian mengingat gerakan pemuda itu. Kaki depan yang menahan tubuh, bahu yang bergerak sebelum pedang, dan perubahan arah serangan setelah lawan mundur. Ia bisa mengingat urutannya. Ia bahkan dapat menunjukkan bagian ketika pemuda itu memindahkan berat tubuh sebelum menusuk.
 
@@ -1094,7 +1094,7 @@ Pekerja tua menunggunya di luar gudang. Ia telah mendengar keputusan dari pekerj
 
 “Saya tahu.”
 
-Qian berhenti sebelum berbalik. “He Shun.”
+Qian berhenti sebelum berbalik. “Deng Shun.”
 
 Lelaki tua itu menoleh.
 
@@ -1104,7 +1104,7 @@ Lelaki tua itu menoleh.
 
 “Saya tidak mengatakan begitu.”
 
-He Shun mengangguk sekali, lalu kembali ke tempat kerjanya. Ia tetap budak Lingjian; pembebasan Qian tidak mengubah nasibnya.
+Deng Shun mengangguk sekali, lalu kembali ke tempat kerjanya. Ia tetap budak Lingjian; pembebasan Qian tidak mengubah nasibnya.
 
 Qian menyimpan surat pembebasan di bagian dalam bajunya. Ia berjalan menuju ruang calon murid. Di sana, ia akan dinilai bukan sebagai pekerja yang mengangkat beban, melainkan sebagai seseorang yang mungkin layak mempelajari bela diri.
 
