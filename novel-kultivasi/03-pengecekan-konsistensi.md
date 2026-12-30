@@ -397,3 +397,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada latihan senjata, benturan, pertarungan, qi tempur, teknik bernama, atau kemajuan kultivasi.
 - [ ] Qian belum mendapat izin tugas lapangan dari Gu Shouyuan.
 - [ ] Audit pembacaan internal Bab 19 tercatat di `52-audit-pembacaan-prosa-era2-bab19.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 25. Pemeriksaan tambahan prosa Era 2 — Bab 20
+
+- [ ] Bab 20 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian mengantar laporan penutupan sasaran dari Balai Pengajaran ke Balai Tugas sesuai instruksi Han; ia hanya menyampaikan isi laporan dan membawa tanda terima.
+- [ ] Qian tidak memilih rangka isyarat, menyelidiki pos penanda, mengakses laporan yang bukan haknya, atau memperoleh izin tugas lapangan.
+- [ ] Gangguan pos penanda pada jalur lama menuju Qinghe hanya diketahui sebagai kegagalan menjawab panggilan; penyebabnya belum dipastikan dan tidak boleh langsung disebut serangan.
+- [ ] Fang Jichuan diperkenalkan sebagai murid luar berpengalaman yang berhati-hati membedakan gejala dan kesimpulan; ia bukan mentor pribadi atau tokoh mahakuasa.
+- [ ] Tang Mu tertarik pada jalur dagang karena kepentingan keluarga dan kemungkinan upah, bukan karena menjadi pendamping Qian.
+- [ ] Permintaan perlengkapan isyarat disampaikan melalui jalur resmi Balai Tugas kepada Balai Pengajaran/Perlengkapan; Qian tidak memutuskan pengadaan.
+- [ ] Bab 20 menghubungkan urusan internal sekte dengan keamanan jalur dan perdagangan, tetapi belum memulai misi pemeriksaan atau penyelamatan.
+- [ ] Telapak kanan Qian tetap membatasi genggaman; tidak ada latihan senjata, benturan, atau pertarungan.
+- [ ] Tidak ada qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 20 tercatat di `53-audit-pembacaan-prosa-era2-bab20.md`; nilai model bukan pengganti uji pembaca manusia.
