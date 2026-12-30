@@ -128,7 +128,7 @@
 
 ### 20. Akibat tugas
 - Setelah kembali, Fang menyampaikan laporan lengkap, termasuk arah jejak roda dan jalur dari pos menuju tempat pemungutan hasil hutan yang ditinggalkan. Qian menambahkan bahwa jejak berlanjut mengikuti alur sungai kering. Balai Tugas segera mengirim regu yang lebih kuat dari pos penjagaan terdekat; regu itu mengikuti jejak yang belum hilang dan menemukan Song Jue di tungku arang kosong di sisi lain alur sungai.
-- Para perampas utama telah melarikan diri bersama laporan bersegel. Mereka meninggalkan beberapa barang curian dan Song Jue yang diikat setelah mendengar regu pencari mendekat. Song Jue terluka, tetapi masih hidup dan mampu memberi keterangan.
+- Para perampas utama telah melarikan diri bersama laporan bersegel. Mereka meninggalkan beberapa barang curian dan Song Jue yang masih terikat karena tidak sempat memindahkannya setelah mendengar regu pencari mendekat. Song Jue terluka, tetapi masih hidup dan mampu memberi keterangan.
 - Laporan yang dirampas berisi nama pedagang saksi dan catatan lokasi serangan. Kehilangannya membuat Balai Tugas harus memeriksa ulang keterangan para pedagang dan memperingatkan para saksi agar berhati-hati, sementara para perampas memperoleh waktu untuk menghindari patroli. Ini kerugian nyata, tetapi bukan bencana besar atau awal organisasi rahasia.
 - Song Jue mengingat Qian sempat bergerak ke arahnya sebelum mundur. Ia memahami bahwa Qian menarik rekan yang terluka, tetapi tetap kecewa karena ia sendiri ditinggalkan. Jangan paksa ia memaafkan Qian atau menjadikannya musuh.
 - Tang mengakui bahwa Qian membantunya keluar, tetapi tidak menganggap keputusan itu menghapus kegagalan misi. Fang menilai keputusan mundur benar secara taktis; ia tetap mencatat bahwa tujuan utama belum tercapai.
@@ -156,7 +156,6 @@
 
 ### 24. Simulasi kelompok
 - Pertukaran dilanjutkan dengan simulasi kelompok untuk menjaga sasaran atau melindungi rekan, bukan turnamen atau duel berulang.
-- Qian menggunakan perubahan posisi untuk membantu kelompok, tetapi terlambat memberi isyarat sehingga satu rekan terkena serangan latihan.
 - Kelompoknya dapat memperoleh hasil yang cukup baik, tetapi tidak menang bersih. Qian berhasil menempatkan seorang rekan di sisi yang lebih aman, tetapi terlambat memberi isyarat ketika pola serangan berubah sehingga rekan lain terkena serangan latihan. Keputusan taktisnya membantu satu orang dan merugikan orang lain.
 - Tang Mu memiliki kontribusi dan kepentingan sendiri. Ia tidak selalu mengikuti rencana Qian.
 
