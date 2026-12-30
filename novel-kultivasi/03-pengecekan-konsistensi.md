@@ -527,3 +527,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pos penanda belum diperiksa pada akhir Bab 27 dan menjadi tujuan pemeriksaan berikutnya.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 27 tercatat di `60-audit-pembacaan-prosa-era2-bab27.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 33. Pemeriksaan tambahan prosa Era 2 — Bab 28
+
+- [ ] Bab 28 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Rombongan melewati jalur kebun dengan izin pemilik dan tidak merusak tanaman.
+- [ ] Pos penanda memiliki dua papan pada poros, tali pengendali, katrol, tuas, dan pasak pengunci.
+- [ ] Papan menggantung miring dan tidak memberi tanda yang dapat dibaca dengan jelas dari kedua arah.
+- [ ] Satu pasak pengunci tidak berada di tempatnya; tali cabang aus dan seratnya terurai.
+- [ ] Tidak ada kesimpulan tentang sabotase, usia kerusakan, atau pihak yang bertanggung jawab.
+- [ ] Penjaga tidak ditemukan di bangunan; pintu tidak terkunci.
+- [ ] Han Du disebut sebagai penjaga oleh pemilik kebun; ia hanya terlihat membawa gulungan tali ke arah bukit, tanpa diketahui tujuannya.
+- [ ] Zhou dan Fang memeriksa jalan menurun hanya sampai titik yang terlihat; mereka tidak mencapai dusun atau mengikuti jejak.
+- [ ] Qian mencatat bersama Luo Peng dari tempat aman; tidak menyentuh perangkat, memanjat, atau menyusuri jalan menurun.
+- [ ] Gerobak dan muatan tetap di rumah singgah di bawah penjagaan Wei Shun dan petugas perlengkapan.
+- [ ] Belum ada balasan Balai Tugas dan belum ada laporan baru pascapemeriksaan pos.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 28 tercatat di `61-audit-pembacaan-prosa-era2-bab28.md`; nilai model bukan pengganti uji pembaca manusia.
