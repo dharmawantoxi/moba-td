@@ -484,11 +484,9 @@ Qian mengangguk. “Saya akan mengingatnya.”
 
 “Tidak perlu mengingat lebih dari yang kamu butuhkan.”
 
-“Nama saksi termasuk yang saya butuhkan.”
+“Saya perlu tahu nama orang yang akan saya sebut kepada petugas.”
 
 He Shun mengangkat keranjangnya. “Jangan berterima kasih dulu. Saya belum bicara kepada siapa pun.”
-
-Pekerja tua mengangkat keranjangnya dan pergi.
 
 Qian kembali memilah kayu. Luka di bahu dan rusuknya belum pulih, tuduhan terhadapnya belum dicabut, dan kesaksian pekerja tua belum tentu cukup. Namun setidaknya, satu orang telah memilih untuk bicara.
 
