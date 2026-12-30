@@ -700,3 +700,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Luka telapak kanan tetap membatasi gerakan dan Qian tidak menguji genggaman setelah latihan.
 - [ ] Tidak ada kemajuan kultivasi, pelepasan qi tempur, teknik pribadi bernama, atau kemenangan Qian.
 - [ ] Audit pembacaan internal Bab 36 tercatat di `69-audit-pembacaan-prosa-era2-bab36.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+## 42. Pemeriksaan tambahan prosa Era 2 — Bab 37
+
+- [ ] Bab 37 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Tabib memeriksa telapak kanan sebelum latihan; tidak ada bengkak baru, tetapi nyeri tumpul masih ada pada pangkal ibu jari.
+- [ ] Izin tetap terbatas pada genggaman ringan dan gerakan tanpa benturan; tangkisan, beban, dan latihan sampai lelah dilarang.
+- [ ] Han Zhenyu menggunakan bilah kayu gantung yang dapat berpindah arah dan jarak; Qian tidak memukul atau menangkis sasaran.
+- [ ] Qian beberapa kali salah mengejar posisi sasaran yang telah berubah, terlalu cepat mengambil keputusan, atau kehilangan ketepatan lintasan.
+- [ ] Qian memperoleh keberhasilan terbatas dengan menunggu perubahan jarak yang nyata sebelum memindahkan pijakan.
+- [ ] Ketika telapak kanan terasa tertarik, Qian menghentikan latihan pedang; Han tidak memaksanya melanjutkan dengan senjata.
+- [ ] Latihan tanpa senjata menguji perubahan arah dan jarak, bukan mengulang persis latihan tongkat Bab 35 atau latihan jarak Bab 36.
+- [ ] Qian mulai menjaga irama napas saat bergerak, tetapi tidak mengklaim telah mengalirkan qi melalui pedang.
+- [ ] Pengajar Luo menegaskan bahwa napas teratur saat bergerak berbeda dari sirkulasi qi; Qian belum siap menggabungkan sirkulasi dengan gerak pedang.
+- [ ] Sensasi qi Qian tetap tidak merata; ia menghentikan upaya dan kembali ke napas biasa tanpa memaksakan aliran.
+- [ ] Tidak ada diagnosis tentang Meridian Tiga Arus, perubahan metode kultivasi, qi tempur, atau efek supernatural pada pedang.
+- [ ] Xu Cheng tetap menjadi tolok ukur teknik yang lebih matang; Qian hanya mengamati sebagian gerak dan tidak langsung memahami seluruh maksudnya.
+- [ ] Luka telapak kanan tetap membatasi Qian; tidak ada pemulihan instan.
+- [ ] Audit pembacaan internal Bab 37 tercatat di `70-audit-pembacaan-prosa-era2-bab37.md`; nilai model bukan pengganti uji pembaca manusia.
