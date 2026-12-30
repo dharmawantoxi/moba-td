@@ -1,12 +1,16 @@
 # Audit Struktur Era 1–3 — Langit Kedua
 
-**Status:** audit selesai; catatan ini menjadi dasar revisi roadmap sebelum penulisan ulang naskah. Audit ini tidak mengubah fakta kanon utama, usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
+**Status:** audit selesai; outline Era 1 Bab 1–35 telah direvisi dan diselaraskan dengan Bible serta panduan tokoh. Era 2 dan Era 3 masih menunggu revisi outline. Dokumen ini tetap menjadi daftar kerja untuk tahap berikutnya. Audit ini tidak mengubah fakta kanon utama, usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
 
 Ketiga era tidak perlu dibuang dan ditulis ulang dari nol. Premis serta beberapa titik penting sudah kuat. Namun, roadmap perlu direvisi secara terarah sebelum naskah bab ditulis ulang. Masalah terbesarnya bukan premis, melainkan tempo, perkembangan bela diri yang belum cukup terasa, dan dua bakat Qian yang belum ditanamkan secara konsisten sejak awal.
 
 ## Era 1 — Bab 1–35: fondasi karakter dan dua bakat
+
+<badge>Outline direvisi</badge>
+
+Temuan audit Era 1 telah ditindaklanjuti dalam roadmap. Perubahan utama: konflik budak memiliki tekanan antagonistik lokal melalui Ma Zhen; aksi bela diri fantasi hadir sejak awal melalui demonstrasi qi dan qinggong; adegan pengamatan/latihan diselingi pilihan sulit, bentrokan, cedera, serta konsekuensi; gejala meridian ditanam secara samar; dan jalur informasi menuju Gu Shouyuan dibuat eksplisit. Naskah bab belum ditulis ulang.
 
 ### Yang sudah kuat
 - Premis budak usia 14 tahun, pembebasan resmi, dan kebencian Qian yang bersumber dari perlakuan Lingjian sudah jelas.
@@ -21,10 +25,10 @@ Ketiga era tidak perlu dibuang dan ditulis ulang dari nol. Premis serta beberapa
 4. Dunia bela diri sudah terlihat melalui latihan dan tabib, tetapi belum cukup memperlihatkan keajaiban bela diri yang membuat pembaca memahami bahwa dunia ini adalah martial arts fantasy.
 5. Pengawas dan pihak yang menindas budak belum memiliki satu tekanan antagonistik berulang yang cukup konkret. Jangan menjadikan semua pengurus Lingjian jahat; pilih beberapa pelaku yang memiliki tindakan dan kepentingan jelas.
 
-### Arah revisi yang disarankan
-- Padatkan pengulangan pengamatan/latihan. Setiap adegan latihan harus menghasilkan kemampuan baru, kesalahan yang mahal, konflik, atau perubahan hubungan.
-- Hadirkan aksi bela diri yang dapat disaksikan Qian lebih awal, misalnya duel murid, hukuman disiplin, atau demonstrasi teknik dengan efek tenaga dalam. Qian tetap tidak boleh ikut latihan resmi.
-- Tanamkan gejala meridian secara halus pada Bab 17–21: sensasi aliran qi Qian terasa tidak teratur atau memiliki jalur respons yang tidak biasa. Ia dan pekerja tua tidak mengetahui penyebabnya. Jangan menyebut nama Jaringan Meridian Tiga Arus atau mengungkap sejarahnya.
+### Arah revisi yang sudah diterapkan
+- Pengulangan pengamatan/latihan dipadatkan dan dibedakan melalui konsekuensi, konflik, serta hasil yang berbeda.
+- Aksi bela diri telah diperlihatkan sejak awal melalui duel, qi pada pedang, dan qinggong. Qian tetap tidak mengikuti latihan resmi sebelum Bab 35.
+- Gejala meridian ditanam secara halus pada Bab 17–21: respons qi terasa tidak seragam, tetapi Qian, pekerja tua, dan tabib belum mengetahui penyebabnya. Nama Jaringan Meridian Tiga Arus dan sejarahnya tidak diungkap.
 - Pertahankan akhir Era 1: Qian baru memiliki dasar tubuh, napas, kesadaran qi yang sangat awal, dan rangkaian gerak sederhana. Ia belum menjadi pendekar atau memiliki jurus matang.
 
 ## Era 2 — Bab 36–75: menjadi murid dan belajar bertarung
