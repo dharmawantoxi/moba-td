@@ -50,15 +50,9 @@ Nama kerja yang direkomendasikan adalah **Sirkulasi Tanpa Pusat**. Ini bukan dan
 - **Biaya:** mempertahankan sirkulasi menguras tenaga dan perhatian. Jika aliran diputus, qi yang belum terpakai dapat tercerai atau kembali menekan jalur. Qian tidak dapat mengisi ulang secara instan.
 - **Perkembangan:** bukan jumlah simpul atau nama tingkat, melainkan kemampuan nyata yang diperoleh melalui konflik: mempertahankan arus saat bergerak, mengubah jalur, membagi tenaga, menggabungkan aliran, dan pada tingkat yang sesuai melepaskan qi.
 
-### Pertanyaan mekanisme yang harus dijawab sebelum sistem disahkan
+### Mekanisme yang kini memiliki jawaban kerja
 
-1. Bagaimana Qian menarik dan memurnikan qi tanpa dantian?
-2. Bagian mana dari siklus yang menstabilkan energi, dan mengapa tidak menjadi dantian kedua?
-3. Apakah qi terus bergerak atau dapat bertahan sesaat ketika aliran berhenti?
-4. Apa akibat jika jalur utama terputus, dan bagaimana Aliran Cabang/Silang dapat menyelamatkan atau justru memperburuk keadaan?
-5. Bagaimana sistem ini berkembang dari wuxia ke xianxia tanpa mengganti aturan secara mendadak?
-
-Jangan menetapkan nama teknik atau tahap baru sebelum pertanyaan ini memiliki jawaban yang konsisten dan dramatis.
+Pertanyaan awal mengenai penyerapan, pemurnian, kestabilan, dan kehilangan qi telah dijawab secara sementara dalam `09-sirkulasi-dan-konflik-jianghu.md`. Jawaban itu tetap harus diuji lewat adegan, bukan dianggap benar hanya karena sudah ditulis. Pertanyaan lanjutan adalah apakah mekanisme tersebut tetap konsisten saat Qian terluka, berada di tempat miskin qi, menghadapi lawan yang mengganggu napas, atau kelak memasuki tahap xianxia. Jangan menambah teknik atau jenjang sebelum kebutuhan dan batasnya terlihat.
 
 ## 5. Struktur Cerita Pengganti
 
@@ -105,10 +99,10 @@ Tokoh dan kelompok lain bergerak tanpa menunggu Qian. Konflik antarsekte, keluar
 ## 7. Langkah Kerja Berikutnya
 
 Sebelum membuat outline bab baru:
-1. Putuskan mekanisme Sirkulasi Tanpa Pusat melalui pengujian logika, bukan langsung mengesahkannya.
-2. Rancang konflik utama pertama di Jianghu dan pihak-pihak yang terlibat.
-3. Tentukan agenda, rahasia, kelemahan, dan hubungan tokoh utama konflik tersebut.
-4. Susun akibat dari pilihan Qian dan perubahan reputasinya.
+1. Uji mekanisme Sirkulasi Tanpa Pusat melalui adegan dan kondisi yang berbeda.
+2. Uji konflik Sumpah Batu Hitam melalui motivasi, agenda, dan keputusan para pihak.
+3. Tentukan pilihan Qian, harga yang harus dibayar, dan dampak terhadap reputasinya.
+4. Putuskan nasib Pedang Eksekusi, Gu Yan, dan gencatan senjata berdasarkan konsekuensi paling kuat.
 5. Baru pecah menjadi bab dengan panjang fleksibel.
 
 Kesimpulan: Qian tidak harus melanjutkan dari Fen Zhi. Status kultivasi aktif setelah Bab 330 perlu dirancang ulang dari keadaan dantian hancur dan pengalaman yang benar-benar dipertahankan. Cerita baru dimulai dari kebutuhan dramatik, bukan dari angka Bab 530.
