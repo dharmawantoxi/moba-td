@@ -329,3 +329,16 @@ Du Shiqi mengelola bengkel kecil di Shuanghe. Ia memahami sifat logam, bentuk bi
 **Laki-laki sekitar empat puluh lima tahun, bertubuh sedang, berkumis tipis, dan memiliki bekas luka bakar pada lengan kiri.**
 
 Han Deyi mengelola bengkel perkakas yang mempekerjakan pengangkut barang antara jalur Yanshi dan Shuanghe. Ia membayar Qian untuk mengawal pekerja dan barang, serta menghitung upah berdasarkan kontrak dan kerugian. Ia bukan pendekar atau tokoh politik Jianghu. Ia terlibat dalam konflik karena kelompok pemeras menguasai jalur pengiriman.
+
+
+## Meng Zhen — Pemimpin Kelompok Pencari Lembah Nadi Biru
+
+**Perempuan sekitar tiga puluh tahun, bertubuh kuat, rambut pendek diikat, dengan bekas luka di pipi kiri.**
+
+Meng Zhen memimpin kelompok kecil pencari bahan meridian yang bekerja di sekitar Lembah Nadi Biru. Ia memahami jalur tambang, pembagian hasil, dan cara menjaga kelompok di lorong sempit. Ia bukan tabib atau ahli kultivasi; pengetahuannya berasal dari pengalaman lapangan. Ia membuat kesepakatan kerja dengan Qian dan tidak langsung menjadi sahabat atau pengikutnya. Dalam konflik dengan kelompok Qin Zhaowu, ia dan anak buahnya ikut bertarung serta membantu menutup jalur mundur.
+
+## Qin Zhaowu — Pemimpin Kelompok Saingan
+
+**Laki-laki sekitar tiga puluh enam tahun, berbahu lebar, bekas luka di dagu, dan membawa kapak bertangkai panjang.**
+
+Qin Zhaowu memimpin kelompok pencari bahan yang bersaing di Lembah Nadi Biru. Ia mengandalkan jangkauan dan bobot kapak untuk menutup ruang gerak lawan. Ia bukan anggota perguruan besar dan tidak memiliki hubungan dengan Luo Tian. Motifnya adalah menguasai jalur serta bahan bernilai tinggi. Ia tidak memiliki teknik rahasia yang dipelajari Qian; Qian hanya mengamati jangkauan, ritme, dan cara kapak menguasai ruang.
