@@ -47,8 +47,8 @@ Tidak ditemukan pemulihan instan atau pengobatan modern. Perawatan tetap menggun
 ## 4. Pengulangan gaya yang masih perlu penyuntingan
 
 Hitungan frasa pada versi yang diperiksa:
-- "Qian mengangguk": 21 kali.
-- "Qian menatap": 14 kali.
+- "Qian mengangguk": 15 kali.
+- "Qian menatap": 18 kali.
 - "Qian tidak menjawab": 14 kali.
 - "beberapa saat": 10 kali.
 
