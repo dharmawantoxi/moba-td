@@ -5167,3 +5167,161 @@ Peti ketiga dan lembar harian masih belum ditemukan. Pemeriksaan pos penghubung 
 Namun, satu hal telah berubah. Kelompok tidak lagi mencari Guo Liang sebagai orang yang mungkin meninggalkan pos. Mereka kini harus memastikan siapa yang memegang tanggung jawab setelah Han Yao mengajukan izin, dan apakah laporan papan arah benar-benar diteruskan untuk ditangani.
 
 Jawabannya berada pada kepala kantor jalur, bukan pada bangunan kosong di punggung bukit.
+
+## Bab 34 — Gerak di Tengah Pasar
+
+Kepala kantor jalur tiba ketika matahari mulai condong ke barat.
+
+Zhou Liang mengenalinya dari keterangan Lu Wen. Pria itu bertubuh lebar, bahunya masih tegak meski rambut di pelipis telah memutih. Janggut pendeknya dipangkas rapi, sementara dua ruas jari tangan kirinya tampak kaku ketika ia meletakkan gulungan dokumen di meja. Ia tidak mengenakan pakaian pejabat yang mencolok. Hanya jubah kelabu tua dengan lambang kantor jalur pada bagian dada.
+
+“Nama saya Ma Qichang,” katanya. “Lu Wen menyampaikan bahwa kalian memeriksa Pos Penghubung Beili.”
+
+Zhou memperkenalkan kelompok sekali lagi, lalu menjelaskan temuan mereka tanpa mengulang seluruh pemeriksaan. Ia menyerahkan salinan catatan pergantian kunci dan laporan papan arah. Qian berdiri sedikit di belakang Fang Jichuan, buku catatan terbuka di tangan kirinya.
+
+Ma membaca kedua salinan itu. Ia tidak langsung menjawab. Mula-mula ia meminta Lu Wen mengambil daftar perintah harian, kemudian memeriksa tanggal yang ditunjukkan Zhou.
+
+“Tidak ada perintah sementara yang diterbitkan setelah Han Yao mengajukan izin,” katanya akhirnya. “Ren Kai memang diusulkan untuk menggantikannya, tetapi keberangkatannya ditunda karena pengiriman bahan perbaikan. Tidak ada petugas lain yang ditetapkan secara tertulis.”
+
+“Apakah seseorang tetap memeriksa pos?” tanya Zhou.
+
+“Tidak ada catatan penugasan untuk itu.” Ma mengangkat pandangan. “Saya tidak akan mengatakan tidak seorang pun pernah datang. Pengantar pesan atau petugas yang melewati jalur mungkin singgah. Namun, tanggung jawab jaga tidak dialihkan kepada mereka.”
+
+Qian mencatat kalimat itu sebagaimana adanya. Ia tidak menulis bahwa pos ditinggalkan, sebab Ma tidak mengatakan demikian.
+
+“Bagaimana dengan papan arah?” tanya Fang.
+
+Ma membuka buku pemeliharaan yang dibawa Lu Wen. Ia mencocokkan nomor laporan Han Yao dengan daftar bagian pertukangan.
+
+“Permintaan itu sudah diterima bagian pertukangan,” katanya. “Papan belum dibuat karena kayu kering yang sesuai belum tersedia. Tidak ada perintah untuk mengambil papan dari pos lain. Jadi, keterlambatan itu memang berasal dari kekurangan bahan, bukan karena laporan Han Yao tidak diteruskan.”
+
+“Apakah ada perkiraan penyelesaian?” tanya Zhou.
+
+“Belum ada. Saya akan mengirim permintaan bahan lagi dan memerintahkan petugas memeriksa ukuran dudukan sebelum papan dibuat. Tetapi saya tidak akan menjanjikan tanggal yang belum dapat dipenuhi.”
+
+Ma lalu menatap catatan kerusakan atap dan dinding.
+
+“Bagian itu tidak tercantum dalam laporan Han Yao,” kata Zhou. “Kami tidak menemukan catatan perbaikan lain.”
+
+“Saya akan meminta Lu Wen memeriksa bundel laporan bangunan. Jika tidak ada, kantor akan mengirim petugas untuk menilai kerusakannya. Pos itu tidak boleh dipakai sebagai tempat bertukar pesan sebelum atap dan dinding diperiksa.”
+
+“Apakah kami perlu kembali ke sana?” tanya Fang.
+
+“Tidak untuk saat ini. Kalian sudah menyampaikan pengamatan. Pemeriksaan bangunan menjadi tanggung jawab kantor jalur dan pengurus dusun. Saya akan mengirim petugas sendiri.”
+
+Zhou mengangguk. “Kami akan memasukkan keterangan ini ke laporan. Kami juga perlu menyampaikan bahwa tidak adanya catatan penugasan tidak membuktikan tidak pernah ada orang yang singgah.”
+
+“Catat demikian.” Ma mengembalikan salinan itu. “Saya lebih memilih laporan yang menyebut batas pengetahuan daripada kesimpulan yang terdengar tegas tetapi tidak dapat dipertanggungjawabkan.”
+
+Pertemuan berakhir tanpa perdebatan. Ma meminta Lu Wen menyiapkan salinan perintah pemeriksaan bangunan dan pengajuan bahan. Zhou tidak meminta mereka dibawa ke Lingjian. Ia hanya meminta nomor surat agar Balai Tugas dapat mencocokkan tindak lanjut jika diperlukan.
+
+Di luar kantor, Fang mengembuskan napas pendek.
+
+“Setidaknya sekarang kita punya jawaban,” katanya.
+
+“Sebagian jawaban,” ujar Zhou. “Tanggung jawab sementara tidak pernah ditetapkan. Papan arah sudah masuk ke bagian pertukangan, tetapi belum dibuat. Kerusakan bangunan masih perlu diperiksa.”
+
+“Dan peti ketiga?” tanya Luo Peng.
+
+“Belum ada hubungannya dengan semua ini,” jawab Zhou. “Jangan campur dua perkara hanya karena keduanya belum selesai.”
+
+Qian menutup buku. Ia telah mencatat tiga hal yang berbeda: pergantian kunci, laporan papan arah, dan kondisi bangunan. Tidak satu pun menjelaskan keberadaan peti ketiga atau lembar harian yang hilang.
+
+Mereka berjalan menuju rumah singgah untuk menemui Wei Shun dan petugas perlengkapan. Pasar sore sedang ramai. Para pedagang mulai menggeser keranjang ke bagian dalam kios, sementara pengangkut barang berusaha melewati jalan yang semakin sempit.
+
+Suara kayu pecah terdengar dari sisi persimpangan.
+
+Sebuah kereta tangan terbalik di dekat kios kain. Dua karung jatuh dan menumpahkan biji-bijian ke jalan. Seorang pria bertubuh kekar berdiri di hadapan pengangkut kereta. Ia mengenakan rompi cokelat tanpa lencana perguruan, dengan sebilah golok pendek terselip di pinggang.
+
+“Sudah kubilang, bayar bagian jalan,” bentaknya.
+
+Pengangkut itu, seorang lelaki setengah baya, berusaha mengangkat keretanya. “Saya sudah membayar penjaga gerbang pagi tadi. Tidak ada pungutan lain.”
+
+Pria berompi cokelat menarik kerahnya. “Yang pagi tadi untuk masuk. Yang ini untuk lewat.”
+
+Beberapa orang berhenti, tetapi tidak ada yang mendekat. Seorang pedagang menarik anaknya menjauh dari tepi jalan.
+
+“Lepaskan dia,” kata Fang.
+
+Pria itu menoleh. Matanya menyapu pakaian Lingjian pada lengan Fang, lalu berhenti pada pedang di pinggangnya.
+
+“Ini urusan setempat.”
+
+“Kalau begitu, selesaikan tanpa menarik orang dan mengancam dengan senjata.”
+
+Pria itu mendorong pengangkut hingga punggungnya membentur roda kereta. Ketika Fang maju satu langkah, tangan pria itu turun ke gagang golok.
+
+Qian memperhatikan kakinya.
+
+Kaki kanan pria itu berada di depan, tetapi tumit kirinya terangkat. Bahunya berputar lebih dahulu daripada pinggang. Gerak itu tidak menunjukkan kesiapan untuk menebas lurus. Ia sedang menyiapkan ayunan dari samping, memanfaatkan ruang sempit di antara kereta dan kios.
+
+“Fang,” ujar Qian pelan. “Sisi kirinya.”
+
+Fang tidak menoleh. Ia menggeser posisi setengah langkah, menjaga agar tubuhnya tidak sejajar dengan kereta.
+
+Golok terhunus.
+
+Serangannya datang mendatar, cepat dan berat. Fang mengangkat sarung pedang untuk menahan bagian dekat pangkal bilah, lalu memiringkan tubuh. Benturan kayu dan baja terdengar keras. Ia tidak mencoba menekan balik. Pergelangan tangannya berputar, membiarkan golok meluncur melewati sisi sarung.
+
+Pria itu segera menarik senjata dan mengubah arah tebasan ke bawah.
+
+Fang mundur satu langkah. Ujung golok menghantam tanah dan memecahkan batu tipis. Sebelum pria itu dapat menarik lengannya, Fang memukul pergelangan tangannya dengan ujung sarung pedang.
+
+Golok terlepas.
+
+Namun pria itu tidak berhenti. Ia menerjang dengan bahu, berusaha menubruk Fang sebelum senjatanya jatuh jauh. Fang memutar pinggang dan membiarkan dorongan itu lewat di samping tubuhnya. Satu dorongan pendek dengan telapak tangan mengenai dada lawan. Pria itu kehilangan keseimbangan dan jatuh menimpa karung yang tumpah.
+
+Seluruh pertukaran itu berlangsung singkat.
+
+Fang tidak mengejar ketika pria tersebut berusaha bangkit. Ia menempatkan ujung sarung pedang di antara mereka.
+
+“Jangan bergerak.”
+
+Pria itu menatap goloknya yang tergeletak beberapa langkah jauhnya. Ia tampak hendak meraihnya, tetapi beberapa warga akhirnya bergerak. Dua pengangkut menahan lengannya, sementara pemilik kios mengambil golok itu dan menjauhkannya.
+
+“Dia sudah beberapa kali meminta uang,” kata seorang pedagang. “Tidak ada petugas yang menyuruhnya.”
+
+“Jangan membuat tuduhan lebih jauh sebelum ada pemeriksaan,” jawab Zhou. “Panggil penjaga pasar. Biarkan mereka mencatat siapa yang meminta uang dan siapa yang menyaksikannya.”
+
+Qian tidak ikut mendekat. Ia justru melihat kereta yang terbalik. Salah satu rodanya masih berputar, dan karung yang robek menghalangi jalan. Ia membantu pengangkut menggeser barang-barang yang berserakan menggunakan tangan kiri. Pangkal ibu jari kanannya terasa kaku saat ia tanpa sadar hendak menahan sisi kereta, sehingga ia segera menarik tangan itu kembali.
+
+Pengangkut tersebut mengucapkan terima kasih dengan suara gemetar.
+
+Fang mengambil jarak dari pria berompi cokelat setelah penjaga pasar tiba. Ia menjelaskan bahwa ia hanya melucuti senjata dan menahan orang itu sampai petugas datang. Zhou meminta dua pedagang yang menyaksikan kejadian tetap berada di tempat untuk memberi keterangan.
+
+Tidak ada yang menyebut pria itu anggota perguruan tertentu. Tidak ada pula bukti bahwa ia berhubungan dengan kerusakan pos penghubung. Penjaga pasar membawa golok dan meminta pengangkut serta para saksi menyampaikan keterangan di pos jaga.
+
+Ketika kelompok kembali berjalan, Qian masih mengingat pertukaran singkat tadi.
+
+Fang telah mengubah posisi sebelum golok terhunus. Ia tidak menunggu bilah bergerak untuk menentukan arah serangan. Namun, yang paling menarik perhatian Qian bukan kecepatan tangannya. Fang tidak membalas benturan dengan kekuatan yang sama. Ia membelokkan tekanan, menjaga jarak, lalu menyerang pergelangan ketika lawan kehilangan keseimbangan.
+
+Qian menunduk melihat tangan kanannya. Ia tahu ia tidak akan mampu melakukan hal yang sama dengan genggaman yang masih lemah. Bahkan jika ia memahami urutan gerak itu, tubuhnya belum tentu dapat menjalankannya.
+
+“Jangan mengira kau sudah memahami gerak tadi hanya karena melihatnya,” kata Fang tanpa menoleh.
+
+Qian mengangkat wajah.
+
+“Ya.”
+
+“Kau melihat serangan pertama dan perubahan bahunya. Bagus. Tetapi kau tidak tahu apakah ia memiliki gerak lanjutan. Kalau aku salah membaca, peringatanmu juga tidak akan menyelamatkanku.”
+
+“Saya tahu.”
+
+“Belum tentu.” Fang meliriknya sekilas. “Simpan apa yang kau lihat. Jangan mengubahnya menjadi keyakinan sebelum kau mengujinya.”
+
+Qian tidak membantah. Ia menuliskan beberapa kata dengan tangan kiri ketika mereka berhenti di tepi jalan: perubahan bahu, ayunan mendatar, tarikan kembali, serangan rendah. Ia tidak menuliskan nama jurus atau aliran. Ia juga tidak menyimpulkan bahwa pria itu petarung terlatih. Yang ia lihat hanyalah rangkaian gerak yang dapat dicatat.
+
+Di rumah singgah, Wei Shun melaporkan bahwa gerobak dan muatan tetap aman. Tidak ada kabar baru mengenai peti ketiga atau lembar harian. Zhou menyampaikan bahwa pemeriksaan Pos Penghubung Beili telah selesai pada tingkat pengumpulan keterangan dan akan diteruskan melalui laporan tertulis. Mereka tidak akan kembali ke sana kecuali Balai Tugas meminta pemeriksaan tambahan.
+
+Qian duduk di dekat meja dan menyelesaikan catatannya. Ia memisahkan keterangan kepala kantor dari kejadian di pasar. Keduanya tidak saling berkaitan. Satu menjelaskan tanggung jawab pos; yang lain menunjukkan bahwa ancaman di jalan tidak selalu datang dalam bentuk perampokan besar atau penyergapan.
+
+Ia berhenti ketika pangkal ibu jarinya kembali menegang.
+
+Di halaman latihan Lingjian, gerakan pedang biasanya dimulai dari aba-aba pengajar. Di pasar, tidak ada aba-aba. Tidak ada garis pembatas, tidak ada pasangan yang menunggu giliran, dan tidak ada jaminan bahwa lawan hanya akan menyerang dari arah yang telah dipelajari.
+
+Qian belum mampu bertarung seperti Fang. Ia bahkan belum dapat memastikan apakah pemahamannya tentang gerak pria tadi benar seluruhnya.
+
+Namun, untuk pertama kalinya sejak tugas luar dimulai, ia melihat dengan jelas jarak antara gerakan yang dipelajari di halaman latihan dan gerakan yang digunakan seseorang untuk memaksa orang lain tunduk.
+
+Jarak itu tidak dapat diatasi hanya dengan menambah catatan.
+
+Besok, mereka akan menyelesaikan laporan dan menunggu petunjuk Balai Tugas. Setelah itu, Qian harus kembali berlatih. Bukan untuk meniru gerakan Fang atau pria bergolok tadi, melainkan untuk memahami apa yang dapat dilakukan tubuhnya sendiri sebelum ia mencoba memahami tubuh orang lain.
