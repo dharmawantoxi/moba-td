@@ -1339,3 +1339,246 @@ Qian menutup mata sejenak. Ia masih mengingat perpindahan berat Ma Zhen sebelum 
 Ada bagian gerak yang terlihat, dan ada bagian yang belum ia pahami.
 
 Ia tidak akan mengetahui sisanya hanya dengan mengingatnya.
+
+
+## Bab 6 — Pijakan yang Tertahan
+
+Qian tidak kembali bekerja pada pagi berikutnya.
+
+Tabib meminta ia beristirahat sampai luka telapak kanan berhenti mengeluarkan darah dan rasa sakit pada rusuknya berkurang. Balutan diganti. Ramuan baru dioleskan pada bagian yang terbuka, lalu telapak dibungkus dengan kain yang lebih lebar agar jari-jarinya tidak tertarik ketika bergerak.
+
+"Jangan mengangkat apa pun dengan tangan kanan," kata tabib. "Untuk sementara, jangan gunakan tangan itu untuk menahan tubuh saat jatuh."
+
+"Saya harus kembali bekerja."
+
+"Kalau kamu kembali sebelum luka menutup, kamu akan datang lagi dengan luka yang sama."
+
+"Ma Zhen akan mencatat saya tidak bekerja."
+
+Tabib mengikat simpul kain. "Aku sudah menulis alasan perawatan pada catatan. Jika pengawas mengabaikannya, itu bukan karena aku tidak memberi tahu."
+
+Qian tidak yakin catatan itu akan melindunginya. Namun ia tidak membantah. Ia sudah merasakan akibat memaksa tangan yang terluka.
+
+Ketika keluar, petugas Balai Urusan Dalam menunggunya di lorong. Buku catatan yang sama berada di tangannya.
+
+"Aku perlu keterangan tentang kejadian kemarin."
+
+Qian berhenti. "Sekarang?"
+
+"Jika kamu dapat menjawab."
+
+"Saya bisa."
+
+Petugas membawanya ke ruang pencatatan. Di sana, pekerja yang membawa kayu kemarin duduk di bangku dekat pintu. Kedua tangannya bertaut di pangkuan. Ia tidak menatap Qian.
+
+Petugas membuka catatan. "Kamu mengatakan Ma Zhen memukulmu setelah meminta kamu mengubah keterangan tentang kereta."
+
+"Benar."
+
+"Apakah kamu menyerang lebih dahulu?"
+
+"Tidak."
+
+"Apakah kamu menyentuhnya?"
+
+Qian berpikir sejenak. "Saya menghindari pukulan pertama. Setelah itu saya menahan tongkat dengan lengan kiri."
+
+Petugas mencatat. "Apakah kamu membawa senjata?"
+
+"Tidak."
+
+Petugas menoleh kepada pekerja di dekat pintu. "Apa yang kamu lihat?"
+
+Pekerja itu mengangkat wajah. "Saya masuk untuk mengambil daftar tali. Qian sedang berlutut. Ma Zhen memegang tongkat. Meja di dekat mereka rusak dan mangkuk tinta pecah."
+
+"Apakah kamu melihat Ma Zhen memukulnya?"
+
+Pekerja itu menelan ludah. "Saya melihat tongkatnya mengenai bahu Qian ketika anak itu jatuh."
+
+Qian menatapnya. Pekerja itu segera menunduk kembali.
+
+Petugas mencatat keterangannya. "Apakah ada orang lain di halaman?"
+
+"Tidak ada yang saya lihat."
+
+"Baik. Kamu boleh kembali bekerja."
+
+Pekerja itu berdiri dan pergi tanpa melihat Qian.
+
+Petugas menutup buku. "Aku akan meminta keterangan Ma Zhen. Untuk saat ini, kamu tidak boleh kembali ke halaman belakang sampai tabib menyatakan luka cukup pulih."
+
+"Apakah catatan tentang kereta juga diperiksa?"
+
+"Masih. Potongan tali sudah disimpan. Pemeriksaan gudang akan dilakukan setelah daftar perlengkapan dicocokkan."
+
+"Apakah Deng Shun akan diminta memberi keterangan?"
+
+"Namanya sudah tercatat. Dia akan dipanggil jika diperlukan."
+
+Qian mengangguk. Ia tidak meminta petugas memanggil Deng lebih cepat.
+
+Ketika kembali ke tempat tinggal, ia menemukan Deng Shun sedang duduk dengan kaki kanan diluruskan. Kain pembungkus lututnya telah diganti. Tongkat pendek berada di dekat tangan kirinya.
+
+"Petugas meminta keterangan tentang pemukulan," kata Qian.
+
+Deng mengangguk. "Aku mendengar."
+
+"Dia juga akan memeriksa Ma Zhen."
+
+"Bagus."
+
+"Apakah Anda sudah memberi keterangan tentang kereta?"
+
+"Belum."
+
+Qian duduk di sisi lain bangku. Ia menjaga rusuknya agar tidak menekan dinding.
+
+"Anda tidak perlu bersaksi karena saya menyebut nama Anda."
+
+Deng menatapnya. "Aku tahu."
+
+"Saya tidak akan meminta lagi."
+
+"Bagus."
+
+Mereka diam beberapa saat. Dari halaman depan terdengar suara murid-murid memulai latihan pagi. Aba-aba pengajar disusul bunyi langkah dan pedang kayu.
+
+Deng memandang ke arah suara itu. "Kamu masih ingin melihat mereka berlatih?"
+
+"Ya."
+
+"Untuk apa?"
+
+"Saya ingin tahu bagaimana mereka menggerakkan tubuh."
+
+"Kalau begitu, perhatikan saat kamu sudah bisa berdiri tanpa menahan rusuk."
+
+Qian tidak menjawab.
+
+Deng mengambil sepotong kayu yang sedang diperbaikinya. Ia menghaluskan bagian tepi dengan pisau kecil, lalu meletakkannya di lantai.
+
+"Ketika kamu mengangkat peti kemarin, kamu menahan beban dengan bahu dan tangan. Kaki kamu tidak ikut bekerja."
+
+"Saya sudah mencoba cara yang Anda tunjukkan."
+
+"Dan kamu tetap memaksa."
+
+"Saya harus menyelesaikan pekerjaan."
+
+"Kalau begitu, kamu harus belajar membedakan kapan tubuh masih sanggup dan kapan kamu sedang merusaknya."
+
+Deng berdiri perlahan. Ia menempatkan kedua kaki selebar bahu, lalu sedikit menekuk lutut. Berat tubuhnya tidak seluruhnya berada pada satu kaki. Ia menggeser pinggang ke kiri, kemudian kembali ke tengah tanpa mengangkat tumit.
+
+"Ini bukan jurus," katanya. "Hanya cara berdiri agar beban tidak jatuh ke satu bagian tubuh."
+
+Qian mencoba menirunya sambil duduk. Gerakan pinggang membuat rusuknya sakit.
+
+"Jangan lakukan sekarang," kata Deng. "Kamu belum pulih."
+
+Qian berhenti.
+
+Deng kembali duduk. "Dasar tubuh tidak berguna jika kamu mengabaikan keadaan tubuhmu sendiri."
+
+"Apakah Anda dulu belajar seperti itu di perguruan?"
+
+"Lebih banyak. Tetapi itu sudah lama."
+
+"Kenapa Anda berhenti?"
+
+Deng mengikat kain pada pegangan kayu. "Karena aku tidak cukup kuat mempertahankan tempatku."
+
+Ia tidak menjelaskan lebih jauh.
+
+Qian tidak bertanya lagi.
+
+Dua hari kemudian, tabib mengizinkan Qian kembali bekerja ringan. Luka telapak kanan belum menutup sepenuhnya, tetapi darah sudah berhenti. Ia masih tidak boleh menggenggam kuat. Rusuknya juga belum pulih, sehingga ia tidak boleh mengangkat beban di atas dada.
+
+Pekerjaan yang diberikan adalah membersihkan halaman samping dan mengumpulkan potongan kayu. Ma Zhen tidak terlihat ketika tugas dibagikan. Seorang pengawas lain hanya menyerahkan keranjang dan menunjuk tempat kerja.
+
+Qian bekerja perlahan. Ia tidak menggunakan tangan kanan kecuali untuk menahan kain agar tidak terlepas. Beberapa murid melintasi halaman menuju tempat latihan.
+
+Salah seorang murid senior membawa dua bilah pedang kayu. Ketika mencapai saluran air yang memotong jalur, ia tidak melompat dengan langkah biasa. Kakinya menekan batu di tepi saluran, tubuhnya terangkat melewati jarak yang cukup lebar, lalu telapak kakinya menyentuh dinding rendah sebelum ia mendarat di sisi lain.
+
+Air di saluran hanya beriak sedikit.
+
+Murid itu terus berjalan tanpa berhenti.
+
+Qian memperhatikan pijakan dan cara tubuh murid itu mendarat. Ia tidak dapat memastikan bagian mana yang membuat lompatan itu begitu ringan. Jaraknya lebih jauh daripada lompatan yang mampu dilakukan pekerja biasa, tetapi tubuh murid itu tidak tampak kehilangan keseimbangan.
+
+Deng Shun sedang membawa keranjang kosong dari arah gudang. Ia mengikuti pandangan Qian.
+
+"Itu bukan sekadar lompatan," kata Deng.
+
+"Tenaga dalam?"
+
+"Sebagian. Kaki, pinggang, napas, dan tenaga harus bergerak pada saat yang tepat. Kalau salah satu terlambat, tubuh akan jatuh lebih keras."
+
+"Apakah saya bisa mempelajarinya?"
+
+"Belum."
+
+Qian menoleh.
+
+Deng melanjutkan langkah. "Kamu bahkan belum bisa mengangkat keranjang tanpa membuat luka terbuka."
+
+Qian melihat tangannya sendiri. Balutan masih menutupi telapak kanan. Ia tidak membantah.
+
+Menjelang sore, petugas Balai Urusan Dalam datang membawa catatan. Ia meminta Ma Zhen hadir ke ruang pencatatan. Ma Zhen tidak segera datang. Ia menyelesaikan pemeriksaan pembagian tugas terlebih dahulu, lalu berjalan ke sana dengan tongkat hitam di tangan.
+
+Qian tidak ikut. Ia hanya melihat dari halaman ketika Ma Zhen memasuki ruangan.
+
+Beberapa saat kemudian, petugas keluar dan memanggil dua pekerja yang berada di kelompok pemindahan sasaran batu. Mereka diminta memberi keterangan tentang tali dan perintah kerja. Salah seorang menolak karena tidak melihat bagian awal kejadian. Yang lain hanya mengakui bahwa tali terlihat tua.
+
+Deng Shun belum dipanggil.
+
+Qian kembali mengumpulkan kayu. Ia tidak tahu apakah Ma Zhen telah menyangkal pemukulan atau membantah bahwa ia mengetahui kondisi tali. Ia juga tidak tahu apakah petugas akan menganggap tanda merah cukup penting untuk diperiksa.
+
+Saat matahari mulai turun, seorang pekerja membawa kabar kepada Deng bahwa permohonan pindah ke bagian perbaikan belum disetujui.
+
+Deng menerima kabar itu tanpa membantah. Ia melipat kain pembungkus lutut dan menyimpannya ke dalam kantong.
+
+Qian mendekat setelah pekerja itu pergi.
+
+"Apakah pengurus gudang menolak?"
+
+"Mereka menunda sampai pemeriksaan selesai."
+
+"Karena nama Anda tercatat?"
+
+"Mungkin."
+
+"Kalau saya—"
+
+"Jangan."
+
+Qian berhenti.
+
+Deng mengangkat tongkatnya dan berdiri. "Aku akan mengurus penempatanku sendiri."
+
+Qian mengangguk.
+
+Deng berjalan menuju gudang perbaikan. Langkahnya masih pendek, tetapi ia tidak meminta bantuan.
+
+Di halaman latihan, murid senior yang tadi melompati saluran air mengulang gerakannya. Kali ini ia mendarat terlalu dekat dengan batu tepi. Telapak kakinya bergeser dan ia harus mengambil satu langkah tambahan untuk menjaga keseimbangan. Pengajarnya menyuruhnya mengulang dari awal.
+
+Qian melihatnya sampai murid itu mengulang gerakan dengan pijakan yang lebih tepat.
+
+Ia mulai memahami bahwa gerakan yang tampak ringan tetap bergantung pada urutan yang benar. Namun ia belum tahu bagaimana tenaga dalam membantu tubuh melewati jarak itu.
+
+Dari ruang pencatatan, Ma Zhen keluar. Ia berhenti ketika melihat Qian memperhatikan halaman latihan.
+
+"Besok kamu kembali bekerja di tempat pemindahan," katanya.
+
+"Tabib belum mengizinkan saya mengangkat beban."
+
+"Kamu tidak akan mengangkat sasaran batu. Kamu akan membantu membersihkan halaman latihan."
+
+Qian menatapnya. "Baik, Tuan."
+
+Ma Zhen berjalan pergi.
+
+Qian melihat halaman latihan sekali lagi. Perlengkapan di sana belum lengkap. Beberapa sasaran masih berada di tempat penyimpanan, dan batu pecah dari kereta belum seluruhnya dibersihkan.
+
+Besok ia akan kembali ke tempat murid berlatih.
+
+Ia belum tahu bahwa keterlambatan pekerjaan itu akan membuat seorang murid luar kehilangan waktu latihannya.
