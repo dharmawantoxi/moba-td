@@ -108,6 +108,10 @@ Qian tidak langsung dapat berkultivasi atau menggunakan teknik lama. Pertama-tam
 
 ---
 
+### 4.4 Gerbang Pemulihan Awal Era 8
+
+Pada pembukaan Era 8 (Bab 331–370), Qian belum membentuk Simpul Arus dan belum dapat menggunakan qi dalam pertarungan. Urutannya adalah menghentikan pendarahan, menstabilkan luka, menjaga meridian, memahami akibat hilangnya dantian, lalu membandingkan petunjuk Xie San dengan pemeriksaan tabib dan catatan pengobatan. Percobaan napas awal gagal dan tidak menghasilkan simpul. Pembentukan Kai Xuan baru boleh dimulai setelah meridian cukup stabil, Qian memahami prinsip awal yang dapat diuji, dan proses pembentukannya dirancang secara bertahap.
+
 ## 5. Jaringan Simpul Tiga Arus — 三流脉枢 (Sanliu Maishu)
 
 ### 5.1 Prinsip
