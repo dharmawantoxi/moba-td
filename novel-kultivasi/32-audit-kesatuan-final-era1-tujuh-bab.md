@@ -78,13 +78,13 @@ Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak d
 ## 5. Panjang dan ritme
 
 Hitungan kata setelah penyuntingan dialog:
-- Bab 1: 2.404
-- Bab 2: 3.131
-- Bab 3: 2.789
-- Bab 4: 2.747
-- Bab 5: 2.419
-- Bab 6: 2.283
-- Bab 7: 2.593
+- Bab 1: 2.385
+- Bab 2: 3.133
+- Bab 3: 2.783
+- Bab 4: 2.760
+- Bab 5: 2.405
+- Bab 6: 2.265
+- Bab 7: 2.582
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
 
@@ -124,3 +124,8 @@ Sebelum Era 1 diajukan untuk persetujuan:
 ## 9. Catatan penyuntingan dialog tahap berikutnya
 
 Penyuntingan terbaru menghapus pengulangan deliberasi Gu–Han di Bab 6, memperjelas bahwa Deng belum memutuskan untuk bersaksi pada Bab 2, dan mengurangi beberapa anggukan generik. Hal yang masih harus diperiksa adalah variasi respons tanpa membuat Qian terlalu banyak bergerak atau berbicara; diam tetap dapat dipertahankan ketika memiliki alasan dramatik. Hitungan kata terbaru juga dicatat dalam audit kesatuan historis 29-audit-kesatuan-prosa-era1.md.
+
+
+## 10. Pembaruan hitungan setelah penyuntingan bahasa akhir
+
+Hitungan terbaru pada `18-prosa-revisi-era1.md`: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.760; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.313 kata berdasarkan pemisahan spasi. Perubahan bahasa tidak mengubah urutan adegan atau hasil keputusan akhir. Bab 2 tetap sedikit di atas panduan 3.000 kata; pemotongan tambahan hanya dilakukan jika ditemukan pengulangan yang mengganggu, bukan untuk mengejar angka.
