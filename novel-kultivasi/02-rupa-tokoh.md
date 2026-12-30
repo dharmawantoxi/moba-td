@@ -130,6 +130,24 @@ Pei Zhaolin adalah murid luar Sekte Yunjin, sebuah perguruan pedang regional yan
 
 Pei Zhaolin memiliki gaya pedang yang berbeda dari Lingjian, dengan perubahan irama dan jangkauan yang membuat Qian kesulitan membaca serangannya pada awal pertemuan. Ia menjadi penghubung pertama Qian dengan murid dari kekuatan bela diri lain. Jangan menjadikannya sahabat, rival abadi, atau wakil dari seluruh Sekte Yunjin. Pandangannya terhadap Qian dapat berubah berdasarkan duel dan perilaku yang ia saksikan.
 
+### Fang Jichuan — Pemimpin Kelompok Tugas Lapangan Era 2
+
+**Murid luar senior berusia dua puluh tiga tahun, bertubuh tegap, berkulit kecokelatan, berambut hitam yang diikat tali hitam, dan memiliki bekas luka lama di pipi kiri.**
+
+Fang Jichuan membawa pedang lurus dengan sarung polos. Ia telah beberapa kali mengikuti tugas lapangan, tetapi bukan pendekar tingkat tinggi dan bukan pengajar. Ia berbicara singkat, memeriksa medan sebelum bergerak, serta menilai jumlah lawan dan kondisi anggota sebelum mengambil keputusan. Ia tidak suka keberanian yang mengabaikan risiko. Dalam tugas pencarian Song Jue, ia memegang komando dan memerintahkan mundur setelah dua anggota terluka. Ia bukan mentor tetap Qian dan tidak perlu muncul lagi jika cerita tidak membutuhkannya.
+
+### Zhao Ning — Anggota Kelompok Tugas Lapangan Era 2
+
+**Murid luar berusia sekitar empat belas tahun, bertubuh kurus, dengan alis kanan terbelah bekas luka kecil dan rambut yang diikat rendah.**
+
+Zhao Ning membawa pedang tugas sederhana dan memiliki pengalaman terbatas dalam pengintaian jalur. Ia tidak menonjol dalam duel, tetapi memahami tanda dasar perjalanan dan mampu mengikuti perintah kelompok. Dalam tugas pencarian Song Jue, lututnya cedera akibat hantaman sehingga ia tidak mampu berjalan cepat. Jangan menjadikannya korban yang hanya hadir untuk memancing simpati; ia dapat memberi satu pengamatan praktis yang membantu kelompok sebelum bentrokan.
+
+### Song Jue — Kurir Jalur Sela Barat
+
+**Pemuda berusia sekitar tujuh belas tahun, bertubuh kurus, berambut disanggul rendah dengan tali biru, memiliki bekas sayatan pendek di dagu, dan mengenakan baju pengantar kelabu dengan kantong surat di dada.**
+
+Song Jue bukan murid bela diri dan tidak memiliki kemampuan bertarung yang berarti. Ia membawa laporan bersegel dari para pedagang kepada Balai Tugas Lingjian. Dalam tugas Era 2, ia ditawan oleh perampas jalur yang ingin mencegah patroli dan mengetahui siapa yang memberi kesaksian. Setelah diselamatkan, ia memahami bahwa Qian memilih menarik rekan yang terluka, tetapi tetap kecewa karena dirinya tertinggal. Jangan memaksanya memaafkan Qian atau mengubahnya menjadi musuh pribadi.
+
 ### Sekte Yunjin
 
 Sekte Yunjin adalah perguruan pedang regional yang berbeda dari Lingjian dalam susunan langkah dan irama serangannya. Pada Era 2, hubungan kedua pihak sebatas kunjungan serta pertukaran terbatas; jangan menetapkan mereka sebagai sekutu tetap atau musuh turun-temurun. Detail sejarah, pemimpin, dan wilayah kekuasaan Yunjin belum dikunci.
