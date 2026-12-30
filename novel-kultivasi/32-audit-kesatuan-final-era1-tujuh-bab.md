@@ -77,13 +77,13 @@ Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak d
 
 ## 5. Panjang dan ritme
 
-Hitungan kata terbaru:
+Hitungan kata setelah penyuntingan dialog:
 - Bab 1: 2.401
-- Bab 2: 3.085
-- Bab 3: 2.780
+- Bab 2: 3.131
+- Bab 3: 2.786
 - Bab 4: 2.677
 - Bab 5: 2.419
-- Bab 6: 2.506
+- Bab 6: 2.281
 - Bab 7: 2.593
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
@@ -92,8 +92,8 @@ Porsi pemeriksaan dan administrasi masih cukup besar pada Bab 5–7, tetapi masi
 
 ## 6. Kelemahan yang masih tersisa
 
-1. **Ritme gestur Qian masih repetitif.** Frasa "Qian mengangguk", "Qian menatap", dan "Qian tidak menjawab" muncul berulang. Sebagian sesuai dengan wataknya yang tertutup, tetapi penyuntingan mikro perlu mengganti sebagian dengan tindakan konkret, perubahan postur, atau jawaban singkat yang memperlihatkan sikap tanpa mengulang pola.
-2. **Sebagian dialog pemeriksaan masih terasa fungsional.** Beberapa pertanyaan hanya mengantar informasi yang sudah diketahui pembaca. Perlu dipastikan setiap pertanyaan mengubah posisi tawar, membuka karakter, atau menguji kebenaran; jika tidak, padatkan.
+1. **Ritme gestur Qian masih perlu diawasi, tetapi Bab 2, 3, dan 6 sudah disunting selektif.** Anggukan generik dikurangi pada Bab 2 dan 3; beberapa respons kini berupa gerak tubuh yang terkait dengan cedera atau jawaban langsung. Jangan mengganti setiap diam atau tatapan, karena sebagian memang bagian dari watak Qian.
+2. **Dialog pemeriksaan Bab 6 telah dipadatkan.** Satu pengulangan percakapan Gu–Han dihapus. Pemeriksaan kini menyampaikan laporan, tanggung jawab bersama, dan alasan pengajuan pembebasan dalam satu adegan. Bab 2 juga diperbaiki agar keputusan Deng untuk bersaksi belum muncul sebelum ia benar-benar memilihnya.
 3. **Bakat pengamatan belum menjadi ciri ikonik.** Ini tepat untuk usia dan tahap Qian, tetapi pembaca perlu mengingat prinsipnya. Pada tahap berikutnya, kemampuan itu harus menghasilkan satu solusi yang tidak dapat dilakukan orang lain, sekaligus memperlihatkan harga dan batasnya. Jangan membuatnya langsung menyalin jurus.
 4. **Nasib disiplin Ma Zhen dan murid luar belum ditutup.** Bab 7 menyatakan pemeriksaan disiplin berlanjut. Ini boleh menjadi benang lanjutan, tetapi dokumen kesinambungan harus mencatat bahwa Ma Zhen tidak lagi boleh mengendalikan Qian sebagai budak dan bahwa tindakan murid luar telah dilaporkan.
 5. **Penempatan Deng belum final.** Masa percobaan di bagian perbaikan harus tetap diperlakukan sebagai hasil sementara, bukan jaminan bahwa hidupnya aman atau lututnya pulih.
@@ -119,3 +119,8 @@ Sebelum Era 1 diajukan untuk persetujuan:
 5. Jika memungkinkan, minta pembaca manusia yang belum mengenal rancangan memberi tanggapan tanpa diberi penjelasan tentang maksud adegan.
 
 **Putusan akhir sementara:** tujuh bab merupakan draf Era 1 yang utuh dan jauh lebih koheren daripada prototipe lama. Lima revisi wajib telah diterapkan. Namun, pekerjaan mikro masih tersisa; belum ada dasar untuk menyebutnya masterpiece atau membuka Era 2. Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
+
+
+## 9. Catatan penyuntingan dialog tahap berikutnya
+
+Penyuntingan terbaru menghapus pengulangan deliberasi Gu–Han di Bab 6, memperjelas bahwa Deng belum memutuskan untuk bersaksi pada Bab 2, dan mengurangi beberapa anggukan generik. Hal yang masih harus diperiksa adalah variasi respons tanpa membuat Qian terlalu banyak bergerak atau berbicara; diam tetap dapat dipertahankan ketika memiliki alasan dramatik. Hitungan kata terbaru juga dicatat dalam audit kesatuan historis 29-audit-kesatuan-prosa-era1.md.
