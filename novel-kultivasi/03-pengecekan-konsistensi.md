@@ -97,8 +97,8 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Dantian Qian dihancurkan permanen pada Bab 322. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330.
 - Sistem pascadantian lama (18 simpul dan enam jenjang) telah ditarik dari jalur aktif. Arah pengganti yang diuji adalah Sirkulasi Tanpa Pusat; rincian dan pertanyaan mekanisme ada di `08-redesain-era8.md`.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
-- Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis kultivasi umum.
-- Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Jaringan Simpul Tiga Arus adalah sistem permanennya setelah dantian hancur. Ketiganya tidak boleh disamakan.
+- Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul lama telah ditarik dari jalur aktif dan tidak lagi menjadi sistem kemajuan Qian.
+- Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur. Sistem pascadantian masih dirancang ulang dan tidak boleh diasumsikan sebagai Jaringan Simpul lama.
 - Qian tidak memiliki ambisi menjadi pendekar terkuat sejak Bab 1. Ambisi itu tumbuh dari pengalaman Jianghu.
 - Tidak ada romance sebelum Qian dewasa.
 
