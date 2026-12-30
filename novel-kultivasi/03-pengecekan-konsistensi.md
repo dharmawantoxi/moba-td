@@ -645,3 +645,22 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Peti ketiga dan lembar harian belum ditemukan dan tidak dikaitkan dengan pos penghubung.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 33 tercatat di `66-audit-pembacaan-prosa-era2-bab33.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+## 39. Pemeriksaan tambahan prosa Era 2 — Bab 34
+
+- [ ] Bab 34 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Kepala kantor jalur Ma Qichang diperkenalkan dengan ciri visual konsisten: tubuh lebar, bahu tegak, rambut memutih di pelipis, janggut pendek rapi, dua ruas jari tangan kiri kaku, jubah kelabu tua berlambang kantor.
+- [ ] Ma memastikan tidak ada perintah penugasan sementara yang tercatat setelah Han Yao mengajukan izin; tidak menyimpulkan bahwa tidak seorang pun pernah singgah di pos.
+- [ ] Ren Kai tercatat sebagai calon pengganti, tetapi keberangkatannya tertunda karena bahan perbaikan; tidak ada penyerahan kunci atau penugasan tertulis lain.
+- [ ] Laporan papan arah telah diterima bagian pertukangan, tetapi papan belum dibuat karena kayu kering yang sesuai belum tersedia.
+- [ ] Kerusakan atap dan dinding belum tercatat dalam laporan Han Yao; Ma berjanji meminta pemeriksaan kantor jalur, bukan menyatakan bangunan sudah diperbaiki.
+- [ ] Kelompok tidak kembali ke Pos Penghubung Beili dan tidak mengaitkannya dengan peti ketiga atau lembar harian yang hilang.
+- [ ] Di pasar, Fang melucuti pria berompi cokelat yang meminta pungutan liar dan mengancam pengangkut; penjaga pasar mengambil alih pemeriksaan.
+- [ ] Pertukaran senjata singkat memperlihatkan posisi, perubahan bahu, ayunan mendatar, pengalihan tekanan dengan sarung pedang, dan pukulan ke pergelangan; tidak diberi nama teknik atau afiliasi perguruan tanpa bukti.
+- [ ] Qian hanya mengamati dan memberi peringatan singkat; ia tidak ikut mengalahkan lawan atau mendadak menguasai gerak Fang.
+- [ ] Qian membantu menggeser barang dengan tangan kiri; kekakuan pangkal ibu jari kanan tetap membatasi tindakannya.
+- [ ] Fang menegaskan bahwa pengamatan bukan kepastian dan Qian belum memahami seluruh rangkaian gerak lawan.
+- [ ] Kejadian pasar tidak dikaitkan dengan kerusakan pos, peti ketiga, atau lembar harian.
+- [ ] Gerobak dan muatan tetap aman di rumah singgah di bawah penjagaan Wei Shun dan petugas perlengkapan.
+- [ ] Tidak ada kemajuan kultivasi, teknik pribadi bernama, atau kemenangan Qian.
+- [ ] Audit pembacaan internal Bab 34 tercatat di `67-audit-pembacaan-prosa-era2-bab34.md`; penilaian model bukan pengganti uji pembaca manusia.
