@@ -109,6 +109,6 @@ Audit ini tetap historis. Penilaian akhir atas draf terbaru dicatat dalam `32-au
 
 Bab 6 telah dipadatkan dengan menghapus satu pengulangan penuh percakapan Gu–Han tentang laporan dan pengajuan pembebasan. Pertimbangan Gu kini berlangsung satu kali dan memuat seluruh dasar yang diperlukan. Bab 2 disunting untuk mengurangi dialog tanya-jawab yang hanya mengulang risiko; keputusan Deng untuk bersaksi tetap belum ditetapkan pada Bab 2 dan baru dibuat secara mandiri pada Bab 6. Bab 3 mendapat variasi respons kecil agar gestur Qian tidak selalu berupa anggukan.
 
-Hitungan draf setelah penyuntingan: Bab 1 2.401; Bab 2 3.131; Bab 3 2.786; Bab 4 2.742; Bab 5 2.419; Bab 6 2.281; Bab 7 2.593. Total sekitar 18.366 kata menurut hitungan berbasis pemisahan spasi. Bab 2 sedikit melewati panduan 3.000 kata; tidak dipangkas secara mekanis karena adegannya masih memuat fungsi berbeda.
+Hitungan draf setelah penyuntingan: Bab 1 2.404; Bab 2 3.131; Bab 3 2.789; Bab 4 2.747; Bab 5 2.419; Bab 6 2.283; Bab 7 2.593. Total sekitar 18.366 kata menurut hitungan berbasis pemisahan spasi. Bab 2 sedikit melewati panduan 3.000 kata; tidak dipangkas secara mekanis karena adegannya masih memuat fungsi berbeda.
 
 Draf tetap belum kanon. Era 2 tetap tertutup.
