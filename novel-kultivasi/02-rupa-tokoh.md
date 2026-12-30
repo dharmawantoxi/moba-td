@@ -64,7 +64,7 @@ Jubah birunya adalah biru paling tua dan paling bersih di sekte, tanpa sulaman p
 
 **Pendekar muda klan pedang yang keindahannya adalah bentuk kekuatannya — dan yang kalah dari anak tambang di final turnamen.**
 
-Shen Qingyuan datang dari klan pedang dengan segala yang dibawa nama itu: postur tegak sempurna, langkah yang tidak pernah terburu, dan pedang yang ia bawa seolah dilahirkan untuk tangannya. Usianya sekitar dua puluh tahun di masa Turnamen Tujuh Sekte. Wajahnya jernih dan terang — alis lurus, mata lembut tetapi tajam, kulit bersih karena hidupnya adalah latihan dan kehormatan klan, bukan debu tambang. Rambutnya diikat rapi ke belakang dengan pita kain berwarna pucat; setiap kali ia bergerak, ujung pita itu berkibar dengan rapi, tidak pernah kusut.
+Shen Qingyuan datang dari klan pedang yang memiliki hubungan resmi dengan Sekte Yunjin dan mewakili delegasi Yunjin dalam Turnamen Tujuh Sekte. Ia membawa segala yang dibawa nama klan itu: postur tegak sempurna, langkah yang tidak pernah terburu, dan pedang yang ia bawa seolah dilahirkan untuk tangannya. Usianya sekitar dua puluh tahun di masa Turnamen Tujuh Sekte. Wajahnya jernih dan terang — alis lurus, mata lembut tetapi tajam, kulit bersih karena hidupnya adalah latihan dan kehormatan klan, bukan debu tambang. Rambutnya diikat rapi ke belakang dengan pita kain berwarna pucat; setiap kali ia bergerak, ujung pita itu berkibar dengan rapi, tidak pernah kusut.
 
 Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih daripada lawan-lawannya. Pedangnya adalah pedang klan yang lurus dan berkilau, digenggam dengan dua tangan pada salam pembuka lalu satu tangan saat bertarung. Yang paling membekas dari Shen Qingyuan bukanlah kemampuannya semata, melainkan ketenangannya: ia kalah dari Chen Qian dengan wajah yang berusaha tetap terhormat, dan justru kehormatan yang berusaha ia jaga itulah yang membuat kekalahannya terasa dingin dan jauh. Ia adalah bayangan dari kehidupan yang bisa saja dijalani seorang pendekar muda bila dunia adil — rapi, diakui, dan bersih. Nasibnya kelak mati dalam pengkhianatan/perang sekte adalah antitesis dari kerapian itu.
 
@@ -216,3 +216,30 @@ Perguruan Batu Sela adalah perguruan bela diri kecil di wilayah Qinghe. Pergurua
 ### Manual Warisan Batu Sela
 
 Manual ini memuat teknik telapak dan kuda-kuda eksklusif Perguruan Batu Sela. Duan He pernah mempelajari sebagian teknik secara sah ketika menjadi murid senior, tetapi kemudian mencuri naskah fisik dan menjualnya kepada He Shun. Orang luar tidak otomatis berhak mempelajari atau menggunakan teknik tersebut. Qian hanya melihat gerakan yang tampak dan ilustrasi yang dilelang; ia tidak memperoleh manual atau menyalin tekniknya.
+
+
+## Peserta Penting Turnamen Tujuh Sekte
+
+### Lin Qiaoyin — Paviliun Rantai Luoying
+
+Lin Qiaoyin berusia sekitar 19 tahun, bertubuh ramping dengan bahu lentur, rambut hitam dikepang satu dan diikat kain kelabu. Ada bekas luka tipis di bawah rahang kirinya. Ia berbicara seperlunya dan selalu memeriksa ruang di sekelilingnya sebelum mengangkat senjata. Senjatanya rantai berbobot yang digunakan untuk menjaga jarak, mengubah arah serangan, dan mengganggu pijakan. Ia bukan pengguna kekuatan besar; keunggulannya adalah penguasaan ruang dan kesabaran. Ia mengalahkan lawan dengan memaksa mereka masuk ke jarak yang ia kendalikan. Qian mengalahkannya pada babak pendahuluan dengan memanfaatkan jeda ketika rantai kembali, bukan dengan menangkap rantai atau mempelajari teknik rahasianya.
+
+### Zhao Tuo — Balai Tongkat Beishan
+
+Zhao Tuo berusia sekitar 18 tahun, bertubuh lebar dan berotot, rambut dipotong pendek, dengan buku-buku jari kanan yang menebal akibat latihan. Ia keras dalam bertanding, tetapi mematuhi aturan gelanggang. Tongkat panjangnya digunakan untuk mengunci garis tengah, menekan lawan mundur, dan menguasai batas gelanggang. Ia bukan ahli tenaga dalam tingkat tinggi; kekuatan utamanya adalah pijakan dan jangkauan. Qian mengalahkannya dengan perubahan arah dan pemanfaatan batas arena, tetapi bahu Qian terkena hantaman tongkat.
+
+### Wei Shuang — Gerbang Hanyue
+
+Wei Shuang berusia sekitar 19 tahun, bertubuh sedang dan padat, dengan bekas luka bakar di lengan kanan. Ia membawa dua bilah pendek dan memiliki kebiasaan mengubah irama dari serangan cepat ke jeda mendadak. Sikapnya tenang di luar gelanggang, tetapi sangat teliti ketika bertanding. Ia mengubah pola setelah menyadari Qian membaca ritmenya. Qian menang dengan membatalkan rangkaian serangan yang telah terbaca dan mencari sudut baru; ia tidak menyalin teknik dua bilah Wei.
+
+### Zhou Yiran — Perguruan Batu Sela
+
+Zhou Yiran berusia sekitar 18 tahun, bertubuh pendek dan kokoh, rambutnya diikat pendek, dengan bekas luka lama pada bahu kanan. Ia merupakan murid yang tetap berada di bawah pengajaran pihak Tetua Zhou Kuan setelah perpecahan Batu Sela. Ia mempelajari dasar telapak dan pijakan secara sah dari perguruannya. Gaya bertarungnya mengutamakan kestabilan, tekanan jarak dekat, dan serangan telapak yang diperkuat tenaga dalam. Ia tidak mengungkap seluruh nama atau rangkaian teknik warisan kepada orang luar. Qian menang dengan membaca perubahan pijakan dan mengubah sudut tubuh, bukan dengan meniru teknik Batu Sela.
+
+### Guo Yanchuan — Perguruan Tombak Canghe
+
+Guo Yanchuan berusia sekitar 20 tahun, tinggi dan kurus berotot, kulitnya gelap terbakar matahari, dengan kapalan tebal di telapak kiri. Ia sabar, jarang membuang tenaga, dan tidak terpancing mengejar lawan yang mundur. Tombaknya digunakan untuk menguasai jarak, menutup jalur masuk, dan memaksa lawan menunjukkan arah gerak lebih awal. Ia memahami teknik resmi Canghe yang dipelajari sebagai anggota sah. Qian menang dengan mengubah panjang langkah dan waktu masuk; ia tidak menguasai teknik tombak atau mengetahui rahasia perguruan hanya dari pertandingan.
+
+### Catatan delegasi
+
+Turnamen regional diikuti tujuh delegasi: Sekte Lingjian, Sekte Yunjin, Perguruan Tombak Canghe, Perguruan Batu Sela, Balai Tongkat Beishan, Paviliun Rantai Luoying, dan Gerbang Hanyue. Nama, rupa, usia, watak, kemampuan, serta sumber pengetahuan tokoh di atas menjadi acuan sebelum naskah turnamen ditulis. Peserta lain boleh tetap menjadi tokoh latar selama tidak diberi peran penting atau pengetahuan yang belum ditetapkan.
