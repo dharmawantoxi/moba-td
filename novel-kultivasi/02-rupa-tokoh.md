@@ -175,3 +175,44 @@ Perguruan Tombak Canghe adalah perguruan bela diri regional yang menguasai beber
 ### Kelompok Panji Retak
 
 Panji Retak adalah kelompok pecahan dari cabang Perguruan Tombak Canghe, bukan perguruan baru yang setara dengan sekte besar. Anggotanya mencakup mantan murid dan pengikut cabang yang mengikuti Gao Jinyu. Mereka masih memakai sebagian teknik yang dipelajari ketika menjadi anggota Canghe, tetapi tidak memiliki hak mengajarkan manual rahasia atau mengaku mewakili perguruan. Motif kelompok beragam; tidak semua anggota mengetahui atau menyetujui pembocoran rute dan kerja sama Gao dengan Qiao.
+
+
+## Tokoh Era 3 — Kanon
+
+### Liu Qiao — Pengawas Karavan
+
+**Pria berusia sekitar tiga puluh enam tahun, bertubuh sedang dengan bahu agak sempit, rambut disisir ke belakang, dan bekas luka pendek pada pipi kanan.**
+
+Liu Qiao mengenakan jubah perjalanan cokelat kelabu dengan kantong dokumen di bagian dalam dan membawa tongkat pendek untuk berjalan di jalur berbatu. Ia teliti terhadap catatan muatan, jadwal, dan cap pengiriman, tetapi bukan pendekar atau penyelidik. Ia mengatur kontrak pengiriman yang membawa bahan spiritual ke Qinghe. Setelah sebagian muatan dialihkan, ia menawarkan imbalan tambahan untuk menemukan jalur barang tersebut. Ia menginginkan pemulihan kerugian dan nama baik karavannya, bukan membela Perguruan Batu Sela. Dalam kekacauan rumah lelang, sebagian besar muatannya tidak kembali dan ia gagal memenuhi kontrak.
+
+### Zhou Kuan — Tetua Perguruan Batu Sela
+
+**Lelaki berusia sekitar lima puluh delapan tahun, berwajah lebar, rambut kelabu yang diikat rendah, janggut pendek, dan jari manis tangan kiri yang telah hilang.**
+
+Zhou Kuan mengenakan jubah latihan cokelat tua dengan ikat pinggang kain sederhana. Gerakannya tidak cepat, tetapi ia masih menjaga kuda-kuda yang kokoh. Ia mengurus murid, catatan, dan warisan Perguruan Batu Sela. Ia mengetahui manual warisan serta akses yang pernah dimiliki Duan He karena kedudukannya di perguruan. Zhou berusaha mempertahankan perguruan, tetapi tidak sepenuhnya jujur mengenai pembagian sumber daya yang mendorong perpecahan. Ia bukan ahli tertinggi Jianghu dan tidak menguasai seluruh rahasia kelompok Duan.
+
+### Duan He — Mantan Murid Senior Batu Sela
+
+**Pria berusia sekitar dua puluh delapan tahun, bertubuh ramping berotot, berwajah panjang dengan pangkal hidung pernah patah, serta rambut hitam yang diikat rendah tanpa hiasan.**
+
+Duan mengenakan pakaian perjalanan gelap dan membawa dua bilah pendek yang disarungkan pada pinggang. Gerakannya cepat ketika berpindah jarak dan ia cenderung menghindari pertarungan yang tidak menguntungkan. Ia pernah menjadi murid senior Perguruan Batu Sela dan mempelajari sebagian teknik warisan melalui jalur sah. Setelah memisahkan diri, ia mencuri manual fisik dan menjualnya melalui He Shun untuk membiayai kelompok pecahan. Ia merasa cabangnya diperas untuk menjaga jalur dan tidak memperoleh bagian sumber daya yang adil. Keluhan itu memiliki dasar, tetapi ia memilih mengalihkan muatan dan membahayakan orang lain. Ia tidak memiliki hak mengajarkan manual atau mengatasnamakan Batu Sela setelah keluar.
+
+### He Shun — Broker Rumah Lelang Qinghe
+
+**Lelaki berusia sekitar empat puluh tahun, bertubuh agak gemuk, berwajah bulat, berkumis tipis, dan memakai dua cincin tembaga kusam pada jari kanan.**
+
+He Shun mengenakan jubah pedagang biru kelabu yang tampak sederhana, tetapi selalu bersih dan terawat. Ia berbicara sopan, jarang memperlihatkan kemarahan, serta lebih suka mengatur transaksi daripada bertarung. Ia menjadi perantara pembeli, barang hasil pengalihan, dan dokumen pengiriman palsu di sekitar Qinghe. Ia mengambil keuntungan dari konflik Batu Sela dan menjadikan manual curian sebagai barang lelang. Ia tidak menciptakan perpecahan perguruan dan tidak mengendalikan seluruh kelompok yang terlibat. Setelah rumah lelang kacau, ia menghilang dari Qinghe.
+
+### Shen Yao — Tabib Perguruan Batu Sela
+
+**Perempuan berusia sekitar lima puluh tahun, bertubuh ramping, rambut hitam bercampur putih yang disanggul sederhana, dan garis kerutan halus di sekitar mata.**
+
+Shen Yao mengenakan pakaian tabib berwarna hijau pucat dengan kantong ramuan di pinggang. Jari-jarinya cekatan dan gerakannya tenang saat memeriksa luka. Ia memahami cedera tulang, aliran qi, ramuan spiritual, dan metode pemulihan yang dikenal di wilayah Qinghe. Ia merawat Qian setelah pengepungan dan menyadari respons qi yang tidak seragam, tetapi menganggapnya mungkin akibat cedera dan tekanan pertarungan. Ia memiliki catatan medis lama yang terpotong tentang variasi jalur meridian, namun tidak mampu mengidentifikasi struktur Qian atau memberi metode kultivasi baru. Ia tabib berpengalaman, bukan guru kultivasi tersembunyi.
+
+### Perguruan Batu Sela
+
+Perguruan Batu Sela adalah perguruan bela diri kecil di wilayah Qinghe. Perguruan ini memiliki teknik telapak dan kuda-kuda warisan yang hanya diajarkan kepada murid melalui jalur internal. Mereka mengalami kekurangan sumber daya dan perpecahan akibat pembagian tugas serta hasil pengiriman yang dianggap tidak adil. Zhou Kuan mempertahankan perguruan, sedangkan Duan He memimpin kelompok pecahan. Tidak semua murid mengetahui pencurian manual atau menyetujui tindakan Duan.
+
+### Manual Warisan Batu Sela
+
+Manual ini memuat teknik telapak dan kuda-kuda eksklusif Perguruan Batu Sela. Duan He pernah mempelajari sebagian teknik secara sah ketika menjadi murid senior, tetapi kemudian mencuri naskah fisik dan menjualnya kepada He Shun. Orang luar tidak otomatis berhak mempelajari atau menggunakan teknik tersebut. Qian hanya melihat gerakan yang tampak dan ilustrasi yang dilelang; ia tidak memperoleh manual atau menyalin tekniknya.
