@@ -4,7 +4,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 
 ## 1. Status Kanon dan Naskah
 
-- Era 1 Bab 1–35 telah ditetapkan sebagai kanon rancangan melalui roadmap.
+- Era 1 Bab 1–35, Era 2 Bab 36–75, dan rancangan Era 3 Bab 76–120 telah ditetapkan melalui roadmap. Rincian Era 4 dan Era 5 masih berupa arah kanon, belum outline bab lengkap.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
 - Bab 2–35 belum ditulis ulang sebagai naskah. Roadmap kanon menjadi panduan penulisan.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
@@ -81,15 +81,20 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Qian mulai mengembangkan rangkaian tiga langkah pada Bab 54: langkah menyamping, perubahan sudut, dan serangan balasan. Rangkaian ini belum matang dan bukan jurus rahasia.
 - Qian mengikuti misi pengawalan pertama di luar sekte pada Bab 56–64. Ia membuat keputusan pragmatis pada Bab 61 ketika seorang anggota rombongan tertinggal; jangan mengubahnya menjadi penyelamat tanpa pertimbangan.
 - Pada Bab 74–75 Qian hanya masuk daftar awal calon peserta Turnamen Tujuh Sekte. Ia belum ditetapkan sebagai wakil resmi Lingjian.
+- Bab 76–120 adalah perjalanan Jianghu yang lebih luas, bukan perjalanan pertama Qian ke luar Lingjian. Misi luar pertamanya sudah terjadi pada Bab 56–64.
+- Konflik pengiriman barang, manual warisan perguruan kecil, dan perdagangan gelap di Era 3 harus terhubung melalui petunjuk dan sebab-akibat.
+- Qian tidak otomatis mengenali nama, asal, pemilik, atau mekanisme teknik. Informasi harus memiliki sumber yang terlihat.
+- Teknik ciptaan Qian harus berkembang melalui pengamatan terbatas, adaptasi, percobaan, kegagalan, dan pengujian. Teknik eksklusif perguruan lain tidak boleh disalin begitu saja.
+- Tang Mu dan Pei Zhaolin boleh muncul kembali hanya jika alasan pertemuan dan kepentingan masing-masing masuk akal.
 - Luo Tian belum memperhatikan Qian secara pribadi selama Era 2.
 - Nama dan rupa rinci pengajar, rival murid luar, kenalan murid luar, serta murid tamu dari sekte lain belum dikunci. Tetapkan dan masukkan ke panduan tokoh sebelum menulis bab yang menampilkan mereka.
 
 ## 6. Fakta Lanjutan yang Tetap Berlaku
 
 - Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
-- Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte.
+- Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–210.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
-- Dantian Qian dihancurkan sekitar Bab 100. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
+- Dantian Qian dihancurkan setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
 - Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible.
 - Qian tidak memiliki ambisi menjadi pendekar terkuat sejak Bab 1. Ambisi itu tumbuh dari pengalaman Jianghu.
@@ -111,6 +116,12 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - [ ] Rangkaian tiga langkah tetap belum matang dan dapat dipatahkan lawan.
 - [ ] Keputusan Qian pada misi Bab 56–64 konsisten dengan sifat antihero pragmatis.
 - [ ] Pada akhir Bab 75, Qian baru masuk daftar awal seleksi turnamen, bukan wakil resmi.
+- [ ] Era 3 Bab 76–120 memperluas perjalanan Jianghu dan tidak mengulang misi luar pertama.
+- [ ] Konflik Era 3 membentuk satu rangkaian sebab-akibat, bukan kumpulan perkelahian acak.
+- [ ] Hasil pertarungan bervariasi; kemenangan Qian memiliki dasar dan konsekuensi, sedangkan kekalahan mengubah pendekatannya.
+- [ ] Perkembangan teknik pribadi Qian melalui pengamatan, adaptasi, percobaan, kegagalan, dan pengujian.
+- [ ] Tokoh pendamping memiliki tujuan sendiri dan tidak otomatis menjadi sekutu setia.
+- [ ] Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–210; rincian bab dan seleksi harus disusun sebelum penulisan.
 - [ ] Pertarungan memiliki koreografi, taktik, bahaya, dan akibat yang jelas.
 - [ ] Fantasi bela diri tidak dikecilkan demi realisme sehari-hari.
 - [ ] Cedera ditangani melalui sistem tabib dan pemulihan fantasi.
