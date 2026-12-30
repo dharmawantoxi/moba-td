@@ -32,6 +32,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
+| [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
 
 ## Aturan penting proyek
 
@@ -57,3 +58,6 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 ## Sistem Kultivasi dan Identitas Bela Diri Qian
 
 Jaringan Meridian Tiga Arus, Sirkulasi Tiga Arus, Jaringan Simpul Tiga Arus, enam jenjang kematangan, serta teknik pribadi Chen Qian telah diselaraskan sebagai kanon pendamping Bible. Dantian Qian hancur permanen setelah Turnamen Tujuh Sekte; Jaringan Simpul menjadi sistem kultivasi permanennya dan bukan dantian kedua. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md).
+
+
+Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik tidak boleh muncul atau matang tanpa proses dan prasyarat yang telah dibangun.
