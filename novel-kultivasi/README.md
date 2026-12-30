@@ -44,7 +44,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`14-uji-prosa-pembuka-era1.md`](./14-uji-prosa-pembuka-era1.md) | Draf lima bab pembuka Era 1 setelah penyuntingan akhir; belum menjadi naskah kanon |
 | [`15-audit-prosa-era1.md`](./15-audit-prosa-era1.md) | Audit kesinambungan, penyuntingan lintas bab, dan pembacaan akhir dari sudut pengalaman pembaca |
 | [`16-audit-kritis-dan-redesain-struktural-era1.md`](./16-audit-kritis-dan-redesain-struktural-era1.md) | Audit struktural terbaru Era 1: pemadatan dramatik, kelemahan karakter, martial arts fantasy, dan arah penulisan ulang |
-
+| [`17-peta-urutan-adegan-terperinci-era1.md`](./17-peta-urutan-adegan-terperinci-era1.md) | Urutan dramatik Era 1 yang terperinci: tujuan tokoh, pilihan berbiaya, bakat pengamatan, martial arts fantasy, dan rantai sebab-akibat |
 ## Aturan penting proyek
 
 > Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
