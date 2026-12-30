@@ -318,7 +318,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 6 (Bab 221–260) membangun perubahan hubungan, motivasi Luo Tian, serta sistem akses/penjagaan. Tidak ada pencurian atau pembunuhan instan.
 - [ ] Era 7 (Bab 261–330) membangun akses dan kesempatan Luo Tian, pencurian manual, pembunuhan tetua, fitnah, kegagalan pembelaan, hukuman, dan pelarian dengan sebab-akibat jelas.
 - [ ] Dantian Qian hancur permanen hanya setelah proses tuduhan dan keputusan sekte di Era 7. Tidak ada pemulihan atau dantian kedua.
-- [ ] Pertemuan dengan Xie San terjadi setelah pelarian pada Bab 330. Era 8 dimulai pada Bab 331; Jaringan Simpul Tiga Arus dibangun bertahap, bukan selesai seketika.
+- [ ] Pertemuan dengan Xie San terjadi setelah pelarian pada Bab 330. Era 8 dimulai setelahnya; sistem kultivasi pascadantian masih dalam redesain dan tidak boleh diasumsikan sebagai Jaringan Simpul lama.
 - [ ] Bab dan era boleh diperpanjang jika pembangunan sebab-akibat, motivasi, atau konsekuensi belum cukup; jangan memaksa kejadian besar demi nomor bab.
 
 
@@ -361,7 +361,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pedang Eksekusi adalah pedang fisik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian.
 - [ ] Qian merebut Pedang Eksekusi saat melarikan diri dan lolos dengan kemampuan tubuh, pedang, medan, serta keputusan taktis; ia tidak tiba-tiba memperoleh qi.
 - [ ] Qian bertemu Xie San pada Bab 330. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal, bukan menyembuhkan dantian.
-- [ ] Era 8 dimulai pada Bab 331. Pemulihan meridian dan pembentukan Jaringan Simpul Tiga Arus memerlukan proses panjang.
+- [ ] Era 8 dimulai setelah pertemuan dengan Xie San. Pemulihan meridian dan arah kultivasi pascadantian harus dibangun sesuai konflik baru; outline simpul lama tidak berlaku.
 - [ ] Bila sidang, penghukuman, atau pelarian belum memiliki ruang cukup saat penulisan naskah, Era 7 boleh diperpanjang dan awal Era 8 digeser lagi.
 
 
