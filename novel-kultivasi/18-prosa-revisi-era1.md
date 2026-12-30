@@ -335,7 +335,7 @@ Di belakangnya, Deng Shun tetap berdiri di dekat kereta. Ia tidak memanggil Qian
 Untuk pertama kalinya pagi itu, Qian tidak tahu apakah lelaki tua itu sedang marah kepadanya atau takut namanya ikut disebut dalam perkara.
 
 
-## Bab 2 — Nama yang Dipakai
+## Bab 2 — Nama dan Serat yang Disisihkan
 
 Tabib memeriksa telapak tangan Qian di ruang kecil di belakang Balai Urusan Dalam. Ruangan itu tidak luas. Ada dua bangku kayu, sebuah meja rendah, lemari berisi gulungan kain, serta beberapa mangkuk tanah liat yang menyimpan ramuan untuk luka luar.
 
@@ -592,7 +592,7 @@ Ia tidak menyesali keterangannya.
 Namun ia mulai memahami bahwa menyelamatkan diri dengan memakai nama orang lain tidak membuat orang itu aman.
 
 
-## Bab 3 — Serat yang Disisihkan
+### Serat yang Disisihkan
 
 Qian memulai pekerjaan dengan tangan kiri.
 
@@ -839,7 +839,7 @@ Tanda kapur merah masih terlihat pada beberapa gulungan. Jika tanda itu memang m
 Namun kali ini ia tidak akan menyebut nama siapa pun sebelum mengetahui apakah orang itu bersedia menanggung akibatnya.
 
 
-## Bab 4 — Tanda Merah
+## Bab 3 — Tanda Merah dan Tongkat Hitam
 
 Pada pagi berikutnya, Deng Shun menerima tugas di lereng timur.
 
@@ -1082,7 +1082,7 @@ Qian menutup mata, tetapi tidak tidur.
 Ia tahu Ma Zhen tidak akan membiarkan potongan tali itu menjadi satu-satunya hal yang diperiksa.
 
 
-## Bab 5 — Tongkat Hitam
+### Tongkat Hitam
 
 Halaman belakang gudang masih sepi ketika Qian tiba.
 
@@ -1343,7 +1343,7 @@ Ada bagian gerak yang terlihat, dan ada bagian yang belum ia pahami.
 Ia tidak akan mengetahui sisanya hanya dengan mengingatnya.
 
 
-## Bab 6 — Pijakan yang Tertahan
+## Bab 4 — Pijakan dan Halaman yang Belum Siap
 
 Qian tidak kembali bekerja pada pagi berikutnya.
 
@@ -1586,7 +1586,7 @@ Besok ia akan kembali ke tempat murid berlatih.
 Ia belum tahu bahwa keterlambatan pekerjaan itu akan membuat seorang murid luar kehilangan waktu latihannya.
 
 
-## Bab 7 — Halaman yang Belum Siap
+### Halaman yang Belum Siap
 
 Pekerjaan Qian dimulai sebelum murid-murid memasuki halaman latihan.
 
@@ -1799,7 +1799,7 @@ Namun ia mendengar pengajar meminta laporan insiden dikirim ke Balai Pengajaran.
 Untuk pertama kalinya, perkara yang dimulai dari kereta batu akan diperiksa oleh orang yang bertanggung jawab atas pendidikan dan ketertiban murid.
 
 
-## Bab 8 — Laporan dari Halaman
+## Bab 5 — Laporan dari Halaman dan Dua Gerak
 
 Han Zhenyu menyerahkan laporan insiden kepada Balai Pengajaran sebelum latihan sore dimulai.
 
@@ -2054,7 +2054,7 @@ Perkara itu masih harus diperiksa.
 Namun Gu memutuskan bahwa ia ingin melihat sendiri bagaimana anak itu mengamati gerakan setelah tubuhnya pulih.
 
 
-## Bab 9 — Dua Gerak
+### Dua Gerak
 
 Gu Shouyuan tidak memanggil Qian pada hari yang sama.
 
@@ -2253,7 +2253,7 @@ Di belakangnya, Gu meminta Han mengirim salinan hasil pengujian kepada petugas B
 Gu tidak akan mengajukan pembebasan hanya karena Qian mampu mengamati dua tebasan.
 
 
-## Bab 10 — Kesaksian yang Tidak Dibeli
+## Bab 6 — Kesaksian yang Tidak Dibeli
 
 Deng Shun datang ke Balai Urusan Dalam sebelum tugas pagi dimulai.
 
