@@ -145,7 +145,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - [ ] Napas xianxia terdegradasi dari Devan memberi petunjuk, bukan memulihkan dantian atau menyelesaikan sistem baru.
 - [ ] Sistem pascadantian tidak menjadi dantian kedua atau wadah qi mini.
 - [ ] Rancangan Sirkulasi Tanpa Pusat hanya disahkan setelah proses menarik, memurnikan, mempertahankan, dan kehilangan qi dijelaskan konsisten.
-- [ ] Enam jenjang Jaringan Simpul tidak menggantikan sembilan lapis kultivasi umum.
+- [ ] Sistem pascadantian tidak memiliki jenjang kematangan bernama yang menggantikan sembilan lapis kultivasi umum.
 - [ ] Teknik pribadi Qian memiliki prinsip, kebutuhan qi, fungsi, batas, dan kepemilikan yang jelas; teknik lama tidak otomatis berfungsi setelah dantian hancur.
 - [ ] Qian tidak diberi nama aliran bela diri resmi sejak awal; identitasnya muncul melalui perkembangan teknik.
 
@@ -182,7 +182,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tiga Langkah Pemutus Irama baru diberi nama sebagai teknik pribadi pada Era 3 dan tetap memiliki kelemahan.
 - [ ] Teknik Era 4 mengikuti outline kanon Bab 121–180 dan status prototipe/matang pada peta teknik.
 - [ ] Turnamen Era 5 menguji teknik yang telah dibangun; tidak menjadi alasan untuk memberi Qian jurus matang secara mendadak.
-- [ ] Setelah dantian hancur, teknik qi lama tidak otomatis dapat digunakan dan harus dibangun ulang sesuai kematangan Jaringan Simpul.
+- [ ] Setelah dantian hancur, teknik qi lama tidak otomatis dapat digunakan; teknik harus dirancang ulang berdasarkan kemampuan nyata Sirkulasi Tanpa Pusat.
 - [ ] Teknik pelepasan qi eksternal hanya digunakan setelah tingkat kultivasi umum memungkinkan atau mekanisme xianxia setara telah dijelaskan.
 
 ## 11. Pemeriksaan Riwayat Perkembangan Teknik
@@ -194,11 +194,11 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Langkah Patah Irama berasal dari persoalan pijakan, jarak, tempo, dan keseimbangan; bukan Qinggong ajaib.
 - [ ] Pertahanan Alih Arus hanya mengurangi atau mengalihkan sebagian tekanan dan dapat gagal menghadapi salah sudut atau tenaga yang jauh lebih besar.
 - [ ] Pedang Arus Bersilang tetap mengikuti batas gerak tubuh dan bilah; perubahan lintasan tidak boleh melanggar mekanika senjata.
-- [ ] Teknik berbasis Jaringan Simpul tidak digunakan sebelum simpul dan jalur yang diperlukan stabil.
-- [ ] Penjagaan Simpul hanya memperkuat bagian tubuh yang dapat dijangkau jalur stabil; salah prediksi tetap membuka bagian lain.
-- [ ] Langkah Pindah Arus memperhitungkan dorongan, titik tumpu, pendaratan, dan biaya qi.
+- [ ] Teknik pascadantian yang memerlukan distribusi atau pengalihan aliran tidak digunakan sebelum kemampuan tersebut terbukti dalam adegan.
+- [ ] Teknik pertahanan terarah hanya memperkuat bagian tubuh yang dapat dijangkau aliran stabil; salah prediksi tetap membuka bagian lain.
+- [ ] Teknik gerak berbasis aliran memperhitungkan dorongan, titik tumpu, pendaratan, dan biaya qi.
 - [ ] Tebasan Berlapis memerlukan kendali pelepasan bertahap; serangan kedua dapat gagal jika lawan tidak bereaksi sesuai dugaan.
-- [ ] Jaring Tiga Arus bukan perisai otomatis dan dapat terganggu jika terlalu banyak jalur dibuka atau jalur rusak.
+- [ ] Teknik yang memanfaatkan beberapa jalur bukan perisai otomatis; gangguan napas, jalur, atau konsentrasi dapat menggagalkannya.
 - [ ] Hantaman Arus dan Tebasan Pelepas Arus tidak digunakan sebelum syarat pelepasan qi eksternal terpenuhi.
 - [ ] Lintasan Tanpa Jejak bukan teleportasi, penerbangan tanpa syarat, atau penghapusan jejak secara gaib.
 - [ ] Tiga Arus Menembus Langit baru muncul setelah Qian menguasai hubungan ketiga pola sirkulasi dan tetap memiliki biaya serta kelemahan.
@@ -371,8 +371,8 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - Kronologi pascaturnamen dikunci: Era 5 Bab 181–220; Era 6 Bab 221–260; Era 7 Bab 261–330; dantian hancur pada Bab 322; pertemuan Xie San pada Bab 330; Era 8 dimulai Bab 331.
 - Catatan lama yang menyebut nomor penghancuran dantian atau pertemuan Xie San belum ditetapkan harus dianggap usang.
 - Tidak ada patokan jumlah bab untuk berakhirnya fase wuxia atau dimulainya Saptaloka. Peralihan hanya dilakukan jika build-up dunia, konflik, kemampuan, misteri, dan perjalanan Qian telah matang.
-- Sistem umum tetap sembilan lapis wuxia. Enam jenjang Jaringan Simpul adalah ukuran kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis tersebut.
-- Jaringan Meridian Tiga Arus adalah struktur bawaan; Sirkulasi Tiga Arus adalah metode pribadi sebelum dantian hancur. Sistem pascadantian masih dirancang ulang dan tidak boleh disamakan dengan rancangan Jaringan Simpul lama.
+- Sistem umum tetap sembilan lapis wuxia. Rancangan enam jenjang Jaringan Simpul telah ditarik dari jalur aktif dan tidak diganti dengan tangga level baru.
+- Jaringan Meridian Tiga Arus adalah struktur bawaan; Sirkulasi Tiga Arus adalah metode pribadi sebelum dantian hancur; Sirkulasi Tanpa Pusat adalah rancangan kerja sistem pascadantian.
 - Shen Qingyuan tetap hidup setelah turnamen dan kelak mati dalam pengkhianatan/perang sekte; peristiwa dan penyebab kematiannya belum diberi nomor bab.
 - Usia Qian harus ditentukan melalui waktu yang berlalu dalam cerita, bukan dengan menganggap satu bab sama dengan satu hari. Tidak ada romance sebelum usia dewasa dinyatakan jelas dalam naskah; usia 18 tahun atau lebih harus ditegaskan sebelum romance dimulai.
 - Era 8 belum boleh memulai kultivasi normal, memakai qi, atau membentuk simpul sebelum pendarahan, kondisi tubuh, dan kestabilan meridian ditangani. Upaya awal tanpa dantian harus gagal atau berisiko, dan Xie San tidak memberi metode lengkap.
@@ -393,7 +393,7 @@ Checklist ini menggantikan checklist lama per arc Bab 331–530. Nomor bab dan h
 - [ ] Setiap arc menawarkan struktur konflik dan pengalaman pertarungan yang berbeda.
 - [ ] Pengetahuan kultivasi memiliki sumber yang jelas; tidak ada tokoh yang langsung mengenali struktur Meridian Tiga Arus tanpa bukti.
 - [ ] Sistem pascadantian tidak diperlakukan sebagai dantian kedua atau kumpulan wadah qi mini.
-- [ ] Rancangan Sirkulasi Tanpa Pusat masih berupa hipotesis kerja; mekanisme penarikan, pemurnian, pemeliharaan, dan kehilangan qi harus diuji sebelum menjadi ketetapan.
+- [ ] Sirkulasi Tanpa Pusat mengikuti mekanisme penyerapan, penyelarasan, aliran berkelanjutan, dan kehilangan qi yang dijelaskan dalam dokumen desain; uji setiap penerapannya di dalam adegan.
 - [ ] Tidak ada jumlah simpul, enam jenjang kematangan, atau tanggal pencapaian yang wajib dipenuhi.
 - [ ] Kenaikan kemampuan boleh tertunda, berubah bentuk, gagal, atau tidak terjadi dalam satu arc.
 - [ ] Usia Qian dan durasi perjalanan konsisten; tidak ada romance sebelum ia dewasa.
