@@ -262,3 +262,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Gu Shouyuan mengetahui kemampuan Qian melalui laporan saksi dan pengujian langsung, bukan pengetahuan mendadak.
 - [ ] Pembebasan Bab 35 melalui prosedur resmi, bukti, dan penolakan pihak yang diuntungkan oleh tenaga budak.
 - [ ] Akhir Era 1: Qian memiliki dasar tubuh, kesadaran qi sangat awal, dan rangkaian gerak sederhana tanpa nama; belum menguasai ilmu pedang resmi atau teknik khas matang.
+
+
+## Pemeriksaan Khusus Outline Revisi Era 2
+
+- [ ] Bab 36 dimulai setelah pembebasan resmi Qian pada Bab 35; ia belum memiliki ilmu pedang resmi atau kendali qi matang.
+- [ ] Tiga Belas Tebasan Dasar adalah materi pengantar resmi murid luar, bukan teknik rahasia atau jurus eksklusif.
+- [ ] Han Zhenyu mengajar dasar dan memberi koreksi, bukan memberi jalan pintas atau menjadi antagonis tersembunyi.
+- [ ] Xu Cheng mengalahkan Qian secara tegas pada Bab 44; kekalahan mengubah latihan dan pemahaman Qian.
+- [ ] Ketidakcocokan metode Lingjian pada Bab 46–48 hanya berupa gejala aliran qi tersendat/tidak selaras; tidak ada tokoh yang mengidentifikasi Jaringan Meridian Tiga Arus.
+- [ ] Qian tidak mengubah metode kultivasi Lingjian secara sepihak pada Era 2.
+- [ ] Rangkaian tiga langkah masih prototipe tanpa nama pada Era 2; nama Tiga Langkah Pemutus Irama baru muncul pada Era 3.
+- [ ] Misi Bab 56–64 memiliki sasaran pengiriman, tujuan penyerang, dan bukti yang dapat diketahui Qian melalui pengamatan atau keterangan tokoh.
+- [ ] Cedera bahu Bab 60 memengaruhi gerak, pertarungan, dan pemulihan Qian sesudahnya.
+- [ ] Keputusan Bab 61 meninggalkan tawanan menimbulkan kerugian serta konsekuensi hubungan/reputasi; jangan menghapus harga keputusan itu.
+- [ ] Pei Zhaolin mengungguli Qian dalam uji tanding Bab 67; kemenangan kelompok Bab 70 bukan bukti bahwa Qian lebih unggul darinya.
+- [ ] Bab 71–73 menguji aspek yang berbeda dan tidak menjadi rangkaian duel berulang tanpa fungsi baru.
+- [ ] Akhir Bab 75 hanya menempatkan Qian dalam daftar awal seleksi; ia belum menjadi wakil resmi Lingjian.
+- [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
