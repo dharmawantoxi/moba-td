@@ -592,7 +592,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Bukti terhadap Qian saling menguatkan secara semu, tetapi tetap memiliki kelemahan: salinan administrasi diubah, Peng Lu tidak melihat wajah, kain seragam bersifat umum, dan serpihan giok belum diuji tuntas. Kegagalan pembelaan terjadi karena tekanan dan kepentingan, bukan karena semua orang percaya bukti itu sempurna.
 - Dantian Qian hancur permanen pada Bab 322. Ia tidak pulih dan tidak memiliki dantian kedua. Teknik berbasis qi berhenti berfungsi.
 - Qian melarikan diri pada Bab 324–328 dengan Pedang Eksekusi. Ia menggunakan kemampuan fisik, pedang, medan, dan keputusan taktis; jangan memberinya tenaga dalam baru setelah dantian hancur.
-- Qian bertemu Xie San pada Bab 330. Perawatan awal hanya menghentikan pendarahan dan menjaga hidup; pemulihan meridian serta pembangunan Jaringan Simpul Tiga Arus berlangsung pada Era 8.
+- Qian bertemu Xie San pada Bab 330. Perawatan awal hanya menghentikan pendarahan dan menjaga hidup; arah cerita dan sistem kultivasi pascadantian sedang didesain ulang dalam Era 8.
 - Era 8 dimulai pada Bab 331. Bila penulisan naskah menunjukkan pemeriksaan, keputusan, atau pelarian belum memiliki ruang yang cukup, Era 7 boleh diperpanjang lagi sebelum Era 8 dimulai.
 
 
@@ -690,9 +690,9 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 
 - Dua bakat Qian harus dibedakan: Jaringan Meridian Tiga Arus (struktur bawaan langka) dan bakat memahami prinsip bela diri melalui pengamatan. Keduanya saling melengkapi, tetapi tidak memberi pengetahuan atau penguasaan instan.
 - Sebelum dantian hancur, Qian bergerak dari metode Lingjian menuju penyesuaian sirkulasi dan Sirkulasi Tiga Arus yang ia kembangkan sendiri.
-- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan tidak dipulihkan. Jaringan Simpul Tiga Arus bukan dantian kedua.
+- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan tidak dipulihkan. Sistem kultivasi pascadantian masih dalam redesain; jangan menganggap Jaringan Simpul Tiga Arus sebagai sistem final.
 - Pembentukan sistem baru dimulai setelah masa pemulihan dan penjagaan meridian. Petunjuk napas xianxia terdegradasi dari Devan bukan obat pemulih dantian dan bukan jawaban lengkap.
-- Jaringan dasar terdiri dari 18 Simpul Arus: 3 Simpul Inti, 6 Simpul Cabang, dan 9 Simpul Silang. Enam jenjang kematangannya adalah Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian.
+- Rancangan lama 18 Simpul Arus dan enam jenjang kematangan telah ditarik dari jalur aktif. Arah pengganti yang diuji adalah Sirkulasi Tanpa Pusat; lihat `08-redesain-era8.md`.
 - Enam jenjang jaringan tidak menggantikan sembilan lapis kultivasi umum. Perkembangannya tidak harus sejajar; kapasitas, kestabilan, konektivitas, efisiensi, dan kualitas qi dapat berbeda.
 - Identitas bela diri Qian tumbuh dari perubahan ritme, distribusi tenaga, perubahan lintasan, dan serangan berlapis. Pedang tetap senjata utama, tetapi ia dapat belajar prinsip senjata lain tanpa otomatis mahir.
 - Qian tidak diberi nama aliran bela diri resmi sejak awal. Teknik pribadinya tumbuh melalui pengamatan, percobaan, kegagalan, revisi, dan pertarungan.
