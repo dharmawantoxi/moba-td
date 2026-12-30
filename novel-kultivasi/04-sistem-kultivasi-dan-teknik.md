@@ -264,7 +264,7 @@ Kehancuran dantian harus menjadi perubahan besar pada tubuh, cara kultivasi, tek
 
 ## 8. Urutan Perkembangan Cerita
 
-Urutan besar berikut terkunci, tetapi nomor bab setelah Turnamen Tujuh Sekte belum ditetapkan:
+Urutan besar berikut terkunci, tetapi nomor bab pascaturnamen mengikuti roadmap terbaru: Era 6 Bab 221–260, Era 7 Bab 261–330, dan Era 8 mulai Bab 331:
 
 1. **Era 1:** Qian mengembangkan dasar tubuh dan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
 2. **Era 2:** belajar teknik resmi Lingjian dan pengendalian qi. Ia belum memiliki metode pribadi yang matang.
