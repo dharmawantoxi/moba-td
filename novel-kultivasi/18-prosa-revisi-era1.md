@@ -331,3 +331,260 @@ Qian mengikuti mereka dengan tangan tertekan ke dada.
 Di belakangnya, Deng Shun tetap berdiri di dekat kereta. Ia tidak memanggil Qian.
 
 Untuk pertama kalinya pagi itu, Qian tidak tahu apakah lelaki tua itu sedang marah kepadanya atau takut namanya ikut disebut dalam perkara.
+
+
+## Bab 2 — Nama yang Dipakai
+
+Tabib memeriksa telapak tangan Qian di ruang kecil di belakang Balai Urusan Dalam. Ruangan itu tidak luas. Ada dua bangku kayu, sebuah meja rendah, lemari berisi gulungan kain, serta beberapa mangkuk tanah liat yang menyimpan ramuan untuk luka luar.
+
+Tabib itu seorang lelaki tua dengan rambut kelabu yang dipotong pendek. Ia membersihkan darah yang mengering di telapak Qian, lalu memisahkan kulit yang robek dengan ujung kain basah. Qian menahan tangan kirinya pada tepi bangku.
+
+"Jangan mengepalkan tangan."
+
+"Apakah lukanya dalam?"
+
+"Belum sampai merusak urat utama. Namun robekannya melewati bagian telapak yang sering menerima tekanan. Jika kamu terus mengangkat beban, luka ini akan terbuka lagi."
+
+Tabib mengoleskan ramuan berbau tajam pada luka. Rasa panas menyebar dari pangkal ibu jari sampai pergelangan. Qian menarik napas, tetapi tidak menarik tangannya.
+
+"Berapa lama saya tidak boleh memakai tangan kanan?"
+
+"Jangan gunakan untuk mengangkat atau menggenggam kuat selama beberapa hari. Ganti balutan jika basah. Datang lagi bila jari terasa kebas atau luka membengkak."
+
+"Saya harus bekerja."
+
+"Itu urusan pengawasmu. Luka tidak akan menutup lebih cepat karena kamu diperintah bekerja."
+
+Tabib membungkus telapak Qian dengan kain bersih. Ikatan dibuat melingkari pergelangan tanpa menekan jari. Ia lalu memeriksa bahu Qian yang terbentur rangka kereta. Tidak ada tulang yang patah, tetapi ototnya memar dan gerakan mengangkat lengan terasa sakit.
+
+"Jangan tidur menindih bahu itu."
+
+Qian mengangguk.
+
+Tabib menuliskan nama dan jenis perawatan pada potongan kayu tipis, kemudian menyerahkannya kepada petugas di luar. "Bawa catatan ini kepada pengawas. Kalau ia memerintahkan anak ini mengangkat beban berat, ia harus tahu akibatnya."
+
+Qian melihat potongan kayu itu dibawa pergi.
+
+"Apakah saya harus membayar ramuan?"
+
+"Perawatan luka akibat pekerjaan sekte dicatat sebagai biaya kerja."
+
+"Kalau begitu, Ma Zhen akan mengetahuinya."
+
+Tabib mengikat sisa kain. "Dia memang harus tahu."
+
+Qian tidak bertanya lagi. Ia telah melihat bagaimana catatan dapat berubah menjadi alasan untuk memotong jatah. Namun, jika ia menolak perawatan, telapak tangannya mungkin tidak dapat digunakan lebih lama.
+
+Ketika keluar, ia menemukan seorang pekerja menunggu di dekat pintu. Lelaki itu membawa keranjang kosong dan segera mengalihkan pandangan ketika Qian mendekat.
+
+"Ma Zhen menyuruhmu kembali setelah tabib selesai," katanya.
+
+"Apakah kereta sudah dipindahkan?"
+
+"Sudah. Sasaran batu dibawa ke tempat penyimpanan. Dua orang membersihkan pecahannya."
+
+"Apakah ada yang terluka?"
+
+"Pekerja yang di sisi kiri hanya memar. Deng Shun juga kembali bekerja."
+
+Qian melihat ke arah halaman. "Dengan lututnya?"
+
+Lelaki itu mengangkat bahu. "Tanyakan sendiri."
+
+Ia pergi sebelum Qian sempat bertanya lebih jauh.
+
+Ma Zhen menunggu di gudang alat. Dua pekerja berdiri di dekatnya, sementara seorang petugas Balai Urusan Dalam duduk di depan meja dengan buku catatan terbuka. Petugas itu masih muda, berjubah kelabu, dan membawa kuas kecil di balik telinga. Ia tidak tampak seperti pendekar. Tugasnya mencatat kerusakan dan keterangan awal.
+
+Ma Zhen memandang balutan tangan Qian.
+
+"Tabib sudah selesai?"
+
+"Sudah, Tuan."
+
+"Berapa lama sampai kamu bisa bekerja?"
+
+"Tabib melarang saya mengangkat atau menggenggam kuat dengan tangan kanan selama beberapa hari."
+
+Ma Zhen menoleh kepada petugas. "Catat bahwa ia tidak dapat menyelesaikan tugas karena tindakannya sendiri."
+
+Petugas itu mengangkat kuas. "Saya hanya mencatat kondisi luka dan keterangan kejadian, Tuan Ma. Penilaian tugas dapat disampaikan kemudian."
+
+Ma Zhen menatapnya. "Aku tahu tugasmu."
+
+Petugas itu menunduk kembali pada buku.
+
+Qian berdiri di hadapan meja. Ia melihat dua bagian yang telah ditulis: kerusakan sasaran batu dan kereta angkut. Di bawahnya terdapat ruang kosong untuk keterangan pekerja.
+
+"Jelaskan apa yang terjadi," kata petugas.
+
+Ma Zhen menjawab lebih dahulu. "Kereta bergerak sesuai perintah. Anak ini mengubah posisi ganjal tanpa izin. Roda terangkat, muatan bergeser, lalu tali putus. Sasaran batu rusak."
+
+Petugas itu mencatat.
+
+Qian melihat kuas bergerak. Jika keterangan itu menjadi satu-satunya catatan, orang yang membacanya nanti hanya akan melihat bahwa ia mengubah susunan dan menyebabkan kerusakan.
+
+"Apakah kamu membantah?" tanya petugas.
+
+Qian menatap Ma Zhen, lalu buku itu.
+
+"Saya mengubah posisi ganjal."
+
+Ma Zhen tersenyum tipis. "Kamu mendengarnya."
+
+"Tetapi tali pengikat sudah aus sebelum kereta bergerak. Deng Shun memeriksanya. Ia juga mengatakan tali itu seharusnya diganti."
+
+Petugas menghentikan kuas. "Apakah ada orang lain yang mendengar peringatan itu?"
+
+Qian tahu pertanyaan itu akan datang.
+
+Ia dapat mengatakan tidak. Ia dapat membiarkan petugas menulis bahwa hanya dirinya yang mengetahui kondisi tali. Deng Shun mungkin tetap aman dari pemeriksaan, tetapi catatan Ma Zhen akan berdiri tanpa bantahan. Qian akan menanggung kerusakan dan kehilangan jatah kerja.
+
+Ia memandang pintu gudang. Deng Shun tidak ada di sana.
+
+"Ketika Tuan Ma memerintahkan pekerjaan dilanjutkan, Deng Shun berada paling dekat dengannya," kata Qian. "Dia mendengar peringatan tentang tali."
+
+Ma Zhen memutar kepala.
+
+Petugas menulis nama itu. "Deng Shun. Apakah dia melihat keadaan tali sebelum kereta bergerak?"
+
+"Ya."
+
+"Apakah dia mendengar perintah melanjutkan pekerjaan?"
+
+"Ya."
+
+Qian tidak menambahkan bahwa Deng belum menyatakan bersedia memberi keterangan. Ia juga tidak mengatakan bahwa Deng sedang berusaha memperoleh penempatan kerja baru. Keterangan yang ia berikan benar. Ia hanya memilih bagian yang paling menguntungkan dirinya.
+
+Petugas menutup catatan sementara. "Saya akan meminta keterangan Deng Shun secara terpisah. Jika ada perbedaan, pemeriksaan dilanjutkan."
+
+Ma Zhen mengetuk tongkatnya ke lantai.
+
+"Anak ini sudah membuat kerusakan, sekarang dia ingin menyeret pekerja lain."
+
+"Saya hanya menyebut orang yang berada di sana," kata Qian.
+
+"Kamu tidak tahu apa yang kamu lakukan."
+
+Qian tidak menjawab.
+
+Petugas membawa catatan itu dan pergi. Ma Zhen tetap berdiri di depan meja.
+
+"Jangan mengira karena tabib membalut tanganmu, kamu bebas dari pekerjaan."
+
+"Saya mengerti."
+
+"Besok kamu mengerjakan pemilahan kayu dengan tangan kiri. Jika lambat, jatah tambahanmu dipotong."
+
+Qian melihat tangan kanannya yang terbalut.
+
+"Tabib melarang saya mengangkat beban."
+
+"Kalau begitu, jangan angkat beban. Pilah kayu. Aku tidak memerintahkanmu mengangkat batu."
+
+Ma Zhen berjalan melewatinya. Tongkat kayu hitamnya mengetuk lantai dua kali sebelum ia menghilang di balik pintu.
+
+Qian menunggu sampai langkah itu menjauh. Ia tahu pekerjaan memilah kayu akan lebih lambat jika hanya menggunakan tangan kiri. Namun setidaknya ia tidak perlu membuka luka untuk mengangkat beban.
+
+Ia kembali ke tempat tinggal para pekerja menjelang sore. Deng Shun duduk di luar bangunan, membersihkan lumpur dari sandal jeraminya. Lutut kanannya diluruskan ke depan. Di sampingnya terdapat gulungan tali pendek dan sepotong kayu yang sedang ia haluskan.
+
+Deng tidak mengangkat wajah ketika Qian datang.
+
+"Petugas tadi mencarimu," kata Qian.
+
+"Aku sudah tahu."
+
+"Dia akan meminta keterangan."
+
+"Aku juga sudah tahu."
+
+Qian berdiri beberapa langkah darinya. "Saya menyebut nama Anda."
+
+Tangan Deng berhenti menggosok kayu.
+
+"Untuk apa?"
+
+"Anda mendengar Ma Zhen memerintahkan pekerjaan dilanjutkan. Anda juga memeriksa tali."
+
+"Aku tidak bertanya apa yang kulakukan."
+
+Qian menahan tangan kanannya di depan dada. "Kalau saya tidak menyebut saksi, catatan Ma Zhen akan menjadi satu-satunya keterangan."
+
+"Jadi kamu memutuskan namaku boleh dipakai."
+
+"Saya tidak mengatakan Anda harus membenarkan saya."
+
+Deng meletakkan kayu di lantai. Ia menatap Qian untuk pertama kalinya sejak anak itu datang.
+
+"Petugas tidak akan menulis bahwa kamu hanya menyebut apa yang kudengar. Ma Zhen akan tahu aku memberi keterangan. Pengurus gudang juga akan tahu. Penempatan yang sedang kuusahakan bisa hilang."
+
+Qian tidak menjawab.
+
+"Aku sudah meminta pindah ke tempat perbaikan selama hampir dua bulan," lanjut Deng. "Pengurus gudang bersedia mempertimbangkan karena aku masih bisa memperbaiki tali dan rangka. Ma Zhen harus memberi penilaian bahwa aku tidak sering membantah perintah dan masih dapat bekerja dengan baik."
+
+"Anda tidak membantah perintahnya. Anda hanya memperingatkan bahwa tali itu rusak."
+
+"Menurutmu orang seperti Ma Zhen membedakan keduanya?"
+
+Qian melihat lutut Deng yang diluruskan. Lelaki itu tidak sedang beristirahat karena ingin bermalas-malasan. Ia menahan rasa sakit agar dapat menyelesaikan pekerjaan kecil yang mungkin menjadi bukti keterampilannya.
+
+"Saya tidak bisa membiarkan semua kesalahan ditulis atas nama saya," kata Qian.
+
+"Aku tidak memintamu melakukan itu."
+
+"Kalau saya diam, saya yang akan menanggung kerusakan."
+
+Deng mengangguk pelan. "Benar. Kamu memilih menyelamatkan diri."
+
+Qian tidak membantah.
+
+"Yang salah bukan karena kamu ingin menyelamatkan diri," kata Deng. "Yang salah, kamu mengambil keputusan untukku tanpa bertanya."
+
+"Saya tidak punya waktu untuk meminta izin."
+
+"Kamu punya waktu untuk memikirkan siapa yang akan menanggung akibatnya."
+
+Qian menatap balutan di telapak tangannya. Ia tidak menemukan jawaban yang dapat mengubah apa yang telah dicatat.
+
+Deng mengambil kembali kayu yang sedang dihaluskan. "Jangan datang kepadaku untuk meminta aku membenarkan tindakanmu."
+
+"Saya tidak meminta itu."
+
+"Bagus."
+
+Qian hendak pergi, tetapi berhenti ketika melihat sepotong tali pendek di samping kaki Deng. Seratnya tersusun rapat dan simpulnya dibuat dengan pola yang berbeda dari tali angkut biasa.
+
+"Apakah itu untuk penempatan perbaikan?" tanyanya.
+
+Deng tidak menjawab segera.
+
+"Untuk menunjukkan bahwa aku masih bisa bekerja dengan tangan."
+
+Qian mengangguk. Ia ingin mengatakan bahwa ia tidak bermaksud merusak peluang itu. Namun kalimat tersebut tidak akan mengubah catatan yang sudah dibuat.
+
+Ia pergi tanpa mengucapkan apa pun lagi.
+
+Malam itu, Qian makan dengan tangan kiri. Potongan ubi sulit ia pegang. Dua kali makanan itu jatuh ke lantai, dan ia hanya dapat mengambil satu potong yang belum terkena debu. Telapak kanan berdenyut setiap kali ia menggerakkan jari.
+
+Di luar bangunan, para pekerja membicarakan kereta yang rusak. Tidak ada yang menyebut bahwa dua orang hampir tertimpa muatan. Mereka membicarakan sasaran batu, biaya penggantian tali, dan siapa yang akan diminta menanggung kekurangan.
+
+Qian mendengarkan tanpa ikut bicara.
+
+Sebelum tidur, ia memeriksa balutan. Darah tidak menembus kain, tetapi bagian dekat ibu jari masih terasa panas. Ia mengikat ulang kain yang mulai longgar, lalu berbaring dengan tangan kanan diletakkan di atas dada.
+
+Dari luar, terdengar suara tongkat mengetuk tiang.
+
+Ma Zhen sedang berbicara dengan seseorang. Suaranya rendah, tetapi halaman belakang cukup sunyi untuk membuat beberapa kata terdengar.
+
+"Anak itu mulai mencari orang untuk dijadikan saksi."
+
+Qian tidak bergerak.
+
+"Awasi Deng Shun. Penempatan kerjanya belum disetujui."
+
+Langkah kaki menjauh.
+
+Qian menatap langit-langit kayu. Ia telah menyebut nama Deng untuk menyelamatkan dirinya. Sekarang Ma Zhen mengetahui bagian mana yang dapat digunakan untuk menekan lelaki tua itu.
+
+Ia tidak menyesali keterangannya.
+
+Namun ia mulai memahami bahwa menyelamatkan diri dengan memakai nama orang lain tidak membuat orang itu aman.
