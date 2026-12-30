@@ -3387,3 +3387,176 @@ Kali ini ia tidak menyimpulkan lebih dari yang dilihatnya.
 Di Balai Tugas, catatan tentang peti ketiga sedang ditelusuri. Di Balai Pengajaran, laporan mengenai batas tubuhnya akan diteruskan kepada Gu Shouyuan. Dua keputusan berbeda sedang menunggunya: apakah ia layak dipercaya membawa catatan di luar sekte, dan apakah tubuhnya cukup aman untuk menempuh perjalanan itu.
 
 Untuk pertama kalinya, kesempatan keluar dari gerbang tidak hanya bergantung pada keberanian atau keinginannya. Ia harus menerima bahwa orang lain berhak menilai batas yang belum sanggup ia lewati sendiri.
+
+
+## Bab 24 — Nama di Bawah Keputusan
+
+Laporan Zhou Liang tiba di Balai Pengajaran menjelang tengah hari.
+
+Han Zhenyu membacanya sekali, lalu meminta Qian menunggu di luar ruang pengajar. Tidak ada penjelasan tambahan. Qian berdiri di sisi lorong, menjaga telapak kanannya tetap rileks. Ia dapat mendengar suara orang berbicara dari dalam, tetapi tidak cukup jelas untuk mengetahui isi pembicaraan.
+
+Beberapa saat kemudian, seorang petugas Balai Tugas datang membawa pesan agar Han dan Qian menghadap Gu Shouyuan.
+
+Mereka berjalan ke bangunan Dewan Tetua. Qian belum pernah masuk ke ruang kerja Gu sebelumnya. Ia hanya pernah menjalani pengujian dan menerima keputusan pembebasan serta penerimaan sebagai murid luar di tempat itu.
+
+Gu duduk di balik meja rendah. Jubah abu-abunya sederhana, tanpa hiasan mencolok. Rambut yang mulai memutih di pelipis diikat rapi. Di atas meja terletak laporan Zhou, catatan tabib, dan salinan daftar pengiriman.
+
+“Duduklah,” kata Gu.
+
+Han duduk di sisi kanan. Qian duduk agak jauh dari meja.
+
+Gu membuka laporan. “Zhou menilai kamu cukup teliti untuk membantu pencatatan, tetapi belum memiliki pengalaman lapangan. Ia juga mencatat bahwa kamu melewatkan hubungan antara waktu penerimaan dan pergantian jaga.”
+
+“Saya memang melewatkannya, Tetua.”
+
+“Apakah kamu tahu mengapa hal itu penting?”
+
+“Karena orang yang menandatangani penerimaan belum tentu orang yang melihat peti diturunkan.”
+
+“Dan jika kamu menulis bahwa orang yang menandatangani itulah yang menerima peti secara langsung?”
+
+“Catatan saya akan menyatakan sesuatu yang belum saya ketahui.”
+
+Gu mengangguk. “Itulah kesalahan yang harus kamu hindari.”
+
+Ia kemudian membaca keterangan tabib. “Telapak kananmu belum cukup kuat untuk membawa muatan atau menahan benturan. Perjalanan singkat dengan jeda mungkin dapat dilakukan. Perjalanan panjang belum dapat dipastikan aman.”
+
+“Benar, Tetua.”
+
+“Apakah kamu ingin ikut?”
+
+Qian tidak segera menjawab. Ia tahu kesempatan itu dapat membawanya keluar dari lingkungan sekte, tetapi ia juga tahu tangannya belum pulih. Ia tidak ingin kehilangan kesempatan hanya karena menjawab terlalu hati-hati. Namun, ia tidak akan mengatakan sanggup jika belum yakin.
+
+“Saya ingin mengetahui apa yang terjadi di jalur itu. Tetapi saya tidak dapat menjanjikan bahwa tangan saya mampu menghadapi keadaan darurat.”
+
+Gu menatapnya beberapa saat. “Kamu tidak diminta menjanjikan hal yang tidak dapat kamu kendalikan. Kamu diminta memahami tugas dan batasnya.”
+
+Han menambahkan, “Kemampuan mencatatnya masih perlu diuji dalam keadaan yang lebih rumit. Ia tidak layak diberi tanggung jawab sendiri.”
+
+“Saya tidak mengusulkan ia bertanggung jawab sendiri,” kata Gu.
+
+Gu meletakkan laporan Zhou. “Balai Tugas membutuhkan pencatat tambahan yang dapat membandingkan keterangan dan menyusun urutan kejadian. Zhou tetap memimpin kelompok. Fang Jichuan mendampinginya. Dua murid luar yang berpengalaman akan menjaga sisi depan dan belakang. Petugas perlengkapan bertanggung jawab atas barang bawaan. Chen Qian, jika diterima, hanya membantu mencatat pada titik pemeriksaan dan tidak membawa muatan.”
+
+Qian mendengarkan tanpa bergerak.
+
+“Namun, ada batas tambahan,” lanjut Gu. “Kamu tidak boleh berjalan di depan kelompok untuk memeriksa tanda sendirian. Kamu tidak boleh mengejar orang, meninggalkan barisan, atau mengambil bagian dalam pertempuran. Jika telapakmu sakit, kamu harus melapor. Zhou berhak menghentikan tugasmu dan mengirim kamu kembali bersama pengangkut atau kelompok yang kembali ke sekte.”
+
+“Jika kelompok diserang?” tanya Qian.
+
+“Kamu mundur bersama petugas yang ditugaskan menjagamu. Jangan menganggap keberanian sebagai alasan untuk mengabaikan perintah. Tugasmu adalah mencatat apa yang dapat dicatat, bukan membuktikan bahwa kamu mampu bertarung.”
+
+Gu menoleh kepada Han. “Apakah kamu menyetujui penempatan terbatas ini?”
+
+Han menjawab setelah jeda singkat. “Saya menyetujui dengan syarat latihan pedangnya tetap ditangguhkan sampai tabib memberi izin. Ia juga tidak boleh menerima tugas yang mengharuskannya menggenggam perlengkapan dalam waktu lama.”
+
+“Dicatat.”
+
+Gu menutup laporan. “Keputusan ini bukan kenaikan kedudukan. Kamu tetap murid luar dengan kewajiban yang sama. Kamu hanya diberi tugas terbatas dalam satu pemeriksaan. Setelah tugas selesai, Balai Tugas akan menilai apakah kamu layak menerima penugasan lain.”
+
+Qian membungkuk. “Saya mengerti, Tetua.”
+
+“Bagus. Jangan mengira keputusan ini berarti sekte mempercayaimu sepenuhnya. Kepercayaan diberikan sedikit demi sedikit, dan dapat ditarik jika kamu menyalahgunakannya.”
+
+Qian mengangkat kepala. “Saya akan menjalankan tugas sesuai perintah.”
+
+Gu menyerahkan salinan keputusan kepada Han. “Bawa ini ke Balai Tugas. Zhou harus menandatangani pembagian tugas dan memastikan petugas yang menjaga Qian mengetahui batas tangannya.”
+
+Pertemuan berakhir tanpa upacara.
+
+Di luar bangunan, Han menyerahkan salinan keputusan kepada Qian untuk dibaca. Namanya tercantum di bawah daftar anggota dengan keterangan: pembantu pencatatan, tanpa muatan, berada di bawah pengawasan Fang Jichuan. Di bagian bawah tertulis bahwa penugasan dapat dihentikan sewaktu-waktu berdasarkan penilaian tabib atau pemimpin kelompok.
+
+Qian membaca kertas itu dua kali. Ia telah mendapat izin keluar, tetapi bukan kebebasan tanpa batas. Ia tetap berada di bawah perintah sekte dan masih harus kembali setelah tugas selesai.
+
+“Jangan terlalu lama memandangi kertas itu,” kata Han. “Keputusan tidak membuat perjalanan menjadi lebih mudah.”
+
+“Saya tahu.”
+
+“Tidak. Kamu belum tahu. Karena itu, dengarkan orang yang sudah pernah melakukannya.”
+
+Han kembali ke Balai Pengajaran. Qian membawa keputusan menuju Balai Tugas.
+
+Zhou Liang sedang memeriksa daftar perlengkapan ketika Qian tiba. Fang berdiri di dekat meja bersama seorang petugas muda yang bertugas mengurus catatan perjalanan.
+
+“Keputusan Gu sudah keluar?” tanya Zhou.
+
+Qian menyerahkan salinannya.
+
+Zhou membaca, lalu mengangguk. “Kamu diterima sebagai pembantu pencatatan. Bukan pengintai dan bukan petarung. Fang bertanggung jawab memastikan kamu tetap bersama kelompok. Jika ia memerintahkanmu berhenti atau mundur, kamu patuh.”
+
+“Baik.”
+
+“Petugas perlengkapan akan membawa semua barang. Kamu hanya membawa alat tulis dan lembar catatan dalam kantong pinggang. Jangan menggantungkan kantong pada tangan kanan.”
+
+Petugas muda itu mengeluarkan kantong kain kecil dengan tali yang dapat diikat pada pinggang. Qian memeriksa ikatannya menggunakan tangan kiri. Ia tidak menarik tali dengan tangan kanan.
+
+“Untuk perjalanan,” lanjut Zhou, “kita berangkat setelah pemeriksaan terakhir. Hari pertama hanya sampai rumah singgah di jalur resmi. Di sana kita berhenti dan memeriksa keadaan. Jika tabib atau Fang menilai perjalanan berikutnya tidak aman bagimu, kamu kembali bersama gerobak perlengkapan yang kosong.”
+
+“Apakah saya harus mencatat selama berjalan?”
+
+“Tidak. Kamu mencatat setelah berhenti. Jangan menulis sambil bergerak dan jangan memaksakan tangan. Jika ada kejadian yang perlu dicatat segera, sampaikan secara lisan kepada Fang. Ia yang memutuskan apakah kelompok berhenti.”
+
+Zhou menunjuk daftar nama. “Dua murid luar yang ikut adalah Luo Peng dan Wei Shun. Keduanya pernah menjalankan tugas pengawalan. Mereka bukan pengawal pribadimu. Mereka menjaga kelompok sesuai pembagian posisi.”
+
+Luo Peng yang berdiri di dekat pintu mengangguk singkat. Ia bertubuh tinggi dengan rambut dipotong pendek dan bekas luka kecil pada dagu. Wei Shun lebih pendek, bahunya lebar, dengan alis kiri yang terbelah bekas luka lama. Keduanya mengenakan pakaian perjalanan sederhana dan membawa senjata masing-masing.
+
+“Jangan membuat mereka harus mengubah tugas hanya untuk mengurusmu,” kata Zhou.
+
+“Saya akan berusaha tidak menghambat kelompok.”
+
+“Bukan berusaha. Patuhi batas yang sudah ditetapkan.”
+
+Qian membungkuk. “Baik.”
+
+Sebelum Zhou melanjutkan pembagian perlengkapan, seorang petugas gudang masuk membawa lembar laporan baru.
+
+“Catatan pengembalian gerobak sudah dicocokkan dengan daftar pengeluaran,” katanya. “Pengemudi kedua, Du Liang, datang memberi keterangan. Ia mengingat peti ketiga diturunkan di pos timbang lama sebelum rumah singgah.”
+
+Zhou mengambil laporan. “Mengapa tidak tercatat pada tanda terima rumah singgah?”
+
+“Menurut pengemudi, seorang petugas gudang jalur meminta peti itu diturunkan di pos timbang. Ia menunjukkan surat pemindahan, tetapi pengemudi tidak memegang salinannya. Pengemudi pertama tidak melihat pemindahan karena ia membawa gerobak di depan.”
+
+Fang membaca keterangan tersebut. “Apakah pengemudi mengenali petugas itu?”
+
+“Tidak mengenali namanya. Ia mengingat lambang pada ikat pinggang dan warna pakaian. Ia juga mengatakan peti itu tidak dibuka.”
+
+“Apakah ia melihat suratnya dengan jelas?” tanya Zhou.
+
+“Tidak. Surat itu hanya diperlihatkan sekilas. Ia tidak memeriksa capnya.”
+
+Zhou meletakkan laporan di atas meja. “Jadi, kita tahu peti ketiga mungkin diturunkan di pos timbang lama atas permintaan seseorang yang mengaku membawa surat pemindahan. Kita belum tahu apakah surat itu sah, siapa petugas tersebut, atau apakah peti masih berada di sana.”
+
+Fang mengangguk. “Itu memberi kita tempat pertama untuk diperiksa.”
+
+“Jangan menyebutnya kehilangan sebelum kita melihat tempat itu,” kata Zhou. “Kita juga tidak boleh menuduh petugas gudang tanpa bukti.”
+
+Qian memperhatikan catatan yang baru datang. Ada satu bagian yang ingin ia tanyakan, tetapi ia menunggu sampai Zhou selesai berbicara.
+
+“Apakah pengemudi menyebut letak pos timbang?” tanyanya.
+
+“Di percabangan menuju jalur lama, sebelum rumah singgah,” jawab petugas. “Bangunannya sudah jarang digunakan, tetapi masih tercantum pada peta lama.”
+
+Qian melihat peta yang dibuka Fang. Pos timbang itu berada pada jalur yang sama dengan pos penanda yang tidak menjawab. Letaknya tidak jauh dari persimpangan tempat kusir sebelumnya mengaku berbalik, tetapi ia tidak dapat memastikan apakah kedua keterangan itu berasal dari titik yang sama.
+
+“Jangan hubungkan keduanya dahulu,” kata Fang, seolah membaca arah pikirannya. “Kita hanya akan memeriksa pos timbang karena pengemudi menyebutnya. Keterangan kusir tetap harus dicari secara terpisah.”
+
+Qian mengangguk.
+
+Zhou mengubah urutan pemeriksaan. “Kita periksa pos timbang lama sebelum melanjutkan ke pos penanda. Jika peti masih ada, kita cocokkan nomor dan segelnya. Jika tidak ada, kita cari catatan pemindahan dari pihak yang mengelola tempat itu. Kelompok tidak akan membuka atau mengambil barang tanpa kewenangan.”
+
+Ia membagi tugas. Petugas perlengkapan tetap mengurus gerobak dan muatan. Luo Peng serta Wei Shun akan menjaga sisi kelompok. Fang memimpin pemeriksaan rute bersama Zhou. Qian membantu mencatat keterangan, nomor, dan kondisi yang dapat diperiksa dari tempat aman.
+
+Tidak ada yang menyerahkan senjata kepada Qian. Tidak ada pula yang meminta telapak kanannya diuji sekali lagi.
+
+Zhou menutup daftar. “Kalian berangkat lusa setelah pemeriksaan akhir. Besok, masing-masing memeriksa perlengkapan pribadi dan melaporkan kekurangan. Qian, kamu kembali ke tabib jika rasa sakit meningkat. Surat keputusan tidak mengubah batas tubuhmu.”
+
+Qian menerima jadwal itu.
+
+Ketika ia meninggalkan Balai Tugas, ia membawa salinan keputusan dan kantong catatan yang belum terisi. Ia akan keluar dari gerbang sekte sebagai bagian dari kelompok pemeriksaan, tetapi kedudukannya paling rendah dan tugasnya paling terbatas. Ia tidak akan memimpin, tidak akan bertarung, dan tidak akan membawa perlengkapan kelompok.
+
+Peti ketiga mungkin berada di pos timbang lama. Seseorang pernah meminta peti itu diturunkan dengan memperlihatkan surat yang belum terbukti sah. Kini kelompok memiliki tempat untuk didatangi, tetapi belum memiliki orang yang dapat dipastikan bertanggung jawab.
+
+Qian berhenti sejenak di tepi jalan menuju asrama murid luar. Ia melihat telapak kanannya, lalu menggenggam jari-jari tangan kiri.
+
+Kesempatan keluar dari Lingjian akhirnya datang. Namun, ia tidak keluar untuk melarikan diri. Ia pergi karena sebuah tugas telah diberikan kepadanya, dengan aturan yang tetap mengikat dan risiko yang belum ia pahami sepenuhnya.
+
+Dua hari lagi, gerbang itu akan terbuka untuknya.
