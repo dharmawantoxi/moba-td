@@ -356,7 +356,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Gao Jinyu menggunakan teknik tombak yang ia pelajari ketika masih anggota sah Perguruan Tombak Canghe. Ia tidak mengajarkan teknik rahasia itu kepada Qian. Jika teknik eksklusifnya disebut, nama dan statusnya hanya diketahui Qian setelah Duan atau Gao menjelaskan.
 - Qian tidak menyalin teknik kipas, busur, tongkat, rantai, atau pedang Yunjin. Ia hanya mengambil prinsip umum yang dapat ia pahami dan mengembangkan tekniknya sendiri. Pei tidak menyebut nama atau urutan lengkap teknik internal Yunjin dalam uji tanding Bab 139.
 - Pertahanan Alih Arus, Langkah Patah Irama, dan Pedang Arus Bersilang belum matang pada akhir Era 4. Prototipe memiliki kegagalan dan keterbatasan.
-- Qian belum menggunakan Jaringan Simpul Tiga Arus, Penjagaan Simpul, Langkah Pindah Arus, Jaring Tiga Arus, atau teknik lain yang mensyaratkan dantian hancur. Sistem tersebut baru dibangun setelah pengkhianatan pascaturnamen.
+- Sebelum dantian hancur, Qian tidak menggunakan teknik yang hanya mungkin melalui Sirkulasi Tanpa Pusat. Sistem pascadantian baru dikembangkan setelah pelarian, tanpa jadwal atau kemampuan yang ditetapkan sebelumnya.
 - Qian tidak menjadi wakil karena belas kasihan Gu. Ia memperoleh tempat kelima dari lima tempat melalui penilaian gabungan.
 - Hadiah khusus Lingjian adalah hak akses terbatas dan diawasi ke Manual Inti. Catatan akses yang kelak menunjukkan Qian pernah masuk secara sah menjadi salah satu alat Luo Tian untuk memfitnahnya; Qian tidak membawa manual keluar atau menyalinnya.
 - Luo Tian tidak mengawasi atau memperhatikan Qian secara pribadi pada Era 4. Perhatian pribadi dan dendamnya baru dimulai setelah Qian mengalahkan Shen Qingyuan di final Era 5.
