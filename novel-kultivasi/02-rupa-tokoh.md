@@ -278,3 +278,16 @@ Zhao Wenliang dan Peng Lu tidak menguasai seluruh sistem keamanan. Peran mereka 
 **Perempuan berusia sekitar lima puluh tahun, bertubuh pendek dan kuat, rambut kelabu disanggul rendah, serta bekas luka bakar di lengan kiri.**
 
 Bai Shulan berpindah dari satu kota kecil ke kota lain untuk merawat luka, gangguan tenaga dalam, dan kerusakan meridian. Ia menggunakan jarum perak, ramuan, serta tenaga dalamnya sendiri untuk menstabilkan jalur yang masih dapat ditangani. Ia bukan pendekar besar dan tidak memiliki kemampuan mengembalikan dantian yang telah dihancurkan. Sikapnya tegas, menghitung biaya sebelum merawat, dan tidak mudah tergerak oleh kisah sedih. Ia dapat mengenali kerusakan yang terlihat melalui pemeriksaan, tetapi tidak mengetahui nama atau sejarah Jaringan Meridian Tiga Arus milik Qian. Ia hanya memberi catatan pengobatan yang terbatas, bukan metode kultivasi lengkap.
+
+
+## Lu Wenxiu — Tabib Meridian Qingshi
+
+**Laki-laki sekitar lima puluh delapan tahun, bertubuh kurus, alis putih tebal, janggut pendek, dan ibu jari kiri yang kaku.**
+
+Lu Wenxiu mengelola Paviliun Nadi Bening, klinik kecil di Qingshi. Ia berpengalaman memeriksa kerusakan meridian, aliran qi yang tersendat, dan cedera akibat teknik tenaga dalam. Pengetahuannya berasal dari praktik tabib dan bagan pengobatan umum, bukan warisan kultivasi rahasia. Ia dapat mengenali kehancuran dantian dan variasi aliran, tetapi tidak mengetahui nama Jaringan Meridian Tiga Arus milik Qian. Ia tidak mampu memulihkan dantian dan tidak memiliki metode kultivasi tanpa pusat penyimpanan. Ia membantu Qian melalui pemeriksaan, penjelasan anatomi, dan pengawasan percobaan terbatas; ia bukan guru bela diri atau penyelamat yang memberi jawaban lengkap.
+
+## Huo Cheng — Pemimpin Pemalak Jalur Obat
+
+**Laki-laki sekitar tiga puluh dua tahun, bertubuh ramping, memiliki bekas luka melintang di leher, dan menggunakan tombak kait.**
+
+Huo Cheng memimpin kelompok pemalak kecil yang menguasai sebagian jalur distribusi obat di sekitar Qingshi. Ia menggunakan tombak kait dan penguatan qi sederhana untuk mengendalikan jarak. Ia bukan tokoh besar Jianghu atau anggota jaringan Luo Tian. Motivasinya adalah menguasai jalur barang dan memaksa pedagang membayar. Ia mengalahkan Qian dalam bentrokan langsung karena Qian belum memiliki qi, tetapi dapat dipukul mundur melalui taktik dan medan. Konfliknya berakhir sebagai ancaman lokal, bukan musuh utama novel.
