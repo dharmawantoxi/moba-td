@@ -8,7 +8,7 @@ Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya. Tubuhnya m
 
 Tiga potong. Satu lebih kecil daripada ruas ibu jarinya, dua lainnya masih menyisakan kulit keras. Bubur encer di dasar mangkuk tidak cukup untuk membuat perutnya kenyang, tetapi ia tetap menghabiskannya sampai tetes terakhir. Meninggalkan makanan berarti memberi alasan kepada penjaga untuk mengambilnya.
 
-Di sebelahnya, seorang budak tua mengikis sisa bubur dari dasar mangkuk dengan dua jari. Punggungnya membungkuk. Rambut putihnya dipotong pendek dan kulit di sekitar matanya mengerut dalam. Ia batuk dua kali, lalu menutup mulut dengan punggung tangan.
+Di sebelahnya, seorang budak tua mengikis sisa bubur dari dasar mangkuk dengan dua jari. Punggungnya membungkuk. Rambut putihnya dipotong pendek dan kulit di sekitar matanya mengerut dalam. Ia batuk dua kali, lalu menutup mulut dengan punggung tangan. Lelaki itu adalah pekerja tua yang kemudian memeriksa kereta bersama kelompok Qian.
 
 Qian tidak menawarkan makanannya.
 
@@ -50,7 +50,7 @@ Ma Zhen menunjuk kereta tersebut.
 
 “Pindahkan semuanya ke gudang belakang. Sebelum lonceng kedua.”
 
-Seorang pekerja tua yang tadi duduk di ruang makan maju untuk memeriksa roda. Tubuhnya kurus, tetapi kedua lengannya masih berisi. Rambut putihnya diikat pendek di belakang kepala. Ada bekas luka lama di punggung tangan kirinya.
+Lelaki tua dari ruang makan maju untuk memeriksa roda. Tubuhnya kurus, tetapi kedua lengannya masih berisi. Rambut putihnya diikat pendek di belakang kepala. Ada bekas luka lama di punggung tangan kirinya.
 
 “Kereta yang depan perlu diperbaiki,” katanya. “Rodanya miring.”
 
@@ -132,9 +132,7 @@ Ia berhenti di depan Qian.
 
 Ma Zhen pergi bersama penjaga.
 
-Qian memeriksa telapak tangannya. Darah mulai menetes ke lantai. Ia tidak tahu apakah laporan Ma Zhen akan dipercaya, tetapi ia tahu satu hal: orang-orang yang berdiri di sana melihat tali itu putus sebelum batu jatuh. Mereka juga mendengar perintah untuk terus menarik.
-
-Namun melihat sesuatu dan berani mengatakannya adalah dua perkara berbeda.
+Darah dari telapak tangan Qian menetes ke lantai. Para pekerja di sekelilingnya melihat tali putus dan mendengar perintah Ma Zhen. Namun, tidak seorang pun bergerak untuk menyampaikan apa yang mereka saksikan.
 
 Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kamu seharusnya membiarkan mereka menarik.”
 
@@ -146,7 +144,7 @@ Qian mengambil kain dari pinggangnya dan membalut telapak tangan. “Saya tetap 
 
 Pekerja tua tidak membalas. Ia memeriksa roda, lalu menatap tali yang putus. Jemarinya menyentuh serat yang terurai.
 
-Qian memperhatikan tangan lelaki itu. Gerakannya teratur dan tidak tergesa. Ia tahu cara memeriksa kerusakan tanpa membuat tali semakin rusak.
+Qian memperhatikan cara lelaki itu memeriksa serat tali tanpa merusaknya.
 
 “Dulu kamu bekerja mengangkut barang?” tanya Qian.
 
@@ -231,7 +229,7 @@ Qian mengulanginya. Kali ini ia mengangkat lebih lambat. Beban tetap berat, teta
 
 Lelaki tua mengambil keranjangnya dan berjalan pergi. Ia tidak menawarkan pelajaran lain.
 
-Qian mencoba gerakan itu lagi saat membawa keranjang berikutnya. Ia tidak menganggapnya latihan bela diri. Gerakan tersebut hanya membuat pekerjaannya sedikit lebih mudah dan mengurangi rasa sakit di bahu.\n\nSaat melihat Qian terlalu cepat kehabisan napas, pekerja tua itu menyuruhnya berhenti sejenak. Ia menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu, lalu menjaga iramanya ketika tubuh bergerak. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Qian hanya mengingat petunjuk itu karena membuatnya mampu bekerja lebih lama tanpa pusing.
+Qian mencoba gerakan itu saat membawa keranjang berikutnya. Pekerja tua itu kemudian menunjukkan cara menarik dan mengembuskan napas tanpa mengangkat bahu, lalu menjaga iramanya ketika tubuh bergerak. Ia tidak menyebutnya latihan tenaga dalam dan tidak mengajarkan cara mengalirkan qi. Petunjuk sederhana itu hanya membantu Qian bekerja lebih lama tanpa cepat pusing.
 
 Menjelang tengah hari, seorang petugas Balai Urusan Dalam datang ke gudang. Ia membawa papan catatan yang sama seperti malam sebelumnya. Ma Zhen berdiri di sampingnya.
 
@@ -424,7 +422,7 @@ Ma Zhen menarik tongkatnya. “Bagus. Kembali bekerja.”
 
 Ia pergi tanpa tergesa.
 
-Qian tetap berlutut sampai rasa sakit di rusuknya sedikit berkurang. Ia tidak menang, tidak mendapatkan potongan tali, dan sekarang Ma Zhen mengancam pekerja tua secara langsung. Pemindahan ke gudang belakang juga akan menjauhkannya dari orang-orang yang melihat kecelakaan.
+Qian tetap berlutut sampai rasa sakit di rusuknya sedikit berkurang. Ia kehilangan potongan tali, dipindahkan ke gudang belakang, dan kini pekerja tua ikut terancam karena dirinya.
 
 Seorang pekerja yang sedang menyusun keranjang pura-pura tidak melihat. Qian bangkit dengan bertumpu pada tangan kanan. Setiap tarikan napas terasa menusuk di rusuk.
 
@@ -476,11 +474,7 @@ Qian mengangguk. Itu bukan janji bahwa lelaki itu akan berdiri di sisinya dalam 
 
 Pekerja tua mengangkat keranjangnya dan pergi.
 
-Qian kembali memilah kayu. Ia masih harus menghadapi pemindahan tugas, luka di bahu dan rusuk, serta tuduhan yang belum dicabut. Namun kini ada satu orang yang bersedia menyebutkan perintah Ma Zhen jika diminta memberi keterangan.
-
-Itu belum cukup untuk membebaskannya.
-
-Tetapi untuk pertama kalinya, Ma Zhen tidak sepenuhnya mengendalikan apa yang akan dikatakan semua orang.
+Qian kembali memilah kayu. Luka di bahu dan rusuknya belum pulih, tuduhan terhadapnya belum dicabut, dan kesaksian pekerja tua belum tentu cukup. Namun Ma Zhen tidak lagi dapat memastikan semua orang akan diam.
 
 
 ---
@@ -643,7 +637,7 @@ Qian duduk di lantai dengan punggung bersandar pada dinding. Pekerja tua berdiri
 
 Ia telah kehilangan potongan tali, dipindahkan dari kelompok kerja, dipukul Ma Zhen, lalu dipukul lagi oleh seorang murid luar yang bahkan tidak mengetahui namanya.
 
-Ia belum mendapatkan kebebasan. Ia bahkan belum memiliki kemampuan untuk melindungi dirinya sendiri.
+Kebebasan masih jauh, dan ia belum mampu melindungi dirinya sendiri.
 
 Tetapi ia mengingat setiap gerakan yang membuatnya jatuh.
 
@@ -923,7 +917,7 @@ Pekerja tua tidak menjawab. Ia mengangkat keranjang dan berjalan kembali ke guda
 
 Qian berdiri di dekat pintu. Ia mendengar ancaman itu, tetapi tidak mendekat. Ia tahu pekerja tua telah memilih berbicara atas kemauannya sendiri. Ia tidak ingin membuat lelaki itu harus membela dirinya lagi.
 
-Duan Rui menyampaikan hasil awal kepada Gu pada sore hari. Bukti fisik menunjukkan tali telah aus, tetapi tidak cukup untuk memastikan kapan kerusakan itu diketahui. Kesaksian pekerja tua mendukung adanya peringatan sebelum pekerjaan dimulai. Dua pekerja lain menguatkan bahwa peringatan tentang roda pernah disampaikan, meski tidak menguatkan seluruh ucapan pekerja tua.
+Sore itu, Duan Rui membawa hasil pemeriksaan kepada Gu. Tali memang telah aus, tetapi waktu kerusakannya tidak dapat dipastikan. Kesaksian pekerja tua didukung sebagian oleh dua pekerja lain yang juga mendengar peringatan tentang roda.
 
 “Ma Zhen tetap menyatakan Qian menyebabkan kerusakan,” kata Duan Rui. “Dan Qian memang mengubah penyangga tanpa izin.”
 
@@ -951,7 +945,7 @@ Pada hari yang sama, Ma Zhen dipanggil oleh kepala Balai Urusan Dalam. Ia tidak 
 
 Ma Zhen keluar dari balai dengan wajah kaku.
 
-Qian tidak mengetahui keputusan itu sampai seorang pekerja memberitahunya di gudang. Untuk pertama kalinya, Ma Zhen tidak bisa langsung menentukan tugas dan hukuman kelompok mereka. Tetapi Qian juga tahu perubahan itu mungkin hanya sementara.
+Seorang pekerja memberi tahu Qian bahwa Ma Zhen kehilangan kewenangan sementara atas kelompok pemindahan. Perubahan itu belum menjamin keselamatan para saksi, tetapi untuk sementara Ma Zhen tidak bisa langsung menentukan tugas dan hukuman mereka.
 
 Sore harinya, Gu membaca ulang catatan tentang Qian. Ia tidak melihat seorang pendekar muda yang sudah siap dilatih. Ia melihat seorang budak yang mengambil keputusan ketika orang lain takut bergerak, mengamati sesuatu yang belum ia pahami sepenuhnya, dan tetap mencoba berdiri setelah kalah.
 
@@ -1042,7 +1036,7 @@ Malam itu, Liang Shude menyampaikan laporan keberatan kepada beberapa anggota De
 
 Di sisi lain, laporan Gu menyertakan hasil pemeriksaan tali, kesaksian pekerja tua, catatan kerja Qian, dan laporan instruktur halaman latihan. Gu juga menyatakan bersedia menjamin pengawasan awal Qian jika ia diterima sebagai murid luar.
 
-Untuk pertama kalinya, nasib Qian tidak hanya diputuskan oleh pengawas yang mengatur pekerjaannya. Namanya akan dibawa ke hadapan Dewan Tetua.
+Nasib Qian kini akan diputuskan oleh Dewan Tetua, bukan hanya oleh pengawas yang mengatur pekerjaannya.
 
 Namun sebelum sidang berlangsung, Ma Zhen masih memiliki kesempatan untuk membela laporannya. Dan orang-orang yang menganggap pembebasan Qian akan mengurangi tenaga kerja sekte belum memberikan persetujuan.
 
@@ -1125,7 +1119,7 @@ Status budak Chen Qian dicabut secara permanen. Balai Urusan Dalam diperintahkan
 
 Ma Zhen kehilangan kedudukan sebagai pengawas kelompok pemindahan. Ia dikenai hukuman pengurangan tunjangan dan larangan memegang pengawasan pekerja selama satu tahun karena mengabaikan peringatan keselamatan dan memberikan laporan yang tidak lengkap. Ia tidak dipenjara atau diusir dari sekte. Sebelum meninggalkan ruangan, ia menatap Qian dengan kebencian yang tidak disembunyikan.
 
-Qian tidak membalas tatapan itu. Ia belum memiliki kekuatan untuk menghadapi Ma Zhen jika lelaki itu memilih menyerangnya lagi.
+Qian menahan tatapannya tanpa membalas. Ia tahu belum mampu menghadapi Ma Zhen jika lelaki itu menyerangnya lagi.
 
 Setelah sidang, seorang petugas membawa Qian ke Balai Urusan Dalam. Ia diminta menyerahkan tanda pengenal pekerja dan menerima lembar pembebasan. Tidak ada upacara. Tidak ada pakaian murid yang langsung diberikan.
 
@@ -1145,7 +1139,7 @@ Pekerja tua menunggunya di luar gudang. Ia telah mendengar keputusan dari pekerj
 
 “Saya tahu.”
 
-Pekerja tua mengangguk. Ia tidak ikut pindah, tidak meminta Qian membawanya, dan tidak mengucapkan janji untuk bertemu lagi. Ia masih harus menjalani hidupnya sendiri di Lingjian.
+Pekerja tua mengangguk, lalu kembali ke tempat kerjanya. Ia tetap budak Lingjian; pembebasan Qian tidak mengubah nasibnya.
 
 Qian menyimpan surat pembebasan di bagian dalam bajunya. Ia berjalan menuju ruang calon murid. Di sana, ia akan dinilai bukan sebagai pekerja yang mengangkat beban, melainkan sebagai seseorang yang mungkin layak mempelajari bela diri.
 
@@ -1270,7 +1264,7 @@ Qian menunggu keputusan berikutnya.
 
 “Rekomendasi penilaian menyatakan kamu lulus dengan pembatasan. Keputusan penerimaan akan dicatat Balai Pengajaran setelah pemeriksaan administrasi selesai. Jangan menganggap status ini memberimu hak untuk menantang murid lain atau memilih pelajaran sesukamu.”
 
-Qian mengangguk. Ia tidak tersenyum. Ia tahu satu penilaian tidak akan menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
+Qian menerima tanda itu tanpa tersenyum. Satu lembar penerimaan tidak menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
 
 Han menyerahkan selembar tanda penerimaan sementara. “Besok kamu akan menerima pakaian murid luar dan ditempatkan di ruang dasar. Latihan pedang belum dimulai sampai tabib menyatakan bahumu cukup pulih.”
 
