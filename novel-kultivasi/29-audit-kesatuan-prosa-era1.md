@@ -56,7 +56,7 @@ Pada tahap awal, sepuluh unit yang telah ditulis disusun ulang menjadi lima bab 
 | Bab 1 | Jatah, Beban, dan Pedang | 2.385 | Kehidupan budak, dunia bela diri, pengamatan awal, kecelakaan |
 | Bab 2 | Nama dan Serat yang Disisihkan | 3.133 | Qian memakai nama Deng, hubungan retak, pencarian bukti dan tekanan Ma |
 | Bab 3 | Tanda Merah dan Tongkat Hitam | 2.783 | Petunjuk fisik, Ma menekan, konfrontasi dan luka |
-| Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.760 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
+| Bab 4 | Pijakan dan Halaman yang Belum Siap | 2.768 | Perawatan, qinggong, bentrokan murid luar, laporan Han |
 | Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.405 | Gu memeriksa dan menguji pengamatan Qian |
 | Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.265 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan |
 | Bab 7 | Keputusan dan Hak untuk Memulai | 2.582 | Keputusan Dewan, pembebasan, dan penerimaan sebagai murid luar |
@@ -109,6 +109,6 @@ Audit ini tetap historis. Penilaian akhir atas draf terbaru dicatat dalam `32-au
 
 Bab 6 telah dipadatkan dengan menghapus satu pengulangan penuh percakapan Gu–Han tentang laporan dan pengajuan pembebasan. Pertimbangan Gu kini berlangsung satu kali dan memuat seluruh dasar yang diperlukan. Bab 2 disunting untuk mengurangi dialog tanya-jawab yang hanya mengulang risiko; keputusan Deng untuk bersaksi tetap belum ditetapkan pada Bab 2 dan baru dibuat secara mandiri pada Bab 6. Bab 3 mendapat variasi respons kecil agar gestur Qian tidak selalu berupa anggukan.
 
-Hitungan draf setelah penyuntingan bahasa akhir: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.760; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total sekitar 18.313 kata menurut hitungan berbasis pemisahan spasi. Bab 2 sedikit melewati panduan 3.000 kata; tidak dipangkas secara mekanis karena adegannya masih memuat fungsi berbeda.
+Hitungan draf setelah penyuntingan bahasa akhir dan koreksi kesinambungan: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.768; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total sekitar 18.321 kata menurut hitungan berbasis pemisahan spasi. Bab 2 sedikit melewati panduan 3.000 kata; tidak dipangkas secara mekanis karena adegannya masih memuat fungsi berbeda.
 
 Draf tetap belum kanon. Era 2 tetap tertutup.
