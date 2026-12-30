@@ -95,7 +95,7 @@ Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia buk
 
 Kewenangannya mencakup menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan memberikan suara dalam Dewan Tetua. Pengaruhnya cukup kuat untuk memperjuangkan pembebasan Qian, tetapi tidak mutlak sehingga ia tidak dapat menghapus seluruh keburukan sistem sekte sendirian.
 
-Gu Shouyuan menemukan bakat Qian setelah menyaksikan dan menguji pemahamannya terhadap prinsip gerakan. Ia memperjuangkan perubahan status Qian dari budak menjadi orang bebas dan penerimaannya sebagai murid luar melalui prosedur resmi. Qian menghormatinya, tetapi kepercayaan di antara mereka berkembang perlahan.
+Gu Shouyuan menemukan bakat Qian setelah menyaksikan dan menguji pemahamannya terhadap prinsip gerakan. Ia memperjuangkan perubahan status Qian dari budak menjadi orang bebas dan penerimaannya sebagai murid luar melalui prosedur resmi. Rangkaian konflik yang membawanya ke keputusan tersebut sedang didesain ulang agar Qian memiliki agensi dan Gu tidak menjadi penyelamat tunggal. Qian menghormatinya, tetapi kepercayaan di antara mereka berkembang perlahan.
 
 ## 5. Dunia Fase Xianxia — Saptaloka
 
@@ -248,7 +248,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 
 ## 10. Alur Besar Terkunci
 
-1. **Era 1, Bab 1–35:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar bela diri dari pekerja tua, memperlihatkan bakat memahami prinsip gerakan melalui pengamatan, serta menunjukkan gejala samar aliran qi yang tidak biasa tanpa diketahui penyebabnya. Ia diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada Bab 35.
+1. **Era 1:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar bela diri dari pekerja tua, memperlihatkan bakat memahami prinsip gerakan melalui pengamatan, serta menunjukkan gejala samar aliran qi yang tidak biasa tanpa diketahui penyebabnya. Ia diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada akhir era. Struktur bab dan nomor peristiwa sedang dibuka kembali setelah audit dramatik.
 2. **Era 2, Bab 36–75:** Qian menjalani pendidikan resmi sebagai murid luar, mempelajari dasar pedang Lingjian dan metode pengendalian qi yang ternyata tidak sepenuhnya cocok dengan respons tubuhnya. Ia mengalami kekalahan duel pertamanya, mengembangkan rangkaian tiga langkah yang belum matang, lalu mengikuti misi pengawalan berbahaya dan tantangan antarsekte. Ia masuk daftar awal calon peserta Turnamen Tujuh Sekte, tetapi belum menjadi wakil resmi Lingjian. Ketidakcocokan metode hanya berupa gejala yang belum dipahami Qian.
 3. **Era 3, Bab 76–120:** Menjelajahi Jianghu. Qian memperluas pengalaman di luar Lingjian, terlibat dalam konflik pengiriman barang dan perdagangan gelap manual, menghadapi beragam aliran bela diri, serta mulai membentuk teknik pribadi. Pemeriksaan tabib dan catatan tua memberi petunjuk samar tentang respons qi yang tidak biasa, tetapi belum mengidentifikasi Jaringan Meridian Tiga Arus.
 4. **Era 4, Bab 121–180:** Konflik Changfeng berpusat pada hak penjagaan, pungutan jalan, patok batas, dan perbaikan jalur; bukan pencurian muatan atau manual seperti Era 3. Qian mengembangkan prototipe teknik, kembali ke Lingjian, lolos seleksi lima wakil, dan berangkat menuju turnamen.
@@ -258,7 +258,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 8. **Era 8, setelah Bab 330:** Pengembaraan Qian setelah dantian hancur. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena pola pengembangan simpul dan konflik lokalnya repetitif. Struktur baru mengikuti `08-redesain-era8.md`; mekanisme kultivasi pascadantian masih dievaluasi.
 9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
-Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
+Detail Era 1 mengikuti redesain dramatik fleksibel dalam `12-redesain-era1.md`; struktur lama Bab 1–35 tidak lagi aktif. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
 
 ### Status Revisi Era 8 — Menggantikan Outline Lama Bab 331–450
