@@ -20,7 +20,7 @@
 
 ## Logline
 
-Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. Pada usia empat belas tahun, seluruh ingatannya adalah kehidupan sebagai budak; ia tidak mengetahui keluarga atau asal-usulnya. Ia membenci perlakuan kejam yang dialaminya di Lingjian, tetapi menemukan dasar bela diri dari seorang pekerja tua dan bakat memahami prinsip gerakan melalui pengamatan. Tetua senior Gu Shouyuan menguji bakatnya, memperjuangkan pembebasannya secara resmi, dan menerimanya sebagai murid luar pada akhir Era 1. Setelah berkembang dan memenangkan Turnamen Tujuh Sekte, Qian difitnah oleh Luo Tian, dantiannya dihancurkan, lalu ia melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan.
+Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. Ia tidak mengingat keluarga, orang tua, atau asal-usulnya. Pada usia empat belas tahun, seluruh ingatannya adalah kehidupan sebagai budak; ia tidak mengetahui keluarga atau asal-usulnya. Ia membenci perlakuan kejam yang dialaminya di Lingjian, tetapi menemukan dasar bela diri dari seorang pekerja tua dan bakat memahami prinsip gerakan melalui pengamatan. Tetua senior Gu Shouyuan menguji bakatnya, memperjuangkan pembebasannya secara resmi, dan menerimanya sebagai murid luar pada akhir Era 1. Setelah berkembang dan memenangkan Turnamen Tujuh Sekte, Qian difitnah oleh Luo Tian, dantiannya dihancurkan, lalu ia melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan.
 
 ## File dalam folder ini
 
@@ -31,6 +31,7 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
+| [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 
 ## Aturan penting proyek
 
@@ -51,3 +52,8 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 12. **Naskah Bab 1 lama perlu ditulis ulang.** Ia masih berisi versi anak tambang yatim dan tidak sesuai dengan kanon Era 1 baru.
 
 *Kultivasi bukan soal seberapa tinggi kau terbang. Kultivasi adalah soal seberapa keras kau menolak jatuh — dan harga apa yang harus kau bayar saat menolak.*
+
+
+## Sistem Kultivasi dan Identitas Bela Diri Qian
+
+Jaringan Meridian Tiga Arus, Sirkulasi Tiga Arus, Jaringan Simpul Tiga Arus, enam jenjang kematangan, serta teknik pribadi Chen Qian telah diselaraskan sebagai kanon pendamping Bible. Dantian Qian hancur permanen setelah Turnamen Tujuh Sekte; Jaringan Simpul menjadi sistem kultivasi permanennya dan bukan dantian kedua. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md).
