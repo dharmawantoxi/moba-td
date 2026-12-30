@@ -41,6 +41,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`11-audit-dramatik-era1-7.md`](./11-audit-dramatik-era1-7.md) | Audit daya tarik, tempo, pengulangan, konflik, karakter, dan fondasi Era 1–7 |
 | [`12-redesain-era1.md`](./12-redesain-era1.md) |
 | [`13-uji-kelayakan-era1.md`](./13-uji-kelayakan-era1.md) | Uji sebab-akibat, motivasi, dan kelayakan struktur Era 1 | Redesain dramatik Era 1: unit adegan fleksibel, agensi Qian, eskalasi konflik, dan pembebasan |
+| [`14-uji-prosa-pembuka-era1.md`](./14-uji-prosa-pembuka-era1.md) | Draf pengujian adegan pembuka Era 1; belum menjadi naskah kanon |
 
 ## Aturan penting proyek
 
