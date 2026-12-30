@@ -1,6 +1,6 @@
 # Rancangan Final Kerja Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: rancangan Era 1 dan draf lima bab pembuka telah diuji.** Draf prosa berakhir saat Qian resmi dibebaskan dan diterima sebagai murid luar. Hasil pembacaan independen terakhir 7,4/10; revisi besar struktur tidak direkomendasikan, tetapi draf tetap belum kanon dan menunggu persetujuan pengguna. Era 2 tetap tertutup sampai Era 1 disetujui.
+> **Status: rancangan dasar masih dipakai sebagai bahan, tetapi struktur dan prosa sedang diaudit ulang.** Lima bab yang ada berakhir saat Qian dibebaskan dan diterima sebagai murid luar, tetapi kini diperlakukan sebagai prototipe yang terlalu memadatkan perkembangan Era 1, bukan naskah final. Penilaian lama 7,4/10 bersifat sementara dan telah disisihkan oleh audit struktural baru di 16-audit-kritis-dan-redesain-struktural-era1.md. Era 2 tetap tertutup.
 
 ## 1. Identitas dan tujuan era
 
@@ -292,3 +292,12 @@ Sebelum Era 1 dinyatakan lolos uji prosa, periksa:
 ## 12. Hasil uji kelayakan struktur
 
 Rancangan ini telah diuji pada tingkat sebab-akibat dan motivasi. Rincian kecelakaan kerja, alasan Ma Zhen menimpakan kesalahan, alasan pekerja tua bersaksi, jalur laporan ke Gu, serta pertimbangan pembebasan dipertegas dalam [Uji Kelayakan Dramatik Era 1](./13-uji-kelayakan-era1.md). Rancangan struktur dinilai layak sebagai dasar penulisan. Ini belum berarti prosa atau daya tarik pembaca aktual telah lolos uji.
+
+
+## 7. Status redesain setelah audit kritis
+
+Audit struktural terbaru menyimpulkan bahwa masalah utama bukan sekadar pengulangan dialog, melainkan pemadatan dramatik. Lima bab prototipe terlalu cepat membawa Qian dari kehidupan budak menuju pembebasan dan penerimaan murid. Karena itu, unit dramatik pada dokumen ini tetap menjadi bahan, tetapi pembagian lima bab tidak lagi dianggap bentuk final Era 1.
+
+Empat hal harus diperkuat sebelum prosa ditulis ulang: kehidupan sehari-hari Qian dan konsekuensi sosial tindakannya; tujuan serta agensi Deng Shun; satu pilihan pragmatis Qian yang benar-benar memindahkan risiko kepada orang lain dan meninggalkan akibat; serta demonstrasi khas bakat pengamatan melalui perpindahan beban dan urutan sebab-akibat gerak. Pengalaman martial arts fantasy juga harus lebih nyata dan beragam tanpa memberi Qian kemampuan yang belum diperoleh.
+
+Pembebasan dan penerimaan murid luar tetap hasil akhir yang mungkin dipertahankan, tetapi harus diperoleh melalui build-up yang lebih kuat. Jumlah bab tidak ditetapkan. Lihat 16-audit-kritis-dan-redesain-struktural-era1.md untuk temuan, arah revisi, dan urutan kerja terbaru.
