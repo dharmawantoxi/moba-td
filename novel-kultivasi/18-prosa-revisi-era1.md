@@ -754,11 +754,11 @@ Deng kembali mengikat pegangan keranjang. "Kalau begitu, kamu belum punya saksi.
 
 Qian tidak membalas.
 
-Deng menarik simpul sampai rapat, lalu memotong sisa tali dengan pisau kecil. "Aku akan memberi keterangan tentang apa yang kulihat. Aku belum mengatakan akan membenarkan semua yang kamu katakan."
+Deng menarik simpul sampai rapat, lalu memotong sisa tali dengan pisau kecil. "Aku belum memutuskan apakah akan memberi keterangan. Jika aku melakukannya, aku hanya akan menyampaikan apa yang kulihat."
 
-"Saya tidak meminta Anda melakukan itu."
+"Saya tidak meminta Anda memilih sekarang."
 
-"Jangan minta aku mengulanginya."
+"Bagus."
 
 Qian mengusap ujung balutan di telapak kanannya. Ia ingin menjelaskan bahwa ia hanya membutuhkan keterangan tentang perintah Ma Zhen, tetapi ia tahu penjelasan itu tidak mengubah cara Deng diperlakukan.
 
@@ -780,7 +780,7 @@ Qian memandang tangan Deng yang mengikat tali. Jari-jari lelaki itu masih cekata
 
 Qian melihat simpul yang baru saja diperbaiki Deng. "Kalau Anda tidak bersaksi, saya tetap harus menghadapi catatan itu sendiri."
 
-Deng meletakkan keranjang. "Itu urusanmu. Aku akan memutuskan sendiri apakah keteranganku perlu diberikan."
+Deng meletakkan keranjang. "Itu bukan alasan bagimu untuk menentukan pilihanku."
 
 Qian tidak memaksa. Ia pergi sebelum percakapan berubah menjadi pertengkaran lain.
 
