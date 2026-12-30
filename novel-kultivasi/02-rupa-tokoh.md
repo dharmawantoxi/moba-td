@@ -352,7 +352,7 @@ Qin Zhaowu memimpin kelompok pencari bahan yang bersaing di Lembah Nadi Biru. Ia
 
 ### Jia Mo — Perantara Kota Yanshui
 
-**Pria sekitar 40 tahun, bertubuh kurus dengan pipi cekung, rambut disisir rapi ke belakang, dan kuku jari yang selalu bersih meski ia sering berada di pasar belakang.** Ia berbicara tenang dan jarang memberi informasi lengkap sekaligus. Ia mengatur pekerjaan pengantaran Gu Yan untuk Qian, menawarkan tanda lintas serta identitas sementara, tetapi menjual informasi kepada lebih dari satu pihak. Ia bukan petarung utama; kekuatannya terletak pada jaringan transaksi dan kemampuannya membuat pihak-pihak saling membutuhkan.
+**Pria sekitar 40 tahun, bertubuh kurus dengan pipi cekung, rambut disisir rapi ke belakang, dan kuku jari yang selalu bersih meski ia sering berada di pasar belakang.** Ia berbicara tenang dan jarang memberi informasi lengkap sekaligus. Ia menjual identitas sementara dan tanda lintas kepada Qian, lalu membocorkan keberadaan serta ciri pedangnya kepada pihak yang memburu Qian. Ia juga menjual informasi tentang Gu Yan kepada lebih dari satu kelompok. Ia bukan petarung utama; kekuatannya terletak pada jaringan transaksi dan kemampuannya membuat pihak-pihak saling membutuhkan.
 
 ### Gu Yan — Saksi Pertikaian Beiting
 
