@@ -240,7 +240,7 @@ Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa
 
 - Qian menuju Qingshi berdasarkan petunjuk yang ia miliki. Ia tidak mengetahui lokasi ahli meridian secara ajaib.
 - Lu Wenxiu menjadi sumber pengetahuan kedua. Ia tabib meridian dengan pengetahuan anatomi dan pemeriksaan, bukan guru kultivasi atau pemulih dantian.
-- Petunjuk Devan, bagan umum Lu, dan pengamatan Qian tetap merupakan sumber yang berbeda. Tidak ada satu sumber yang memberikan metode lengkap.
+- Dasar pemurnian qi yang pernah dipelajari Qian di Lingjian, petunjuk Devan, bagan umum Lu, dan pengamatan Qian sendiri tetap merupakan sumber yang berbeda. Tidak ada satu sumber yang memberikan metode lengkap.
 - Konflik Huo Cheng adalah konflik lokal distribusi obat, bukan bagian dari konspirasi Luo Tian. Qian kalah dalam bentrokan langsung karena tidak memiliki qi.
 - Bahan spiritual hanya membantu penguatan jaringan meridian dan tidak memasok qi atau memulihkan dantian.
 - Dua percobaan awal gagal. Percobaan berikutnya menimbulkan aliran balik dan cedera. Keberhasilan Bab 410 hanya menghasilkan satu simpul kecil yang belum teruji dalam pertarungan.
