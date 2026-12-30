@@ -260,3 +260,28 @@ Satu putaran akhir dilakukan pada seluruh draf lima bab setelah pembacaan pembac
 - Bab 4 dan 5 tetap terpisah karena pembebasan dan penerimaan murid adalah dua keputusan berbeda.
 
 **Putusan penyuntingan akhir:** draf lima bab cukup rapi untuk diajukan kepada pengguna sebagai versi kerja Era 1. Tidak ditemukan alasan untuk membangun ulang pembuka atau menambah pertarungan demi aksi. Draf masih belum kanon; persetujuan pengguna tetap diperlukan. Pekerjaan Era 1 secara keseluruhan belum dinyatakan selesai, dan Era 2 tetap tertutup.
+
+
+## 12. Revisi berdasarkan pembacaan independen
+
+Pembacaan berikutnya dilakukan dengan posisi pembaca yang tidak menganggap keputusan desain sebelumnya harus dipertahankan. Putusannya: pembuka membuat pembaca ingin melanjutkan, tetapi keterikatan emosional pada Qian dan pekerja tua belum cukup kuat. Nilai kerja sebelum revisi: 6,8/10. Bab 1 paling efektif; Bab 4 paling lambat.
+
+### Empat revisi yang diterapkan
+
+1. **He Shun memperoleh identitas yang dapat diingat.** Nama He Shun kini muncul melalui percakapan yang wajar ketika ia bersedia memberikan kesaksian. Profilnya diperbarui di 02-rupa-tokoh.md; tidak ditambahkan masa lalu rahasia atau kemampuan tersembunyi.
+2. **Hubungan Qian–He Shun dibangun lewat tindakan kecil dan batas yang jelas.** Qian membantu mengatur keranjang yang pegangannya hampir putus; He Shun mengajarkan cara mengangkat beban dan mengatur napas. Qian meminta kesaksian tanpa memaksa, bahkan meminta He Shun tidak menutupi kesalahan pemasangan ganjal. Perpisahan mereka menyebut nama dan mengakui bantuan tanpa mengubah He Shun menjadi penyelamat atau keluarga pengganti.
+3. **Sisi pragmatis Qian diperjelas tanpa memaksanya menjadi kejam.** Qian mengangguk kepada ancaman Ma Zhen untuk membeli waktu, bukan karena menyerah. Ketika ditanya mengapa melindungi He Shun, ia menyebut kepentingan mempertahankan satu-satunya saksi yang bersedia bicara, tetapi narasi memperlihatkan bahwa itu bukan seluruh alasan emosionalnya. Ini memberi lapisan antihero tanpa membuat anak empat belas tahun bertindak seperti penjahat dewasa.
+4. **Bakat pengamatan dibuat lebih khas.** Dalam pengujian Gu, Qian tidak hanya menyebut bahu dan kaki. Ia membandingkan tekanan tumit, perpindahan berat, dan gerak bahu untuk membedakan serangan yang diteruskan dari gerak pancingan. Ia tetap tidak mengetahui maksud lawan dengan pasti dan tetap belum mampu melaksanakan gerakan itu.
+
+### Pemadatan Bab 3–4
+
+- Dialog awal Gu–Duan Rui dipadatkan menjadi penugasan pemeriksaan yang jelas.
+- Hasil pemeriksaan tidak lagi dibacakan ulang dalam percakapan panjang; temuan, keterbatasan bukti, dan kewenangan dicatat sekali.
+- Refleksi Gu yang mengulang alasan mempertimbangkan Qian dihapus karena sudah terlihat dari tindakan dan laporan.
+- Adegan pemeriksaan lapangan, kesaksian He Shun, keberatan Liang, keputusan Dewan, dan pemisahan pembebasan dari penerimaan murid tetap dipertahankan.
+
+### Putusan pembaca setelah revisi
+
+Draf kini lebih kuat dalam tiga hal: He Shun terasa sebagai manusia dengan pilihan dan batas sendiri; Qian memperlihatkan kecenderungan pragmatis dan pengamatan komparatif yang lebih mudah diingat; proses administratif lebih padat tanpa menghilangkan sebab-akibat atau kewenangan. Struktur lima bab tetap dipertahankan. Bab 4 masih merupakan bab paling lambat karena memang memuat keputusan pembebasan, tetapi tidak lagi perlu menanggung pengulangan laporan yang sama.
+
+**Status:** revisi substantif ini tetap merupakan draf kerja, belum kanon. Era 1 belum dinyatakan selesai dan Era 2 tetap tertutup. Pembacaan independen berikutnya perlu memeriksa apakah perubahan ini terasa alami di dalam keseluruhan lima bab, bukan sekadar memeriksa apakah daftar revisi sudah dipenuhi.
