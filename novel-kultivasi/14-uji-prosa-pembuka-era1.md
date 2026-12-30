@@ -652,3 +652,186 @@ Di halaman latihan, instruktur berjubah abu-abu menyelesaikan laporannya. Ia men
 Laporan tersebut dikirim ke Balai Pengajaran bersama laporan pelanggaran murid luar.
 
 Nama Chen Qian kini tercatat dalam dua perkara yang berbeda.
+
+
+---
+
+## Adegan lanjutan: Pertanyaan di Balai Pengajaran
+
+Pemeriksaan tabib hanya memastikan bahwa tidak ada tulang Qian yang patah. Bahu kirinya mengalami memar berat, rusuk kanannya bengkak, dan bagian dalam bibirnya robek akibat benturan. Tabib memberinya salep untuk luka luar dan meminta agar ia tidak mengangkat beban berat selama beberapa hari.
+
+Qian tidak diberi waktu istirahat penuh. Ia ditempatkan di ruang penyimpanan dekat halaman, dengan tugas memilah perlengkapan ringan. Pengawas kerja menyebut itu sebagai keringanan sementara. Qian tahu ia tetap harus bekerja selama tubuhnya mampu bergerak.
+
+Pada hari kedua, seorang pelayan Balai Pengajaran datang menjemputnya.
+
+“Penatua Gu ingin mendengar keteranganmu.”
+
+Qian tidak mengenal nama itu. Ia hanya tahu Balai Pengajaran mengurus latihan dan pengajaran murid. Ia mengikuti pelayan tersebut melewati dua halaman dalam. Sepanjang jalan, ia melihat murid-murid membawa pedang kayu, tombak latihan, dan tongkat. Mereka bergerak berpasangan di bawah pengawasan instruktur.
+
+Ruang yang dituju tidak besar. Di dalamnya terdapat meja rendah, rak gulungan, dan beberapa senjata latihan yang tersusun di dinding. Seorang lelaki berusia sekitar enam puluh tahun duduk di sisi meja. Rambutnya mulai memutih dan disisir rapi ke belakang. Jubahnya sederhana, tanpa hiasan mencolok. Tatapannya tenang, tetapi matanya mengikuti langkah Qian sejak ia memasuki ruangan.
+
+Di samping lelaki itu berdiri instruktur berjubah abu-abu yang menghentikan perkelahian di halaman latihan.
+
+“Ini pekerja yang saya laporkan,” kata instruktur.
+
+Lelaki tua itu mengangguk. “Namamu Chen Qian?”
+
+“Benar.”
+
+“Saya Gu Shouyuan. Duduklah.”
+
+Qian duduk di tepi tikar. Ia menjaga bahu kirinya agar tidak menyentuh dinding.
+
+Gu membaca dua lembar laporan. Satu berasal dari pengawas kerja, yang menyebut Qian mengganggu latihan dan menolak perintah. Satu lagi berasal dari instruktur, yang menyatakan bahwa murid luar menggunakan kekuatan setelah Qian mundur dan tidak lagi menghalangi jalur.
+
+“Apakah kamu menyerang murid itu?” tanya Gu.
+
+“Tidak.”
+
+“Apakah kamu menghalangi latihannya?”
+
+“Papan sasaran menutup jalur. Kami sedang memindahkannya.”
+
+“Lalu mengapa kamu ikut campur?”
+
+Qian tidak langsung menjawab. “Dia hendak memukul pekerja tua.”
+
+“Apakah pekerja itu keluargamu?”
+
+“Bukan.”
+
+“Apakah dia pernah membantumu?”
+
+“Dia pernah membantu saya bekerja tanpa memperburuk luka.”
+
+Gu menatapnya sejenak. “Jadi kamu membalas bantuan kecil dengan menerima pukulan?”
+
+“Saya tidak menghitungnya seperti itu.”
+
+Gu tidak memberi komentar. Ia meletakkan laporan dan menoleh kepada instruktur.
+
+“Apakah kamu melihat gerakan awalnya?”
+
+“Saya melihat pekerja itu mundur ketika murid tersebut maju. Murid itu tetap menyerang.”
+
+“Baik. Kamu boleh kembali.”
+
+Setelah instruktur pergi, Gu menggeser sebuah pedang kayu dari sisi meja. Ia tidak mengarahkannya kepada Qian.
+
+“Kamu memperhatikan gerakan orang yang memukulmu?”
+
+“Ya.”
+
+“Apa yang kamu lihat?”
+
+Qian menatap pedang kayu itu. “Kakinya menahan tubuh sebelum pedang bergerak. Bahunya bergerak lebih dahulu saat ia menusuk. Ketika saya mundur, ia mengubah arah dan memukul punggung saya.”
+
+Gu mengangkat pedang kayu. “Bagian mana yang membuatmu tidak bisa menghindar?”
+
+“Langkahnya lebih cepat.”
+
+“Itu hanya hasilnya. Apa yang membuat langkahnya lebih cepat?”
+
+Qian mengingat kejadian di halaman. “Ia memindahkan berat tubuh ke kaki depan.”
+
+Gu menggeleng sedikit. “Kamu melihat perpindahan itu, tetapi belum tentu memahami maksudnya.”
+
+Ia berdiri dan mengambil posisi sederhana. Kaki kirinya maju setengah langkah. Pedang kayu berada di depan tubuh.
+
+“Perhatikan.”
+
+Gu menggeser kaki belakang dan menggerakkan bahu. Pedang bergerak lurus ke depan, lalu berhenti sebelum mencapai sasaran imajiner.
+
+“Apa yang terjadi?”
+
+“Kaki belakang mendorong tubuh. Bahu bergerak sebelum pedang.”
+
+“Benar. Lalu?”
+
+“Serangan lurus.”
+
+Gu mengulangi gerakan yang sama, tetapi kali ini ia menghentikan dorongan kaki belakang sebelum bahunya bergerak penuh. Pedang hanya bergeser sedikit.
+
+Qian mengamati lutut dan pinggangnya. “Gerakannya tidak selesai.”
+
+“Kenapa?”
+
+“Tenaganya tidak sampai ke pedang.”
+
+“Tidak sepenuhnya salah.” Gu menurunkan pedang. “Namun kamu menganggap setiap gerakan bahu sebagai awal serangan. Pada gerakan kedua, bahu saya sengaja bergerak untuk membuatmu bereaksi. Jika kamu menghindar terlalu cepat, kaki depanmu akan terbuka.”
+
+Qian diam. Ia mengingat pemuda di halaman latihan. Ada gerakan bahu sebelum tusukan, tetapi ia tidak tahu apakah itu benar-benar awal serangan atau bagian dari rangkaian untuk memaksanya bergerak.
+
+Gu meletakkan pedang kayu di meja.
+
+“Kamu menyimpulkan dari apa yang terlihat. Itu berguna, tetapi pengamatan tidak selalu memberitahumu maksud orang yang bergerak.”
+
+“Saya tidak tahu maksudnya.”
+
+“Bagus. Jangan mengarang jawaban ketika kamu tidak tahu.”
+
+Gu berjalan mengitari meja. “Apakah kamu pernah belajar bela diri?”
+
+“Tidak.”
+
+“Pernah memegang pedang?”
+
+“Pedang kayu yang dipakai pekerja untuk memindahkan sasaran. Saya tidak pernah berlatih dengannya.”
+
+“Lalu dari mana kamu tahu kapan seseorang akan bergerak?”
+
+Qian mengangkat bahu kanannya sedikit. Bahu kiri masih sakit. “Saya melihat mereka berlatih dari luar halaman. Saya memperhatikan kaki dan tangan mereka.”
+
+“Sejak kapan?”
+
+“Sudah lama.”
+
+“Apakah kamu tahu nama gerakan yang mereka lakukan?”
+
+“Tidak.”
+
+“Nama perguruan atau aliran mereka?”
+
+“Tidak.”
+
+Gu mengangguk. Ia tidak bertanya lebih jauh tentang hal-hal yang memang tidak mungkin diketahui seorang pekerja gudang.
+
+“Pengamatanmu lebih teliti daripada kebanyakan orang yang tidak pernah berlatih,” katanya. “Namun itu belum menjadikanmu pendekar. Tubuhmu belum terlatih, napasmu belum teratur, dan kamu tidak tahu cara mengalirkan tenaga.”
+
+Qian menunduk melihat kedua tangannya. Kapalan kerja memenuhi telapak dan pangkal jarinya. Tidak ada yang membuatnya tampak seperti tangan seorang murid.
+
+“Apakah saya akan dihukum karena kejadian itu?” tanyanya.
+
+“Perkara murid yang menyerang pekerja sedang ditangani. Saya tidak akan menjanjikan hasilnya sebelum mendengar keterangan semua pihak.”
+
+“Bagaimana dengan laporan pengawas?”
+
+“Itu urusan Balai Urusan Dalam. Saya meminta salinannya karena laporan murid luar menyebut kejadian yang sama. Saya tidak berwenang menghapus catatan kerja atau mengubah status budak.”
+
+Gu mengambil kembali dua lembar laporan. “Tetapi saya dapat meminta pemeriksaan atas keterangan yang bertentangan. Kamu akan dipanggil lagi jika diperlukan.”
+
+Qian berdiri. “Apakah saya boleh kembali bekerja?”
+
+“Untuk sementara, jangan angkat beban berat. Jika pengawas memerintahkan pekerjaan yang memperparah cedera, sampaikan kepada petugas yang memeriksamu.”
+
+Qian tidak yakin perintah itu akan dipatuhi Ma Zhen. Ia juga tidak mengatakan demikian.
+
+Sebelum Qian keluar, Gu memanggilnya sekali lagi.
+
+“Chen Qian.”
+
+Qian berhenti.
+
+“Ketika melihat orang berlatih, jangan hanya mengingat gerakannya. Perhatikan juga apa yang berubah setelah gerakan itu dilakukan. Tetapi jangan mencoba menirunya sebelum tubuhmu mampu.”
+
+Qian mengangguk. Ia tidak menganggap kalimat itu sebagai janji untuk mengajarinya. Gu hanya menjelaskan batas pengamatannya.
+
+Di luar ruangan, pelayan Balai Pengajaran menunggu untuk mengantarnya kembali. Qian mengikuti tanpa bertanya lebih jauh.
+
+Gu tetap berada di ruang itu. Ia membuka kembali laporan instruktur, lalu menandai bagian tentang perubahan pijakan Qian sebelum tusukan pertama. Gerakan itu terlalu kecil untuk disebut teknik, dan terlalu terlambat untuk menyelamatkan Qian dari pukulan berikutnya.
+
+Namun Qian telah mencoba membaca arah serangan sebelum serangan selesai.
+
+Gu belum tahu apakah kemampuan itu dapat dikembangkan. Ia juga belum tahu apakah pekerja itu memiliki dasar tenaga dalam atau hanya pengamatan yang tajam. Tidak ada alasan untuk membuat kesimpulan sekarang.
+
+Ia meminta pelayan memanggil petugas Balai Urusan Dalam yang menangani laporan kecelakaan kereta batu. Kedua perkara itu mungkin berhubungan melalui satu pengawas yang sama. Sebelum menilai pekerja bernama Chen Qian, Gu ingin mengetahui apa yang sebenarnya terjadi di tempat kerja.
