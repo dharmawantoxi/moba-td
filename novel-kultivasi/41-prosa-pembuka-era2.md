@@ -1405,3 +1405,196 @@ Sore itu ia tidak berlatih pedang. Ia kembali ke halaman untuk melakukan gerak k
 
 Namun, sekarang ia mengetahui satu cara lain untuk memperoleh sesuatu yang dibutuhkannya: bukan dengan menunggu belas kasihan, melainkan dengan memilih pekerjaan yang mampu ia selesaikan dan menerima hasilnya sendiri.
 
+
+
+# Bab 14 — Napas yang Tidak Seirama
+
+Pagi berikutnya, Qian tiba di halaman kultivasi sebelum lonceng kedua.
+
+Halaman itu berada di sisi timur bangunan pengajaran. Lantainya tersusun dari batu datar, dengan beberapa pohon pinus tua di sepanjang pagar. Tidak ada sasaran kayu atau rak senjata. Hanya tikar tipis yang disusun berjarak dan sebuah meja rendah tempat pengajar meletakkan catatan.
+
+Murid-murid luar datang berkelompok. Sebagian membawa kendi air, sebagian lain masih mengikat tali jubah. Mereka tidak berbicara keras. Latihan kultivasi pagi bukan sesi yang menarik perhatian seperti latihan pedang, tetapi ketidakhadiran atau keterlambatan tetap dicatat.
+
+Qian memilih tempat di barisan belakang. Tangan kanannya masih dibalut. Ia dapat menggerakkan jari tanpa rasa sakit yang tajam, tetapi pangkal ibu jarinya belum nyaman ketika ditekuk terlalu jauh.
+
+Tang Mu datang beberapa saat kemudian. Ia membawa bungkusan kecil dan duduk dua tempat dari Qian.
+
+“Kamu mengambil pekerjaan lagi?” tanya Tang.
+
+“Belum.”
+
+“Bagus. Pagi ini pengajaran napas. Kalau terlambat, kamu kehilangan satu sesi penuh.”
+
+Qian melirik bungkusan di tangannya.
+
+“Bukan makanan,” kata Tang. “Kain pembungkus untuk catatan pengantaran. Aku harus mengembalikannya setelah pelajaran.”
+
+Qian tidak bertanya lebih jauh. Tang mengurus kepentingannya sendiri; mereka hanya kebetulan mengikuti jadwal yang sama.
+
+Seorang pengajar memasuki halaman. Lelaki itu berusia sekitar lima puluh tahun, berbahu sedang dengan rambut yang mulai memutih di pelipis. Jubah abu-abunya bersih tanpa hiasan, dan sebuah papan kayu tipis terselip di lengan. Ia memperkenalkan diri sebagai Pengajar Luo, salah satu pengajar dasar Balai Pengajaran.
+
+Ia tidak meminta murid-murid menyebutkan nama atau tingkat mereka. Daftar kehadiran telah diperiksa sebelumnya.
+
+“Duduklah,” katanya. “Hari ini kita mengulang metode pengumpulan napas Lingjian. Kalian telah menerima penjelasan awal. Yang belum memahami dasar tidak perlu mengejar orang di sebelahnya. Yang merasa sudah bisa juga tidak boleh menambah putaran sendiri.”
+
+Murid-murid duduk bersila di atas tikar.
+
+Pengajar Luo menggambar tiga garis sederhana pada papan kayu. Garis pertama melengkung dari bawah pusar menuju bagian tengah tubuh. Garis kedua membentuk lingkaran pendek di sekitar jalur utama. Garis ketiga menunjukkan arah kembali ke pusat.
+
+“Metode dasar ini mengajarkan kalian mengenali napas, menenangkan tubuh, lalu mengarahkan qi yang telah terkumpul mengikuti jalur yang ditetapkan. Jangan mengacaukan urutan. Jangan pula memaksa qi bergerak hanya karena kalian ingin merasakan sesuatu.”
+
+Ia menjelaskan posisi punggung, bahu, rahang, dan lidah. Napas harus panjang tetapi tidak dipaksakan. Ketika udara masuk, tubuh dibiarkan menerima. Ketika udara keluar, ketegangan yang tidak diperlukan dilepaskan. Setelah beberapa putaran napas, murid yang telah mampu merasakan qi dapat mencoba mengikuti jalur sirkulasi yang diajarkan.
+
+Qian memperhatikan gerakan dada dan perut Pengajar Luo ketika lelaki itu memperagakan cara bernapas. Perubahan itu kecil. Bahunya tidak terangkat, dan bagian pinggangnya tetap tenang.
+
+Ia mencoba menirunya.
+
+Pada tarikan pertama, napasnya terlalu dalam. Dada mengembang lebih besar daripada yang diperagakan. Ia mengendurkan bahu, lalu mengulanginya. Kali ini napas lebih teratur, tetapi ia masih merasakan ketegangan di bawah tulang rusuk.
+
+“Jangan mengejar panjang napas,” ujar Pengajar Luo ketika berjalan melewati barisan. “Jaga agar tidak terputus. Panjangnya akan mengikuti kemampuan tubuh.”
+
+Qian memperpendek tarikan berikutnya.
+
+Setelah beberapa putaran, Pengajar Luo meminta murid yang telah merasakan qi untuk mulai mengikuti jalur dasar. Ia kembali memperagakan posisi tangan di atas paha dan cara menjaga perhatian tetap pada pusat tubuh tanpa mengerutkan dahi.
+
+Qian belum merasakan aliran yang jelas. Ia hanya mengenali sensasi hangat samar yang kadang muncul setelah duduk diam. Sensasi itu tidak menetap dan tidak selalu muncul di tempat yang sama.
+
+Ia menunggu.
+
+Di sekelilingnya, beberapa murid mulai mengatur sirkulasi. Ada yang tampak tenang, ada yang berkali-kali mengubah posisi punggung. Seorang pemuda di barisan depan mengerutkan dahi, lalu membuka mata ketika napasnya tersendat.
+
+“Berhenti sebentar,” kata Pengajar Luo kepadanya. “Kamu menahan napas terlalu lama. Metode ini bukan perlombaan.”
+
+Pemuda itu mengangguk dan mengendurkan bahunya.
+
+Qian kembali menutup mata. Ia berusaha mengikuti urutan yang telah dijelaskan: napas, tenang, rasakan, lalu arahkan. Ia tidak memaksakan sensasi hangat tadi menjadi qi. Ketika perhatian berpindah ke bawah pusar, yang ia rasakan hanya denyut tubuh dan tekanan ringan akibat posisi duduk.
+
+Beberapa saat kemudian, ada sesuatu yang berbeda.
+
+Sensasi hangat itu muncul lagi, kali ini lebih jelas di bagian bawah perut. Qian tidak segera menggerakkannya. Ia membiarkan napas tetap teratur dan menunggu sampai sensasi tersebut tidak berubah.
+
+Baru setelah itu ia mencoba mengikuti jalur yang digambar Pengajar Luo.
+
+Aliran itu bergerak sedikit, lalu terasa seperti tersangkut. Bukan rasa sakit, melainkan tekanan yang tidak merata. Qian mengendurkan perhatian dan kembali pada napas.
+
+Ia mencoba sekali lagi dengan lebih perlahan.
+
+Kali ini sensasi hangat bergerak sedikit lebih jauh, tetapi bagian tengah tubuhnya menegang. Napas yang semula teratur menjadi pendek. Ia menghentikan upaya itu sebelum tekanan bertambah.
+
+“Jangan dipaksa,” suara Pengajar Luo terdengar tidak jauh darinya.
+
+Qian membuka mata.
+
+Pengajar itu berdiri di sampingnya. “Apa yang kamu rasakan?”
+
+“Aliran terasa bergerak sebentar, lalu tekanannya tidak merata. Ketika saya mencoba meneruskannya, napas menjadi pendek.”
+
+“Apakah ada rasa nyeri?”
+
+“Tidak. Hanya tekanan dan ketegangan.”
+
+“Kalau begitu, jangan teruskan putaran. Kembali ke napas biasa.”
+
+Qian menurut.
+
+Pengajar Luo memperhatikan posisi punggung dan bahunya. “Punggungmu terlalu kaku. Kamu juga menahan bagian perut ketika mencoba mengarahkan qi. Tubuh yang tegang membuat jalur sirkulasi sulit dijaga.”
+
+“Saya melihat cara Pengajar mengatur napas dan mencoba mengikuti gerakannya.”
+
+“Melihat gerak luar tidak berarti kamu mengetahui keadaan qi di dalam tubuh orang lain.” Pengajar Luo mengetuk papan kayu dengan satu jari. “Kamu dapat meniru posisi dan ritme napas, tetapi kemampuan tubuh menerima serta mengarahkan qi berbeda. Jangan menganggap apa yang tampak sama akan menghasilkan aliran yang sama.”
+
+Qian menunduk sedikit. “Saya mengerti.”
+
+“Untuk sementara, jangan mengejar putaran penuh. Pertahankan napas dan rasakan bagian awal jalur. Jika tekanan muncul lagi, berhenti. Lebih baik satu bagian yang stabil daripada satu putaran yang dipaksakan.”
+
+Pengajar Luo berpindah ke murid berikutnya.
+
+Qian mengulang latihan pernapasan. Kali ini ia tidak berusaha memindahkan sensasi hangat. Ia hanya menjaga punggung tidak kaku, bahu turun, dan napas tidak terputus. Beberapa kali pikirannya kembali pada aliran yang tadi tersendat. Ia membiarkannya lewat.
+
+Di sisi lain halaman, seorang murid berhasil mempertahankan sirkulasi lebih lama. Pengajar Luo mengoreksi posisi tangannya, lalu memintanya mengulang tanpa mempercepat napas.
+
+Qian memperhatikan dari sudut mata. Ia dapat melihat perubahan kecil pada bahu dan perut murid itu, tetapi tidak dapat mengetahui bagaimana qi bergerak di dalam tubuhnya. Bahkan ketika posisi luar tampak serupa, hasilnya belum tentu sama.
+
+Setelah satu jam, Pengajar Luo mengakhiri latihan utama. Ia meminta murid-murid tetap duduk dan menyampaikan aturan penggunaan ruang kultivasi.
+
+“Halaman ini digunakan bergiliran. Kalian boleh berlatih sendiri pada waktu yang ditentukan, tetapi tidak boleh menempati tempat lebih lama dari jadwal. Bahan pembantu pengumpulan qi disediakan untuk kelompok yang telah memenuhi syarat. Jangan mengambilnya dari ruang penyimpanan tanpa catatan.”
+
+Seorang murid bertanya, “Apakah semua orang akan mendapat bahan pembantu?”
+
+“Tidak. Bahan itu terbatas. Penggunaannya ditentukan berdasarkan kebutuhan, kemampuan menjaga sirkulasi, dan hasil pemeriksaan pengajar. Mengambilnya sebelum mampu mengendalikan napas hanya membuang persediaan.”
+
+Qian mengingat penjelasan itu. Ia belum memerlukan bahan pembantu. Ia bahkan belum mampu mempertahankan aliran pada satu bagian jalur.
+
+Pengajar Luo melanjutkan, “Murid yang belum dapat mengumpulkan qi tidak dilarang berlatih. Namun, catatan latihan kalian akan menjadi dasar penilaian berikutnya. Jangan menulis bahwa kalian berhasil jika hanya merasakan hangat atau berdenyut. Bedakan sensasi tubuh dengan aliran qi yang dapat dipertahankan.”
+
+Pelajaran selesai setelah pengajar memeriksa beberapa murid yang meminta koreksi. Qian tetap duduk sampai halaman mulai lengang. Ia tidak mencoba mengulang sirkulasi yang tadi terhenti.
+
+Tang menghampirinya sambil mengikat kembali bungkusan kain.
+
+“Bagaimana?” tanyanya.
+
+“Belum banyak.”
+
+“Setidaknya kamu tidak pingsan karena memaksakan napas.”
+
+Qian memandangnya.
+
+Tang mengangkat bahu. “Ada murid tahun lalu yang terlalu bersemangat. Ia memaksa aliran sampai napasnya kacau dan harus dibawa ke tabib. Pengajar Luo tidak akan membiarkan hal itu terjadi lagi.”
+
+“Apakah kamu sudah dapat mengumpulkan qi?”
+
+“Sedikit. Tidak setiap hari sama.” Tang merapikan ujung lengan jubah. “Aku lebih mudah menjaga napas ketika tidak memikirkan urusan lain. Itu sebabnya aku datang lebih awal.”
+
+“Berapa lama sampai bisa menggunakan qi dalam latihan?”
+
+“Tidak tahu. Aku tidak pernah menghitungnya.” Tang menatap halaman yang mulai kosong. “Kamu ingin cepat, tetapi tanganmu saja belum pulih. Jangan membuat dua masalah sekaligus.”
+
+Qian tidak membantah. Ia tahu Tang tidak sedang menggurui. Ucapan itu hanya penilaian praktis.
+
+Mereka berpisah di persimpangan. Tang menuju Balai Perlengkapan, sedangkan Qian berjalan ke sisi bangunan pengajaran untuk menemui Han Zhenyu. Ia ingin memastikan jadwal latihan berikutnya tidak bertentangan dengan waktu yang diberikan tabib.
+
+Han sedang memeriksa daftar kelompok di ruang terbuka. Ketika Qian datang, ia melipat lembar catatan.
+
+“Ada urusan?”
+
+“Saya ingin mengetahui kapan penilaian penggunaan pedang berikutnya. Tabib belum memberi izin latihan penuh.”
+
+“Belum ada tanggal. Setelah tabib memeriksa tanganmu dan menyatakan genggaman aman, kamu akan menjalani uji dasar lagi. Jangan menganggap izin genggaman ringan berarti boleh kembali berlatih.”
+
+“Saya mengerti.”
+
+Han menatap balutan tangan kanannya. “Kamu mengikuti pelajaran kultivasi pagi?”
+
+“Ya.”
+
+“Bagaimana hasilnya?”
+
+“Saya dapat merasakan sesuatu sebentar, tetapi alirannya tidak stabil. Pengajar Luo meminta saya berhenti pada bagian awal.”
+
+“Kalau begitu, ikuti instruksinya. Metode Lingjian tidak akan memberi hasil hanya karena kamu mengamatinya dengan teliti.”
+
+Qian terdiam sejenak. “Apakah saya boleh meminta pemeriksaan jika tekanan itu muncul lagi?”
+
+“Jika berulang, laporkan kepada Pengajar Luo. Bila disertai nyeri atau napas terganggu, hentikan latihan dan temui tabib. Jangan mencoba memperbaiki jalur sendiri.”
+
+Han tidak mengajukan dugaan tentang penyebabnya. Ia juga tidak memberi metode lain. Bagi seorang murid luar yang baru mulai mengumpulkan qi, aliran tidak stabil bukan hal yang cukup untuk menarik kesimpulan besar.
+
+Qian menerima jawaban itu.
+
+Sebelum pergi, ia melihat daftar kelompok yang masih terbuka di atas meja. Namanya belum masuk kelompok latihan pedang lanjutan. Tempatnya tetap pada latihan individu sampai tangan pulih dan hasil uji dasarnya membaik.
+
+Ia tidak meminta Han mengubah keputusan.
+
+Sore itu, Qian kembali ke halaman latihan dan mengerjakan gerak kaki ringan. Ia tidak membawa pedang. Setelah beberapa rangkaian, ia duduk di tepi halaman dan mengulang napas yang diajarkan Pengajar Luo.
+
+Ia mampu menjaga ritmenya lebih lama daripada pagi tadi. Ketika mencoba merasakan qi, sensasi hangat itu muncul samar, lalu menghilang sebelum dapat diarahkan. Ia tidak memaksanya kembali.
+
+Satu bagian kecil dapat dipertahankan. Bagian berikutnya belum.
+
+Qian menatap telapak tangan kanannya yang masih terbalut. Ada dua hal yang belum dapat ia paksa: luka yang belum pulih dan aliran yang belum dapat ia kendalikan. Keduanya tidak akan berubah hanya karena ia menginginkannya.
+
+Namun, ia juga tidak perlu membuang seluruh hari karena belum mampu melakukan putaran penuh.
+
+Ia mengulang napas sekali lagi, lalu berhenti ketika bahunya mulai menegang.
+
+Untuk pertama kalinya sejak pelajaran kultivasi dimulai, Qian memahami bahwa kemajuan tidak selalu berarti bergerak lebih jauh. Kadang-kadang, kemajuan berarti mengetahui bagian mana yang harus dihentikan sebelum tubuh membayar harga yang lebih besar.
