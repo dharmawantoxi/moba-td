@@ -363,22 +363,107 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Lima wakil Lingjian adalah peserta utama, bukan satu wakil tunggal. Rincian nama empat wakil selain Qian harus dikunci di panduan tokoh sebelum bab seleksi ditulis.
 - Setiap tokoh baru yang penting harus memiliki rupa, usia, watak, kemampuan, tujuan, dan sumber pengetahuan di panduan tokoh sebelum kemunculan babnya.
 
-### Era 5: Turnamen Tujuh Sekte (Bab 181–210)
+### Era 5: Turnamen Tujuh Sekte (Bab 181–220)
 
-**Arah kanon yang disepakati; rincian bab perlu disusun terpisah**
-- Turnamen besar antar tujuh sekte berlangsung setelah Qian memiliki pengalaman Jianghu yang cukup, bukan segera setelah menjadi murid luar.
-- Qian harus melalui seleksi dan memperoleh kedudukan sebagai wakil Lingjian melalui hasil yang jelas.
-- Lawan berasal dari latar dan aliran bela diri yang beragam. Tidak semua peserta menggunakan pedang dan tidak semua teknik mereka diketahui Qian.
-- Qian mengalahkan **Shen Qingyuan** di final. Kemenangan ini menjadi pemicu perhatian pribadi Luo Tian dan awal dendamnya.
-- Hadiah khusus Lingjian bagi wakilnya yang memenangkan turnamen adalah hak akses terbatas dan diawasi ke Manual Inti di ruang dalam. Luo Tian menginginkannya untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya. Catatan akses sah Qian kelak dimanfaatkan Luo Tian untuk memfitnahnya.
-- Kemenangan tidak membuat Qian langsung menjadi pendekar terkuat Jianghu. Reputasinya meningkat, tetapi juga mendatangkan tekanan, kecemburuan, dan kepentingan baru.
+**Status: outline rinci disusun dan diselaraskan dengan perkembangan Era 1–4.** Turnamen memiliki 35 peserta dari tujuh delegasi. Enam peserta dengan peringkat awal terendah menjalani tiga pertandingan pendahuluan untuk mengisi tiga tempat terakhir dalam bagan 32 besar. Qian termasuk peserta pendahuluan karena hasil seleksi Lingjian menempatkannya sebagai wakil kelima, bukan karena panitia mengetahui bakat rahasianya.
 
-**Konsekuensi kronologi**
-- Penempatan turnamen pada Bab 181–210 menggantikan rancangan lama Turnamen Tujuh Sekte Bab 76–95.
-- Rancangan lama yang menempatkan penghancuran dantian Qian sekitar Bab 100 dan pertemuannya dengan Xie San pada kisaran yang sama tidak lagi berlaku. Peristiwa pengkhianatan, penghancuran dantian, pelarian, dan pertemuan Xie San harus dipindahkan ke setelah turnamen dan dirancang ulang agar sebab-akibatnya utuh.
-- Era 4 Bab 121–180 telah memiliki outline lengkap. Era 5 Bab 181–210 dan rentang baru setelah turnamen masih memerlukan outline bab tersendiri.
+**Ketentuan turnamen**
+- Tujuh delegasi: Sekte Lingjian, Sekte Yunjin, Perguruan Tombak Canghe, Perguruan Batu Sela, Balai Tongkat Beishan, Paviliun Rantai Luoying, dan Gerbang Hanyue. Turnamen ini adalah ajang regional; tidak semua peserta memiliki tingkat kekuatan atau sumber daya setara.
+- Klan Shen memiliki hubungan resmi dengan Sekte Yunjin dan mengirim Shen Qingyuan sebagai salah satu wakilnya. Shen tetap dikenal sebagai pendekar muda dari klan pedang, bukan murid Lingjian.
+- Senjata yang didaftarkan diperbolehkan. Racun dan serangan setelah lawan menyerah dilarang. Kemenangan dapat ditentukan oleh penyerahan, ketidakmampuan melanjutkan, keluar gelanggang, atau keputusan wasit. Cedera berat tetap mungkin terjadi.
+- Babak pendahuluan diikuti enam peserta berperingkat awal terendah; tiga pemenang masuk ke bagan 32 besar. Peringkat awal ditentukan dari hasil seleksi dan catatan pertandingan yang tersedia, bukan penilaian terhadap bakat tersembunyi.
+- Qian menjalani enam pertandingan: Lin Qiaoyin (rantai), Zhao Tuo (tongkat), Wei Shuang (dua bilah), Zhou Yiran (telapak), Guo Yanchuan (tombak), dan Shen Qingyuan (pedang). Setiap lawan menguji persoalan taktis berbeda; Qian tidak mempelajari atau menyalin teknik eksklusif mereka.
+- Kemenangan final Qian harus berasal dari gabungan pengalaman, pengamatan, pengambilan keputusan, teknik yang sudah dibangun, dan kemampuan mengubah rencana ketika pembacaannya keliru. Tidak ada jurus baru yang mendadak membuatnya lebih kuat.
+- Luka dan kelelahan Qian berpengaruh terhadap pertandingan berikutnya. Pemulihan membantu, tetapi tidak menghapus cedera seketika.
+- Luo Tian belum memperhatikan Qian secara pribadi sampai setelah kemenangan final diumumkan. Bab 220 adalah titik awal perhatiannya, bukan awal pencurian atau pembunuhan.
+- Hadiah khusus Lingjian adalah hak akses terbatas dan diawasi ke Manual Inti. Akses dicatat; Qian tidak boleh membawa keluar, menyalin, atau mengajarkan manual tanpa izin tambahan.
 
-### Fase Pengembaraan dan Kebangkitan di Jianghu (rentang bab ditetapkan ulang setelah Era 5)
+**Rincian bab**
+
+| Bab | Judul | Rangkaian peristiwa |
+| 181 | Kedatangan Tujuh Delegasi | Tujuh perguruan yang menjadi penyelenggara tiba bersama para wakil dan pengawas. Qian melihat skala turnamen dan memahami bahwa reputasinya di Jianghu masih kecil dibandingkan pendekar yang telah lama berlatih di lingkungan perguruan besar. |
+| 182 | Aturan Gelanggang | Panitia menjelaskan aturan pertandingan: kemenangan melalui menyerah, tidak mampu melanjutkan, keluar gelanggang, atau keputusan wasit; serangan setelah lawan menyerah dan penggunaan racun dilarang. Senjata yang telah didaftarkan diperbolehkan. Cedera berat tetap mungkin terjadi sebelum wasit sempat menghentikan pertandingan. |
+| 183 | Lima Wakil Lingjian | Lima wakil membahas pembagian strategi dan batas tanggung jawab masing-masing. Qian tidak menuntut posisi utama. Ia meminta agar tim tidak menganggapnya sebagai petarung yang bisa dipaksa bertanding tanpa mempertimbangkan kondisi fisik dan hasil undian. |
+| 184 | Panji Klan Shen | Qian mengetahui bahwa Shen Qingyuan mewakili salah satu delegasi melalui hubungan resmi Klan Shen dengan Sekte Yunjin. Qian mengamati sikap dan cara Shen membawa pedang dari kejauhan, tetapi belum berbicara atau bertanding dengannya. |
+| 185 | Undian Babak Pendahuluan | Tiga puluh lima peserta dibagi menurut hasil seleksi dan rekam pertandingan. Enam peserta dengan peringkat awal terendah, termasuk Qian, harus menjalani tiga pertandingan pendahuluan untuk mengisi tiga tempat terakhir dalam bagan 32 besar. Penempatan ini bukan penghinaan, melainkan aturan seeding yang diumumkan sejak awal. |
+| 186 | Tiga Pertandingan Pembuka | Tiga pertandingan pendahuluan pertama berlangsung. Qian mempelajari cara lawan mengatur jarak dan bagaimana wasit menghentikan pertarungan. Ia tidak menyimpulkan teknik atau asal perguruan hanya dari satu gerakan. |
+| 187 | Rantai di Luar Jangkauan | Qian menghadapi Lin Qiaoyin dari Paviliun Rantai Luoying. Rantai berbobot memaksanya menjaga jarak dan mengubah jalur masuk. Qian tidak mencoba menangkap rantai dengan tangan; ia mencari jeda ketika senjata kembali setelah meleset. |
+| 188 | Ruang yang Direbut | Pertandingan Qian dan Lin berlanjut dalam pertukaran jarak dekat dan jauh. Qian menang tipis setelah memaksa Lin mengubah pijakan di dekat batas gelanggang. Ia menerima luka ringan pada lengan dan tidak menganggap kemenangan itu sebagai penguasaan senjata rantai. |
+| 189 | Tiga Tempat Terakhir | Dua pertandingan pendahuluan lain selesai. Qian lolos ke bagan utama sebagai salah satu dari tiga peserta terakhir. Ia melihat bahwa beberapa peserta unggulan belum menunjukkan seluruh kemampuan mereka. |
+| 190 | Undian Tiga Puluh Dua Besar | Bagan utama diumumkan. Qian mendapat lawan Zhao Tuo dari Balai Tongkat Beishan. Salah satu wakil Lingjian mendapat lawan unggulan; tim menyusun informasi berdasarkan catatan pertandingan yang benar-benar mereka saksikan, bukan dugaan tentang teknik rahasia. |
+| 191 | Tongkat Beishan | Zhao Tuo menggunakan tongkat panjang untuk menutup jalur serang dan memaksa Qian bergerak mundur. Qian gagal masuk dua kali karena jarak tongkat lebih panjang daripada perkiraannya. |
+| 192 | Batas Gelanggang | Qian mengubah arah langkah dan memancing Zhao memindahkan tumpuan untuk mempertahankan pusat gelanggang. Ia memanfaatkan celah sesaat, tetapi bahunya terkena hantaman tongkat sebelum berhasil memaksa Zhao keluar batas. |
+| 193 | Kemenangan Pertama | Wasit mengesahkan kemenangan Qian setelah Zhao keluar gelanggang. Bahu Qian mengalami memar dan geraknya terbatas. Kemenangan itu diperoleh melalui pengaturan posisi, bukan karena Qian lebih kuat dalam adu tenaga. |
+| 194 | Hasil Wakil Lingjian | Dua wakil Lingjian tersingkir dan dua lainnya melaju. Qian mendapat waktu pemulihan singkat. Ia tidak dapat berlatih penuh karena bahunya masih sakit, sehingga harus memilih pengamatan dan persiapan taktis daripada memaksakan latihan. |
+| 195 | Dua Bilah Hanyue | Qian menghadapi Wei Shuang dari Gerbang Hanyue. Dua bilah pendek Wei membuat arah serangan berubah cepat. Qian terlambat membaca satu perubahan dan menerima luka sayat di lengan. |
+| 196 | Irama yang Berubah | Wei mengubah pola serangan setelah menyadari Qian mulai membaca ritmenya. Qian membatalkan rangkaian Tiga Langkah Pemutus Irama sebelum tahap terakhir karena celah yang ia tunggu ternyata umpan. |
+| 197 | Harga Satu Celah | Qian menang setelah mengalihkan satu bilah dan menyerang ruang yang terbuka sesaat, tetapi luka lengan dan bahunya bertambah. Ia tidak meniru teknik dua bilah Wei; ia hanya menggunakan prinsip umum perubahan sudut yang dapat ia pahami. |
+| 198 | Menunggu Perempat Final | Tabib turnamen merawat luka Qian dengan obat luar dan pengaturan qi sederhana. Pemulihan tidak menghapus rasa sakit. Qian mempelajari catatan pertandingan lawan berikutnya dan menerima bahwa kecepatannya belum cukup untuk memaksakan serangan panjang. |
+| 199 | Tapak Batu Sela | Qian menghadapi Zhou Yiran, wakil Perguruan Batu Sela. Zhou memakai dasar telapak dan pijakan kokoh yang telah diajarkan secara sah di perguruannya. Qian tidak mengetahui nama teknik khusus yang tidak disebutkan oleh Zhou atau pengawas. |
+| 200 | Telapak dan Pijakan | Serangan Zhou menekan tubuh bagian tengah dan memaksa Qian bertahan. Qian mencoba Pertahanan Alih Arus, tetapi sudut pertama gagal dan membuatnya kehilangan keseimbangan. |
+| 201 | Celah yang Tidak Cukup | Qian mengubah posisi kaki dan menahan tekanan dengan sudut yang lebih tepat. Ia menang melalui keputusan wasit setelah Zhou tidak mampu melanjutkan dengan aman, tetapi Qian sendiri mengalami nyeri pada sisi tubuh. |
+| 202 | Delapan Besar | Delapan peserta tersisa. Qian mengetahui bahwa pertandingan berikutnya akan mempertemukannya dengan Guo Yanchuan dari Perguruan Tombak Canghe. Ia memeriksa jarak gelanggang dan mengamati bagaimana Guo menggunakan ujung tombak untuk membatasi ruang lawan. |
+| 203 | Tombak Canghe | Guo menguasai jarak dan memaksa Qian bertahan di luar jangkauan pedangnya. Qian tidak dapat mendekat hanya dengan mempercepat langkah. |
+| 204 | Jarak yang Direbut | Qian mengubah lintasan masuk beberapa kali, tetapi Guo membaca dua percobaan pertamanya. Satu tusukan mengenai sisi pelindung tubuh dan membuat Qian kehilangan napas sesaat. |
+| 205 | Langkah Patah Irama | Qian menggunakan perubahan panjang langkah dan jeda untuk membuat Guo mengoreksi jarak. Ia berhasil masuk ke sisi tombak dan menang tipis setelah menjatuhkan senjata lawan dari garis kendali. Tekniknya tetap terbatas dan tidak menjamin keberhasilan terhadap semua pengguna tombak. |
+| 206 | Dua Jalan ke Final | Semifinal lain menentukan lawan berikutnya. Shen Qingyuan menang melalui permainan pedang yang terukur dan tidak menunjukkan seluruh kemampuannya. Qian hanya memperoleh gambaran dari pertandingan yang disaksikan; ia belum mengetahui nama atau rahasia teknik Klan Shen. |
+| 207 | Shen Qingyuan | Qian meninjau kembali catatan tentang Shen: jangkauan pedang, kestabilan pijakan, dan cara ia mengubah tekanan tanpa gerakan berlebihan. Shen juga mempelajari beberapa kebiasaan Qian dari pertandingan sebelumnya. |
+| 208 | Dua Pendekar, Dua Jalan | Pengawas Lingjian meminta Qian menjaga kondisi tubuh dan tidak mengubah teknik secara mendadak demi final. Qian menolak saran untuk meniru pola pedang Shen. Ia memilih memakai teknik yang telah ia uji dan memahami keterbatasannya. |
+| 209 | Jeda Sebelum Final | Qian menjalani pemulihan dan pemeriksaan. Luka-lukanya belum hilang, tetapi tidak menghalangi pertandingan jika ia mengatur tenaga. Ia menerima bahwa final mungkin berlangsung lebih lama daripada semua pertarungan sebelumnya. |
+| 210 | Syarat Kemenangan | Qian menyusun rencana berdasarkan jarak dan kebiasaan Shen yang telah ia lihat. Ia tidak mengetahui seluruh kemampuan lawan dan menyiapkan pilihan untuk mundur atau mengubah strategi jika pembacaannya keliru. |
+| 211 | Arena Final | Kedua finalis memasuki gelanggang. Shen memberi salam sesuai tata cara klannya; Qian membalas tanpa merendahkan lawan. Pertandingan dimulai dengan pengujian jarak dan kendali, bukan serangan besar. |
+| 212 | Pedang Klan Shen | Shen menunjukkan dasar pedang yang jauh lebih matang daripada lawan Qian sebelumnya. Ia menguasai garis tengah dan memaksa Qian mengubah posisi. Qian gagal memulai rangkaian tiga langkah. |
+| 213 | Final Dimulai | Qian mencoba Tiga Langkah Pemutus Irama, tetapi Shen menghentikan rangkaian sebelum tahap ketiga. Shen tidak sekadar lebih cepat; ia membaca perubahan bahu dan tumpuan Qian dari pertandingan sebelumnya. |
+| 214 | Tiga Perubahan Irama | Qian berhenti mengulang pola yang telah dibaca Shen. Ia mengubah panjang langkah, arah bilah, dan jeda serangan, tetapi satu perubahan membuat pertahanannya terbuka dan ia terkena tebasan dangkal. |
+| 215 | Serangan yang Dipatahkan | Shen mengira Qian akan mengulang pola masuk yang sama. Qian membatalkan serangan sebelum bilah bertemu dan mengubah sudut dari pijakan yang berbeda. Ia berhasil memaksa Shen mengubah posisi, tetapi belum memperoleh kemenangan. |
+| 216 | Celah Terakhir | Kedua pendekar mulai kehabisan tenaga. Shen masih memiliki kendali pedang yang lebih rapi, sementara Qian memanfaatkan perubahan ritme dan distribusi tenaga yang telah ia latih. Qian menerima satu benturan untuk menjaga jarak yang dibutuhkannya, bukan karena kebal terhadap luka. |
+| 217 | Kemenangan Qian | Qian menang tipis setelah membuat pedang Shen terlepas dari garis serang dan memaksanya keluar dari posisi aman. Wasit menghentikan pertandingan sebelum salah satu mengalami cedera lebih berat. Shen menerima hasil tanpa mengakui Qian sebagai pendekar yang lebih unggul dalam segala hal. |
+| 218 | Pengumuman Pemenang | Qian diumumkan sebagai pemenang Turnamen Tujuh Sekte. Reputasinya meningkat, tetapi sebagian peserta dan pengamat mempertanyakan apakah kemenangan itu dapat diulang dalam pertarungan tanpa aturan gelanggang. Qian tidak menganggap gelar itu sebagai bukti dirinya terkuat. |
+| 219 | Hak Akses Manual Inti | Lingjian mengumumkan hadiah khusus bagi wakilnya yang memenangkan turnamen: hak akses terbatas dan diawasi ke Manual Inti di ruang dalam. Akses dicatat secara resmi dan tidak memberi hak membawa, menyalin, atau mengajarkan isi manual. |
+| 220 | Tatapan Luo Tian | Setelah kemenangan dan pengumuman hadiah, Luo Tian untuk pertama kalinya memperhatikan Qian secara pribadi. Ia menyadari bahwa hak akses Manual Inti jatuh kepada orang yang tidak pernah ia anggap setara. Perhatiannya baru bermula; ia belum mencuri manual, membunuh tetua, atau menyusun fitnah pada bab ini. |
+
+**Hasil Era 5:** Qian menjadi pemenang turnamen dan memperoleh hak akses sah ke Manual Inti. Ia pulang dengan reputasi lebih tinggi, tetapi belum menjadi pendekar terkuat Jianghu. Luo Tian baru mulai memperhatikannya. Pengkhianatan, pembunuhan Tetua Penjaga Manual, fitnah, penghancuran dantian, dan pelarian tidak terjadi dalam era ini.
+
+### Era 6: Pemenang di Dalam Sekte (Bab 221–260)
+
+**Fungsi era:** membangun akibat kemenangan turnamen dan memberi waktu bagi kecemburuan Luo Tian berkembang menjadi ancaman yang masuk akal. Ini bukan era pengkhianatan penuh.
+
+- Qian kembali ke Lingjian dan menjalani hak akses Manual Inti sesuai aturan pengawasan. Ia tidak membawa manual atau menyalin bagian yang tidak diizinkan.
+- Isi Manual Inti memberi Qian pengetahuan resmi yang dapat ia pelajari sebagai murid Lingjian, tetapi tidak otomatis cocok dengan Jaringan Meridian Tiga Arus atau langsung menyelesaikan masalah kultivasinya. Qian harus memahami, menguji, dan menerima batasnya.
+- Kemenangan Qian mengubah cara sebagian murid dan tetua memandangnya. Ada yang menghormati hasilnya, ada yang menganggapnya keberuntungan, dan ada yang khawatir statusnya akan mengubah pembagian kesempatan.
+- Luo Tian mulai mengamati Qian, membandingkan hasil turnamen dengan pencapaiannya sendiri, dan merasa hak yang ia inginkan diberikan kepada orang lain. Keinginannya terhadap Manual Inti telah ada sebelumnya; kemenangan Qian membuat rasa tersaingi itu menjadi pribadi.
+- Pemimpin sekte tidak langsung menjadi penjahat karikatural. Ia menilai Qian berdasarkan manfaat bagi sekte dan tetap memberi ruang bagi putranya, sehingga keputusan-keputusan berikutnya dapat memperlihatkan konflik kepentingan secara bertahap.
+- Luo Tian mencoba memperoleh akses atau pengakuan melalui jalur resmi terlebih dahulu. Penolakan, perbandingan, atau kegagalan yang dialaminya harus ditunjukkan dengan sebab yang jelas, bukan sekadar diberitahu bahwa ia iri.
+- Hubungan Qian dengan Gu Shouyuan dan tetua lain berkembang secara tidak seragam. Tidak semua orang melindunginya; sebagian menganggap kemenangan turnamen sebagai aset sekte yang harus dikendalikan.
+- Catatan akses Manual Inti, tata cara penjagaan, hubungan pengawas, dan batas kewenangan Balai Disiplin ditanam sebagai fakta yang kelak dapat disalahgunakan. Jangan menjadikan semua penjaga lalai tanpa sebab.
+- Era berakhir ketika Qian mulai menyadari adanya tekanan dan persaingan yang tidak lagi sekadar urusan latihan, sementara Luo Tian telah memiliki alasan pribadi dan kesempatan awal untuk menyusun langkah berikutnya. Belum ada pencurian manual atau pembunuhan tetua.
+
+**Rangkaian bab Era 6 yang harus dibangun:** kepulangan dan penerimaan hasil turnamen; akses Manual Inti; perubahan hubungan di Lingjian; usaha Luo Tian mendapatkan pengakuan; benturan kepentingan; penanaman sistem akses dan penjagaan; tekanan terhadap Qian; penutup berupa langkah awal yang mengarah pada konspirasi, tanpa mengungkap atau menuntaskan kejahatan terlalu cepat. Rincian 40 bab akan disusun setelah evaluasi ritme Era 5.
+
+### Era 7: Pedang Eksekusi (Bab 261–320)
+
+**Fungsi era:** mengembangkan pengkhianatan Luo Tian sampai Qian kehilangan tempatnya di Lingjian. Rentang ini sengaja dipisahkan dari turnamen agar pencurian, pembunuhan, fitnah, dan penghancuran dantian tidak terasa sebagai akibat instan dari satu kemenangan.
+
+- Luo Tian menyusun akses dan bantuan yang diperlukan untuk mencuri Manual Inti. Jalur masuk, waktu, penjaga, dan alasan ia dapat mendekati ruang dalam harus dibangun dari aturan sekte yang sudah diperkenalkan pada Era 6.
+- Luo Tian mencuri Manual Inti dan membunuh Tetua Penjaga Manual ketika aksinya terancam terbongkar. Pembunuhan harus memiliki sebab langsung dan konsekuensi yang jelas.
+- Ia memanfaatkan catatan akses sah Qian dan saksi palsu untuk mengarahkan tuduhan. Bukti palsu tidak boleh sempurna tanpa celah; Qian dan pihak yang membelanya harus memiliki kesempatan untuk mempertanyakan bukti, tetapi menghadapi kepentingan dan tekanan yang membuat pembelaan itu gagal.
+- Qian tidak langsung pasrah. Ia mencari asal tuduhan, menguji keterangan, dan mencoba bertahan. Sifat antihero-nya tampak melalui pilihan pragmatis, tetapi ia tidak berubah menjadi tokoh yang tahu seluruh rencana lawan.
+- Gu Shouyuan dan tokoh lain dapat mencoba membela atau menguji bukti, tetapi kewenangan mereka terbatas. Pemimpin sekte akhirnya mengorbankan Qian demi melindungi putranya dan stabilitas kekuasaan.
+- Hukuman menghancurkan dantian Qian secara permanen. Tidak ada pemulihan dantian lama atau pembentukan dantian kedua. Peristiwa ini terjadi setelah seluruh proses tuduhan dan keputusan sekte, bukan langsung setelah final turnamen.
+- Qian melarikan diri dengan Pedang Eksekusi setelah hukuman. Ia terluka parah dan kehilangan pusat penyimpanan serta pengolahan qi; ia belum memiliki Jaringan Simpul Tiga Arus.
+- Pertemuan dengan Xie San/Devan terjadi setelah pelarian dan tidak menjadi penyembuhan instan. Devan memberi petunjuk asing yang terbatas; Qian tetap harus melalui proses panjang untuk mempertahankan meridian dan membangun sistem baru.
+
+**Batas akhir Era 7:** dantian Qian telah hancur permanen, ia telah melarikan diri dari Lingjian, dan pertemuan awal dengan Xie San telah terjadi. Pembangunan Jaringan Simpul Tiga Arus berlangsung pada era berikutnya, bukan selesai dalam beberapa bab setelah kehancuran dantian.
+
+### Era 8: Pengembaraan dan Kebangkitan di Jianghu (mulai Bab 321; rentang akhir fleksibel)
+
+- Qian bertahan tanpa dantian, menjaga meridian, mencari tabib/ahli meridian, dan meneliti petunjuk terbatas dari Devan serta pengalaman kultivasi lamanya.
+- Jaringan Simpul Tiga Arus dibangun bertahap melalui kegagalan, penguatan simpul, penghubung, dan uji pertarungan. Ia bukan dantian kedua dan tidak langsung memiliki kapasitas seperti dantian lama.
+- Qian kembali menjelajahi Jianghu sebagai pendekar tanpa sekte. Revenge terhadap Luo Tian dan Lingjian berkembang bersamaan dengan konflik baru, bukan menjadi satu-satunya isi setiap bab.
+- Romance tragis hanya dimulai ketika Qian telah dewasa.
+- Shen Qingyuan tidak mati dalam turnamen. Nasibnya tetap terkait pengkhianatan/perang sekte di masa berikutnya, sesuai kebutuhan cerita dan pembangunan sebab-akibat.
+
+### Fase Pengembaraan dan Kebangkitan di Jianghu (dimulai Bab 321; rentang akhir fleksibel)
 
 Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada arc tambang/sekte.
 
@@ -395,14 +480,14 @@ Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada ar
 - **Shen Qingyuan mati dalam pengkhianatan/perang sekte** — kematian rival finalisnya menjadi bukti bahwa jianghu tidak berperasaan dan siapa pun bisa dijadikan tumbal.
 - Luo Tian dan bayang-bayang Sekte Lingjian sesekali muncul sebagai utang dendam yang belum lunas.
 
-### Fase Puncak Jianghu dan Pendakian Sembilan Lapis (rentang bab ditetapkan ulang)
+### Fase Puncak Jianghu dan Pendakian Sembilan Lapis (setelah fondasi kebangkitan; rentang ditetapkan berdasarkan perkembangan)
 
 - Qian mendaki Lapis 5 sampai Lapis 8 dengan cara yang menyimpang dari sekte mana pun. Setiap lapis mendapat ruang pengembangan yang cukup melalui perjalanan, perguruan, lawan kuat, wilayah berbahaya, dan pertarungan besar.
 - Pertarungan besar antar-sekte dan politik Kekaisaran Dacheng menguji garis moral anti-hero-nya.
 - Potongan-potongan ajaran Devan yang datang-pergi mulai terdengar seperti petunjuk tentang dunia di atas jianghu, bukan sekadar teknik bangkit.
 - Pembaca memahami pelan-pelan: napas terdegradasi yang menyelamatkan Qian bukan neigong — itu sisa dari ilmu langit.
 
-### Fase Puncak Wuxia & Transisi (rentang bab ditetapkan ulang)
+### Fase Puncak Wuxia & Transisi (mendekati Bab 1500 atau sesudahnya; tidak dipaksakan)
 
 - Qian mencapai **Lapis 9 Dian Feng — puncak wuxia** manusia fana.
 - Di puncak itu ia sadar batas jianghu bukan langit-langit dunia; ia baru menyentuh lantainya.
