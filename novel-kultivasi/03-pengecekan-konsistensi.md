@@ -288,3 +288,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada teknik bernama, qi tempur, penguasaan pedang, atau pengungkapan Meridian Tiga Arus.
 - [ ] Telapak kanan tetap dibatasi; latihan kaki tidak menjadi alasan untuk menganggap cedera telah pulih sepenuhnya.
 - [ ] Audit pembacaan internal Bab 12 tercatat di `45-audit-pembacaan-prosa-era2-bab12.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 18. Pemeriksaan tambahan prosa Era 2 — Bab 13
+
+- [ ] Bab 13 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian mencari pekerjaan internal karena ingin memperoleh uang yang dapat diaturnya sendiri; ini tidak boleh berubah menjadi ambisi kekayaan atau kekuatan yang terlalu dini.
+- [ ] Balai Tugas membatasi Qian pada pekerjaan dalam sekte karena ia baru menjadi murid luar dan belum memiliki pengalaman lapangan.
+- [ ] Tang mengambil pengantaran catatan persediaan ke Balai Perlengkapan untuk upah dan kepentingan memahami jalur pasokan yang terkait dengan keluarga dagangnya; ia bukan pendamping tetap Qian.
+- [ ] Pekerjaan Qian di gudang hanya memilah, menghitung, dan melaporkan perlengkapan latihan. Ia tidak mendadak menguasai keterampilan perbaikan.
+- [ ] Qian menggunakan tangan kiri untuk pekerjaan ringan, tidak mengangkat beban berat, dan tetap menghentikan tekanan ketika telapak kanan terasa tertarik.
+- [ ] Qian melakukan satu kesalahan penilaian terhadap perlengkapan kotor, lalu menerima koreksi; bakat pengamatan tidak dianggap sebagai pengetahuan otomatis.
+- [ ] Imbalan hanya beberapa keping perunggu; jangan menetapkan sistem poin, jenjang ekonomi, atau besaran upah lain tanpa kebutuhan dan konsistensi.
+- [ ] Pekerjaan ini bukan tugas lapangan. Qian belum memperoleh izin Gu Shouyuan untuk tugas luar berisiko.
+- [ ] Tidak ada teknik baru, qi tempur, kemajuan kultivasi, atau pengungkapan Meridian Tiga Arus.
+- [ ] Audit pembacaan internal Bab 13 tercatat di `46-audit-pembacaan-prosa-era2-bab13.md`; nilai model bukan pengganti uji pembaca manusia.
