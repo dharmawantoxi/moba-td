@@ -1,6 +1,6 @@
 # Rancangan Final Kerja Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: rancangan dramatik Era 1 selesai pada tingkat struktur dan sebab-akibat.** Ini bukan naskah prosa dan bukan target jumlah bab. Urutan unit dapat disesuaikan ketika ditulis, tetapi fungsi dramatik, hubungan sebab-akibat, batas kemampuan, dan hasil akhir di bawah menjadi acuan sampai ditemukan alasan kuat untuk merevisinya. Era 2 belum dibuka untuk redesain sebelum rancangan Era 1 ini disetujui dan diuji melalui penulisan adegan.
+> **Status: rancangan Era 1 dan draf lima bab pembuka telah diuji.** Draf prosa berakhir saat Qian resmi dibebaskan dan diterima sebagai murid luar. Hasil pembacaan independen terakhir 7,4/10; revisi besar struktur tidak direkomendasikan, tetapi draf tetap belum kanon dan menunggu persetujuan pengguna. Era 2 tetap tertutup sampai Era 1 disetujui.
 
 ## 1. Identitas dan tujuan era
 
@@ -286,7 +286,7 @@ Sebelum Era 1 dinyatakan lolos uji prosa, periksa:
 - [ ] Pembebasan tidak menyelesaikan semua ketidakadilan di Lingjian.
 - [ ] Akhir era memberi perubahan nyata dan dorongan alami menuju pendidikan bela diri Era 2.
 
-**Batas klaim:** rancangan struktur Era 1 ini selesai, tetapi belum ada klaim bahwa prosa Era 1 telah ditulis ulang atau lolos uji pembaca. Repository yang diperiksa hanya memuat naskah Bab 1 versi lama yang tidak sesuai dengan premis terbaru; belum ada naskah prosa baru untuk menilai kualitas kalimat, dialog, ritme, dan eksekusi adegan.
+**Batas klaim:** lima bab pembuka Era 1 telah ditulis, disunting, dan dibaca ulang secara independen. Hasilnya tercatat dalam `15-audit-prosa-era1.md`. Ini adalah draf kerja yang layak diajukan untuk persetujuan, bukan naskah kanon atau jaminan bahwa seluruh novel telah lolos audit. Era 1 pada tingkat draf pembuka berakhir dengan pembebasan dan penerimaan Qian sebagai murid luar; kelanjutan pendidikan resminya termasuk Era 2.
 
 
 ## 12. Hasil uji kelayakan struktur
