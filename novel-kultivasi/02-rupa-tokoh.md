@@ -243,3 +243,8 @@ Guo Yanchuan berusia sekitar 20 tahun, tinggi dan kurus berotot, kulitnya gelap 
 ### Catatan delegasi
 
 Turnamen regional diikuti tujuh delegasi: Sekte Lingjian, Sekte Yunjin, Perguruan Tombak Canghe, Perguruan Batu Sela, Balai Tongkat Beishan, Paviliun Rantai Luoying, dan Gerbang Hanyue. Nama, rupa, usia, watak, kemampuan, serta sumber pengetahuan tokoh di atas menjadi acuan sebelum naskah turnamen ditulis. Peserta lain boleh tetap menjadi tokoh latar selama tidak diberi peran penting atau pengetahuan yang belum ditetapkan.
+
+
+## Tetua Wei Jingshan — Penjaga Manual Inti
+
+Wei Jingshan berusia sekitar 63 tahun, bertubuh kurus dan tegak, dengan alis putih tebal, rambut kelabu yang disanggul rendah, serta bekas luka kecil di pangkal ibu jari kiri. Ia mengenakan jubah abu-abu tua tanpa hiasan mencolok dan membawa papan catatan kayu untuk memeriksa izin serta daftar pengunjung. Gerakannya hemat, suaranya datar, dan ia tidak mudah terpengaruh kedudukan keluarga atau popularitas murid. Sebagai penjaga Manual Inti, ia bertanggung jawab memastikan izin, waktu, bagian naskah, pendamping, dan pengembalian dicatat. Ia bukan pendekar terkuat Lingjian dan tidak memiliki kewenangan mengubah keputusan Pemimpin Sekte atau Dewan Tetua. Ia tewas ketika memergoki pencurian Manual Inti oleh Luo Tian pada Era 7; kematiannya harus memiliki sebab dan konsekuensi yang jelas.
