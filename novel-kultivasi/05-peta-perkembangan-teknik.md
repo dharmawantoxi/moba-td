@@ -130,6 +130,15 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 - **Pertahanan Alih Arus** dapat diadaptasi kembali, tetapi tidak lagi memakai pola lama. Ia harus menemukan cara menyalurkan tekanan ke jalur yang tersedia.
 - Kapasitas total tetap kecil; penggunaan beruntun mudah menghabiskan qi.
 
+### Lian Luo — Jaringan Penyangga (dicapai pada Bab 490)
+
+- Bab 451–468 menunjukkan kelemahan sambungan saat menerima getaran dan gangguan melalui kontak senjata. Qian belum dapat menjaga aliran saat bergerak.
+- Qian memahami batas Getar Nadi melalui pengamatan, keterangan pengangkut, dan penjelasan pandai besi tentang hantaran logam. Ia tidak menyalin teknik umum tersebut.
+- Bab 473–484: ia memperkuat sambungan dan menguji urutan perpindahan qi dari simpul pertama ke kedua lalu ketiga. Percobaan masih gagal saat gerakan mendadak.
+- Bab 487–489: rangkaian pendek dapat dipakai dalam pertarungan untuk memperkuat satu bagian tubuh secara bergantian. Gangguan lawan masih mengurangi aliran dan menyebabkan cedera.
+- Bab 490: Lian Luo tercapai karena tiga simpul terhubung dalam rangkaian pendek yang dapat diulang saat bergerak dan menghadapi gangguan sedang.
+- Kapasitas tetap rendah. Qian tidak dapat mengalirkan qi ke beberapa bagian tubuh secara bersamaan, tidak dapat melepaskan qi eksternal, dan tidak tahan terhadap gangguan berat.
+
 ### Fen Zhi — Jaringan Cabang
 
 - Distribusi qi ke bagian tubuh dan senjata menjadi lebih terarah.
