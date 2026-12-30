@@ -122,7 +122,7 @@ Mekanisme rinci telah dikembangkan dalam [dokumen Sirkulasi Pascadantian dan Kon
 
 ## 12. Konflik Jianghu Pertama: Sumpah Batu Hitam
 
-Rancangan konflik aktif pertama berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai menjadi pengawas pertukaran tawanan. Kedua kelompok sama-sama menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian. Gu Yan, mantan anggota Beiting dan saksi yang juga memiliki kesalahan, menjadi pusat perebutan kesaksian. Jia Mo merekrut Qian untuk mengantarkannya dengan imbalan jalur aman dan identitas sementara.
+Rancangan konflik aktif pertama berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai menjadi pengawas pertukaran tawanan. Kedua kelompok sama-sama menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian. Gu Yan, mantan anggota Beiting dan saksi yang juga memiliki kesalahan, menjadi pusat perebutan kesaksian. Jia Mo menjual identitas sementara kepada Qian, lalu membocorkan keberadaannya. Qian berpapasan dengan Gu Yan saat keduanya melarikan diri dari pengejar.
 
 Qian terlibat demi kepentingannya sendiri. Klan Wen ingin kesaksian menyalahkan Beiting; He Zhen dari Beiting ingin menggunakan saksi untuk menekan Klan Wen meski ia menyembunyikan dosa pihaknya sendiri; Zhu Ke dari Balai Sumpah lebih mengutamakan kelangsungan gencatan senjata daripada kebenaran; Jia Mo menjual informasi ke lebih dari satu pihak. Qian harus menilai tawaran dan motif berdasarkan apa yang ia lihat dan cari tahu, bukan pengetahuan mendadak.
 
