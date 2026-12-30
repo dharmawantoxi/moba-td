@@ -535,7 +535,31 @@ Di dekat rak, dua murid sedang membicarakan pembagian tempat latihan untuk pekan
 
 Qian mendengarkan tanpa ikut bicara.
 
-Ia belum tahu bagaimana pembagian itu akan memengaruhi dirinya. Ia hanya tahu bahwa kesalahan hari ini dapat membuatnya kehilangan kesempatan latihan yang lebih baik.
+Seorang pemuda berdiri di dekat papan jadwal. Tubuhnya tinggi dan ramping, rambutnya disanggul rapi, dan jubah murid luarnya bersih tanpa lipatan yang mengganggu. Sebuah tahi lalat kecil tampak di dekat ujung alis kirinya. Pedang kayu di tangannya memiliki gagang berlapis kulit merah tua.
+
+Ia membaca daftar kelompok, lalu menoleh kepada Han.
+
+“Pengajar, apakah pembagian tempat pekan depan mempertimbangkan hasil latihan hari ini?”
+
+“Ya. Kemampuan menjaga kendali dan keselamatan pasangan termasuk penilaian.”
+
+“Kalau begitu, murid yang belum dapat menggenggam pedang sebaiknya tidak mengambil tempat dalam kelompok berpasangan.”
+
+Ucapannya tidak keras, tetapi cukup jelas untuk didengar Qian. Pemuda itu tidak memandangnya lama. Ia kembali melihat papan jadwal.
+
+Han menjawab, “Penilaian dilakukan berdasarkan seluruh kemampuan murid, bukan satu kejadian. Namun, tidak seorang pun akan ditempatkan dalam latihan yang belum mampu ia jalani dengan aman.”
+
+Pemuda itu mengangguk. “Saya hanya ingin memastikan waktu latihan tidak terbuang.”
+
+“Nama?”
+
+“Xu Cheng.”
+
+Han mencatat nama itu pada papan. “Kamu akan mengikuti penilaian kelompok seperti yang lain.”
+
+Xu Cheng tidak membantah. Ia mengambil pedang latihannya dan berjalan menuju sisi halaman yang lain. Genggamannya rapat, tetapi pergelangan tangannya tetap lentur. Dua murid yang sedang berbicara segera memberi jalan ketika ia lewat.
+
+Qian belum tahu seberapa baik kemampuan Xu Cheng. Namun, ia telah mendengar alasan pemuda itu memperhatikan pembagian tempat latihan. Kegagalannya hari ini bukan hanya membuat Tang kehilangan waktu. Kegagalan itu dapat memengaruhi tempat latihan yang akan ia peroleh pekan depan.
 
 Tang mengangkat dua pedang kayu dan menyusunnya di rak. Ketika selesai, ia menoleh kepada Qian.
 
