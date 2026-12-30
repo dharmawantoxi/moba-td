@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–4 (Bab 1–180) telah disusun. Audit menemukan perlunya revisi terarah pada struktur Era 1–3 sebelum naskah ditulis ulang. Era 5 (Bab 181–210) telah memiliki arah kanon, tetapi rincian bab lengkap belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
+ > **Status: KANON PERANCANGAN** — Outline Era 1–4 (Bab 1–180) telah disusun. Outline Era 1 Bab 1–35 telah direvisi setelah audit dan diselaraskan dengan Bible serta panduan tokoh. Era 2 dan Era 3 masih menunggu revisi struktur sebelum penulisan ulang naskah. Era 5 (Bab 181–210) telah memiliki arah kanon, tetapi rincian bab lengkap belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
 
 ---
 
