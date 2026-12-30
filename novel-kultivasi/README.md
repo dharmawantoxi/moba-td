@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, dan dapat berkembang menuju **xianxia Sanskrit Saptaloka** ketika perjalanan dunia fana, konflik, dan build-up telah matang.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Lima arc Era 8 telah dirinci sampai Bab 530: Qian membangun tiga Simpul Inti, mencapai Lian Luo, lalu membentuk dua Simpul Cabang dan mencapai Fen Zhi tahap awal. Ia belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan belum dapat melepaskan qi eksternal. Audit build-up lintas Era 1–8 telah dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
+  > **Status: MATERI RANCANGAN REVISABLE** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Lima arc Era 8 telah dirinci sampai Bab 530: Qian membangun tiga Simpul Inti, mencapai Lian Luo, lalu membentuk dua Simpul Cabang dan mencapai Fen Zhi tahap awal. Ia belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan belum dapat melepaskan qi eksternal. Audit build-up lintas Era 1–8 telah dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
 
 ---
 
@@ -33,9 +33,12 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan gerbang kesinambungan Era 8 |
+| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit kesinambungan dan build-up lintas era yang sudah dirancang |
+| [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka, audit kualitas awal Era 1–8, risiko monoton, dan urutan kerja evaluasi ulang |
 
 ## Aturan penting proyek
+
+> Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
 
 1. **Era 1 kanon:** Bab 1–35 mengikuti roadmap terbaru. Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, tidak mengingat keluarga atau asal-usulnya, dan dibebaskan secara resmi sebagai murid luar pada Bab 35.
 2. **Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
@@ -80,7 +83,9 @@ Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat. Fokusnya adalah aks
 Era 7 telah diperluas dari 60 menjadi 70 bab (Bab 261–330). Luo Tian memperoleh akses lanjutan terbatas, merekrut Zhao Wenliang untuk manipulasi salinan administrasi dan Peng Lu untuk pengalihan patroli, lalu mencuri Manual Inti dan membunuh Wei Jingshan ketika aksinya terbongkar. Tuduhan terhadap Qian menggunakan bukti yang saling menguatkan secara semu tetapi tetap memiliki celah. Qian menyelidiki dan membantah, namun Pemimpin Sekte memilih melindungi putranya. Dantian Qian dihancurkan permanen pada Bab 322; ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai pada Bab 331. Bila penulisan naskah membutuhkan ruang lebih besar, rentang ini dapat diperpanjang lagi.
 
 
-## Prinsip tempo dan build-up
+## Prinsip tempo, build-up, dan revisi terbuka
+
+Tidak ada bagian cerita yang wajib dipertahankan hanya karena pernah disebut kanon. Kualitas cerita dan pengalaman pembaca lebih penting daripada keterikatan pada rancangan lama. Semua era, tokoh, konflik, teknik, hasil pertarungan, dan perkembangan kultivasi dapat direvisi setelah evaluasi dramatik.
 
 Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untuk peralihan Wuxia ke Xianxia. Era dan arc adalah alat bantu yang boleh diperpanjang, dipersingkat, dipecah, digabung, atau dirombak. Peristiwa besar harus menunggu motivasi, informasi, konflik, kemampuan, dan konsekuensi yang cukup. Novel berakhir ketika konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang layak, bukan ketika mencapai angka tertentu. Roadmap menjadi panduan yang terus diperbarui, bukan jadwal kaku.
 
