@@ -174,7 +174,7 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 ## 10. Alur Besar Terkunci
 
 1. **Era 1, Bab 1–35:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar bela diri dari pekerja tua, mengembangkan kemampuan memahami prinsip gerakan melalui pengamatan, diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada Bab 35.
-2. **Era 2, Bab 36–75:** Qian berkembang sebagai murid luar, menguasai teknik pedang Lingjian, memperdalam tenaga dalam, dan menghadapi persaingan serta konflik yang membuka dunia Jianghu lebih luas.
+2. **Era 2, Bab 36–75:** Qian menjalani pendidikan resmi sebagai murid luar, mempelajari dasar pedang Lingjian dan pengendalian qi, mengalami kekalahan duel pertamanya, mengembangkan rangkaian tiga langkah yang belum matang, lalu mengikuti misi pengawalan berbahaya dan tantangan antarsekte. Ia masuk daftar awal calon peserta Turnamen Tujuh Sekte, tetapi belum menjadi wakil resmi Lingjian. Rincian bab dan batas kesinambungan mengikuti roadmap.
 3. **Era 3, Bab 76–95:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh hadiah berupa akses manual/harta yang diinginkan Luo Tian.
 4. **Era 4, Bab 96–150:** Dendam Luo Tian tumbuh setelah turnamen. Ia membunuh Tetua Penjaga Manual ketika mencuri Manual Inti, lalu memfitnah Qian. Pemimpin sekte mengorbankan Qian. Dantian Qian dihancurkan sekitar Bab 100.
 5. Qian melarikan diri dalam keadaan terluka dengan Pedang Eksekusi bekas hukumannya. Dalam pelarian ia bertemu Xie San.
@@ -182,6 +182,19 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 7. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
 Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
+
+
+### Ketentuan Kanon Era 2
+
+- Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
+- Ia harus belajar dasar ilmu pedang Lingjian dan pengendalian tenaga dalam. Bakat pengamatannya terlihat dari kemampuan membaca prinsip, pola, jarak, irama, dan celah; bukan peniruan sempurna secara instan.
+- Kekalahan resmi pada Bab 44 merupakan bagian penting perkembangan. Pemahaman Qian belum dapat menggantikan kecepatan, kekuatan, kendali qi, dan pengalaman.
+- Rangkaian tiga langkah yang mulai terbentuk pada Bab 54 adalah pola percobaan pribadi: langkah menyamping, perubahan sudut, dan serangan balasan. Pola ini bukan teknik rahasia, bukan jurus matang, dan dapat dibaca atau dipatahkan lawan.
+- Pada misi pertama di luar sekte, Qian mengalami pertarungan yang tidak mengikuti aturan latihan. Ia mengambil keputusan pragmatis untuk mengamankan bahan dan jalur mundur ketika seorang anggota rombongan tertinggal. Keputusan itu menimbulkan pertentangan dan memperlihatkan sisi antihero-nya.
+- Qian mulai dikenal oleh sebagian pendekar luar, tetapi belum menjadi nama besar Jianghu. Pada akhir Bab 75 ia baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi Lingjian.
+- Pengajar Balai Pengajaran harus tegas dan adil; rival murid luar arogan dan memiliki hubungan keluarga dengan lingkungan sekte; seorang murid luar lain memperlakukannya dengan wajar tanpa langsung menjadi sahabat; murid tamu dari sekte lain membuka kontak eksternal. Nama dan rupa mereka belum dikunci.
+- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 3.
+- Jangan memaksakan kenaikan lapis kultivasi. Perkembangan Era 2 berfokus pada penguasaan dasar pedang, kendali qi, ketepatan langkah, kemampuan bertarung, dan pengalaman.
 
 ## 11. Xie San / Devan
 
