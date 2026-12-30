@@ -549,9 +549,9 @@ Qian tidak membantah.
 
 Qian menatap balutan di telapak tangannya. Ia tidak menemukan jawaban yang dapat mengubah apa yang telah dicatat.
 
-Deng mengambil kembali kayu yang sedang dihaluskan. "Jangan datang kepadaku untuk meminta aku membenarkan tindakanmu."
+Deng mengambil kembali kayu yang sedang dihaluskan. "Aku belum memutuskan apakah akan memberi keterangan. Jangan menganggap aku sudah memilih pihakmu."
 
-"Saya tidak meminta itu."
+"Saya tidak menganggap begitu."
 
 "Bagus."
 
@@ -563,7 +563,7 @@ Deng tidak menjawab segera.
 
 "Untuk menunjukkan bahwa aku masih bisa bekerja dengan tangan."
 
-Qian mengangguk. Ia ingin mengatakan bahwa ia tidak bermaksud merusak peluang itu. Namun kalimat tersebut tidak akan mengubah catatan yang sudah dibuat.
+Qian mengusap kain di pergelangan tangan kirinya. Ia ingin mengatakan bahwa ia tidak bermaksud merusak peluang itu. Namun kalimat tersebut tidak akan mengubah keterangan yang sudah dicatat.
 
 Ia pergi tanpa mengucapkan apa pun lagi.
 
@@ -716,7 +716,7 @@ Lelaki itu langsung menggeleng. "Tidak."
 
 "Namaku tidak perlu disebut agar Ma Zhen tahu siapa yang mengikat tanda itu. Aku tidak mau kehilangan pekerjaan."
 
-Qian mengangguk. Ia tidak meminta lebih.
+Ia menyimpan keterangan itu dan tidak meminta lebih.
 
 "Potongan ubi itu tetap milikmu," katanya.
 
@@ -760,7 +760,7 @@ Deng menarik simpul sampai rapat, lalu memotong sisa tali dengan pisau kecil. "A
 
 "Jangan minta aku mengulanginya."
 
-Qian mengangguk. Ia ingin menjelaskan bahwa ia hanya membutuhkan keterangan tentang perintah Ma Zhen, tetapi ia tahu penjelasan itu tidak mengubah cara Deng diperlakukan.
+Qian mengusap ujung balutan di telapak kanannya. Ia ingin menjelaskan bahwa ia hanya membutuhkan keterangan tentang perintah Ma Zhen, tetapi ia tahu penjelasan itu tidak mengubah cara Deng diperlakukan.
 
 Deng mengangkat keranjang dan mengujinya dengan satu tangan. "Pengurus gudang belum memberi jawaban tentang penempatanku."
 
@@ -774,15 +774,13 @@ Deng mengangkat keranjang dan mengujinya dengan satu tangan. "Pengurus gudang be
 
 Qian memandang tangan Deng yang mengikat tali. Jari-jari lelaki itu masih cekatan. Ia dapat memperbaiki keranjang tanpa mengangkat beban berat, tetapi lututnya tidak akan tahan jika terus dipaksa mendorong kereta.
 
-"Kalau Anda memberi keterangan, penilaian itu mungkin lebih buruk."
+"Kalau Anda memberi keterangan, Ma Zhen mungkin menahan penilaian kerja Anda."
 
-"Ya."
+"Dia sudah bisa melakukannya tanpa menunggu kesaksianku."
 
-"Kalau Anda tidak memberi keterangan, catatan Ma Zhen tetap berdiri."
+Qian melihat simpul yang baru saja diperbaiki Deng. "Kalau Anda tidak bersaksi, saya tetap harus menghadapi catatan itu sendiri."
 
-"Ya."
-
-Deng meletakkan keranjang. "Aku belum memutuskan."
+Deng meletakkan keranjang. "Itu urusanmu. Aku akan memutuskan sendiri apakah keteranganku perlu diberikan."
 
 Qian tidak memaksa. Ia pergi sebelum percakapan berubah menjadi pertengkaran lain.
 
@@ -2447,39 +2445,6 @@ Qian menutup mulut.
 
 Deng berjalan menuju halaman belakang. Qian membiarkannya pergi.
 
-Di ruang pencatatan, petugas mengirim salinan ringkasan kepada Balai Pengajaran. Laporan itu menyebut bahwa kerusakan perlengkapan bukan semata-mata akibat tindakan Qian. Perintah Ma Zhen dan pengabaian tanda pemeriksaan menjadi bagian dari perkara.
-
-Han Zhenyu menerima salinan itu pada sore hari. Ia membawanya kepada Gu Shouyuan.
-
-Gu membaca ringkasan tersebut sampai selesai.
-
-"Ma Zhen mengetahui tali telah ditandai," kata Han.
-
-"Dan Qian mengakui ganjalnya terlalu tinggi."
-
-"Benar."
-
-"Kesaksian Deng tidak membebaskan Qian dari kesalahan. Namun ia menguatkan bahwa Ma Zhen mengabaikan peringatan."
-
-Han mengangguk.
-
-Gu meletakkan laporan. "Sekarang kita memiliki dasar untuk menilai apakah pengawas itu menyalahgunakan wewenang. Namun jangan mencampur perkara ini dengan kemampuan Qian."
-
-"Apakah Tetua akan mengajukan pembebasan?"
-
-"Belum."
-
-Gu menatap halaman latihan di luar jendela. "Kita harus tahu apakah anak itu memiliki dasar untuk belajar, dan apakah rekomendasi yang kuberikan dapat dipertanggungjawabkan. Satu ujian pengamatan belum cukup."
-
-Han menerima laporan itu kembali.
-
-Di luar, Qian sedang berjalan menuju tempat tinggal pekerja. Ia tidak tahu bahwa ringkasan pemeriksaan telah sampai ke Balai Pengajaran. Ia hanya tahu Deng telah mengatakan kebenaran dengan caranya sendiri, dan bahwa Ma Zhen tidak lagi dapat menyatakan tali itu tidak pernah diperingatkan.
-
-Namun ia belum bebas.
-
-Ma Zhen masih mengawasi pekerjaan. Sistem yang membiarkan seorang pengawas menentukan jatah dan hukuman masih berdiri. Dan Gu Shouyuan belum memutuskan apakah ia bersedia mempertaruhkan kedudukannya untuk seorang budak.
-
-
 ### Harga Tenaga Kerja
 
 Gu Shouyuan membaca ringkasan pemeriksaan untuk kedua kalinya.
@@ -2502,11 +2467,11 @@ Gu meletakkan laporan. "Tidak ada satu pihak yang sepenuhnya bebas dari kesalaha
 
 Han mengangguk. "Namun Qian tidak seharusnya dipukul karena menolak mengubah keterangannya."
 
-"Itu perkara lain. Balai Disiplin akan menilai pemukulan dan pelanggaran murid luar. Balai Urusan Dalam harus menilai penyalahgunaan wewenang Ma Zhen."
+"Itu perkara lain. Balai Disiplin akan menilai pemukulan dan pelanggaran aturan sekte. Balai Urusan Dalam harus menilai penyalahgunaan wewenang Ma Zhen."
 
 "Apakah Tetua akan mengajukan pembebasan Qian?"
 
-Gu tidak segera menjawab. Ia memandang halaman latihan melalui jendela. Beberapa murid sedang mengulang gerakan dasar dengan pedang kayu. Seorang pengajar berjalan di antara mereka, membetulkan jarak kaki dan posisi tangan.
+Gu memandang halaman latihan melalui jendela. Beberapa murid sedang mengulang gerakan dasar dengan pedang kayu. Seorang pengajar berjalan di antara mereka, membetulkan jarak kaki dan posisi tangan.
 
 "Jika Qian tetap menjadi budak, apa yang akan terjadi setelah perkara ini selesai?" tanya Gu.
 
