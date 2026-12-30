@@ -311,3 +311,20 @@ Pemeriksaan akhir menemukan benturan nama: pekerja tua yang membantu Qian pada E
 **Putusan akhir pembaca:** lima bab pembuka membentuk satu lengkung dramatik lengkap dari kehidupan budak sampai kebebasan dan penerimaan sebagai murid luar. Saya tidak merekomendasikan menambah bab atau adegan latihan setelah penerimaan hanya untuk memperpanjang Era 1. Pendidikan pedang resmi dan pengalaman sebagai murid luar adalah perkembangan Era 2.
 
 **Status proyek:** draf pembuka Era 1 selesai untuk diajukan kepada pengguna; belum kanon dan belum disetujui. Era 2 tidak dibuka dalam pembaruan ini. Kelanjutan hanya dimulai setelah persetujuan Era 1.
+
+
+## 15. Audit struktural ulang — putusan sebelumnya disisihkan
+
+Pembacaan ulang yang lebih ketat menunjukkan bahwa putusan sebelumnya terlalu cepat menyatakan tidak perlu membongkar struktur. Nilai 7,4/10 adalah penilaian sementara atas prototipe lima bab, bukan bukti bahwa Era 1 telah mencapai standar tinggi. Audit terbaru menemukan pemadatan dramatik: kehidupan Qian, hubungan dengan Deng Shun, perkembangan konflik Ma Zhen, pengenalan bakat, pengalaman bela diri, pemeriksaan, pembebasan, dan penerimaan murid berlangsung terlalu rapat.
+
+Kelemahan yang belum terselesaikan:
+- Deng Shun belum memiliki tujuan pribadi yang cukup terlihat di luar hubungannya dengan Qian.
+- Qian belum membuat pilihan moral abu-abu yang berbiaya dan meninggalkan akibat; ia masih terutama seorang penyintas yang berhati-hati.
+- Bakat pengamatan masih tampak sebagai kecermatan umum, belum sebagai pola khas membaca perpindahan beban dan urutan sebab-akibat gerak.
+- Pengalaman martial arts fantasy terlalu sedikit dibandingkan porsi drama kerja dan administrasi.
+- Proses pembebasan memiliki sebab-akibat, tetapi build-up emosional dan sosialnya belum cukup lama.
+- Akhir Era 1 terlalu bertumpu pada perubahan status dan dokumen, belum cukup pada pilihan batin dan janji konflik berikutnya.
+
+Ada pula satu ketidaksesuaian: beberapa rancangan menyebut Qian memiliki kesadaran awal terhadap qi, sedangkan prosa belum menunjukkan pengalaman yang membuat kesadaran itu sah. Sampai adegan tersebut ditulis, status Qian harus dianggap hanya menyaksikan fenomena tenaga dalam dari luar; jangan menyatakan ia telah merasakan atau mengenali qi di tubuhnya.
+
+**Putusan terbaru:** lima bab dipertahankan sebagai prototipe dan bank adegan, bukan naskah final Era 1. Struktur perlu dirancang ulang sebelum penyuntingan kalimat berikutnya. Rincian temuan dan arah kerja ada di 16-audit-kritis-dan-redesain-struktural-era1.md. Era 2 tetap tertutup.
