@@ -165,6 +165,17 @@ Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Keg
 
 **Larangan kesinambungan:** jangan menganggap tiga simpul otomatis merupakan tiga Simpul Inti; jangan menetapkan lokasi anatomi rinci sebelum rancangan mekanisme diselesaikan; jangan menyamakan jalur sementara dengan jaringan penyangga matang; jangan membuat Qian mampu melepaskan qi eksternal pada tahap ini.
 
+### 5.2C Perkembangan Lian Luo (Bab 451–490)
+
+- Bab 451–460: Qian menghadapi teknik yang mengganggu aliran qi melalui kontak. Ia belum memiliki cara mempertahankan sambungan ketika jalurnya menerima getaran.
+- Bab 461–468: gangguan dalam konflik di pos lintasan memutus aliran antara simpul dan membuat Qian harus mundur. Ia belum dapat mengalirkan qi melalui tiga simpul secara berurutan.
+- Bab 469–474: Qian memahami syarat teknik lawan melalui pertarungan, informasi pengangkut, dan penjelasan pandai besi tentang hantaran logam. Ia tidak mempelajari atau menyalin Getar Nadi.
+- Bab 475–489: Qian menguji ulang sambungan, mengatur urutan perpindahan qi, menghindari kontak langsung, dan menghadapi Jiang Huai. Kemenangan harus disertai luka dan biaya pemulihan.
+- Bab 490: tiga simpul terhubung dalam rangkaian pendek yang dapat diulang saat Qian bergerak dan menghadapi gangguan sedang. Inilah awal Lian Luo.
+- Lian Luo pada tahap awal tidak berarti jaringan luas atau kapasitas besar. Qian hanya memindahkan qi secara berurutan dan memperkuat satu bagian tubuh pada satu waktu. Gangguan berat tetap dapat memutus jaringan.
+
+**Batas Lian Luo awal:** tidak ada pembagian qi simultan ke beberapa bagian tubuh, tidak ada pengaliran qi eksternal, tidak ada 18 simpul, dan tidak ada ketahanan terhadap semua teknik pengganggu. Qian belum mencapai Fen Zhi.
+
 ### 5.3 Enam Jenjang Kematangan Jaringan
 
 Enam jenjang berikut adalah tingkat kematangan sistem pribadi Qian, bukan tingkatan kultivasi umum.
