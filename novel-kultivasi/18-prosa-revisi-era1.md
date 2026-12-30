@@ -3064,10 +3064,20 @@ Qian berjalan menuju tempat murid luar. Di sepanjang jalan, ia melewati halaman 
 
 Ia berhenti sebentar di tepi halaman.
 
-Dulu ia hanya dapat melihat dari jalur pekerja. Sekarang ia memiliki tanda yang memberinya hak berdiri di dalam barisan latihan. Namun telapak kanannya masih terluka, tubuhnya belum terlatih, dan ia belum menguasai satu pun jurus pedang.
+Dulu ia hanya dapat melihat latihan dari jalur pekerja. Sekarang ia memiliki tanda yang memberinya hak berdiri di dalam barisan, meskipun telapak kanannya masih terluka dan ia belum menguasai satu pun jurus pedang.
 
-Ia memasukkan tanda kayu ke dalam pakaian dan melanjutkan langkah menuju tempat tinggal murid luar.
+Ia melanjutkan langkah menuju tempat tinggal murid luar. Di pintu masuk, seorang penjaga meminta tanda kayunya. Penjaga itu memeriksa ukiran lambang Lingjian, lalu mencocokkan nama pada daftar.
 
-Ia telah memperoleh kebebasan dan hak untuk memulai.
+"Chen Qian. Murid luar tingkat rendah."
 
-Belum ada hal lain yang dijamin.
+Penjaga mengembalikan tanda itu. "Tempatmu di bangunan barat. Pengajaran dimulai besok."
+
+Qian menerima tanda tersebut dengan tangan kiri. Penjaga tidak menanyakan kelompok kerja atau nama pengawasnya. Ia hanya menunjukkan pintu yang harus dimasuki.
+
+Di dalam, ranjang-ranjang kayu tersusun dalam satu ruangan panjang. Tidak ada tempat khusus untuknya. Ia akan tinggal bersama murid luar lain, mengikuti jadwal yang sama, dan memulai dari pelajaran dasar.
+
+Qian memasukkan tanda itu ke balik bajunya. Telapak kanannya masih dibalut. Tubuhnya belum terlatih. Ia belum memiliki jurus yang dapat dipakai untuk melindungi diri.
+
+Namun untuk pertama kalinya, tempat tidurnya tidak ditentukan oleh daftar tenaga kerja.
+
+Ia telah bebas dan mendapat hak untuk memulai. Itu belum menjamin apa pun setelahnya.
