@@ -2,7 +2,7 @@
 
 > **Status revisable:** sistem, jenjang, jumlah simpul, nama teknik, batas kemampuan, dan kronologi perkembangan adalah rancangan kerja. Jangan memaksa plot mengikuti sistem. Sistem boleh disederhanakan, diubah, atau dibangun ulang bila justru membuat pertarungan repetitif atau perkembangan Qian terasa seperti menaikkan level.
 
-Dokumen pendamping Bible kerja *Langit Kedua*. Bagian sistem pascadantian di bawah ini memuat rancangan lama yang **telah ditarik dari jalur aktif**: 18 simpul, enam jenjang, dan kronologi Kai Xuan–Fen Zhi tidak boleh digunakan sebagai kesinambungan aktif. Arah pengganti yang sedang diuji adalah Sirkulasi Tanpa Pusat dalam `08-redesain-era8.md`. Sistem pra-dantian tetap menjadi acuan sementara dan seluruhnya dapat direvisi.
+Dokumen pendamping Bible kerja *Langit Kedua*. Bagian sistem pascadantian di bawah ini memuat rancangan lama yang **telah ditarik dari jalur aktif**: 18 simpul, enam jenjang, dan kronologi Kai Xuan–Fen Zhi tidak boleh digunakan sebagai kesinambungan aktif. Arah pengganti yang sedang diuji adalah Sirkulasi Tanpa Pusat dalam `08-redesain-era8.md`. Seluruh bagian lama di bawah ini hanya arsip konsep, bukan instruksi penulisan aktif. Sistem pra-dantian tetap menjadi acuan sementara dan seluruhnya dapat direvisi.
 
 ---
 
