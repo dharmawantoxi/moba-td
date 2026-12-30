@@ -107,6 +107,8 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 
 ### Tahap 0 — Bertahan dan Menjaga Meridian
 
+**Penempatan cerita:** Era 8 pembuka, Bab 331–370. Qian tidak memiliki qi yang dapat digunakan, belum membentuk Simpul Arus, dan hanya mengandalkan tubuh, pedang fisik, medan, serta taktik. Perawatan tabib menjaga meridian yang rusak agar tidak memburuk; percobaan napas awal gagal dan menimbulkan aliran balik. Jangan menulis Penjagaan Simpul atau teknik jaringan pada tahap ini.
+
 - Tidak ada penggunaan qi untuk bertarung.
 - Fokus pada menjaga meridian agar kerusakan tidak meluas, pemulihan tubuh, dan mempelajari kondisi barunya.
 - Pedang hanya digunakan dengan kemampuan fisik yang tersisa. Qian dapat bertahan melalui pengalaman, taktik, dan alat, tetapi bukan dengan jurus qi.
