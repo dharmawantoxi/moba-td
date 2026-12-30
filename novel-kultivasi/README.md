@@ -47,8 +47,8 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`17-peta-urutan-adegan-terperinci-era1.md`](./17-peta-urutan-adegan-terperinci-era1.md) | Urutan dramatik Era 1 yang terperinci: tujuan tokoh, pilihan berbiaya, bakat pengamatan, martial arts fantasy, dan rantai sebab-akibat |
 | [`18-prosa-revisi-era1.md`](./18-prosa-revisi-era1.md) | Draf prosa penulisan ulang Era 1; saat ini memuat tujuh bab kerja utuh, belum kanon |
 | [`19-audit-prosa-revisi-era1.md`](./19-audit-prosa-revisi-era1.md) | Audit editorial Bab 1 versi penulisan ulang |
-| [`20-audit-prosa-revisi-era1-bab2.md`](./20-audit-prosa-revisi-era1-bab2.md) | Audit editorial Bab 2 versi penulisan ulang |
-| [`21-audit-prosa-revisi-era1-bab3.md`](./21-audit-prosa-revisi-era1-bab3.md) | Audit editorial Bab 3 versi penulisan ulang |
+| [`20-audit-prosa-revisi-era1-bab2.md`](./20-audit-prosa-revisi-era1-bab2.md) | Snapshot audit Bab 2 sebelum penyuntingan dialog terbaru |
+| [`21-audit-prosa-revisi-era1-bab3.md`](./21-audit-prosa-revisi-era1-bab3.md) | Snapshot audit Bab 3 sebelum penyuntingan dialog terbaru |
 | [`22-audit-prosa-revisi-era1-bab4.md`](./22-audit-prosa-revisi-era1-bab4.md) | Audit editorial Bab 4 versi penulisan ulang |
 | [`23-audit-prosa-revisi-era1-bab5.md`](./23-audit-prosa-revisi-era1-bab5.md) | Audit editorial Bab 5 versi penulisan ulang |
 | [`24-audit-prosa-revisi-era1-bab6.md`](./24-audit-prosa-revisi-era1-bab6.md) | Audit editorial Bab 6 versi penulisan ulang |
@@ -57,7 +57,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`27-audit-prosa-revisi-era1-bab9.md`](./27-audit-prosa-revisi-era1-bab9.md) | Audit editorial Bab 9 versi penulisan ulang |
 | [`28-audit-prosa-revisi-era1-bab10.md`](./28-audit-prosa-revisi-era1-bab10.md) | Audit editorial Bab 10 versi penulisan ulang |
 | [`29-audit-kesatuan-prosa-era1.md`](./29-audit-kesatuan-prosa-era1.md) | Audit historis kesatuan sepuluh unit awal dan penggabungan batas bab |
-| [`30-audit-prosa-revisi-era1-bab6.md`](./30-audit-prosa-revisi-era1-bab6.md) | Audit editorial Bab 6: kesaksian, pemeriksaan, dan pengajuan pembebasan |
+| [`30-audit-prosa-revisi-era1-bab6.md`](./30-audit-prosa-revisi-era1-bab6.md) | Snapshot audit Bab 6 sebelum penghapusan deliberasi Gu–Han yang berulang |
 | [`31-audit-prosa-revisi-era1-bab7.md`](./31-audit-prosa-revisi-era1-bab7.md) | Audit editorial Bab 7: keputusan Dewan, pembebasan, dan penerimaan murid luar |
 | [`32-audit-kesatuan-final-era1-tujuh-bab.md`](./32-audit-kesatuan-final-era1-tujuh-bab.md) | Audit kesatuan tujuh bab dan daftar revisi wajib yang kini telah diterapkan |
 | [`33-audit-bahasa-dan-kontinuitas-mikro-era1.md`](./33-audit-bahasa-dan-kontinuitas-mikro-era1.md) | Audit urutan waktu, cedera, tokoh, kata ganti, pilihan istilah, dan repetisi gestur |
