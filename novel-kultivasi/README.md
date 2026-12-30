@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, dan dapat berkembang menuju **xianxia Sanskrit Saptaloka** ketika perjalanan dunia fana, konflik, dan build-up telah matang.
 >
-> **Status: MATERI RANCANGAN REVISABLE** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai setelah Qian bertemu Xie San pada Bab 330. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian juga sedang dievaluasi ulang. Arah pengganti tercatat di `08-redesain-era8.md`; outline bab baru belum ditetapkan. Audit dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama belum menjadi versi aktif karena berbeda dari premis kerja terbaru; naskah itu tetap dapat dipakai sebagai bahan jika kelak ada alasan kreatif untuk mengambil kembali unsurnya.
+> **Status: MATERI RANCANGAN REVISABLE** — Outline Era 1–7 (Bab 1–330) telah disusun dan direvisi melalui audit kesinambungan. Era 8 dimulai setelah Qian bertemu Xie San pada Bab 330. Outline lama Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian telah ditarik dari jalur aktif. Arah pengganti adalah Sirkulasi Tanpa Pusat; konflik Jianghu pertama dirancang sebagai Sumpah Batu Hitam di Kota Yanshui. Mekanisme dan pihak-pihak konflik tercatat di `09-sirkulasi-dan-konflik-jianghu.md`. Outline bab baru belum ditetapkan. Audit dilakukan pada tingkat rancangan dan dokumen; seluruh naskah prosa belum dianggap selesai atau otomatis lolos audit. Target jumlah bab dan jadwal transisi genre telah dihapus. Naskah Bab 1 lama belum menjadi versi aktif karena berbeda dari premis kerja terbaru; naskah itu tetap dapat dipakai sebagai bahan jika kelak ada alasan kreatif untuk mengambil kembali unsurnya.
 
 ---
 
@@ -35,7 +35,8 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
 | [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit kesinambungan dan build-up lintas era yang sudah dirancang |
 | [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka dan audit kualitas lintas era |
-| [`08-redesain-era8.md`](./08-redesain-era8.md) | Audit rinci Bab 331–530 dan rancangan arah Era 8 baru |
+| [`08-redesain-era8.md`](./08-redesain-era8.md) | Audit rinci Bab 331–530 dan arah Era 8 baru |
+| [`09-sirkulasi-dan-konflik-jianghu.md`](./09-sirkulasi-dan-konflik-jianghu.md) | Mekanisme Sirkulasi Tanpa Pusat dan konflik Jianghu pertama: Sumpah Batu Hitam |
 
 ## Aturan penting proyek
 
