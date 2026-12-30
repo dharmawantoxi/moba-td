@@ -252,3 +252,14 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Bakat pengamatan Qian telah menunjukkan pola dan batas, tetapi belum menghasilkan teknik pribadi. Pengembangan berikutnya harus melalui pengalaman, percobaan, kesalahan, dan konsekuensi.
 - [ ] Penutup Era 1 tidak berarti Qian memaafkan Lingjian, mencintai sekte, atau ingin menjadi yang terkuat.
 - [ ] Putusan pembaca Era 1 terdapat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`; audit dan putusan struktur Era 2 terdapat di `38-audit-dan-redesain-struktural-era2.md` serta `40-putusan-audit-struktur-era2.md`.
+
+## 15. Pemeriksaan tambahan prosa Era 2 — Bab 8–10
+
+- [ ] Draf aktif Bab 8–10 berada di `41-prosa-pembuka-era2.md`; seluruhnya masih draf kerja dan belum kanon.
+- [ ] Bab 8 memperkenalkan rutinitas murid luar dan kurikulum resmi Tiga Belas Tebasan Dasar tanpa memberi Qian penguasaan instan.
+- [ ] Bab 9: latihan berpasangan gagal karena Qian bereaksi terlalu dini, salah membaca perubahan gerak Tang, dan memakai tangan kanan yang belum pulih; Tang juga mendapat koreksi atas kendali serangannya.
+- [ ] Bab 10: konflik Xu Cheng berpusat pada akses kelompok dan waktu latihan, bukan penghinaan berulang atau duel yang dipaksakan.
+- [ ] Evaluasi Bab 10 menguji kestabilan pijakan, waktu reaksi terhadap serangan yang benar-benar dimulai, pengendalian jarak, dan penghentian gerak; Qian tidak memenangkan penilaian.
+- [ ] Setelah Bab 10, Qian ditempatkan pada latihan individu tanpa senjata sampai tabib mengizinkan penggunaan pedang dan penilaian ulang dilakukan.
+- [ ] Xu memperoleh akses kelompok lebih maju melalui hasil penilaian; Tang tetap memiliki sasaran latihan sendiri dan tidak otomatis menjadi pasangan tetap Qian.
+- [ ] Audit pembacaan internal Bab 10 terdapat di `43-audit-pembacaan-prosa-era2-bab10.md`; penilaian model bukan pengganti uji pembaca manusia.
