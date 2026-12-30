@@ -37,21 +37,23 @@ Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantia
 
 **Hasil Era 1:** fondasi tubuh, pengamatan, dan satu-dua rangkaian gerak spontan. Tidak ada teknik bernama milik Qian.
 
-## Era 2 — Jalan Pedang dan Darah (Bab 36–75)
+## Era 2 — Jalan Pedang dan Darah
 
-**Keadaan Qian:** murid luar yang baru memperoleh hak latihan resmi. Ia mempelajari ilmu pedang Lingjian dan dasar tenaga dalam. Tubuh, kendali senjata, serta qi belum sejalan dengan pemahamannya.
+**Keadaan Qian:** murid luar yang baru memperoleh hak latihan resmi. Ia belum menguasai pedang, kendali qi masih awal, dan luka telapak kanan membatasi genggaman.
 
-| Tahap cerita | Perkembangan | Sumber dan batas |
+| Rangkaian | Perkembangan | Sumber dan batas |
 |---|---|---|
-| Bab 36–42 | Mempelajari bentuk dasar pedang dan **Tiga Belas Tebasan Dasar** sebagai kurikulum Lingjian. | Teknik ini milik jalur pengajaran Lingjian. Qian mempelajarinya secara sah, tetapi tidak langsung menguasainya. |
-| Bab 43–50 | Kekalahan dan ujian memaksanya memperbaiki pijakan, jarak, kekuatan, dan ketepatan. | Jangan membuat Qian menang hanya karena menemukan satu celah. |
-| Bab 51–55 | Menghadapi tongkat dan mencoba menyusun rangkaian tiga langkah: perubahan sudut, pancingan respons, dan serangan balasan. | Rangkaian ini masih adaptasi pribadi dari dasar umum dan latihan Lingjian; belum menjadi jurus matang atau teknik rahasia. |
-| Bab 56–64 | Pertarungan luar sekte memperlihatkan bahwa aturan duel tidak selalu berlaku di Jianghu. Ia memakai medan, kerja sama terbatas, dan pembacaan posisi. | Kemenangan tidak berarti ia menguasai teknik lawan atau memahami seluruh alirannya. |
-| Bab 65–75 | Mengubah rangkaian tiga langkah saat menghadapi gaya pedang lain. Ia mendapat kesempatan mengikuti jalur seleksi, bukan otomatis menjadi wakil. | Teknik masih belum memiliki bentuk stabil. Qian belum mempunyai reputasi besar atau aliran pribadi. |
+| Memasuki barisan | Mempelajari dasar pedang Lingjian dan Tiga Belas Tebasan Dasar melalui pengajaran resmi. | Materi ini adalah kurikulum murid luar Lingjian, bukan teknik rahasia. Qian mengingat urutan lebih cepat daripada kemampuannya mengeksekusi. |
+| Kekalahan dan batas tubuh | Kekalahan dari Xu Cheng, latihan berpasangan, latihan jarak senjata, dan evaluasi memaksanya memperbaiki pijakan, jarak, kekuatan, serta kendali bilah. | Jangan membuat Qian menang hanya karena menemukan satu celah. Luka telapak kanan tetap membatasi genggaman dan latihan panjang. |
+| Metode qi Lingjian | Qian mulai mengumpulkan dan mengarahkan qi melalui metode resmi. Respons aliran sesekali tidak seragam. | Pengajar menganggap kendalinya belum matang. Tidak ada yang mengidentifikasi Jaringan Meridian Tiga Arus atau mengizinkannya mengubah metode sendiri. |
+| Prototipe rangkaian | Qian menyusun tiga tahap gerak: menguji garis serang, mengubah sudut atau tempo, lalu menyerang celah yang benar-benar terbuka. | Ini adaptasi pribadi dari dasar umum dan latihan Lingjian, belum menjadi jurus bernama atau teknik rahasia. Rangkaian dapat gagal jika lawan tidak mengikuti respons yang diharapkan. |
+| Tugas lapangan pertama | Qian ikut pemeriksaan pos isyarat atau pencarian kurir yang hilang. Ia menghadapi bahaya nyata, keputusan mundur, dan akibat yang tidak disukai semua pihak. | Bukan pengawalan kargo; pengawalan menuju Qinghe menjadi pembuka Era 3. Qian bukan pemimpin misi dan tidak menang sendiri. |
+| Pertukaran Yunjin | Qian menghadapi gaya pedang dengan perubahan irama dan jangkauan. Ia kalah dalam uji tanding dan membuat kesalahan dalam simulasi kelompok. | Pei Zhaolin mengungguli Qian. Pertukaran bukan turnamen kecil dan tidak memberi reputasi besar atau persahabatan instan. |
 
-**Hasil Era 2:** dasar resmi Lingjian, pengalaman menghadapi senjata dan situasi nyata, serta prototipe rangkaian tiga langkah. Teknik Lingjian tetap diakui sebagai ilmu yang ia pelajari dari sekte.
+**Hasil Era 2:** dasar resmi Lingjian, kendali qi tingkat awal, pengalaman menghadapi bahaya lapangan, dan prototipe rangkaian tiga tahap tanpa nama. Qian belum memiliki teknik pribadi matang, belum memahami struktur meridiannya, belum menjadi wakil turnamen, dan belum memiliki reputasi besar.
 
-## Era 3 — Menjelajahi Jianghu (Bab 76–120)
+
+## Era 3 — Menjelajahi Jianghu
 
 **Keadaan Qian:** telah menguasai dasar pedang Lingjian, mengalami duel dan misi hidup-mati, serta memiliki prototipe tiga langkah dari Era 2. Ia belum memahami Jaringan Meridian Tiga Arus dan belum mengembangkan Sirkulasi Tiga Arus.
 
