@@ -4,7 +4,7 @@
 
 ## 1. Putusan umum
 
-**Rancangan Era 1 layak dipakai sebagai rancangan final kerja setelah hubungan sebab-akibat berikut diperjelas.** Konflik utama sudah menyatu dan tidak lagi bergantung pada rangkaian latihan berulang. Namun kualitas prosa dan daya tarik aktual belum dapat dinilai sebelum naskah baru ditulis.
+**Rancangan Era 1 layak dipakai sebagai rancangan final kerja setelah hubungan sebab-akibat berikut diperjelas.** Konflik utama sudah menyatu dan tidak lagi bergantung pada rangkaian latihan berulang. Kualitas prosa dan daya tarik aktual kemudian diuji melalui lima bab pembuka; hasilnya dicatat dalam `15-audit-prosa-era1.md`.
 
 Titik yang wajib dijaga:
 - kecelakaan kerja harus konkret;
@@ -132,3 +132,9 @@ Jika dua adegan berturut-turut hanya mengulang pertanyaan yang sama tanpa memper
 | Daya tarik pembaca aktual | Belum dapat dipastikan tanpa membaca naskah prosa |
 
 **Kesimpulan:** struktur Era 1 dapat dipakai sebagai rancangan final kerja. Ini bukan jaminan bahwa prosa otomatis menarik. Pengujian berikutnya adalah penulisan ulang pembuka dan adegan kunci, bukan redesain Era 2.
+
+## 7. Hasil pengujian melalui prosa
+
+Lima bab pembuka telah ditulis dan diperiksa lintas bab. Pembacaan independen terakhir memberi nilai kerja **7,4/10**. Struktur sebab-akibat terbukti dapat dijalankan dalam prosa: kecelakaan, tuduhan, pencarian saksi, bentrokan, laporan, pemeriksaan, pembebasan, dan penerimaan murid luar memiliki jalur yang terbaca.
+
+Hasil ini tidak berarti semua kalimat final atau draf telah menjadi kanon. Draf masih menunggu persetujuan pengguna. Kelanjutan setelah penerimaan sebagai murid luar—pendidikan pedang resmi, latihan, dan tugas murid—merupakan wilayah Era 2 dan tidak dimulai sebelum Era 1 disetujui.
