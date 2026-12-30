@@ -269,3 +269,10 @@ Peng Lu berusia sekitar 38 tahun. Ia memimpin satu regu patroli koridor di area 
 ### Catatan kesinambungan tokoh
 
 Zhao Wenliang dan Peng Lu tidak menguasai seluruh sistem keamanan. Peran mereka terbatas dan berbeda: Zhao memanipulasi dokumen salinan, Peng Lu mengalihkan patroli serta memberikan kesaksian palsu. Keduanya tidak memiliki akses mandiri ke ruang naskah. Luo tetap menjadi pelaku utama pencurian dan pembunuhan. Wei Jingshan mengetahui pelanggaran Luo dan dibunuh ketika hendak memanggil penjaga.
+
+
+## Bai Shulan — Tabib Keliling Era 8
+
+**Perempuan berusia sekitar lima puluh tahun, bertubuh pendek dan kuat, rambut kelabu disanggul rendah, serta bekas luka bakar di lengan kiri.**
+
+Bai Shulan berpindah dari satu kota kecil ke kota lain untuk merawat luka, gangguan tenaga dalam, dan kerusakan meridian. Ia menggunakan jarum perak, ramuan, serta tenaga dalamnya sendiri untuk menstabilkan jalur yang masih dapat ditangani. Ia bukan pendekar besar dan tidak memiliki kemampuan mengembalikan dantian yang telah dihancurkan. Sikapnya tegas, menghitung biaya sebelum merawat, dan tidak mudah tergerak oleh kisah sedih. Ia dapat mengenali kerusakan yang terlihat melalui pemeriksaan, tetapi tidak mengetahui nama atau sejarah Jaringan Meridian Tiga Arus milik Qian. Ia hanya memberi catatan pengobatan yang terbatas, bukan metode kultivasi lengkap.
