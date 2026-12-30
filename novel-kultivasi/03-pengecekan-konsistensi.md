@@ -429,3 +429,20 @@ Checklist ini berlaku untuk outline, naskah, tokoh, teknik, sistem kultivasi, da
 - [ ] Sebelum revisi besar, catat alasan dramatik, dampak terhadap sebab-akibat, dan dokumen yang perlu diselaraskan.
 - [ ] Setelah revisi, lakukan audit ulang motivasi, pengetahuan tokoh, waktu tempuh, usia, luka, kemampuan, kepemilikan teknik, dan konsekuensi.
 - [ ] Tandai apakah sebuah keputusan adalah fondasi identitas, pilihan plot sementara, atau detail yang masih terbuka. Jangan mencampur ketiganya.
+
+
+## 21. Pemeriksaan Sirkulasi Tanpa Pusat dan Konflik Sumpah Batu Hitam
+
+- [ ] Dantian Qian tetap hancur permanen; tidak ada dantian kedua, dantian mini, atau penyimpanan qi melalui simpul.
+- [ ] Qi masuk dari sumber yang jelas dan tidak muncul dari ketiadaan.
+- [ ] Pemurnian adalah penyelarasan melalui sirkulasi, bukan pemadatan menjadi cadangan.
+- [ ] Napas dan gerak tubuh mengatur aliran, bukan menjadi pusat atau sumber qi pengganti.
+- [ ] Aliran Inti, Cabang, dan Silang memiliki fungsi berbeda dan keterbatasan yang tampak.
+- [ ] Gangguan napas, luka, racun, atau perubahan ritme dapat memutus aliran dan memiliki konsekuensi.
+- [ ] Tidak ada kemampuan, teknik, atau tahap baru yang muncul tanpa sumber pengetahuan, percobaan, kegagalan, dan pengujian.
+- [ ] Konflik Kota Yanshui tidak membuat Qian mengetahui sejarah Klan Wen atau Beiting tanpa mencari tahu.
+- [ ] Gu Yan bukan saksi sempurna; ia memiliki keterbatasan ingatan, kepentingan, dan kesalahan sendiri.
+- [ ] Klan Wen, Perguruan Tombak Beiting, Balai Sumpah, dan Jia Mo memiliki agenda yang berbeda serta dapat bertindak tanpa Qian.
+- [ ] Qian terlibat demi kepentingannya sendiri; keputusan akhirnya memiliki harga.
+- [ ] Konflik tidak wajib menghasilkan peningkatan kultivasi.
+- [ ] Pedang Eksekusi, identitas sementara, nasib Gu Yan, dan hasil gencatan senjata diputuskan berdasarkan konsekuensi terbaik, bukan demi penutupan yang mudah.
