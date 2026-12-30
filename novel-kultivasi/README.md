@@ -1,6 +1,6 @@
 # LANGIT KEDUA
 
-> Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
+> Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, dan dapat berkembang menuju **xianxia Sanskrit Saptaloka** ketika perjalanan dunia fana, konflik, dan build-up telah matang.
 >
  > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat: batas akses Manual Inti, kekalahan dan kegagalan Qian, motivasi Luo Tian, serta sistem pencatatan dan penjagaan kini lebih jelas. Era 7 Bab 261–330 tetap menjadi kerangka pengkhianatan Luo Tian dan wajib diperpanjang bila bantuan orang dalam, akses, manipulasi bukti, atau kegagalan pembelaan belum memiliki sebab-akibat yang cukup. Era 8 dimulai pada Bab 331 setelah Qian bertemu Xie San pada Bab 330. Arc pembuka Bab 331–370, arc kedua Bab 371–410, arc ketiga Bab 411–450, dan arc keempat Bab 451–490 telah dirinci. Qian memiliki tiga Simpul Arus dan mencapai Lian Luo pada Bab 490 melalui sambungan pendek yang dapat digunakan saat bergerak dan menghadapi gangguan sedang. Kapasitas masih rendah; ia belum mencapai Fen Zhi dan belum memiliki serangan qi eksternal. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon. Audit lintas era telah menemukan serta memperbaiki sejumlah catatan pendamping yang tertinggal dari versi kanon lama; outline belum sama dengan naskah bab final.
 
@@ -9,10 +9,10 @@
 ## Sekilas
 
 - **Judul:** *Langit Kedua*
-- **Skala target:** 3000+ bab, ±3400 bab
-- **Panjang per bab:** 2000–3000 kata
-- **Fase wuxia:** sekitar Bab 1–1500 atau lebih, mengikuti kebutuhan cerita
-- **Fase atas (xianxia):** 7 lapis Saptaloka, ±2400 bab berikutnya, pembagian per Langit fleksibel
+- **Skala:** tidak ditentukan; mengikuti alur, perkembangan karakter, dan build-up
+- **Panjang per bab:** sekitar 2000–3000 kata sebagai panduan kerja, bukan batas mutlak
+- **Fase wuxia:** berlangsung selama perjalanan dunia fana masih memiliki konflik dan perkembangan yang bermakna
+- **Fase atas (xianxia):** tujuh Langit Saptaloka sebagai rancangan arah jangka panjang; transisi dan durasinya tidak ditentukan oleh nomor bab
 - **Genre:** Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik
 - **Nada:** Dark & brutal realistis, berdarah, tanpa pertolongan murah
 - **Romance:** Tragis dan hanya saat Chen Qian dewasa. Tidak manis; sering menjadi luka, pengorbanan, pengkhianatan, dan bahan bakar revenge
@@ -27,7 +27,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | File | Isi |
 |---|---|
 | [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, tokoh Xie San/Devan dan petunjuknya, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: outline Era 1–8 dan fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
+| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap cerita: outline Era 1–8, prinsip build-up, dan cakrawala Saptaloka tanpa target jumlah bab atau jadwal transisi |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
@@ -78,3 +78,10 @@ Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat. Fokusnya adalah aks
 ## Status Era 7
 
 Era 7 telah diperluas dari 60 menjadi 70 bab (Bab 261–330). Luo Tian memperoleh akses lanjutan terbatas, merekrut Zhao Wenliang untuk manipulasi salinan administrasi dan Peng Lu untuk pengalihan patroli, lalu mencuri Manual Inti dan membunuh Wei Jingshan ketika aksinya terbongkar. Tuduhan terhadap Qian menggunakan bukti yang saling menguatkan secara semu tetapi tetap memiliki celah. Qian menyelidiki dan membantah, namun Pemimpin Sekte memilih melindungi putranya. Dantian Qian dihancurkan permanen pada Bab 322; ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai pada Bab 331. Bila penulisan naskah membutuhkan ruang lebih besar, rentang ini dapat diperpanjang lagi.
+
+
+## Prinsip tempo dan build-up
+
+Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untuk peralihan Wuxia ke Xianxia. Era dan arc adalah alat bantu yang boleh diperpanjang, dipersingkat, dipecah, digabung, atau dirombak. Peristiwa besar harus menunggu motivasi, informasi, konflik, kemampuan, dan konsekuensi yang cukup. Novel berakhir ketika konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang layak, bukan ketika mencapai angka tertentu. Roadmap menjadi panduan yang terus diperbarui, bukan jadwal kaku.
+
+**Catatan status:** sampai Bab 530, lima arc Era 8 telah dirancang. Qian berada pada Fen Zhi tahap awal dengan tiga Simpul Inti dan dua Simpul Cabang. Status ini adalah keadaan kanon terakhir yang diketahui, bukan target untuk segera dinaikkan. Arc selanjutnya belum boleh ditetapkan hanya karena ada nomor bab berikutnya.
