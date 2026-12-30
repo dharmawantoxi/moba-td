@@ -263,3 +263,15 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Setelah Bab 10, Qian ditempatkan pada latihan individu tanpa senjata sampai tabib mengizinkan penggunaan pedang dan penilaian ulang dilakukan.
 - [ ] Xu memperoleh akses kelompok lebih maju melalui hasil penilaian; Tang tetap memiliki sasaran latihan sendiri dan tidak otomatis menjadi pasangan tetap Qian.
 - [ ] Audit pembacaan internal Bab 10 terdapat di `43-audit-pembacaan-prosa-era2-bab10.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+## 16. Pemeriksaan tambahan prosa Era 2 — Bab 11
+
+- [ ] Bab 11 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian mengalami keterbatasan koreksi langsung karena ditempatkan dalam latihan individu; jangan mengulang konflik pembagian kelompok.
+- [ ] Qian meminta izin mengamati dari batas halaman dan hanya mengamati gerak dasar kurikulum resmi.
+- [ ] Pengamatan menghasilkan dugaan yang perlu dikoreksi melalui penjelasan pengajar; bukan penyalinan teknik atau penguasaan instan.
+- [ ] Latihan garis/kerikil hanya melatih gerak yang dirancang sendiri dan tidak menggantikan respons terhadap lawan yang berubah.
+- [ ] Tabib mengizinkan genggaman ringan setelah beberapa hari, tetapi belum mengizinkan latihan pedang, ayunan, atau benturan.
+- [ ] Tang menyetujui satu sesi latihan tanpa kontak pada hari berikutnya, dengan batas keselamatan dan ketersediaan waktunya sendiri.
+- [ ] Tidak ada qi tempur, pengungkapan Meridian Tiga Arus, teknik pribadi bernama, atau penggunaan teknik eksklusif tanpa hak.
+- [ ] Audit pembacaan internal Bab 11 tercatat di `44-audit-pembacaan-prosa-era2-bab11.md`; penilaian model bukan pengganti uji pembaca manusia.
