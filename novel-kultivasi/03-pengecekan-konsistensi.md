@@ -564,3 +564,23 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Peti ketiga dan lembar harian yang hilang belum ditemukan.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 29 tercatat di `62-audit-pembacaan-prosa-era2-bab29.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 35. Pemeriksaan tambahan prosa Era 2 — Bab 30
+
+- [ ] Bab 30 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Li Shun mengatur pemasangan peringatan sementara pada dua percabangan; papan dipasang agar terlihat sebelum pengguna jalan memilih arah.
+- [ ] Isi peringatan menyatakan perangkat penanda sedang diperiksa dan pengguna jalan harus berhenti serta bertanya; bukan penutupan total atau jaminan jalur aman.
+- [ ] Kain merah hanya membantu peringatan terlihat dan tidak menjadi tanda bahwa jalur aman.
+- [ ] Warga menguji keterbacaan papan dari arah kedatangan dan mengatur pemeriksaan harian.
+- [ ] Han Du tetap berada di dusun dan tidak dibawa untuk pemeriksaan perangkat.
+- [ ] Duan Kui memeriksa tali tanpa menggerakkan tuas atau papan; ia melihat keausan bertahap serta bekas gesekan pada satu sisi pemandu, tetapi tidak memastikan penyebab tunggal.
+- [ ] Satu gerobak warga diarahkan ke jalur bawah setelah pengemudi melihat peringatan; jalur kebun tidak dinyatakan aman bagi gerobak.
+- [ ] Pasak lama masih berada di bengkel Duan Kui; pasak pengganti belum dibuat.
+- [ ] Tali belum diganti dan perangkat penanda tetap tidak boleh digunakan.
+- [ ] Zhou mengirim laporan tambahan kepada Balai Tugas melalui pembawa pesan yang berangkat pagi berikutnya; belum ada balasan.
+- [ ] Gerobak dan muatan Lingjian tetap di rumah singgah, dijaga Wei Shun dan petugas perlengkapan.
+- [ ] Qian tetap pembantu pencatatan, memisahkan pengamatan Duan Kui dari kesimpulan kelompok, dan berhenti ketika pangkal ibu jari menegang.
+- [ ] Peti ketiga dan lembar harian yang hilang belum ditemukan; jangan mengaitkannya dengan kerusakan tali tanpa bukti.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 30 tercatat di `63-audit-pembacaan-prosa-era2-bab30.md`; nilai model bukan pengganti uji pembaca manusia.
