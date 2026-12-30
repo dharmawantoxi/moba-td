@@ -84,7 +84,7 @@ Hitungan kata terbaru:
 - Bab 4: 2.677
 - Bab 5: 2.419
 - Bab 6: 2.506
-- Bab 7: 2.594
+- Bab 7: 2.593
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
 
