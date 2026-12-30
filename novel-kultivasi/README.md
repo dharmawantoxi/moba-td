@@ -41,9 +41,9 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`11-audit-dramatik-era1-7.md`](./11-audit-dramatik-era1-7.md) | Audit daya tarik, tempo, pengulangan, konflik, karakter, dan fondasi Era 1–7 |
 | [`12-redesain-era1.md`](./12-redesain-era1.md) |
 | [`13-uji-kelayakan-era1.md`](./13-uji-kelayakan-era1.md) | Uji sebab-akibat, motivasi, dan kelayakan struktur Era 1 | Redesain dramatik Era 1: unit adegan fleksibel, agensi Qian, eskalasi konflik, dan pembebasan |
-| [`14-uji-prosa-pembuka-era1.md`](./14-uji-prosa-pembuka-era1.md) | Draf lima bab pembuka Era 1 setelah penyuntingan akhir; belum menjadi naskah kanon |
-| [`15-audit-prosa-era1.md`](./15-audit-prosa-era1.md) | Audit kesinambungan, penyuntingan lintas bab, dan pembacaan akhir dari sudut pengalaman pembaca |
-| [`16-audit-kritis-dan-redesain-struktural-era1.md`](./16-audit-kritis-dan-redesain-struktural-era1.md) | Audit struktural terbaru Era 1: pemadatan dramatik, kelemahan karakter, martial arts fantasy, dan arah penulisan ulang |
+| [`14-uji-prosa-pembuka-era1.md`](./14-uji-prosa-pembuka-era1.md) | Arsip prototipe lima bab lama; bukan naskah aktif |
+| [`15-audit-prosa-era1.md`](./15-audit-prosa-era1.md) | Audit historis atas prototipe lima bab lama; bukan penilaian draf terbaru |
+| [`16-audit-kritis-dan-redesain-struktural-era1.md`](./16-audit-kritis-dan-redesain-struktural-era1.md) | Audit historis pemadatan prototipe lima bab yang memicu penulisan ulang Era 1 |
 | [`17-peta-urutan-adegan-terperinci-era1.md`](./17-peta-urutan-adegan-terperinci-era1.md) | Urutan dramatik Era 1 yang terperinci: tujuan tokoh, pilihan berbiaya, bakat pengamatan, martial arts fantasy, dan rantai sebab-akibat |
 | [`18-prosa-revisi-era1.md`](./18-prosa-revisi-era1.md) | Draf prosa penulisan ulang Era 1; saat ini memuat tujuh bab kerja utuh, belum kanon |
 | [`19-audit-prosa-revisi-era1.md`](./19-audit-prosa-revisi-era1.md) | Audit editorial Bab 1 versi penulisan ulang |
