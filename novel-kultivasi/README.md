@@ -34,7 +34,8 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
 | [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Audit kesinambungan dan build-up lintas era yang sudah dirancang |
-| [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka, audit kualitas awal Era 1–8, risiko monoton, dan urutan kerja evaluasi ulang |
+| [`07-audit-kualitas-dan-revisi.md`](./07-audit-kualitas-dan-revisi.md) | Prinsip revisi terbuka dan audit kualitas lintas era |
+| [`08-redesain-era8.md`](./08-redesain-era8.md) | Audit rinci Bab 331–530 dan rancangan arah Era 8 baru |
 
 ## Aturan penting proyek
 
@@ -89,4 +90,4 @@ Tidak ada bagian cerita yang wajib dipertahankan hanya karena pernah disebut kan
 
 Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untuk peralihan Wuxia ke Xianxia. Era dan arc adalah alat bantu yang boleh diperpanjang, dipersingkat, dipecah, digabung, atau dirombak. Peristiwa besar harus menunggu motivasi, informasi, konflik, kemampuan, dan konsekuensi yang cukup. Novel berakhir ketika konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang layak, bukan ketika mencapai angka tertentu. Roadmap menjadi panduan yang terus diperbarui, bukan jadwal kaku.
 
-**Catatan status:** sampai Bab 530, lima arc Era 8 telah dirancang. Qian berada pada Fen Zhi tahap awal dengan tiga Simpul Inti dan dua Simpul Cabang. Status ini adalah keadaan kanon terakhir yang diketahui, bukan target untuk segera dinaikkan. Arc selanjutnya belum boleh ditetapkan hanya karena ada nomor bab berikutnya.
+**Catatan status:** outline lama Era 8 Bab 331–530 telah ditarik dari jalur aktif karena lima arc mengulang pola pemulihan, pekerjaan, konflik kelompok lokal, dan peningkatan simpul. Sistem 18 simpul serta enam jenjang pascadantian juga sedang dievaluasi ulang. Arah pengganti tercatat di `08-redesain-era8.md`; outline bab baru belum ditetapkan.
