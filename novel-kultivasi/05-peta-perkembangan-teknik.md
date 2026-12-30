@@ -2,7 +2,7 @@
 
 > **Status revisable:** urutan teknik dan tahap penguasaan adalah rancangan sementara. Teknik boleh dihapus, digabung, diganti, dimatangkan lebih lambat, atau tidak pernah muncul jika tidak memberi identitas dan pengalaman dramatik yang kuat. Jangan menciptakan teknik hanya untuk mengisi daftar perkembangan.
 
-Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantian yang merujuk Kai Xuan, Lian Luo, Fen Zhi, 18 simpul, dan nomor bab 331–530 **berstatus arsip rancangan lama**, bukan urutan aktif. Jangan menulis teknik pascadantian berdasarkan tahapan tersebut sebelum mekanisme baru diputuskan. Arah evaluasi terbaru ada di `08-redesain-era8.md`.
+Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantian yang merujuk Kai Xuan, Lian Luo, Fen Zhi, 18 simpul, dan nomor bab 331–530 **berstatus arsip rancangan lama**, bukan urutan aktif. Jangan menulis teknik pascadantian berdasarkan tahapan tersebut sebelum mekanisme baru diputuskan. Semua teknik pascadantian di bawah ini hanya arsip konsep. Arah evaluasi terbaru ada di `08-redesain-era8.md`.
 
 **Prinsip utama:** Qian tidak memperoleh teknik matang hanya karena melihatnya. Setiap perkembangan harus memperlihatkan sumber pengetahuan, percobaan, kegagalan, revisi, kebutuhan tubuh/qi, dan pengujian dalam pertarungan.
 
