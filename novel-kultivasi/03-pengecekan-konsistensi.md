@@ -225,3 +225,15 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Gu Shouyuan mengetahui bakat Qian melalui laporan yang jelas dan pengujian langsung; ia tidak menyelesaikan konflik sendirian.
 - [ ] Mekanisme pembebasan budak dan penerimaan murid luar dijelaskan secara masuk akal tanpa prosedur bertele-tele.
 - [ ] Akhir Era 1 mempertahankan pembebasan Qian dan penerimaan sebagai murid luar, tetapi nomor bab ditetapkan hanya setelah struktur final dipilih.
+
+
+## Pemeriksaan tambahan Era 1 setelah uji kelayakan
+
+- [ ] Kecelakaan kerja memakai sasaran latihan batu, tali pengikat aus, dan penyangga yang tidak stabil; Qian mencegah pekerja tertimpa tetapi terjadi kerusakan terbatas.
+- [ ] Ma Zhen menuduh Qian karena perintah melanjutkan pekerjaan berasal darinya dan ia ingin menutup kelalaiannya.
+- [ ] Bukti fisik tidak berdiri sendiri; kesaksian pekerja tua dan keterangan lain menguatkan kronologi.
+- [ ] Pekerja tua bersaksi karena keputusan dan kepentingannya sendiri, bukan karena dipaksa Qian.
+- [ ] Gangguan di area latihan berasal dari keterlambatan pemindahan dan pembersihan sasaran latihan.
+- [ ] Gu menerima laporan karena insiden menyentuh ketertiban area pengajaran dan perilaku murid; ia tidak datang secara kebetulan.
+- [ ] Pembebasan dipertimbangkan sebagai kepentingan jangka panjang sekte dan rekomendasi Gu, bukan hadiah belas kasihan.
+- [ ] Rincian sebab-akibat mengikuti dokumen `13-uji-kelayakan-era1.md` jika ada ringkasan lama yang lebih umum.
