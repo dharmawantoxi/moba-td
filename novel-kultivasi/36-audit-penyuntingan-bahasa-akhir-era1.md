@@ -21,6 +21,7 @@ Penyuntingan langsung dilakukan pada 18-prosa-revisi-era1.md, mencakup seluruh t
 4. **Bab 5 — pengujian.** Gerakan murid kedua diperjelas: ia menghentikan bilah terlebih dahulu, baru mengambil langkah ke samping. Deskripsi Gu yang sebelumnya berulang dalam bab yang sama dipadatkan.
 5. **Bab 6 — kesaksian dan pembebasan.** Dialog Deng diperjelas agar ia tidak menganggap kesaksiannya sebagai bantuan yang harus dibalas Qian. Alasan Gu mengajukan pembebasan tetap terpisah dari penilaian bakat.
 6. **Bab 7 — Dewan.** Tetua pengelola dikenali sebagai orang yang sebelumnya mewawancarai Qian, tanpa mengulang seluruh deskripsi penampilannya.
+7. **Bab 4 — penugasan Deng.** Perpindahan Deng dari lereng timur ke pekerjaan ringan di halaman latihan kini dijelaskan sebagai pengalihan sementara setelah lututnya membengkak. Urutan tugasnya tidak lagi terasa melompat.
 
 ## 3. Pemeriksaan gaya
 
@@ -67,7 +68,7 @@ Bab 2 masih sedikit melewati panduan 3.000 kata. Saya tidak memangkasnya secara 
 
 ## 6. Putusan editorial
 
-**Tujuh bab telah menyelesaikan satu putaran penyuntingan bahasa akhir internal dan layak diberikan kepada pembaca manusia untuk uji baca.** Naskah belum dapat disebut masterpiece dan belum menjadi kanon. Kualitas dialog, ketegangan, dan daya tarik adegan tetap perlu diuji oleh pembaca yang tidak mengetahui outline.
+**Tujuh bab telah menyelesaikan satu putaran penyuntingan bahasa akhir internal. Pembacaan penuh oleh model sebagai pembaca telah dilakukan; putusan pembaca dan alasan kelulusan dicatat terpisah dalam `37-putusan-pembaca-era1-dan-pembukaan-era2.md`.** Naskah belum dapat disebut masterpiece dan belum menjadi kanon. Kualitas dialog, ketegangan, dan daya tarik adegan tetap perlu diuji oleh pembaca yang tidak mengetahui outline.
 
 Hal yang masih terbuka bukan kesalahan yang harus diselesaikan paksa di akhir tujuh bab:
 - hasil pemeriksaan disiplin Ma Zhen;
