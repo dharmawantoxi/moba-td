@@ -835,3 +835,246 @@ Ia memandang rak tali sekali lagi.
 Tanda kapur merah masih terlihat pada beberapa gulungan. Jika tanda itu memang menunjukkan tali yang harus diperiksa, ia perlu mengetahui siapa yang bertanggung jawab menghapus atau mengabaikannya.
 
 Namun kali ini ia tidak akan menyebut nama siapa pun sebelum mengetahui apakah orang itu bersedia menanggung akibatnya.
+
+
+## Bab 4 — Tanda Merah
+
+Pada pagi berikutnya, Deng Shun menerima tugas di lereng timur.
+
+Jalur itu tidak terlalu jauh dari gudang, tetapi permukaannya menanjak dan dipenuhi batu lepas. Para pekerja harus memindahkan potongan kayu dari tempat penebangan kecil ke tempat penumpukan. Bebannya tidak sebesar sasaran batu, tetapi perjalanan naik turun membuat lutut harus menahan berat tubuh berulang kali.
+
+Qian melihat Deng mengambil tongkat pendek sebelum berangkat.
+
+"Anda tidak perlu memaksakan diri," katanya.
+
+Deng mengikat kain pada lutut kanan. "Aku tidak meminta pendapatmu."
+
+"Ma Zhen sengaja menempatkan Anda di sana."
+
+"Aku tahu."
+
+"Kalau Anda jatuh—"
+
+"Aku akan berhenti jika tidak sanggup."
+
+Qian menatap tongkat di tangannya. "Pengawas bisa mencatatnya sebagai penolakan kerja."
+
+"Dia bisa mencatat apa saja. Lututku tetap milikku."
+
+Deng berjalan mengikuti kelompok. Langkahnya lebih pendek daripada pekerja lain, tetapi ia tidak meminta seseorang membawakan barangnya.
+
+Qian kembali ke tumpukan kayu. Tangan kanannya masih terbalut. Ia dapat menggunakan jari untuk pekerjaan ringan, tetapi tidak boleh menggenggam kuat. Setiap kali ia lupa dan menahan kayu dengan telapak kanan, rasa sakit membuatnya segera melepaskan.
+
+Ma Zhen datang menjelang pagi berakhir. Ia memeriksa rak yang belum penuh, lalu menulis sesuatu pada papan tugas.
+
+"Kamu masih lambat."
+
+"Saya menyelesaikan bagian yang bisa saya kerjakan."
+
+"Bagian yang bisa kamu kerjakan tidak cukup."
+
+Qian menahan jawaban.
+
+Ma Zhen menunjuk keranjang kosong di dekat pintu. "Bawa keranjang itu ke tempat pembuangan perlengkapan rusak. Setelah itu kembali memilah kayu."
+
+Qian mengangkat keranjang dengan tangan kiri.
+
+"Jangan mencari alasan untuk berlama-lama di gudang tali," kata Ma Zhen.
+
+"Saya tidak akan melakukannya, Tuan."
+
+Ma Zhen menatapnya beberapa saat, lalu pergi.
+
+Tempat pembuangan berada di belakang gudang perbaikan. Benda yang masih dapat dipakai disusun di satu sisi. Kayu patah, besi bengkok, dan tali yang tidak lagi layak digunakan diletakkan di dalam bak besar. Seorang pekerja bertugas memisahkan bahan yang dapat diperbaiki dari bahan yang harus dibuang.
+
+Qian menurunkan keranjang dan mulai memindahkan potongan kayu. Ia menggunakan tangan kiri untuk mengangkat bagian yang ringan. Ketika mengambil sebuah besi bengkok, ia melihat gulungan tali yang putus pada kecelakaan kemarin.
+
+Sebagian besar tali telah dipotong menjadi beberapa bagian. Seratnya kusut dan permukaannya kotor. Qian tidak langsung menyentuhnya. Ia memeriksa ujung-ujung potongan satu per satu.
+
+Pada salah satu bagian, dekat simpul yang putus, terdapat bekas kapur merah.
+
+Warnanya telah memudar karena debu dan gesekan, tetapi garisnya masih terlihat. Tanda itu berada pada sisi tali yang tidak terkena tanah. Qian mengingat perkataan pekerja pengikat tali: tanda kapur merah dipasang pada ujung gulungan yang perlu diperiksa sebelum digunakan.
+
+Ia mengambil potongan itu dengan tangan kiri.
+
+"Jangan bawa keluar."
+
+Pekerja tempat pembuangan berdiri di pintu. Lelaki itu membawa pengait besi dan mengenakan sarung tangan kulit yang sudah berlubang di ujung jari.
+
+"Saya hanya memeriksa tanda."
+
+"Barang di sini harus dihitung."
+
+"Saya ingin menunjukkannya kepada petugas Balai Urusan Dalam."
+
+Pekerja itu mendekat. "Kalau barang itu bagian dari kerusakan, petugas akan mengambilnya sendiri."
+
+"Petugas belum melihat tanda ini."
+
+"Kalau begitu, panggil dia."
+
+Qian tidak menyembunyikan potongan tali. Ia meletakkannya di atas papan rendah, di tempat yang dapat dilihat pekerja itu.
+
+"Apakah tanda merah berarti tali harus diperiksa?"
+
+Pekerja itu memandang tanda tersebut. "Biasanya."
+
+"Apakah tanda ini sudah ada sebelum tali dipakai?"
+
+"Aku tidak tahu."
+
+Qian memperhatikan wajahnya. Lelaki itu tidak terlihat ingin membantu, tetapi juga tidak berusaha menyangkal tanda tersebut.
+
+"Kalau saya membawa potongan ini kepada petugas, apakah Anda akan mengatakan bahwa tanda itu sudah ada?"
+
+"Aku tidak akan mengatakan apa pun yang tidak kulihat."
+
+"Anda melihatnya sekarang."
+
+"Aku melihat tanda pada tali yang sudah rusak. Aku tidak melihat kapan tanda itu dibuat."
+
+Qian mengangguk. Jawaban itu tidak memberi lebih banyak daripada yang benar-benar diketahui lelaki tersebut.
+
+Ia membawa potongan tali ke meja petugas Balai Urusan Dalam. Petugas yang sama dari hari sebelumnya sedang memeriksa daftar perlengkapan. Qian meletakkan tali di hadapannya.
+
+"Saya menemukan ini di tempat pembuangan."
+
+Petugas mengangkat potongan tali. Ia memeriksa garis merah pada bagian dekat simpul.
+
+"Apa maksud tanda ini?"
+
+"Seorang pekerja pengikat mengatakan tanda kapur merah dipakai untuk tali yang perlu diperiksa sebelum digunakan kembali."
+
+"Siapa pekerja itu?"
+
+Qian terdiam sesaat.
+
+"Dia belum bersedia memberi keterangan. Saya tidak akan menyebut namanya tanpa persetujuannya."
+
+Petugas menatap Qian, lalu memeriksa tali sekali lagi. "Kamu tahu bahwa keterangan tanpa sumber tidak cukup."
+
+"Saya tahu. Tetapi potongan ini berasal dari tali yang dipakai pada kereta. Tanda itu masih ada."
+
+Petugas menulis nomor barang dan tempat penemuan pada catatannya. "Aku akan meminta pemeriksaan gudang. Jangan membawa barang lain tanpa melapor."
+
+Qian mengangguk. Ia tidak mendapatkan pengesahan bahwa tanda itu membuktikan kelalaian Ma Zhen. Namun potongan tali itu tidak lagi berada di tempat pembuangan dan tidak dapat dibuang tanpa catatan.
+
+Saat Qian kembali ke halaman, Ma Zhen sudah menunggunya.
+
+"Kamu membawa tali ke petugas?"
+
+"Ya, Tuan."
+
+"Siapa yang menyuruhmu?"
+
+"Tidak ada."
+
+"Berapa kali harus kukatakan bahwa kamu tidak bertugas memeriksa perlengkapan?"
+
+"Saya menemukan potongan dari tali yang putus."
+
+Ma Zhen mengangkat potongan kayu kecil yang ia bawa. Ia mengetuknya pada telapak tangan kiri Qian. Tidak keras, tetapi cukup untuk membuat Qian menarik tangan.
+
+"Jangan gunakan tanganmu untuk mencari perkara yang bukan urusanmu."
+
+"Saya hanya menyerahkan barang yang rusak."
+
+"Kamu ingin petugas memeriksa gudang dan menahan pekerjaan?"
+
+"Petugas yang menentukan."
+
+Ma Zhen mendekat. "Kamu mulai berani karena ada orang yang mencatat kata-katamu?"
+
+Qian tidak menjawab.
+
+"Petugas itu akan pergi setelah selesai menulis. Aku tetap berada di sini."
+
+Ma Zhen menurunkan potongan kayu. "Kamu akan menyelesaikan rak sebelum sore. Jika tidak, kelompokmu kehilangan jatah tambahan."
+
+Qian menunduk. "Baik, Tuan."
+
+Ma Zhen pergi ke tempat penumpukan.
+
+Qian kembali bekerja. Ia tidak dapat mempercepat pekerjaannya dengan tangan kanan. Ia memindahkan kayu satu per satu, menahan ujungnya dengan siku kiri, lalu mendorongnya ke rak. Ketika bahunya mulai sakit, ia berhenti sebentar untuk mengatur napas. Ia tidak ingin tabib harus membuka kembali balutan.
+
+Menjelang sore, kelompok dari lereng timur kembali.
+
+Deng berjalan paling belakang. Tongkatnya menyentuh tanah pada setiap langkah. Kain di lutut kanannya telah berubah warna karena keringat dan debu. Ia tidak membawa kayu sebanyak pekerja lain.
+
+Ma Zhen berdiri di dekat pintu gudang.
+
+"Jumlahmu kurang."
+
+Deng menurunkan tongkat. "Lutut saya membengkak. Saya tidak dapat membawa lebih banyak."
+
+"Kamu sudah diberi tugas."
+
+"Saya menyelesaikan bagian yang masih sanggup saya kerjakan."
+
+"Kalau begitu, besok kamu mengulangnya."
+
+Deng tidak menjawab. Ia berjalan menuju tempat tinggal pekerja tanpa meminta bantuan.
+
+Qian melihat langkahnya. Lutut kanan Deng tidak menekuk penuh. Setiap kali kaki itu menyentuh tanah, bahunya menegang sesaat.
+
+Qian ingin mendekat, tetapi Deng mengangkat tangan kiri tanpa menoleh. Gerakan itu meminta Qian tetap di tempat.
+
+Ma Zhen melihat keduanya.
+
+"Jangan ganggu pekerja lain. Selesaikan tugasmu."
+
+Qian kembali ke rak.
+
+Malam tiba sebelum seluruh kayu selesai dipilah. Kelompoknya kehilangan jatah tambahan. Beberapa pekerja memandang Qian ketika pembagian diumumkan, tetapi tidak ada yang berbicara langsung kepadanya.
+
+Ia menerima jatah biasa. Satu potong ubi dan semangkuk bubur. Telapak kanannya masih sakit. Ia makan perlahan dengan tangan kiri.
+
+Setelah selesai, ia membawa mangkuk ke tempat pencucian. Di dekat pintu, ia melihat Deng duduk dengan kaki kanan diluruskan. Tongkatnya terletak di samping. Ia sedang membuka kain yang membungkus lutut.
+
+Qian berhenti.
+
+"Apakah Anda perlu tabib?"
+
+Deng menggeleng. "Tidak sekarang."
+
+"Lutut Anda membengkak."
+
+"Aku tahu."
+
+"Saya bisa memanggil tabib."
+
+"Jangan."
+
+Qian tetap berdiri.
+
+Deng mengikat ulang kainnya. "Aku akan meminta pemeriksaan besok jika bengkaknya tidak turun. Aku tidak perlu kamu mengambil keputusan untukku."
+
+Qian mengangguk. "Baik."
+
+Deng mengangkat wajah. "Potongan tali itu kamu serahkan?"
+
+"Ya."
+
+"Apakah kamu menyebut nama orang yang memberi tahu tentang tanda merah?"
+
+"Tidak."
+
+Deng memandangnya beberapa saat. "Bagus."
+
+Hanya itu yang ia katakan.
+
+Qian membawa mangkuk ke tempat pencucian. Ia tidak merasa telah memperbaiki hubungan mereka. Deng masih menjaga jarak, dan ia masih harus menanggung akibat keputusan sebelumnya.
+
+Namun kali ini ia tidak memakai nama orang lain untuk memperoleh keterangan. Ia membawa benda yang dapat diperiksa dan membiarkan petugas menentukan artinya.
+
+Sebelum tidur, Qian memeriksa balutan tangan kanannya. Ada sedikit noda darah pada kain dekat ibu jari. Ia harus meminta tabib menggantinya esok pagi.
+
+Di luar, suara langkah terdengar berhenti di depan bangunan pekerja. Seseorang berbicara singkat dengan penjaga.
+
+Qian mengenali suara Ma Zhen.
+
+"Besok pagi, bawa anak itu ke halaman belakang. Aku ingin dia menjelaskan sendiri mengapa dia terus mencampuri urusan gudang."
+
+Qian menutup mata, tetapi tidak tidur.
+
+Ia tahu Ma Zhen tidak akan membiarkan potongan tali itu menjadi satu-satunya hal yang diperiksa.
