@@ -227,9 +227,9 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 3. **Era 3, Bab 76–120:** Menjelajahi Jianghu. Qian memperluas pengalaman di luar Lingjian, terlibat dalam konflik pengiriman barang dan perdagangan gelap manual, menghadapi beragam aliran bela diri, serta mulai membentuk teknik pribadi. Pemeriksaan tabib dan catatan tua memberi petunjuk samar tentang respons qi yang tidak biasa, tetapi belum mengidentifikasi Jaringan Meridian Tiga Arus.
 4. **Era 4, Bab 121–180:** Outline lengkap telah dikunci di roadmap: konflik lokal Lembah Changfeng, pengembangan prototipe teknik, kepulangan resmi ke Lingjian, seleksi lima wakil, dan keberangkatan menuju turnamen.
 5. **Era 5, Bab 181–210:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh akses sah ke manual/harta yang diinginkan Luo Tian. Kemenangan ini memicu perhatian dan dendam pribadi Luo Tian.
-5. Qian melarikan diri dalam keadaan terluka dengan Pedang Eksekusi bekas hukumannya. Dalam pelarian ia bertemu Xie San.
-6. **Setelah Era 5:** Pengkhianatan Luo Tian, penghancuran dantian, pelarian dan pertemuan Xie San, dilanjutkan pengembaraan serta kebangkitan Qian di Jianghu. Rentang bab dan pembagian era berikutnya harus disusun ulang; puncak wuxia dan transisi Saptaloka tetap direncanakan sekitar Bab 1500.
-7. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
+6. Qian melarikan diri dalam keadaan terluka dengan Pedang Eksekusi bekas hukumannya. Dalam pelarian ia bertemu Xie San.
+7. **Setelah Era 5:** Pengkhianatan Luo Tian, penghancuran dantian, pelarian dan pertemuan Xie San, dilanjutkan pengembaraan serta kebangkitan Qian di Jianghu. Rentang bab dan pembagian era berikutnya harus disusun ulang; puncak wuxia dan transisi Saptaloka tetap direncanakan sekitar Bab 1500.
+8. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
 Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
