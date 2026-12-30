@@ -6,7 +6,7 @@
 
 Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya.
 
-Usianya empat belas tahun. Tubuhnya ramping dan padat karena pekerjaan berat, tetapi belum memiliki bentuk tubuh seorang pendekar. Rambut hitamnya dipotong pendek tanpa aturan khusus. Alisnya tegas, matanya gelap dan waspada, dan telapak tangannya telah menebal oleh kapalan. Pakaian kerja dari kain kasar menggantung longgar di bahunya yang belum lebar.
+Usianya empat belas tahun. Tubuhnya ramping dan padat karena pekerjaan berat, tetapi gerakannya belum menunjukkan latihan seorang pendekar. Rambut hitamnya dipotong pendek secara kasar. Alisnya tegas, matanya gelap dan waspada, dan telapak tangannya telah menebal oleh kapalan. Pakaian kerja dari kain kasar menggantung longgar di bahunya yang belum lebar.
 
 Tiga potong. Yang paling besar berada di dekat tepi, kulitnya masih menempel pada satu sisi. Ia memindahkan potongan itu ke belakang dua potong lain, lalu mengangkat mangkuk agar tidak tersenggol pekerja yang berdesakan mengambil jatah.
 
@@ -24,7 +24,7 @@ Di tempat ini, makanan yang diberikan hari ini tidak menjamin jatah esok. Ia per
 
 Sekte Lingjian membelinya ketika ia berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Dari bangku panjang itu, ia dapat melihat menara jaga di atas gerbang. Setiap kereta yang keluar diperiksa, dan pekerja harus tercatat dalam daftar pengawas.
 
-Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki uang atau tempat tinggal di luar sekte, dan tidak ada orang yang dapat memberinya perlindungan.
+Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia dihukum dan ditempatkan di bawah pengawasan lebih ketat. Sejak itu, Qian tidak pernah menganggap gerbang sebagai jalan aman. Ia belum memiliki uang, tempat tinggal, atau orang yang dapat melindunginya di luar sekte.
 
 Tongkat kayu mengetuk tiang dua kali.
 
@@ -94,7 +94,7 @@ Deng Shun berjalan dengan langkah pendek. Rambut putihnya diikat di belakang kep
 
 Qian mengalihkan pandangan. "Saya hanya melihat."
 
-"Melihat juga bisa dianggap mencuri."
+"Mereka bisa menganggapmu sedang menghafal gerakan mereka."
 
 "Kalau mereka tidak ingin dilihat, mengapa berlatih di halaman terbuka?"
 
@@ -349,7 +349,7 @@ Tabib itu seorang lelaki tua dengan rambut kelabu yang dipotong pendek. Ia membe
 
 "Belum sampai merusak urat utama. Namun robekannya melewati bagian telapak yang sering menerima tekanan. Jika kamu terus mengangkat beban, luka ini akan terbuka lagi."
 
-Tabib mengoleskan ramuan berbau tajam pada luka. Rasa panas menyebar dari pangkal ibu jari sampai pergelangan. Qian menarik napas, tetapi tidak menarik tangannya.
+Tabib mengoleskan ramuan berbau tajam pada luka. Rasa panas menyebar dari pangkal ibu jari sampai pergelangan. Qian menarik napas, tetapi tidak menggerakkan tangannya.
 
 "Berapa lama saya tidak boleh memakai tangan kanan?"
 
@@ -367,7 +367,7 @@ Qian mengangkat bahu kirinya sedikit, lalu segera menurunkannya karena gerakan i
 
 Tabib menuliskan nama dan jenis perawatan pada potongan kayu tipis, kemudian menyerahkannya kepada petugas di luar. "Bawa catatan ini kepada pengawas. Kalau ia memerintahkan anak ini mengangkat beban berat, ia harus tahu akibatnya."
 
-Qian melihat potongan kayu itu dibawa pergi.
+Qian mengikuti petugas yang membawa potongan kayu itu dengan pandangan.
 
 "Apakah saya harus membayar ramuan?"
 
@@ -487,7 +487,7 @@ Qian melihat tangan kanannya yang terbalut.
 
 Ma Zhen berjalan melewatinya. Tongkat kayu hitamnya mengetuk lantai dua kali sebelum ia menghilang di balik pintu.
 
-Qian menunggu sampai langkah itu menjauh. Ia tahu pekerjaan memilah kayu akan lebih lambat jika hanya menggunakan tangan kiri. Namun setidaknya ia tidak perlu membuka luka untuk mengangkat beban.
+Qian tahu pekerjaan memilah kayu akan lebih lambat jika hanya menggunakan tangan kiri. Namun setidaknya ia tidak perlu membuka luka untuk mengangkat beban.
 
 Ia kembali ke tempat tinggal para pekerja menjelang sore. Deng Shun duduk di luar bangunan, membersihkan lumpur dari sandal jeraminya. Lutut kanannya diluruskan ke depan. Di sampingnya terdapat gulungan tali pendek dan sepotong kayu yang sedang ia haluskan.
 
@@ -843,7 +843,7 @@ Namun kali ini ia tidak akan menyebut nama siapa pun sebelum mengetahui apakah o
 
 Pada pagi berikutnya, Deng Shun menerima tugas di lereng timur.
 
-Jalur itu tidak terlalu jauh dari gudang, tetapi permukaannya menanjak dan dipenuhi batu lepas. Para pekerja harus memindahkan potongan kayu dari tempat penebangan kecil ke tempat penumpukan. Bebannya tidak sebesar sasaran batu, tetapi perjalanan naik turun membuat lutut harus menahan berat tubuh berulang kali.
+Jalur itu tidak terlalu jauh dari gudang, tetapi permukaannya menanjak dan dipenuhi batu lepas. Para pekerja harus memindahkan potongan kayu dari tempat penebangan kecil ke tempat penumpukan. Bebannya tidak sebesar sasaran batu, tetapi perjalanan naik turun membuat lutut para pekerja menahan beban berulang kali.
 
 Qian melihat Deng mengambil tongkat pendek sebelum berangkat.
 
@@ -885,7 +885,7 @@ Qian mengangkat keranjang dengan tangan kiri.
 
 "Saya tidak akan melakukannya, Tuan."
 
-Ma Zhen menatapnya beberapa saat, lalu pergi.
+Ma Zhen menatapnya, lalu pergi.
 
 Tempat pembuangan berada di belakang gudang perbaikan. Benda yang masih dapat dipakai disusun di satu sisi. Kayu patah, besi bengkok, dan tali yang tidak lagi layak digunakan diletakkan di dalam bak besar. Seorang pekerja bertugas memisahkan bahan yang dapat diperbaiki dari bahan yang harus dibuang.
 
@@ -1473,7 +1473,7 @@ Deng berdiri perlahan. Ia menempatkan kedua kaki selebar bahu, lalu sedikit mene
 
 "Ini bukan jurus," katanya. "Hanya cara berdiri agar beban tidak jatuh ke satu bagian tubuh."
 
-Qian mencoba menirunya sambil duduk. Gerakan pinggang membuat rusuknya sakit.
+Qian mencoba menirukan gerakan pinggang itu sambil duduk. Gerakan pinggang membuat rusuknya sakit.
 
 "Jangan lakukan sekarang," kata Deng. "Kamu belum pulih."
 
@@ -1640,7 +1640,7 @@ Pengawas halaman mencoba masuk. "Tuan Muda, kami akan mengirim pekerja lain."
 
 "Kalau begitu, kirim sekarang."
 
-Ia mengayunkan gulungan kain ke meja alat. Gulungan itu jatuh dan terbuka. Murid tersebut menarik napas, lalu memandang Qian.
+Ia melempar gulungan kain ke meja alat. Gulungan itu jatuh dan terbuka. Murid tersebut menarik napas, lalu memandang Qian.
 
 "Kamu. Bawa sasaran itu."
 
@@ -2327,7 +2327,7 @@ Deng berhenti.
 
 Qian menundukkan kepala. "Terima kasih."
 
-"Jangan berterima kasih dengan anggapan aku bersaksi untuk membantumu."
+"Jangan menganggap kesaksianku sebagai bantuan untukmu."
 
 Qian mengangkat pandangan.
 
@@ -2770,7 +2770,7 @@ Qian tidak langsung bergerak.
 
 "Statusmu akan diubah dalam catatan Balai Urusan Dalam. Mulai hari ini, kamu tidak lagi berada di bawah pengawasan Ma Zhen sebagai budak."
 
-Qian menatap Gu. Ia telah membayangkan kata itu selama bertahun-tahun. Namun kata itu belum menjawab apakah ia boleh belajar bela diri.
+Qian menatap Gu. Ia telah membayangkan kata itu selama bertahun-tahun. Namun pembebasan belum menjawab apakah ia boleh belajar bela diri.
 
 "Apakah saya sudah diterima sebagai murid luar?"
 
