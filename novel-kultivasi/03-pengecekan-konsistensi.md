@@ -392,3 +392,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pedang Eksekusi adalah senjata fisik, tidak memilih Qian, tidak menyembuhkan, dan tidak menyimpan qi.
 - [ ] Pada akhir Bab 370, Qian belum membentuk Simpul Arus dan belum kembali menggunakan qi dalam pertarungan.
 - [ ] Usia Qian harus konsisten dengan durasi cerita. Romance tetap dilarang sebelum kedewasaan dinyatakan jelas dalam naskah.
+
+
+## 16. Checklist Arc Kedua Era 8 (Bab 371–410)
+
+- [ ] Qian menuju Qingshi berdasarkan petunjuk yang benar-benar ia peroleh, bukan pengetahuan tiba-tiba.
+- [ ] Lu Wenxiu adalah tabib meridian, bukan pendekar mahakuasa, guru rahasia, atau pemulih dantian.
+- [ ] Lu hanya mengenali kerusakan yang dapat diperiksa. Ia tidak mengidentifikasi Jaringan Meridian Tiga Arus atau mengetahui sejarahnya.
+- [ ] Pengetahuan Qian berasal dari petunjuk Devan, pemeriksaan/bagan umum Lu, dan eksperimen sendiri; ketiganya tidak saling menggantikan.
+- [ ] Bagan meridian adalah pengetahuan pengobatan umum, bukan teknik eksklusif atau manual kultivasi.
+- [ ] Bahan spiritual hanya membantu penguatan jaringan meridian; bukan sumber qi atau obat pemulih dantian.
+- [ ] Qian kalah dari Huo Cheng dalam bentrokan langsung karena tidak memiliki qi. Ia mundur dengan taktik, bukan tiba-tiba mengungguli lawan.
+- [ ] Percobaan pertama dan kedua gagal; percobaan berikutnya juga memiliki risiko nyata dan konsekuensi.
+- [ ] Simpul Arus pertama baru berhasil pada Bab 410 dan hanya menampung qi sangat sedikit untuk waktu singkat.
+- [ ] Pada akhir Bab 410 Qian belum memiliki jaringan penghubung, tidak dapat melepaskan serangan qi, dan belum mampu memakai teknik lama secara normal.
+- [ ] Dantian tetap hancur permanen. Tidak ada dantian kedua.
+- [ ] Usia Qian dan lama perjalanan harus dicatat dalam naskah. Tidak ada romance sebelum dewasa.
