@@ -4151,3 +4151,184 @@ Qian berdiri di antara Fang dan Luo Peng. Ia tidak membawa pedang, tidak membawa
 Mereka akan meninggalkan gerobak di rumah singgah dan melanjutkan dengan berjalan kaki melalui jalur yang lebih tinggi. Peti ketiga masih belum ditemukan. Pos penanda masih belum diperiksa. Jejak roda tetap tidak menunjuk ke mana pun.
 
 Tetapi untuk pertama kalinya sejak meninggalkan Lingjian, kelompok itu harus memilih jalan bukan berdasarkan peta sekte, melainkan berdasarkan keadaan tanah, izin orang setempat, dan batas kemampuan mereka sendiri.
+
+
+## Bab 28 — Tiang yang Tidak Memberi Tanda
+
+Mereka tidak langsung memasuki jalur kebun.
+
+Pagi itu, Zhou meminta Fang menemui pemilik kebun lebih dahulu. Lelaki bertopi anyaman yang mereka temui sehari sebelumnya sedang menyiapkan keranjang di dekat pagar. Setelah mendengar bahwa rombongan hendak melewati jalur setapak menuju pos penanda, ia mengizinkan mereka melintas dengan syarat pagar tetap tertutup dan mereka tidak memetik hasil kebun.
+
+“Kami hanya akan melewati jalan setapak,” kata Zhou. “Jika ada bagian yang harus kami sentuh atau singkirkan, kami akan meminta izin.”
+
+“Jangan menebang apa pun,” jawab lelaki itu. “Ranting yang menutup jalan bisa kalian geser jika tidak merusak tanaman. Kalau terlalu berat, biarkan saja.”
+
+Zhou menyetujui syarat itu. Ia juga menanyakan apakah ada orang yang tinggal di sekitar pos penanda. Lelaki itu menggeleng.
+
+“Penjaganya biasanya datang dari dusun bawah. Saya tidak tahu apakah dia bermalam di sana.”
+
+Mereka melewati pagar satu per satu. Fang berjalan paling depan untuk memeriksa tanah dan ranting, Zhou menyusul, lalu Qian dan Luo Peng. Tidak ada yang membawa muatan. Qian membawa buku catatan yang disimpan dalam kantong kain, sementara pedangnya tetap berada di rumah singgah bersama perlengkapan lain.
+
+Jalur menanjak itu lebih sempit daripada yang tampak dari bawah. Di beberapa tempat, akar pohon melintang di atas tanah. Fang meminta mereka memperlambat langkah ketika melewati bagian yang lembap. Ranting yang menutup lintasan memang dapat digeser, tetapi mereka tidak mematahkan batang yang masih hidup.
+
+Setelah melewati rumpun bambu, jalur berbelok ke punggung bukit. Dari sana terlihat sebuah tiang kayu tinggi di tanah terbuka. Di bawahnya berdiri bangunan kecil beratap rendah, sebagian dindingnya tertutup tanaman merambat.
+
+“Pos penanda,” kata Fang.
+
+Tiang itu memiliki dua papan kayu yang dipasang pada poros melintang. Satu papan menghadap jalan utara, satu lagi menghadap ke arah pos timbang. Keduanya dapat dinaikkan atau diturunkan melalui tali yang melewati katrol di bagian atas tiang. Dari kejauhan, posisi papan seharusnya dapat dibaca oleh pos berikutnya.
+
+Namun kedua papan itu menggantung miring. Salah satunya hampir sejajar dengan tiang, sedangkan papan lain tertahan pada sudut yang tidak sama.
+
+Zhou berhenti sebelum memasuki tanah terbuka. Ia memeriksa sekeliling, kemudian memberi isyarat agar yang lain tetap bersama.
+
+“Tidak ada orang yang terlihat,” kata Luo Peng.
+
+“Jangan menyimpulkan pos ini kosong hanya karena penjaganya tidak tampak,” jawab Zhou. “Kita periksa bangunan dan perangkatnya dari luar lebih dahulu.”
+
+Fang berjalan mengitari tiang. Tanah di sekitar pangkalnya keras dan dipenuhi rumput pendek. Di sisi bangunan kecil, ia menemukan bekas pijakan yang lebih baru daripada tanah di sekitarnya. Ada juga sepotong tali ijuk pendek dekat batu datar.
+
+“Sepertinya ada orang yang bekerja di sini,” katanya.
+
+“Seberapa baru?” tanya Zhou.
+
+“Tidak bisa dipastikan. Tanahnya kering di bagian atas. Hujan kemarin mungkin mengubah bentuknya.”
+
+Qian tidak menulis kesimpulan. Ia mencatat lokasi tali dan bekas pijakan setelah Fang menunjukkan tempatnya.
+
+Pintu bangunan tidak terkunci. Zhou mengetuk dua kali dan memanggil penjaga pos. Tidak ada jawaban. Ia menunggu sejenak sebelum mendorong pintu dengan tangan terbuka.
+
+Ruangan itu sederhana. Sebuah meja pendek berdiri dekat dinding, dengan bangku, kendi air, dan rak untuk menyimpan tali serta alat perbaikan. Di atas meja terdapat buku catatan tipis, tetapi beberapa halaman awalnya lembap dan saling menempel. Tidak ada orang di dalam.
+
+Zhou tidak menyentuh buku itu. Ia memeriksa sudut ruangan dan melihat sebuah cangkir dengan sisa air yang sudah berdebu di permukaannya. Di dekat pintu terdapat sepasang sandal jerami. Salah satunya terbalik.
+
+“Penjaganya mungkin sedang pergi,” kata Luo Peng.
+
+“Ya. Kita belum tahu ke mana,” jawab Zhou.
+
+Fang menunjuk rak peralatan. Ada gulungan tali baru yang belum dibuka, tetapi tidak ada pasak kayu kecil yang biasanya digunakan untuk mengunci posisi tuas di bawah tiang.
+
+“Periksa perangkat dari bawah,” kata Zhou. “Jangan memanjat.”
+
+Fang keluar dan memeriksa pangkal tiang. Tali utama masih terhubung dengan tuas pengendali. Salah satu tali cabang tampak kendur dan seratnya terurai dekat katrol bawah. Pada tuas terdapat lubang tempat pasak pengunci seharusnya dipasang. Lubang itu kosong.
+
+“Papan tidak dapat ditahan pada posisi yang benar tanpa pasak,” kata Fang. “Tali cabang yang aus juga membuat gerakannya tidak seimbang.”
+
+“Apakah talinya putus?” tanya Zhou.
+
+“Belum. Seratnya terurai, tetapi masih menahan sebagian beban. Jika ditarik kuat, mungkin akan putus.”
+
+Zhou mengamati papan yang menggantung miring. “Jadi perangkat ini tidak dapat memberi tanda dengan benar.”
+
+“Tidak dalam keadaan sekarang.”
+
+Qian memandang tuas dan tali. “Apakah pasaknya hilang?”
+
+Fang memeriksa tanah di bawah tuas. “Tidak terlihat di sini. Bisa saja terlepas dan jatuh, dibawa penjaga untuk diganti, atau memang dilepas. Kita belum tahu.”
+
+Zhou mengangguk. “Catat kondisi yang bisa kita pastikan. Jangan tulis penyebabnya sebagai fakta.”
+
+Qian membuka buku dengan tangan kiri dan menuliskan: satu pasak pengunci tidak berada pada tempatnya; tali cabang aus dan seratnya terurai; kedua papan tidak berada pada posisi tanda yang dapat dibaca dengan jelas. Ia menambahkan bahwa penjaga tidak ditemukan saat pemeriksaan dan pintu bangunan tidak terkunci.
+
+Fang meminta izin kepada Zhou untuk memeriksa bagian luar katrol. Ia tidak menarik tali. Dengan menggunakan tongkat pendek yang dibawanya, ia mengangkat sedikit serat yang terurai untuk melihat apakah ada bekas potongan bersih.
+
+“Tidak ada bekas tebasan yang jelas,” katanya. “Seratnya aus dan pecah tidak beraturan. Tetapi saya tidak bisa menentukan sudah berapa lama.”
+
+“Apakah ini cukup untuk menjelaskan mengapa pos tidak menjawab?” tanya Luo Peng.
+
+“Cukup untuk menjelaskan mengapa papan tidak dapat dipasang pada posisi yang benar sekarang,” jawab Fang. “Belum cukup untuk mengetahui sejak kapan perangkat itu tidak berfungsi.”
+
+Zhou melihat ke arah jalan utara. Dari tanah terbuka itu, sebagian jalur terlihat melewati sela pepohonan. Tiang tersebut memang dapat dilihat dari kejauhan, tetapi papan yang menggantung miring tidak menyampaikan tanda yang jelas.
+
+“Jangan memperbaikinya dengan tali yang ada,” katanya. “Jika putus saat ditarik, papan bisa jatuh dan merusak poros. Kita tidak membawa bahan pengganti.”
+
+Luo Peng memandang bangunan kecil. “Kita bisa menunggu penjaganya.”
+
+“Kita bisa menunggu sebentar. Namun, kita juga perlu mencari tahu apakah ada tempat tinggal atau sumber air di dekat sini.”
+
+Fang memeriksa sisi belakang bangunan. Ada jalan menurun yang lebih lebar daripada jalur kebun. Jalan itu menuju lembah kecil, tetapi tertutup semak pada beberapa bagian.
+
+“Jejaknya menuju dusun bawah,” katanya. “Mungkin jalur yang biasa digunakan penjaga.”
+
+Zhou tidak langsung mengikuti. Ia meminta Fang memeriksa jarak dan kondisi jalan dari tempat mereka berdiri. Setelah beberapa saat, Fang kembali.
+
+“Jalan menurun masih bisa dilalui. Tidak ada tanda longsor. Tetapi kita tidak tahu berapa jauh sampai dusun.”
+
+“Kita tidak akan meninggalkan pos tanpa laporan,” kata Zhou. “Luo Peng, tetap di sini bersama Qian. Jangan menyentuh perangkat. Fang ikut saya memeriksa jalan sampai titik yang masih terlihat dari pos. Jika kami tidak kembali sebelum matahari mencapai puncak tiang, kalian kembali ke jalur kebun dan menunggu di rumah singgah.”
+
+Qian menatap Zhou. “Saya tidak ikut?”
+
+“Kamu tetap di sini untuk mencatat kondisi dan menjaga agar tidak ada orang yang menyentuh perangkat. Luo Peng mendampingimu. Jangan masuk ke jalan menurun dan jangan mengejar siapa pun.”
+
+Qian mengangguk.
+
+Zhou dan Fang berjalan menuruni jalan itu. Mereka tidak menghilang dari pandangan dengan segera. Dari tempat Qian berdiri, keduanya masih terlihat sampai melewati tikungan pertama. Luo Peng tetap di dekat pintu bangunan, sementara Qian duduk di batu datar yang cukup jauh dari tiang.
+
+Ia mengamati papan yang tergantung miring. Dari arah pos timbang, papan itu mungkin terlihat seperti tanda yang tidak selesai dipasang. Dari arah utara, salah satunya tertutup sebagian oleh batang pohon. Ia mencoba membayangkan bagaimana penjaga menggerakkan tuas, tetapi tidak berani menyimpulkan urutan geraknya hanya dari bentuk alat.
+
+“Jangan terlalu lama memandangi tali itu,” kata Luo Peng. “Kamu tidak perlu memperbaikinya.”
+
+“Saya sedang melihat posisi papan dari dua arah.”
+
+“Dan apa kesimpulanmu?”
+
+“Belum ada. Saya tidak tahu tanda apa yang seharusnya dipasang hari ini.”
+
+Luo Peng mengangguk. “Bagus. Setidaknya kamu tahu apa yang belum kamu ketahui.”
+
+Mereka menunggu. Angin menggerakkan daun-daun di sekitar pos, tetapi papan kayu itu hanya bergetar sedikit. Tidak ada tanda yang berubah.
+
+Qian memperhatikan bagian bawah tiang. Rumput di dekat tuas tertekan pada satu sisi, membentuk bidang kecil yang lebih rata. Ia tidak tahu apakah itu bekas orang berdiri atau akibat orang meletakkan peralatan. Ia mencatatnya sebagai kondisi tanah, bukan jejak seseorang.
+
+Tak lama kemudian, Zhou dan Fang kembali. Mereka belum mencapai dusun. Jalan menurun berbelok dan tertutup pepohonan setelah jarak yang tidak jauh.
+
+“Kita menemukan bekas roda kecil dan jejak kaki,” kata Fang. “Tetapi jalur itu sering dipakai warga. Tidak ada yang bisa kita ikuti dengan yakin.”
+
+“Apakah ada rumah di bawah?” tanya Luo Peng.
+
+“Belum terlihat. Kita perlu bertanya kepada pemilik kebun atau warga dusun, bukan menebak.”
+
+Zhou berdiri di depan tiang. “Kita sudah memastikan pos ini tidak dapat mengirim tanda dengan benar. Kita belum mengetahui keberadaan penjaga, kapan perangkat terakhir berfungsi, atau mengapa pasaknya tidak ada.”
+
+“Apakah kita perlu tinggal sampai penjaganya kembali?” tanya Qian.
+
+“Tidak. Kita catat keadaan dan melapor. Kita juga perlu meminta pemeriksaan oleh orang yang bertanggung jawab atas pemeliharaan pos. Jika penjaga tidak ditemukan, Balai Tugas dapat menghubungi pengurus dusun.”
+
+Zhou meminta Qian membacakan catatannya. Qian menyampaikan keadaan papan, tali, pasak, bangunan, dan jalan menurun. Ia tidak memasukkan dugaan bahwa seseorang sengaja melepas pasak.
+
+“Tambahkan satu hal,” kata Zhou. “Pos ini tidak dapat dibaca dengan jelas dari kedua arah. Itu dampak yang bisa kita pastikan.”
+
+Qian menambahkan kalimat tersebut.
+
+Mereka memutuskan kembali melalui jalur kebun. Sebelum pergi, Zhou menutup pintu bangunan tanpa mengunci, karena tidak ada kunci yang terlihat dan ia tidak ingin merusak pintu. Ia meletakkan sepotong kayu kecil di celah pintu sebagai penanda bahwa pintu telah diperiksa, bukan untuk menghalangi orang masuk. Ia juga meminta Luo Peng mengingat posisi papan agar dapat dilaporkan dengan tepat.
+
+Di pagar kebun, pemiliknya sedang membawa keranjang kosong. Zhou menyampaikan bahwa mereka telah melewati jalur dengan hati-hati dan tidak merusak tanaman. Ia juga bertanya apakah pemilik kebun mengetahui siapa yang bertanggung jawab atas pos penanda.
+
+“Biasanya seorang penjaga dari dusun bawah,” jawab lelaki itu. “Namanya Han Du. Dia tinggal bersama kakaknya. Kalau kalian turun dari jalan belakang, mungkin bisa menemukannya.”
+
+“Apakah Anda melihatnya hari ini?”
+
+“Tidak. Kemarin sore saya melihat dia membawa gulungan tali ke arah bukit. Saya tidak tahu apakah dia menuju pos atau pulang.”
+
+Zhou tidak segera bertanya lebih jauh. “Apakah Anda tahu apakah tali itu untuk memperbaiki perangkat?”
+
+“Tidak. Saya hanya melihat gulungannya.”
+
+Qian mencatat nama Han Du dan keterangan itu sebagai informasi dari pemilik kebun. Ia tidak menulis bahwa Han Du membawa tali untuk memperbaiki pos, karena lelaki itu sendiri tidak mengetahui tujuannya.
+
+Mereka kembali ke rumah singgah menjelang sore. Wei Shun menyambut mereka di halaman.
+
+“Gerobak aman,” katanya. “Tidak ada yang mencoba mendekat. Pengelola juga sudah mencatat barang yang kita titipkan.”
+
+Zhou meminta semua orang berkumpul setelah makan. Ia menyampaikan hasil pemeriksaan pos penanda dan memutuskan bahwa kelompok tidak akan turun ke dusun hari itu. Mereka akan mengirim laporan terlebih dahulu, lalu meminta petunjuk Balai Tugas mengenai kewenangan untuk menemui penjaga pos.
+
+“Kalau penjaganya memang Han Du, kita bisa mencarinya besok,” kata Luo Peng.
+
+“Jika Balai Tugas memberi izin dan kita tahu jalur yang benar,” jawab Zhou. “Kita tidak sedang melakukan penyelidikan pribadi.”
+
+Qian menutup buku catatannya. Pangkal ibu jarinya kembali terasa kaku, tetapi kali ini ia telah menyelesaikan bagian penting sebelum rasa itu muncul. Ia menyerahkan buku kepada Zhou untuk diperiksa.
+
+Di dalam laporan, ada satu hal yang sudah jelas: pos penanda tidak berfungsi sebagaimana mestinya. Namun penyebabnya belum diketahui. Pasak pengunci tidak berada di tempatnya, tali cabang aus, dan penjaga tidak ditemukan. Pemilik kebun menyebut nama Han Du, tetapi tidak mengetahui ke mana lelaki itu pergi.
+
+Mereka telah menemukan kerusakan, bukan pelaku.
+
+Dan selama pos itu tidak dapat memberi tanda, jalan utara tetap berjalan tanpa peringatan yang seharusnya diterimanya.
