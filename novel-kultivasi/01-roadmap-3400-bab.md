@@ -144,12 +144,12 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - **Rangkaian tiga langkah:** tetap merupakan pola pribadi yang belum matang, dapat dibaca lawan, dan perlu terus diubah.
 
 **Tokoh dan batas hubungan**
-- Pengajar Balai Pengajaran: tegas dan adil; menuntut Qian menguasai dasar resmi, bukan antagonis yang sengaja menghalangi.
-- Rival murid luar: arogan, berasal dari keluarga yang memiliki hubungan dengan lingkungan sekte, dan memandang rendah latar belakang Qian. Persaingan berkembang melalui hasil dan tindakan, bukan penghinaan berulang tanpa perkembangan.
-- Murid luar yang baik: menjadi kenalan yang memperlakukan Qian dengan wajar. Jangan langsung menjadikannya sahabat atau anggota tim tetap.
-- Murid tamu dari sekte lain: membuka hubungan pertama dengan kekuatan luar Lingjian.
+- **Han Zhenyu:** pengajar Balai Pengajaran yang tegas dan teliti. Ia menuntut Qian menguasai dasar resmi dan menilai hasil latihan, bukan menjadi antagonis yang sengaja menghalangi.
+- **Xu Cheng:** rival murid luar berusia 16 tahun yang arogan dan memiliki hubungan keluarga dengan lingkungan sekte. Ia meremehkan latar belakang Qian, tetapi bukan penjahat yang selalu merancang jebakan.
+- **Tang Mu:** kenalan murid luar berusia 15 tahun yang memperlakukan Qian dengan wajar. Hubungan mereka tumbuh perlahan; ia bukan sahabat instan atau anggota tim tetap.
+- **Pei Zhaolin:** murid tamu berusia 17 tahun dari Sekte Yunjin, perguruan pedang regional dengan gaya berbeda. Ia menguji kabar tentang Qian, bukan datang sebagai musuh turun-temurun.
 - Gu Shouyuan tetap penting, tetapi tidak hadir untuk menyelesaikan setiap masalah Qian.
-- Nama dan rupa rinci tokoh baru belum dikunci. Saat ditetapkan, masukkan ke panduan tokoh sebelum naskah bab terkait ditulis.
+- Ciri visual dan watak keempat tokoh sudah dikunci dalam `02-rupa-tokoh.md`. Jangan mengubahnya tanpa revisi kanon.
 
 **Batas kesinambungan**
 - Qian memulai Era 2 pada usia 14 tahun, baru dibebaskan dan diterima sebagai murid luar pada Bab 35.
