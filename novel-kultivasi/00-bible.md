@@ -426,4 +426,4 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 
 ### Status Revisi Era 8 — Outline Lama Bab 331–530 Ditarik
 
-Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti evaluasi dalam `08-redesain-era8.md`.
+Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti rancangan kerja dalam `09-sirkulasi-dan-konflik-jianghu.md`.
