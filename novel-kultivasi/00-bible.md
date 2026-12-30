@@ -392,7 +392,7 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Aturan turnamen melarang racun dan serangan setelah lawan menyerah. Senjata terdaftar diperbolehkan. Wasit dapat menghentikan pertandingan karena penyerahan, ketidakmampuan melanjutkan, atau keluar gelanggang. Cedera tetap mungkin terjadi.
 - Era 5 berakhir pada Bab 220. Luo Tian baru mulai memperhatikan Qian setelah kemenangan final dan pengumuman hak akses Manual Inti. Tidak ada pencurian, pembunuhan, fitnah, atau penghancuran dantian pada Era 5.
 - Era 6 memberi ruang bagi Qian menikmati dan menjalankan hadiah, serta bagi Luo Tian membangun kecemburuan, kepentingan, dan kesempatan. Era 7 (Bab 261–330) menampung pembangunan akses Luo, pencurian Manual Inti, pembunuhan Tetua Penjaga Manual, fitnah, proses hukuman, penghancuran dantian pada Bab 322, pelarian, dan pertemuan awal Xie San pada Bab 330. Rentang ini diperluas menjadi 70 bab agar sebab-akibat tidak dipadatkan.
-- Dantian Qian hancur permanen pada Bab 322. Ia tidak memulihkannya dan tidak membentuk dantian kedua. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai pada Bab 331; pembangunan Jaringan Simpul Tiga Arus memerlukan proses panjang.
+- Dantian Qian hancur permanen pada Bab 322. Ia tidak memulihkannya dan tidak membentuk dantian kedua. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai setelahnya; sistem kultivasi pascadantian masih dalam redesain dan belum ditetapkan.
 
 
 ### Kanon Manual Inti dan Penjagaan (Era 6–7)
