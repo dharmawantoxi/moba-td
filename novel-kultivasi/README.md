@@ -133,3 +133,8 @@ Tidak ada target jumlah bab keseluruhan, jumlah bab per era, atau nomor bab untu
 ## Status prosa Era 2 — Bab 8–14
 
 Prosa Era 2 telah berlanjut sampai Bab 14 dalam `41-prosa-pembuka-era2.md`. Bab 14, **“Napas yang Tidak Seirama”**, memperkenalkan latihan metode kultivasi resmi Lingjian: Qian merasakan aliran qi sesaat tetapi belum mampu mempertahankan sirkulasi. Ketidakstabilan diperlakukan sebagai kendali awal yang belum matang; Meridian Tiga Arus belum dikenali. Telapak kanan tetap dalam pemulihan, tidak ada qi tempur, dan bahan pembantu kultivasi belum diberikan kepada Qian. Audit pembacaan internal tersedia di [47-audit-pembacaan-prosa-era2-bab14.md](./47-audit-pembacaan-prosa-era2-bab14.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–14 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+
+
+## Status prosa Era 2 — Bab 8–15
+
+Prosa Era 2 kini berlanjut sampai Bab 15 dalam `41-prosa-pembuka-era2.md`. Bab 15, **“Langkah dan Tarikan Napas”**, menguji koordinasi napas biasa dengan perpindahan berat dan perubahan arah. Ini bukan sirkulasi qi saat bergerak: Qian belum menggunakan qi untuk memperkuat gerak dan masih melakukan kesalahan pijakan. Telapak kanan tetap dalam pemulihan dan ia belum kembali menggunakan pedang. Audit pembacaan internal tersedia di [48-audit-pembacaan-prosa-era2-bab15.md](./48-audit-pembacaan-prosa-era2-bab15.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–15 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
