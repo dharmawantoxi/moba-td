@@ -1152,3 +1152,155 @@ Qian menyimpan surat pembebasan di bagian dalam bajunya. Ia berjalan menuju ruan
 Untuk pertama kalinya, ia memiliki kesempatan memilih jalan hidupnya sendiri.
 
 Kesempatan itu belum menjamin ia akan berhasil.
+
+
+---
+
+## Adegan lanjutan: Penilaian Calon Murid Luar
+
+Tiga hari setelah menerima surat pembebasan, Qian dipanggil ke halaman penilaian Balai Pengajaran. Luka di rusuknya belum hilang, tetapi ia sudah dapat berjalan tanpa menahan napas setiap beberapa langkah. Bahu kirinya masih sulit diangkat melewati dada. Tabib yang memeriksanya melarang gerakan berat, sehingga Gu meminta penilaian dilakukan tanpa memaksanya menguji kekuatan penuh.
+
+Halaman itu tidak ramai. Enam calon murid berdiri di sisi utara, masing-masing mengenakan pakaian sederhana. Ada yang berasal dari keluarga pekerja sekte, ada yang dikirim perguruan kecil, dan ada pula anak pedagang yang membayar biaya penilaian. Mereka membawa pakaian latihan sendiri. Qian hanya mengenakan baju bersih pinjaman dari ruang calon murid.
+
+Seorang instruktur bertubuh tegap berdiri di depan mereka. Rambutnya mulai beruban di pelipis, dan bekas luka tipis memanjang dari bawah telinga kanan ke leher. Namanya Han Zhenyu. Ia memegang papan catatan dan berbicara tanpa meninggikan suara.
+
+“Penilaian ini bukan pertandingan. Kalian akan diuji dalam kondisi tubuh, keseimbangan, pengendalian napas, dan kemampuan mengikuti instruksi. Tidak seorang pun diminta menunjukkan jurus tingkat tinggi. Jika ada yang menyembunyikan cedera atau memaksakan diri, penilaian akan dihentikan.”
+
+Tatapannya berhenti pada Qian.
+
+“Kamu Chen Qian?”
+
+“Benar.”
+
+“Catatan tabib menyebut bahu dan rusukmu belum pulih. Kamu boleh menghentikan ujian kapan saja. Namun bagian yang tidak dapat kamu ikuti akan dicatat.”
+
+Qian mengangguk. Ia tidak ingin gagal karena memaksakan tubuh, tetapi ia juga tidak ingin meminta pengecualian lebih dari yang diperlukan.
+
+Ujian pertama adalah ketahanan tubuh. Para calon murid diminta berjalan mengitari halaman sambil membawa beban kayu yang tidak terlalu berat. Qian memilih beban paling ringan setelah instruktur menyatakan pilihan itu diperbolehkan bagi peserta yang sedang pulih.
+
+Ia menyelesaikan putaran tanpa berhenti, tetapi langkahnya lebih lambat daripada empat peserta lain. Pada putaran terakhir, rusuknya mulai sakit. Ia mengatur napas pendek dan menjaga beban tetap dekat dengan tubuh, mengikuti cara mengangkat yang pernah diajarkan pekerja tua. Ketika tiba di garis akhir, ia meletakkan beban dengan hati-hati.
+
+Han Zhenyu mencatat hasilnya tanpa komentar.
+
+Ujian kedua mengukur keseimbangan dan pijakan. Para calon murid harus melintasi deretan balok rendah, berpindah arah pada tanda, lalu berhenti tanpa kehilangan keseimbangan. Qian tidak cepat. Namun ia menempatkan kaki dengan cermat dan tidak mengayunkan tubuh berlebihan. Pada belokan kedua, bahu kirinya terasa nyeri ketika ia mencoba menahan gerakan. Ia mengubah arah dengan langkah lebih pendek dan berhasil menyelesaikan lintasan.
+
+Salah satu calon murid mendengus melihat kecepatannya. Qian tidak menoleh.
+
+Ujian ketiga adalah pengaturan napas. Han Zhenyu memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
+
+Qian mengikuti. Pada tarikan kedua, napasnya tersendat karena rusuk yang cedera. Ia mengurangi kedalaman tarikan dan menyesuaikan hitungan. Hasilnya tidak sempurna, tetapi iramanya kembali stabil.
+
+“Siapa yang mengajarimu?” tanya Han.
+
+“Seorang pekerja tua.”
+
+“Dia murid Lingjian?”
+
+“Saya tidak tahu. Dia tidak pernah mengatakan begitu.”
+
+Han menatap catatannya. “Apa yang dia ajarkan?”
+
+“Cara berdiri, mengangkat beban, dan mengatur napas supaya tenaga tidak cepat habis.”
+
+“Pernah dia mengajarimu mengalirkan tenaga dalam?”
+
+“Tidak.”
+
+Han tidak bertanya lagi.
+
+Setelah istirahat singkat, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
+
+Asisten memperagakannya dua kali. Para calon murid diminta mengulang urutannya.
+
+Qian memperhatikan kaki, pinggang, dan posisi bahu. Ia tidak mencoba menghafal gerakan tangan saja. Ketika gilirannya tiba, ia melakukan tiga perpindahan pertama dengan cukup tepat. Pada gerakan menghindar, ia memindahkan kaki terlalu jauh dan membuat sisi tubuhnya terbuka. Gerakan tangan terakhir juga terlambat.
+
+“Ulangi,” kata Han.
+
+Qian mencoba lagi. Kali ini ia memperpendek langkah menghindar, tetapi tetap terlambat mengangkat tangan.
+
+“Kenapa kamu mengubah jarak langkah?” tanya Han.
+
+“Pada contoh kedua, berat tubuh asisten lebih cepat kembali ke kaki belakang. Kalau saya mengambil langkah sejauh contoh pertama, tubuh saya belum siap untuk gerakan berikutnya.”
+
+“Apakah kamu yakin?”
+
+“Tidak sepenuhnya. Saya hanya melihat pinggangnya berputar lebih awal pada contoh kedua.”
+
+Han meminta asisten mengulang rangkaian dengan sengaja memperlambat perpindahan pinggang. Qian memperhatikan, lalu menggeleng.
+
+“Sekarang gerakan tangannya lebih mudah diikuti, tetapi pijakannya membuat tubuhnya berhenti sebelum gerakan terakhir.”
+
+Han mengangguk kecil. “Apa yang kamu simpulkan?”
+
+“Jarak langkahnya tidak bisa dipisahkan dari gerakan setelahnya.”
+
+“Benar untuk rangkaian ini. Tetapi kamu masih salah menempatkan tangan. Mengerti urutan bukan berarti tubuhmu mampu melakukannya.”
+
+Qian menurunkan tangan. “Saya tahu.”
+
+Han meminta asisten memperagakan rangkaian yang sama dari sudut berbeda. Kali ini Qian salah membaca perpindahan kaki pertama. Ia mengira asisten akan bergerak ke luar, padahal gerakan berikutnya masuk ke garis tengah. Han menghentikan ujian sebelum Qian mengulanginya.
+
+“Kamu cepat memperhatikan perubahan gerak,” kata Han. “Namun kamu masih mudah menyimpulkan maksud dari satu tanda. Itu kelemahan yang dapat membuatmu salah membaca lawan.”
+
+Qian tidak membantah.
+
+Ujian terakhir adalah pengenalan dasar senjata. Para calon murid diminta memegang pedang kayu, mengambil posisi awal, lalu mengikuti tiga instruksi sederhana: menjaga ujung pedang tetap mengarah ke sasaran, memindahkan kaki tanpa menyilangkan pijakan, dan mengembalikan pedang ke posisi aman.
+
+Qian pernah melihat pedang digunakan dari luar halaman, tetapi belum pernah memegangnya untuk berlatih. Genggamannya terlalu kaku. Ketika diminta memindahkan kaki, ujung pedangnya turun. Ia mencoba memperbaiki posisi, tetapi bahu kirinya membatasi gerakan.
+
+Han mengambil pedang kayu itu sebelum Qian memaksakan diri.
+
+“Cukup. Kamu belum memiliki dasar penggunaan pedang.”
+
+“Apakah itu berarti saya gagal?”
+
+“Penilaian belum selesai.”
+
+Han meminta semua calon murid menunggu di sisi halaman. Ia memeriksa catatan para peserta bersama dua instruktur lain. Qian berdiri terpisah. Ia tidak mendengar pembicaraan mereka, tetapi melihat salah satu instruktur menunjuk hasil ketahanan tubuhnya dan yang lain menunjuk catatan gerak.
+
+Tidak lama kemudian, Han memanggil namanya.
+
+“Kamu belum layak mengikuti latihan bersama murid yang sudah memiliki dasar bela diri. Tubuhmu juga belum pulih. Jika diterima, kamu akan memulai dari kelompok dasar dan mengikuti pemeriksaan tabib sampai cedera tidak lagi membatasi gerakan.”
+
+Qian menunggu keputusan berikutnya.
+
+“Namun kamu memenuhi syarat sebagai murid luar tingkat awal. Ketahanan tubuhmu cukup untuk memulai latihan ringan, pengaturan napasmu memiliki dasar, dan pengamatanmu lebih baik daripada kebanyakan calon yang belum pernah belajar. Kekuranganmu juga jelas: kamu tidak memiliki teknik, tidak memahami aliran tenaga dalam, dan belum mampu menerjemahkan pengamatan menjadi gerakan.”
+
+“Jadi saya diterima?”
+
+“Rekomendasi penilaian menyatakan kamu lulus dengan pembatasan. Keputusan penerimaan akan dicatat Balai Pengajaran setelah pemeriksaan administrasi selesai. Jangan menganggap status ini memberimu hak untuk menantang murid lain atau memilih pelajaran sesukamu.”
+
+Qian mengangguk. Ia tidak tersenyum. Ia tahu satu penilaian tidak akan menghapus pukulan, rasa lapar, atau tahun-tahun ketika ia tidak memiliki pilihan.
+
+Han menyerahkan selembar tanda penerimaan sementara. “Besok kamu akan menerima pakaian murid luar dan ditempatkan di ruang dasar. Latihan pedang belum dimulai sampai tabib menyatakan bahumu cukup pulih.”
+
+Qian menerima lembar itu dengan kedua tangan.
+
+Di luar halaman, Gu Shouyuan menunggu bersama petugas Balai Pengajaran. Ia tidak bertanya apakah Qian menang atau mengalahkan peserta lain.
+
+“Bagaimana hasilnya?” tanyanya.
+
+“Lulus dengan pembatasan,” jawab Han. “Pengamatannya menonjol. Pelaksanaan geraknya masih lemah. Dia belum memiliki dasar pedang.”
+
+Gu memandang Qian. “Kamu mendengar penjelasannya?”
+
+“Ya.”
+
+“Jangan mengira kemampuan mengamati akan menggantikan latihan. Jika kamu salah memahami sesuatu, tubuhmu yang akan membayar akibatnya.”
+
+“Saya mengerti.”
+
+“Belum tentu. Tetapi kamu akan punya kesempatan untuk membuktikannya.”
+
+Gu menyerahkan tanda penerimaan resmi yang telah disahkan Balai Pengajaran. Nama Chen Qian tercatat sebagai murid luar tingkat awal Sekte Lingjian. Tidak ada gelar khusus, hak istimewa, atau teknik warisan yang diberikan kepadanya.
+
+Qian membaca namanya sekali, lalu menyimpan tanda itu.
+
+Selama sepuluh tahun, namanya hanya tercatat sebagai tenaga kerja. Kini ia memiliki kedudukan baru, tetapi ia masih berada di sekte yang sama, di antara orang-orang yang pernah memperlakukannya sebagai milik mereka.
+
+Ia belum tahu apakah Lingjian akan memberinya jalan untuk maju. Ia juga belum tahu bagaimana cara menjadi pendekar.
+
+Namun mulai hari itu, ia tidak lagi harus meminta izin untuk belajar bela diri sebagai seorang budak.
+
+Era pertamanya berakhir bukan dengan kemenangan atas seseorang, melainkan dengan hak untuk memulai.
+
