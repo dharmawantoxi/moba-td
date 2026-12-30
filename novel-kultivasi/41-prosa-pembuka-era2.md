@@ -1598,3 +1598,200 @@ Namun, ia juga tidak perlu membuang seluruh hari karena belum mampu melakukan pu
 Ia mengulang napas sekali lagi, lalu berhenti ketika bahunya mulai menegang.
 
 Untuk pertama kalinya sejak pelajaran kultivasi dimulai, Qian memahami bahwa kemajuan tidak selalu berarti bergerak lebih jauh. Kadang-kadang, kemajuan berarti mengetahui bagian mana yang harus dihentikan sebelum tubuh membayar harga yang lebih besar.
+
+
+# Bab 15 — Langkah dan Tarikan Napas
+
+Dua hari setelah pelajaran kultivasi, Qian kembali ke halaman latihan sebelum jadwal pagi dimulai.
+
+Ia tidak membawa pedang. Telapak tangan kanannya masih belum mendapat izin untuk menggenggam senjata, sedangkan latihan kaki ringan diperbolehkan selama ia tidak memaksakan gerakan. Ia memilih sisi halaman yang tidak dipakai kelompok lain dan mulai mengulang perpindahan berat yang diajarkan Han.
+
+Satu langkah maju. Berat tubuh berpindah. Kaki belakang mengikuti tanpa menyeret. Setelah itu ia berhenti, memastikan pijakannya stabil sebelum mengulang.
+
+Gerakannya tidak cepat. Ia menjaga agar bahu tidak terangkat dan pinggang tidak berputar terlalu jauh. Setelah beberapa rangkaian, ia mencoba mengatur napas seperti yang diajarkan Pengajar Luo.
+
+Tarik napas ketika tubuh bersiap. Hembuskan ketika kaki berpindah.
+
+Pada rangkaian pertama, napasnya terputus di tengah langkah. Pada rangkaian kedua, ia menarik udara terlalu cepat sehingga bahunya naik. Rangkaian ketiga lebih baik, tetapi langkahnya menjadi pendek dan kaku.
+
+Qian berhenti.
+
+Ia dapat mengingat posisi tubuh dan urutan gerak. Ia juga dapat mengingat penjelasan tentang napas. Namun, ketika keduanya dilakukan bersamaan, satu hal selalu mengganggu yang lain.
+
+Ia mengulang dari awal.
+
+“Kalau kamu terus menghitung setiap tarikan, langkahmu tidak akan pernah selesai.”
+
+Suara Han Zhenyu datang dari belakang.
+
+Qian berbalik dan memberi salam. “Saya sedang mencoba menyelaraskan napas dengan gerak kaki.”
+
+Han melihat bekas pijakan di tanah. “Siapa yang menyuruhmu menggabungkan latihan itu?”
+
+“Tidak ada. Saya pikir napas yang diajarkan Pengajar Luo dapat membantu menjaga gerakan.”
+
+“Dapat membantu, tetapi bukan berarti kamu harus memaksakan pola yang sama pada setiap langkah.” Han menunjuk kaki Qian. “Kamu sedang memindahkan berat tubuh, bukan menjalankan rangkaian hitungan. Kalau medan berubah atau lawan mengubah jarak, apakah kamu akan tetap menarik napas pada hitungan yang sama?”
+
+Qian tidak menjawab.
+
+“Ulangi langkahmu. Jangan pikirkan napas dulu.”
+
+Qian melakukannya. Kali ini gerakannya lebih lepas. Kaki depan menapak, pinggang mengikuti, lalu kaki belakang mendekat secukupnya. Ia tidak perlu memeriksa setiap bagian tubuh secara terpisah.
+
+“Sekarang ulangi, tetapi jangan menahan napas ketika berat tubuh berpindah.”
+
+Qian mencoba lagi.
+
+Ia menarik udara terlalu dalam ketika bersiap. Ketika kaki bergerak, ia menahan sebagian napas karena takut kehilangan keseimbangan. Langkahnya menjadi kaku.
+
+Han menggeleng. “Kamu kembali melakukan hal yang sama. Jangan mengubah napas menjadi perintah yang harus ditaati tubuh. Napas menjaga tubuh tetap bekerja. Ia bukan tali yang menarik kakimu.”
+
+Qian menurunkan bahu.
+
+“Berjalanlah beberapa langkah dengan kecepatan biasa,” kata Han. “Jangan atur apa pun selain menjaga napas tetap wajar.”
+
+Qian berjalan melintasi sisi halaman. Setelah beberapa langkah, ia kembali.
+
+“Sekarang lakukan perpindahan berat seperti latihan tadi. Jangan mempercepatnya.”
+
+Kali ini ia tidak menghitung tarikan napas. Ia membiarkan udara masuk dan keluar mengikuti kebutuhan tubuh. Langkahnya tidak langsung menjadi lebih baik, tetapi ketegangan di bahu berkurang.
+
+Han mengamati dari samping.
+
+“Lebih baik. Namun, kamu masih mengangkat tumit belakang terlalu cepat. Itu membuat tubuhmu kehilangan tumpuan sebelum kaki depan benar-benar menerima berat.”
+
+Qian memperbaiki pijakan.
+
+“Sekali lagi.”
+
+Ia mengulanginya. Kaki belakang tetap menapak sedikit lebih lama. Perpindahan berat terasa lebih stabil.
+
+“Sekarang berhenti. Jangan lanjutkan ke langkah berikutnya.”
+
+Qian menghentikan gerak.
+
+Han menunjuk dadanya. “Apa yang terjadi dengan napasmu?”
+
+“Masih teratur.”
+
+“Jangan hanya menjawab karena kamu ingin terdengar benar. Perhatikan.”
+
+Qian diam beberapa saat. Napasnya memang lebih cepat daripada ketika berdiri, tetapi tidak tersendat. Ia dapat menarik udara tanpa mengangkat bahu.
+
+“Lebih cepat, tetapi tidak terputus,” jawabnya.
+
+“Bagus. Itu yang perlu kamu kenali. Kamu belum sedang mengedarkan qi ketika bergerak. Jangan mencampur latihan napas biasa dengan sirkulasi qi. Untuk saat ini, cukup pastikan gerakan tidak membuatmu menahan napas atau kehilangan keseimbangan.”
+
+Qian mengangguk.
+
+Han mengambil sebuah tongkat latihan pendek dari rak di dekat pagar. Ia meletakkannya melintang di tanah, lalu meminta Qian berdiri beberapa langkah darinya.
+
+“Bergeraklah melewati tongkat itu. Jangan melompat. Pilih pijakan yang tidak membuatmu kehilangan keseimbangan.”
+
+Qian memperhatikan jarak dan posisi tongkat. Ia melangkah melewatinya dengan mengangkat kaki sedikit lebih tinggi. Saat mendarat, tubuhnya condong ke depan. Ia segera menggeser kaki belakang untuk menahan berat.
+
+“Kenapa kamu terburu-buru?” tanya Han.
+
+“Saya ingin melewati tongkat tanpa menyentuhnya.”
+
+“Tujuan latihan ini bukan melewati benda secepat mungkin. Kamu harus menjaga pijakan setelah melewatinya.”
+
+Qian memandang tongkat di tanah. Ia telah memusatkan perhatian pada rintangan dan melupakan posisi tubuh setelah kaki mendarat.
+
+Han menggeser tongkat itu sedikit ke samping. “Ulangi. Kali ini pikirkan tempat kakimu akan mendarat, bukan hanya benda yang harus dilewati.”
+
+Qian mengulanginya. Ia mengangkat kaki, melewati tongkat, dan menurunkannya lebih dekat ke garis tubuh. Pendaratannya lebih stabil, tetapi ia terlalu memperlambat gerakan sehingga langkah berikutnya tertunda.
+
+“Tidak perlu berhenti terlalu lama,” kata Han. “Keseimbangan bukan berarti tubuh harus diam. Kamu harus bisa melanjutkan gerak tanpa kehilangan kendali.”
+
+Qian mencoba sekali lagi. Ia berhasil melewati tongkat dan mempertahankan pijakan, tetapi napasnya menjadi pendek ketika ia berusaha segera melanjutkan langkah.
+
+Han mengangkat tangan. “Cukup.”
+
+Qian berhenti.
+
+“Kamu mulai menahan napas lagi.”
+
+“Saya mencoba mempertahankan keseimbangan.”
+
+“Kalau begitu, kamu belum memahami keseimbangan. Kamu hanya menahan tubuh agar tidak bergerak.” Han mengambil kembali tongkat itu. “Istirahat. Jangan ulangi sampai gerakanmu kembali wajar.”
+
+Qian duduk di tepi halaman. Ia tidak merasa kehabisan tenaga, tetapi ada ketegangan di pinggang dan paha akibat mengulang gerakan dengan terlalu banyak kendali. Ia mengendurkan kaki dan membiarkan napas kembali tenang.
+
+Han memeriksa daftar kecil yang dibawanya.
+
+“Mulai besok, kelompokmu mendapat giliran menggunakan sisi halaman ini. Latihan individu tetap dilakukan di luar waktu kelompok, tetapi jangan menghalangi jalur murid lain.”
+
+“Apakah saya boleh berlatih lebih lama setelah kelompok selesai?”
+
+“Jika halaman tidak dipakai dan pengawas mengizinkan. Jangan menganggap tempat ini milikmu hanya karena kamu datang lebih awal.”
+
+“Saya mengerti.”
+
+Han melirik balutan tangan Qian. “Tabib belum memeriksa ulang?”
+
+“Belum. Jadwalnya lusa.”
+
+“Jangan menguji genggaman sendiri sebelum itu. Kamu sudah cukup banyak mencoba hal yang tidak diminta.”
+
+Qian menerima teguran tersebut tanpa membantah.
+
+Setelah Han pergi, ia tidak kembali melewati tongkat. Ia mengulang perpindahan berat tanpa rintangan, kali ini dengan napas yang tidak dipaksakan. Beberapa kali ia masih menahan udara ketika kaki belakang bergerak, tetapi ia menyadarinya lebih cepat dan menghentikan rangkaian sebelum pijakan menjadi kacau.
+
+Ketika kelompok murid luar mulai memasuki halaman, Qian menyingkirkan tongkat dan memberi ruang. Ia tidak ingin kehilangan kesempatan menggunakan tempat latihan hanya karena melanggar aturan.
+
+Tang Mu datang bersama dua murid lain. Ia membawa pedang kayu dan gulungan kain di pinggang.
+
+“Kamu sudah mulai latihan?” tanyanya.
+
+“Sedikit.”
+
+Tang memperhatikan garis pijakan di tanah. “Kamu mencoba latihan yang baru?”
+
+“Menggabungkan gerak kaki dan napas.”
+
+“Berhasil?”
+
+“Belum.”
+
+Tang mengangguk seolah jawaban itu sudah cukup. Ia mulai melakukan pemanasan sendiri, tidak menawarkan diri menjadi pasangan latihan. Qian juga tidak memintanya.
+
+Sesi kelompok dimulai dengan latihan perpindahan berat dan perubahan arah. Han membagi murid berdasarkan ruang yang tersedia. Qian ditempatkan di bagian tepi, menjalani rangkaian tanpa senjata yang sesuai dengan batas cedera tangannya.
+
+Ia melakukan langkah maju, perubahan arah, lalu kembali ke posisi awal. Pada gerakan kedua, ia menahan napas ketika harus mengubah arah lebih cepat. Kakinya terlambat mengikuti dan tubuhnya sedikit oleng.
+
+“Berhenti,” kata Han.
+
+Qian menghentikan gerak.
+
+“Jangan lanjutkan ketika pijakanmu belum kembali. Ulangi dari posisi awal.”
+
+Ia mengulanginya dengan kecepatan lebih rendah. Kali ini napasnya tetap bergerak, tetapi perubahan arah masih lambat. Han tidak memujinya. Ia hanya memberi tanda agar Qian mengulang tiga kali lagi sebelum berpindah ke latihan berikutnya.
+
+Pada pengulangan ketiga, Qian berhasil menjaga napas tetap wajar ketika mengubah arah. Namun, ia terlambat menempatkan kaki belakang sehingga ruang di sisi tubuhnya terbuka.
+
+Han menunjuk celah itu. “Napasmu tidak lagi mengganggu gerakan, tetapi pijakanmu masih memberi ruang bagi lawan. Jangan mengira satu masalah selesai berarti seluruh gerak sudah benar.”
+
+Qian mengingat posisi kakinya.
+
+Latihan berlanjut. Murid lain bergerak lebih cepat, beberapa berlatih berpasangan dengan pedang kayu. Qian tidak ikut. Ia menjalani rangkaian yang ditentukan Han sampai sesi berakhir.
+
+Sebelum membubarkan kelompok, Han meminta setiap murid menyebutkan satu kesalahan yang mereka temukan dalam latihan. Qian tidak mengangkat tangan lebih dahulu. Ketika gilirannya tiba, ia berkata, “Saya menahan napas ketika mengubah arah. Setelah bisa menjaga napas, pijakan kaki belakang saya masih terlambat.”
+
+Han mengangguk. “Itu dua masalah yang berbeda. Jangan menyelesaikannya sekaligus dengan memaksakan kecepatan.”
+
+Qian mengingat kalimat itu.
+
+Sore harinya, ia kembali ke tempat latihan setelah memastikan halaman tidak digunakan kelompok lain. Ia mengulang gerakan yang sama tanpa tongkat dan tanpa pedang. Kali ini ia tidak mencoba merasakan qi. Pengajar Luo telah meminta agar ia tidak mencampur sirkulasi dengan latihan gerak sebelum dasar napasnya stabil.
+
+Ia berhasil melakukan tiga perpindahan arah dengan napas yang tetap wajar. Pada gerakan keempat, pijakannya kembali terlambat. Ia berhenti dan memperbaiki posisi.
+
+Tidak ada aliran qi yang muncul. Tidak ada perubahan besar pada kekuatannya. Namun, ia mulai dapat membedakan kapan napasnya mengganggu gerak dan kapan masalah sebenarnya berada pada pijakan.
+
+Ketika matahari mulai turun, Qian mengakhiri latihan. Telapak tangan kanannya masih terbalut, dan ia belum dapat kembali menggenggam pedang. Ia juga belum mampu mempertahankan sirkulasi qi ketika tubuh bergerak.
+
+Untuk sementara, ia hanya memperoleh kendali yang sedikit lebih baik atas napas dan langkahnya.
+
+Itu belum cukup untuk menghadapi lawan.
+
+Namun, setidaknya ia tidak lagi menganggap napas dan gerak sebagai dua hal yang dapat disatukan hanya dengan menghafal urutan. Keduanya harus dijaga bersama, dan satu kesalahan kecil pada pijakan masih dapat merusak seluruh rangkaian.
