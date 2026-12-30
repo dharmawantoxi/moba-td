@@ -37,7 +37,7 @@ Pembebasan Dewan saja akan terasa administratif. Adegan penjaga memeriksa tanda 
 1. **Bab 2 paling padat dan sedikit terlalu panjang.** Perawatan luka, keterangan awal, konflik dengan Deng, pekerjaan pemilahan, pertukaran makanan untuk informasi, dan tekanan Ma semuanya berguna. Namun pembaca perlu merasakan perubahan taruhan pada tiap perpindahan adegan; jika tidak, bab ini terasa seperti rangkaian laporan kerja.
 2. **Bab 3 memuat banyak langkah pemeriksaan sebelum konfrontasi.** Penemuan tanda merah penting, tetapi beberapa dialog tentang siapa yang melihat dan siapa yang bersedia bicara dapat dipadatkan jika pembacaan berikutnya terasa lambat.
 3. **Bab 5–7 lebih banyak percakapan daripada aksi.** Ini sesuai dengan konflik status, tetapi setiap percakapan harus mempunyai ketegangan pribadi. Pertanyaan yang hanya mengulang fakta harus dipotong.
-4. **Akhirnya sengaja tenang, tetapi belum sepenuhnya mengguncang emosi.** Tanda murid dan daftar tempat tinggal sudah memberi bentuk konkret. Yang perlu dijaga adalah agar pembaca merasakan beratnya perubahan itu tanpa menambahkan pidato atau air mata yang tidak sesuai dengan Qian.
+4. **Akhirnya sengaja tenang, tetapi belum sepenuhnya mengguncang emosi.** Tanda murid dan daftar tempat tinggal memberi bentuk konkret. Reaksi Qian juga kini diarahkan pada hal yang paling ia butuhkan: kebebasan belum menjawab apakah ia boleh belajar bela diri. Pertahankan ketenangan itu tanpa menambahkan pidato atau air mata yang tidak sesuai dengan Qian.
 
 ## 4. Penilaian terhadap konflik utama
 
