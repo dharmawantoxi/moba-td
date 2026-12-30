@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–4 (Bab 1–180) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 dan Era 7 Bab 261–320 dipisahkan untuk membangun konflik dan pengkhianatan Luo Tian secara bertahap. Era 8 dimulai setelah pelarian Qian dan berfokus pada kebangkitan tanpa dantian. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
+ > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 dan Era 7 Bab 261–320 dipisahkan untuk membangun konflik dan pengkhianatan Luo Tian secara bertahap. Era 8 dimulai setelah pelarian Qian dan berfokus pada kebangkitan tanpa dantian. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
 
 ---
 
@@ -41,7 +41,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 2. **Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
 3. **Era 3 kanon:** Bab 76–120 menyatukan pengalihan muatan, pencurian manual Perguruan Batu Sela, perpecahan internal, dan rumah lelang Qinghe. Tiga Langkah Pemutus Irama lahir melalui kegagalan dan tetap eksperimental.
 4. **Era 4 kanon revisi:** Bab 121–180 berpusat pada sengketa hak penjagaan, pungutan jalan, patok batas, dan perbaikan jembatan Changfeng; bukan pengulangan pencurian manual Era 3. Qian mengembangkan prototipe teknik, kembali ke Lingjian, lolos seleksi lima wakil, dan berangkat ke turnamen. Hadiah khusus Lingjian bagi wakil pemenang adalah akses sah ke Manual Inti.
-5. **Turnamen dipindahkan:** Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–210. Pengkhianatan Luo Tian, penghancuran dantian, dan pertemuan Xie San harus terjadi setelah turnamen; nomor bab lama sekitar 100 tidak berlaku lagi.
+5. **Turnamen dipindahkan:** Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–220. Era 6 membangun kecemburuan dan kesempatan Luo Tian; pengkhianatan, penghancuran dantian, dan pelarian ditempatkan pada Era 7. Pertemuan Xie San terjadi setelah pelarian.
 6. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
 7. **Sekte Lingjian:** sekte pedang besar tingkat regional dengan Pemimpin Sekte, Dewan Tetua, empat balai utama, murid dalam/luar, pekerja, pelayan, dan budak. Tidak semua anggotanya jahat.
 8. **Gu Shouyuan:** tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berpengaruh tetapi tidak mahakuasa; ia memperjuangkan pembebasan Qian melalui prosedur resmi.
@@ -59,7 +59,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 
 ## Sistem Kultivasi dan Identitas Bela Diri Qian
 
-Jaringan Meridian Tiga Arus, Sirkulasi Tiga Arus, Jaringan Simpul Tiga Arus, enam jenjang kematangan, serta teknik pribadi Chen Qian telah diselaraskan sebagai kanon pendamping Bible. Dantian Qian hancur permanen setelah Turnamen Tujuh Sekte; Jaringan Simpul menjadi sistem kultivasi permanennya dan bukan dantian kedua. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md).
+Jaringan Meridian Tiga Arus, Sirkulasi Tiga Arus, Jaringan Simpul Tiga Arus, enam jenjang kematangan, serta teknik pribadi Chen Qian telah diselaraskan sebagai kanon pendamping Bible. Dantian Qian hancur permanen setelah proses fitnah dan hukuman di Era 7; Jaringan Simpul menjadi sistem kultivasi permanennya dan bukan dantian kedua. Lihat [dokumen sistem kultivasi dan teknik](./04-sistem-kultivasi-dan-teknik.md).
 
 
 Peta waktu teknik per era kini menjadi acuan bersama Bible dan roadmap. Teknik tidak boleh muncul atau matang tanpa proses dan prasyarat yang telah dibangun.
