@@ -2050,3 +2050,202 @@ Di ruang kerja, Gu Shouyuan kembali membaca laporan. Ia tidak menandai nama Qian
 Perkara itu masih harus diperiksa.
 
 Namun Gu memutuskan bahwa ia ingin melihat sendiri bagaimana anak itu mengamati gerakan setelah tubuhnya pulih.
+
+
+## Bab 9 — Dua Gerak
+
+Gu Shouyuan tidak memanggil Qian pada hari yang sama.
+
+Tabib masih meminta Qian membatasi gerakan bahu dan rusuk. Telapak kanannya belum boleh digunakan untuk menggenggam kuat. Dua hari kemudian, setelah memeriksa balutan dan gerak jari, tabib mengizinkannya kembali ke Balai Pengajaran untuk pemeriksaan tanpa latihan fisik.
+
+Han Zhenyu mengantarnya ke halaman kecil di belakang ruang pengujian.
+
+Halaman itu tidak digunakan murid untuk latihan kelompok. Lantainya berupa batu datar yang disapu bersih. Di sisi timur terdapat rak senjata kayu, sedangkan di sisi barat ada bangku panjang untuk pengajar yang mengawasi pengujian.
+
+Gu Shouyuan sudah menunggu.
+
+"Bagaimana lukamu?" tanyanya.
+
+"Sudah lebih baik, Tetua. Telapak kanan masih sakit jika digenggam."
+
+"Jangan gunakan untuk ujian ini. Kamu hanya perlu melihat."
+
+Qian berdiri di sisi bangku. Han mempersilakannya duduk, tetapi Qian memilih tetap berdiri selama rusuknya tidak terasa sakit.
+
+Dua murid luar memasuki halaman. Keduanya membawa pedang kayu. Mereka memberi hormat kepada Gu, lalu berdiri pada jarak yang ditentukan.
+
+Gu menunjuk murid di sebelah kiri. "Lakukan tebasan mendatar dari posisi awal. Hentikan sebelum bilah menyentuh sasaran."
+
+Murid itu mengambil posisi. Kaki belakangnya menekan batu, tumit depan segera menapak penuh, lalu pinggang berputar. Bahunya mengikuti dan pedang kayu bergerak mendatar. Ia menghentikan bilah sebelum mencapai sasaran.
+
+"Ulangi," kata Gu.
+
+Murid itu mengulang gerakan dengan kecepatan lebih rendah.
+
+Gu menunjuk murid kedua. "Lakukan gerakan yang sama."
+
+Murid kedua mengambil posisi yang hampir serupa. Namun tumit depannya hanya menyentuh batu sebentar. Pinggangnya mulai berputar sebelum berat tubuh sepenuhnya berpindah. Pedang kayu bergerak mendatar, lalu berhenti pada jarak yang sama.
+
+Gu menoleh kepada Qian. "Apa perbedaannya?"
+
+Qian memperhatikan kaki kedua murid.
+
+"Murid pertama menekan tumit depan sebelum pinggang selesai berputar. Murid kedua menunda tekanan. Berat tubuhnya belum sepenuhnya berpindah ketika pedang mulai bergerak."
+
+"Akibatnya?"
+
+"Yang pertama akan membutuhkan gerakan tambahan jika harus mengubah arah setelah berhenti. Yang kedua masih bisa menggeser pijakan."
+
+Gu tidak langsung menjawab. Ia meminta kedua murid mengulang gerakan, kali ini dengan aba-aba berhenti yang diberikan pada waktu berbeda.
+
+Ketika aba-aba datang saat pedang murid pertama masih bergerak, ia menghentikan bilah dan menggeser kaki belakang untuk menjaga keseimbangan. Murid kedua menghentikan bilah tanpa menggeser kaki, lalu mengambil satu langkah pendek ke samping.
+
+Gu memandang Qian. "Apakah jawabanmu benar?"
+
+"Untuk gerakan itu, benar."
+
+"Apakah kamu tahu mengapa murid kedua mengambil langkah ke samping?"
+
+"Karena ia masih memiliki ruang untuk memindahkan berat."
+
+"Apakah hanya itu?"
+
+Qian menggeleng. "Saya tidak tahu."
+
+Gu mengangguk kecil. "Bagus. Jangan menambahkan jawaban yang tidak kamu miliki."
+
+Ia meminta kedua murid kembali ke posisi awal.
+
+"Putaran kedua. Lakukan gerakan yang sama, tetapi salah satu dari kalian akan mengubah arah setelah aba-aba."
+
+Kedua murid memulai gerakan. Qian memperhatikan tumit dan pinggang. Ketika aba-aba terdengar, murid pertama menghentikan bilah. Murid kedua juga menghentikan bilah, tetapi ujung pedangnya bergerak sedikit ke dalam sebelum kembali ke garis tengah.
+
+Qian mengamati perubahan itu.
+
+"Murid kedua akan menyerang dari sisi dalam," katanya.
+
+Gu tidak memberi tanggapan.
+
+Murid kedua melangkah maju, tetapi tidak menyerang dari sisi dalam. Ia memindahkan kaki depan ke luar garis, mengubah jarak, lalu mengarahkan pedang kayu ke sisi bahu murid pertama.
+
+Qian menatap gerakan itu sampai selesai.
+
+"Jawabanmu salah," kata Gu.
+
+"Ya, Tetua."
+
+"Apa yang membuatmu memilih sisi dalam?"
+
+"Ujung pedangnya bergerak ke arah itu sebelum aba-aba selesai."
+
+"Apakah gerak ujung pedang selalu menunjukkan arah serangan berikutnya?"
+
+"Tidak."
+
+"Namun kamu menganggapnya cukup."
+
+Qian menunduk sedikit. "Saya terlalu cepat menyimpulkan."
+
+Gu meminta murid kedua mengulang gerakan. Kali ini ia memerintahkan murid itu menjaga ujung pedang tetap di garis tengah sebelum mengubah langkah. Qian memperhatikan kaki dan pinggang, tetapi tetap tidak dapat memastikan arah serangan sampai murid itu bergerak.
+
+"Bagian mana yang tidak kamu lihat?" tanya Gu.
+
+"Perpindahan beratnya tidak terlihat jelas sebelum langkah berubah."
+
+"Atau kamu belum mengenali tanda yang mendahuluinya."
+
+Qian tidak membantah.
+
+Gu meminta kedua murid beristirahat. Ia lalu mengambil pedang kayu dari rak dan berdiri di hadapan Qian.
+
+"Jangan bergerak. Perhatikan saja."
+
+Gu melakukan satu tebasan mendatar tanpa mengerahkan tenaga dalam yang tampak. Gerakannya pendek dan berhenti tepat di depan tubuh Qian. Ia mengulanginya dengan perubahan kecil pada pijakan belakang.
+
+Qian memperhatikan kaki, pinggang, bahu, dan bilah. Gerakan Gu jauh lebih hemat daripada gerakan kedua murid. Ia tidak dapat menemukan saat yang jelas ketika berat tubuh berpindah.
+
+"Bagaimana?" tanya Gu.
+
+"Saya tidak dapat melihat perbedaannya dengan pasti."
+
+"Bagus."
+
+Qian mengangkat pandangan.
+
+"Orang yang mengaku memahami semua gerakan setelah melihatnya dua kali hanya sedang menebak," kata Gu. "Kamu melihat beberapa hal yang berguna. Kamu juga melewatkan beberapa hal. Itu bukan alasan untuk merendahkan pengamatanmu, tetapi bukan alasan untuk menganggapnya cukup."
+
+Gu meletakkan pedang kayu.
+
+"Apakah kamu pernah belajar membaca gerakan?"
+
+"Tidak, Tetua."
+
+"Siapa yang mengajarimu?"
+
+"Tidak ada. Deng Shun pernah mengajari saya menjaga pijakan ketika mengangkat beban."
+
+"Apakah dia mengajarimu pedang?"
+
+"Tidak."
+
+Gu memandang Han. "Catat bahwa Qian belum memiliki dasar ilmu pedang. Jangan menulis bahwa ia memahami teknik murid luar."
+
+Han mengangguk.
+
+Gu kembali bertanya kepada Qian. "Ketika melihat orang bergerak, apa yang kamu perhatikan?"
+
+"Bagian tubuh yang lebih dahulu menahan berat. Tumit, pinggang, bahu, lalu senjata. Saya mencoba mengetahui bagian mana yang masih dapat bergerak setelah serangan dimulai."
+
+"Apakah kamu selalu benar?"
+
+"Tidak."
+
+"Apakah kamu dapat melakukan gerakan yang kamu pahami?"
+
+"Tidak."
+
+"Bagus. Untuk saat ini, jawaban itu cukup."
+
+Gu meminta Qian duduk. Ia tidak melanjutkan pengujian. Ia juga tidak memberikan jurus atau manual.
+
+"Han, pastikan tabib mengetahui bahwa Qian tidak boleh berlatih dengan pedang sampai telapak dan rusuknya pulih. Setelah itu, jika perkara ini selesai dan statusnya berubah, barulah ia dapat mengikuti penilaian dasar."
+
+"Baik."
+
+"Untuk sekarang, kirimkan hasil pengamatan ini kepada petugas Balai Urusan Dalam sebagai bagian dari laporan, bukan sebagai rekomendasi penerimaan."
+
+Qian menatap Gu. "Apakah saya akan diperiksa lagi, Tetua?"
+
+"Mungkin. Tetapi pemeriksaan bukan janji."
+
+"Saya mengerti."
+
+Gu menutup buku catatan kecil di hadapannya. "Kamu boleh kembali."
+
+Qian memberi hormat. Ia keluar bersama Han.
+
+Di luar halaman kecil, Han berjalan beberapa langkah sebelum berbicara.
+
+"Jangan mengira pengujian tadi membuatmu lebih kuat."
+
+"Saya tidak mengira begitu."
+
+"Bagus. Kamu belum bisa memegang pedang dengan benar. Jika kamu memaksakan pengamatan tanpa dasar tubuh, kamu hanya akan membaca gerakan yang tidak mampu kamu hadapi."
+
+Qian menatap halaman latihan utama. Para murid sedang mengulang langkah dasar. Seorang pengajar memperbaiki posisi kaki murid yang berdiri terlalu rapat.
+
+"Saya ingin belajar," katanya.
+
+Han tidak menjawab segera. "Keinginan saja belum cukup."
+
+"Saya tahu."
+
+Han mengantarnya sampai pintu. "Kembali ke tabib. Jangan menambah pekerjaan."
+
+Qian berjalan keluar.
+
+Ia telah benar membaca dua gerakan dan salah membaca satu gerakan lain. Pada gerakan Gu, ia bahkan tidak dapat menemukan perbedaan yang dicari. Ia tidak merasa mendapat jawaban. Namun ia tahu bahwa ada hal yang dapat ia pelajari dari gerak manusia, selama ia tidak menganggap dugaan sebagai kepastian.
+
+Di belakangnya, Gu meminta Han mengirim salinan hasil pengujian kepada petugas Balai Urusan Dalam. Perkara Ma Zhen belum selesai. Kesaksian Deng Shun juga belum diterima.
+
+Gu tidak akan mengajukan pembebasan hanya karena Qian mampu mengamati dua tebasan.
