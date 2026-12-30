@@ -86,7 +86,7 @@ Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia buk
 
 **Lelaki lanjut usia dengan tubuh yang telah melemah karena kerja, rambut putih yang diikat pendek, bekas luka lama di punggung tangan kiri, tetapi masih memiliki kuda-kuda dan kebiasaan bernapas teratur.**
 
-Deng Shun pernah menjadi pengikut perguruan bela diri kecil ketika muda. Ia hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Ia berhati-hati karena pernah melihat akibat kesaksian yang berujung pada pembalasan; kepeduliannya kepada Qian tumbuh melalui pertukaran bantuan kecil, bukan rasa iba seketika. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
+Deng Shun pernah menjadi pengikut perguruan bela diri kecil ketika muda. Ia hanya memahami dasar pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, serta kesadaran awal terhadap tenaga. Lutut kanannya mulai rusak karena kerja berat dan membuatnya berusaha pindah ke bagian perbaikan perlengkapan, tempat keterampilan mengikat dan memperbaiki alat lebih berguna daripada kekuatan mengangkat beban. Ia telah berusaha memperoleh rekomendasi penempatan itu, sehingga keterlibatan dalam pemeriksaan Ma Zhen dapat mengancam rencananya. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Ia berhati-hati karena pernah melihat akibat kesaksian yang berujung pada pembalasan; kepeduliannya kepada Qian tumbuh melalui pertukaran bantuan kecil, bukan rasa iba seketika. Jangan memberinya masa lalu rahasia yang mengubah skala cerita tanpa persetujuan penulis.
 
 ### Ma Zhen — Pengawas Budak Lingjian
 
