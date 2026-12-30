@@ -215,7 +215,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 3: tabib atau catatan tua hanya memberi petunjuk samar tentang respons qi yang tidak biasa. Tidak ada tokoh yang langsung mengidentifikasi Jaringan Meridian Tiga Arus.
 - [ ] Era 3: motivasi memperoleh kekuatan pada Bab 120 lahir dari kerugian/pengalaman konkret, bukan pernyataan mendadak.
 - [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
-- [ ] Jangan menulis ulang naskah bab sebelum revisi outline Era 1–3 disetujui; naskah lama yang bertentangan tetap non-kanon.
+- [ ] Tujuh bab prosa Era 1 yang ada saat ini tetap berstatus draf revisable. Jangan melanjutkan penulisan Era 2 atau era berikutnya sebelum Era 1 diaudit dan disetujui pengguna; revisi pada tujuh bab Era 1 tetap boleh dilakukan.
 
 ## Pemeriksaan Khusus Redesain Dramatik Era 1
 
