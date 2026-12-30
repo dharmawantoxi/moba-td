@@ -1,6 +1,6 @@
-# Audit Struktur Era 1–3 — Langit Kedua
+# Audit Struktur Era 1–4 — Langit Kedua
 
-**Status:** Era 1 (Bab 1–35) dan Era 2 (Bab 36–75) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 (Bab 76–120) telah direvisi pada tingkat outline dan diselaraskan dengan dokumen pendamping. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
+**Status:** Era 1–4 (Bab 1–180) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta dokumen pendamping. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
 
@@ -88,8 +88,9 @@ Qian telah menciptakan teknik pribadi pertamanya yang bernama, Tiga Langkah Pemu
 1. Revisi outline Era 1: selesai.
 2. Revisi outline Era 2: selesai.
 3. Revisi outline Era 3: selesai; konflik Qinghe, perkembangan teknik pribadi, dan petunjuk meridian telah diselaraskan.
-4. Panduan tokoh Era 3, peta teknik, Bible, dan daftar konsistensi telah diperbarui.
-5. Tahap berikutnya adalah meninjau hasil outline Era 3, lalu menyiapkan penulisan ulang naskah Bab 1 secara berurutan setelah struktur disetujui. Jangan menganggap naskah lama otomatis kanon.
+4. Revisi kesinambungan Era 4: selesai; konflik Changfeng dibedakan dari Qinghe, alur surat panggilan diperjelas, dan hadiah Manual Inti diselaraskan dengan pengkhianatan pascaturnamen.
+5. Panduan tokoh, peta teknik, Bible, dan daftar konsistensi Era 1–4 telah diperbarui.
+6. Tahap berikutnya adalah menyelesaikan outline rinci Era 5 sebelum penulisan ulang naskah Bab 1 secara berurutan. Jangan menganggap naskah lama otomatis kanon.
 
 ## Batas yang tidak boleh berubah saat revisi
 - Qian mulai usia 14 tahun; dibeli Lingjian sekitar usia empat tahun; tidak ingat keluarga atau asal-usul.
@@ -102,3 +103,31 @@ Qian telah menciptakan teknik pribadi pertamanya yang bernama, Tiga Langkah Pemu
 - Turnamen tetap Bab 181–210; pengkhianatan dan penghancuran dantian terjadi sesudahnya.
 - Jianghu adalah martial arts fantasy; jangan mereduksi cerita menjadi realisme administrasi atau pekerjaan sehari-hari.
 - Teknik eksklusif, nama jurus, sejarah, dan rahasia harus memiliki jalur pengetahuan/perolehan yang jelas.
+
+
+## Era 4 — Bab 121–180: hak penjagaan Changfeng dan seleksi wakil Lingjian
+
+**Status: outline direvisi setelah audit kesinambungan Era 1–4.** Naskah bab belum ditulis ulang.
+
+### Temuan audit
+1. Konflik Changfeng versi awal terlalu mirip dengan konflik Qinghe pada Era 3: pengawalan muatan, barang hilang, perpecahan perguruan, broker, dan penyergapan. Pengulangan ini membuat perjalanan Qian terasa seperti mengulang petualangan yang sama dengan nama tempat serta senjata berbeda.
+2. Beberapa bab arena berisiko menjadi parade senjata dan duel, padahal tidak setiap senjata baru memerlukan pertarungan penuh.
+3. Bab 120 telah memberi Qian surat panggilan awal dari Lingjian, sedangkan Bab 151 sebelumnya kembali menyebut surat resmi tanpa menjelaskan apakah itu panggilan kedua atau pengingat.
+4. Bab 139 menyebut Pei menamai teknik Yunjin, tetapi tidak ada nama, status, atau rincian teknik tersebut yang ditetapkan. Ini berisiko menciptakan jurus eksklusif tanpa identitas dan aturan pewarisan.
+5. Hadiah turnamen disebut Naskah Pedang Tujuh Gema, sedangkan pengkhianatan pascaturnamen berpusat pada Manual Inti. Daftar konsistensi bahkan menyebut keduanya berbeda, padahal catatan akses hadiah harus menjadi alat Luo Tian memfitnah Qian.
+6. Cedera Qian di Bab 146 belum cukup dihubungkan dengan kegagalan teknik dan kemampuan bertarung pada bab berikutnya.
+
+### Perubahan yang diterapkan
+- Konflik Changfeng diubah menjadi sengketa hak penjagaan, pungutan jalan, patok batas, dan perbaikan jembatan. Jiyun mengawal juru ukur, pekerja perbaikan, dan wakil desa; tidak ada pencurian manual atau pelelangan seperti Era 3.
+- Canghe mempertahankan perjanjian penjagaan lama, Panji Retak menuntut pembagian hak dan keuntungan yang lebih adil, sementara Qiao menjual jadwal patroli dan rute pemeriksaan kepada pihak yang membayar.
+- Keputusan Qian pada Bab 144 menyelamatkan pekerja dan warga dari jalur yang terancam runtuh, tetapi menyebabkan seorang wakil perunding tertangkap. Pilihan ini menimbulkan konsekuensi, bukan kemenangan tanpa harga.
+- Qiao ditahan setelah catatan penjualan informasi diserahkan kepada pejabat wilayah. Gao mundur dan Panji Retak terpecah; Canghe menyetujui penjagaan sementara bersama Jiyun dan wakil desa. Jembatan rusak, seorang pekerja tewas, dan beberapa orang terluka.
+- Bagian arena dipadatkan secara fungsi: duel kipas tetap menjadi kekalahan Qian; panah bertenaga dalam menjadi demonstrasi yang tidak ditiru; adegan tongkat menjadi insiden kerumunan, bukan duel tambahan.
+- Pei Zhaolin tetap mengalahkan Qian pada Bab 139 dengan membaca kebiasaan Tiga Langkah Pemutus Irama, tetapi tidak mengungkap nama atau rangkaian lengkap teknik internal Yunjin.
+- Cedera bahu dan sisi tubuh pada Bab 146 dirawat singkat di pos penjagaan. Cedera belum pulih saat Qian menguji Pertahanan Alih Arus pada Bab 147, sehingga kegagalan memiliki sebab fisik dan teknis.
+- Surat Bab 120 adalah panggilan awal. Surat Bab 151 kini secara eksplisit menjadi pengingat karena konflik Changfeng menunda perjalanan pulang.
+- Hadiah khusus Lingjian bagi wakilnya yang memenangkan turnamen ditetapkan sebagai hak akses terbatas dan diawasi ke Manual Inti di ruang dalam. Nama kerja Naskah Pedang Tujuh Gema dihapus sebagai hadiah terpisah. Catatan akses sah Qian menjadi salah satu alat Luo Tian untuk memfitnahnya setelah mencuri manual.
+- Peta teknik membedakan Tiga Langkah Pemutus Irama (rangkaian taktis) dari Langkah Patah Irama (pola gerak kaki). Tiga teknik Era 4 tetap prototipe pada akhir era.
+
+### Hasil akhir Era 4 yang harus dipertahankan
+Qian kembali ke Lingjian setelah menyelesaikan konflik wilayah, lolos seleksi sebagai wakil kelima berdasarkan penilaian gabungan, dan berangkat ke Turnamen Tujuh Sekte. Ia telah mengembangkan beberapa prototipe teknik yang saling melengkapi, tetapi belum memiliki aliran bela diri matang atau metode kultivasi pribadi. Ia belum mengetahui bahwa Luo Tian menginginkan Manual Inti dan belum menarik perhatian pribadi Luo Tian. Shen Qingyuan hanya dikenal dari laporan dan terlihat dari kejauhan pada Bab 180; belum ada interaksi sebelum turnamen.
