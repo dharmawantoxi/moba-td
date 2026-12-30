@@ -46,13 +46,13 @@ Tidak ditemukan pemulihan instan atau pengobatan modern. Perawatan tetap menggun
 
 ## 4. Pengulangan gaya yang masih perlu penyuntingan
 
-Hitungan frasa pada versi yang diperiksa:
-- "Qian mengangguk": 15 kali.
+Hitungan frasa pada draf tujuh bab setelah penyuntingan dialog:
+- "Qian mengangguk": 8 kali.
 - "Qian menatap": 18 kali.
 - "Qian tidak menjawab": 14 kali.
 - "beberapa saat": 10 kali.
 
-Jumlah tersebut tidak otomatis salah. Qian memang tertutup dan cenderung mengamati sebelum berbicara. Namun, sebagian gestur dapat diganti dengan tindakan yang lebih spesifik—misalnya menggeser benda, menahan gerak, mengubah pijakan, atau menjawab pendek—agar dialog tidak terasa menggunakan pola reaksi yang sama. Penyuntingan harus selektif; jangan menghapus diam atau anggukan yang memang mengungkap karakter.
+Hitungan ini bukan ukuran mutu dengan sendirinya. Qian memang tertutup dan cenderung mengamati sebelum berbicara. Anggukan generik telah dikurangi terutama pada Bab 2 dan Bab 3; beberapa respons diganti dengan gerak yang terkait langsung dengan kondisi tubuh atau jawaban singkat. Diam dan tatapan yang memiliki fungsi dramatik tetap dipertahankan.
 
 ## 5. Hal yang telah diperiksa
 
@@ -71,3 +71,13 @@ Jumlah tersebut tidak otomatis salah. Qian memang tertutup dan cenderung mengama
 Tidak ditemukan kontradiksi besar baru setelah koreksi identitas tetua pengelola. Kesinambungan mikro tujuh bab cukup stabil untuk memasuki penyuntingan bahasa dan pengalaman membaca terakhir, tetapi belum membuktikan kualitas masterpiece. Fokus berikutnya adalah mengurangi gestur repetitif secara selektif, memadatkan dialog pemeriksaan yang hanya mengulang informasi, lalu membaca seluruh naskah tanpa melihat outline.
 
 **Era 2 tetap tertutup. Draf Era 1 belum kanon dan belum diajukan untuk persetujuan.**
+
+
+## 7. Pembaruan setelah penyuntingan dialog Bab 2, 3, dan 6
+
+- Bab 2: dialog Deng tidak lagi menyatakan ia sudah bersedia bersaksi lalu kembali mengatakan belum memutuskan. Keputusan bersaksi tetap dibuat kemudian atas kehendaknya sendiri pada Bab 6. Pertukaran tanya-jawab tentang risiko penempatan kerja dipadatkan agar tidak sekadar mengulang jawaban ya/tidak.
+- Bab 3: beberapa anggukan diganti dengan respons verbal atau tindakan yang lebih khusus. Pengamatan Qian terhadap serangan Ma Zhen dan kegagalannya membaca serangan kedua tidak diubah.
+- Bab 6: satu blok deliberasi Gu–Han yang mengulang laporan, pertimbangan pembebasan, dan kebutuhan pengujian telah dihapus. Seluruh alasan penting kini disampaikan dalam satu adegan yang lebih padat. Kalimat tentang kewenangan Balai Disiplin juga diperbaiki agar tidak menyebut pelanggaran murid luar ketika Qian masih berstatus budak.
+- Identitas tetua pengelola, urutan kesaksian, cedera Qian, dan pemisahan keputusan pembebasan/penerimaan murid tetap dipertahankan.
+
+Hitungan naskah terbaru sekitar 18.288 kata: Bab 1 2.401; Bab 2 3.131; Bab 3 2.786; Bab 4 2.677; Bab 5 2.419; Bab 6 2.281; Bab 7 2.593. Bab 2 melampaui pedoman 3.000 kata sebanyak 131 kata; tidak dipangkas secara mekanis selama setiap adegan masih menjalankan fungsi berbeda.
