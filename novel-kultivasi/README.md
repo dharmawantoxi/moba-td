@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah disetujui; rancangan Era 3 Bab 76–120 disetujui. Arah Era 4 Bab 121–180 dan Era 5 Bab 181–210 disepakati, tetapi rincian babnya belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan harus ditulis ulang sebelum dianggap kanon.
+ > **Status: KANON PERANCANGAN** — Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah disetujui; rancangan Era 3 Bab 76–120 disetujui. Arah Era 4 Bab 121–180 dan Era 5 Bab 181–210 telah ditetapkan, tetapi rincian babnya belum disusun. Naskah Bab 1 lama tidak sesuai dengan premis baru dan harus ditulis ulang sebelum dianggap kanon.
 
 ---
 
@@ -27,7 +27,7 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 | File | Isi |
 |---|---|
 | [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, guru Xie San/Devan, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: alur rinci Bab 1–100, era wuxia 1000 bab, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
+| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: alur rinci Era 1–3, arah Era 4–5, fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
@@ -35,7 +35,7 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 ## Aturan penting proyek
 
 1. **Era 1 kanon:** Bab 1–35 mengikuti roadmap terbaru. Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, tidak mengingat keluarga atau asal-usulnya, dan dibebaskan secara resmi sebagai murid luar pada Bab 35.
-2. ****Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
+2. **Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
 3. **Era 3 kanon rancangan:** Bab 76–120 adalah perjalanan Jianghu yang lebih luas, konflik pengiriman barang dan perdagangan gelap manual, perkembangan teknik pribadi, serta pertumbuhan keinginan Qian memperoleh kekuatan.
 4. **Turnamen dipindahkan:** Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–210. Pengkhianatan Luo Tian, penghancuran dantian, dan pertemuan Xie San harus terjadi setelah turnamen; nomor bab lama sekitar 100 tidak berlaku lagi.
 3. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
@@ -45,7 +45,7 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 6. **Bakat Qian:** memahami prinsip bela diri melalui pengamatan dan mengembangkan teknik sendiri secara bertahap; bukan menyalin sempurna secara instan.
 7. **Ambisi:** Qian belum ingin menjadi pendekar terkuat pada awal cerita. Ambisi itu tumbuh setelah pengalaman Jianghu.
 8. **Jianghu lebih luas daripada Lingjian.** Konflik tidak boleh terus berputar pada satu sekte.
-9. **Xie San/Devan** baru bertemu Qian saat pelariannya setelah dantian dihancurkan sekitar Bab 100.
+9. **Xie San/Devan** bertemu Qian saat pelariannya setelah dantian dihancurkan; peristiwa ini berlangsung setelah Turnamen Tujuh Sekte dan nomor babnya belum dikunci.
 10. **Pedang adalah senjata sejati Qian**, tetapi ia juga mampu memakai senjata lain dan tangan kosong.
 11. **Antihero:** Qian pragmatis dan sulit percaya, tetapi bukan penjahat tanpa motivasi.
 12. **Naskah Bab 1 lama perlu ditulis ulang.** Ia masih berisi versi anak tambang yatim dan tidak sesuai dengan kanon Era 1 baru.
