@@ -348,7 +348,7 @@ Penulisan ulang dimulai hanya setelah semua pertanyaan berikut terjawab dalam ra
 
 ## 10. Status penulisan ulang
 
-Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama telah digabung menjadi lima bab kerja yang mengikuti ritme dramatik dan pedoman panjang bab. Unit kesaksian serta pertimbangan status kemudian digabung menjadi Bab 6.
+Draf prosa baru berada di `18-prosa-revisi-era1.md` dan kini membentuk tujuh bab kerja. Sepuluh unit awal digabung menjadi lima bab; unit kesaksian dan pertimbangan status menjadi Bab 6; keputusan Dewan dan penilaian penerimaan murid digabung menjadi Bab 7. Lima koreksi wajib dari audit kesatuan telah diterapkan. Draf tetap belum kanon.
 
 | Bab kerja | Isi | Audit unit |
 |---|---|---|
@@ -358,5 +358,6 @@ Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama 
 | Bab 4 — Pijakan dan Halaman yang Belum Siap | Pemeriksaan pemukulan, dasar pijakan Deng, qinggong, bentrokan dengan murid luar, dan laporan Han | `24-audit-prosa-revisi-era1-bab6.md`, `25-audit-prosa-revisi-era1-bab7.md` |
 | Bab 5 — Laporan dari Halaman dan Dua Gerak | Gu memeriksa Qian dan menguji pengamatan melalui demonstrasi yang dapat dibandingkan | `26-audit-prosa-revisi-era1-bab8.md`, `27-audit-prosa-revisi-era1-bab9.md` |
 | Bab 6 — Kesaksian dan Harga Tenaga Kerja | Deng bersaksi, pemeriksaan mengonfirmasi kondisi tali, dan Gu mengajukan pembebasan serta penilaian terpisah | `28-audit-prosa-revisi-era1-bab10.md`, `30-audit-prosa-revisi-era1-bab6.md` |
+| Bab 7 — Keputusan dan Hak untuk Memulai | Dewan membebaskan Qian; setelah pemulihan, Balai Pengajaran menerima Qian sebagai murid luar tingkat rendah dengan pembatasan | `31-audit-prosa-revisi-era1-bab7.md` |
 
-Audit kesatuan sepuluh unit pertama tercatat di `29-audit-kesatuan-prosa-era1.md`. Penggabungan ini bersifat kerja dan dapat diubah setelah pembacaan menyeluruh. Enam bab kerja belum kanon. Bab 7 harus menyelesaikan pertarungan kepentingan atas status Qian melalui keputusan Dewan, bukan mengulang pemeriksaan fakta.
+Audit kesatuan sepuluh unit pertama tercatat di `29-audit-kesatuan-prosa-era1.md`. Penggabungan ini bersifat kerja dan dapat diubah setelah pembacaan menyeluruh. Tujuh bab kerja belum kanon. Bab 7 telah menyelesaikan pertarungan kepentingan atas status Qian dan menutup Era 1 pada hak untuk memulai, bukan pada penguasaan jurus atau peningkatan tingkat.
