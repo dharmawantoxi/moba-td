@@ -1,0 +1,161 @@
+# Uji Prosa Pembuka Era 1 — Langit Kedua
+
+> **Status: draf pengujian, belum menjadi naskah kanon.** Adegan ini menguji pembukaan baru Era 1 berdasarkan rancangan pada `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`. Tujuannya menilai suara narasi, pengenalan Qian, tekanan hidup sebagai budak, serta daya tarik awal. Adegan ini belum mencakup kecelakaan pemindahan sasaran latihan yang menjadi pemicu konflik utama.
+
+## Adegan pembuka: Jatah yang Tidak Cukup
+
+Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya.
+
+Tiga potong. Satu lebih kecil daripada ruas ibu jarinya, dua lainnya masih menyisakan kulit keras. Bubur encer di dasar mangkuk tidak cukup untuk membuat perutnya kenyang, tetapi ia tetap menghabiskannya sampai tetes terakhir. Meninggalkan makanan berarti memberi alasan kepada penjaga untuk mengambilnya.
+
+Di sebelahnya, seorang budak tua mengikis sisa bubur dari dasar mangkuk dengan dua jari. Punggungnya membungkuk. Rambut putihnya dipotong pendek dan kulit di sekitar matanya mengerut dalam. Ia batuk dua kali, lalu menutup mulut dengan punggung tangan.
+
+Qian tidak menawarkan makanannya.
+
+Orang yang tidak sanggup menyimpan jatahnya sendiri biasanya tidak akan bertahan lama di tempat itu. Qian telah mempelajarinya sebelum ia cukup tinggi untuk mengangkat keranjang batu. Ia juga tahu bahwa memberi makanan sekali dapat membuat orang lain berharap mendapatkannya lagi.
+
+Dari ujung ruang makan terdengar tongkat menghantam meja.
+
+“Berdiri. Kelompok pemindahan berangkat sekarang.”
+
+Suara itu membuat percakapan pendek di antara para budak berhenti. Seorang pria bertubuh pendek dan padat berdiri dekat pintu. Lehernya tebal, hidungnya pernah patah dan menyisakan bentuk yang tidak rata. Ia membawa tongkat kayu hitam dengan bekas benturan di bagian ujung.
+
+Ma Zhen tidak perlu berteriak dua kali. Ia mengawasi pembagian jatah, jadwal kerja, dan hukuman para budak di bagian dalam Lingjian. Para pekerja tahu bahwa satu laporan darinya dapat membuat jatah mereka dipotong atau giliran kerja mereka ditambah.
+
+Qian memasukkan mangkuk kosong ke tumpukan. Ia berdiri bersama kelompok yang dipanggil.
+
+“Yang lambat kehilangan makan malam,” kata Ma Zhen.
+
+Tidak ada yang menjawab.
+
+Mereka dibawa melewati sisi halaman latihan. Qian sudah beberapa kali melewati jalur itu saat mengangkut air dan perlengkapan, tetapi ia tidak pernah diizinkan masuk ke bagian utama. Pagar rendah memisahkan jalur pekerja dari tempat para murid berlatih. Dari sana ia dapat melihat sebagian halaman, beberapa tiang sasaran, dan murid-murid yang mengenakan pakaian latihan bersih.
+
+Seorang murid berdiri di tengah halaman dengan pedang di tangan. Usianya mungkin beberapa tahun lebih tua daripada Qian. Dua orang lain mengawasi dari tepi.
+
+Murid itu menarik pedangnya ke belakang. Kakinya bergeser, pinggangnya berputar, lalu bilahnya bergerak mendatar. Ada kilatan pucat di sepanjang pedang. Sasaran kayu di hadapannya terbelah pada bagian tengah, sedangkan serpihan kayu terlempar hingga melewati garis tempat murid-murid lain berdiri.
+
+Qian memperlambat langkah.
+
+Ia melihat kaki murid itu lebih dahulu. Kaki belakangnya menekan tanah sebelum pinggang berputar. Bahunya bergerak sesudahnya, bukan bersamaan dengan tangan. Namun Qian tidak tahu apa yang membuat cahaya pucat muncul pada bilah. Ia juga tidak tahu apakah gerakan tadi memiliki nama atau termasuk pelajaran dasar.
+
+“Jangan menatap halaman,” bentak seorang penjaga di belakangnya.
+
+Qian kembali berjalan.
+
+Di tempatnya bekerja, gerakan yang terlambat dapat membuat beban jatuh. Di halaman itu, gerakan yang tepat dapat membelah kayu dari jarak beberapa langkah. Ia belum tahu bagaimana keduanya berhubungan. Ia hanya menyimpan urutan yang sempat dilihatnya.
+
+Kelompok itu berhenti di sisi gudang perlengkapan. Beberapa sasaran batu diletakkan di atas kereta angkut rendah. Sebagian memiliki bekas retak dan guratan dari latihan. Satu sasaran berbentuk silinder, setinggi dada Qian, diikat dengan dua tali tebal. Tali itu menahan batu agar tidak bergeser saat kereta ditarik.
+
+Ma Zhen menunjuk kereta tersebut.
+
+“Pindahkan semuanya ke gudang belakang. Sebelum lonceng kedua.”
+
+Seorang pekerja tua yang tadi duduk di ruang makan maju untuk memeriksa roda. Tubuhnya kurus, tetapi kedua lengannya masih berisi. Rambut putihnya diikat pendek di belakang kepala. Ada bekas luka lama di punggung tangan kirinya.
+
+“Kereta yang depan perlu diperbaiki,” katanya. “Rodanya miring.”
+
+Ma Zhen menoleh. “Kau ingin mengajar saya bekerja?”
+
+“Kalau dipaksa melewati batu halaman, porosnya bisa patah.”
+
+“Kalau terlambat, jatah kelompokmu saya potong.”
+
+Pekerja tua itu menunduk. Ia tidak mengulang peringatannya.
+
+Qian melihat roda depan. Sisi kiri memang lebih rendah. Salah satu penyangga kayu di bawah muatan juga tidak menempel rata pada lantai. Ia belum memeriksa tali pengikat, tetapi beban batu yang tinggi membuat kereta itu mudah kehilangan keseimbangan saat berbelok.
+
+Ma Zhen memukul sisi kereta dengan tongkat.
+
+“Tarik.”
+
+Dua orang mengambil tali penarik. Qian ditempatkan di sisi belakang untuk mendorong. Pekerja tua itu berdiri dekat roda yang miring.
+
+Kereta bergerak beberapa jengkal, lalu berhenti ketika roda depan tersangkut pada sambungan lantai. Salah satu tali di sekitar sasaran batu menegang. Serat luarnya terurai di dekat simpul.
+
+“Berhenti,” kata pekerja tua.
+
+Ma Zhen mengangkat tongkat. “Tarik!”
+
+Orang-orang di depan ragu. Qian melihat tali itu kembali menegang. Simpulnya bergeser sedikit. Jika tali putus, sasaran batu dapat berguling ke sisi kiri kereta. Pekerja tua berdiri tepat di jalurnya.
+
+Qian melepaskan kedua tangannya dari kereta.
+
+“Roda kiri harus diganjal. Bebannya akan jatuh ke sana.”
+
+Ma Zhen menatapnya. “Siapa yang menyuruhmu bicara?”
+
+Qian tidak menjawab. Ia mengambil balok pendek yang tergeletak dekat dinding dan menyelipkannya di depan roda kiri. Ia lalu menunjuk dua pekerja yang berdiri di sisi muatan.
+
+“Mundur dari sisi itu.”
+
+Ma Zhen melangkah mendekat. Tongkatnya terangkat.
+
+“Sentuh kereta itu lagi dan saya patahkan tanganmu.”
+
+Tali pengikat mengeluarkan bunyi serat putus.
+
+Qian menarik pekerja tua menjauh dari roda. Ia tidak sempat menarik orang lain. Kereta berguncang ketika roda kiri naik ke atas ganjal. Muatan batu bergeser. Tali atas putus, dan sasaran silinder jatuh dari kereta.
+
+Batu itu menghantam lantai. Sebagian sisinya pecah. Ujung kereta terangkat, lalu jatuh kembali dengan suara keras. Seorang pekerja terlempar ke belakang dan membentur tumpukan kayu, tetapi tidak tertimpa muatan.
+
+Beberapa saat tidak ada yang bergerak.
+
+Qian masih memegang lengan pekerja tua. Telapak tangannya tergores ketika menarik lelaki itu menjauh. Darah mengalir dari luka dangkal di dekat pangkal ibu jari.
+
+Ma Zhen memandang sasaran batu yang pecah. Wajahnya mengeras.
+
+“Saya sudah memerintahkan kalian menariknya.”
+
+“Talinya putus,” kata pekerja tua.
+
+Ma Zhen mengayunkan tongkat ke arah lantai. “Saya tidak bertanya kepadamu.”
+
+Qian melepaskan lengan pekerja tua. Ia melihat tali yang putus, ganjal di bawah roda, dan posisi batu yang jatuh. Ia tahu apa yang akan dikatakan Ma Zhen sebelum pria itu membuka mulut.
+
+“Kau mengubah penyangga tanpa izin,” kata Ma Zhen. “Kau merusak perlengkapan sekte.”
+
+Qian menatapnya. “Kalau saya tidak mengganjal roda, batu itu jatuh ke arah pekerja.”
+
+“Sekarang kau juga berani membantah?”
+
+Tongkat itu menghantam bahu Qian.
+
+Rasa sakit menjalar sampai siku. Qian mundur satu langkah, tetapi tidak jatuh. Ia menahan tangan kirinya agar tidak bergerak ke bahu yang terkena pukulan.
+
+Ma Zhen mengangkat tongkat lagi. Dua pekerja menunduk. Tidak seorang pun bergerak untuk membantu.
+
+“Bersihkan pecahannya,” kata Ma Zhen. “Kereta itu juga harus diperbaiki. Kelompok ini tidak mendapat makan tambahan malam ini.”
+
+Ia berhenti di depan Qian.
+
+“Dan kau akan menjelaskan kepada Balai Urusan Dalam mengapa barang sekte rusak.”
+
+Ma Zhen pergi bersama penjaga.
+
+Qian memeriksa telapak tangannya. Darah mulai menetes ke lantai. Ia tidak tahu apakah laporan Ma Zhen akan dipercaya, tetapi ia tahu satu hal: orang-orang yang berdiri di sana melihat tali itu putus sebelum batu jatuh. Mereka juga mendengar perintah untuk terus menarik.
+
+Namun melihat sesuatu dan berani mengatakannya adalah dua perkara berbeda.
+
+Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kau seharusnya membiarkan mereka menarik.”
+
+“Kalau batu itu jatuh, kau tertimpa.”
+
+“Kalau kau diam, mungkin kau tidak dipukul.”
+
+Qian mengambil kain dari pinggangnya dan membalut telapak tangan. “Saya tetap akan dipukul. Batu itu sudah pecah.”
+
+Pekerja tua tidak membalas. Ia memeriksa roda, lalu menatap tali yang putus. Jemarinya menyentuh serat yang terurai.
+
+Qian memperhatikan tangan lelaki itu. Gerakannya teratur dan tidak tergesa. Ia tahu cara memeriksa kerusakan tanpa membuat tali semakin rusak.
+
+“Dulu kau bekerja mengangkut barang?” tanya Qian.
+
+“Pekerjaan saya lebih banyak daripada itu.”
+
+Pekerja tua melepaskan tali dan berdiri. “Ambil pecahannya. Jangan sampai ada yang melukai kaki.”
+
+Qian mulai mengumpulkan serpihan batu. Bahunya terasa nyeri setiap kali ia membungkuk. Ia tidak tahu apakah malam itu jatahnya akan benar-benar dipotong. Ia juga belum tahu apa yang akan dilakukan Ma Zhen setelah laporan dibuat.
+
+Yang ia tahu, mulai hari itu Ma Zhen memiliki alasan untuk mengingat namanya.
+
+Dan Qian baru saja memberi pria itu alasan tersebut.
