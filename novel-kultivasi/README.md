@@ -150,3 +150,8 @@ Prosa Era 2 kini berlanjut sampai Bab 19 dalam `41-prosa-pembuka-era2.md`. Bab 1
 ## Status prosa Era 2 — Bab 8–20
 
 Prosa Era 2 kini berlanjut sampai Bab 20 dalam `41-prosa-pembuka-era2.md`. Bab 20, **“Tanda yang Tidak Menjawab”**, menghubungkan tugas pemeriksaan internal dengan urusan Balai Tugas. Qian hanya mengantar laporan dan menyampaikan permintaan perlengkapan isyarat; ia belum menyelidiki pos penanda atau memperoleh izin lapangan. Gangguan pada pos di jalur lama menuju Qinghe masih belum diketahui penyebabnya. Fang Jichuan diperkenalkan dalam persiapan pemeriksaan, sementara Tang Mu mulai mempertimbangkan kepentingan jalur dagang keluarganya. Audit pembacaan internal tersedia di [53-audit-pembacaan-prosa-era2-bab20.md](./53-audit-pembacaan-prosa-era2-bab20.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–20 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
+
+
+## Status prosa Era 2 — Bab 8–21
+
+Prosa Era 2 kini berlanjut sampai Bab 21 dalam `41-prosa-pembuka-era2.md`. Bab 21, **“Jalan yang Berubah”**, memperlihatkan dampak awal gangguan pos penanda: pengiriman ke jalur lama menuju Qinghe ditunda, jalur selatan lebih padat, dan Tang Mu memilih tugas pengantaran dengan upah lebih kecil tetapi rute yang jelas. Song Jue diperkenalkan sebagai kurir non-petarung yang menyampaikan kabar secara hati-hati; ia belum hilang atau ditangkap. Qian hanya mencocokkan nomor perlengkapan berdasarkan daftar dan belum mendapat izin tugas lapangan. Audit pembacaan internal tersedia di [54-audit-pembacaan-prosa-era2-bab21.md](./54-audit-pembacaan-prosa-era2-bab21.md). Penilaian model bukan pengganti uji pembaca manusia. Bab 8–21 tetap berstatus draf kerja yang dapat direvisi setelah pembacaan gabungan.
