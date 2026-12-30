@@ -1,6 +1,6 @@
 # Audit dan Redesain Struktural Era 2 — Jalan Pedang dan Darah
 
-> **Status: audit selesai; struktur pengganti disarankan sebagai jalur kerja.** Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk redesain, tetapi belum masuk penulisan prosa. Tidak ada jumlah bab atau rentang nomor bab yang dikunci.
+> **Status: struktur kerja lulus audit internal dan layak masuk tahap prosa.** Era 1 telah lulus pembacaan internal model sebagai pembaca. Rincian misi dan jalur informasi telah diperjelas melalui audit lanjutan di bagian 7 dan peta adegan 39. Tidak ada jumlah bab atau rentang nomor bab yang dikunci; kelulusan struktur tidak menjamin mutu prosa.
 
 ## 1. Titik awal yang benar
 
