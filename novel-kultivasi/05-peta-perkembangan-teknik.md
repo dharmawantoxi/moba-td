@@ -2,7 +2,7 @@
 
 > **Status revisable:** urutan teknik dan tahap penguasaan adalah rancangan sementara. Teknik boleh dihapus, digabung, diganti, dimatangkan lebih lambat, atau tidak pernah muncul jika tidak memberi identitas dan pengalaman dramatik yang kuat. Jangan menciptakan teknik hanya untuk mengisi daftar perkembangan.
 
-Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantian yang merujuk Kai Xuan, Lian Luo, Fen Zhi, 18 simpul, dan nomor bab 331–530 **berstatus arsip rancangan lama**, bukan urutan aktif. Jangan menulis teknik pascadantian berdasarkan tahapan tersebut sebelum mekanisme baru diputuskan. Semua teknik pascadantian di bawah ini hanya arsip konsep. Arah evaluasi terbaru ada di `08-redesain-era8.md`.
+Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantian yang merujuk Kai Xuan, Lian Luo, Fen Zhi, 18 simpul, dan nomor bab 331–530 **berstatus arsip rancangan lama**, bukan urutan aktif. Jangan menulis teknik pascadantian berdasarkan tahapan tersebut sebelum mekanisme baru diputuskan. Semua teknik pascadantian di bawah ini hanya arsip konsep dan tidak boleh dipakai sebagai kesinambungan aktif. Mekanisme pengganti adalah Sirkulasi Tanpa Pusat; lihat `09-sirkulasi-dan-konflik-jianghu.md`.
 
 **Prinsip utama:** Qian tidak memperoleh teknik matang hanya karena melihatnya. Setiap perkembangan harus memperlihatkan sumber pengetahuan, percobaan, kegagalan, revisi, kebutuhan tubuh/qi, dan pengujian dalam pertarungan.
 
@@ -15,7 +15,7 @@ Dokumen ini mengatur rancangan perkembangan teknik Chen Qian. Bagian pascadantia
 3. **Jangan menamai setiap variasi gerakan.** Gerakan latihan, penyesuaian sesaat, dan taktik spontan tidak otomatis menjadi jurus bernama.
 4. **Sumber teknik harus jelas.** Teknik Lingjian dipelajari secara sah sebagai murid. Prinsip umum dapat dipelajari dari pengalaman. Teknik eksklusif pihak lain memerlukan izin, pewarisan, manual yang diperoleh, atau jalur pembocoran/pencurian yang dijelaskan.
 5. **Teknik pribadi Qian bukan salinan.** Ia dapat mengembangkan prinsip umum yang ia pahami menjadi teknik baru, tetapi tidak mengambil nama, rangkaian rahasia, atau identitas jurus eksklusif pihak lain.
-6. **Syarat kultivasi tidak boleh dilompati.** Kemampuan mengeluarkan qi dari tubuh mengikuti sembilan lapis kultivasi umum. Kematangan Jaringan Simpul adalah ukuran terpisah; keduanya harus sama-sama memadai untuk teknik yang memerlukannya.
+6. **Syarat kultivasi tidak boleh dilompati.** Kemampuan mengeluarkan qi dari tubuh mengikuti sembilan lapis kultivasi umum. Kemampuan Sirkulasi Tanpa Pusat tidak memakai jenjang terpisah; teknik hanya boleh digunakan setelah kemampuan aliran yang diperlukan terbukti.
 7. **Cedera dan kegagalan berdampak.** Salah alir, kehabisan qi, salah jarak, kerusakan simpul, atau teknik yang dibaca lawan harus mengubah keputusan dan hasil pertarungan.
 8. **Tidak semua teknik harus dipakai di setiap pertarungan.** Pilihan teknik harus mengikuti lawan, senjata, medan, tujuan, kondisi tubuh, dan cadangan qi.
 9. **Tidak ada aliran bela diri resmi sejak awal.** Identitas pribadi Qian baru dapat dikenali setelah prinsip berbagai tekniknya menyatu secara alami.
@@ -458,3 +458,12 @@ Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konfl
 - **Pedang Eksekusi:** pedang fisik perlengkapan hukuman Lingjian. Ia tidak memiliki kesadaran, tidak memilih Qian, dan tidak memulihkan kemampuan kultivasi. Qian merebutnya saat melarikan diri.
 - **Bab 330 — Xie San:** pertemuan pertama hanya memberi pertolongan untuk pendarahan dan petunjuk awal. Tidak ada teknik pascadantian yang langsung dikuasai. Pengembangan kemampuan kultivasi pascadantian masih dalam redesain; jangan menganggap Jaringan Simpul Tiga Arus sebagai sistem final.
 
+
+
+## 8. Status Pasca-Dantian — Sistem Aktif
+
+Seluruh tabel, urutan bab, dan tahap pascadantian pada bagian terdahulu yang menyebut Kai Xuan, Lian Luo, Fen Zhi, Jaringan Simpul, atau 18 simpul adalah **arsip rancangan lama**. Bagian tersebut tidak menjadi acuan penulisan aktif.
+
+Sistem yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Qian menyerap qi dalam jumlah kecil, menyelaraskannya melalui sirkulasi berulang, dan mempertahankannya sebagai aliran yang terus bergerak. Ia tidak menyimpan qi di dantian mini atau simpul. Napas mengatur ritme dan gerak tubuh membantu dorongan aliran, tetapi keduanya bukan sumber qi atau pusat penyimpanan. Aliran awal kecil, laju penyerapan terbatas, dan gangguan dapat memutus sirkulasi.
+
+Tidak ada teknik pascadantian yang dianggap matang hanya karena namanya tercantum pada peta lama. Setiap teknik harus dirancang ulang dengan sumber pengetahuan, prasyarat, batas, biaya, dan cara lawan menghadapinya. Rincian aktif terdapat di [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md).
