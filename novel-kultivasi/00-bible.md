@@ -439,3 +439,18 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Kemenangan atas Jiang Huai harus mahal dan didapat melalui taktik, sudut, urutan aliran, pemutusan kontak, serta medan. Qian tidak menjadi lebih kuat secara mendadak.
 - Dantian tetap hancur permanen. Tidak ada dantian kedua atau serangan qi jarak jauh.
 
+
+
+### Ketentuan Kanon Era 8 — Fen Zhi Awal (Bab 491–530)
+
+- Pada Bab 491–496, Qian membuktikan bahwa Lian Luo hanya memindahkan qi secara berurutan. Ia belum dapat menguatkan kaki dan lengan pedang bersamaan; kekurangan ini harus tampak dalam pertarungan, bukan hanya dijelaskan.
+- Tiga simpul yang telah dibentuk pada Bab 410, 440, dan 446 baru diklasifikasikan sebagai tiga simpul inti setelah Qian menguji fungsi penyangganya. Klasifikasi ini merupakan hasil penalaran Qian, bukan asumsi sejak awal. Lokasi anatomi rinci belum ditetapkan.
+- Qian memperoleh Serat Nadi Biru di Lembah Nadi Biru. Bahan ini membantu proses penguatan persimpangan meridian, bukan sumber qi, bukan obat pemulih dantian, dan tidak menjamin pembentukan simpul.
+- Meng Zhen memimpin kelompok pencari bahan; Qian menerima bagian hasil sebagai imbalan pekerjaan lapangan. Ia tidak masuk lembah karena misi penyelamatan altruistis.
+- Qin Zhaowu memimpin kelompok saingan. Konflik mereka bersumber pada perebutan jalur dan bahan, bukan hubungan dengan Luo Tian atau rahasia besar Jianghu.
+- Qian membentuk Simpul Cabang pertama untuk lengan pedang pada Bab 520 dan Simpul Cabang kedua untuk tungkai pada Bab 526. Keduanya dibangun melalui pemeriksaan bagan umum, bahan penguat, pengamatan, dan eksperimen Qian; tidak ada tokoh yang memberi metode lengkap.
+- Bab 527–529 menguji pembagian qi kecil secara bersamaan ke lengan dan tungkai. Ini hanya dapat dilakukan singkat; kapasitas masing-masing cabang turun, dan penggunaan lama menimbulkan nyeri serta risiko cedera.
+- Bab 530 menandai Fen Zhi tahap awal, bukan penyelesaian enam Simpul Cabang. Qian baru memiliki dua dari enam Simpul Cabang.
+- Qian belum memiliki Simpul Silang, belum mencapai Jiao Mai, dan belum mampu mengeluarkan qi eksternal. Dantian tetap hancur permanen dan tidak ada dantian kedua.
+- Kemenangan atas Qin tidak boleh digambarkan sebagai kemenangan tenaga mentah. Qian memakai pembagian qi singkat, perubahan sudut, dan pemotongan tali senjata; Meng Zhen serta anggota rombongan ikut menutup jalur mundur.
+
