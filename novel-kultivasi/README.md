@@ -66,6 +66,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`36-audit-penyuntingan-bahasa-akhir-era1.md`](./36-audit-penyuntingan-bahasa-akhir-era1.md) | Audit penyuntingan baris terakhir tujuh bab, gaya, kesinambungan, dan putusan editorial |
 | [`37-putusan-pembaca-era1-dan-pembukaan-era2.md`](./37-putusan-pembaca-era1-dan-pembukaan-era2.md) | Putusan pembaca internal: Era 1 lulus sebagai fondasi dan audit Era 2 dibuka |
 | [`38-audit-dan-redesain-struktural-era2.md`](./38-audit-dan-redesain-struktural-era2.md) | Audit kritis dan struktur pengganti Era 2 yang fleksibel |
+| [`39-peta-urutan-adegan-era2.md`](./39-peta-urutan-adegan-era2.md) | Peta 25 unit adegan fleksibel Era 2, dengan sebab-akibat dan batas perkembangan Qian |
 ## Aturan penting proyek
 
 > Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
