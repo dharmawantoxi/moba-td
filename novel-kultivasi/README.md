@@ -27,7 +27,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | File | Isi |
 |---|---|
 | [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, guru Xie San/Devan, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: alur rinci Era 1–3, arah Era 4–5, fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
+| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: outline Era 1–4, arah Era 5, fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
