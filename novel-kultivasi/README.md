@@ -51,6 +51,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 | [`21-audit-prosa-revisi-era1-bab3.md`](./21-audit-prosa-revisi-era1-bab3.md) | Audit editorial Bab 3 versi penulisan ulang |
 | [`22-audit-prosa-revisi-era1-bab4.md`](./22-audit-prosa-revisi-era1-bab4.md) | Audit editorial Bab 4 versi penulisan ulang |
 | [`23-audit-prosa-revisi-era1-bab5.md`](./23-audit-prosa-revisi-era1-bab5.md) | Audit editorial Bab 5 versi penulisan ulang |
+| [`24-audit-prosa-revisi-era1-bab6.md`](./24-audit-prosa-revisi-era1-bab6.md) | Audit editorial Bab 6 versi penulisan ulang |
 ## Aturan penting proyek
 
 > Semua daftar berikut menjelaskan versi rancangan terakhir, bukan canon yang kebal perubahan. Jika bagian cerita tidak menarik, monoton, lemah, atau tidak masuk akal, bagian itu boleh direvisi atau dihapus. Lihat [Audit Kualitas dan Revisi](./07-audit-kualitas-dan-revisi.md). Jangan menyamakan konsistensi dengan kewajiban mempertahankan keputusan lama.
