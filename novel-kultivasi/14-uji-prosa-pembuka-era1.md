@@ -1,6 +1,6 @@
 # Prosa Pembuka Era 1 — Langit Kedua
 
-> **Status: draf bab hasil penyusunan, belum menjadi naskah kanon.** Sembilan adegan uji telah disusun menjadi lima bab berdasarkan perkembangan konflik dan titik jeda dramatik. Pembagian ini bersifat kerja; panjang dan batas bab masih dapat berubah setelah penyuntingan prosa penuh. Acuan struktur tetap `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`.
+> **Status: draf bab hasil penyusunan, belum menjadi naskah kanon.** Sembilan adegan uji telah disusun menjadi lima bab berdasarkan perkembangan konflik dan titik jeda dramatik. Pembagian ini tetap bersifat kerja; panjang dan batas bab dapat berubah jika kebutuhan cerita menuntutnya. Draf telah melalui penyuntingan bahasa dan kesinambungan, tetapi belum menjadi naskah kanon. Acuan struktur tetap `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`.
 
 ## Bab 1 — Jatah dan Kesalahan
 
@@ -12,7 +12,7 @@ Di sebelahnya, seorang budak tua mengikis sisa bubur dari dasar mangkuk dengan d
 
 Qian tidak menawarkan makanannya.
 
-Orang yang tidak sanggup menyimpan jatahnya sendiri biasanya tidak akan bertahan lama di tempat itu. Qian telah mempelajarinya sebelum ia cukup tinggi untuk mengangkat keranjang batu. Ia juga tahu bahwa memberi makanan sekali dapat membuat orang lain berharap mendapatkannya lagi. Gerbang luar dijaga, dan budak yang melarikan diri akan diburu lalu dikembalikan untuk menerima hukuman. Qian tidak punya uang, tempat berlindung, atau kekuatan untuk bertahan di luar. Melarikan diri hanya akan menukar satu bentuk penderitaan dengan hukuman yang lebih cepat.
+Orang yang tidak sanggup menyimpan jatahnya sendiri biasanya tidak akan bertahan lama di tempat itu. Qian telah mempelajarinya sejak kecil, ketika ia bahkan belum cukup kuat untuk melawan orang yang mengambil jatahnya. Ia juga tahu bahwa memberi makanan sekali dapat membuat orang lain berharap mendapatkannya lagi. Gerbang luar dijaga, dan budak yang melarikan diri akan diburu lalu dikembalikan untuk menerima hukuman. Qian tidak punya uang, tempat berlindung, atau kekuatan untuk bertahan di luar. Melarikan diri hanya akan menukar satu bentuk penderitaan dengan hukuman yang lebih cepat.
 
 Dari ujung ruang makan terdengar tongkat menghantam meja.
 
@@ -92,7 +92,7 @@ Ma Zhen melangkah mendekat. Tongkatnya terangkat.
 
 “Sentuh kereta itu lagi dan saya patahkan tanganmu.”
 
-Tali pengikat mengeluarkan bunyi serat putus.
+Serat tali pengikat mulai putus dengan bunyi kecil.
 
 Qian menarik pekerja tua menjauh dari roda. Ia tidak sempat menarik orang lain. Balok itu terlalu tinggi untuk menahan roda yang sedang bergerak. Roda kiri naik ke atasnya dan mengangkat sisi kereta secara mendadak. Muatan batu bergeser. Tali atas yang sudah aus putus, dan sasaran silinder jatuh dari kereta.
 
@@ -134,7 +134,7 @@ Ma Zhen pergi bersama penjaga.
 
 Darah dari telapak tangan Qian menetes ke lantai. Para pekerja di sekelilingnya melihat tali putus dan mendengar perintah Ma Zhen. Namun, tidak seorang pun bergerak untuk menyampaikan apa yang mereka saksikan.
 
-Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kamu seharusnya membiarkan mereka menarik.”
+Pekerja tua melepaskan lengannya dari pegangan Qian. “Kamu seharusnya membiarkan mereka menarik.”
 
 “Kalau batu itu jatuh, kamu tertimpa.”
 
@@ -143,8 +143,6 @@ Pekerja tua menarik lengannya yang tadi dipegang Qian. “Kamu seharusnya membia
 Qian mengambil kain dari pinggangnya dan membalut telapak tangan. “Saya tetap akan dipukul. Batu itu sudah pecah.”
 
 Pekerja tua tidak membalas. Ia memeriksa roda, lalu menatap tali yang putus. Jemarinya menyentuh serat yang terurai.
-
-Qian memperhatikan jemari lelaki itu saat memeriksa serat tali.
 
 “Dulu kamu bekerja mengangkut barang?” tanya Qian.
 
@@ -927,7 +925,7 @@ Gu mengangguk. “Catat sesuai yang mereka katakan. Jangan menambah atau mengura
 
 Duan Rui berdiri. “Apa yang akan dilakukan Balai Pengajaran?”
 
-“Saya akan mengajukan agar Qian tidak dihukum atas kerusakan itu sebelum pemeriksaan selesai. Soal status budaknya bukan keputusan saya.”
+“Saya akan mengajukan agar Qian tidak dijatuhi hukuman atas kerusakan itu sebelum Dewan menilai hasil pemeriksaan. Soal status budaknya bukan keputusan saya.”
 
 “Pengawas Ma mungkin tidak akan menerima.”
 
@@ -1025,9 +1023,6 @@ Qian dibawa kembali ke ruang pekerja. Tidak ada janji atau perubahan status. Ia 
 Malam itu, Liang Shude menyampaikan laporan keberatan kepada beberapa anggota Dewan Tetua. Ia tidak menentang karena membenci Qian. Ia menilai sekte harus memiliki alasan yang jelas untuk melepaskan tenaga kerja yang dibeli dengan sumber daya sekte, terutama jika keputusan itu dapat ditiru oleh pekerja lain.
 
 Di sisi lain, laporan Gu menyertakan hasil pemeriksaan tali, kesaksian pekerja tua, catatan kerja Qian, dan laporan instruktur halaman latihan. Gu juga menyatakan bersedia menjamin pengawasan awal Qian jika ia diterima sebagai murid luar.
-
-Nasib Qian kini berada di tangan Dewan Tetua. Ma Zhen masih dapat membela laporannya, sementara pihak yang keberatan kehilangan tenaga kerja belum menyatakan persetujuan.
-
 
 ---
 
@@ -1158,7 +1153,7 @@ Ia menyelesaikan lintasan tanpa berhenti, tetapi lebih lambat daripada empat pes
 
 Salah satu calon murid mendengus melihat kecepatannya. Qian tidak menoleh. Han Zhenyu mencatat hasilnya tanpa komentar.
 
-Ujian ketiga adalah pengaturan napas. Han Zhenyu memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
+Ujian kedua adalah pengaturan napas. Han Zhenyu memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
 
 Qian mengikuti. Pada tarikan kedua, napasnya tersendat karena rusuk yang cedera. Ia mengurangi kedalaman tarikan dan menyesuaikan hitungan. Hasilnya tidak sempurna, tetapi iramanya kembali stabil.
 
@@ -1180,7 +1175,7 @@ Han menatap catatannya. “Apa yang dia ajarkan?”
 
 Han tidak bertanya lagi.
 
-Setelah istirahat singkat, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
+Ujian ketiga menguji kemampuan mengamati dan mengingat gerak. Setelah istirahat singkat, para calon murid diminta memperhatikan rangkaian dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
 
 Asisten memperagakannya dua kali. Para calon murid diminta mengulang urutannya.
 
@@ -1216,7 +1211,7 @@ Han meminta asisten memperagakan rangkaian yang sama dari sudut berbeda. Kali in
 
 Qian tidak membantah.
 
-Ujian terakhir adalah pengenalan dasar senjata. Para calon murid diminta memegang pedang kayu, mengambil posisi awal, lalu mengikuti tiga instruksi sederhana: menjaga ujung pedang tetap mengarah ke sasaran, memindahkan kaki tanpa menyilangkan pijakan, dan mengembalikan pedang ke posisi aman.
+Ujian keempat sekaligus ujian terakhir adalah pengenalan dasar senjata. Para calon murid diminta memegang pedang kayu, mengambil posisi awal, lalu mengikuti tiga instruksi sederhana: menjaga ujung pedang tetap mengarah ke sasaran, memindahkan kaki tanpa menyilangkan pijakan, dan mengembalikan pedang ke posisi aman.
 
 Qian pernah melihat pedang digunakan dari luar halaman, tetapi belum pernah memegangnya untuk berlatih. Genggamannya terlalu kaku. Bekas luka di telapak tangan kanan terasa tertarik ketika ia mengencangkan jari. Ketika diminta memindahkan kaki, ujung pedangnya turun. Ia mencoba memperbaiki posisi, tetapi bahu kiri yang belum pulih juga membatasi gerakan.
 
