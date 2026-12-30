@@ -100,7 +100,7 @@ Istilah, nama orang, dan nama tempat di Saptaloka memakai bunyi Sanskrit buatan.
 
 ## 6. Sistem Wuxia — 9 Lapis
 
-Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaikan terasa lambat dalam ±1000 bab (*nama lapis adalah usulan bible, struktur 9 lapisnya terkunci*):
+Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis dibagi agar kenaikan terasa lambat dalam sekitar 1500 bab atau lebih (*nama lapis adalah usulan bible, struktur 9 lapisnya terkunci*):
 
 | Lapis | Istilah | Makna |
 |---|---|---|
