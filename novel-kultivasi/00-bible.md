@@ -147,6 +147,32 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 
 Pedang sejati pertama Chen Qian tetap Pedang Eksekusi Sekte Lingjian, yang kelak digunakan dalam hukuman penghancuran dantiannya sekitar Bab 100. Qian membawanya saat melarikan diri setelah hukuman tersebut. Peristiwa ini terjadi jauh setelah Era 1.
 
+## 8A. Batas Pengetahuan Tokoh dan Asal-Usul Informasi
+
+Aturan ini berlaku untuk seluruh tokoh sejak Bab 1 sampai akhir novel. Tidak seorang pun boleh mengetahui fakta, kemampuan, identitas, hubungan, rahasia, atau sejarah tanpa sumber informasi yang masuk akal.
+
+- Setiap pengetahuan penting harus memiliki jalur perolehan yang dapat ditelusuri: pengalaman langsung, pengamatan, penjelasan orang lain, catatan atau manual yang benar-benar dibaca, penyelidikan, atau kesimpulan dari bukti yang tersedia.
+- Sumber informasi harus hadir dalam adegan atau telah ditanam sebelumnya. Jangan membuat tokoh tiba-tiba mengetahui kemampuan Qian, isi pikirannya, masa lalunya, identitas rahasia, atau peristiwa yang tidak mereka saksikan.
+- Jika tokoh memperoleh informasi dari saksi, laporan, rumor, atau pihak ketiga, tunjukkan siapa yang menyampaikan dan kapan jalur informasi itu terbentuk. Informasi tersebut dapat keliru, tidak lengkap, atau sengaja diputarbalikkan.
+- Pengamatan hanya memberi akses pada hal yang dapat ditangkap oleh indera dan pengalaman tokoh. Melihat gerakan tidak otomatis mengungkap nama jurus, pemilik, perguruan asal, sejarah, tingkat warisan, metode kultivasi, jalur qi tersembunyi, atau rahasia internalnya.
+- Mendengar nama jurus hanya membuat tokoh mengetahui nama yang disebutkan. Asal-usul, afiliasi, status rahasia, dan prinsip lengkapnya memerlukan sumber informasi tersendiri.
+- Kesimpulan tokoh harus sebanding dengan bukti dan pengetahuannya. Tokoh boleh salah menilai, tertipu, atau hanya memahami sebagian. Narasi tidak boleh mengubah dugaan tokoh menjadi fakta tanpa pembuktian.
+- Chen Qian memulai cerita sebagai budak yang tidak memahami Jianghu. Pada Era 1, pengetahuannya terbatas pada pengalaman di Lingjian dan hal yang diam-diam ia amati. Pada Era 2, ia mengenal ilmu Lingjian melalui pengajaran resmi dan pengalaman penugasan luar. Pengetahuan tentang perguruan dan aturan Jianghu berkembang bertahap melalui perjalanan, orang yang ditemui, informasi, bacaan, serta kesalahan pada era-era berikutnya.
+- Bakat Qian adalah membaca prinsip gerak dan hal yang benar-benar dapat diamati, bukan mengetahui segala hal. Ia tidak dapat membaca nama, sejarah, afiliasi, atau rahasia teknik dari gerakan semata.
+- Jika karakter luar mengetahui kemampuan khusus Qian, naskah wajib menunjukkan jalur informasinya: menyaksikan langsung, mendengar laporan dari saksi yang jelas, membaca catatan, atau memperoleh penjelasan. Jangan menggunakan alasan samar seperti "ia mengetahui kemampuan Qian" tanpa sebab yang diperlihatkan.
+
+## 8B. Kepemilikan, Afiliasi, dan Pewarisan Teknik
+
+Setiap jurus bernama harus memiliki status dan asal-usul yang jelas. Secara default, jurus bernama merupakan teknik yang berafiliasi dengan perguruan, keluarga, organisasi, guru, atau aliran tertentu; jangan memperlakukannya sebagai jurus bebas yang dapat digunakan sembarang orang.
+
+- Teknik umum hanya boleh disebut sebagai teknik umum jika memang telah ditetapkan tersebar luas dan tidak dimiliki secara eksklusif oleh satu pihak.
+- Teknik perguruan, keluarga, organisasi, atau aliran diwariskan melalui jalur yang diakui pemiliknya. Penggunaan oleh orang luar memerlukan dasar yang jelas, seperti izin, pengajaran sah, atau pewarisan yang diakui.
+- Pihak luar dapat menguasai teknik eksklusif melalui pencurian atau perampasan manual, atau melalui pembocoran/pengkhianatan orang dalam. Jalur tersebut harus dijelaskan dan dapat menimbulkan konsekuensi.
+- Jangan membuat tokoh menggunakan jurus eksklusif milik pihak lain tanpa menjelaskan bagaimana teknik itu diperoleh.
+- Menyaksikan jurus tidak memberikan pengetahuan lengkap, hak, atau kemampuan untuk menggunakannya. Qian boleh mengamati gerakan dan menyimpulkan sebagian prinsip yang terlihat, tetapi tidak otomatis mengetahui nama, rangkaian, metode qi, atau rahasianya.
+- Jika Qian mengembangkan teknik sendiri dari prinsip umum yang ia pahami, teknik itu harus memiliki susunan, penerapan, dan identitas sendiri. Jangan menamai atau menggambarkannya sebagai salinan jurus eksklusif yang pernah ia lihat.
+- Status, pemilik, nama, prinsip, metode tenaga dalam, syarat pewarisan, keunggulan, dan kelemahan teknik penting harus dicatat dalam Bible atau panduan teknik sebelum menjadi fakta tetap dalam naskah.
+
 ## 9. Antagonis dan Konflik Utama
 
 ### Konflik Era 1 — Sistem Perbudakan Lingjian
