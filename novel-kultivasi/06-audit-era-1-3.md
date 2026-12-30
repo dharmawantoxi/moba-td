@@ -263,3 +263,17 @@ Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa
 - Lu Wenxiu tetap tabib yang membantu pemeriksaan dan prinsip umum; ia tidak menjadi guru kultivasi dan tidak mengetahui struktur bawaan Qian.
 
 **Risiko bab berikutnya:** jangan mempercepat konektivitas hanya karena jumlah simpul bertambah. Tantangan berikutnya adalah membuat hubungan stabil di bawah gerakan, tekanan, dan gangguan lawan, sambil memperluas Jianghu di luar jalur Yanshi.
+
+
+## Audit Arc Keempat Era 8 (Bab 451–490)
+
+**Keputusan kesinambungan:** Qian mencapai Lian Luo pada Bab 490. Ia menggunakan tiga simpul yang sudah dibentuk sebelumnya; tidak ada simpul baru dalam arc ini.
+
+- Konflik memperkenalkan Jiang Huai, pengguna Getar Nadi yang dipelajari dari buku latihan umum. Teknik ini bukan teknik eksklusif sekte atau keluarga. Qian mendengar namanya dari pengangkut dan mempelajari batasnya melalui pengamatan serta pertarungan; ia tidak menyalinnya.
+- Penggaris besi Jiang Huai menghantarkan getaran qi melalui kontak. Teknik perlu kontak dan hantaran berulang; mengubah sudut, memutus kontak, dan mengalihkan jalur dapat mengurangi dampak, bukan meniadakannya.
+- Qian mengalami gangguan aliran, kegagalan, dan cedera. Kemenangan tidak boleh membuatnya kebal terhadap teknik pengganggu.
+- Tiga simpul terhubung dalam rangkaian pendek pada Bab 490. Perpindahan qi dapat diulang saat bergerak dan menerima gangguan sedang, tetapi kapasitas tetap rendah dan gangguan berat masih dapat memutus jaringan.
+- Lian Luo awal hanya memungkinkan perpindahan qi berurutan untuk memperkuat satu bagian tubuh pada satu waktu. Belum ada pembagian simultan, serangan qi eksternal, atau 18 simpul.
+- Qian belum mencapai Fen Zhi. Dantian tetap hancur permanen.
+
+**Risiko bab berikutnya:** jangan membuat Lian Luo awal setara dengan sistem kultivasi lengkap. Tantangan selanjutnya adalah mengembangkan distribusi cabang dengan kapasitas yang masih terbatas, sambil tetap memperluas perjalanan dan konflik Jianghu.
