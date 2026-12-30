@@ -4859,3 +4859,168 @@ Namun, sekarang mereka tahu bahwa perjalanan pengiriman tidak hanya bergantung p
 Qian menutup buku. Untuk pertama kalinya sejak meninggalkan Lingjian, ia melihat bahwa masalah di jalur ini mungkin bukan satu kejadian yang berdiri sendiri. Tetapi ia belum tahu apakah kerusakan-kerusakan itu saling berhubungan, atau hanya beberapa kelalaian yang kebetulan ditemukan dalam satu perjalanan.
 
 Ia tidak menulis dugaan itu sebagai kesimpulan.
+
+
+## Bab 32 — Nama di Buku Jaga
+
+Pagi berikutnya, Zhou Liang tidak langsung memerintahkan kelompok kembali ke pos penghubung.
+
+Ia meminta Wei Shun memastikan gerobak dan muatan tetap aman, lalu mengumpulkan Fang Jichuan, Luo Peng, dan Qian di ruang makan rumah singgah. Peta jalur utara dibentangkan di atas meja. Di sampingnya terletak catatan pemeriksaan hari sebelumnya.
+
+“Kita tidak mendapat jawaban dari Balai Tugas,” kata Zhou. “Pembawa pesan belum kembali. Kita juga tidak akan mengirim orang kedua hanya untuk menanyakan hal yang sama.”
+
+Luo Peng menunjuk jalur yang mengarah ke dusun utara. “Kita bisa mencari penjaga pos di sana.”
+
+“Belum tentu ada penjaga yang menetap,” jawab Fang. “Perempuan yang kita temui hanya melihat pintu tertutup. Ia tidak tahu siapa yang bertugas.”
+
+Zhou mengangguk. “Karena itu, hari ini kita mencari keterangan tentang tanggung jawab pos, bukan mencari orang yang kita anggap penjaga. Kepala dusun Li Shun mungkin mengetahui siapa yang menyimpan catatan pembagian tugas.”
+
+Qian membuka buku catatannya. Ia menuliskan tujuan itu sebelum kelompok berangkat. Setelah selesai, pangkal ibu jarinya terasa tertarik. Ia mengendurkan jari dan menutup buku sejenak.
+
+Fang melihat gerakannya. “Jangan menunggu sampai tanganmu sakit. Catat seperlunya.”
+
+“Saya masih bisa menulis.”
+
+“Bisa bukan berarti harus terus menulis.”
+
+Qian menyimpan buku itu di sisi kiri ikat pinggang. Ia tidak membantah.
+
+Mereka berjalan menuju dusun utara setelah memastikan petugas perlengkapan tetap berada bersama Wei Shun. Jalan yang mereka lewati tidak sama dengan jalur sempit menuju pos penghubung. Bagian ini lebih sering digunakan warga. Ada bekas roda gerobak, jejak kaki, dan beberapa tumpukan kayu di tepi ladang.
+
+Di dekat saluran air, dua warga sedang memperbaiki pagar kebun. Zhou berhenti untuk bertanya apakah Li Shun berada di rumah dusun. Salah seorang menunjukkan bangunan beratap genting di dekat sumur umum.
+
+“Kalau mencari catatan pembagian tugas, temui Nyonya Shen,” katanya. “Li Shun sedang memeriksa saluran di sisi timur.”
+
+Zhou mengucapkan terima kasih. Ia tidak meminta warga itu menjelaskan lebih jauh tentang pos. Mereka melanjutkan perjalanan ke bangunan yang ditunjuk.
+
+Seorang perempuan duduk di balik meja rendah dekat jendela. Usianya sekitar empat puluh tahun. Rambutnya disanggul sederhana dan sebagian helai putih tampak di dekat pelipis. Ujung dua jarinya bernoda tinta hitam. Sebuah tongkat pendek bersandar pada kaki kursi, dan ketika ia berdiri, kaki kirinya tampak sedikit kaku.
+
+“Ada keperluan?” tanyanya.
+
+Zhou memperkenalkan diri dan menyebut bahwa mereka sedang memeriksa jalur pengiriman atas nama Lingjian. Ia menjelaskan bahwa kelompok telah memeriksa pos penghubung di punggung bukit, tetapi tidak menemukan petugas saat datang.
+
+Perempuan itu tidak segera menjawab. Ia memandang tanda tugas pada pakaian Zhou, kemudian membuka buku tebal di atas meja.
+
+“Saya Shen Yulan. Saya membantu mencatat pembagian jaga dan persediaan untuk beberapa pos di wilayah dusun. Kalau yang kalian maksud pos di punggung bukit sebelah utara, saya perlu memastikan namanya.”
+
+Zhou menunjukkan letak pos pada peta.
+
+Shen Yulan menelusuri halaman buku dengan ujung jari. “Pos Penghubung Beili. Tempat itu bukan pos penanda yang berada di bawah jalur kebun. Keduanya memiliki catatan berbeda.”
+
+“Kami juga memperlakukannya sebagai dua tempat berbeda,” kata Zhou. “Apakah ada penjaga yang ditugaskan menetap di sana?”
+
+“Tidak menetap sepanjang waktu. Pos itu dipakai kurir dan petugas jalur untuk bertukar kabar, beristirahat, atau menunggu tanda dari pos lain. Warga dusun bertanggung jawab menyediakan air dan memeriksa keadaan bangunan. Untuk pergantian petugas, ada daftar dari kantor jalur.”
+
+Fang mengajukan pertanyaan, “Siapa yang memegang kunci?”
+
+Shen membalik beberapa halaman. “Kunci cadangan disimpan di sini. Petugas yang mendapat giliran membawa kunci utama. Namun, catatan ini tidak selalu diperbarui pada hari yang sama.”
+
+Ia mengambil sebuah gulungan kecil dari kotak di bawah meja, lalu membuka ikatannya. Di dalamnya terdapat daftar nama dan tanggal yang ditulis dengan tinta berbeda.
+
+“Nama terakhir yang tercatat menerima kunci adalah Guo Liang,” katanya. “Ia petugas penghubung dari kantor jalur, bukan warga dusun. Catatan penerimaan kunci ini dibuat dua belas hari lalu.”
+
+“Apakah ia seharusnya masih bertugas?” tanya Zhou.
+
+Shen menggeser gulungan itu ke arah cahaya jendela. “Jadwal di sini menunjukkan giliran awalnya berlangsung lima hari. Setelah itu, ia seharusnya menyerahkan kunci kepada petugas berikutnya atau melapor jika ada perubahan. Tetapi saya tidak memiliki catatan serah terima.”
+
+“Apakah ia menyerahkan kunci?”
+
+“Saya tidak tahu. Tidak ada tanda terima di buku ini.”
+
+“Apakah ia tinggal di pos?”
+
+“Tidak. Petugas biasanya datang dari kantor jalur. Ada yang bermalam di pos jika perjalanan terlambat, tetapi tidak semua giliran mengharuskan mereka tinggal di sana.”
+
+Qian membuka buku catatannya dengan tangan kiri. Ia menulis nama Guo Liang, tanggal penerimaan kunci, dan keterangan bahwa catatan serah terima belum ditemukan. Ia tidak menuliskan bahwa Guo Liang menghilang atau meninggalkan tugas.
+
+Shen memperhatikan cara Qian menulis. “Kamu mencatat untuk siapa?”
+
+“Untuk laporan pemeriksaan Lingjian.”
+
+“Kalau begitu, tulis juga bahwa buku ini hanya mencatat penerimaan kunci dan persediaan. Saya tidak dapat memastikan apakah Guo Liang benar-benar datang ke pos setiap hari.”
+
+Qian mengangkat wajah. “Baik. Saya akan membedakan catatan buku dari keterangan Anda.”
+
+Shen mengangguk, lalu mengambil lembar lain. “Ada catatan persediaan. Dua belas hari lalu, Guo Liang menerima minyak lampu, kertas, dan air minum kering. Tidak ada permintaan tambahan setelah itu.”
+
+Luo Peng melihat daftar tersebut. “Berarti pos itu digunakan dua belas hari lalu.”
+
+“Berarti persediaannya diserahkan kepada orang yang tercatat menerima kunci,” kata Shen. “Saya tidak melihat sendiri apakah ia membawanya ke pos.”
+
+Zhou menahan Luo Peng sebelum ia bertanya lagi. “Apakah ada orang yang mengantar persediaan?”
+
+“Seorang pemuda dari dusun mengantarnya sampai jalan bawah. Ia tidak masuk ke pos. Namanya tercatat di sini.” Shen menunjuk baris lain. “Tapi ia sedang bekerja di ladang. Saya tidak bisa memanggilnya sekarang.”
+
+“Tidak perlu. Kami tidak ingin mengganggu pekerjaan warga hanya untuk mengulang catatan yang sudah ada.”
+
+Fang memandang daftar itu. “Apakah ada catatan kerusakan bangunan atau permintaan perbaikan?”
+
+Shen membuka buku kedua yang lebih tipis. Beberapa halaman awal berisi catatan kayu, genting, dan minyak. Ia membaliknya sampai menemukan bagian yang masih kosong.
+
+“Tidak ada permintaan perbaikan yang tercatat dalam dua bulan terakhir. Tetapi laporan kerusakan tidak selalu diserahkan kepada saya. Atap yang turun itu mungkin belum pernah dilaporkan.”
+
+“Apakah dusun bertanggung jawab memperbaikinya?”
+
+“Kami bisa menyediakan tenaga untuk perbaikan ringan jika ada perintah atau bahan. Untuk bangunan utama, kantor jalur yang harus mengirim bahan dan menyetujui pekerjaan. Saya tidak berwenang mengeluarkan persediaan tanpa catatan.”
+
+Zhou meminta izin menyalin bagian yang berhubungan dengan nama Guo Liang dan tanggal penerimaan kunci. Shen mengizinkan, tetapi meminta nama warga lain yang tidak berkaitan dengan pemeriksaan tidak ikut disalin.
+
+Qian menyalin dua baris dengan teliti. Ia berhenti setelah beberapa kalimat karena pangkal ibu jarinya mulai menegang. Fang mengambil buku catatan itu, memeriksa hasil salinan, lalu mengembalikannya.
+
+“Cukup. Kita tidak perlu menyalin seluruh halaman.”
+
+Zhou menutup pembicaraan dengan meminta alamat kantor jalur yang mengatur pergantian petugas. Shen menyebut bangunan kecil di sisi selatan pasar, tidak jauh dari jalan utama. Kantor itu biasanya menerima laporan pada hari kerja, tetapi ia tidak tahu apakah petugasnya sedang berada di tempat.
+
+Sebelum mereka pergi, Zhou bertanya, “Apakah Anda pernah mendengar kabar tentang Guo Liang setelah menerima kunci?”
+
+Shen menggeleng. “Saya tidak mengenalnya dekat. Ia datang, menandatangani penerimaan, lalu pergi. Tidak ada kabar yang saya terima setelah itu.”
+
+“Apakah ia pernah terlambat menyerahkan catatan?”
+
+“Saya tidak dapat mengingatnya. Jangan jadikan ketidaktahuan saya sebagai bukti bahwa ia tidak kembali.”
+
+Zhou mengangguk. “Kami tidak akan menuliskannya begitu.”
+
+Mereka meninggalkan bangunan dan berjalan ke tepi sumur. Li Shun baru kembali dari saluran air. Ia membawa sekop pendek dan ujung celananya basah oleh lumpur. Setelah mendengar tujuan mereka, ia mengonfirmasi bahwa dusun hanya bertanggung jawab atas persediaan dasar dan pengawasan bangunan. Urusan penugasan petugas berada di kantor jalur.
+
+“Kalau atap pos rusak, kami bisa mengirim orang untuk menutup bagian yang bocor,” kata Li Shun. “Tetapi kami perlu tahu bahan apa yang boleh dipakai. Kalau kami memperbaiki tanpa laporan, nanti catatan persediaan tidak cocok.”
+
+“Apakah papan penunjuk yang hilang juga tanggung jawab dusun?” tanya Fang.
+
+Li Shun menggeleng. “Papan arah dibuat dan dipasang oleh kantor jalur. Warga boleh memberi tahu kalau hilang, tetapi tidak boleh memasang papan baru sesuka hati. Arah yang salah bisa membuat kurir tersesat.”
+
+Zhou mencatat keterangan itu secara lisan. Ia tidak meminta Li Shun mengirim warga ke pos atau mengubah papan. Kelompok belum memiliki wewenang untuk mengatur pekerjaan dusun.
+
+Setelah meninggalkan sumur, mereka berhenti di bawah pohon yang menaungi tepi jalan. Zhou membentangkan peta dan membaca ulang catatan Qian.
+
+“Kita mendapat satu nama dan satu jalur pertanggungjawaban,” katanya. “Belum ada bukti bahwa Guo Liang meninggalkan tugas. Kita juga belum tahu apakah ia menyerahkan kunci kepada orang lain.”
+
+“Pos itu mungkin memang tidak dijaga setiap saat,” kata Luo Peng. “Jadi pintu tertutup bukan tanda bahwa penjaganya tidak datang.”
+
+“Benar,” jawab Fang. “Dan catatan persediaan hanya membuktikan ada penyerahan barang, bukan bahwa semua barang sampai ke pos.”
+
+Zhou menandai kantor jalur pada peta. “Keputusan kita berubah. Kita tidak perlu kembali ke pos hanya untuk memeriksa pintunya sekali lagi. Kita akan mendatangi kantor jalur dan meminta catatan pergantian petugas. Jika mereka tidak dapat memberi keterangan, kita laporkan batas pemeriksaan ini kepada Balai Tugas.”
+
+Qian memeriksa catatannya. Nama Guo Liang kini menjadi petunjuk yang dapat ditelusuri, tetapi bukan jawaban. Ia belum tahu apakah petugas itu masih bertugas, telah menyerahkan kunci, atau menerima perintah lain.
+
+“Apakah saya perlu menulis bahwa Guo Liang adalah penjaga pos?” tanyanya.
+
+“Tidak,” kata Zhou. “Tulis bahwa ia tercatat menerima kunci utama. Jabatan dan tugas hariannya harus dipastikan oleh kantor jalur.”
+
+Qian memperbaiki satu kalimat yang semula terlalu umum. Ia menambahkan sumber informasi di sampingnya: buku pembagian jaga milik Shen Yulan, bukan pengamatan kelompok.
+
+Mereka kembali ke rumah singgah sebelum sore. Gerobak dan muatan masih aman. Wei Shun melaporkan bahwa tidak ada orang yang datang mencari mereka dan tidak ada surat dari Balai Tugas.
+
+Zhou memutuskan kelompok akan menuju kantor jalur pada pagi berikutnya. Mereka tidak akan membawa gerobak melewati bagian jalan yang belum dinyatakan layak. Wei Shun dan petugas perlengkapan tetap menjaga muatan sampai ada keputusan mengenai rute.
+
+Qian duduk di dekat meja, membuka buku catatannya, lalu membaca ulang bagian tentang pos penghubung. Ia mencoret satu kata yang memberi kesan bahwa bangunan itu ditinggalkan. Sebagai gantinya, ia menulis bahwa pos tidak memiliki petugas ketika kelompok tiba dan jadwal penjagaan belum diketahui.
+
+Ia juga mencatat bahwa tanggung jawab bangunan, papan arah, dan pergantian petugas berada pada pihak yang berbeda. Kerusakan yang mereka lihat mungkin berasal dari kelalaian, keterlambatan, atau keputusan yang belum mereka ketahui. Tidak satu pun dapat dipastikan dari catatan dusun.
+
+Pangkal ibu jarinya kembali terasa kaku. Qian menutup buku sebelum rasa itu berubah menjadi nyeri.
+
+Untuk pertama kalinya, pemeriksaan mereka tidak berakhir dengan daftar keadaan yang harus dilaporkan. Mereka memiliki tujuan berikutnya dan alasan yang jelas untuk mendatanginya: mencari catatan resmi pergantian kunci, bukan menebak siapa yang seharusnya menjaga pos.
+
+Peti ketiga dan lembar harian tetap belum ditemukan. Hubungan keduanya dengan pos penghubung juga belum terbukti.
+
+Namun, kini kelompok tahu kepada siapa pertanyaan berikutnya harus diajukan.
