@@ -1,6 +1,6 @@
 # Pembacaan Pembaca Tanpa Outline — Draf Era 1
 
-> **Status: simulasi pembacaan editorial oleh model atas tujuh bab terbaru.** Ini bukan uji pembaca manusia dan bukan klaim bahwa pembaca sungguhan telah memberi respons.
+ > **Status: simulasi pembacaan editorial tahap sebelumnya.** Pembacaan penuh setelah penyuntingan terbaru dicatat dalam `35-pembacaan-penuh-era1-setelah-penyuntingan.md`. Ini bukan uji pembaca manusia dan bukan klaim bahwa pembaca sungguhan telah memberi respons.
 
 ## 1. Reaksi pertama
 
