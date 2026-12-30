@@ -277,3 +277,20 @@ Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa
 - Qian belum mencapai Fen Zhi. Dantian tetap hancur permanen.
 
 **Risiko bab berikutnya:** jangan membuat Lian Luo awal setara dengan sistem kultivasi lengkap. Tantangan selanjutnya adalah mengembangkan distribusi cabang dengan kapasitas yang masih terbatas, sambil tetap memperluas perjalanan dan konflik Jianghu.
+
+
+## Audit Arc Kelima Era 8 (Bab 491–530)
+
+**Keputusan kesinambungan:** Qian mencapai Fen Zhi tahap awal pada Bab 530. Tiga simpul yang dibentuk sebelum Bab 490 diklasifikasikan sebagai simpul inti setelah pengujian fungsi; Qian kemudian membentuk dua Simpul Cabang, untuk lengan pedang dan tungkai.
+
+- Kelemahan Lian Luo ditunjukkan dalam pertarungan: aliran berurutan terlambat untuk memperkuat pijakan dan lengan pedang pada saat bersamaan.
+- Serat Nadi Biru dari Lembah Nadi Biru hanya membantu penguatan persimpangan. Ia bukan sumber qi, bukan obat pemulih dantian, dan bukan metode pembentukan simpul.
+- Meng Zhen memimpin kelompok pencari bahan dan membuat kesepakatan kerja dengan Qian. Ia bukan guru atau penyelamat.
+- Qin Zhaowu adalah pemimpin kelompok saingan yang memperebutkan jalur dan bahan. Ia tidak terhubung dengan Luo Tian.
+- Simpul Cabang lengan dibentuk pada Bab 520; Simpul Cabang tungkai dibentuk pada Bab 526. Pembentukan keduanya memerlukan bahan, persiapan jalur, dan eksperimen; tidak terjadi mendadak di tengah duel.
+- Bab 527–529 menguji pembagian qi simultan dalam jumlah kecil dan waktu singkat. Pembagian mengurangi kapasitas pada masing-masing cabang dan berisiko melukai meridian jika dipaksakan.
+- Fen Zhi Bab 530 masih tahap awal dengan dua dari enam Simpul Cabang. Belum ada Simpul Silang, Jiao Mai, pembagian seluruh tubuh, atau pelepasan qi eksternal.
+- Kemenangan akhir bergantung pada taktik, penggunaan medan, pembagian qi singkat, dan bantuan Meng Zhen serta anggota rombongan; bukan kekuatan mentah Qian.
+- Dantian tetap hancur permanen dan tidak ada dantian kedua.
+
+**Risiko bab berikutnya:** jangan langsung membentuk empat Simpul Cabang tersisa. Kembangkan kendali, efisiensi, dan kelemahan distribusi terlebih dahulu. Simpul Silang baru boleh dirintis setelah cabang cukup stabil dan Qian memperoleh sumber pengetahuan yang masuk akal.
