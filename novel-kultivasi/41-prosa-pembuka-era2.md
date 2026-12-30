@@ -2405,3 +2405,195 @@ Hari ini ia berhasil menemukan satu kekurangan dalam instruksi latihan. Namun, i
 Untuk pertama kalinya, tugas berikutnya tidak meminta dirinya terus mengamati orang yang berlatih. Ia akan diminta memeriksa benda dan ruang yang dipakai orang lain, lalu bertanggung jawab atas ketepatan laporannya.
 
 Qian menyimpan papan catatan dan meninggalkan halaman bersama murid-murid lain. Ia belum mendapat izin bertarung di luar sekte. Namun, kesempatan kecil berikutnya menuntut sesuatu yang berbeda: bukan hanya melihat gerakan, melainkan memastikan bahwa apa yang ia laporkan benar-benar ada.
+
+## Bab 19 — Sebelum Bilah Diangkat
+
+Qian datang ke Balai Pengajaran sebelum lonceng pertama.
+
+Di papan pengumuman, ia menemukan daftar bantuan pemeriksaan sasaran latihan. Namanya belum tercantum. Ia menunggu sampai petugas selesai menempelkan jadwal kelompok, lalu menyampaikan maksudnya kepada Han Zhenyu yang sedang memeriksa kunci ruang penyimpanan.
+
+“Pengajar mengatakan saya boleh mendaftar.”
+
+Han menerima papan kecil dari meja. “Kamu tahu tugasnya?”
+
+“Memeriksa sasaran, penyangga, dan ruang gerak sebelum latihan dimulai. Jika menemukan masalah, saya harus melapor dan menunggu izin.”
+
+“Bagus. Itu batas kewenanganmu. Kamu tidak boleh mengencangkan tali, memindahkan sasaran, atau mengganti bagian yang rusak sendiri.”
+
+“Saya mengerti.”
+
+Han menulis nama Qian pada daftar. “Kamu bekerja bersama Sun Ke. Ikuti urutannya. Jika tidak yakin, tandai dan panggil dia. Jangan menganggap sesuatu rusak hanya karena terlihat kotor atau berbeda.”
+
+Qian teringat kesalahan di gudang. Ia mengangguk.
+
+Sun Ke sudah menunggu di sisi halaman beratap. Bekas luka di dagunya tampak lebih jelas di bawah cahaya pagi. Ia membawa tongkat pemeriksa dari kayu keras dan selembar daftar sasaran.
+
+“Kamu yang ikut hari ini?” tanyanya.
+
+“Ya.”
+
+“Pernah memeriksa sasaran?”
+
+“Belum.”
+
+“Kalau begitu, jangan terburu-buru. Kita tidak sedang mencari sebanyak mungkin kerusakan. Kita memastikan perlengkapan aman digunakan.”
+
+Sun Ke menunjukkan daftar. Ada enam sasaran kayu, empat penyangga bergerak, dan dua rangka latihan berpasangan. Setiap benda memiliki tanda nomor yang dicocokkan dengan catatan Balai Pengajaran.
+
+“Pertama, cocokkan nomor dan tempat. Kedua, lihat bagian yang menahan beban. Ketiga, periksa apakah ada gerakan yang tidak semestinya. Jangan menarik atau mendorong dengan tenaga penuh. Jika perlu pemeriksaan tekanan, saya yang melakukannya.”
+
+Qian mengikuti dari sisi kiri, menjaga telapak kanan agar tidak terkena bagian kasar. Ia membawa papan catatan dan arang tulis dengan tangan kiri.
+
+Sasaran pertama memiliki permukaan penuh bekas tebasan. Sun Ke memeriksa tepinya dan mengetuk bagian bawah dengan tongkat. Tidak ada bunyi retak. Mereka mencocokkan nomor, lalu berpindah ke sasaran kedua.
+
+Pada sasaran ketiga, Qian melihat garis kapur di lantai tidak lagi sejajar dengan kaki penyangga. Salah satu kaki tampak bergeser beberapa jari ke luar. Ia berhenti sebelum mendekat.
+
+“Sun Ke.”
+
+Pengawas itu menoleh. “Apa?”
+
+“Penanda lantai dan kaki penyangga tidak sejajar.”
+
+Sun Ke membandingkan keduanya. “Itu bisa terjadi ketika sasaran dipindahkan untuk membersihkan lantai. Belum tentu ada masalah. Apa lagi yang kamu lihat?”
+
+Qian memperhatikan bagian bawah rangka. Sebuah pasak kayu menonjol lebih jauh daripada pasak di sisi lain. Ia tidak menyentuhnya.
+
+“Pasak ini tampak lebih keluar. Saya belum tahu apakah memang begitu sejak awal.”
+
+Sun Ke berjongkok. Ia memeriksa sambungan, lalu meminta Qian menahan papan catatan sementara ia mengamati bagian bawah. “Catat sebagai perlu pemeriksaan. Jangan tulis rusak.”
+
+Qian menulis nomor sasaran dan letaknya.
+
+Sun Ke mengambil tongkat pemeriksa, menempatkan ujungnya pada sisi rangka, lalu memberi tekanan ringan. Penyangga bergeser sedikit. Ia mengulang dari arah berbeda. Kali ini terdengar bunyi pendek dari bagian sambungan.
+
+“Jangan mendekat,” katanya.
+
+Ia memeriksa pasak itu lebih dekat. Kayu di sekeliling lubangnya telah pecah memanjang. Pasak masih menahan sebagian beban, tetapi tidak lagi mengunci rangka dengan baik.
+
+“Ini tidak boleh dipakai,” kata Sun Ke.
+
+Qian menatap bagian yang retak. Dari luar, kerusakan itu hampir tertutup debu dan bekas minyak perawatan. Ia telah melihat pasak yang menonjol, tetapi belum dapat memastikan penyebabnya sampai Sun Ke menguji rangka.
+
+“Apakah sasaran ini harus dipindahkan?” tanya Qian.
+
+“Bukan tugas kita memindahkannya. Kita tandai dan laporkan. Pengurus perlengkapan yang akan menentukan cara melepasnya.”
+
+Sun Ke mengikat kain merah pada sisi penyangga, cukup jauh dari bagian yang retak agar tidak menyentuh sambungan. Ia lalu meminta Qian menulis bahwa sasaran ketiga dilarang digunakan sampai diperiksa pengurus perlengkapan.
+
+Qian menuliskan laporan sementara.
+
+“Apakah latihan akan tertunda?” tanyanya.
+
+“Mungkin. Kelompok yang memakai sisi ini harus menunggu atau berpindah tempat. Itu lebih baik daripada membiarkan sasaran jatuh ketika dipukul.”
+
+Mereka melanjutkan pemeriksaan. Pada sasaran keempat, Qian melihat tali pengikat tampak lebih gelap di dekat simpul. Ia mengira itu hanya minyak yang menempel, tetapi tidak langsung mencatatnya sebagai kotoran. Ia meminta Sun Ke memeriksa.
+
+Sun Ke menarik bagian tali yang bebas dengan dua jari, lalu mengamati serat di dekat simpul. Beberapa serat telah putus. Tali itu belum terlepas, tetapi kekuatannya berkurang.
+
+“Yang ini juga perlu diganti,” katanya.
+
+Qian mencatat nomor sasaran dan kondisi tali. Ia tidak merasa menemukan sesuatu yang hebat. Justru pemeriksaan kedua menunjukkan bahwa tanda kerusakan tidak selalu berupa bagian yang bergeser atau retak. Ada kerusakan yang tersembunyi di bawah lapisan minyak.
+
+Ketika mereka tiba di rangka latihan berpasangan, dua murid datang membawa pedang kayu. Salah satunya melihat kain merah pada sasaran ketiga.
+
+“Kenapa sasaran itu ditutup?” tanyanya.
+
+Sun Ke menjawab, “Penahan bawahnya retak. Gunakan sasaran di sisi timur.”
+
+“Kalau begitu, giliran kelompok kami akan terlambat. Kami sudah dijadwalkan di sini.”
+
+“Pindah ke sisi timur. Saya akan menyampaikan perubahan kepada pengajar.”
+
+Murid itu tampak tidak puas. “Sisi timur dipakai kelompok lain.”
+
+“Kalau begitu, tunggu sampai pengajar mengatur ulang giliran. Sasaran ini tidak boleh dipakai.”
+
+Kedua murid itu saling pandang. Salah satunya membawa pedang kembali ke rak, sementara yang lain pergi mencari pengajar.
+
+Qian memperhatikan halaman. Pemeriksaan yang mereka lakukan belum selesai, tetapi satu sasaran sudah mengubah jadwal kelompok. Ia memahami mengapa Sun Ke tidak ingin mereka mengambil keputusan sendiri. Jika mereka menutup terlalu banyak perlengkapan tanpa alasan, latihan akan terganggu. Jika mereka membiarkan perlengkapan yang tidak aman, seseorang dapat terluka.
+
+Sun Ke menyerahkan daftar kepadanya. “Bacakan nomor yang sudah diperiksa.”
+
+Qian menyebutkan satu per satu. Ia berhenti pada sasaran ketiga dan keempat, menjelaskan kondisi masing-masing.
+
+“Bagus. Sekarang periksa kembali nomor rangka latihan di ujung sana. Jangan menyentuh sambungannya.”
+
+Qian berjalan ke rangka terakhir. Ia mencocokkan tanda nomor, memeriksa garis lantai, lalu melihat bagian penahan. Tidak ada bagian yang tampak bergeser. Namun, ia melihat bekas goresan baru pada salah satu kaki rangka. Ia tidak tahu apakah goresan itu berasal dari pemindahan atau benturan.
+
+Ia menuliskannya sebagai tanda yang belum dapat dipastikan.
+
+Sun Ke membaca catatan itu. “Goresan ini tidak mengubah keadaan rangka. Tidak perlu masuk laporan kerusakan. Kamu boleh mencatatnya sebagai bekas pemindahan jika memang ada catatan pemindahan.”
+
+Qian mencari daftar perubahan tempat. Tidak ada keterangan bahwa rangka itu dipindahkan hari ini.
+
+“Kalau begitu, saya tidak tahu asalnya.”
+
+“Benar. Tidak semua hal yang tidak kamu ketahui harus dimasukkan sebagai masalah. Catat hanya hal yang relevan dengan keselamatan atau penggunaan.”
+
+Qian mencoret catatan itu. Ia tidak ingin laporan dipenuhi tanda yang tidak dapat dipertanggungjawabkan.
+
+Han datang setelah menerima laporan awal dari pengurus. Ia memeriksa sasaran ketiga bersama Sun Ke. Ketika melihat pasak yang retak, ia memerintahkan agar sasaran itu dipindahkan setelah pengurus perlengkapan tiba. Ia juga menyetujui penggantian tali pada sasaran keempat.
+
+“Berapa lama penggantian?” tanya Han.
+
+“Jika pasak cadangan tersedia, sebelum latihan siang,” jawab Sun Ke. “Tetapi rangka ketiga harus diperiksa ulang setelah diperbaiki.”
+
+Han mengangguk. “Kelompok pagi dipindahkan ke halaman tengah. Kelompok berikutnya menunggu sampai pengurus menyatakan sasaran aman.”
+
+Seorang murid yang sejak tadi menunggu mendekat. “Pengajar, apakah kami harus kehilangan seluruh giliran?”
+
+“Tidak. Giliran kalian akan digeser. Kalian akan mendapat waktu pengganti setelah pemeriksaan selesai.”
+
+Murid itu membungkuk, meski wajahnya masih menunjukkan kekecewaan.
+
+Han menatap Qian. “Kamu yang menemukan pergeseran penyangga?”
+
+“Saya melihat penanda lantai tidak sejajar dan pasak menonjol. Saya belum tahu sambungannya retak sampai Sun Ke memeriksa.”
+
+“Bagus karena kamu tidak langsung menyebutnya rusak. Apa yang kamu lewatkan?”
+
+Qian melihat daftar. “Saya tidak melihat serat tali yang putus pada sasaran keempat. Sun Ke yang menemukannya.”
+
+“Lalu apa yang kamu pelajari?”
+
+“Pemeriksaan tidak cukup hanya melihat apakah benda bergeser. Bagian yang menahan beban juga harus diperiksa. Namun, saya tidak boleh menguji kekuatannya sendiri.”
+
+Han mengangguk. “Itu batas yang benar. Kamu membantu menemukan masalah, tetapi pemeriksaan akhir tetap dilakukan orang yang berwenang.”
+
+Sun Ke menyerahkan daftar pemeriksaan kepada Han. “Catatan Qian cukup rapi. Ia tidak menuliskan dugaan sebagai kerusakan.”
+
+Han membaca laporan itu. “Kamu boleh membantu lagi pada pemeriksaan berikutnya, tetapi bukan berarti tugas ini menjadi milikmu. Hari ini kamu sudah selesai.”
+
+Qian membungkuk. “Baik, Pengajar.”
+
+Sebelum pergi, ia melihat pengurus perlengkapan tiba membawa kotak perkakas. Mereka menutup area sasaran ketiga dan mulai melepas bagian yang retak. Qian tidak mendekat. Ia telah melaporkan apa yang dilihatnya; pekerjaan berikutnya bukan kewenangannya.
+
+Tang Mu muncul dari sisi gudang membawa dua gulung kain pelapis. Ia berhenti ketika melihat kain merah pada sasaran.
+
+“Ada yang rusak?”
+
+“Pasak penyangga retak. Tali sasaran lain juga harus diganti.”
+
+Tang memandang rangka yang sedang dibongkar. “Berarti kelompok pagi dipindahkan?”
+
+“Ya.”
+
+Tang mengangguk. “Aku akan membantu membawa sasaran pengganti kalau pengurus meminta. Kalau tidak, aku harus mengembalikan kain ini.”
+
+Qian tidak memintanya tinggal. Tang berjalan ke gudang dan melanjutkan urusannya.
+
+Qian menyerahkan papan catatan kepada petugas Balai Pengajaran. Telapak kanannya terasa kaku setelah lama membawa papan dengan tangan kiri, tetapi ia tidak menggunakan tangan yang cedera untuk memindahkan beban. Ia melenturkan jari perlahan sebelum kembali ke asrama.
+
+Pekerjaan itu tidak memberinya uang tambahan atau hak latihan baru. Ia juga tidak memperbaiki satu pun perlengkapan. Namun, laporannya membantu menutup dua sasaran sebelum digunakan dan membuat jadwal pagi harus diatur ulang.
+
+Ia teringat kesalahan lama ketika mengira kayu kotor sebagai kayu rusak. Kali ini ia tidak memutuskan sendiri. Ia menemukan tanda, mencatatnya, lalu menunggu pemeriksaan orang yang lebih berpengalaman. Ia juga melewatkan kerusakan tali yang tidak terlihat dari sudut pandangnya.
+
+Pengamatan dapat menunjukkan bagian yang patut diperiksa. Pengamatan tidak selalu cukup untuk memastikan apa yang tersembunyi di dalam sambungan atau serat.
+
+Ketika lonceng latihan siang berbunyi, Qian tidak menuju halaman untuk mencari kesempatan tambahan. Ia telah menyelesaikan tugas yang diberikan. Untuk hari ini, itu cukup.
+
+Di papan pengumuman, jadwal kelompok telah berubah. Dua giliran dipindahkan dan satu sesi ditunda sampai sasaran diperiksa ulang. Nama Qian tidak tercantum di sana. Ia bukan pengatur jadwal dan bukan pengawas perlengkapan.
+
+Namun, ia mulai memahami bahwa kehidupan sekte tidak hanya bergerak melalui latihan dan pertarungan. Ada orang yang menjaga tempat latihan tetap aman, ada yang memperbaiki perlengkapan, dan ada keputusan kecil yang menentukan apakah orang lain dapat menggunakan waktu mereka.
+
+Ia belum tahu apakah pekerjaan seperti itu akan membawanya lebih dekat pada tugas luar. Untuk sekarang, ia hanya mengetahui satu hal: jika ingin dipercaya, ia harus belajar membedakan apa yang benar-benar ia lihat dari apa yang sekadar ia duga.
