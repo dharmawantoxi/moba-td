@@ -333,3 +333,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada teknik bernama, qi tempur, atau kenaikan tingkat kultivasi.
 - [ ] Penggunaan halaman latihan tetap mengikuti jadwal dan izin; Qian tidak memperoleh hak istimewa.
 - [ ] Audit pembacaan internal Bab 15 tercatat di `48-audit-pembacaan-prosa-era2-bab15.md`; nilai model bukan pengganti uji pembaca manusia.
+
+## 21. Pemeriksaan tambahan prosa Era 2 — Bab 16
+
+- [ ] Bab 16 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Pemeriksaan tabib berlangsung setelah jadwal pemeriksaan “lusa” yang disebut pada Bab 15; izin baru sebatas genggaman ringan, penggunaan pedang kayu singkat, dan gerak tanpa benturan.
+- [ ] Telapak kanan tetap belum pulih penuh; Qian menghentikan gerak ketika pangkal ibu jari tertarik dan tidak meminta pengulangan tambahan.
+- [ ] Konflik utama berasal dari keterbatasan ruang latihan beratap setelah hujan dan pembagian dua giliran yang diawasi; tidak berubah menjadi konflik administrasi panjang.
+- [ ] Qian mengajukan permintaan berdasarkan ruang kosong yang mungkin tersedia, tetapi tidak mengambil hak kelompok lain atau memperoleh hak istimewa permanen.
+- [ ] Han Zhenyu menetapkan izin terbatas dan tetap menjadi pengawas; Qian tidak berlatih berpasangan dengan senjata atau menahan benturan.
+- [ ] Xu Cheng hadir sebagai murid yang memperoleh giliran kelompok, bukan antagonis yang sengaja menghina Qian.
+- [ ] Tang Mu memilih tetap membantu pemindahan sasaran karena kepentingannya sendiri; ia bukan pendamping otomatis Qian.
+- [ ] Bakat pengamatan membantu Qian melihat pola mundur murid lain, tetapi Han menegaskan bahwa pengamatan dari luar tidak menjamin kemampuan bertindak saat berada di bawah tekanan.
+- [ ] Pengumuman pengamatan latihan berpasangan membuka peluang seleksi, bukan penunjukan otomatis atau izin tugas lapangan.
+- [ ] Qian belum mendapat izin tugas luar dari Gu Shouyuan.
+- [ ] Tidak ada sirkulasi qi saat bergerak, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
+- [ ] Audit pembacaan internal Bab 16 tercatat di `49-audit-pembacaan-prosa-era2-bab16.md`; nilai model bukan pengganti uji pembaca manusia.
