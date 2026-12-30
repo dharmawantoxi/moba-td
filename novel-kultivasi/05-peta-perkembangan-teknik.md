@@ -215,3 +215,147 @@ Sebelum bab yang memperkenalkan atau mengembangkan teknik, pastikan:
 - [ ] Apakah teknik pernah gagal atau perlu direvisi?
 - [ ] Jika dantian telah hancur, apakah teknik tersebut sudah dibangun ulang untuk Jaringan Simpul?
 - [ ] Apakah hasil pertarungan masih dipengaruhi pengalaman, medan, jumlah lawan, senjata, dan keputusan?
+
+---
+
+## 8. Riwayat Perkembangan Setiap Teknik
+
+Bagian ini mengubah daftar teknik menjadi riwayat sebab-akibat. Tahap "gagasan" berarti Qian baru memahami kebutuhan atau prinsip yang mungkin berguna. Tahap "prototipe" berarti ia mencoba bentuk awal. Tahap "pengujian" berarti teknik digunakan dalam situasi yang memberi umpan balik nyata. Tahap "revisi" berarti ia mengubah mekanisme berdasarkan kegagalan. Tahap "matang" berarti teknik cukup konsisten untuk digunakan sesuai batasnya, bukan berarti tidak dapat dikalahkan.
+
+Nomor bab di bawah hanya dicantumkan jika sudah memiliki dasar kanon. Untuk Era 4, Era 5, dan fase pascaturnamen, urutan peristiwa tetap tunduk pada outline yang kelak disetujui.
+
+### 8.1 Tiga Langkah Pemutus Irama
+
+- **Sumber gagasan:** dasar pedang Lingjian yang dipelajari secara sah, pengalaman duel, dan pengamatan terhadap perubahan respons lawan.
+- **Fondasi:** Era 2 Bab 51–55, berupa rangkaian tiga gerak tanpa nama tetap: perubahan sudut, pancingan respons, dan serangan balasan.
+- **Prototipe bernama:** Era 3 Bab 110. Qian memberi nama setelah beberapa percobaan, bukan saat pertama kali membayangkan rangkaian.
+- **Pengujian pertama yang menentukan:** Bab 111 memperlihatkan bahwa lawan dapat menolak umpan, menjaga jarak, atau mempertahankan posisi. Teknik gagal jika Qian memaksakan urutan.
+- **Revisi:** Bab 108–109 lebih dahulu memperlihatkan perubahan yang berhasil sekali dan kegagalan ketika lawan tidak merespons sesuai dugaan. Setelah Bab 111, Qian memahami bahwa tiga langkah adalah pilihan taktis, bukan urutan wajib.
+- **Bentuk matang pada fase wuxia awal:** rangkaian adaptif yang dapat dihentikan, dipotong, atau dialihkan. Ia tetap lemah terhadap jangkauan panjang, pertahanan rapat, dan lawan yang membaca perubahan tempo.
+- **Sesudah dantian hancur:** gerak dasarnya masih dapat dilakukan secara fisik, tetapi setiap penguatan qi harus dibangun ulang. Nama dan prinsip taktisnya tetap dapat dipakai; versi qi lamanya tidak otomatis berfungsi.
+
+### 8.2 Langkah Patah Irama
+
+- **Sumber gagasan:** pengalaman Qian menghadapi lawan yang mengubah jarak dan tempo, serta latihan pijakan dari dasar Lingjian.
+- **Gagasan:** Era 4, ketika Qian menyadari bahwa perubahan ritme serangan tidak cukup jika posisi kakinya tetap mudah dibaca.
+- **Prototipe:** perubahan panjang langkah, jeda, dan arah pijakan tanpa mengorbankan keseimbangan.
+- **Kegagalan wajib:** langkah yang terlalu pendek gagal keluar dari jangkauan; perubahan tempo yang terlalu tajam membuat berat tubuh tertinggal dan membuka sisi tubuh.
+- **Revisi:** Qian belajar mengubah tempo sambil menjaga satu pijakan tetap siap menopang gerakan berikutnya.
+- **Bentuk matang:** pola pergerakan taktis untuk mengubah jarak dan waktu masuk-keluar pertarungan. Pada bentuk awal wuxia, teknik ini bukan teleportasi dan tidak memberi kecepatan yang melampaui tingkat tubuhnya.
+- **Sesudah dantian hancur:** pola fisik tetap dapat dipakai. Penguatan melalui qi baru dibangun kembali setelah simpul dan jalur kaki cukup stabil.
+
+### 8.3 Pertahanan Alih Arus
+
+- **Sumber gagasan:** pengalaman menerima serangan yang lebih kuat, mengamati benturan senjata, dan memahami bahwa menahan tenaga secara langsung dapat membuat tubuhnya kalah.
+- **Gagasan:** Era 4 setelah Qian mengalami tekanan yang tidak dapat ditahan dengan kekuatan lengan.
+- **Prototipe:** memiringkan tubuh, mengubah sudut bilah atau lengan, menggeser pijakan, dan mengarahkan sebagian tekanan melewati garis tubuh.
+- **Kegagalan wajib:** salah memperkirakan arah atau waktu benturan membuat serangan tetap menghantam tubuh; melawan tenaga yang terlalu besar, pengalihan hanya mengurangi sebagian dampak.
+- **Revisi:** menggabungkan sudut, putaran pinggang, perpindahan berat, dan penguatan qi yang sesuai kemampuan.
+- **Bentuk matang sebelum dantian hancur:** metode pertahanan yang mengurangi tekanan dan membuka kesempatan membalas, bukan teknik penetral semua serangan.
+- **Sesudah dantian hancur:** dibangun ulang melalui Lian Luo atau lebih matang. Qian harus menemukan jalur yang aman untuk memindahkan tekanan; mekanisme lama berbasis dantian tidak dipertahankan begitu saja.
+
+### 8.4 Pedang Arus Bersilang
+
+- **Sumber gagasan:** eksperimen Qian mengubah lintasan pedang setelah lawan membaca arah serangan awal.
+- **Gagasan:** Era 4 setelah kegagalan mengubah arah tebasan tanpa menata ulang posisi pergelangan dan pusat berat.
+- **Prototipe:** perubahan lintasan terbatas dalam satu rangkaian gerak, bukan membelokkan bilah secara mustahil.
+- **Kegagalan wajib:** pergelangan kehilangan kendali, bilah kehilangan garis potong, atau perubahan arah mengurangi daya tebas terlalu banyak.
+- **Revisi:** Qian membatasi sudut perubahan dan menyelaraskan gerak jari, pergelangan, siku, bahu, serta pinggang.
+- **Bentuk matang sebelum dantian hancur:** teknik pedang untuk mengubah garis serang dalam batas anatomi dan mekanika senjata. Qi hanya memperkuat bila sirkulasinya sudah mendukung.
+- **Sesudah dantian hancur:** dibangun ulang pada Fen Zhi atau lebih matang. Distribusi qi dapat mendukung lengan, pergelangan, dan langkah, tetapi pembagian tenaga membuat setiap bagian menerima porsi lebih kecil.
+
+### 8.5 Penjagaan Simpul
+
+- **Sumber gagasan:** bukan teknik Era 1–5. Teknik ini lahir dari kebutuhan Qian melindungi bagian tubuh setelah berhasil membentuk Simpul Pertama.
+- **Gagasan:** tahap Kai Xuan, ketika satu simpul stabil dapat menyalurkan qi terbatas ke satu bagian tubuh.
+- **Prototipe:** mengalirkan qi ke bagian yang diperkirakan menerima benturan.
+- **Kegagalan wajib:** qi terlambat tiba, jalur belum stabil, atau Qian salah memperkirakan titik serangan sehingga bagian yang diperkuat tidak terkena serangan.
+- **Revisi:** memilih bagian tubuh, durasi, dan jumlah qi secara lebih tepat; tidak mencoba memperkuat seluruh tubuh sekaligus.
+- **Bentuk matang:** penguatan lokal yang cepat dan hemat sesuai jumlah simpul serta jalur yang sudah stabil. Teknik ini tetap dapat ditembus serangan yang jauh melampaui kapasitasnya.
+
+### 8.6 Langkah Pindah Arus
+
+- **Sumber gagasan:** pengalaman Qinggong, pengaturan momentum, dan kebutuhan menyalurkan qi ke kaki tanpa mengganggu kestabilan tubuh.
+- **Gagasan:** muncul setelah jaringan cabang mampu mendistribusikan qi secara terarah.
+- **Prototipe:** memberi dorongan singkat pada kaki untuk mengubah posisi, lalu mengalihkan beban ketika mendarat.
+- **Kegagalan wajib:** dorongan terlalu besar membuat pendaratan buruk; qi tersendat ketika perpindahan jalur terlalu cepat; atau Qian kehilangan keseimbangan saat berbalik.
+- **Revisi:** mengatur dorongan, titik tumpu, dan urutan perpindahan tenaga antara kaki, pinggang, dan tubuh.
+- **Bentuk matang:** Qinggong jarak pendek-menengah yang memungkinkan perubahan posisi cepat dan terarah. Jangkauan serta kecepatannya tetap mengikuti tingkat kultivasi umum, kondisi tubuh, dan medan.
+
+### 8.7 Tebasan Berlapis
+
+- **Sumber gagasan:** pengalaman Qian memancing respons lawan melalui serangan pertama dan pemahaman bahwa pelepasan tenaga dapat diatur bertahap.
+- **Gagasan awal:** boleh muncul sebagai percobaan terbatas pada Era 5 hanya jika kendali qi Qian memadai. Jika syarat itu belum tercapai, gagasan ditunda ke fase setelah turnamen.
+- **Prototipe:** serangan pertama diikuti pelepasan kedua dengan jeda yang disengaja. Pada tahap awal, lapisan kedua dapat terlambat atau terlalu lemah.
+- **Kegagalan wajib:** lawan tidak bereaksi seperti perkiraan, bergerak keluar dari lintasan, atau menyerang di sela jeda; pelepasan kedua dapat menghabiskan qi tanpa hasil.
+- **Revisi:** mengatur jeda, arah, dan jumlah qi setiap lapisan serta menyediakan pilihan untuk membatalkan lapisan kedua.
+- **Bentuk matang:** setelah Jiao Mai atau lebih matang, Aliran Silang memungkinkan pelepasan bertahap yang lebih terkoordinasi. Teknik ini bukan dua tebasan penuh tanpa biaya dan tidak menjamin lawan terkena serangan kedua.
+
+### 8.8 Jaring Tiga Arus
+
+- **Sumber gagasan:** pengalaman menerima tekanan dan pemahaman tentang hubungan beberapa jalur jaringan.
+- **Gagasan:** baru layak setelah Jaringan Silang berkembang; bukan teknik yang dapat dipakai sebelum sistem simpul terbentuk.
+- **Prototipe:** menghubungkan jalur terpilih untuk menjaga kestabilan ketika satu bagian menerima tekanan.
+- **Kegagalan wajib:** terlalu banyak jalur dibuka sekaligus membuat kendali terpecah; jalur yang rusak dapat menyebarkan gangguan ke simpul lain.
+- **Revisi:** memilih jalur aman dan mengalihkan beban secara selektif, bukan mengaktifkan seluruh jaringan.
+- **Bentuk matang:** pola pertahanan dan kestabilan sirkulasi yang dapat mendukung beberapa bagian tubuh. Bukan perisai otomatis dan bukan perlindungan menyeluruh.
+
+### 8.9 Hantaman Arus
+
+- **Sumber gagasan:** penguasaan pelepasan qi eksternal dan latihan mengarahkan tenaga ke luar tubuh.
+- **Gagasan:** tidak dipaksakan pada Era 1–5. Harus menunggu tingkat kultivasi umum yang memungkinkan pelepasan eksternal atau prinsip xianxia setara yang dijelaskan.
+- **Prototipe:** dorongan qi jarak pendek dengan lintasan sederhana.
+- **Kegagalan wajib:** tenaga menyebar, lintasan mudah dibaca, atau daya habis sebelum mencapai sasaran.
+- **Revisi:** mengatur kepadatan, arah, jarak, dan biaya qi.
+- **Bentuk matang:** serangan dorong jarak menengah sesuai tingkat kultivasi. Daya berkurang seiring jarak dan dapat dihindari atau dipatahkan lawan yang mampu.
+
+### 8.10 Tebasan Pelepas Arus
+
+- **Sumber gagasan:** perpaduan teknik pedang Qian dan penguasaan pelepasan qi melalui bilah.
+- **Gagasan:** baru dikembangkan setelah syarat pelepasan qi eksternal terpenuhi.
+- **Prototipe:** qi dilepaskan sepanjang bilah, tetapi dapat terlepas terlalu dini atau kehilangan daya setelah meninggalkan pedang.
+- **Kegagalan wajib:** sudut bilah tidak sesuai, pelepasan tidak stabil, atau lawan menghindar dari lintasan yang mudah dibaca.
+- **Revisi:** menyelaraskan sudut bilah, kepadatan qi, waktu pelepasan, dan arah sasaran.
+- **Bentuk matang:** tebasan jarak jauh dengan daya dan jangkauan sesuai tingkat kultivasi. Jaringan simpul membantu pengaturan distribusi, tetapi tidak menggantikan syarat pelepasan eksternal.
+
+### 8.11 Lintasan Tanpa Jejak
+
+- **Sumber gagasan:** penguasaan Qinggong, momentum, titik tumpu, dan distribusi qi tingkat lanjut.
+- **Gagasan:** setelah Qian memiliki dasar pergerakan yang matang; tidak muncul hanya karena ia mencapai jumlah simpul tertentu.
+- **Prototipe:** rangkaian lompatan, perubahan arah, dan pendaratan yang sulit diprediksi.
+- **Kegagalan wajib:** perubahan arah terlalu tajam merusak momentum, pendaratan membuka tubuh, atau medan tidak menyediakan tumpuan yang diperlukan.
+- **Revisi:** memilih lintasan yang dapat dipertahankan tubuh dan menyesuaikan penggunaan qi dengan medan.
+- **Bentuk matang:** Qinggong tingkat tinggi yang menyamarkan pola perpindahan melalui perubahan tempo dan lintasan. Bukan teleportasi, menghilangkan jejak secara gaib, atau penerbangan tanpa syarat.
+
+### 8.12 Tiga Arus Menembus Langit — Sanliu Chuanyun
+
+- **Sumber gagasan:** seluruh pengalaman Qian dalam pedang, perubahan ritme, distribusi tenaga, pertahanan, Qinggong, dan penguasaan Jaringan Simpul.
+- **Gagasan:** baru muncul setelah Qian memahami bahwa teknik-tekniknya memiliki prinsip yang saling berhubungan. Jangan menamainya sebelum ia memiliki dasar tersebut.
+- **Prototipe:** menggabungkan dua pola dalam satu pertarungan, misalnya perpindahan dan perubahan lintasan, atau pertahanan dan serangan susulan.
+- **Kegagalan wajib:** perpindahan antarpola terlalu lambat, satu jalur terganggu, cadangan qi tidak cukup, atau lawan membaca urutan yang berulang.
+- **Revisi:** menjadikannya kerangka adaptif yang memilih kombinasi sesuai keadaan, bukan rangkaian tetap yang selalu sama.
+- **Bentuk matang:** teknik puncak pribadi yang mengoordinasikan Aliran Inti, Cabang, dan Silang. Kekuatan akhirnya tetap mengikuti tingkat kultivasi, kualitas energi, kondisi jaringan, dan kemampuan lawan.
+
+---
+
+## 9. Urutan Penguasaan dan Status Teknik
+
+Tabel berikut membedakan kapan teknik boleh muncul dari kapan teknik layak disebut matang. "Target" bukan nomor bab kanon jika outline terkait belum disetujui.
+
+| Teknik | Gagasan/prototipe | Pengujian dan revisi | Kematangan yang dituju |
+|---|---|---|---|
+| Tiga Langkah Pemutus Irama | Prototipe Era 2; bernama Bab 110 Era 3 | Gagal dan diuji Bab 108–111 Era 3 | Bentuk adaptif pada fase wuxia berikutnya; tidak pernah tanpa kelemahan |
+| Langkah Patah Irama | Target Era 4 | Melalui kegagalan jarak, tempo, dan keseimbangan | Qinggong taktis tingkat awal-menengah |
+| Pertahanan Alih Arus | Target Era 4 | Melalui benturan yang tidak dapat ditahan langsung | Metode pertahanan tubuh; versi jaringan dibangun ulang pada Lian Luo+ |
+| Pedang Arus Bersilang | Target Era 4 | Melalui kegagalan kendali bilah dan hilangnya daya tebas | Teknik pedang pribadi; versi jaringan dibangun ulang pada Fen Zhi+ |
+| Penjagaan Simpul | Kai Xuan | Uji distribusi qi lokal dan kegagalan jalur | Penguatan lokal sesuai simpul stabil |
+| Langkah Pindah Arus | Fen Zhi atau setelahnya | Uji dorongan, pendaratan, dan perpindahan jalur | Qinggong berbasis distribusi cabang |
+| Tebasan Berlapis | Percobaan Era 5 jika syarat qi cukup; jika tidak, ditunda | Uji jeda dan pelepasan kedua | Versi jaringan silang pada Jiao Mai+ |
+| Jaring Tiga Arus | Jiao Mai | Uji kestabilan dan risiko gangguan ant jalur | Pola pertahanan lebih stabil pada Zhou Luo+ |
+| Hantaman Arus | Setelah pelepasan qi eksternal tersedia | Uji jarak, kepadatan, dan lintasan | Serangan jarak menengah sesuai tingkat kultivasi |
+| Tebasan Pelepas Arus | Setelah pelepasan qi melalui bilah tersedia | Uji sudut, waktu, dan daya setelah lepas | Tebasan eksternal sesuai tingkat kultivasi |
+| Lintasan Tanpa Jejak | Zhou Luo atau lebih matang, jika tubuh dan tingkat umum mendukung | Uji lintasan, momentum, dan medan | Qinggong tingkat tinggi |
+| Tiga Arus Menembus Langit | Sanliu Tongtian | Uji kombinasi pola dan kegagalan koordinasi | Teknik puncak adaptif, bukan serangan tak terbatas |
+
+**Aturan penggunaan istilah:** Qian boleh melakukan gerakan yang kelak menjadi bagian teknik sebelum teknik itu diberi nama. Narasi tidak boleh menyebutnya sebagai teknik matang sebelum proses pembentukannya selesai. Sebaliknya, teknik yang sudah diberi nama tetap dapat gagal, berubah, atau ditinggalkan.
+
