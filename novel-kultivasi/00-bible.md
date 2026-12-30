@@ -1,10 +1,10 @@
-# Bible Final: LANGIT KEDUA
+# Bible Kerja: LANGIT KEDUA
 
-Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah dipilih penulis; detail kecil yang masih bertanda *usulan bible* boleh dipoles, tetapi tidak boleh mengubah keputusan besar tanpa revisi eksplisit.
+Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Langit Kedua*. Tidak ada unsur cerita yang kebal revisi. Label "kanon" pada bagian mana pun berarti versi yang terakhir disepakati dan dipakai sebagai acuan sementara, bukan larangan untuk mengubahnya. Jika suatu keputusan membuat cerita monoton, tidak masuk akal, melemahkan karakter, atau menghambat pengalaman pembaca, keputusan itu wajib dievaluasi dan boleh diganti. Revisi harus menjaga sebab-akibat dan memperbarui seluruh dokumen terkait.
 
 ---
 
-## 1. Keputusan Terkunci
+## 1. Fondasi dan Keputusan yang Saat Ini Berlaku (Dapat Direvisi)
 
 | Aspek | Keputusan |
 |---|---|
@@ -32,7 +32,11 @@ Dokumen ini mengunci hasil perancangan bersama. Semua keputusan di sini telah di
 - Perkembangan kekuatan tidak wajib mengikuti tempo tetap. Qian dapat tertahan, gagal, mundur, mengubah pendekatan, atau berkembang pesat jika penyebabnya meyakinkan dan dampaknya konsisten.
 - Peralihan genre terjadi ketika dunia, skala konflik, kemampuan, misteri, dan perjalanan karakter telah menyediakan landasan yang cukup. Petunjuk xianxia boleh muncul lebih awal, tetapi tidak otomatis berarti genre harus segera berubah.
 - Novel berakhir ketika konflik utama, misteri yang dijanjikan, perkembangan karakter, dan konsekuensi pilihan tokoh memperoleh penyelesaian yang layak. Tidak ada target bab atau tenggat untuk mencapai ending.
-- Roadmap adalah peta yang dapat direvisi, bukan kewajiban untuk memaksa cerita mengikuti angka. Kanon kejadian yang sudah disetujui tetap dijaga sampai ada revisi eksplisit.
+- Roadmap dan seluruh keputusan cerita adalah alat kerja yang dapat direvisi. Persetujuan sebelumnya tidak membuat suatu bagian kebal evaluasi.
+- Kualitas pengalaman pembaca menjadi ukuran utama: ketegangan, rasa ingin tahu, emosi, aksi, perkembangan karakter, kejelasan sebab-akibat, dan konsekuensi.
+- Jika suatu bagian monoton atau tidak lagi melayani cerita, bagian itu boleh dipadatkan, dipindahkan, digabung, ditulis ulang, atau dihapus. Kesinambungan diperbaiki setelah keputusan kreatif dibuat, bukan dipakai untuk melarang perubahan.
+- Bedakan **fondasi identitas cerita** (misalnya Qian sebagai antihero dan dunia martial arts fantasy) dari **pilihan plot** (kejadian, urutan, tokoh pendukung, teknik, konflik, dan nomor bab). Fondasi pun dapat ditinjau bila terbukti menghambat kualitas, tetapi perubahan besar harus dirancang menyeluruh.
+- Jangan mempertahankan sesuatu hanya karena sudah menghabiskan banyak waktu untuk merancangnya (*sunk cost*).
 
 ## 2. Premis
 
