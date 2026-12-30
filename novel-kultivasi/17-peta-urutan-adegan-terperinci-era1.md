@@ -353,3 +353,5 @@ Draf prosa baru telah dimulai dalam `18-prosa-revisi-era1.md`:
 - Bab 2 — Nama yang Dipakai: merawat luka, mencatat keterangan, memperlihatkan keputusan Qian menggunakan nama Deng tanpa izin, dan memecahkan kepercayaan di antara mereka.
 
 Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audit-prosa-revisi-era1-bab2.md`. Kedua bab dipertahankan sebagai draf kerja, bukan naskah final. Bab 3 harus mengembangkan pencarian bukti, tekanan kerja, dan konsekuensi sosial tanpa menghadirkan Gu terlalu cepat atau mengulang ancaman yang sama.
+
+- Bab 3 — Serat yang Disisihkan: Qian mencari informasi tentang tali, menukar jatah untuk keterangan yang belum dapat dijadikan kesaksian, dan melihat Ma Zhen menekan Deng melalui penugasan kerja. Audit: `21-audit-prosa-revisi-era1-bab3.md`.
