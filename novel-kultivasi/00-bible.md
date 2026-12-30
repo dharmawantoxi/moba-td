@@ -244,6 +244,17 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tidak sesuai dengan outline revisi tidak otomatis menjadi kanon. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan berstatus perlu ditulis ulang sebelum dianggap kanon.
 
 
+### Ketentuan Kanon Era 8 — Pembentukan Simpul Pertama (Bab 331–410)
+
+- Bab 331–370 adalah fase bertahan hidup dan stabilisasi meridian. Qian belum memiliki Simpul Arus dan belum dapat menggunakan qi dalam pertarungan.
+- Bab 371–410 adalah arc Persimpangan yang Bertahan. Qian mencari sumber pengetahuan kedua di Qingshi dan bertemu Lu Wenxiu, tabib meridian yang memahami anatomi serta kerusakan jalur, tetapi tidak mengetahui struktur bawaan Qian dan tidak memiliki metode kultivasi tanpa dantian.
+- Pengetahuan Qian berasal dari tiga sumber yang berbeda: petunjuk napas Xie San/Devan yang tidak lengkap, pemeriksaan dan bagan umum Lu Wenxiu, serta pengamatan dan eksperimen Qian sendiri. Catatan pasien lama hanya menunjukkan kegagalan kasus terdahulu, bukan jawaban.
+- Lu Wenxiu tidak memulihkan dantian, tidak memberikan manual rahasia, dan tidak membentuk simpul bagi Qian. Ia hanya membantu memeriksa kondisi meridian, menjelaskan fungsi persimpangan, dan mengawasi percobaan agar tidak langsung fatal.
+- Bahan spiritual yang diperoleh Qian hanya membantu penguatan jaringan meridian selama percobaan. Bahan itu bukan sumber qi, bukan obat pemulih dantian, dan bukan solusi otomatis.
+- **Simpul Arus pertama berhasil dibentuk pada Bab 410.** Tahap ini disebut Kai Xuan. Kapasitasnya sangat kecil dan hanya dapat menahan qi untuk waktu singkat. Qian belum memiliki jaringan penghubung, tidak dapat melepaskan serangan qi, dan belum siap menghadapi pendekar bertenaga dalam.
+- Dantian Qian tetap hancur permanen. Tidak ada dantian kedua, pemulihan dantian, atau pemulihan kemampuan lama secara otomatis.
+- Qian berusia sekitar 17 tahun dalam fase ini; catatan waktu naskah harus memastikan pertambahan usia melalui durasi perjalanan dan pemulihan. Tidak ada romance sebelum ia dewasa.
+
 ### Ketentuan Kanon Era 2
 
 - Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
