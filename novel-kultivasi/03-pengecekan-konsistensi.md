@@ -626,3 +626,22 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Peti ketiga dan lembar harian belum ditemukan serta tidak dikaitkan dengan pos penghubung.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 32 tercatat di `65-audit-pembacaan-prosa-era2-bab32.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 38. Pemeriksaan tambahan prosa Era 2 — Bab 33
+
+- [ ] Bab 33 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Kelompok mendatangi kantor jalur pada pagi setelah Bab 32; gerobak dan muatan tetap di rumah singgah.
+- [ ] Lu Wen diperkenalkan sebagai petugas pencatatan dengan ciri konsisten: tubuh kurus, rambut pendek, bekas luka tipis di alis kiri, noda tinta di lengan baju.
+- [ ] Catatan kantor menunjukkan Guo Liang mengembalikan kunci pada hari kelima masa tugas awal.
+- [ ] Han Yao tercatat menerima kunci setelah Guo Liang dan kemudian memperoleh izin pulang karena ayahnya sakit.
+- [ ] Ren Kai baru tercatat sebagai calon pengganti; belum ada tanda penerimaan kunci.
+- [ ] Belum diketahui apakah ada perintah sementara untuk Pos Penghubung Beili.
+- [ ] Laporan papan arah hilang dibuat Han Yao sembilan hari sebelum pemeriksaan; penggantian tertunda karena bahan belum tersedia.
+- [ ] Penyebab hilangnya papan belum diketahui; jangan menyimpulkan sabotase.
+- [ ] Tidak adanya laporan kerusakan atap/dinding dalam buku Lu Wen tidak menutup kemungkinan laporan melalui jalur lain.
+- [ ] Kepala kantor jalur belum ditemui; keterangan Lu Wen tidak menggantikan kewenangan kepala kantor.
+- [ ] Qian memisahkan pengamatan langsung, keterangan dusun, dan catatan kantor; ia menulis dengan tangan kiri dan berhenti ketika pangkal ibu jari menegang.
+- [ ] Peti ketiga dan lembar harian belum ditemukan dan tidak dikaitkan dengan pos penghubung.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 33 tercatat di `66-audit-pembacaan-prosa-era2-bab33.md`; penilaian model bukan pengganti uji pembaca manusia.
