@@ -224,7 +224,7 @@ Qian menoleh ke Ma Zhen. "Tuan Ma, tali pengikatnya—"
 
 Ma Zhen mendekat. "Kamu ingin mengajariku memeriksa tali?"
 
-Qian menurunkan tangan. "Tidak, Tuan. Saya hanya mengatakan—"
+Qian menurunkan tangan. "Tidak, Tuan. Saya hanya ingin memperingatkan—"
 
 "Aku mendengar apa yang kamu katakan. Sekarang pasang."
 
@@ -238,7 +238,7 @@ Tongkat Ma Zhen mengetuk roda kereta.
 
 "Apakah kalian berdua ingin menjelaskan keterlambatan ini kepada pengurus halaman?"
 
-Deng Shun menutup mulut.
+Deng Shun tidak menjawab.
 
 Qian menatap tali yang aus sekali lagi. Ia memperkirakan berat sasaran, kemiringan jalur, dan posisi pekerja yang harus mendorong. Jika tali putus, muatan akan bergeser ke kiri. Dua pekerja berada di jalur itu.
 
@@ -262,7 +262,7 @@ Qian meraih ganjal yang utuh. Ia tidak punya waktu mencari yang lebih rendah. Ia
 
 Roda menabrak ganjal.
 
-Kereta terangkat lebih tinggi daripada yang ia perkirakan. Muatan bergeser. Tali pengikat menegang sampai seratnya meregang, lalu putus dengan suara tajam.
+Kereta terangkat lebih tinggi daripada perkiraan Qian. Muatan bergeser. Tali pengikat menegang, seratnya meregang, lalu putus dengan suara tajam.
 
 Sasaran batu jatuh miring ke sisi kereta.
 
@@ -509,7 +509,7 @@ Tangan Deng berhenti menggosok kayu.
 
 "Anda mendengar Ma Zhen memerintahkan pekerjaan dilanjutkan. Anda juga memeriksa tali."
 
-"Aku tidak bertanya apa yang kulakukan."
+"Aku tahu apa yang kulakukan di sana. Aku bertanya mengapa kamu memakai namaku."
 
 Qian menahan tangan kanannya di depan dada. "Kalau saya tidak menyebut saksi, catatan Ma Zhen akan menjadi satu-satunya keterangan."
 
@@ -529,7 +529,7 @@ Qian tidak menjawab.
 
 "Apakah Ma Zhen membedakan keduanya?"
 
-Qian melihat lutut Deng yang diluruskan. Lelaki itu tidak sedang beristirahat karena ingin bermalas-malasan. Ia menahan rasa sakit agar dapat menyelesaikan pekerjaan kecil yang mungkin menjadi bukti keterampilannya.
+Qian melihat lutut Deng yang diluruskan. Deng meluruskan lututnya untuk mengurangi nyeri sambil menghaluskan kayu. Ia sedang menyelesaikan pekerjaan kecil yang dapat menunjukkan keterampilannya kepada pengurus gudang.
 
 "Saya tidak bisa membiarkan semua kesalahan ditulis atas nama saya," kata Qian.
 
@@ -867,7 +867,7 @@ Deng berjalan mengikuti kelompok. Langkahnya lebih pendek daripada pekerja lain,
 
 Qian kembali ke tumpukan kayu. Tangan kanannya masih terbalut. Ia dapat menggunakan jari untuk pekerjaan ringan, tetapi tidak boleh menggenggam kuat. Setiap kali ia lupa dan menahan kayu dengan telapak kanan, rasa sakit membuatnya segera melepaskan.
 
-Ma Zhen datang menjelang pagi berakhir. Ia memeriksa rak yang belum penuh, lalu menulis sesuatu pada papan tugas.
+Menjelang siang, Ma Zhen datang. Ia memeriksa rak yang belum penuh, lalu menulis sesuatu pada papan tugas.
 
 "Kamu masih lambat."
 
@@ -991,7 +991,7 @@ Qian tidak menjawab.
 
 "Petugas itu akan pergi setelah selesai menulis. Aku tetap berada di sini."
 
-Ma Zhen menurunkan potongan kayu. "Kamu akan menyelesaikan rak sebelum sore. Jika tidak, kelompokmu kehilangan jatah tambahan."
+Ma Zhen menurunkan tongkatnya. "Kamu akan menyelesaikan rak sebelum sore. Jika tidak, kelompokmu kehilangan jatah tambahan."
 
 Qian menunduk. "Baik, Tuan."
 
@@ -1569,7 +1569,7 @@ Ia mulai memahami bahwa gerakan yang tampak ringan tetap bergantung pada urutan 
 
 Dari ruang pencatatan, Ma Zhen keluar. Ia berhenti ketika melihat Qian memperhatikan halaman latihan.
 
-"Besok kamu kembali bekerja di tempat pemindahan," katanya.
+"Besok kamu membantu membersihkan halaman latihan," katanya.
 
 "Tabib belum mengizinkan saya mengangkat beban."
 
@@ -2222,7 +2222,7 @@ Gu menutup buku catatan kecil di hadapannya. "Kamu boleh kembali."
 
 Qian memberi hormat. Ia keluar bersama Han.
 
-Di luar halaman kecil, Setelah berjalan beberapa langkah, Han berbicara.
+Di luar halaman kecil, Han berjalan beberapa langkah sebelum berbicara.
 
 "Jangan mengira pengujian tadi membuatmu lebih kuat."
 
