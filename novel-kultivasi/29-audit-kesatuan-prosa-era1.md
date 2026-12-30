@@ -47,9 +47,9 @@ Ma Zhen memakai jatah dan tugas, kemudian catatan serta penilaian kerja, lalu ke
 6. **Keputusan pembebasan belum memiliki oposisi yang cukup konkret.** Pihak yang menentang harus punya kepentingan tenaga kerja, risiko preseden, dan pertanyaan tentang tanggung jawab Gu; jangan menjadi sekumpulan orang jahat yang hanya berkata tidak.
 7. **Akhir Era 1 belum memiliki bentuk emosional final.** Kebebasan dan penerimaan murid luar harus terasa sebagai kemenangan terbatas, bukan hadiah dari Gu.
 
-## 4. Penggabungan batas bab
+## 4. Penggabungan batas bab (catatan historis)
 
-Agar pedoman 2.000–3.000 kata lebih terjaga tanpa menambah pengisi, sepuluh unit yang telah ditulis sebaiknya disusun ulang menjadi lima bab utuh, sementara bagian pemeriksaan terakhir menjadi awal bab berikutnya:
+Pada tahap awal, sepuluh unit yang telah ditulis disusun ulang menjadi lima bab utuh, sementara bagian pemeriksaan terakhir menjadi awal bab berikutnya. Tabel di bawah kini diperbarui dengan struktur tujuh bab terbaru:
 
 | Bab kerja | Unit prosa yang digabung | Hitungan draf terbaru | Fungsi |
 |---|---|---:|---|
@@ -60,7 +60,7 @@ Agar pedoman 2.000–3.000 kata lebih terjaga tanpa menambah pengisi, sepuluh un
 | Bab 5 | Laporan dari Halaman dan Dua Gerak | 2.419 | Gu memeriksa dan menguji pengamatan Qian |
 | Bab 6 | Kesaksian dan Harga Tenaga Kerja | 2.496 | Kesaksian, hasil pemeriksaan, dan pengajuan pembebasan; keputusan Dewan belum terjadi |
 
-Angka adalah hitungan draf saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan. Judul bab dapat diganti setelah prosa dibaca ulang sebagai satu rangkaian.
+Angka adalah hitungan draf terbaru saat audit diperbarui, bukan target kaku. Bab 2 sedikit melampaui pedoman 3.000 kata; jangan memangkasnya secara mekanis jika ritme dan informasi tetap diperlukan. Bab 7 bertambah setelah penutup diperkuat dengan verifikasi status Qian di pintu tempat tinggal murid luar. Penggabungan tidak boleh menghapus jeda adegan yang diperlukan.
 
 ## 5. Koreksi kesinambungan dan gaya
 
