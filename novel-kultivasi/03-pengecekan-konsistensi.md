@@ -184,3 +184,24 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Turnamen Era 5 menguji teknik yang telah dibangun; tidak menjadi alasan untuk memberi Qian jurus matang secara mendadak.
 - [ ] Setelah dantian hancur, teknik qi lama tidak otomatis dapat digunakan dan harus dibangun ulang sesuai kematangan Jaringan Simpul.
 - [ ] Teknik pelepasan qi eksternal hanya digunakan setelah tingkat kultivasi umum memungkinkan atau mekanisme xianxia setara telah dijelaskan.
+
+## 11. Pemeriksaan Riwayat Perkembangan Teknik
+
+- [ ] Setiap teknik baru memiliki sumber gagasan yang pernah dialami, dilihat, dipelajari, atau diuji Qian.
+- [ ] Bedakan tahap gagasan, prototipe, pengujian, revisi, dan kematangan; jangan menyebut prototipe sebagai teknik matang.
+- [ ] Gerakan yang kelak menjadi teknik boleh muncul sebelum diberi nama, tetapi narasi tidak boleh memakai nama teknik sebelum Qian menamainya atau mengetahuinya.
+- [ ] Kegagalan teknik harus mengubah keputusan, latihan, atau bentuk teknik; jangan sekadar disebut lalu dilupakan.
+- [ ] Langkah Patah Irama berasal dari persoalan pijakan, jarak, tempo, dan keseimbangan; bukan Qinggong ajaib.
+- [ ] Pertahanan Alih Arus hanya mengurangi atau mengalihkan sebagian tekanan dan dapat gagal menghadapi salah sudut atau tenaga yang jauh lebih besar.
+- [ ] Pedang Arus Bersilang tetap mengikuti batas gerak tubuh dan bilah; perubahan lintasan tidak boleh melanggar mekanika senjata.
+- [ ] Teknik berbasis Jaringan Simpul tidak digunakan sebelum simpul dan jalur yang diperlukan stabil.
+- [ ] Penjagaan Simpul hanya memperkuat bagian tubuh yang dapat dijangkau jalur stabil; salah prediksi tetap membuka bagian lain.
+- [ ] Langkah Pindah Arus memperhitungkan dorongan, titik tumpu, pendaratan, dan biaya qi.
+- [ ] Tebasan Berlapis memerlukan kendali pelepasan bertahap; serangan kedua dapat gagal jika lawan tidak bereaksi sesuai dugaan.
+- [ ] Jaring Tiga Arus bukan perisai otomatis dan dapat terganggu jika terlalu banyak jalur dibuka atau jalur rusak.
+- [ ] Hantaman Arus dan Tebasan Pelepas Arus tidak digunakan sebelum syarat pelepasan qi eksternal terpenuhi.
+- [ ] Lintasan Tanpa Jejak bukan teleportasi, penerbangan tanpa syarat, atau penghapusan jejak secara gaib.
+- [ ] Tiga Arus Menembus Langit baru muncul setelah Qian menguasai hubungan ketiga pola sirkulasi dan tetap memiliki biaya serta kelemahan.
+- [ ] Setelah dantian hancur, teknik lama yang bergantung pada qi dihentikan atau dibangun ulang; tidak ada pemulihan otomatis.
+- [ ] Reputasi atas teknik Qian hanya menyebar melalui saksi, laporan, pertarungan terbuka, atau penyelidikan yang memiliki jalur informasi.
+- [ ] Nomor bab perkembangan teknik Era 4, Era 5, dan pascaturnamen tidak dianggap kanon sebelum outline terkait disetujui.
