@@ -1592,7 +1592,7 @@ Pekerjaan Qian dimulai sebelum murid-murid memasuki halaman latihan.
 
 Ia dan tiga pekerja lain harus mengumpulkan pecahan sasaran batu, membersihkan debu, lalu memindahkan dua sasaran kayu dari gudang sementara. Telapak kanan Qian masih dibalut. Tabib mengizinkannya melakukan pekerjaan ringan, tetapi ia tidak boleh menggenggam kuat atau menahan beban dengan tangan itu.
 
-Deng Shun berada dalam kelompok yang sama. Lutut kanannya masih bengkak, sehingga ia bertugas menyapu pecahan kecil dan mengikat tali pada sasaran kayu. Ia tidak membawa beban berat.
+Deng Shun berada dalam kelompok yang sama. Setelah lututnya membengkak di lereng timur, pengawas mengalihkan tugasnya sementara ke pekerjaan ringan. Pagi itu ia menyapu pecahan kecil dan mengikat tali pada sasaran kayu tanpa membawa beban berat.
 
 Qian memindahkan pecahan batu menggunakan sekop pendek. Setiap kali ia mendorong, rusuknya terasa sakit. Ia mengurangi tenaga dan membiarkan pekerja lain mengangkat pecahan yang lebih besar.
 
