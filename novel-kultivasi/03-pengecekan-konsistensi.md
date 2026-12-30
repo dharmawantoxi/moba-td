@@ -224,7 +224,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Xu Cheng tetap rival yang berkembang, bukan antagonis utama. Duel Bab 166 menunjukkan perubahan kemampuan dan hubungan mereka.
 - [ ] Qian tidak menggunakan teknik berbasis Jaringan Simpul karena dantian belum hancur pada Era 4.
 - [ ] Lima wakil Lingjian telah ditetapkan sebagai peserta utama; empat nama lain harus dimasukkan ke panduan tokoh sebelum naskah seleksi.
-- [ ] Hadiah khusus Lingjian bagi wakil yang menang adalah hak akses terbatas dan diawasi ke Manual Inti di ruang dalam; tidak ada manual terpisah bernama Naskah Pedang Tujuh Gema. Catatan akses sah Qian kelak dimanfaatkan Luo Tian untuk memfitnahnya.
+- [ ] Hadiah khusus Lingjian bagi wakil yang menang adalah hak akses terbatas dan diawasi ke Manual Inti di ruang dalam. Nama kerja Naskah Pedang Tujuh Gema telah dihapus; tidak ada hadiah atau manual kedua. Catatan akses sah Qian kelak dimanfaatkan Luo Tian untuk memfitnahnya.
 - [ ] Shen Qingyuan adalah peserta undangan dari Klan Pedang Shen, bukan wakil sekte kedelapan. Qian hanya mengenalnya dari daftar dan laporan.
 - [ ] Shen Qingyuan dan Qian belum bertemu atau berinteraksi sebelum turnamen Era 5.
 - [ ] Luo Tian menginginkan Manual Inti untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya, tetapi belum memperhatikan Qian secara pribadi. Dendam baru muncul setelah Qian mengalahkan Shen Qingyuan dan memperoleh hak akses manual tersebut.
