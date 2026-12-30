@@ -53,6 +53,8 @@ Era ini digerakkan satu konflik sebab-akibat: tindakan Qian mencegah kecelakaan 
 4. **Pedang dari Yunjin:** kunjungan atau pertukaran terbatas mempertemukan Qian dengan Pei Zhaolin. Perbedaan prinsip pedang dijelaskan oleh pihak yang memahami alirannya. Pei mengungguli Qian dalam uji tanding; simulasi kelompok menguji kerja sama dan keputusan, bukan mengulang duel.
 
 **Hasil akhir:** Qian menguasai dasar resmi Lingjian pada tingkat awal, mampu mengarahkan qi secara terbatas, memiliki prototipe rangkaian tiga tahap tanpa nama, dan telah mengalami bahaya di luar halaman latihan. Ia belum menjadi pendekar matang, belum memiliki teknik khas, belum masuk daftar wakil turnamen, dan belum memiliki reputasi besar. Rincian urutan adegan, batas, serta transisi tercatat dalam dokumen audit Era 2.
+
+**Peta urutan adegan:** rincian 25 unit adegan fleksibel, dari pagi pertama sebagai murid luar hingga jembatan menuju tugas Qinghe, berada di [39-peta-urutan-adegan-era2.md](./39-peta-urutan-adegan-era2.md). Unit tersebut bukan jumlah bab atau urutan yang tidak boleh direvisi.
 ### Era 3: Menjelajahi Jianghu (Bab 76–120)
 
 **Status: outline direvisi setelah audit.** Era ini menjadi satu konflik lokal yang berkembang dari pengawalan barang, pencurian muatan, perpecahan perguruan kecil, hingga pelelangan manual curian. Pertarungan tidak lagi disusun sebagai parade pengguna senjata. Setiap bentrokan mengubah posisi Qian dalam konflik atau memberi pelajaran yang dipakai pada tahap berikutnya.
