@@ -82,3 +82,16 @@ Tidak ditemukan kontradiksi besar baru setelah koreksi identitas tetua pengelola
 - Identitas tetua pengelola, urutan kesaksian, cedera Qian, dan pemisahan keputusan pembebasan/penerimaan murid tetap dipertahankan.
 
 Hitungan naskah terbaru sekitar 18.366 kata: Bab 1 2.404; Bab 2 3.131; Bab 3 2.789; Bab 4 2.747; Bab 5 2.419; Bab 6 2.283; Bab 7 2.593. Bab 2 melampaui pedoman 3.000 kata sebanyak 131 kata; tidak dipangkas secara mekanis selama setiap adegan masih menjalankan fungsi berbeda.
+
+
+## 8. Penyuntingan bahasa akhir tujuh bab
+
+Penyuntingan baris terakhir telah diterapkan langsung pada `18-prosa-revisi-era1.md`. Fokusnya adalah memperjelas posisi tubuh dan tindakan, menghapus pengulangan deskripsi, memperbaiki frasa yang terdengar mekanis, mengurangi dialog yang mengulang informasi, dan membuat pilihan kata lebih harfiah sesuai aturan tanpa kiasan. Subjudul bagian kedua tiap bab juga diganti agar memberi informasi adegan, bukan mengulang judul bab.
+
+Koreksi kesinambungan yang ikut diterapkan: penugasan Qian di Bab 4 kini secara eksplisit berupa pembersihan halaman latihan; jawaban pekerja pengikat tali yang menarik kembali keterangan pada Bab 2 diperjelas sebagai perubahan sikap karena takut; dan adegan pengujian serta pembebasan tetap dipisahkan. Tidak ada perubahan pada keputusan Qian, kesaksian Deng, hasil pemeriksaan, atau batas kemampuan bela diri Qian.
+
+Pemeriksaan otomatis pada draf terakhir menemukan nol penggunaan kata ganti "kau", nol slang yang dilarang Bible, dan nol penanda simile/idiom perbandingan yang terlarang. Empat penggunaan "seperti" merujuk pada perbandingan literal atau cara yang sedang dibicarakan; satu penggunaan "bak" merujuk pada wadah pembuangan. Pemeriksaan otomatis bukan bukti bahwa seluruh kalimat sudah sempurna; pembacaan manusia tetap disarankan.
+
+Hitungan terbaru: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.760; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.313 kata.
+
+**Putusan:** bahasa dan kesinambungan mikro telah melalui satu putaran akhir internal. Draf belum kanon, belum masterpiece, dan belum diuji pembaca manusia independen. Era 2 tetap tertutup.
