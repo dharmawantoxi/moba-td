@@ -138,11 +138,25 @@ Susunan dasar yang disepakati berjumlah 18 simpul:
 
 Angka 18 adalah rancangan jaringan dasar, bukan batas mutlak sepanjang perjalanan Xianxia. Simpul Silang terutama berperan sebagai persimpangan pengatur; kapasitas simpul tidak harus seragam. Jangan menetapkan lokasi anatomi rinci sebelum mekanisme dan konsekuensinya dirancang.
 
+### 5.2A Proses Pembentukan Simpul Pertama
+
+Kai Xuan tidak tercapai hanya dengan menemukan titik persimpangan. Qian harus memenuhi seluruh prasyarat berikut:
+
+1. Dantian tetap hancur dan tidak dijadikan tempat penyimpanan alternatif.
+2. Jalur meridian yang akan dipakai sudah stabil setelah perawatan; jalur yang masih meradang tidak boleh dipaksa.
+3. Qian memiliki cara menarik energi dalam jumlah sangat kecil melalui petunjuk napas Devan, tetapi petunjuk itu tidak memurnikan atau menyimpan energi secara otomatis.
+4. Ia memperoleh pemahaman anatomi melalui pemeriksaan tabib dan bagan meridian umum. Tabib tidak mengajarkan metode kultivasi baru.
+5. Qian memilih satu persimpangan yang responsnya paling stabil berdasarkan pemeriksaan dan pengujian tubuhnya sendiri.
+6. Jaringan di sekitar persimpangan diperkuat secara bertahap dengan latihan aliran sangat kecil dan bahan spiritual pendukung. Bahan itu tidak menjadi sumber qi.
+7. Aliran masuk harus dihentikan sebelum tekanan balik muncul. Simpul hanya dianggap terbentuk jika dapat menahan sedikit qi untuk waktu singkat tanpa merusak jalur.
+
+Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Kegagalan menimbulkan rasa sakit, peradangan, dan kebutuhan pemulihan. Simpul pertama tidak menghasilkan serangan qi, tidak menggantikan dantian, dan tidak membuat Qian setara dengan pendekar yang masih memiliki dantian.
+
 ### 5.3 Enam Jenjang Kematangan Jaringan
 
 Enam jenjang berikut adalah tingkat kematangan sistem pribadi Qian, bukan tingkatan kultivasi umum.
 
-1. **Kai Xuan (开枢) — Simpul Pertama.** Qian berhasil membentuk satu simpul yang stabil dan menampung qi dalam jumlah sangat kecil. Sistem masih rapuh; gangguan pada simpul atau jalur yang digunakan dapat menghentikan sirkulasi.
+1. **Kai Xuan (开枢) — Simpul Pertama.** Qian berhasil membentuk satu simpul pada Bab 410 setelah dua percobaan gagal dan satu percobaan yang hampir merusak meridian. Simpul menampung qi sangat sedikit untuk waktu singkat; belum ada jaringan penghubung atau serangan qi. Sistem masih rapuh; gangguan pada simpul atau jalur yang digunakan dapat menghentikan sirkulasi.
 2. **Lian Luo (连络) — Jaringan Penyangga.** Beberapa simpul berhasil dihubungkan. Qian mulai memindahkan sebagian qi antarsimpul, tetapi jalur terbatas dan kerusakan penghubung dapat mengisolasi simpul.
 3. **Fen Zhi (分支) — Jaringan Cabang.** Distribusi qi ke bagian tubuh dan senjata menjadi lebih terarah. Membagi qi terlalu banyak mengurangi tenaga pada tiap bagian dan menuntut kendali lebih tinggi.
 4. **Jiao Mai (交脉) — Jaringan Silang.** Qian menguasai hubungan silang yang lebih rumit, pengalihan, pembagian, penggabungan, serta pelepasan bertahap. Kesalahan koordinasi dapat merusak beberapa jalur atau simpul.
