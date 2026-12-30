@@ -243,3 +243,122 @@ Sebelum outline bab dibuat, tentukan:
 5. Siapa yang menjadi pengejar utama setelah Kota Yanshui, dan mengapa kepentingannya bertahan setelah konflik selesai.
 
 Jangan memutuskan hal-hal tersebut hanya untuk menutup arc dengan rapi. Pilih berdasarkan konsekuensi yang paling menarik bagi perjalanan Qian.
+
+ 
+---
+
+# Bagian III — Uji Mekanisme dan Penguatan Sebab-Akibat
+> Bagian ini merupakan revisi operasional terbaru. Jika uraian awal Bagian I atau II masih terlalu umum atau bertentangan dengan rincian di bawah, gunakan bagian ini sebagai acuan kerja. Tetap terbuka terhadap revisi jika hasil adegan tidak menarik atau tidak konsisten.
+
+## 1. Mekanisme Qi Tanpa Dantian: Penjelasan Operasional
+
+### 1.1 Kondisi awal Qian
+Saat memulai perjalanan pascadantian, Qian tidak memiliki cadangan qi yang dapat digunakan. Qi yang dahulu tersimpan di dantian telah hilang atau tercerai ketika dantian dihancurkan. Ia tidak bisa langsung memakai teknik qi lama.
+
+### 1.2 Jalur masuk
+Qi lingkungan masuk melalui pernapasan dan pori-pori menuju jalur meridian luar. Ini bukan kemampuan unik Qian. Perbedaannya terletak pada proses setelah qi masuk. Kultivator biasa mengarahkan qi ke dantian untuk dikumpulkan dan diolah. Qian tidak dapat memakai jalur standar itu karena pusat pengolahannya rusak permanen.
+
+Jaringan Meridian Tiga Arus memiliki jalur-jalur yang saling terhubung. Sebagian hubungan masih mungkin dilewati meskipun lintasan menuju dantian telah rusak. Struktur bawaan memberi kemungkinan untuk membuat putaran tanpa pusat, tetapi tidak memberikan peta atau metode siap pakai. Qian harus menemukan hubungan yang masih utuh melalui pengalaman lama, petunjuk terbatas, pemeriksaan tubuh, dan percobaan sendiri.
+
+### 1.3 Pemurnian sebagai penyelarasan berulang
+Qi mentah yang masuk dibawa melewati lintasan meridian yang masih dapat dilalui. Putaran berulang menyelaraskan sebagian kecil qi dengan ritme tubuh dan pola Meridian Tiga Arus. Qi yang tidak cocok tidak dapat ditahan; ia harus dilepas melalui jalur keluar yang aman. Memaksanya masuk dapat menimbulkan nyeri, aliran balik, atau kerusakan meridian.
+
+Qi yang telah selaras menjadi bagian dari arus bergerak. Ia tidak mengendap di satu titik dan tidak dapat disimpan untuk digunakan beberapa jam kemudian. Sebagian qi terus dipakai untuk mempertahankan aliran dan sebagian hilang ketika tubuh bergerak, menerima benturan, atau menyalurkannya ke gerakan. Jika pemasukan lebih kecil daripada pemakaian dan kehilangan, arus menipis.
+
+### 1.4 Tiga fungsi aliran
+- **Aliran Inti** adalah lintasan berputar utama yang menghubungkan jalur meridian yang masih utuh. Ia bukan pusat atau tempat penyimpanan. Jika lintasan terputus, arus mulai tercerai.
+- **Aliran Cabang** mengalihkan sebagian arus ke anggota tubuh atau senjata, lalu mengembalikannya ke lintasan utama. Membagi arus mengurangi tenaga yang tersedia pada setiap bagian. Pada awalnya satu cabang saja sulit dipertahankan.
+- **Aliran Silang** memakai hubungan antarlintasan yang memang ada dalam struktur bawaan. Ia bukan penciptaan meridian baru dan tidak dapat menyelamatkan jalur yang rusak. Ini fungsi paling sulit dan tidak tersedia pada tahap awal.
+
+### 1.5 Peran napas dan gerak
+Napas mengatur laju masuk dan ritme dasar, bukan menjadi dantian pengganti. Gerak tubuh dan kontraksi otot membantu mempertahankan dorongan aliran, bukan menciptakan qi. Gangguan napas membuat pemasukan dan ritme kacau; benturan atau cedera pada lintasan meridian dapat memutus arus secara langsung.
+
+## 2. Uji Sirkulasi dalam Adegan
+
+Uji berikut adalah gerbang logika, bukan urutan bab atau jadwal pencapaian. Setiap percobaan harus menunjukkan hasil, kegagalan, dan harga.
+
+### Uji A — Qi masuk, tetapi tidak tertahan
+Qian mengikuti petunjuk terbatas Xie San untuk merasakan qi lingkungan. Ia merasakan qi masuk melalui napas dan kulit, lalu berhenti di jalur yang rusak atau bergerak tidak teratur. Ketika ia memaksa aliran menuju bekas pusat dantian, timbul nyeri dan aliran balik. Ia hanya membuktikan bahwa jalur lama tidak dapat digunakan.
+
+### Uji B — Menemukan hubungan yang masih utuh
+Dengan mengingat pengalaman Sirkulasi Tiga Arus sebelum dantian hancur, Qian membandingkan sensasi di tiga jalur meridian. Ia menemukan satu hubungan yang masih dapat dilewati, tetapi belum mampu membuat putaran lengkap. Qi bergerak beberapa bagian lalu tercerai. Hasilnya adalah peta awal yang tidak lengkap, bukan peningkatan tenaga.
+
+### Uji C — Putaran pendek saat diam
+Setelah beberapa percobaan, Qian berhasil mempertahankan sejumlah kecil qi dalam lintasan berulang selama beberapa tarikan napas. Arusnya terlalu tipis untuk memperkuat serangan. Ketika konsentrasinya terpecah, qi mulai tercerai. Ini bukti pertama bahwa sirkulasi tanpa dantian mungkin dilakukan, bukan kemampuan tempur.
+
+### Uji D — Gerak merusak kestabilan
+Qian mencoba berjalan sambil mempertahankan putaran. Perubahan pijakan dan ritme napas membuat arus tersendat. Ia hanya dapat memulihkannya setelah berhenti dan mengatur napas, dengan kehilangan sebagian qi. Kemampuan diam tidak otomatis berlaku saat bergerak.
+
+### Uji E — Mengalihkan satu cabang
+Hanya setelah putaran dasar stabil, Qian mencoba mengalihkan sebagian arus ke satu lengan. Arus menjadi lebih tipis dan harus kembali ke lintasan utama. Penguatan yang dihasilkan kecil dan singkat; jika ia mengalihkan terlalu banyak, lintasan utama putus. Ini bukan penguatan seluruh tubuh.
+
+### Uji F — Gangguan saat bertarung
+Lawan yang memahami qi menyerang dada, memaksa Qian menahan napas, atau mengubah ritme pertarungan. Arus Qian terganggu dan ia harus kembali mengandalkan pedang serta taktik fisik. Ia tidak dapat mempertahankan qi hanya dengan kemauan.
+
+### Uji G — Membagi arus
+Jika Qian mencoba mengirim qi ke dua bagian sekaligus, kedua cabang menerima tenaga lebih sedikit dan lintasan utama lebih rentan. Pada tahap awal percobaan ini sebaiknya gagal atau hanya bertahan sesaat. Pembagian arus bukan keunggulan gratis.
+
+### Uji H — Lingkungan miskin dan kaya qi
+Di tempat miskin qi, arus tidak dapat dipulihkan dengan cepat. Di tempat kaya qi, pemasukan berlebihan dapat membuat qi mentah menumpuk pada jalur yang belum siap dan memicu nyeri atau aliran balik. Qian harus mengatur laju masuk, bukan sekadar mencari tempat dengan qi sebanyak mungkin.
+
+### Hasil yang wajib dijaga
+- Tidak ada cadangan yang dapat dipanggil setelah aliran berhenti.
+- Qi bergerak melalui lintasan; ia tidak disimpan di simpul-simpul kecil.
+- Aliran Inti harus dibuktikan sebelum Cabang; Cabang sebelum Silang.
+- Kemampuan diam tidak membuktikan kemampuan bergerak; kemampuan bergerak tidak membuktikan kemampuan bertarung.
+- Sistem ini tidak memberi keunggulan otomatis atas kultivator berdantian.
+
+## 3. Rantai Sebab-Akibat Konflik Yanshui yang Direvisi
+
+### 3.1 Rumah aman yang dijual
+Qian tiba di Yanshui karena membutuhkan identitas sementara dan jalan keluar dari wilayah pengejaran. Ia menyamarkan Pedang Eksekusi, tetapi lambang Lingjian pada gagangnya masih dapat dikenali perantara berpengalaman.
+
+Jia Mo menempatkan beberapa buronan di rumah aman bekas tempat pencelupan kain, lalu menjual lokasi dan ciri mereka kepada pembeli berbeda. Ia juga menempatkan Gu Yan di tempat yang sama setelah mengetahui dua kelompok sedang mencarinya. Ia bermaksud menjual informasi tentang kedua buronan dan memperoleh keuntungan dari siapa pun yang membayar lebih tinggi.
+
+Dua kelompok pengejar menyerbu tanpa koordinasi. Qian dan Gu Yan terpaksa memakai saluran air yang sama untuk keluar. Pertemuan mereka bukan kebetulan atau tanda takdir; keduanya dijadikan komoditas oleh perantara yang sama.
+
+### 3.2 Kesepakatan dua buronan
+Gu Yan mengetahui jalur keluar, sedangkan Qian menahan pengejar yang berhasil masuk. Mereka bekerja sama hanya untuk melewati kepungan dan tidak saling percaya. Setelah lolos, Qian mengetahui identitas Gu Yan dari lambang lama Beiting pada perlengkapannya dan dari keterangan Gu Yan sendiri. Ia belum mengetahui seluruh pertikaian.
+
+Gu Yan mengakui bahwa ia saksi serangan awal, tetapi menyembunyikan keterlibatannya dalam serangan balasan. Qian melihat bahwa Gu Yan bernilai bagi kedua pihak. Ia mempertimbangkan menjual lokasi Gu Yan kepada Wen Shuqing demi memperoleh tanda lintas yang benar-benar dapat dipakai.
+
+### 3.3 Transaksi yang berbalik
+Qian menghubungi Wen Shuqing melalui saluran transaksi Jia Mo. Ia menawarkan lokasi Gu Yan demi tanda lintas dan jalur keluar, bukan menawarkan kesetiaan atau bantuan gratis. Wen Shuqing meminta Qian memastikan Gu Yan hadir dalam pertukaran tawanan dan memberikan kesaksian yang menyalahkan Beiting.
+
+Utusan Beiting memberi tawaran tandingan karena ingin membawa Gu Yan ke hadapan He Zhen. Qian menguji ucapan mereka dengan pertanyaan yang sama dan membandingkan rincian yang tidak mungkin diketahui orang yang hanya mendengar rumor. Ia menemukan bahwa kedua pihak ingin mengendalikan kesaksian, bukan mencari seluruh kebenaran.
+
+### 3.4 Batu Sumpah dan kesepakatan palsu
+Pertukaran berlangsung di hadapan Balai Sumpah Tiga Sungai. Zhu Ke menyusun prosedur yang tampak netral, tetapi telah menyetujui penyerahan Gu Yan kepada Beiting setelah kesaksian singkat. Ia tahu He Zhen berniat membungkam Gu Yan setelah memperoleh pengakuan yang dibutuhkan. Wen Shuqing bersedia membiarkan hal itu terjadi selama bagian kesaksian yang menyangkut Klan Wen tidak dibuka.
+
+Gu Yan menyadari dirinya akan dibungkam dan mencoba menyerang He Zhen. Pengawal bergerak; sebagian mengikuti perintah, sebagian mengambil kesempatan untuk membalas dendam. Qian melihat bahwa kekacauan itu juga memberi Zhu Ke alasan untuk menyebutnya sebagai pembunuh bayaran Lingjian yang menyerang perjanjian. Lambang pada Pedang Eksekusi membuat tuduhan itu mudah dipercaya oleh orang yang hanya melihatnya sekilas.
+
+### 3.5 Pilihan dan harga
+Qian tidak bertindak karena iba kepada Gu Yan. Ia menolak menjadi kambing hitam dan memanfaatkan serangan Gu Yan serta bentrokan pengawal untuk membuka jalan keluar. Dalam pelarian, ia membunuh seorang penjaga yang menghalangi jalannya dan melukai satu orang lain. Tindakan itu benar-benar terjadi, sehingga tuduhan terhadapnya memiliki dasar sebagian.
+
+Gu Yan melarikan diri melalui jalur lain yang ia ketahui. Qian tidak mengejarnya dan tidak memastikan nasibnya. Keduanya berpisah tanpa janji. Zhu Ke menyalahkan Qian atas pembunuhan penjaga, kekacauan pertukaran, dan hilangnya saksi. Klan Wen dan Beiting sama-sama memiliki alasan untuk memburu Qian, tetapi masing-masing menyebarkan versi kejadian yang berbeda.
+
+Qian gagal memperoleh identitas resmi dan tanda lintas. Ia keluar dari Yanshui melalui jalur air yang ditunjukkan Gu Yan, tetapi tetap menjadi buronan dan kini menghadapi tuduhan pembunuhan yang dapat dibuktikan sebagian. Konflik menambah masalah, bukan memberi hadiah yang menyelesaikan masalah Qian.
+
+## 4. Set-Piece Pertarungan dan Fungsi Dramatis
+
+### Rumah aman dan saluran air
+Qian belum dapat memakai qi. Ruang sempit menguntungkan perubahan sudut, tetapi membatasi ayunan pedang. Pengejar pertama menyerang lurus dengan senjata panjang; Qian menggeser garis serang dan memakai dinding untuk memperpendek jarak. Pengejar kedua menutup jalur keluar sehingga Qian harus memilih antara menerima luka atau kehilangan posisi. Adegan ini menguji kondisi fisiknya yang belum pulih.
+
+### Lorong pasar dan pengawal tombak
+Seorang pengawal Beiting menguasai jarak dengan tombak. Qian tidak dapat menerobos garis serang dari depan. Ia memakai kios, tiang, dan kerumunan untuk memaksa ujung tombak kehilangan ruang, tetapi tindakannya membahayakan orang sekitar. Ia lolos dengan luka atau kehilangan posisi; jangan membuatnya mengalahkan ahli tombak dalam duel bersih.
+
+### Batu Sumpah
+Pertarungan bukan turnamen. Ada pengawal yang menjaga tawanan, utusan yang menguasai dokumen, dan anggota faksi yang bergerak karena dendam pribadi. Qian hanya perlu membuka satu jalur keluar. Ia membunuh satu penjaga yang menghalangi jalannya, tetapi tidak mengalahkan He Zhen atau seluruh pengawal. Gu Yan menyerang He Zhen karena motifnya sendiri; tindakan itu tidak dikendalikan Qian.
+
+### Harga aksi
+Qian keluar dengan luka baru, identitas palsu yang gagal, dan tuduhan pembunuhan. Orang yang terluka atau tewas tidak dihapus dari konsekuensi. Klan Wen dan Beiting menyebarkan kabar tentang Qian untuk kepentingan berbeda, sementara Balai Sumpah ingin mempertahankan versi yang melindungi wibawanya.
+
+## 5. Aturan Anti-Kebetulan dan Anti-Penjelasan
+
+- Qian dan Gu Yan berada di rumah aman yang sama karena Jia Mo sengaja menempatkan keduanya di sana untuk dijual kepada pembeli berbeda; jangan mempertemukan mereka secara kebetulan.
+- Qian mengetahui identitas Gu Yan melalui lambang perlengkapan dan pengakuan Gu Yan, bukan karena langsung mengenali sejarah Beiting.
+- Qian mengetahui rencana pembungkaman melalui percakapan yang ia dengar sendiri dan perubahan pengawalan yang ia amati; jangan membuat satu tokoh menceritakan seluruh konspirasi.
+- Qian tidak menyelamatkan Gu Yan. Gu Yan melarikan diri sendiri melalui jalur lain.
+- Qian membunuh penjaga saat melarikan diri. Tuduhan publik terhadapnya tidak sepenuhnya palsu, tetapi konteksnya dimanipulasi.
+- Qian gagal memperoleh dokumen dan tanda lintas. Jangan memberi hadiah administratif sebagai penutup mudah.
+- Konflik tidak menghasilkan peningkatan kultivasi. Percobaan sistem baru berlangsung setelah konflik dan boleh gagal.
