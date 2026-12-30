@@ -364,3 +364,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada qi tempur, sirkulasi qi saat bergerak, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
 - [ ] Qian belum mendapat izin tugas luar dari Gu Shouyuan.
 - [ ] Audit pembacaan internal Bab 17 tercatat di `50-audit-pembacaan-prosa-era2-bab17.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 23. Pemeriksaan tambahan prosa Era 2 — Bab 18
+
+- [ ] Bab 18 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Sesi lanjutan menguji dua pasangan dengan fungsi pencatatan berbeda; perubahan tempo, jarak, posisi tangan, dan lintasan tidak disederhanakan menjadi satu faktor.
+- [ ] Qian mencatat perubahan jarak dan posisi, tetapi hampir salah menentukan sebab keterlambatan tangkisan karena mengutamakan jarak dan melewatkan posisi tangan penyerang.
+- [ ] Pengulangan dan catatan Lin Yue membantu Qian memperbaiki analisis; Lin Yue tetap rekan pencatat sementara, bukan mentor atau sahabat instan.
+- [ ] Catatan pengamat membantu Han dan Sun Ke memperjelas instruksi latihan; Qian tidak memperoleh kewenangan menilai murid atau menghentikan latihan.
+- [ ] Rangkaian pengamatan khusus berakhir pada Bab 18; jangan memperpanjang pola mengamati-menulis-menerima koreksi pada bab berikutnya.
+- [ ] Tugas berikutnya adalah pemeriksaan sasaran dan ruang latihan. Qian hanya memeriksa dan melaporkan; ia tidak mengubah susunan atau memperbaiki perlengkapan tanpa izin.
+- [ ] Tugas pemeriksaan tidak mengulang pekerjaan inventaris Bab 13 dan bukan izin tugas lapangan dari Gu Shouyuan.
+- [ ] Telapak kanan tetap dalam pemulihan; Qian tidak mengikuti latihan senjata, benturan, atau pertarungan dalam bab ini.
+- [ ] Tidak ada qi tempur, sirkulasi qi saat bergerak, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
+- [ ] Audit pembacaan internal Bab 18 tercatat di `51-audit-pembacaan-prosa-era2-bab18.md`; nilai model bukan pengganti uji pembaca manusia.
