@@ -718,3 +718,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Xu Cheng tetap menjadi tolok ukur teknik yang lebih matang; Qian hanya mengamati sebagian gerak dan tidak langsung memahami seluruh maksudnya.
 - [ ] Luka telapak kanan tetap membatasi Qian; tidak ada pemulihan instan.
 - [ ] Audit pembacaan internal Bab 37 tercatat di `70-audit-pembacaan-prosa-era2-bab37.md`; nilai model bukan pengganti uji pembaca manusia.
+
+## 43. Pemeriksaan tambahan prosa Era 2 — Bab 38
+
+- [ ] Bab 38 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja.
+- [ ] Tabib memeriksa telapak kanan; kekakuan masih ada, tetapi tidak ada pembengkakan baru.
+- [ ] Izin latihan tetap terbatas: genggaman ringan, tanpa tangkisan, benturan, atau beban pada ibu jari.
+- [ ] Han Zhenyu mengadakan latihan kelompok menjaga tonggak dengan dua penyerang yang dapat bergerak dari arah berbeda.
+- [ ] Aturan latihan jelas: penyerang hanya menyentuh kain sasaran dengan ujung senjata; tidak ada pukulan ke tubuh atau benturan senjata.
+- [ ] Qian berpasangan dengan Tang Mu; Xu Cheng dan Luo Peng menjadi penyerang.
+- [ ] Qian mengenali gerak Xu sebagai pengalih perhatian, tetapi percobaan pertama tetap gagal karena ia membagi posisi secara keliru dan Luo menyentuh sasaran.
+- [ ] Han mengubah batas wilayah dan jarak awal, bukan memberi Qian kemampuan baru secara tiba-tiba.
+- [ ] Pada percobaan berikutnya Qian tidak mengejar Xu, memberi peringatan kepada Tang, dan menjaga jalur luar.
+- [ ] Keberhasilan kedua merupakan hasil kerja sama dan penyesuaian posisi; bukan kemenangan pribadi Qian atau bukti ia mampu menghadapi dua lawan sungguhan.
+- [ ] Qian tetap tidak melakukan tangkisan atau benturan dengan tangan kanan; ketika terasa tertarik, ia meletakkan pedang dan melanjutkan tanpa senjata.
+- [ ] Qian mengamati bahwa Xu dapat menjadi pengalih perhatian atau ancaman langsung; ia tidak menyimpulkan pola tetap dari beberapa gerakan.
+- [ ] Han menegaskan bahwa menjaga sasaran dan jalur lebih penting daripada mengejar setiap penyerang.
+- [ ] Tidak ada teknik bernama baru, penyalinan teknik eksklusif, kemajuan kultivasi, atau qi tempur.
+- [ ] Audit pembacaan internal Bab 38 tercatat di `71-audit-pembacaan-prosa-era2-bab38.md`; nilai model bukan pengganti uji pembaca manusia.
