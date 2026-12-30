@@ -22,7 +22,7 @@ Pada awal cerita ia mengenakan pakaian kerja sederhana yang disediakan untuk bud
 
 ### Chen Qian setelah menjadi murid luar
 
-Pada akhir Bab 35, Qian resmi dibebaskan dan menerima pakaian serta tanda pengenal murid luar. Tubuhnya masih ramping, belum memiliki postur pendekar matang. Perubahan terpenting adalah ia kini memiliki hak mengikuti latihan resmi dan akses terhadap sumber daya dasar. Ia tetap waspada dan belum mempercayai Lingjian sepenuhnya.
+Pada akhir Era 1, Qian resmi dibebaskan dan menerima pakaian serta tanda pengenal murid luar. Waktu dan jumlah bab mengikuti kebutuhan alur. Tubuhnya masih ramping, belum memiliki postur pendekar matang. Perubahan terpenting adalah ia kini memiliki hak mengikuti latihan resmi dan akses terhadap sumber daya dasar. Ia tetap waspada dan belum mempercayai Lingjian sepenuhnya.
 
 ### Chen Qian dewasa, nanti
 
@@ -30,7 +30,7 @@ Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar,
 
 ## 2. Xie San / Devan
 
-**Pertemuan pertama dengan Chen Qian berlangsung pada Bab 330, setelah Qian melarikan diri dari Lingjian.** Pada pertemuan itu ia hanya menghentikan pendarahan dan memberi petunjuk awal; ia tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung menjadi guru tetap Qian.
+**Pertemuan pertama dengan Chen Qian berlangsung setelah Qian melarikan diri dari Lingjian.** Pada pertemuan itu ia hanya menghentikan pendarahan dan memberi petunjuk awal; ia tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung menjadi guru tetap Qian.
 
 **Pengemis berpakaian biru compang-camping yang sesekali berdiri terlalu diam untuk manusia biasa — dan saat diam itulah ia paling menakutkan.**
 
