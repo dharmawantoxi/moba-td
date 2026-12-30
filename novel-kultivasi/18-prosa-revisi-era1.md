@@ -84,7 +84,7 @@ Qian menoleh ke depan ketika pekerja di belakangnya hampir menabrak bahunya.
 
 Qian kembali bergerak.
 
-Ia tidak tahu apa yang baru saja dilakukan murid tersebut. Ia hanya tahu ada sesuatu selain kekuatan lengan yang membuat bilah itu melukai kayu tanpa menyentuhnya. Ia juga melihat bahwa murid itu tidak dapat mengulang gerakan seolah-olah tubuhnya tidak memiliki batas. Napasnya berubah. Pergelangan tangannya perlu waktu untuk kembali stabil.
+Ia tidak tahu apa yang baru saja dilakukan murid tersebut. Ia hanya tahu ada sesuatu selain kekuatan lengan yang membuat bilah itu melukai kayu tanpa menyentuhnya. Ia juga melihat bahwa murid itu tidak dapat mengulang gerakan tanpa perubahan pada napas dan ketegangan pergelangan tangannya. Ia menarik napas panjang sebelum kembali ke posisi awal.
 
 "Jangan menatap terlalu lama."
 
@@ -1138,7 +1138,7 @@ Ma Zhen tidak langsung menjawab. Ia berjalan mengitari meja sampai berdiri beber
 
 "Saya tidak tahu."
 
-"Kalau begitu, jangan bertindak seolah-olah kamu tahu."
+"Kalau begitu, jangan bertindak dengan keyakinan yang belum kamu miliki."
 
 Qian menurunkan pandangan ke tongkat. Gagangnya aus pada bagian yang sering digenggam. Ma Zhen memegangnya dengan tangan kanan. Kaki kirinya sedikit maju, sedangkan bahu kanan lebih rendah. Ia tidak mengambil posisi seorang pendekar. Ia berdiri dengan cara orang yang terbiasa memukul pekerja yang tidak dapat membalas.
 
@@ -1690,7 +1690,7 @@ Qian tidak tahu apakah murid itu akan mengayun atau menusuk. Ia hanya tahu seran
 
 Qian tidak bergerak.
 
-Murid luar mengangkat pedang kayu setinggi bahu. Kaki depannya bergerak masuk, tetapi tumit tidak menekan penuh. Bahunya turun, seolah bilah akan menyapu lengan kiri Qian. Qian menggeser tubuh ke luar garis itu dan mengangkat lengan kiri untuk menghindar.
+Murid luar mengangkat pedang kayu setinggi bahu. Kaki depannya bergerak masuk, tetapi tumit tidak menekan penuh. Bahunya turun dan ujung pedang mengarah ke lengan kiri Qian. Qian memperkirakan bilah akan menyapu dari sisi luar, lalu menggeser tubuh dan mengangkat lengan kiri untuk menghindar.
 
 Gerakan itu ternyata umpan. Murid itu tidak memindahkan berat ke kaki depan. Ia memutar pinggang dari posisi belakang dan mengayunkan pedang rendah ke arah kaki Qian. Qian terlambat menurunkan pusat berat. Bilah menghantam sisi paha, kakinya kehilangan tumpuan, dan ia jatuh ke satu lutut.
 
@@ -2327,7 +2327,7 @@ Deng berhenti.
 
 Qian menundukkan kepala. "Terima kasih."
 
-"Jangan berterima kasih seolah aku melakukannya untukmu."
+"Jangan berterima kasih dengan anggapan aku bersaksi untuk membantumu."
 
 Qian mengangkat pandangan.
 
