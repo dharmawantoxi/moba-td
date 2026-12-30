@@ -116,6 +116,14 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - [ ] Cedera ditangani melalui sistem tabib dan pemulihan fantasi.
 - [ ] Bahasa Indonesia baku, mengalir, dan pilihan kata ganti sesuai hubungan.
 - [ ] Fakta baru yang penting dimasukkan ke Bible atau panduan tokoh.
+- [ ] Setiap pengetahuan tokoh memiliki sumber yang jelas: pengalaman, pengamatan, penjelasan, bacaan, laporan, atau penyelidikan.
+- [ ] Tidak ada tokoh yang mengetahui kemampuan, identitas, masa lalu, hubungan, atau rahasia Qian tanpa jalur informasi yang diperlihatkan.
+- [ ] Pengamatan hanya menghasilkan kesimpulan yang sesuai dengan hal yang terlihat dan pengalaman pengamat; dugaan tidak ditulis sebagai fakta.
+- [ ] Qian tidak mengetahui nama, pemilik, asal perguruan, sejarah, atau rahasia jurus hanya dengan melihat gerakannya.
+- [ ] Pengetahuan Qian tentang Jianghu berkembang bertahap sesuai pengalaman dan sumber informasi yang ia peroleh.
+- [ ] Setiap jurus bernama memiliki pemilik/afiliasi atau status umum yang ditetapkan.
+- [ ] Tokoh luar tidak menggunakan jurus eksklusif tanpa izin/pewarisan sah, manual curian/dirampas, atau pembocoran melalui pengkhianatan yang dijelaskan.
+- [ ] Qian tidak menyalin jurus eksklusif hanya dengan mengamati; teknik ciptaannya sendiri memiliki identitas dan penerapan berbeda.
 
 ## 8. Template Catatan Bab Baru
 
