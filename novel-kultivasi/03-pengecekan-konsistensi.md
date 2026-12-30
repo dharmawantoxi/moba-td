@@ -43,7 +43,7 @@ Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tuj
 
 Era 1 telah lulus pembacaan internal model sebagai pembaca. Struktur pengganti Era 2 juga telah lulus audit internal dan boleh masuk tahap prosa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, `40-putusan-audit-struktur-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama tidak lagi menjadi instruksi aktif. Kelulusan struktur bukan pengesahan naskah yang belum ditulis.
 
-- Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda. Draf pembuka aktif berada di `41-prosa-pembuka-era2.md`.
+- Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda. Draf aktif Bab 8–9 berada di `41-prosa-pembuka-era2.md`; evaluasi pembaca internal dan arahan Bab 10 berada di `42-audit-pembacaan-prosa-era2-bab8-9.md`.
 - Qian mempelajari pedang Lingjian dan metode kultivasi dasar melalui pengajaran sah. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
 - Luka telapak kanan tetap membatasi genggaman, benturan, dan durasi latihan. Pemulihan harus bertahap dan tidak menghapus batas fisiknya.
 - Kekalahan dari Xu Cheng harus tegas dan mengubah cara Qian berlatih. Alasan Qian menerima uji tanding harus praktis, bukan sekadar gengsi.
