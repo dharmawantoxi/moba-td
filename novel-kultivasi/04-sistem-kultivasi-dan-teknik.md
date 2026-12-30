@@ -154,11 +154,22 @@ Kai Xuan tidak tercapai hanya dengan menemukan titik persimpangan. Qian harus me
 
 Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Kegagalan menimbulkan rasa sakit, peradangan, dan kebutuhan pemulihan. Simpul pertama tidak menghasilkan serangan qi, tidak menggantikan dantian, dan tidak membuat Qian setara dengan pendekar yang masih memiliki dantian.
 
+### 5.2B Perkembangan Awal Setelah Kai Xuan (Bab 411–450)
+
+- Bab 411–415: satu simpul diuji dalam kondisi diam, gerak, dan pertahanan. Qi hanya dapat memperkuat bagian tubuh tertentu untuk waktu sangat singkat. Aktivasi terlambat, biaya tinggi, dan aliran ke bilah belum berhasil.
+- Bab 416–431: pengujian dilakukan dalam perjalanan dan pertarungan nyata. Qian belajar bahwa satu simpul tidak dapat menggantikan cadangan dantian atau menahan serangan pendekar yang jauh lebih kuat.
+- Bab 440: simpul kedua berhasil dibentuk. Ia belum terhubung dengan simpul pertama.
+- Bab 446: simpul ketiga berhasil dibentuk. Ketiga simpul memiliki kapasitas dan respons yang berbeda.
+- Bab 449–450: sebagian qi dapat berpindah antara simpul pertama dan kedua dalam kondisi tenang. Hubungan mudah terputus saat tubuh bergerak; simpul ketiga belum tersambung.
+- Akhir Bab 450 tetap berada pada Kai Xuan. Lian Luo baru boleh dinyatakan setelah beberapa simpul terhubung stabil, perpindahan qi dapat diulang, dan hubungan itu bertahan dalam gerakan serta tekanan pertarungan.
+
+**Larangan kesinambungan:** jangan menganggap tiga simpul otomatis merupakan tiga Simpul Inti; jangan menetapkan lokasi anatomi rinci sebelum rancangan mekanisme diselesaikan; jangan menyamakan jalur sementara dengan jaringan penyangga matang; jangan membuat Qian mampu melepaskan qi eksternal pada tahap ini.
+
 ### 5.3 Enam Jenjang Kematangan Jaringan
 
 Enam jenjang berikut adalah tingkat kematangan sistem pribadi Qian, bukan tingkatan kultivasi umum.
 
-1. **Kai Xuan (开枢) — Simpul Pertama.** Qian berhasil membentuk satu simpul pada Bab 410 setelah dua percobaan gagal dan satu percobaan yang hampir merusak meridian. Simpul menampung qi sangat sedikit untuk waktu singkat; belum ada jaringan penghubung atau serangan qi. Sistem masih rapuh; gangguan pada simpul atau jalur yang digunakan dapat menghentikan sirkulasi.
+1. **Kai Xuan (开枢) — Pembukaan Simpul.** Qian membentuk simpul pertama pada Bab 410, simpul kedua pada Bab 440, dan simpul ketiga pada Bab 446. Pada akhir Bab 450 ketiganya masih berkapasitas kecil; hanya dua simpul yang memiliki hubungan awal yang mudah terputus. Kai Xuan belum berakhir sampai beberapa simpul dapat terhubung dan memindahkan qi secara terkendali. Tidak ada serangan qi eksternal.
 2. **Lian Luo (连络) — Jaringan Penyangga.** Beberapa simpul berhasil dihubungkan. Qian mulai memindahkan sebagian qi antarsimpul, tetapi jalur terbatas dan kerusakan penghubung dapat mengisolasi simpul.
 3. **Fen Zhi (分支) — Jaringan Cabang.** Distribusi qi ke bagian tubuh dan senjata menjadi lebih terarah. Membagi qi terlalu banyak mengurangi tenaga pada tiap bagian dan menuntut kendali lebih tinggi.
 4. **Jiao Mai (交脉) — Jaringan Silang.** Qian menguasai hubungan silang yang lebih rumit, pengalihan, pembagian, penggabungan, serta pelepasan bertahap. Kesalahan koordinasi dapat merusak beberapa jalur atau simpul.
