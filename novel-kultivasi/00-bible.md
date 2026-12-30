@@ -173,6 +173,27 @@ Setiap jurus bernama harus memiliki status dan asal-usul yang jelas. Secara defa
 - Jika Qian mengembangkan teknik sendiri dari prinsip umum yang ia pahami, teknik itu harus memiliki susunan, penerapan, dan identitas sendiri. Jangan menamai atau menggambarkannya sebagai salinan jurus eksklusif yang pernah ia lihat.
 - Status, pemilik, nama, prinsip, metode tenaga dalam, syarat pewarisan, keunggulan, dan kelemahan teknik penting harus dicatat dalam Bible atau panduan teknik sebelum menjadi fakta tetap dalam naskah.
 
+
+## 8C. Struktur Meridian dan Sistem Kultivasi Pribadi
+
+Chen Qian memiliki dua bakat berbeda: **Jaringan Meridian Tiga Arus (三流异脉, Sanliu Yimai)** yang sangat langka dan diyakini telah punah, serta bakat memahami prinsip bela diri melalui pengamatan. Struktur meridian bukan tiga dantian, bukan jumlah meridian tambahan, dan tidak otomatis meningkatkan kapasitas atau tingkat kultivasi. Aliran Inti, Aliran Cabang, dan Aliran Silang adalah karakteristik hubungan serta pola sirkulasi qi. Pengungkapan struktur ini harus bertahap dan memiliki sumber pengetahuan yang jelas.
+
+Sebelum dantian hancur, Qian mula-mula menggunakan metode Lingjian, lalu secara bertahap mengembangkan penyesuaian sirkulasi hingga **Sirkulasi Tiga Arus (三流循环, Sanliu Xunhuan)**. Metode ini merupakan hasil percobaan dan pemahaman Qian, bukan warisan manual rahasia.
+
+Setelah pengkhianatan Luo Tian dan Turnamen Tujuh Sekte, dantian Qian dihancurkan permanen. Dantian itu tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Sistem kultivasi permanennya menjadi **Jaringan Simpul Tiga Arus (三流脉枢, Sanliu Maishu)**. Simpul Arus adalah persimpangan meridian yang diperkuat agar dapat menampung qi terbatas; bukan organ baru dan bukan dantian mini. Susunan dasar terdiri atas 18 simpul: 3 Simpul Inti, 6 Simpul Cabang, dan 9 Simpul Silang.
+
+Kematangan jaringan memiliki enam jenjang: Kai Xuan (Simpul Pertama), Lian Luo (Jaringan Penyangga), Fen Zhi (Jaringan Cabang), Jiao Mai (Jaringan Silang), Zhou Luo (Jaringan Utuh), dan Sanliu Tongtian (Sirkulasi Sempurna). Keenamnya mengukur kematangan sistem pribadi Qian, bukan menggantikan sembilan lapis kultivasi wuxia. Kapasitas, kestabilan, konektivitas, efisiensi, dan kualitas qi berkembang bertahap serta tidak selalu serempak.
+
+Xie San/Devan dapat memberi petunjuk melalui napas xianxia terdegradasi, tetapi ajaran itu tidak memulihkan dantian dan bukan jawaban lengkap. Qian harus mengembangkan sistem barunya melalui pengalaman, bantuan tabib/ahli meridian, pengetahuan yang diperoleh, eksperimen, kegagalan, dan pengujian. Rincian lengkap, keunggulan, batas, serta enam jenjang tercatat dalam [Sistem Kultivasi dan Identitas Bela Diri Chen Qian](./04-sistem-kultivasi-dan-teknik.md).
+
+## 8D. Identitas Bela Diri Chen Qian
+
+Pedang adalah senjata utama dan senjata sejati Qian. Identitas bela dirinya berkembang melalui perubahan ritme, distribusi tenaga, perubahan lintasan, dan serangan berlapis. Ia tidak diberi nama aliran bela diri resmi sejak awal; identitas tersebut tumbuh alami dari teknik yang ia ciptakan dan sempurnakan.
+
+Teknik awal **Tiga Langkah Pemutus Irama** tetap merupakan percobaan pribadi yang belum sempurna. Teknik-teknik pribadi yang dirancang sebagai perkembangan berikutnya meliputi Pedang Arus Bersilang, Tebasan Berlapis, Pertahanan Alih Arus, Penjagaan Simpul, Jaring Tiga Arus, Langkah Patah Irama, Langkah Pindah Arus, Lintasan Tanpa Jejak, Hantaman Arus, Tebasan Pelepas Arus, dan teknik tingkat tinggi Tiga Arus Menembus Langit (Sanliu Chuanyun). Nama baru merupakan nama kerja yang boleh dipoles; prinsip, fungsi, kepemilikan pribadi, kebutuhan kultivasi, dan batasnya harus tetap dijaga.
+
+Teknik sebelum dantian hancur tidak otomatis berfungsi setelahnya. Qian harus menyesuaikan atau mempelajarinya kembali menggunakan Jaringan Simpul. Teknik ciptaan Qian bukan teknik eksklusif perguruan lain; teknik Lingjian dan teknik pihak lain tetap mengikuti aturan kepemilikan, afiliasi, dan pewarisan pada Bagian 8B. Detail teknik dan kelemahannya tercatat dalam dokumen pendamping sistem kultivasi.
+
 ## 9. Antagonis dan Konflik Utama
 
 ### Konflik Era 1 — Sistem Perbudakan Lingjian
