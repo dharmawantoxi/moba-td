@@ -316,9 +316,9 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Luo Tian tidak memperhatikan Qian secara pribadi sebelum final. Perhatiannya dimulai setelah kemenangan final dan hadiah diumumkan pada Bab 220.
 - [ ] Hadiah adalah hak akses terbatas dan diawasi ke Manual Inti; tidak ada hak menyalin atau membawa manual keluar.
 - [ ] Era 6 (Bab 221–260) membangun perubahan hubungan, motivasi Luo Tian, serta sistem akses/penjagaan. Tidak ada pencurian atau pembunuhan instan.
-- [ ] Era 7 (Bab 261–320) membangun akses dan kesempatan Luo Tian, pencurian manual, pembunuhan tetua, fitnah, kegagalan pembelaan, hukuman, dan pelarian dengan sebab-akibat jelas.
+- [ ] Era 7 (Bab 261–330) membangun akses dan kesempatan Luo Tian, pencurian manual, pembunuhan tetua, fitnah, kegagalan pembelaan, hukuman, dan pelarian dengan sebab-akibat jelas.
 - [ ] Dantian Qian hancur permanen hanya setelah proses tuduhan dan keputusan sekte di Era 7. Tidak ada pemulihan atau dantian kedua.
-- [ ] Pertemuan dengan Xie San terjadi setelah pelarian. Jaringan Simpul Tiga Arus dibangun bertahap pada Era 8, bukan selesai seketika.
+- [ ] Pertemuan dengan Xie San terjadi setelah pelarian pada Bab 330. Era 8 dimulai pada Bab 331; Jaringan Simpul Tiga Arus dibangun bertahap, bukan selesai seketika.
 - [ ] Bab dan era boleh diperpanjang jika pembangunan sebab-akibat, motivasi, atau konsekuensi belum cukup; jangan memaksa kejadian besar demi nomor bab.
 
 
@@ -339,3 +339,27 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pemimpin Sekte tetap memiliki kepentingan dan bias keluarga, tetapi belum melakukan kejahatan terbuka atau mengorbankan Qian pada Era 6.
 - [ ] Era 6 berakhir tanpa pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, atau pelarian Qian.
 - [ ] Era 7 harus menjelaskan bantuan orang dalam, kepentingan mereka, akses fisik dan administratif, kematian Wei, manipulasi catatan, saksi palsu, serta alasan bukti dipercaya meskipun ada sistem pemeriksaan berlapis.
+
+
+## Checklist Era 7 — Pedang Eksekusi (Bab 261–330)
+
+- [ ] Era 7 memiliki 70 bab berurutan, 261–330. Jangan memaksa Era 8 dimulai pada Bab 321.
+- [ ] Luo baru mulai memperhatikan Qian setelah final Turnamen Tujuh Sekte pada Bab 220.
+- [ ] Luo lulus penilaian ulang dan memperoleh akses terbatas ke catatan lanjutan; ia tetap tidak memiliki hak membawa atau menyalin Manual Inti.
+- [ ] Zhao Wenliang hanya mengubah salinan administrasi dan mengatur dokumen pemeriksaan; ia tidak memiliki kunci ruang naskah.
+- [ ] Peng Lu hanya mengatur patroli koridor dan laporan; ia tidak memiliki kunci atau kewenangan membuka ruang Manual Inti.
+- [ ] Laporan kerusakan penjilidan dibesar-besarkan. Izin pemeriksaan sah secara administratif, tetapi alasan dan tujuan sebenarnya dipalsukan.
+- [ ] Wei Jingshan tetap memeriksa izin dan mengawasi naskah. Ia dibunuh karena memergoki Luo melanggar batas izin dan hendak memanggil penjaga.
+- [ ] Luo adalah pelaku utama pencurian dan pembunuhan. Zhao dan Peng memiliki peran terbatas serta motif masing-masing.
+- [ ] Zhao memanipulasi salinan daftar akses, bukan seluruh catatan. Catatan utama Wei dan daftar pergantian patroli tetap memiliki selisih yang dapat diperiksa.
+- [ ] Bukti terhadap Qian tidak sempurna: akses sah lama, sesi palsu pada salinan, kesaksian Peng yang tidak melihat wajah, dan kain seragam umum. Tidak satu bukti boleh sendirian cukup untuk menghukumnya.
+- [ ] Motif Qian untuk mencuri manual adalah fitnah. Ia tidak pernah meminta izin membawa atau menyalin Manual Inti.
+- [ ] Qian aktif menguji waktu, kesaksian, catatan, dan prosedur. Ia tidak mengetahui rencana Luo tanpa sumber informasi.
+- [ ] Gu Shouyuan dan Han Zhenyu membantu sesuai kewenangan dan pengetahuan mereka; mereka tidak dapat membatalkan keputusan Pemimpin Sekte.
+- [ ] Pemimpin Sekte tidak merancang pencurian sejak awal. Ia memilih melindungi putranya setelah bukti mulai mengarah kepada Luo.
+- [ ] Penghancuran dantian terjadi permanen pada Bab 322. Tidak ada dantian kedua, pemulihan instan, atau penggunaan teknik qi setelahnya.
+- [ ] Pedang Eksekusi adalah pedang fisik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian.
+- [ ] Qian merebut Pedang Eksekusi saat melarikan diri dan lolos dengan kemampuan tubuh, pedang, medan, serta keputusan taktis; ia tidak tiba-tiba memperoleh qi.
+- [ ] Qian bertemu Xie San pada Bab 330. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal, bukan menyembuhkan dantian.
+- [ ] Era 8 dimulai pada Bab 331. Pemulihan meridian dan pembentukan Jaringan Simpul Tiga Arus memerlukan proses panjang.
+- [ ] Bila sidang, penghukuman, atau pelarian belum memiliki ruang cukup saat penulisan naskah, Era 7 boleh diperpanjang dan awal Era 8 digeser lagi.
