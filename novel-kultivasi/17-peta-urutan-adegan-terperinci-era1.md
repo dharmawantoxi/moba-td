@@ -348,7 +348,7 @@ Penulisan ulang dimulai hanya setelah semua pertanyaan berikut terjawab dalam ra
 
 ## 10. Status penulisan ulang
 
-Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama telah digabung menjadi lima bab kerja yang mengikuti ritme dramatik dan pedoman panjang bab. Unit pemeriksaan berikutnya menjadi awal Bab 6.
+Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama telah digabung menjadi lima bab kerja yang mengikuti ritme dramatik dan pedoman panjang bab. Unit kesaksian serta pertimbangan status kemudian digabung menjadi Bab 6.
 
 | Bab kerja | Isi | Audit unit |
 |---|---|---|
@@ -359,4 +359,4 @@ Draf prosa baru berada di `18-prosa-revisi-era1.md`. Sepuluh unit prosa pertama 
 | Bab 5 — Laporan dari Halaman dan Dua Gerak | Gu memeriksa Qian dan menguji pengamatan melalui demonstrasi yang dapat dibandingkan | `26-audit-prosa-revisi-era1-bab8.md`, `27-audit-prosa-revisi-era1-bab9.md` |
 | Bab 6 — Kesaksian dan Harga Tenaga Kerja | Deng bersaksi, pemeriksaan mengonfirmasi kondisi tali, dan Gu mengajukan pembebasan serta penilaian terpisah | `28-audit-prosa-revisi-era1-bab10.md`, `30-audit-prosa-revisi-era1-bab6.md` |
 
-Audit kesatuan sepuluh unit pertama tercatat di `29-audit-kesatuan-prosa-era1.md`. Penggabungan ini bersifat kerja dan dapat diubah setelah pembacaan menyeluruh. Lima bab pertama dan awal Bab 6 belum kanon. Bab 7 harus menyelesaikan pertarungan kepentingan atas status Qian melalui keputusan Dewan, bukan mengulang pemeriksaan fakta.
+Audit kesatuan sepuluh unit pertama tercatat di `29-audit-kesatuan-prosa-era1.md`. Penggabungan ini bersifat kerja dan dapat diubah setelah pembacaan menyeluruh. Enam bab kerja belum kanon. Bab 7 harus menyelesaikan pertarungan kepentingan atas status Qian melalui keputusan Dewan, bukan mengulang pemeriksaan fakta.
