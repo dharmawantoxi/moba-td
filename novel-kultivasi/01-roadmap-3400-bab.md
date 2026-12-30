@@ -243,6 +243,19 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 8. **Antihero Chen Qian.** Qian tidak memulai cerita dengan cita-cita menjadi pendekar terkuat. Ambisi itu tumbuh dari kerasnya Jianghu. Ia pragmatis, tidak wajib menolong semua orang, sulit percaya, dan dapat memakai tipu daya atau kekejaman saat kepentingannya menuntut; tindakannya tetap harus memiliki motivasi, prinsip, dan konsekuensi.
 9. **Pertarungan sinematik tanpa sanitasi.** Setiap pertarungan memiliki koreografi jelas, intensitas, perubahan tempo, taktik, serta dampak fisik dan emosional. Cedera dan kekerasan digambarkan terus terang sesuai kejadian—tulang patah berarti patah, luka terbuka berdarah, dan kematian dinyatakan jelas—tanpa gore kosong atau penghalusan yang menghilangkan bobotnya.
 
+### Batas Pengetahuan Tokoh dan Kepemilikan Teknik
+
+Aturan ini berlaku sejak Era 1 dan mengikat seluruh tokoh, bukan hanya Chen Qian.
+
+- Tidak ada pengetahuan yang muncul tiba-tiba. Setiap tokoh harus memperoleh informasi melalui pengalaman, pengamatan, penjelasan, bacaan, laporan, atau penyelidikan yang jalurnya ditunjukkan dalam cerita.
+- Qian memulai sebagai budak yang tidak memahami Jianghu. Pengetahuannya tentang perguruan, sejarah, aturan, dan teknik luar berkembang bertahap. Ia tidak boleh mengetahui asal-usul atau nama teknik hanya karena melihat gerakannya.
+- Pengamatan Qian terbatas pada gerakan, jarak, arah, pijakan, irama, dan efek yang benar-benar dapat ia lihat. Rahasia tenaga dalam, nama jurus, asal perguruan, sejarah, serta metode pewarisan memerlukan sumber lain.
+- Mendengar nama jurus tidak otomatis mengungkap pemilik, sejarah, status rahasia, atau cara mempelajarinya. Keterangan orang lain harus memiliki sumber dan dapat saja keliru.
+- Jika tokoh mengetahui kemampuan atau rahasia Qian, tunjukkan jalur informasinya—misalnya menyaksikan langsung, menerima laporan dari saksi yang jelas, membaca catatan, atau mendengar penjelasan.
+- Setiap jurus bernama secara default berafiliasi dengan perguruan, keluarga, organisasi, guru, atau aliran tertentu. Teknik umum harus ditandai dan ditetapkan sebagai teknik yang memang tersebar luas.
+- Teknik eksklusif hanya boleh digunakan oleh pihak yang memperoleh hak melalui pengajaran/pewarisan sah, atau oleh pihak luar yang mendapatkannya melalui pencurian/perampasan manual maupun pembocoran/pengkhianatan orang dalam. Jalur perolehan wajib dijelaskan.
+- Menyaksikan teknik tidak berarti dapat menguasai atau menggunakannya. Qian boleh memahami sebagian prinsip yang terlihat dan mengembangkan teknik baru miliknya sendiri, tetapi tidak boleh otomatis menyalin jurus eksklusif.
+
 ## Garis Misteri Utama
 
 1. Siapa Devan sebenarnya dan kenapa ia diburu Saptaloka?
