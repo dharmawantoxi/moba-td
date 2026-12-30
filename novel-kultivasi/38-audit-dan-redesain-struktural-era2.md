@@ -137,3 +137,23 @@ Dengan demikian, tugas Era 2 dan pengawalan Era 3 memiliki fungsi berbeda: Era 2
 - Jangan membuat Xu Cheng, Tang Mu, atau Pei Zhaolin menjadi karakter satu fungsi yang terus mengulang reaksi sama.
 - Jangan menjadikan semua murid Lingjian arogan, semua pengajar baik, atau semua konflik selesai melalui prosedur sekte.
 - Jangan memberi Qian ambisi menjadi pendekar terkuat sebelum pengalaman Jianghu cukup mengubah keinginannya.
+
+
+## 7. Audit lanjutan: sebab-akibat dan keseimbangan keberhasilan
+
+Pembacaan lanjutan terhadap peta adegan menemukan bahwa bentuk empat rangkaian sudah tepat, tetapi rincian tugas lapangan dan jalur informasi Pei masih terlalu umum. Perbaikan berikut diterapkan ke peta adegan:
+
+- **Taruhan misi dibuat konkret.** Song Jue membawa laporan bersegel dari pedagang tentang pungutan liar dan dua perampasan muatan, dilengkapi catatan patroli. Laporan memuat nama saksi dan lokasi serangan. Para perampas ingin menunda patroli, memindahkan barang curian, dan mengetahui siapa yang melaporkan mereka. Mereka kelompok lokal kecil, bukan organisasi rahasia.
+- **Geografi dan komando jelas.** Pos Batu Lonceng berada di Jalur Sela Barat, dekat percabangan jalan dan alur sungai kering. Fang Jichuan, murid luar senior berpengalaman, memimpin kelompok; Qian, Tang Mu, dan Zhao Ning menjadi anggota. Qian tidak mengambil alih komando.
+- **Kegagalan tidak menghapus keberhasilan.** Pengamatan Qian membantu kelompok menghindari serangan pertama. Ia tetap gagal membawa pulang Song Jue dan laporan. Regu lanjutan menyelamatkan kurir, tetapi para perampas utama lolos membawa laporan; dampaknya adalah pemeriksaan ulang saksi dan keterlambatan patroli, bukan bencana atau konspirasi besar.
+- **Keputusan Qian memiliki agensi dan biaya.** Ia mencoba membuka celah menuju Song Jue, lalu kembali membantu Tang dan Zhao Ning yang terluka. Song Jue dapat memahami alasan itu sekaligus tetap kecewa. Tang berterima kasih karena ditarik keluar, tetapi tidak menganggapnya sebagai keberhasilan misi.
+- **Tang memiliki kepentingan yang terukur.** Keluarganya sesekali mengirim barang kecil melalui Jalur Sela Barat. Ia mengambil tugas untuk upah dan menilai keamanan jalur, bukan sekadar mengikuti Qian.
+- **Pei tidak memperoleh informasi secara ajaib.** Ia melihat sendiri Qian mengamati demonstrasi dalam kunjungan pertukaran yang sudah dijadwalkan. Pengamatan Qian tepat pada satu unsur, tetapi kesimpulannya tentang waktu serangan masih keliru; Pei meminta uji tanding terbatas untuk menguji jarak antara analisis dan eksekusi.
+- **Pacing kekalahan diseimbangkan.** Qian tetap gagal dalam latihan awal dan kalah dari Xu serta Pei, tetapi ia juga memperoleh keberhasilan kecil yang terukur: membaca petunjuk jalur, mengubah pijakan dalam latihan, dan membantu posisi rekan dalam simulasi kelompok. Keberhasilan tidak berubah menjadi kemenangan besar.
+- **Latihan senjata bertangkai panjang digabung ke pembelajaran jarak**, bukan menjadi duel atau episode kemenangan tambahan. Unit adegan tetap fleksibel dan dapat dipadatkan; 25 unit bukan kewajiban menjadi 25 bab.
+
+### Putusan pembaca atas struktur setelah koreksi
+
+Struktur Era 2 kini memiliki rantai sebab-akibat yang lebih dapat diuji: hak belajar membuka kesempatan latihan; keterbatasan tubuh dan kekalahan memaksa Qian mengubah cara membaca gerak; kemampuan yang mulai tumbuh diuji dalam misi yang memiliki taruhan lokal; lalu pertukaran Yunjin memperlihatkan bahwa prinsip pedang berbeda tidak dapat diatasi hanya dengan mengamati bentuk luar.
+
+**Putusan: layak masuk tahap penulisan prosa setelah peta 39 dan acuan tokoh diperbarui.** Ini adalah kelulusan struktur kerja, bukan jaminan mutu prosa atau klaim telah menjadi masterpiece. Saat prosa ditulis, tempo, koreografi, dialog, dan daya tarik setiap adegan tetap harus dinilai ulang; unit yang terasa repetitif harus digabung atau dihapus.
