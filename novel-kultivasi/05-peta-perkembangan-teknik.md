@@ -123,7 +123,7 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 
 ### Lian Luo — Jaringan Penyangga
 
-- Tahap ini belum tercapai pada Bab 450. Tiga simpul awal dan satu hubungan yang belum stabil masih termasuk Kai Xuan.
+- Tahap ini belum tercapai pada Bab 450; pada Bab 490 Qian berhasil mencapainya dengan tiga simpul yang terhubung dalam rangkaian pendek.
 - Lian Luo baru dimulai setelah beberapa simpul terhubung stabil, perpindahan qi dapat diulang, dan hubungan tetap berfungsi saat Qian bergerak atau menerima tekanan.
 - Beberapa simpul mulai terhubung dan mampu memindahkan qi secara terbatas.
 - Qian mulai menguji ulang gerakan pedang dan langkah dengan distribusi qi yang baru.
