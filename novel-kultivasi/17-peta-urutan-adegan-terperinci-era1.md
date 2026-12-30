@@ -363,3 +363,5 @@ Audit masing-masing bab tercatat di `19-audit-prosa-revisi-era1.md` dan `20-audi
 - Bab 6 — Pijakan yang Tertahan: laporan pemukulan diperiksa, Qian mulai bekerja ringan setelah perawatan, Deng menunjukkan dasar pijakan, dan Qian menyaksikan qinggong tanpa memahaminya sepenuhnya. Audit: `24-audit-prosa-revisi-era1-bab6.md`.
 
 - Bab 7 — Halaman yang Belum Siap: perlengkapan yang belum tersedia memicu bentrokan murid luar dengan pekerja; Qian menghindari satu serangan tetapi kalah setelah lawan mengubah jarak, dan Han Zhenyu melaporkan insiden ke Balai Pengajaran. Audit: `25-audit-prosa-revisi-era1-bab7.md`. Han kini tercatat sebagai tokoh yang pertama kali muncul pada Era 1, bukan hanya Era 2.
+
+- Bab 8 — Laporan dari Halaman: Han Zhenyu membawa laporan ke Gu Shouyuan; Gu memeriksa keterangan Qian dan menjaga batas bahwa perkara serta status budaknya belum diputuskan. Audit: `26-audit-prosa-revisi-era1-bab8.md`.
