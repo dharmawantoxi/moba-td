@@ -781,3 +781,201 @@ Qian melanjutkan latihan.
 
 Untuk sementara, ia harus menerima tempat yang lebih rendah. Jika ingin mendapat kesempatan yang sama, ia harus kembali setelah tangannya pulih dan membuktikan bahwa tubuhnya mampu mengikuti apa yang telah dipahami pikirannya. Pengamatan saja tidak akan mengembalikan tempat itu.
 
+## Bab 11 — Yang Tidak Terlihat dari Tepi
+
+Hari-hari berikutnya berjalan dengan susunan yang berbeda bagi Qian.
+
+Setiap pagi, ia datang ke halaman timur dan berlatih sendiri. Ketika kelompok lain berpasangan, ia mengulang perpindahan kaki di ruang yang disediakan untuk murid dengan latihan terbatas. Ia tidak boleh menggenggam pedang. Tabib belum memberi izin, dan bengkak di pangkal ibu jari memang turun, tetapi tekanan ringan masih menimbulkan rasa nyeri.
+
+Latihan individu memiliki satu kekurangan yang segera ia rasakan. Tidak ada pasangan yang memaksanya mengambil keputusan. Tidak ada serangan yang berubah di tengah gerakan. Tidak ada orang yang dapat menunjukkan dengan tepat kapan ia kehilangan jarak atau terlambat menghentikan langkah.
+
+Han sesekali memeriksa kelompok itu, tetapi ia mengawasi banyak murid sekaligus. Koreksi yang diberikan biasanya singkat.
+
+“Tumitmu terangkat.”
+
+“Jangan condongkan bahu.”
+
+“Ulangi dari awal.”
+
+Qian memperbaiki apa yang disebutkan. Namun, setelah Han berpindah, ia sering tidak tahu apakah kesalahan berikutnya berasal dari pijakan, jarak, atau cara memindahkan berat tubuh.
+
+Pada hari ketiga, ia membawa beberapa potong arang dari dapur dan meminta izin kepada penjaga perlengkapan untuk menggunakan sebidang tanah kosong di sisi halaman. Ia menggambar dua garis sejajar, lalu menandai beberapa titik dengan kerikil. Garis itu menjadi batas langkah. Kerikil menjadi tempat ia harus menempatkan kaki.
+
+Ia mengulang gerakan maju, menyamping, dan mundur. Setiap kali melewati batas, ia menggeser kerikil dan mencoba lagi.
+
+Cara itu membantu menjaga jarak. Namun, ketika ia mencoba mengubah arah tanpa persiapan, tubuhnya tetap terlambat. Garis di tanah tidak menyerang balik. Kerikil tidak mengubah langkahnya. Ia dapat mengulang gerakan sampai tepat tanpa pernah menghadapi perubahan yang tidak direncanakan.
+
+Qian duduk di tepi tanah dan memandang halaman dalam.
+
+Dari tempatnya berdiri, ia dapat melihat kelompok Xu Cheng. Mereka berlatih dengan pedang kayu. Han tidak mengajar di sana; seorang pengajar pendamping mengawasi gerakan mereka. Xu bergerak di antara dua garis, menjaga jarak dengan pasangannya. Ia tidak selalu berhasil. Pada satu kesempatan, ujung pedangnya menyentuh bahu lawan sebelum ia sempat menarik serangan.
+
+Pengajar pendamping menghentikan latihan dan menunjukkan posisi kaki Xu. Ia menjelaskan sesuatu sambil menggerakkan pedang kayu secara perlahan. Xu memperhatikan, lalu mengulang.
+
+Qian memperhatikan urutan gerak itu. Kaki depan Xu tidak langsung berpindah ketika pedang mulai bergerak. Pinggangnya berputar lebih dahulu, lalu kaki belakang mengikuti. Gerak tersebut membuat tubuhnya tetap seimbang saat mengubah arah.
+
+Qian mencoba mengingatnya.
+
+Ia tidak mendekat. Batas halaman dalam jelas, dan ia tidak memiliki alasan untuk mengganggu kelompok yang sedang berlatih. Ia hanya mengamati dari tempat yang diperbolehkan.
+
+Ketika kelompok itu mengulang gerakan, Xu mengubah langkahnya. Kali ini kaki depan bergerak lebih dahulu. Qian mengerutkan dahi. Apakah ia salah melihat pada percobaan sebelumnya? Ataukah kedua urutan itu memang digunakan untuk keadaan yang berbeda?
+
+Ia belum dapat memastikannya.
+
+Sore itu, setelah latihan kelompok selesai, Qian mendatangi Han yang sedang merapikan papan catatan.
+
+“Pengajar, apakah saya boleh mengamati latihan kelompok halaman dalam dari tepi, selama tidak mengganggu?”
+
+Han menatapnya. “Untuk apa?”
+
+“Saya kesulitan mengetahui kesalahan gerak ketika berlatih sendiri. Saya ingin melihat bagaimana murid lain mengubah pijakan ketika arah serangan berubah.”
+
+“Melihat dari jauh tidak akan memberitahumu seluruhnya.”
+
+“Saya tahu. Tetapi saya ingin membandingkan gerakan yang berbeda.”
+
+Han memandang garis arang yang masih terlihat di tanah. “Kamu menggambar batas latihan?”
+
+“Ya. Saya mencoba menjaga jarak langkah.”
+
+“Apakah berhasil?”
+
+“Untuk gerakan yang sudah saya ketahui. Belum untuk perubahan mendadak.”
+
+Han mengangguk. “Kamu boleh mengamati dari garis pembatas selama latihan berlangsung. Jangan masuk ke area kelompok, jangan meniru gerakan dengan pedang, dan jangan mengganggu pengajar yang sedang memberi koreksi. Jika kamu ingin menanyakan sesuatu, tunggu sampai sesi selesai.”
+
+“Saya mengerti.”
+
+“Dan jangan mengira semua gerakan yang kamu lihat dapat diterapkan pada tubuhmu. Panjang kaki, kekuatan pinggang, kebiasaan, dan senjata setiap orang berbeda.”
+
+Qian mengangguk sekali lagi.
+
+Keesokan paginya, ia berdiri di balik garis pembatas. Ia memilih mengamati satu pasangan, bukan seluruh halaman. Seorang murid bertubuh lebar menggunakan pedang kayu dengan kedua tangan. Lawannya lebih ramping dan bergerak cepat. Ketika serangan datang dari sisi kiri, murid bertubuh lebar memutar pinggang dan menarik kaki belakang. Lawannya mundur setengah langkah, lalu masuk kembali dari sisi luar.
+
+Qian memperhatikan kaki mereka.
+
+Pada pengulangan berikutnya, murid ramping itu tidak mundur. Ia memiringkan tubuh dan mengubah arah pedang. Pasangannya menyesuaikan pijakan dengan langkah pendek.
+
+Qian mencoba memahami perbedaan kedua respons itu. Jarak awal mereka tidak sama. Sudut serangannya juga berubah. Gerakan yang tampak serupa ternyata tidak selalu memiliki jawaban yang sama.
+
+Ia mengalihkan perhatian kepada Xu. Pemuda itu berlatih dengan pasangan lain. Ketika serangan datang lurus, Xu tidak mundur jauh. Ia menggeser kaki depan ke samping dan memutar tubuh. Namun, saat lawannya mengubah arah di tengah serangan, Xu harus mengambil langkah tambahan sebelum dapat mengembalikan posisi.
+
+Qian mengenali kesalahan itu. Ia sendiri pernah kehilangan keseimbangan karena mengejar perubahan arah terlalu jauh.
+
+Ia mencatat urutan gerakan Xu dalam ingatan: serangan lurus, pergeseran pendek, putaran pinggang, lalu pemulihan posisi. Ia tidak mencoba menyalinnya. Ia hanya menyimpan urutan itu untuk dibandingkan dengan gerakan lain.
+
+Ketika latihan berakhir, Qian menunggu sampai pengajar pendamping selesai memberi instruksi kepada kelompok. Ia mendekat dari sisi luar garis.
+
+“Pengajar, saya ingin bertanya tentang langkah Xu Cheng tadi.”
+
+Pengajar pendamping menoleh. Usianya sekitar tiga puluh tahun. Rambutnya dipotong pendek, dan sebuah bekas luka tipis melintang di dagu. Ia mengenakan jubah latihan sederhana tanpa tanda jabatan selain pita pengajar di lengan.
+
+“Bagian mana?”
+
+“Ketika lawannya mengubah arah serangan, Xu mengambil satu langkah tambahan. Apakah itu karena jaraknya terlalu dekat?”
+
+Pengajar itu memandang ke arah halaman yang mulai kosong. “Sebagian. Tetapi kamu hanya melihat dari depan. Kamu tidak melihat bahwa kaki belakangnya tertahan oleh posisi awal. Ia tidak memiliki ruang untuk memutar tubuh tanpa menggeser tumpuan.”
+
+“Jadi, ia harus mengubah posisi kaki sebelum memutar pinggang?”
+
+“Bukan selalu. Jika ia memindahkan kaki terlalu awal, lawan dapat membaca arah geraknya. Dalam keadaan itu, ia memilih menahan posisi sampai serangan berubah. Pilihannya terlambat, tetapi bukan berarti ia tidak memahami gerakan.”
+
+Qian terdiam sejenak. Ia telah mengira Xu melakukan kesalahan karena tidak mengingat urutan yang benar. Penjelasan itu menunjukkan bahwa masalahnya bukan sekadar urutan. Ruang dan posisi lawan ikut menentukan pilihan.
+
+“Apakah saya boleh mempelajari gerakan itu?”
+
+“Gerakan dasar boleh dipelajari oleh semua murid luar jika termasuk kurikulum. Tetapi jangan mengambil teknik khusus milik perguruan atau murid tertentu hanya dari pengamatan. Gerakan yang kamu lihat belum tentu seluruh rangkaian, dan kamu tidak memiliki hak untuk mengajarkan atau mengakuinya sebagai milikmu.”
+
+“Saya tidak bermaksud mengambil tekniknya. Saya ingin memahami perpindahan kaki.”
+
+Pengajar itu mengangguk. “Kalau begitu, pelajari prinsip jaraknya. Mulailah tanpa pedang. Jangan memutar pinggang sebelum kakimu memiliki tumpuan.”
+
+Qian memberi hormat dan mundur.
+
+Ia tidak mendapat pelajaran khusus. Pengajar itu hanya menjawab satu pertanyaan tentang gerakan yang termasuk dasar kurikulum. Namun, jawaban tersebut mengubah cara Qian memandang pengamatan. Selama ini ia lebih sering mengingat urutan yang tampak. Ia jarang mengetahui keadaan yang membuat seseorang memilih urutan itu.
+
+Sore harinya, Qian kembali ke garis arang. Ia menghapus sebagian tanda dan membuat dua jalur yang berpotongan. Satu jalur menunjukkan arah serangan lurus, sedangkan jalur lain menjadi batas perubahan arah. Ia menempatkan kerikil sebagai posisi awal kedua kaki.
+
+Ia mencoba memutar pinggang tanpa memindahkan tumpuan. Tubuhnya kehilangan keseimbangan. Ia mengulang dengan menggeser kaki belakang sedikit lebih dahulu. Gerakannya lebih stabil, tetapi terlalu lambat.
+
+Ia mencoba lagi dengan langkah yang lebih pendek. Kali ini tubuhnya dapat berputar tanpa kehilangan pijakan. Namun, ketika ia membayangkan serangan berubah arah, ia tidak tahu apakah langkah itu masih cukup.
+
+Qian berhenti sebelum memaksa gerakan lebih jauh.
+
+Ia memandang telapak kanannya yang masih dibalut. Cedera itu membatasi latihan senjata, tetapi bukan satu-satunya hal yang menghalanginya. Bahkan ketika ia memahami sebagian prinsip, tubuhnya belum tentu mampu melaksanakannya. Dan bahkan ketika tubuhnya dapat bergerak, lawan tidak akan selalu memberi keadaan yang sama seperti yang ia bayangkan.
+
+Pada hari kelima, tabib akhirnya memeriksa tangannya kembali. Bengkak telah berkurang. Tabib membuka balutan, memeriksa kulit, lalu menekan pangkal ibu jari dan sisi telapak. Qian menahan napas ketika tekanan mencapai bagian yang masih kaku.
+
+“Lukanya menutup dengan baik,” kata tabib. “Kamu boleh mulai menggenggam benda ringan. Tetapi belum boleh menahan benturan atau berlatih dengan pedang.”
+
+“Apakah saya boleh memegang gagang pedang tanpa mengayunkannya?”
+
+“Beberapa saat saja. Jika nyeri muncul, lepaskan. Jangan menguji kekuatan genggaman.”
+
+Tabib mengoleskan lapisan tipis ramuan dan membalut telapak dengan kain yang lebih ringan. Ia juga memberi beberapa gerakan jari yang harus dilakukan perlahan untuk mengurangi kekakuan.
+
+Qian kembali ke halaman dengan tangan yang sedikit lebih leluasa. Ia mengambil pedang kayu dari rak, tetapi tidak langsung menggenggamnya. Ia memegang gagang dengan tekanan ringan, hanya cukup untuk merasakan bentuk dan keseimbangannya.
+
+Rasa kaku masih ada. Ia meletakkan pedang kembali.
+
+Han melihat dari meja pengajar.
+
+“Tabib sudah mengizinkan?”
+
+“Untuk menggenggam ringan saja.”
+
+“Kalau begitu, jangan mengubah izin itu menjadi latihan senjata. Kamu tetap di kelompok individu sampai pemeriksaan berikutnya.”
+
+“Baik.”
+
+Han menunjuk garis latihan yang dibuat Qian. “Aku melihat kamu mengubah tanda-tandanya.”
+
+“Saya mencoba memahami perpindahan tumpuan ketika arah serangan berubah.”
+
+“Apakah kamu sudah menemukan jawabannya?”
+
+“Belum. Gerakannya berubah sesuai jarak dan posisi lawan.”
+
+“Bagus. Setidaknya kamu mulai mengerti mengapa satu jawaban tidak berlaku untuk semua keadaan.”
+
+Han mengambil satu kerikil dari tanah dan meletakkannya di luar garis.
+
+“Namun, latihanmu hanya menguji gerakan yang kamu rancang sendiri. Kamu perlu orang lain untuk mengubah keadaan. Untuk sementara, kamu dapat meminta seorang murid melakukan gerak kaki tanpa senjata, tetapi harus dengan izin pengajar dan tidak boleh ada kontak.”
+
+Qian memandang kerikil yang dipindahkan itu.
+
+“Apakah saya boleh meminta Tang?”
+
+“Jika ia bersedia dan jadwalnya memungkinkan. Jangan menganggap waktunya tersedia hanya karena kalian pernah berlatih bersama.”
+
+Qian mengangguk.
+
+Ia menemui Tang setelah kelompok timur selesai. Tang sedang membersihkan debu dari pelindung lengannya.
+
+“Aku ingin meminta bantuan untuk latihan tanpa senjata,” kata Qian. “Hanya gerak kaki. Tidak ada serangan yang mengenai tubuh.”
+
+Tang menatap tangan kanan Qian. “Tabib sudah mengizinkan?”
+
+“Genggaman ringan saja. Latihan ini tidak menggunakan pedang.”
+
+“Apa yang harus kulakukan?”
+
+“Bergerak mendekat dan mengubah arah setelah aku mulai menyesuaikan pijakan. Aku ingin berlatih agar tidak bergerak terlalu awal.”
+
+Tang berpikir sejenak. “Aku bisa membantu besok setelah latihan kelompok. Tetapi kalau gerakanmu tidak terkendali, kita berhenti.”
+
+“Baik.”
+
+“Dan aku tidak akan bergerak mengikuti pola yang kamu tentukan terus-menerus. Kalau begitu, kamu hanya menghafal.”
+
+Qian memandangnya. “Aku mengerti.”
+
+Tang mengambil perlengkapannya dan pergi. Ia tidak menjanjikan lebih dari satu sesi.
+
+Qian kembali ke garis arang. Ia menghapus tanda yang tadi dibuat dan menyisakan dua garis awal. Besok, keadaan tidak akan sepenuhnya berada dalam kendalinya. Tang akan mengubah jarak dan arah, sementara ia harus memutuskan kapan bergerak.
+
+Untuk pertama kalinya sejak ditempatkan dalam latihan individu, ia memiliki kesempatan menguji pengamatannya terhadap gerakan orang lain. Namun, kesempatan itu tetap terbatas: tanpa pedang, tanpa benturan, dan dengan tangan kanan yang belum pulih sepenuhnya.
+
+Ia tidak tahu apakah latihan itu akan berhasil.
+
+Kali ini, ia tidak ingin menebak hasilnya sebelum mencobanya.
+
