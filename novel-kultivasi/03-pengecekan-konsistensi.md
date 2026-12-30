@@ -39,23 +39,23 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tujuh bab di `18-prosa-revisi-era1.md`; urutan dramatiknya dijabarkan dalam `17-peta-urutan-adegan-terperinci-era1.md`. Tujuh bab ini belum kanon dan masih dapat diubah setelah audit bahasa dan kesinambungan.
 
-## 5. Rancangan Era 2 (Tertutup)
+## 5. Rancangan Era 2 — Audit Struktural Terbuka
 
-Era 2 belum boleh dikembangkan atau ditulis sebelum pengguna menyetujui Era 1. Semua rincian di bawah adalah rancangan lama yang dapat diubah, bukan instruksi untuk langsung menulis.
+Era 1 telah lulus pembacaan internal model sebagai pembaca. Era 2 dibuka untuk audit dan redesain struktural, tetapi prosa Era 2 belum boleh ditulis sebelum struktur penggantinya selesai diperiksa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md` dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama di bawah tidak lagi menjadi instruksi aktif.
 
-- Era 2 baru dimulai setelah Qian resmi dibebaskan dan diterima sebagai murid luar. Rentang bab fleksibel dan ditentukan oleh kebutuhan alur.
-- Qian baru mempelajari ilmu pedang Lingjian secara resmi setelah pembebasannya pada akhir Era 1. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
-- Qian kalah dalam duel resmi pada Bab 44. Kekalahan itu harus memengaruhi latihan dan pendekatannya.
-- Qian mulai mengembangkan rangkaian tiga langkah pada Bab 54: langkah menyamping, perubahan sudut, dan serangan balasan. Rangkaian ini belum matang dan bukan jurus rahasia.
-- Qian mengikuti misi pengawalan pertama di luar sekte pada Bab 56–64. Ia membuat keputusan pragmatis pada Bab 61 ketika seorang anggota rombongan tertinggal; jangan mengubahnya menjadi penyelamat tanpa pertimbangan.
-- Pada Bab 74–75 Qian hanya masuk daftar awal calon peserta Turnamen Tujuh Sekte. Ia belum ditetapkan sebagai wakil resmi Lingjian.
-- Bab 76–120 adalah perjalanan Jianghu yang lebih luas, bukan perjalanan pertama Qian ke luar Lingjian. Misi luar pertamanya sudah terjadi pada Bab 56–64.
-- Konflik pengiriman barang, manual warisan perguruan kecil, dan perdagangan gelap di Era 3 harus terhubung melalui petunjuk dan sebab-akibat.
-- Qian tidak otomatis mengenali nama, asal, pemilik, atau mekanisme teknik. Informasi harus memiliki sumber yang terlihat.
-- Teknik ciptaan Qian harus berkembang melalui pengamatan terbatas, adaptasi, percobaan, kegagalan, dan pengujian. Teknik eksklusif perguruan lain tidak boleh disalin begitu saja.
-- Tang Mu dan Pei Zhaolin boleh muncul kembali hanya jika alasan pertemuan dan kepentingan masing-masing masuk akal.
+- Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda.
+- Qian mempelajari pedang Lingjian dan metode kultivasi dasar melalui pengajaran sah. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
+- Luka telapak kanan tetap membatasi genggaman, benturan, dan durasi latihan. Pemulihan harus bertahap dan tidak menghapus batas fisiknya.
+- Kekalahan dari Xu Cheng harus tegas dan mengubah cara Qian berlatih. Alasan Qian menerima uji tanding harus praktis, bukan sekadar gengsi.
+- Gejala ketidakcocokan metode Lingjian muncul bertahap. Qian dan pengajarnya belum mengetahui penyebab sebenarnya.
+- Rangkaian tiga tahap masih berupa prototipe tak bernama, mudah dipatahkan, dan tidak boleh disamakan dengan Tiga Langkah Pemutus Irama yang baru lahir pada Era 3.
+- Tugas lapangan pertama Era 2 berupa pemeriksaan pos isyarat atau pencarian kurir yang hilang, bukan pengawalan kargo. Qian bukan pemimpin dan keputusan di lapangan harus memiliki akibat nyata.
+- Pertukaran Yunjin bukan turnamen kecil. Pei Zhaolin mengungguli Qian dalam uji tanding; hubungan mereka tidak otomatis menjadi persahabatan atau permusuhan.
+- Akhir Era 2 tidak menempatkan Qian dalam daftar awal Turnamen Tujuh Sekte. Seleksi wakil tetap berada pada era yang membangun turnamen.
+- Era 3 membuka konflik pengawalan menuju Qinghe. Misi ini berbeda fungsi dari pemeriksaan/pencarian lapangan Era 2.
+- Nomor bab dan jumlah bab tidak dikunci. Panjang tiap rangkaian mengikuti kebutuhan dramatik.
 - Luo Tian belum memperhatikan Qian secara pribadi selama Era 2, Era 3, atau Era 4. Perhatian dan dendam pribadinya baru dimulai setelah Qian mengalahkan Shen Qingyuan di final Era 5.
-- Nama dan rupa rinci pengajar, rival murid luar, kenalan murid luar, serta murid tamu dari sekte lain belum dikunci. Tetapkan dan masukkan ke panduan tokoh sebelum menulis bab yang menampilkan mereka.
+
 
 ## 6. Fakta Lanjutan yang Tetap Berlaku
 
@@ -84,9 +84,9 @@ Era 2 belum boleh dikembangkan atau ditulis sebelum pengguna menyetujui Era 1. S
 - [ ] Pada Era 2, Qian belajar ilmu pedang resmi secara bertahap dan tidak langsung menjadi ahli.
 - [ ] Kekalahan Bab 44 berpengaruh nyata terhadap latihan dan keputusan Qian.
 - [ ] Rangkaian tiga langkah tetap belum matang dan dapat dipatahkan lawan.
-- [ ] Keputusan Qian pada misi Bab 56–64 konsisten dengan sifat antihero pragmatis.
-- [ ] Pada akhir Bab 75, Qian baru masuk daftar awal seleksi turnamen, bukan wakil resmi.
-- [ ] Era 3 Bab 76–120 memperluas perjalanan Jianghu dan tidak mengulang misi luar pertama.
+- [ ] Keputusan Qian pada tugas lapangan pertama Era 2 konsisten dengan sifat antihero pragmatis dan memiliki konsekuensi.
+- [ ] Akhir Era 2 tidak memasukkan Qian ke daftar awal Turnamen Tujuh Sekte; seleksi wakil ditempatkan pada era turnamen.
+- [ ] Era 3 memperluas perjalanan Jianghu melalui pengawalan menuju Qinghe; bentuk dan fungsinya berbeda dari tugas pemeriksaan/pencarian lapangan Era 2.
 - [ ] Konflik Era 3 membentuk satu rangkaian sebab-akibat, bukan kumpulan perkelahian acak.
 - [ ] Hasil pertarungan bervariasi; kemenangan Qian memiliki dasar dan konsekuensi, sedangkan kekalahan mengubah pendekatannya.
 - [ ] Perkembangan teknik pribadi Qian melalui pengamatan, adaptasi, percobaan, kegagalan, dan pengujian.
@@ -215,7 +215,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 3: tabib atau catatan tua hanya memberi petunjuk samar tentang respons qi yang tidak biasa. Tidak ada tokoh yang langsung mengidentifikasi Jaringan Meridian Tiga Arus.
 - [ ] Era 3: motivasi memperoleh kekuatan pada Bab 120 lahir dari kerugian/pengalaman konkret, bukan pernyataan mendadak.
 - [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
-- [ ] Tujuh bab prosa Era 1 yang ada saat ini tetap berstatus draf revisable. Jangan melanjutkan penulisan Era 2 atau era berikutnya sebelum Era 1 diaudit dan disetujui pengguna; revisi pada tujuh bab Era 1 tetap boleh dilakukan.
+- [ ] Tujuh bab Era 1 telah lulus pembacaan internal model sebagai fondasi kerja. Prosa tetap revisable; audit struktural Era 2 terbuka, tetapi prosa Era 2 menunggu sampai redesain selesai.
 
 ## Pemeriksaan Khusus Redesain Dramatik Era 1
 
@@ -226,7 +226,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Unsur martial arts fantasy hadir sejak awal, tetapi Qian tidak mengetahui nama atau rahasia teknik hanya dari melihat.
 - [ ] Gu Shouyuan mengetahui bakat Qian melalui laporan yang jelas dan pengujian langsung; ia tidak menyelesaikan konflik sendirian.
 - [ ] Mekanisme pembebasan budak dan penerimaan murid luar dijelaskan secara masuk akal tanpa prosedur bertele-tele.
-- [ ] Draf Era 1 saat ini berakhir pada Bab 7: pembebasan resmi dan penerimaan terpisah sebagai murid luar tingkat rendah dengan pembatasan. Jangan membuka Era 2 sebelum pengguna menyetujui hasil audit.
+- [ ] Era 1 berakhir dengan pembebasan resmi dan penerimaan terpisah sebagai murid luar tingkat rendah dengan pembatasan. Putusan pembaca internal telah membuka audit struktural Era 2.
 
 
 ## Pemeriksaan tambahan Era 1 setelah uji kelayakan
@@ -249,4 +249,4 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian diterima sebagai murid luar tingkat rendah. Ia belum menguasai ilmu pedang, belum dapat mengendalikan qi, belum memiliki teknik bernama, dan telapak kanan masih membatasi genggaman.
 - [ ] Bakat pengamatan Qian telah menunjukkan pola dan batas, tetapi belum menghasilkan teknik pribadi. Pengembangan berikutnya harus melalui pengalaman, percobaan, kesalahan, dan konsekuensi.
 - [ ] Penutup Era 1 tidak berarti Qian memaafkan Lingjian, mencintai sekte, atau ingin menjadi yang terkuat.
-- [ ] Audit terbaru dan daftar kelemahan tersisa terdapat di `32-audit-kesatuan-final-era1-tujuh-bab.md`. Draf belum kanon dan Era 2 tetap tertutup.
+- [ ] Putusan pembaca Era 1 terdapat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`; redesain Era 2 terdapat di `38-audit-dan-redesain-struktural-era2.md`.
