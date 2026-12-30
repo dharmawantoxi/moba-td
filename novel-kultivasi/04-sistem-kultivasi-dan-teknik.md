@@ -269,9 +269,9 @@ Urutan besar berikut terkunci, tetapi nomor bab pascaturnamen mengikuti roadmap 
 1. **Era 1:** Qian mengembangkan dasar tubuh dan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
 2. **Era 2:** belajar teknik resmi Lingjian dan pengendalian qi. Ia belum memiliki metode pribadi yang matang.
 3. **Era 3–4:** pengalaman Jianghu memperluas pemahamannya; ia mulai mengadaptasi prinsip dan mengembangkan teknik pribadi. Petunjuk struktur meridiannya boleh muncul secara bertahap, tetapi tidak boleh menjadi pengungkapan instan.
-4. **Era 5, Bab 181–210:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memicu perhatian serta dendam Luo Tian.
-5. **Setelah turnamen:** Luo Tian mencuri Manual Inti, membunuh Tetua Penjaga Manual, memfitnah Qian dengan memanfaatkan catatan akses dan saksi palsu, lalu Qian dijatuhi hukuman penghancuran dantian oleh Sekte Lingjian.
-6. **Pelarian:** Qian melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan. Dantian tetap hancur permanen.
+4. **Era 5, Bab 181–220:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memicu perhatian serta dendam Luo Tian.
+5. **Era 6, Bab 221–260:** Luo membangun kecemburuan dan kesempatan; belum ada pencurian atau pembunuhan. **Era 7, Bab 261–330:** Luo memperoleh akses terbatas, merekrut orang dalam, mencuri Manual Inti, membunuh Wei Jingshan, dan memfitnah Qian. Dantian Qian dihancurkan permanen pada Bab 322.
+6. **Pelarian:** Qian melarikan diri membawa Pedang Eksekusi dan bertemu Xie San/Devan pada Bab 330. Era 8 dimulai pada Bab 331. Dantian tetap hancur permanen.
 7. **Pemulihan awal:** Qian berusaha menjaga meridian, memperoleh bantuan tabib/ahli meridian, dan mempelajari petunjuk napas terdegradasi dari Devan. Ia belum langsung membentuk jaringan.
 8. **Pembentukan jaringan:** Kai Xuan dimulai setelah proses percobaan yang panjang; kegagalan dan kerusakan memiliki konsekuensi. Kemudian ia berkembang melalui Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian.
 9. **Fase wuxia panjang:** Qian terus berkelana, membangun kemampuan dan membalas dendam. Perkembangan jaringan berjalan berdampingan dengan sembilan lapis kultivasi umum.
