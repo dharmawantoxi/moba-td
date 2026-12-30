@@ -374,8 +374,8 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Terdapat 35 peserta. Enam peserta berperingkat awal terendah menjalani tiga pertandingan pendahuluan untuk mengisi tiga tempat terakhir dalam bagan 32 besar. Qian, sebagai wakil kelima Lingjian, termasuk peserta pendahuluan. Ia kemudian menang atas Lin Qiaoyin, Zhao Tuo, Wei Shuang, Zhou Yiran, Guo Yanchuan, dan Shen Qingyuan. Kemenangan finalnya tipis dan berasal dari teknik serta keputusan yang telah dibangun, bukan jurus baru.
 - Aturan turnamen melarang racun dan serangan setelah lawan menyerah. Senjata terdaftar diperbolehkan. Wasit dapat menghentikan pertandingan karena penyerahan, ketidakmampuan melanjutkan, atau keluar gelanggang. Cedera tetap mungkin terjadi.
 - Era 5 berakhir pada Bab 220. Luo Tian baru mulai memperhatikan Qian setelah kemenangan final dan pengumuman hak akses Manual Inti. Tidak ada pencurian, pembunuhan, fitnah, atau penghancuran dantian pada Era 5.
-- Era 6 memberi ruang bagi Qian menikmati dan menjalankan hadiah, serta bagi Luo Tian membangun kecemburuan, kepentingan, dan kesempatan. Era 7 menampung pencurian Manual Inti, pembunuhan Tetua Penjaga Manual, fitnah, proses hukuman, dan penghancuran dantian. Peristiwa ini tidak boleh dipadatkan hanya demi mempertahankan nomor bab lama.
-- Dantian Qian hancur permanen pada Era 7. Ia tidak memulihkannya dan tidak membentuk dantian kedua. Pertemuan dengan Xie San terjadi setelah pelarian; pembangunan Jaringan Simpul Tiga Arus berlangsung pada Era 8 dan memerlukan proses panjang.
+- Era 6 memberi ruang bagi Qian menikmati dan menjalankan hadiah, serta bagi Luo Tian membangun kecemburuan, kepentingan, dan kesempatan. Era 7 (Bab 261–330) menampung pembangunan akses Luo, pencurian Manual Inti, pembunuhan Tetua Penjaga Manual, fitnah, proses hukuman, penghancuran dantian pada Bab 322, pelarian, dan pertemuan awal Xie San pada Bab 330. Rentang ini diperluas menjadi 70 bab agar sebab-akibat tidak dipadatkan.
+- Dantian Qian hancur permanen pada Bab 322. Ia tidak memulihkannya dan tidak membentuk dantian kedua. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330. Era 8 dimulai pada Bab 331; pembangunan Jaringan Simpul Tiga Arus memerlukan proses panjang.
 
 
 ### Kanon Manual Inti dan Penjagaan (Era 6–7)
@@ -385,3 +385,19 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Luo Tian telah mempelajari bagian dasar, tetapi akses ke bagian lanjutan ditunda sampai ia memenuhi penilaian kendali tenaga. Ia menganggap penundaan itu sebagai penghinaan setelah Qian memperoleh akses melalui kemenangan.
 - Tetua Wei Jingshan adalah penjaga Manual Inti. Izin, waktu masuk, bagian yang dibaca, pendamping, dan pengembalian dicatat. Catatan diperiksa berkala dan tidak dapat diubah oleh satu orang.
 - Pada Era 6 belum terjadi pencurian atau pembunuhan. Era 7 harus menunjukkan bagaimana prosedur ketat itu dimanipulasi melalui penyalahgunaan kewenangan, bantuan orang dalam, dan bukti palsu; jangan membuat penjaga mendadak lalai atau catatan hilang tanpa sebab.
+
+
+### Kanon Pengkhianatan dan Kejatuhan Lingjian (Era 7, Bab 261–330)
+
+- Luo Tian lulus penilaian ulang dan memperoleh akses terbatas ke catatan lanjutan Manual Inti. Ia tetap tidak boleh membawa naskah keluar atau menguasainya secara pribadi. Ketidakpuasan terhadap batas akses dan keinginannya memperoleh pengakuan ayah menjadi pendorong pencurian.
+- **Zhao Wenliang** adalah wakil pencatat Balai Urusan Dalam. Ia dapat mengubah salinan administrasi dan mengatur dokumen pemeriksaan, tetapi tidak memegang kunci ruang naskah. Ia membantu Luo karena penyimpangan inventarisnya sendiri diketahui Luo dan ia mengharapkan perlindungan serta kenaikan jabatan.
+- **Peng Lu** adalah kepala regu patroli koridor. Ia pernah menerima uang dari pedagang untuk melonggarkan pemeriksaan barang. Luo memiliki bukti penyimpangan itu dan memaksanya membantu mengalihkan patroli. Peng Lu tidak memegang kunci ruang naskah dan pada awalnya tidak diberi tahu bahwa Luo akan membunuh Wei.
+- Laporan kerusakan penjilidan dibesar-besarkan oleh Zhao. Izin pemeriksaan kondisi naskah sah secara administratif, tetapi alasan dan tujuan sebenarnya dipalsukan. Luo hadir sebagai pengamat berizin, bukan pemegang kewenangan untuk membawa naskah.
+- Wei Jingshan tetap mengawasi pemeriksaan. Ia menghentikan Luo ketika Luo mencoba membuka bagian yang tidak diizinkan dan hendak memanggil penjaga. Luo membunuh Wei ketika aksinya terancam terbongkar, lalu mengambil Manual Inti.
+- Zhao hanya memanipulasi salinan daftar akses. Catatan utama Wei dan daftar pergantian patroli tidak seluruhnya cocok dengan salinan tersebut. Selisih ini adalah celah penyelidikan, bukan bukti otomatis yang langsung mengungkap Luo.
+- Tuduhan terhadap Qian memanfaatkan catatan akses sah Era 6, sesi palsu pada salinan administrasi, kesaksian Peng Lu yang tidak melihat wajah dengan jelas, dan kain seragam murid luar yang tidak unik. Qian tidak pernah meminta izin mencuri atau membawa Manual Inti.
+- Gu Shouyuan dan Han Zhenyu menguji ketidakcocokan waktu, kualitas kesaksian, dan asal catatan. Mereka tidak memiliki kuasa untuk membatalkan keputusan Pemimpin Sekte.
+- Pemimpin Sekte tidak mengatur pencurian sejak awal. Setelah menyadari bukti mengarah kepada putranya, ia memilih membatasi penyelidikan dan mengorbankan Qian demi melindungi Luo, kedudukan keluarga, dan stabilitas Lingjian.
+- Hukuman Qian adalah penghancuran dantian permanen dan pengusiran dari Lingjian. Penghancuran terjadi pada Bab 322. Tidak ada pemulihan dantian lama, dantian kedua, atau teknik qi baru setelahnya.
+- Pedang Eksekusi adalah pedang fisik milik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian. Pedang itu digunakan untuk menghancurkan dantian Qian; ia merebutnya saat melarikan diri pada Bab 324.
+- Qian bertemu Xie San pada Bab 330 setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Pemulihan meridian dan pembangunan Jaringan Simpul Tiga Arus berlangsung di Era 8 mulai Bab 331.
