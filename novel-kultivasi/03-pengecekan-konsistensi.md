@@ -408,3 +408,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pada akhir Bab 410 Qian belum memiliki jaringan penghubung, tidak dapat melepaskan serangan qi, dan belum mampu memakai teknik lama secara normal.
 - [ ] Dantian tetap hancur permanen. Tidak ada dantian kedua.
 - [ ] Usia Qian dan lama perjalanan harus dicatat dalam naskah. Tidak ada romance sebelum dewasa.
+
+
+## 17. Checklist Arc Ketiga Era 8 (Bab 411–450)
+
+- [ ] Simpul pertama diuji dalam gerak dan pertarungan; kapasitas, durasi, waktu aktivasi, dan biaya qi tetap kecil.
+- [ ] Qian tidak langsung menyalurkan qi ke pedang atau seluruh tubuh.
+- [ ] Penggunaan simpul pertama terbaca oleh lawan dan tidak cukup untuk mengalahkan pengguna qi yang lebih kuat.
+- [ ] Konflik Yanshi muncul dari kontrak pengawalan dan perampasan muatan, bukan konspirasi Luo Tian.
+- [ ] Qian kalah atau mundur dari bentrokan langsung dengan Guo Biao; ia selamat melalui taktik, medan, dan bantuan sementara.
+- [ ] Ma Lianyu, Wei Shun, dan Guo Biao memiliki fungsi, pengetahuan, serta batas yang jelas.
+- [ ] Simpul kedua berhasil pada Bab 440 dan simpul ketiga pada Bab 446 setelah percobaan dan pemulihan.
+- [ ] Tiga simpul belum otomatis menjadi jaringan. Hubungan pertama hanya berhasil sebagian pada Bab 449–450.
+- [ ] Pada akhir Bab 450, hanya dua simpul yang memiliki hubungan awal; simpul ketiga belum tersambung.
+- [ ] Qian belum mencapai Lian Luo. Ia masih pada Kai Xuan dengan prototipe jalur penghubung.
+- [ ] Tidak ada dantian kedua, serangan qi jarak jauh, atau pemulihan kemampuan lama.
+- [ ] Lu Wenxiu tidak menjadi guru tetap dan tidak mengetahui struktur bawaan Qian.
+- [ ] Tidak ada romance sebelum Qian dewasa; durasi perjalanan dan usia dicatat.
