@@ -4,9 +4,9 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 ## 1. Status Kanon dan Naskah
 
-- Struktur bab Era 1 sedang dibuka kembali setelah audit dramatik; rancangan fleksibelnya berada di `12-redesain-era1.md`. Era 2 dan Era 3 tetap mengikuti roadmap sementara, tetapi rentang bab Era 1 dapat berubah dan penomoran era berikutnya harus diselaraskan setelah desain Era 1 selesai. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6–8 memisahkan build-up, pengkhianatan, dan kebangkitan Qian.
+- Draf prosa Era 1 terbaru kini memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`. Lima koreksi utama dari audit kesatuan telah diterapkan; audit lanjutan masih berlangsung dan draf belum kanon. Era 2 tetap tertutup sampai pengguna menyetujui Era 1. Era 3 dan seterusnya tetap berupa rancangan revisable yang tidak boleh mengalahkan kebutuhan revisi fondasi.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
-- Naskah prosa Era 1 belum dinyatakan lolos audit. Outline lama Bab 1–35 telah ditarik dari jalur aktif; gunakan redesain fleksibel sebelum menulis ulang prosa.
+- Naskah prosa Era 1 telah membentuk tujuh bab kerja, tetapi belum dinyatakan lolos audit dan belum menjadi kanon. Struktur 35 bab lama telah ditarik dari jalur aktif; gunakan peta adegan `17-peta-urutan-adegan-terperinci-era1.md` dan audit terbaru `32-audit-kesatuan-final-era1-tujuh-bab.md`.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
 
 ## 2. Fakta Kanon Era 1
@@ -19,12 +19,12 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 | Ingatan | Seluruh ingatan hidupnya adalah sebagai budak. Ia tidak mengingat orang tua, keluarga, atau kehidupan sebelumnya. |
 | Penyebab kebencian | Perlakuan kejam dan tidak manusiawi yang dialaminya sebagai budak di Lingjian. Tidak ada pembantaian keluarga, dendam atas kematian orang tua, atau fitnah pengkhianatan keluarga. |
 | Status awal | Budak, bukan murid luar. Tidak memiliki hak mengikuti latihan bela diri resmi. |
-| Kebebasan | Qian tidak langsung melarikan diri. Gu Shouyuan memperjuangkan pembebasan resmi dan penerimaan Qian sebagai murid luar pada akhir Era 1; nomor bab dan mekanisme rinci masih harus ditetapkan. |
+| Kebebasan | Draf tujuh bab berakhir dengan pembebasan permanen oleh Dewan, pencatatan status oleh Balai Urusan Dalam, lalu penilaian terpisah yang menerima Qian sebagai murid luar tingkat rendah dengan pembatasan. Ini status draf, belum kanon. |
 | Dasar bela diri | Diajarkan pekerja tua, mantan pengikut perguruan kecil. Pengetahuannya terbatas pada pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal tenaga. |
 | Bakat pertama | Jaringan Meridian Tiga Arus adalah struktur bawaan yang sangat langka. Pada Era 1 belum dikenali dan hanya boleh ditanam melalui gejala samar respons/aliran qi. |\n| Bakat kedua | Memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Bakat ini terpisah dari struktur meridian. Bukan meniru sempurna secara instan. |
 | Batas bakat | Pengamatan dapat tidak lengkap atau keliru; pemahaman tidak otomatis menjadi kemampuan fisik; tingkat tenaga dalam dan pengalaman membatasi hasil; teknik tersembunyi sulit dibaca; penciptaan teknik memerlukan percobaan dan kegagalan. |
 | Gu Shouyuan | Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Berpengaruh, tetapi bukan pemimpin sekte atau pemegang kuasa mutlak. |
-| Akhir Era 1 | Qian resmi bebas dan menjadi murid luar. Ia menghormati Gu, tetapi belum mempercayai Lingjian sepenuhnya. Nomor bab belum ditetapkan. |
+| Akhir Era 1 | Draf terbaru menutup Era 1 setelah Qian resmi bebas dan diterima sebagai murid luar tingkat rendah dengan pembatasan. Ia menghormati Gu, tetapi tidak memaafkan perlakuan Lingjian dan belum mempercayai sekte sepenuhnya. Draf belum kanon. |
 
 ## 3. Sekte Lingjian
 
@@ -37,11 +37,13 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 ## 4. Struktur Dramatik Era 1
 
-Struktur 35 bab lama tidak lagi aktif. Gunakan [Redesain Dramatik Era 1](./12-redesain-era1.md) sebagai rancangan kerja fleksibel. Unit adegan di dalamnya bukan nomor atau jumlah bab. Setelah desain adegan diuji dan dipilih, penomoran Era 1 serta rentang Era 2 dan seterusnya harus diselaraskan.
+Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tujuh bab di `18-prosa-revisi-era1.md`; urutan dramatiknya dijabarkan dalam `17-peta-urutan-adegan-terperinci-era1.md`. Tujuh bab ini belum kanon dan masih dapat diubah setelah audit bahasa dan kesinambungan.
 
-## 5. Fakta Kanon Era 2
+## 5. Rancangan Era 2 (Tertutup)
 
-- Era 2 dimulai setelah Qian resmi dibebaskan dan diterima sebagai murid luar. Rentang bab fleksibel dan ditentukan oleh kebutuhan alur.
+Era 2 belum boleh dikembangkan atau ditulis sebelum pengguna menyetujui Era 1. Semua rincian di bawah adalah rancangan lama yang dapat diubah, bukan instruksi untuk langsung menulis.
+
+- Era 2 baru dimulai setelah Qian resmi dibebaskan dan diterima sebagai murid luar. Rentang bab fleksibel dan ditentukan oleh kebutuhan alur.
 - Qian baru mempelajari ilmu pedang Lingjian secara resmi setelah pembebasannya pada akhir Era 1. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
 - Qian kalah dalam duel resmi pada Bab 44. Kekalahan itu harus memengaruhi latihan dan pendekatannya.
 - Qian mulai mengembangkan rangkaian tiga langkah pada Bab 54: langkah menyamping, perubahan sudut, dan serangan balasan. Rangkaian ini belum matang dan bukan jurus rahasia.
@@ -71,14 +73,14 @@ Struktur 35 bab lama tidak lagi aktif. Gunakan [Redesain Dramatik Era 1](./12-re
 ## 7. Daftar Cek Setiap Bab
 
 - [ ] Umur, status, nama, rupa, hubungan, dan lokasi tokoh konsisten.
-- [ ] Qian tetap berstatus budak sampai pembebasan resmi pada akhir Era 1; nomor bab belum ditetapkan.
+- [ ] Dalam draf saat ini, Qian tetap berstatus budak sampai keputusan pembebasan Dewan pada Bab 7; jika struktur bab berubah, semua rujukan status harus diperbarui.
 - [ ] Qian tidak mengikuti latihan resmi sebelum menjadi murid luar; latihan awalnya berasal dari pekerja tua dan pengamatan diam-diam.
 - [ ] Tidak ada ingatan tentang keluarga, orang tua, pembantaian keluarga, atau dendam keluarga.
 - [ ] Bakat Qian diperlihatkan melalui pengamatan, percobaan, kegagalan, adaptasi, dan hasil; tidak ada peniruan sempurna instan.
 - [ ] Pekerja tua tetap memiliki pengetahuan dasar, bukan rahasia sebagai pendekar besar.
 - [ ] Gu Shouyuan bertindak sesuai pengaruh dan batas kewenangannya.
 - [ ] Tidak semua anggota Lingjian digambarkan jahat.
-- [ ] Kebebasan Qian terjadi melalui keputusan resmi, bukan pelarian.
+- [ ] Kebebasan Qian terjadi melalui keputusan resmi Dewan, dicatat Balai Urusan Dalam, bukan melalui pelarian.
 - [ ] Pada Era 2, Qian belajar ilmu pedang resmi secara bertahap dan tidak langsung menjadi ahli.
 - [ ] Kekalahan Bab 44 berpengaruh nyata terhadap latihan dan keputusan Qian.
 - [ ] Rangkaian tiga langkah tetap belum matang dan dapat dipatahkan lawan.
@@ -224,7 +226,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Unsur martial arts fantasy hadir sejak awal, tetapi Qian tidak mengetahui nama atau rahasia teknik hanya dari melihat.
 - [ ] Gu Shouyuan mengetahui bakat Qian melalui laporan yang jelas dan pengujian langsung; ia tidak menyelesaikan konflik sendirian.
 - [ ] Mekanisme pembebasan budak dan penerimaan murid luar dijelaskan secara masuk akal tanpa prosedur bertele-tele.
-- [ ] Akhir Era 1 mempertahankan pembebasan Qian dan penerimaan sebagai murid luar, tetapi nomor bab ditetapkan hanya setelah struktur final dipilih.
+- [ ] Draf Era 1 saat ini berakhir pada Bab 7: pembebasan resmi dan penerimaan terpisah sebagai murid luar tingkat rendah dengan pembatasan. Jangan membuka Era 2 sebelum pengguna menyetujui hasil audit.
 
 
 ## Pemeriksaan tambahan Era 1 setelah uji kelayakan
@@ -237,3 +239,14 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Gu menerima laporan karena insiden menyentuh ketertiban area pengajaran dan perilaku murid; ia tidak datang secara kebetulan.
 - [ ] Pembebasan dipertimbangkan sebagai kepentingan jangka panjang sekte dan rekomendasi Gu, bukan hadiah belas kasihan.
 - [ ] Rincian sebab-akibat mengikuti dokumen `13-uji-kelayakan-era1.md` jika ada ringkasan lama yang lebih umum.
+
+
+## 14. Benang Terbuka Setelah Draf Tujuh Bab Era 1
+
+- [ ] Perkara disiplin Ma Zhen belum memperoleh putusan akhir. Setelah Qian bebas, Ma Zhen tidak boleh lagi memiliki kuasa atas Qian sebagai budak. Jika ia muncul kembali, kedudukan dan kewenangannya harus sesuai hasil pemeriksaan yang kelak ditetapkan.
+- [ ] Murid luar yang menyerang Qian telah dilaporkan kepada Balai Pengajaran. Identitasnya belum ditetapkan dalam prosa; jangan membuatnya muncul kembali atau menjadi rival berulang sebelum identitas, alasan, dan hasil pemeriksaan disiapkan.
+- [ ] Deng Shun masih pekerja. Masa percobaannya di bagian perbaikan belum menjadi penempatan permanen; lututnya belum pulih sepenuhnya.
+- [ ] Qian diterima sebagai murid luar tingkat rendah. Ia belum menguasai ilmu pedang, belum dapat mengendalikan qi, belum memiliki teknik bernama, dan telapak kanan masih membatasi genggaman.
+- [ ] Bakat pengamatan Qian telah menunjukkan pola dan batas, tetapi belum menghasilkan teknik pribadi. Pengembangan berikutnya harus melalui pengalaman, percobaan, kesalahan, dan konsekuensi.
+- [ ] Penutup Era 1 tidak berarti Qian memaafkan Lingjian, mencintai sekte, atau ingin menjadi yang terkuat.
+- [ ] Audit terbaru dan daftar kelemahan tersisa terdapat di `32-audit-kesatuan-final-era1-tujuh-bab.md`. Draf belum kanon dan Era 2 tetap tertutup.
