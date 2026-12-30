@@ -4,7 +4,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 
 ## 1. Status Kanon dan Naskah
 
-- Era 1 Bab 1–35, Era 2 Bab 36–75, Era 3 Bab 76–120, dan Era 4 Bab 121–180 telah memiliki outline bab kanon di roadmap. Era 5 Bab 181–210 telah memiliki arah kanon, tetapi rincian bab lengkap masih perlu disusun.
+- Era 1 Bab 1–35, Era 2 Bab 36–75, Era 3 Bab 76–120, dan Era 4 Bab 121–180 telah memiliki outline bab kanon di roadmap. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6–8 memisahkan build-up, pengkhianatan, dan kebangkitan Qian.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
 - Bab 2–35 belum ditulis ulang sebagai naskah. Roadmap kanon menjadi panduan penulisan.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
@@ -92,7 +92,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 ## 6. Fakta Lanjutan yang Tetap Berlaku
 
 - Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
-- Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–210.
+- Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–220.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
 - Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
 - Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang: Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, serta Sanliu Tongtian; rincian ada di dokumen sistem kultivasi.
@@ -123,7 +123,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - [ ] Hasil pertarungan bervariasi; kemenangan Qian memiliki dasar dan konsekuensi, sedangkan kekalahan mengubah pendekatannya.
 - [ ] Perkembangan teknik pribadi Qian melalui pengamatan, adaptasi, percobaan, kegagalan, dan pengujian.
 - [ ] Tokoh pendamping memiliki tujuan sendiri dan tidak otomatis menjadi sekutu setia.
-- [ ] Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–210; rincian bab dan seleksi harus disusun sebelum penulisan.
+- [ ] Turnamen Tujuh Sekte berlangsung pada Era 5, Bab 181–220; outline rinci telah disusun, termasuk enam pertandingan Qian.
 - [ ] Pertarungan memiliki koreografi, taktik, bahaya, dan akibat yang jelas.
 - [ ] Fantasi bela diri tidak dikecilkan demi realisme sehari-hari.
 - [ ] Cedera ditangani melalui sistem tabib dan pemulihan fantasi.
