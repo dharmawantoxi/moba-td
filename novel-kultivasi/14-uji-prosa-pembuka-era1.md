@@ -1,6 +1,6 @@
 # Prosa Pembuka Era 1 — Langit Kedua
 
-> **Status: draf bab hasil penyusunan, belum menjadi naskah kanon.** Sembilan adegan uji telah disusun menjadi lima bab berdasarkan perkembangan konflik dan titik jeda dramatik. Pembagian ini tetap bersifat kerja; panjang dan batas bab dapat berubah jika kebutuhan cerita menuntutnya. Draf telah melalui penyuntingan bahasa dan kesinambungan; persetujuan pengguna masih diperlukan sebelum kanonisasi. Acuan struktur tetap `12-redesain-era1.md` dan `13-uji-kelayakan-era1.md`.
+> **Status: prototipe prosa, belum menjadi naskah kanon atau bentuk final Era 1.** Sembilan adegan uji pernah disusun menjadi lima bab untuk membuktikan alur dasar. Audit struktural terbaru menemukan pemadatan dramatik yang terlalu besar; batas dan urutan bab lama tidak mengikat. Naskah ini dipertahankan sebagai bahan adegan dan sumber prosa yang dapat dipilih, ditulis ulang, dipindahkan, atau dihapus. Acuan revisi terbaru: 16-audit-kritis-dan-redesain-struktural-era1.md.
 
 ## Bab 1 — Jatah dan Kesalahan
 
