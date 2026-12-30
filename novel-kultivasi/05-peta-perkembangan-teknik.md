@@ -85,7 +85,7 @@ Dokumen ini mengatur urutan perkembangan teknik Chen Qian dari Era 1 hingga fase
 
 **Pembedaan teknik ritme Era 3–4:** Tiga Langkah Pemutus Irama adalah rangkaian taktis adaptif yang menguji respons, mengubah sudut/tempo, lalu memanfaatkan celah; ia dapat dihentikan atau diubah. Langkah Patah Irama adalah pola gerak kaki yang mengubah panjang langkah, jeda, dan arah pijakan untuk mengatur jarak serta waktu masuk-keluar. Keduanya saling mendukung, tetapi bukan teknik yang sama dan tidak boleh dipertukarkan namanya.
 
-## Era 5 — Turnamen Tujuh Sekte (Bab 181–210)
+## Era 5 — Turnamen Tujuh Sekte (Bab 181–220)
 
 **Status:** turnamen dan kemenangan final Qian atas Shen Qingyuan sudah menjadi ketetapan. Detail teknik yang dipakai dalam setiap pertandingan belum dikunci.
 
@@ -97,7 +97,7 @@ Perkembangan yang dituju:
 - Kemenangan atas Shen Qingyuan harus berasal dari gabungan teknik, keputusan, pengalaman, dan keadaan duel, bukan satu jurus baru yang mendadak lebih kuat.
 - Turnamen menguji dan memperlihatkan batas kemampuan Qian; tidak menyelesaikan seluruh perkembangan bela dirinya.
 
-**Hasil Era 5:** reputasi meningkat, teknik yang sudah ada teruji di hadapan pendekar berbagai aliran, dan konflik Luo Tian dipicu oleh kemenangan Qian. Setelah turnamen, pengkhianatan dan penghancuran dantian mengubah seluruh dasar kultivasinya.
+**Hasil Era 5:** reputasi meningkat, teknik yang sudah ada teruji di hadapan pendekar berbagai aliran, dan Luo Tian baru mulai memperhatikan Qian setelah final. Pengkhianatan dan penghancuran dantian tidak terjadi dalam era ini; keduanya dipisahkan ke Era 6 dan Era 7 agar memiliki pembangunan sebab-akibat.
 
 ---
 
@@ -390,3 +390,19 @@ Outline Era 4 kini menetapkan titik pengujian berikut. Penempatan ini tidak bera
 - Qian tidak menguasai kipas, busur, tongkat, tombak, atau rantai hanya karena menghadapinya. Ia mengambil prinsip umum yang bisa diuji pada kemampuan sendiri.
 - Tiga Langkah Pemutus Irama tetap memiliki kelemahan. Pei Zhaolin menunjukkan bahwa lawan yang membaca kebiasaan Qian dapat memotong rangkaiannya.
 - Tidak ada pelepasan qi eksternal tingkat tinggi yang muncul tanpa syarat kultivasi umum yang sesuai.
+
+
+### Hasil pertandingan dan batas teknik Era 5
+
+- **Lin Qiaoyin:** rantai berbobot menguji penguasaan jarak. Qian menang dengan memanfaatkan jeda kembalinya rantai, bukan menangkapnya.
+- **Zhao Tuo:** tongkat panjang menguji garis tengah dan batas gelanggang. Qian menang dengan perubahan arah, tetapi bahunya memar.
+- **Wei Shuang:** dua bilah pendek menguji perubahan irama. Qian membatalkan rangkaian yang telah dibaca lawan dan menerima luka sayat.
+- **Zhou Yiran:** dasar telapak dan pijakan Batu Sela menguji kestabilan tubuh. Qian menang melalui perubahan sudut; ia tidak memperoleh atau menyalin teknik perguruan.
+- **Guo Yanchuan:** tombak Canghe menguji jarak dan jalur masuk. Qian menang dengan perubahan panjang langkah dan waktu masuk.
+- **Shen Qingyuan:** pedang klan menguji kendali garis tengah dan kemampuan membaca kebiasaan. Qian menang tipis dengan mengubah rencana setelah pola awalnya dibaca.
+
+Tidak ada teknik baru yang otomatis mengalahkan seluruh lawan. Tiga Langkah Pemutus Irama, Langkah Patah Irama, Pertahanan Alih Arus, dan Pedang Arus Bersilang tetap memiliki keterbatasan. Qian tidak mencapai Hua Jin hanya karena turnamen; pelepasan qi eksternal tetap mengikuti syarat kultivasi yang telah ditetapkan.
+
+### Perubahan pascaturnamen
+
+Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konflik pribadi Luo Tian. Era 7 menampung pencurian, pembunuhan, fitnah, penghancuran dantian, dan pelarian. Teknik pascadantian serta Jaringan Simpul Tiga Arus tidak boleh muncul sebelum dantian dihancurkan permanen.
