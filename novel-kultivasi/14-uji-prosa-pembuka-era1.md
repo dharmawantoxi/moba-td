@@ -845,7 +845,7 @@ Ia meminta pelayan memanggil petugas Balai Urusan Dalam yang menangani laporan k
 
 * * *
 
-Gu meminta petugas Balai Urusan Dalam, Duan Rui, memeriksa kereta dan meminta keterangan para pekerja. Duan Rui, pria berusia sekitar lima puluh tahun dengan tubuh pendek, rambut tipis yang mulai memutih, dan noda tinta di jari telunjuk, menerima laporan kecelakaan serta catatan pemindahan kerja Qian. Ia bersedia memeriksa bukti, tetapi tidak menjanjikan hasil tertentu.
+Petugas Balai Urusan Dalam yang dipanggil Gu bernama Duan Rui. Pria berusia sekitar lima puluh tahun itu bertubuh pendek, rambutnya tipis dan mulai memutih, dengan noda tinta di jari telunjuk. Ia datang membawa laporan kecelakaan serta catatan pemindahan kerja Qian. Gu memintanya memeriksa kereta dan meminta keterangan para pekerja; Duan Rui bersedia, tetapi tidak menjanjikan hasil tertentu.
 
 Pemeriksaan dilakukan di gudang pada pagi berikutnya. Gu tidak ikut datang. Ia hanya mengirim permintaan agar bagian tali yang masih terikat pada kereta tidak dibuang sebelum diperiksa.
 
