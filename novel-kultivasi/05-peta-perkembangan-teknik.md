@@ -351,7 +351,7 @@ Tabel berikut membedakan kapan teknik boleh muncul dari kapan teknik layak diseb
 | Penjagaan Simpul | Kai Xuan | Uji distribusi qi lokal dan kegagalan jalur | Penguatan lokal sesuai simpul stabil |
 | Langkah Pindah Arus | Fen Zhi atau setelahnya | Uji dorongan, pendaratan, dan perpindahan jalur | Qinggong berbasis distribusi cabang |
 | Tebasan Berlapis | Percobaan Era 5 jika syarat qi cukup; jika tidak, ditunda | Uji jeda dan pelepasan kedua | Versi jaringan silang pada Jiao Mai+ |
-| Jaring Tiga Arus | Jiao Mai | Uji kestabilan dan risiko gangguan ant jalur | Pola pertahanan lebih stabil pada Zhou Luo+ |
+| Jaring Tiga Arus | Jiao Mai | Uji kestabilan dan risiko gangguan antarjalur | Pola pertahanan lebih stabil pada Zhou Luo+ |
 | Hantaman Arus | Setelah pelepasan qi eksternal tersedia | Uji jarak, kepadatan, dan lintasan | Serangan jarak menengah sesuai tingkat kultivasi |
 | Tebasan Pelepas Arus | Setelah pelepasan qi melalui bilah tersedia | Uji sudut, waktu, dan daya setelah lepas | Tebasan eksternal sesuai tingkat kultivasi |
 | Lintasan Tanpa Jejak | Zhou Luo atau lebih matang, jika tubuh dan tingkat umum mendukung | Uji lintasan, momentum, dan medan | Qinggong tingkat tinggi |
