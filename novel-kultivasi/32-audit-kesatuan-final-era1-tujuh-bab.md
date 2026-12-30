@@ -1,6 +1,6 @@
 # Audit Kesatuan Draf Era 1 — Tujuh Bab, Revisi Kedua
 
-> **Status: audit editorial internal atas versi terbaru; belum diuji pembaca manusia dan belum kanon.** Audit ini tidak menyatakan naskah sempurna atau masterpiece. Tujuannya mengidentifikasi apa yang telah berhasil, apa yang masih lemah, dan gerbang yang harus dilewati sebelum pengguna diminta menyetujui Era 1.
+> **Status: snapshot audit kesatuan sebelum putusan pembaca internal.** Era 1 kemudian lulus pembacaan internal model sebagai pembaca; putusan terbaru tercatat dalam `37-putusan-pembaca-era1-dan-pembukaan-era2.md`. Audit ini tidak menyatakan naskah sempurna atau masterpiece.
 
 ## 1. Putusan utama
 
@@ -128,4 +128,4 @@ Penyuntingan terbaru menghapus pengulangan deliberasi Gu–Han di Bab 6, memperj
 
 ## 10. Pembaruan hitungan setelah penyuntingan bahasa akhir
 
-Hitungan terbaru pada `18-prosa-revisi-era1.md`: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.760; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.313 kata berdasarkan pemisahan spasi. Perubahan bahasa tidak mengubah urutan adegan atau hasil keputusan akhir. Bab 2 tetap sedikit di atas panduan 3.000 kata; pemotongan tambahan hanya dilakukan jika ditemukan pengulangan yang mengganggu, bukan untuk mengejar angka.
+Hitungan terbaru pada `18-prosa-revisi-era1.md`: Bab 1 2.385; Bab 2 3.133; Bab 3 2.783; Bab 4 2.768; Bab 5 2.405; Bab 6 2.265; Bab 7 2.582. Total 18.321 kata berdasarkan pemisahan spasi. Perubahan bahasa tidak mengubah urutan adegan atau hasil keputusan akhir. Bab 2 tetap sedikit di atas panduan 3.000 kata; pemotongan tambahan hanya dilakukan jika ditemukan pengulangan yang mengganggu, bukan untuk mengejar angka.
