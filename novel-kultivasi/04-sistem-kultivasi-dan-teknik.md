@@ -1,5 +1,7 @@
 # Sistem Kultivasi dan Identitas Bela Diri Chen Qian
 
+> **Status revisable:** sistem, jenjang, jumlah simpul, nama teknik, batas kemampuan, dan kronologi perkembangan adalah rancangan kerja. Jangan memaksa plot mengikuti sistem. Sistem boleh disederhanakan, diubah, atau dibangun ulang bila justru membuat pertarungan repetitif atau perkembangan Qian terasa seperti menaikkan level.
+
 Dokumen pendamping kanon untuk Bible *Langit Kedua*. Ketetapan di sini berlaku sejak Era 1 sampai fase Xianxia. Jika ada draf bab atau rancangan lama yang bertentangan, dokumen ini bersama Bible terbaru menjadi acuan. Nama beberapa teknik merupakan nama kerja yang dapat dipoles tanpa mengubah prinsip dan fungsi yang telah disepakati.
 
 ---
