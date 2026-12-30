@@ -481,3 +481,174 @@ Qian kembali memilah kayu. Ia masih harus menghadapi pemindahan tugas, luka di b
 Itu belum cukup untuk membebaskannya.
 
 Tetapi untuk pertama kalinya, Ma Zhen tidak sepenuhnya mengendalikan apa yang akan dikatakan semua orang.
+
+
+---
+
+## Adegan lanjutan: Halaman Latihan
+
+Dua hari setelah pemukulan itu, Ma Zhen mengirim Qian kembali ke halaman latihan.
+
+Bukan untuk bekerja bersama kelompok lama. Qian diperintahkan mengangkut penyangga kayu dan papan sasaran dari gudang belakang ke sisi timur halaman. Bahu kirinya masih bengkak. Rusuk kanannya terasa sakit setiap kali ia menarik napas terlalu dalam. Ma Zhen tahu keadaan itu, tetapi justru karena itulah ia memilih pekerjaan yang harus dilakukan dengan mengangkat dan membawa beban.
+
+Pekerja tua ikut dalam kelompok tersebut. Ia membawa dua batang penyangga di bahunya, sedangkan Qian mendorong kereta kecil berisi papan.
+
+Halaman latihan sedang digunakan oleh murid luar. Beberapa sasaran kayu telah dipasang di sisi utara. Di tengah lapangan, seorang pemuda berjubah biru muda berlatih pedang di bawah pengawasan seorang instruktur. Tubuhnya tinggi dan ramping, rambutnya diikat dengan pita hitam, dan sebuah bekas luka kecil tampak di dagu. Gerakannya teratur. Setiap tebasan berhenti tepat di depan sasaran sebelum pedangnya kembali ke posisi awal.
+
+Qian tidak mengenal namanya. Ia hanya tahu pemuda itu murid luar dari tanda kain di lengan bajunya.
+
+Kelompok pekerja menunggu di tepi lapangan sampai latihan selesai. Namun, salah satu penyangga yang dibawa Qian patah ketika kereta melewati sambungan batu. Papan sasaran miring dan menutup sebagian jalur latihan.
+
+Pemuda itu menghentikan gerakan.
+
+“Siapa yang membawa perlengkapan ke sini?”
+
+Pengawas kerja yang mendampingi mereka segera membungkuk. “Kami diperintahkan mengganti penyangga yang rusak, Tuan.”
+
+“Latihan belum selesai.”
+
+“Kami akan segera memindahkannya.”
+
+Pemuda itu menunjuk papan yang miring. “Kalau begitu, jangan menghalangi jalur.”
+
+Qian dan pekerja tua mengangkat papan dari sisi berlawanan. Bahu Qian berdenyut ketika ia menahan beratnya. Pekerja tua mengubah pijakan agar beban tidak jatuh ke kaki mereka.
+
+Mereka hampir berhasil menyingkirkan papan ketika seorang pekerja muda di belakang tersandung kereta. Batang penyangga yang dibawanya terlepas dan jatuh ke jalur latihan.
+
+Pemuda berjubah biru melangkah mundur. Ujung batang itu menyentuh sepatunya.
+
+Wajahnya berubah.
+
+“Kalian bahkan tidak bisa membawa kayu tanpa mengganggu latihan?”
+
+Pekerja muda itu segera berlutut. “Maaf, Tuan.”
+
+Pemuda tersebut mengayunkan sisi pedangnya. Punggung bilah menghantam bahu pekerja itu hingga ia terjatuh. Batang kayu berguling menjauh.
+
+“Berdiri. Ambil barangmu.”
+
+Pekerja muda itu berusaha bangkit, tetapi tangannya gemetar. Pekerja tua meletakkan penyangga yang dibawanya dan bergerak untuk membantu.
+
+“Jangan sentuh dia,” kata pemuda itu.
+
+Pekerja tua berhenti.
+
+“Dia sudah meminta maaf,” katanya.
+
+Pemuda itu memandangnya. “Kamu juga ingin mengajari saya cara mengatur latihan?”
+
+“Tidak. Dia tidak sengaja menjatuhkan kayu.”
+
+“Kalau begitu, pastikan dia tidak melakukannya lagi.”
+
+Pemuda itu mengangkat pedang. Pekerja tua masih berdiri di antara dirinya dan pekerja muda yang jatuh.
+
+Qian melihat jarak di antara keduanya. Pemuda itu memiliki ruang untuk mengayunkan pedang. Pekerja tua tidak memiliki pijakan yang baik, dan satu pukulan lagi dapat membuatnya jatuh menimpa batang kayu.
+
+Qian melepaskan kereta.
+
+“Dia sudah jatuh,” katanya.
+
+Pemuda itu menoleh. “Apa katamu?”
+
+“Barangnya sudah saya ambil. Dia tidak akan menghalangi latihan lagi.”
+
+“Siapa yang bertanya kepadamu?”
+
+Qian tidak menjawab. Ia bergerak ke samping, mengambil batang kayu yang jatuh, lalu meletakkannya di belakang kereta. Ia tidak mendekati pemuda itu. Ia hanya ingin mengeluarkan pekerja tua dari jalur pedang.
+
+Namun pemuda tersebut menganggap gerakan itu sebagai pembangkangan.
+
+“Berhenti.”
+
+Qian berhenti.
+
+“Berlutut dan minta maaf.”
+
+Qian melihat pekerja tua. Lelaki itu memberi isyarat kecil agar ia tidak melanjutkan.
+
+Qian menundukkan kepala secukupnya. “Kami akan segera membersihkan jalur.”
+
+“Saya menyuruhmu berlutut.”
+
+Pemuda itu maju. Qian mundur satu langkah, tetapi tidak cukup cepat. Pedang kayu menghantam sisi lengan kanannya. Rasa sakit menjalar sampai pergelangan. Qian terhuyung dan menjatuhkan batang penyangga.
+
+Pemuda itu tidak memberi kesempatan untuk bangkit. Ia menusukkan pedang ke arah dada Qian. Qian memiringkan tubuh. Ujung pedang melewati pakaian, tetapi pukulan berikutnya menghantam perutnya.
+
+Qian terlipat. Udara keluar dari paru-parunya.
+
+Ia jatuh pada satu lutut. Pemuda itu berdiri di depannya dengan pedang terangkat.
+
+Qian melihat kaki depan lawannya menapak kuat, sementara bahu kanannya bergerak lebih dahulu sebelum tusukan berikutnya. Ia mencoba bergeser ke sisi luar, tetapi tubuhnya terlambat merespons. Bahu yang cedera membuat gerakannya pendek. Pedang kayu menghantam punggungnya.
+
+Ia jatuh telungkup.
+
+“Jangan bergerak,” kata pemuda itu.
+
+Qian menahan tubuhnya dengan tangan kanan. Ia mencoba bangkit, tetapi tendangan mengenai rusuknya. Rasa sakit membuat pandangannya sesaat kabur.
+
+Pekerja tua bergerak maju. Dua pekerja lain menahannya.
+
+“Cukup, Tuan,” kata pengawas kerja. “Mereka hanya pekerja yang menjalankan perintah.”
+
+Pemuda itu mengarahkan pedang ke wajah Qian. “Kalau dia mengganggu latihan lagi, saya akan membuatnya tidak bisa bekerja.”
+
+Qian mengangkat mata. Ia masih memperhatikan posisi kaki pemuda itu, tetapi kini ia tidak memiliki ruang untuk mencoba apa pun. Perbedaan kemampuan mereka terlalu besar. Ia bahkan tidak sanggup berdiri dengan benar.
+
+Suara seorang instruktur terdengar dari tepi lapangan.
+
+“Cukup. Kembali ke tempat latihanmu.”
+
+Pemuda berjubah biru menoleh. Instruktur itu seorang pria paruh baya berjubah abu-abu, dengan rambut disanggul sederhana. Ia tidak berteriak, tetapi pemuda tersebut menurunkan pedangnya.
+
+“Dia menghalangi jalur latihan,” kata pemuda itu.
+
+“Saya melihat apa yang terjadi. Kamu sudah memukulnya setelah dia mundur.”
+
+Pemuda itu mengatupkan rahang. “Dia membantah perintah.”
+
+“Dia pekerja. Urusan disiplin pekerja bukan wewenangmu.”
+
+Instruktur itu memberi isyarat kepada pengawas kerja untuk membawa para pekerja keluar dari lapangan. Ia tidak memuji Qian atau menanyakan kemampuannya. Perhatiannya kembali kepada murid yang sedang berlatih.
+
+Qian dibantu pekerja tua untuk berdiri. Kakinya gemetar. Ia tidak mampu menegakkan tubuh sepenuhnya.
+
+Saat mereka mengangkat kereta, instruktur itu berkata kepada pengawas kerja, “Laporkan kejadian ini kepada Balai Urusan Dalam. Saya juga akan menyampaikan laporan tentang tindakan murid tersebut.”
+
+Qian tidak mendengar jawaban pengawas. Ia hanya melihat pemuda berjubah biru kembali ke posisi awal, lalu mengulang gerakan pedangnya seolah kejadian tadi telah selesai.
+
+Di luar halaman, pekerja tua menahan lengan Qian agar ia tidak jatuh.
+
+“Kamu tidak perlu melakukan itu,” katanya.
+
+“Dia akan memukulmu.”
+
+“Dia sudah memukulmu.”
+
+Qian tidak membantah. Ia merasakan sakit pada rusuk dan perut. Setiap langkah membuat napasnya pendek.
+
+“Saya tidak bisa membiarkan dia memukulmu lagi,” katanya.
+
+Pekerja tua menatapnya, tetapi tidak memberi pujian. “Kalau begitu, lain kali pastikan kamu masih bisa berdiri setelahnya.”
+
+Qian mengingat gerakan pemuda itu. Kaki depan yang menahan tubuh, bahu yang bergerak sebelum pedang, dan perubahan arah serangan setelah lawan mundur. Ia bisa mengingat urutannya. Ia bahkan dapat menunjukkan bagian ketika pemuda itu memindahkan berat tubuh sebelum menusuk.
+
+Namun ia tidak mampu menahan satu serangan pun.
+
+Ia tidak tahu nama jurus pemuda itu. Ia juga tidak tahu bagaimana tenaga dialirkan ke pedang kayu tersebut. Yang ia pahami hanya gerakan yang terlihat, dan pemahaman itu tidak membuat tubuhnya lebih cepat atau lebih kuat.
+
+Ketika mereka tiba di gudang, seorang petugas menyuruh Qian menunggu pemeriksaan tabib sekte sebelum kembali bekerja. Pengawas kerja tidak membantah. Insiden itu telah disaksikan instruktur Balai Pengajaran dan tidak bisa begitu saja ditutup sebagai pertengkaran pekerja.
+
+Qian duduk di lantai dengan punggung bersandar pada dinding. Pekerja tua berdiri tidak jauh darinya.
+
+Ia telah kehilangan potongan tali, dipindahkan dari kelompok kerja, dipukul Ma Zhen, lalu dipukul lagi oleh seorang murid luar yang bahkan tidak mengetahui namanya.
+
+Ia belum mendapatkan kebebasan. Ia bahkan belum memiliki kemampuan untuk melindungi dirinya sendiri.
+
+Tetapi ia mengingat setiap gerakan yang membuatnya jatuh.
+
+Di halaman latihan, instruktur berjubah abu-abu menyelesaikan laporannya. Ia menambahkan satu hal yang tidak tercantum dalam laporan pengawas kerja: sebelum terkena pukulan pertama, pekerja bernama Chen Qian sempat mengubah pijakan untuk menghindari tusukan, meski tubuhnya tidak cukup cepat untuk menyelesaikan gerakan itu.
+
+Laporan tersebut dikirim ke Balai Pengajaran bersama laporan pelanggaran murid luar.
+
+Nama Chen Qian kini tercatat dalam dua perkara yang berbeda.
