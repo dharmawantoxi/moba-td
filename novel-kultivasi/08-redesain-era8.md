@@ -122,10 +122,17 @@ Mekanisme rinci telah dikembangkan dalam [dokumen Sirkulasi Pascadantian dan Kon
 
 ## 12. Konflik Jianghu Pertama: Sumpah Batu Hitam
 
-Rancangan konflik aktif pertama berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai menjadi pengawas pertukaran tawanan. Kedua kelompok sama-sama menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian. Gu Yan, mantan anggota Beiting dan saksi yang juga memiliki kesalahan, menjadi pusat perebutan kesaksian. Jia Mo menjual identitas sementara kepada Qian, lalu membocorkan keberadaannya. Qian berpapasan dengan Gu Yan saat keduanya melarikan diri dari pengejar.
+Rancangan konflik aktif pertama berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai mengawasi pertukaran tawanan. Kedua kelompok sama-sama menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian. Jia Mo menempatkan Qian dan Gu Yan di rumah aman yang sama, lalu menjual lokasi mereka kepada pembeli berbeda. Keduanya melarikan diri melalui saluran air dan membuat kesepakatan sementara. Pertemuan mereka bukan kebetulan.
 
 Qian terlibat demi kepentingannya sendiri. Klan Wen ingin kesaksian menyalahkan Beiting; He Zhen dari Beiting ingin menggunakan saksi untuk menekan Klan Wen meski ia menyembunyikan dosa pihaknya sendiri; Zhu Ke dari Balai Sumpah lebih mengutamakan kelangsungan gencatan senjata daripada kebenaran; Jia Mo menjual informasi ke lebih dari satu pihak. Qian harus menilai tawaran dan motif berdasarkan apa yang ia lihat dan cari tahu, bukan pengetahuan mendadak.
 
-Arah akhir yang disarankan: Qian menggagalkan penyerahan Gu Yan setelah menyadari bahwa ia sendiri akan dijadikan kambing hitam. Ia menggunakan kekacauan untuk keluar, tidak menyelamatkan semua orang, dan tidak mengungkap seluruh kebenaran. Gencatan senjata menjadi rapuh atau runtuh; Qian memperoleh jalan keluar tetapi menambah musuh dan rumor buruk. Tidak ada kenaikan kultivasi yang diwajibkan dalam konflik ini.
+Arah akhir yang disarankan: Qian menolak menjadi kambing hitam dan memanfaatkan kekacauan untuk keluar. Ia membunuh seorang penjaga yang menghalangi jalannya; Gu Yan melarikan diri melalui jalur lain. Qian gagal memperoleh identitas resmi dan tanda lintas, tetap menjadi buronan, dan menghadapi tuduhan pembunuhan yang memiliki dasar sebagian. Zhu Ke menyalahkan Qian demi melindungi wibawa Balai Sumpah. Tidak ada kenaikan kultivasi dalam konflik ini.
 
 Nama, peristiwa, dan akhir konflik masih dapat direvisi setelah diuji; jangan menulis outline bab sebelum sebab-akibat dan kepentingan masing-masing pihak matang.
+
+
+### Revisi Operasional Setelah Uji Adegan
+
+Rantai sebab-akibat, urutan transaksi, dan set-piece pertarungan terbaru mengikuti Bagian III dokumen `09-sirkulasi-dan-konflik-jianghu.md`. Jia Mo sengaja menempatkan Qian dan Gu Yan di rumah aman yang sama lalu menjual lokasi mereka; bukan pertemuan kebetulan. Qian menawarkan lokasi Gu Yan demi jalur keluar, kemudian menolak menjadi kambing hitam ketika mengetahui rencana pembungkaman. Ia membunuh seorang penjaga saat melarikan diri, Gu Yan lolos melalui jalur lain, dan Qian gagal memperoleh identitas serta tanda lintas. Konflik tidak memberi kemajuan kultivasi.
+
+Sirkulasi Tanpa Pusat juga telah diuji dengan delapan situasi: penyerapan tanpa putaran, pemetaan jalur, putaran saat diam, gerak, pengalihan satu cabang, gangguan pertarungan, pembagian arus, dan lingkungan miskin/kaya qi. Gunakan hasil dan batas yang tercatat di Bagian III dokumen sistem; jangan langsung menulis Qian mampu bertarung dengan qi.
