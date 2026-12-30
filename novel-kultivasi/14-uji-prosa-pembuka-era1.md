@@ -1180,29 +1180,7 @@ Han menatap catatannya. “Apa yang dia ajarkan?”
 
 Han tidak bertanya lagi.
 
-Setelah istirahat singkat, Han menguji pengaturan napas para calon murid. Ia memperagakan pola sederhana: menarik napas tanpa mengangkat bahu, menahannya sebentar, lalu mengembuskannya secara teratur sambil menjaga posisi tubuh. Tidak ada tenaga dalam yang dikeluarkan dan tidak ada aliran qi yang diperintahkan.
-
-Qian mengikuti. Pada tarikan kedua, napasnya tersendat karena rusuk yang cedera. Ia mengurangi kedalaman tarikan dan menyesuaikan hitungan. Hasilnya tidak sempurna, tetapi iramanya kembali stabil.
-
-“Siapa yang mengajarimu?” tanya Han.
-
-“Seorang pekerja tua.”
-
-“Dia murid Lingjian?”
-
-“Saya tidak tahu. Dia tidak pernah mengatakan begitu.”
-
-Han menatap catatannya. “Apa yang dia ajarkan?”
-
-“Cara berdiri, mengangkat beban, dan mengatur napas supaya tenaga tidak cepat habis.”
-
-“Pernah dia mengajarimu mengalirkan tenaga dalam?”
-
-“Tidak.”
-
-Han tidak bertanya lagi.
-
-Setelah itu, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
+Setelah istirahat singkat, para calon murid diminta mengamati rangkaian gerak dasar yang diperagakan seorang asisten instruktur. Rangkaian itu terdiri dari tiga perpindahan pijakan, satu gerakan menghindar, dan satu gerakan tangan untuk menjaga garis tengah tubuh. Gerakannya sederhana dan tidak memakai nama teknik khusus.
 
 Asisten memperagakannya dua kali. Para calon murid diminta mengulang urutannya.
 
