@@ -1795,3 +1795,211 @@ Untuk sementara, ia hanya memperoleh kendali yang sedikit lebih baik atas napas 
 Itu belum cukup untuk menghadapi lawan.
 
 Namun, setidaknya ia tidak lagi menganggap napas dan gerak sebagai dua hal yang dapat disatukan hanya dengan menghafal urutan. Keduanya harus dijaga bersama, dan satu kesalahan kecil pada pijakan masih dapat merusak seluruh rangkaian.
+
+## Bab 16 — Giliran yang Diperebutkan
+
+Pemeriksaan telapak kanan berlangsung pada pagi berikutnya.
+
+Tabib membuka balutan, memeriksa kulit yang telah menutup, lalu menekan pangkal ibu jari dan sisi telapak. Qian menahan nyeri tanpa menarik tangannya. Ketika diminta menggenggam gulungan kain, ia dapat menutup jari lebih rapat daripada pemeriksaan sebelumnya. Namun, tekanan pada bagian pangkal ibu jari masih membuat kekuatannya berkurang.
+
+“Lukanya tidak terbuka lagi,” kata tabib. “Kamu boleh memegang pedang latihan dalam waktu singkat. Gerakan dasar tanpa benturan juga boleh. Jangan menahan tebasan orang lain, jangan berlatih dengan senjata berat, dan jangan mengulang gerakan sampai tanganmu kehilangan kekuatan.”
+
+“Apakah saya boleh mengikuti latihan berpasangan?”
+
+“Belum untuk latihan yang melibatkan benturan. Kamu boleh mengikuti latihan berpasangan tanpa kontak jika pengajar mengawasi dan pasanganmu memahami batas itu.”
+
+Tabib mengoleskan ramuan tipis pada bagian yang masih kaku, lalu membalut telapak Qian dengan kain yang lebih ringan.
+
+“Datang kembali jika rasa panas muncul atau luka terasa tertarik. Jangan menunggu sampai kulitnya terbuka.”
+
+Qian mengangguk. Ia tidak meminta tanggal kapan tangannya akan pulih sepenuhnya. Jawaban tabib sebelumnya sudah cukup jelas: tidak ada janji yang dapat menggantikan keadaan tubuhnya sendiri.
+
+Di halaman timur, Han Zhenyu telah mengumpulkan beberapa kelompok murid luar. Hujan semalam membuat sisi utara halaman tergenang. Para pengurus memasang tali pembatas dan memindahkan sasaran kayu dari bagian yang licin. Ruang latihan yang tersisa lebih sempit daripada biasanya.
+
+Han berdiri di depan papan jadwal. Di sampingnya terdapat daftar nama dan dua gulungan kain penanda waktu.
+
+“Halaman utara tidak dapat digunakan sampai tanahnya mengering,” katanya. “Hari ini hanya ada dua giliran latihan berpasangan di sisi beratap. Setiap giliran berlangsung selama satu jam. Kelompok yang tidak mendapat tempat akan menjalani latihan dasar di halaman tengah.”
+
+Beberapa murid saling pandang. Sisi beratap memiliki lantai yang rata dan sasaran gantung. Di sana, pengajar dapat melihat gerak kaki serta lintasan senjata tanpa terganggu kelompok lain. Halaman tengah cukup untuk latihan sendiri, tetapi terlalu ramai untuk latihan berpasangan.
+
+Han menunjuk daftar pertama. “Kelompok Xu Cheng mendapat giliran awal. Kelompok berikutnya menggunakan tempat itu setelah mereka selesai. Jangan memperpanjang waktu karena merasa latihan kalian belum cukup.”
+
+Xu Cheng berdiri di barisan depan. Ia mengikat pelindung pergelangan dengan gerakan cepat. Ketika mendengar namanya, ia hanya mengangguk kepada Han.
+
+Qian mencari namanya pada daftar kedua.
+
+Namanya tidak ada.
+
+Ia memeriksa daftar itu sekali lagi. Tang Mu juga tidak tercantum. Beberapa murid yang pernah berlatih di halaman tengah ditempatkan dalam kelompok lain, sedangkan Qian dan dua murid baru diarahkan ke latihan dasar di bagian terbuka.
+
+Seorang pengurus membagikan papan kecil untuk mencatat giliran. Qian melihat dua nama pada kelompok Xu yang telah menerima izin latihan penuh, tetapi salah satunya tidak hadir. Tempat orang itu tetap tercantum.
+
+Ia tidak langsung berbicara. Ia menunggu sampai Han selesai menjelaskan batas penggunaan sasaran gantung.
+
+“Pengajar,” kata Qian.
+
+Han menoleh. “Ada yang perlu ditanyakan?”
+
+“Nama murid yang tidak hadir tetap dihitung dalam kelompok pertama?”
+
+“Ya. Ia melapor sakit kemarin. Tempatnya tidak dapat diberikan kepada orang lain hanya karena ia tidak hadir hari ini.”
+
+“Apakah tempat itu akan dibiarkan kosong?”
+
+“Jika ia tidak datang, kelompoknya tetap berlatih dengan anggota yang hadir. Mengapa?”
+
+Qian memandang papan jadwal. “Kelompok kedua memiliki lima orang. Jika satu orang dari kelompok pertama tidak hadir, jumlah orang yang memakai tempat itu lebih sedikit. Apakah salah satu murid dari kelompok kami boleh menggantikan tempat kosong setelah kelompok pertama selesai?”
+
+Beberapa murid menoleh. Xu Cheng juga memandangnya, tetapi tidak mengatakan apa-apa.
+
+Han mengamati Qian beberapa saat. “Kamu belum mendapat izin latihan penuh. Mengapa meminta tempat untuk kelompokmu?”
+
+“Saya tidak meminta latihan penuh. Saya ingin mengikuti bagian pengamatan dan gerak tanpa benturan. Jika tempat itu memang akan kosong, saya dapat menggunakannya tanpa mengambil giliran kelompok lain.”
+
+“Tempat itu bukan hanya soal jumlah orang. Pengawas harus menilai siapa yang boleh berlatih di sana. Kamu baru mendapat izin menggenggam pedang dalam waktu singkat.”
+
+“Saya tidak akan memakai pedang jika pengawas tidak mengizinkan.”
+
+Han menutup papan jadwal. “Saya akan mempertimbangkannya setelah giliran pertama. Jangan menganggap pertanyaanmu sebagai persetujuan.”
+
+Qian mundur dari barisan.
+
+Tang Mu berdiri tidak jauh darinya. “Kamu sengaja mencari tempat kosong?”
+
+“Tempat itu lebih sesuai untuk latihan yang membutuhkan pengawasan.”
+
+“Kalau Han menolak, kita tetap berlatih di halaman tengah.”
+
+“Aku tahu.”
+
+Tang menatap papan jadwal. “Aku sebenarnya ingin mendapat giliran itu juga. Tetapi aku sudah berjanji membantu pengurus memindahkan sasaran setelah sesi kedua.”
+
+“Kalau begitu, kamu tidak bisa ikut.”
+
+“Aku masih bisa meminta orang lain menggantikanku. Namun, belum tentu ada yang mau.” Tang mengencangkan tali pelindung lengannya. “Aku akan memutuskan nanti.”
+
+Qian tidak meminta Tang mengubah rencananya. Ia sendiri belum tahu apakah Han akan memberi izin.
+
+Kelompok Xu memulai latihan. Dua murid menggunakan pedang kayu, sedangkan anggota lain bergantian menjadi pengamat. Han mengawasi dari sisi sasaran. Ia menghentikan satu rangkaian ketika seorang murid mengayunkan pedang terlalu lebar dan membuka sisi tubuhnya. Pada kesempatan lain, ia meminta Xu mengulang gerakan karena kaki belakangnya bergerak sebelum bilah selesai kembali ke garis bertahan.
+
+Qian mengamati dari luar tali pembatas.
+
+Ia tidak mencoba menghafal seluruh rangkaian. Ia memperhatikan cara Han menghentikan latihan, alasan yang disebutkan, dan bagian gerak yang diperiksa setelah setiap pengulangan. Beberapa koreksi tidak berkaitan dengan kecepatan. Han lebih sering meminta murid mengembalikan posisi sebelum melanjutkan serangan.
+
+Ketika giliran hampir selesai, salah satu murid kelompok Xu meminta tambahan waktu.
+
+“Gerakan terakhir kami belum selesai,” katanya.
+
+“Waktu kalian selesai,” jawab Han.
+
+“Kami hanya perlu beberapa pengulangan.”
+
+“Kelompok berikutnya juga memerlukan tempat. Kalian sudah mendapat satu jam.”
+
+Murid itu menoleh kepada Xu. Xu menggeleng kecil. Mereka mulai mengembalikan pedang kayu ke rak.
+
+Sebelum kelompok berikutnya masuk, Han memeriksa daftar. Seorang pengawas datang membawa catatan singkat. Mereka berbicara sebentar, lalu pengawas itu menunjuk ke arah Qian.
+
+“Chen Qian,” panggil Han. “Kamu masih ingin menggunakan waktu yang tersisa?”
+
+“Jika diizinkan.”
+
+“Kelompok kedua baru akan memulai latihan utama. Ada waktu sekitar dua puluh menit sebelum mereka membutuhkan seluruh sisi beratap. Kamu boleh menggunakan bagian dekat sasaran, tetapi hanya untuk latihan gerak dan pengamatan. Tidak ada benturan, tidak ada latihan berpasangan dengan senjata, dan kamu harus berhenti jika tanganmu terasa sakit.”
+
+Qian membungkuk singkat. “Terima kasih, Pengajar.”
+
+“Jangan berterima kasih sebelum selesai. Jika kamu melanggar batas, kesempatan berikutnya tidak akan diberikan.”
+
+Han menunjuk rak senjata. “Ambil pedang kayu yang paling ringan. Periksa gagangnya sebelum digunakan. Jika terasa tidak seimbang, kembalikan.”
+
+Qian mengambil pedang yang ditunjuk. Ia menggenggamnya dengan tangan kanan secara perlahan. Beratnya masih terasa asing. Pangkal ibu jari menegang, tetapi tidak menimbulkan nyeri tajam. Ia tidak mengangkat bilah tinggi-tinggi. Ia hanya mencoba mempertahankan genggaman sambil mengubah posisi kaki.
+
+Han berdiri beberapa langkah darinya. “Mulai dari posisi dasar. Satu rangkaian saja.”
+
+Qian mengatur pijakan. Ia meniru gerakan pembuka yang telah diajarkan sebelumnya, menggeser kaki, memindahkan berat tubuh, lalu mengangkat pedang kayu. Gerakannya tertahan. Bahu kanannya menegang dan ujung bilah bergerak sedikit keluar dari garis.
+
+“Berhenti,” kata Han.
+
+Qian menurunkan pedang.
+
+“Genggamanmu terlalu kuat. Kamu berusaha menjaga pedang agar tidak bergerak, tetapi justru membuat pergelanganmu kaku.”
+
+Qian mengendurkan jari.
+
+“Coba lagi. Jangan menambah tenaga.”
+
+Pada pengulangan berikutnya, bilah bergerak lebih lurus. Namun, ketika ia mengembalikan pedang ke posisi awal, ibu jarinya terasa tertarik. Qian segera menghentikan gerak.
+
+Han mengambil pedang dari tangannya. “Cukup. Jangan menguji batas hanya karena kamu mendapat kesempatan.”
+
+Qian menerima keputusan itu. Ia tidak berusaha meminta satu pengulangan tambahan.
+
+Han meletakkan pedang di rak. “Kamu boleh melanjutkan pengamatan dari luar tali. Perhatikan kelompok berikutnya, tetapi jangan mengganggu latihan mereka.”
+
+Qian berdiri di sisi halaman. Kelompok kedua segera masuk. Mereka berlatih menghadapi serangan lurus dengan perubahan sudut, tetapi seorang murid berkali-kali mundur dalam garis yang sama. Lawannya mulai menyesuaikan arah serangan sehingga murid itu terus terdesak ke tepi.
+
+Qian melihat pola tersebut. Ia hampir menyampaikan pengamatan, tetapi menahan diri. Han sedang memperhatikan pasangan itu. Pengajar tersebut pasti dapat melihat masalah yang sama.
+
+Pada pengulangan berikutnya, Han menghentikan mereka dan meminta murid yang terdesak mengubah arah pijakan. Ia tidak menyebut kesalahan itu sebagai kelemahan keberanian atau kekuatan. Ia menunjukkan bagaimana pilihan mundur yang sama memberi lawan jalur serang yang mudah dibaca.
+
+Qian mengalihkan pandangan ke papan jadwal. Dua puluh menit yang diberikan kepadanya hampir habis. Ia tidak memperoleh kesempatan untuk berlatih penuh, tetapi ia mendapat sesuatu yang tidak tersedia di halaman tengah: ruang yang cukup untuk mencoba satu rangkaian dengan pengawasan langsung. Ia juga mengetahui batas baru telapak tangannya melalui percobaan yang tidak sampai memperparah luka.
+
+Ketika sesi berakhir, Tang datang membawa gulungan tali dan kain pelapis.
+
+“Kamu mendapat tempat?” tanyanya.
+
+“Sebentar.”
+
+“Berhasil memakai pedang?”
+
+“Tidak lama. Tangan saya masih belum kuat.”
+
+Tang mengangguk. “Setidaknya kamu mendapat giliran.”
+
+Qian mengembalikan pedang kayu ke rak. “Kamu tidak jadi meminta orang menggantikan tugasmu?”
+
+“Tidak. Pengurus tidak menemukan orang lain. Aku tetap harus membantu memindahkan sasaran.” Tang mengangkat gulungan tali. “Kalau aku meninggalkannya, besok kita mungkin tidak punya tempat latihan sama sekali.”
+
+Qian tidak menyanggah. Ia telah memilih meminta kesempatan latihan; Tang memilih menjaga agar halaman dapat digunakan kembali. Keduanya memiliki kepentingan sendiri.
+
+Sebelum kelompok dibubarkan, Han memanggil Qian.
+
+“Kamu tadi melihat kelompok kedua?”
+
+“Ya, Pengajar.”
+
+“Apa yang kamu lihat?”
+
+“Salah satu murid terus mundur pada garis yang sama. Lawannya mulai mengarahkan serangan ke jalur itu.”
+
+“Lalu?”
+
+“Pengajar menghentikannya sebelum ia mencapai batas halaman.”
+
+Han mengangguk. “Itu pengamatan yang benar. Tetapi jika kamu berada di posisi murid itu, apakah kamu pasti dapat mengubah pijakan tepat waktu?”
+
+Qian terdiam sesaat. “Belum tentu.”
+
+“Jangan menjadikan kesalahan orang lain sebagai bukti bahwa kamu sudah mampu menghindarinya. Kamu baru melihatnya dari luar. Ketika tubuhmu sendiri berada di bawah tekanan, pilihanmu bisa berbeda.”
+
+“Saya mengerti.”
+
+“Besok, kamu kembali ke latihan individu. Jika tabib tidak mengubah batasmu, jangan meminta waktu pedang tambahan. Kamu dapat mengamati kelompok dari tepi halaman selama tidak menghalangi.”
+
+Qian mengangguk.
+
+Saat meninggalkan halaman, ia melihat daftar jadwal yang masih terpasang. Namanya tidak tercantum pada dua giliran utama. Kesempatan dua puluh menit tadi bukan perubahan kedudukannya. Itu hanya ruang kosong yang diberikan setelah pengawas memastikan bahwa ia tidak akan mengganggu latihan orang lain.
+
+Namun, ia telah mengetahui sesuatu tentang tempat ini. Kesempatan tidak selalu diberikan kepada orang yang paling ingin berlatih. Ada jadwal, jumlah pengawas, keadaan tempat, dan batas kemampuan yang menentukan siapa boleh menggunakan apa.
+
+Qian tidak menyukai keadaan ketika orang lain dapat menentukan seluruh waktunya. Ia belum memiliki kedudukan untuk mengubah aturan itu. Untuk sekarang, ia hanya dapat mencari ruang yang benar-benar tersedia dan memastikan dirinya tidak kehilangan kesempatan karena melanggar batas.
+
+Di dekat pintu halaman, pengurus menempelkan pengumuman baru. Bagian atasnya memuat jadwal penggunaan halaman untuk tiga hari berikutnya. Di bagian bawah terdapat satu baris yang belum pernah Qian lihat sebelumnya:
+
+**Pengamatan latihan berpasangan untuk murid luar yang belum memenuhi syarat latihan lapangan. Pendaftaran melalui Pengajar Han.**
+
+Qian membaca pengumuman itu dua kali.
+
+Ia belum tahu siapa yang akan dipilih, berapa banyak tempat yang tersedia, atau apa yang harus dilakukan untuk mendapatkannya. Namun, kali ini ada kesempatan yang memang dibuka untuk murid dengan batas seperti dirinya.
+
+Ia mengingat letak pengumuman itu, lalu berjalan kembali ke asrama tanpa menyentuh balutan di tangan kanannya.
