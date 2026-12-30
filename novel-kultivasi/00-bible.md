@@ -319,3 +319,14 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 - Penyembuhan tidak harus instan. Luka berat dapat membutuhkan beberapa tahap, bahan langka, atau tenaga dalam tabib. Namun jangan menjadikan cedera sebagai alasan berulang untuk meniadakan latihan, pertarungan, dan perkembangan fantasi.
 - Cedera Chen Qian harus ditangani dengan metode yang masuk akal di dalam dunia ini. Jangan menggambarkan perawatan utamanya sebagai sekadar mencuci luka, membalut kain, lalu menunggu seperti pengobatan modern biasa.
 - Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
+
+
+## Kanon Struktur Era 2 (Bab 36–75)
+
+Era 2 dimulai tepat setelah Qian dibebaskan dan diterima sebagai murid luar pada Bab 35. Ia belajar ilmu pedang dasar Lingjian dan metode kultivasi resmi secara bertahap. Materi Tiga Belas Tebasan Dasar adalah pelajaran pengantar murid luar, bukan teknik rahasia. Han Zhenyu mengajar dengan tegas tanpa memberi jalan pintas.
+
+Qian kalah secara tegas dari Xu Cheng pada Bab 44. Ia kemudian mengalami ketidakcocokan halus saat mengikuti metode sirkulasi qi Lingjian; gejala itu dianggap sebagai kendali qi yang belum matang dan belum mengungkap Jaringan Meridian Tiga Arus. Qian tidak boleh mengubah metode kultivasi secara sepihak. Rangkaian tiga langkah pada Era 2 tetap prototipe tanpa nama; nama Tiga Langkah Pemutus Irama baru dipakai saat teknik pribadi itu dikembangkan pada Era 3.
+
+Misi pengawalan Bab 56–64 menjadi pengalaman hidup-mati pertama Qian di luar sekte. Ia terluka, memilih mempertahankan peti dan menyelamatkan anggota rombongan yang terluka alih-alih mengejar seorang tawanan, dan pilihan tersebut menimbulkan kerugian serta penilaian yang terbelah. Dalam pertukaran bela diri Yunjin pada Bab 65–70, Pei Zhaolin mengungguli Qian dalam uji tanding; adaptasi Qian dalam simulasi kelompok tidak menghapus kekalahan itu.
+
+Pada akhir Bab 75, Qian baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi. Ia memiliki dasar pedang Lingjian, kendali qi dasar, pengalaman pertarungan nyata, dan rangkaian tiga langkah yang belum matang. Ia belum mengetahui struktur meridiannya, belum mengembangkan metode kultivasi sendiri, dan belum memiliki ambisi matang untuk menjadi pendekar terkuat. Luo Tian tidak memberi perhatian pribadi kepada Qian sebelum final turnamen pada Era 5.
