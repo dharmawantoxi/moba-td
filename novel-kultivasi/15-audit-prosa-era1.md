@@ -166,3 +166,26 @@ Jumlah kata adalah perkiraan dari draf saat ini, bukan kuota final. Bab 1–3 su
 - **Bab 5** menutup Era 1 dengan hak Qian untuk mulai belajar, bukan kemenangan bela diri atau penguasaan jurus.
 
 **Putusan penyusunan:** pembagian lima bab layak dipakai sebagai struktur kerja pertama. Jangan mengunci jumlah bab Era 1 secara keseluruhan dari pembagian pembuka ini. Bab-bab berikutnya dan perkembangan era tetap harus ditentukan oleh kebutuhan alur serta build-up.
+
+## 9. Penyuntingan prosa lima bab
+
+Penyuntingan lintas bab telah dilakukan setelah pembagian lima bab ditetapkan. Fokusnya adalah memperbaiki kelancaran narasi dan kesinambungan, bukan mengganti tulang punggung konflik.
+
+Perbaikan yang diterapkan:
+- Mengurangi kalimat yang menjelaskan ulang akibat yang sudah tampak dalam tindakan, terutama setelah pemukulan, kekalahan Qian, dan keputusan Dewan.
+- Menghaluskan pengenalan pekerja tua agar tidak terasa seperti narator sedang membocorkan fungsi tokoh di masa depan.
+- Memperjelas alasan Qian dikirim kembali ke halaman latihan setelah dipindahkan ke gudang belakang: kebutuhan tenaga kerja dan perlengkapan yang harus dipindahkan.
+- Memadatkan pemeriksaan tali dan kesaksian agar bukti tidak dianggap lebih kuat daripada yang benar-benar dapat dipastikan. Kesaksian pekerja tua tetap penting, sementara Qian tetap bertanggung jawab karena mengubah ganjal tanpa izin.
+- Memperjelas bahwa pembatasan sementara kewenangan Ma Zhen atas kelompok pemindahan berbeda dari hukuman akhir yang dijatuhkan Dewan.
+- Mempertegas akhir Era 1: Qian memperoleh hak belajar secara resmi, bukan kemampuan bela diri atau kemenangan yang belum ia usahakan.
+
+### Pemeriksaan setelah penyuntingan
+
+- Urutan lima bab dan empat jeda bab tetap utuh.
+- Luka telapak kanan, bahu kiri, dan rusuk tetap membatasi tindakan Qian; penilaian calon murid menyesuaikan kondisi cederanya.
+- Qian masih belum menguasai qi, belum memiliki dasar pedang, dan tidak dapat mengeksekusi gerakan yang hanya ia pahami melalui pengamatan.
+- Pekerja tua tetap menjadi saksi atas kejadian yang ia lihat sendiri dan tetap berstatus budak setelah Qian dibebaskan.
+- Pembebasan Qian dan penerimaan sebagai murid luar tetap dua keputusan terpisah.
+- Tidak ada tambahan jurus, warisan, hubungan keluarga, atau kemampuan baru yang mengubah kanon.
+
+**Putusan:** draf lima bab kini telah melalui satu putaran penyuntingan lintas bab. Draf masih belum kanon. Tahap berikutnya adalah pembacaan akhir khusus untuk menguji daya tarik pembuka sebagai pengalaman pembaca, bukan langsung membuka Era 2.
