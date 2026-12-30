@@ -59,10 +59,10 @@ Namun, saya belum akan menyebut tujuh bab ini masterpiece. Ia memiliki fondasi k
 
 ## 6. Pekerjaan berikutnya
 
-1. Satu penyuntingan selektif telah mengurangi anggukan generik pada Bab 3 dan 6 tanpa mengubah watak tertutup Qian. Lanjutkan pemeriksaan dialog dan gestur pada Bab 2, 3, dan 6; cari variasi tindakan yang lebih spesifik tanpa menghapus jeda yang memang bermakna.
-2. Pastikan setiap pertanyaan dalam pemeriksaan membawa informasi baru, mengubah posisi tawar, atau membuka karakter. Jika tidak, padatkan.
+1. Penyuntingan selektif telah dilakukan pada Bab 2 dan 3 untuk mengurangi anggukan generik dan memperjelas pilihan Deng terkait kesaksian. Bab 6 juga dipadatkan dengan menghapus pengulangan deliberasi Gu–Han. Perubahan ini memperbaiki kesinambungan dan ritme lokal, tetapi belum menggantikan pembacaan ulang penuh.
+2. Pada Bab 6, pertanyaan dan pertimbangan yang mengulang informasi telah dipadatkan. Prinsip yang sama masih harus diterapkan pada pembacaan keseluruhan naskah.
 3. Pertahankan akhir yang tenang, tetapi pastikan detail tanda kayu, daftar murid, dan tempat tinggal benar-benar menjadi payoff atas kehidupan Qian sebagai budak.
 4. Jangan menambah duel, jurus bernama, atau kenaikan kultivasi demi membuat akhir lebih besar.
-5. Setelah penyuntingan, lakukan satu pembacaan penuh lagi tanpa membuka outline. Jika masih ada bagian yang terasa seperti laporan administratif, revisi adegannya, bukan sekadar mengganti kata.
+5. Tahap berikutnya adalah membaca ulang seluruh tujuh bab tanpa membuka outline atau audit. Jika masih ada bagian yang terasa seperti laporan administratif, revisi adegannya, bukan sekadar mengganti kata.
 
 **Putusan:** draf tujuh bab layak dipertahankan sebagai fondasi Era 1 dan layak melanjutkan penyuntingan. Belum layak disahkan sebagai versi final. Era 2 tetap tertutup sampai pengguna menyetujui Era 1.
