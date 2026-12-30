@@ -45,37 +45,35 @@ Perbaikan berikut sudah dimasukkan ke draf `14-uji-prosa-pembuka-era1.md`:
 
 Beberapa adegan mengulang kesimpulan yang sudah terlihat dari tindakan, misalnya bahwa Qian kalah, belum mampu melawan, tidak memiliki bukti cukup, atau belum bebas. Pengulangan ini membantu penegasan, tetapi jika dibiarkan di semua adegan, ritme akan terasa lambat.
 
-**Tindakan revisi:** pangkas sebagian paragraf penutup yang mengulang informasi. Sisakan refleksi yang menambah perubahan batin, keputusan, atau konsekuensi baru.
+**Tindakan revisi putaran pertama: selesai sebagian.** Penutup setelah kecelakaan, intimidasi Ma Zhen, kesaksian, pemeriksaan, dan pembebasan telah dipadatkan. Sisa pengulangan masih perlu diperiksa saat penyuntingan akhir.
 
 ### B. Dialog pemeriksaan dan sidang terlalu menjelaskan perkara
 
 Adegan Gu, Duan Rui, Liang, dan Dewan Tetua memiliki informasi penting, tetapi beberapa pertukaran dialog mengulang inti yang sama: Qian mengubah penyangga, tali aus, dan Ma Zhen mengabaikan peringatan.
 
-**Tindakan revisi:** padatkan keterangan yang sudah ada dalam laporan. Dialog harus berisi pertanyaan yang mengubah posisi pihak, keberatan baru, atau keputusan; bukan membaca ulang semua bukti.
+**Tindakan revisi putaran pertama: selesai sebagian.** Sidang Dewan Tetua dipadatkan dengan menghapus keberatan berulang mengenai pengganti tenaga kerja. Pemeriksaan Gu dan laporan Duan Rui tetap dipertahankan karena keduanya memiliki fungsi berbeda: pemeriksaan awal dan verifikasi resmi. Dialog dapat dipangkas lagi setelah pembacaan naskah penuh.
 
 ### C. Ma Zhen berisiko terlalu sering mengulang ancaman
 
 Ma Zhen sudah mengancam, memukul, memindahkan Qian, menekan saksi, lalu membela diri di sidang. Rangkaian ini masih berfungsi, tetapi ancamannya jangan terus memakai pola kalimat yang sama.
 
-**Tindakan revisi:** pertahankan satu intimidasi fisik utama setelah Qian mencari saksi. Adegan lain sebaiknya menunjukkan akibat kewenangan Ma Zhen melalui tindakan singkat, bukan ancaman verbal baru.
+**Tindakan revisi putaran pertama: selesai.** Intimidasi fisik Ma Zhen dipertahankan sebagai eskalasi utama. Ancaman kepada pekerja tua memiliki fungsi berbeda: menunjukkan bahwa tekanan kini menyasar saksi, bukan sekadar mengulang ancaman terhadap Qian.
 
 ### D. Identitas murid luar yang memukul Qian belum memiliki fungsi lanjutan
 
-Murid berjubah biru diperkenalkan dengan penampilan, tetapi belum diberi nama dan belum jelas apakah ia tokoh sekali pakai atau akan muncul lagi.
-
-**Tindakan revisi:** jika hanya berfungsi sebagai pemicu laporan dan memperlihatkan jurang kemampuan, ia tidak perlu diberi nama atau dipaksakan menjadi rival. Jika akan dipakai lagi, identitas dan konsekuensi pelanggarannya perlu ditetapkan secara terpisah. Jangan otomatis mengubahnya menjadi Xu Cheng tanpa memeriksa usia, kronologi, dan fungsi karakter Era 2.
+Murid berjubah biru sengaja **tidak diberi nama** pada draf ini. Ia berfungsi sebagai pemicu laporan, memperlihatkan jurang kemampuan Qian, dan menunjukkan penyalahgunaan kedudukan oleh seorang murid luar. Instruktur kini memerintahkannya memberi keterangan kepada Balai Pengajaran setelah latihan. Ia tidak otomatis dijadikan Xu Cheng atau rival jangka panjang. Jika kelak dibutuhkan lagi, identitas dan konsekuensi disiplin harus dirancang terpisah.
 
 ### E. Nasib pekerja tua perlu tetap terasa setelah pembebasan Qian
 
 Pekerja tua menjadi saksi dan penghubung emosional penting, tetapi setelah Qian bebas ia hanya muncul sebentar. Itu dapat diterima karena kebebasan Qian tidak otomatis membebaskan orang lain, tetapi perpisahan mereka bisa dibuat lebih berkesan tanpa menambah janji atau ikatan berlebihan.
 
-**Tindakan revisi:** cukup satu tindakan atau kalimat khas yang menegaskan hubungan mereka dan kenyataan bahwa pekerja tua tetap terikat. Jangan membuatnya mendadak menjadi guru rahasia atau tokoh yang menyimpan warisan besar.
+**Tindakan revisi putaran pertama: selesai.** Identitas pekerja tua sebagai orang yang sama sejak ruang makan kini ditegaskan. Perpisahan tetap singkat; ia kembali bekerja dan tetap menjadi budak Lingjian. Tidak ada janji, warisan rahasia, atau pembebasan otomatis.
 
 ### F. Penilaian calon murid masih terlalu mudah menerima Qian
 
 Qian memiliki cedera dan belum punya dasar pedang. Ia lulus karena ketahanan minimum, pengamatan, dan napas dasar. Ini masuk akal sebagai murid luar tingkat awal, tetapi alasan penerimaan perlu tetap dibaca sebagai potensi untuk dilatih, bukan bukti bahwa ia sudah lebih unggul daripada calon lain.
 
-**Tindakan revisi:** pertahankan hasil terbatas dan catatan kekurangan. Hindari pujian berlebihan dari Han atau Gu. Qian harus memulai dari kelompok dasar dan tidak mendapat hak istimewa.
+**Tindakan revisi putaran pertama: dipertahankan.** Qian lulus dengan pembatasan, belum memiliki dasar pedang, dan hanya diterima untuk kelompok dasar setelah cedera ditangani. Tidak ada peningkatan kemampuan atau hak istimewa.
 
 ## 5. Pemeriksaan aturan dunia dan kesinambungan
 
@@ -99,10 +97,12 @@ Qian memiliki cedera dan belum punya dasar pedang. Ia lulus karena ketahanan min
 
 ## 6. Putusan audit
 
-**Status: layak sebagai fondasi, perlu penyuntingan ritme sebelum dikunci.**
+**Status: layak sebagai fondasi; penyuntingan putaran pertama selesai, tetapi naskah belum final.**
 
 Tidak ditemukan alasan untuk membongkar ulang tulang punggung Era 1. Konflik utamanya memiliki sebab-akibat, Qian memperoleh kebebasan melalui proses yang dapat dipahami, dan akhir era memberikan perubahan status yang nyata tanpa mempercepat perkembangan bela dirinya.
 
-Namun, draf belum boleh disebut naskah final. Tahap berikutnya tetap berada di Era 1: penyuntingan ritme dan dialog, penguatan luka telapak kanan sebagai batas fisik, serta penentuan apakah murid luar yang menyerang Qian hanya tokoh insidental. Setelah revisi itu, seluruh rangkaian perlu dibaca ulang dari awal sampai akhir sebelum Era 1 dinyatakan selesai.
+Penyuntingan putaran pertama telah memangkas beberapa pengulangan, menegaskan bahwa pekerja tua adalah orang yang sama sejak adegan ruang makan, memberi tindak lanjut kepada murid luar yang menyerang Qian tanpa memaksanya menjadi tokoh penting, serta memadatkan keberatan berulang dalam sidang. Luka telapak tangan kanan tetap menjadi batas fisik yang berlanjut.
 
-**Era 2 belum dibuka oleh audit ini.**
+Yang masih diperlukan adalah pembacaan penyuntingan akhir dari awal sampai akhir untuk memeriksa kelancaran transisi, konsistensi cedera, pilihan kata, dan kualitas kalimat pada tingkat paragraf. Draf tetap berstatus uji prosa, bukan naskah kanon.
+
+**Era 2 belum dibuka.**
