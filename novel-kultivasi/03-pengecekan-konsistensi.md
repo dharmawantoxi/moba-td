@@ -14,7 +14,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 | Unsur | Fakta yang terkunci |
 |---|---|
 | Chen Qian | Berusia 14 tahun pada Bab 1. |
-| Asal-usul | Berasal dari keluarga pendekar kecil yang tidak dikenal, tetapi tidak mengetahui keluarga atau asal-usulnya. |
+| Asal-usul | Tidak mengingat keluarga, orang tua, atau asal-usulnya. Jangan menetapkan latar keluarga atau hubungan darah tanpa keputusan kanon baru. |
 | Masa kecil | Dijual sebagai budak ketika masih sangat kecil dan dibeli Sekte Lingjian sekitar usia empat tahun. |
 | Ingatan | Seluruh ingatan hidupnya adalah sebagai budak. Ia tidak mengingat orang tua, keluarga, atau kehidupan sebelumnya. |
 | Penyebab kebencian | Perlakuan kejam dan tidak manusiawi yang dialaminya sebagai budak di Lingjian. Tidak ada pembantaian keluarga, dendam atas kematian orang tua, atau fitnah pengkhianatan keluarga. |
@@ -94,9 +94,11 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–210.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
-- Dantian Qian dihancurkan setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
+- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
+- Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul dan memiliki enam jenjang kematangan; rincian ada di dokumen sistem kultivasi.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
-- Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible.
+- Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis kultivasi umum.
+- Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Jaringan Simpul Tiga Arus adalah sistem permanennya setelah dantian hancur. Ketiganya tidak boleh disamakan.
 - Qian tidak memiliki ambisi menjadi pendekar terkuat sejak Bab 1. Ambisi itu tumbuh dari pengalaman Jianghu.
 - Tidak ada romance sebelum Qian dewasa.
 
@@ -135,6 +137,17 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - [ ] Setiap jurus bernama memiliki pemilik/afiliasi atau status umum yang ditetapkan.
 - [ ] Tokoh luar tidak menggunakan jurus eksklusif tanpa izin/pewarisan sah, manual curian/dirampas, atau pembocoran melalui pengkhianatan yang dijelaskan.
 - [ ] Qian tidak menyalin jurus eksklusif hanya dengan mengamati; teknik ciptaannya sendiri memiliki identitas dan penerapan berbeda.
+
+- [ ] Dua bakat Qian tetap dibedakan: struktur Meridian Tiga Arus dan kemampuan memahami prinsip bela diri melalui pengamatan.
+- [ ] Struktur Meridian Tiga Arus tidak otomatis memberi kapasitas qi, kekuatan, atau penguasaan teknik; pengungkapannya berlangsung bertahap.
+- [ ] Metode Lingjian, Sirkulasi Adaptif, dan Sirkulasi Tiga Arus berkembang sesuai sumber pengetahuan dan percobaan Qian.
+- [ ] Dantian Qian tetap hancur permanen setelah pengkhianatan pascaturnamen; tidak ada pemulihan atau dantian kedua.
+- [ ] Napas xianxia terdegradasi dari Devan memberi petunjuk, bukan memulihkan dantian atau menyelesaikan sistem baru.
+- [ ] Jaringan Simpul Tiga Arus dibangun bertahap; Simpul Arus bukan organ baru atau dantian mini.
+- [ ] Susunan dasar 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang kematangan konsisten.
+- [ ] Enam jenjang Jaringan Simpul tidak menggantikan sembilan lapis kultivasi umum.
+- [ ] Teknik pribadi Qian memiliki prinsip, kebutuhan qi, fungsi, batas, dan kepemilikan yang jelas; teknik lama tidak otomatis berfungsi setelah dantian hancur.
+- [ ] Qian tidak diberi nama aliran bela diri resmi sejak awal; identitasnya muncul melalui perkembangan teknik.
 
 ## 8. Template Catatan Bab Baru
 
