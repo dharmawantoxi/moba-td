@@ -1795,3 +1795,258 @@ Di belakang mereka, Han Zhenyu masih berbicara dengan murid luar. Qian tidak men
 Namun ia mendengar pengajar meminta laporan insiden dikirim ke Balai Pengajaran.
 
 Untuk pertama kalinya, perkara yang dimulai dari kereta batu akan diperiksa oleh orang yang bertanggung jawab atas pendidikan dan ketertiban murid.
+
+
+## Bab 8 — Laporan dari Halaman
+
+Han Zhenyu menyerahkan laporan insiden kepada Balai Pengajaran sebelum latihan sore dimulai.
+
+Laporan itu memuat tiga hal: perlengkapan latihan belum tersedia sesuai jadwal, seorang murid luar menggunakan kekerasan terhadap pekerja, dan seorang budak bernama Chen Qian terlibat dalam bentrokan setelah sebelumnya menjadi bagian dari kecelakaan kereta pengangkut. Han juga melampirkan keterangan awal tentang kerusakan sasaran batu dan catatan bahwa Balai Urusan Dalam sedang memeriksa pengawas yang bertanggung jawab.
+
+Ia tidak menulis bahwa Qian memiliki bakat luar biasa. Ia hanya mencatat bahwa anak itu menghindari satu serangan sebelum akhirnya terkena pukulan.
+
+Gu Shouyuan membaca laporan tersebut di ruang kerjanya.
+
+Tetua senior Balai Pengajaran itu berusia lanjut, dengan rambut yang mulai memutih dan disisir rapi ke belakang. Jubah sederhananya berwarna kelabu tua tanpa sulaman mencolok. Ia duduk tegak, satu tangan memegang lembar laporan, sementara tangan lain menahan cangkir teh yang belum disentuh. Wajahnya tenang. Matanya berhenti pada beberapa bagian laporan lebih lama daripada bagian lain.
+
+"Chen Qian," katanya.
+
+Han berdiri di seberang meja. "Empat belas tahun. Budak yang bekerja di halaman dan gudang."
+
+"Dia melawan murid luar?"
+
+"Dia berdiri di antara murid itu dan pekerja tua. Murid luar menyerang lebih dahulu setelah pekerja menolak memindahkan sasaran yang belum memiliki penyangga."
+
+"Apakah Qian menyerang balik?"
+
+"Dia mencoba menghindar. Saya melihatnya menggeser tubuh sebelum serangan pertama mengenai sasaran. Setelah murid itu mengubah jarak, Qian gagal menghindar."
+
+Gu meletakkan laporan. "Mengapa kamu mencatat gerakannya?"
+
+"Karena ia tidak menghindar secara acak. Ia bergerak sebelum pedang kayu sampai, tetapi tidak cukup cepat untuk menghadapi serangan berikutnya."
+
+"Apakah kamu melihatnya menggunakan tenaga dalam?"
+
+"Tidak."
+
+"Apakah ia memegang senjata?"
+
+"Tidak."
+
+Gu membaca bagian laporan tentang kecelakaan kereta. "Dan sebelumnya ia mengubah ganjal tanpa izin?"
+
+"Benar. Ia mengakui hal itu. Namun tali pengikat sudah aus dan ada keterangan bahwa pengawas memerintahkan pekerjaan dilanjutkan."
+
+"Apakah keterangan itu sudah diperiksa?"
+
+"Balai Urusan Dalam sedang memeriksanya. Saya tidak mengambil alih perkara mereka."
+
+Gu mengangguk. "Bagus. Jangan mencampur kewenangan."
+
+Han mengambil kembali salinan laporan. "Apa yang harus saya lakukan?"
+
+"Panggil Qian untuk memberi keterangan tentang bentrokan. Jangan mengujinya sebagai calon murid. Dia masih budak dan belum memiliki hak mengikuti penilaian penerimaan."
+
+"Baik."
+
+"Mintalah petugas Balai Urusan Dalam mengirim salinan keterangan yang berkaitan dengan perlengkapan dan pemukulan. Kita perlu tahu bagian mana yang menyangkut ketertiban halaman latihan."
+
+Han membungkuk dan meninggalkan ruangan.
+
+Qian dipanggil pada sore hari.
+
+Ia datang dengan langkah lambat. Telapak kanan masih dibalut, bahu kirinya sulit diangkat, dan rusuknya terasa sakit ketika ia menarik napas terlalu dalam. Seorang pekerja mengantarnya sampai pintu Balai Pengajaran, lalu kembali tanpa menunggu.
+
+Qian berhenti di ambang pintu.
+
+Ia belum pernah masuk ke ruangan itu. Rak di sepanjang dinding berisi pedang kayu, tongkat latihan, dan beberapa sasaran kecil. Ada meja panjang di sisi kanan, sementara jendela menghadap halaman tempat murid berlatih.
+
+Han Zhenyu berdiri dekat meja.
+
+"Masuk. Jangan menyentuh perlengkapan."
+
+Qian melangkah masuk dan berhenti beberapa langkah dari meja.
+
+"Nama?"
+
+"Chen Qian."
+
+"Usia?"
+
+"Empat belas tahun."
+
+"Status?"
+
+"Budak Sekte Lingjian."
+
+Han mencatat jawaban itu. "Tetua Gu akan bertanya tentang insiden di halaman. Jawab hanya yang kamu lihat dan lakukan. Jangan menebak."
+
+Qian mengangguk.
+
+Gu Shouyuan masuk dari pintu samping. Ia berjalan tanpa tergesa. Jubah kelabunya tidak memiliki hiasan, dan rambut yang mulai memutih terikat rapi. Ia berhenti di belakang meja, lalu memandang Qian.
+
+"Chen Qian?"
+
+"Benar, Tetua."
+
+"Duduk jika kamu perlu. Jangan memaksa tubuhmu."
+
+Qian duduk di bangku rendah. Ia menjaga telapak kanan agar tidak menyentuh meja.
+
+Gu membuka laporan. "Han mengatakan kamu menghindari serangan pertama murid luar. Apa yang kamu lihat sebelum dia bergerak?"
+
+Qian menatap lantai sebentar, lalu menjawab. "Kaki depannya menekan tanah sebelum pinggang berputar. Bahu kanannya bergerak setelah itu."
+
+"Bagaimana kamu tahu serangan akan datang?"
+
+"Saya tidak tahu arah pastinya. Saya melihat tubuhnya mulai memindahkan berat."
+
+"Jadi kamu tidak tahu apakah dia akan mengayun atau menusuk?"
+
+"Tidak."
+
+Gu mengangguk. "Lalu mengapa kamu bergerak ke luar garis serangan?"
+
+"Karena jaraknya sudah dekat. Jika saya menunggu sampai bilah bergerak, saya tidak akan sempat menghindar."
+
+"Dan serangan berikutnya?"
+
+Qian menggerakkan tangan kirinya sedikit, lalu berhenti karena rusuknya sakit. "Dia tidak meneruskan ayunan. Kakinya bergeser pendek. Saya mengira dia akan menarik bilah kembali, tetapi dia mengubah arah dan jarak."
+
+"Apakah kamu melihat perubahan itu?"
+
+"Sebagian. Saya terlambat."
+
+"Apakah kamu memahami teknik yang digunakan?"
+
+"Tidak."
+
+"Apakah kamu tahu namanya?"
+
+"Tidak."
+
+Gu menutup laporan. "Jawabanmu lebih baik daripada mengarang."
+
+Qian tidak tahu apakah itu pujian.
+
+Gu menatap Han. "Apakah murid luar itu sudah memberi keterangan?"
+
+"Sudah. Ia mengakui menggunakan pedang kayu untuk memaksa pekerja menyingkir. Ia menyatakan Qian menghalangi tugasnya dan berdiri lebih dahulu di hadapannya."
+
+"Apakah ia mengakui menyerang Qian?"
+
+"Ia mengatakan pukulannya dilakukan untuk menghentikan perlawanan. Pengawas halaman dan saya melihat bagian setelah Qian jatuh."
+
+Gu kembali memandang Qian. "Mengapa kamu berdiri di antara mereka?"
+
+"Deng Shun tidak dapat menahan beban karena lututnya. Murid itu mendorongnya."
+
+"Kamu mengenal Deng Shun?"
+
+"Dia pernah membantu saya mengangkat beban dan mengajari cara menjaga pijakan."
+
+"Apakah dia memintamu membelanya?"
+
+"Tidak."
+
+"Apakah kamu tahu murid itu lebih kuat?"
+
+"Ya."
+
+"Namun kamu tetap berdiri di sana."
+
+Qian menatap balutan tangan kanannya. "Saya tidak ingin dia dipukul lagi."
+
+Gu tidak segera menjawab. Ia memandang Han, kemudian membuka kembali laporan kecelakaan.
+
+"Apakah kamu juga terlibat dalam kereta yang rusak?"
+
+"Ya."
+
+"Jelaskan."
+
+Qian menyampaikan kondisi tali, peringatan Deng, perintah Ma Zhen, dan pilihannya menggunakan ganjal yang terlalu tinggi. Ia tidak menyembunyikan bagian yang menjadi kesalahannya.
+
+Gu mendengarkan tanpa menyela.
+
+"Jadi, kamu mencegah kereta menimpa pekerja, tetapi ganjal yang kamu pilih menyebabkan roda terangkat dan muatan bergeser."
+
+"Benar."
+
+"Dan tali yang sudah aus putus."
+
+"Benar."
+
+"Apakah kamu tahu Ma Zhen memerintahkan pekerjaan diteruskan setelah diperingatkan?"
+
+"Saya mendengarnya sendiri."
+
+"Siapa lagi yang mendengar?"
+
+"Deng Shun."
+
+Gu menutup laporan sekali lagi. "Dia sudah memberi keterangan?"
+
+"Belum."
+
+"Apakah kamu memintanya?"
+
+Qian diam sejenak. "Saya sudah menyebut namanya kepada petugas tanpa meminta izin."
+
+Han menoleh kepada Qian.
+
+Gu tidak menunjukkan kemarahan. "Mengapa?"
+
+"Jika saya tidak menyebut saksi, keterangan Ma Zhen akan menjadi satu-satunya catatan. Saya ingin menyelamatkan diri."
+
+"Dan kamu tahu hal itu dapat merugikannya?"
+
+"Setelah dia mengetahuinya."
+
+"Apakah kamu menyesal?"
+
+Qian tidak segera menjawab. "Saya tidak akan mengulanginya tanpa bertanya. Tetapi saya tidak akan menarik keterangan bahwa dia mendengar perintah itu."
+
+Gu memandang Qian beberapa saat.
+
+"Setidaknya kamu dapat membedakan antara mengakui kesalahan dan menarik kebenaran."
+
+Ia berdiri. "Han, minta petugas mengirimkan catatan lengkap tentang tali, kereta, dan pemukulan. Saya ingin keterangan Deng Shun secara terpisah. Jangan menekannya."
+
+"Baik."
+
+"Dan murid luar yang terlibat harus menerima pemeriksaan disiplin sesuai tindakannya. Jangan jadikan status budak sebagai alasan untuk mengabaikan kekerasan."
+
+Han membungkuk.
+
+Gu kembali memandang Qian. "Kamu belum diuji sebagai calon murid. Saya hanya memeriksa laporan. Jangan menganggap pertemuan ini sebagai janji pembebasan."
+
+"Saya mengerti, Tetua."
+
+"Jika kamu memiliki keterangan lain, sampaikan kepada petugas. Jangan mengambil barang dari gudang atau mengancam pekerja untuk mendapatkan kesaksian."
+
+"Saya tidak akan melakukannya."
+
+"Bagus. Kembali ke tabib. Kamu belum pulih."
+
+Qian berdiri perlahan. Sebelum ia mencapai pintu, Gu memanggilnya sekali lagi.
+
+"Chen Qian."
+
+Qian berbalik.
+
+"Ketika kamu mengamati gerakan seseorang, jangan hanya mencari bagian yang bergerak lebih dahulu. Perhatikan juga bagian yang belum bergerak. Kadang-kadang, yang tertahan memberi tahu lebih banyak daripada yang terlihat."
+
+Qian menundukkan kepala. "Saya akan mengingatnya."
+
+Ia keluar bersama Han.
+
+Di halaman, murid-murid masih berlatih. Seorang murid mengulang tebasan dari posisi awal, sementara pengajar lain memperbaiki jarak kakinya. Qian tidak berhenti untuk menonton.
+
+Ia baru saja diminta memberi keterangan oleh seorang tetua. Itu tidak berarti ia telah memperoleh hak apa pun.
+
+Di ruang kerja, Gu Shouyuan kembali membaca laporan. Ia tidak menandai nama Qian sebagai calon murid. Ia hanya memberi tanda pada dua bagian: keterangan tentang perpindahan beban dan catatan bahwa Qian mengakui kesalahannya sendiri.
+
+Perkara itu masih harus diperiksa.
+
+Namun Gu memutuskan bahwa ia ingin melihat sendiri bagaimana anak itu mengamati gerakan setelah tubuhnya pulih.
