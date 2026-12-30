@@ -6093,3 +6093,214 @@ Ia belum dapat melakukan hal yang sama sendirian.
 Qian meluruskan jari kanan. Kekakuan masih tertinggal di pangkal ibu jari. Ia tidak mencoba mengepalkan tangan.
 
 Di halaman, murid-murid mulai membereskan tonggak dan penanda. Kain merah dilepas dari puncaknya, sementara garis kapur perlahan terhapus oleh langkah mereka. Latihan selesai, tetapi Qian masih mengingat satu hal: jika ia bergerak hanya karena seseorang membuat gerakan, orang itu dapat menentukan ke mana ia pergi.
+
+
+## Bab 39 — Harga Sebuah Pilihan
+
+Pemeriksaan tabib berlangsung sebelum lonceng latihan.
+
+Tabib membuka balutan telapak kanan Qian dan memeriksa pangkal ibu jari. Bekas kemerahan masih terlihat, tetapi tidak meluas. Ketika tabib menekan sisi telapak, Qian merasakan kaku yang sama seperti kemarin.
+
+“Tidak memburuk,” kata tabib. “Namun, belum pulih.”
+
+“Apakah saya boleh mengikuti latihan?”
+
+“Latihan tanpa senjata. Kamu boleh menggerakkan kaki dan tubuh, tetapi jangan menahan benturan atau menopang berat badan dengan telapak kanan. Jangan menggenggam tongkat, pedang, atau benda lain.”
+
+Qian mengangguk.
+
+“Dan jangan menganggap rasa sakit yang berkurang sebagai izin untuk mencoba lebih jauh.”
+
+“Saya mengerti.”
+
+Tabib membalut tangannya kembali. “Kalau kamu benar-benar mengerti, aku tidak perlu mengulanginya besok.”
+
+Di halaman timur, Han Zhenyu telah menyiapkan tiga jalur pendek dengan garis kapur. Di ujung salah satunya terdapat tonggak kecil yang diberi kain merah. Dua penanda lain diletakkan di sisi lapangan. Beberapa murid berdiri mengelilingi tempat latihan, sementara tiga orang sedang menerima penjelasan dari Han.
+
+Tang Mu melihat Qian datang.
+
+“Tidak membawa pedang?”
+
+“Tabib hanya mengizinkan latihan tanpa senjata.”
+
+Tang melirik balutan di tangan kanan Qian. “Kalau begitu, kita tidak perlu mengulang latihan kemarin.”
+
+“Sepertinya tidak.”
+
+Han memanggil mereka mendekat.
+
+“Latihan hari ini bukan menjaga satu tonggak dari dua penyerang,” katanya. “Kalian akan menghadapi perubahan sasaran. Ada seorang pembawa tanda yang harus melewati jalur, dan ada dua orang yang berusaha menghalanginya. Namun, pembawa tanda tidak selalu mengambil jalan yang sama. Penyerang juga boleh mengubah sasaran jika jalur utama tertutup.”
+
+Ia menunjuk tiga garis kapur.
+
+“Tidak ada yang boleh memukul tubuh. Penyerang hanya menyentuh kain penanda dengan tongkat lunak. Jika pembawa tanda kehilangan keseimbangan atau jatuh, semua gerakan berhenti. Tidak ada yang boleh menarik atau mendorong tubuh pasangan.”
+
+Han membagi kelompok. Qian dan Tang mendapat tugas menjaga dua jalur. Xu Cheng menjadi salah satu penyerang. Luo Peng bertugas membawa tanda pada putaran pertama.
+
+“Tujuan kalian bukan memenangkan setiap pertukaran,” lanjut Han. “Kalian harus memilih jalur yang perlu ditutup. Jangan mengejar gerak yang tidak mengancam sasaran. Tetapi jangan pula mengabaikan orang yang benar-benar berada dalam bahaya.”
+
+Qian memandang tiga jalur itu. Tidak ada tonggak tunggal yang harus dijaga. Pembawa tanda dapat berpindah di antara garis, sementara penyerang dapat memaksanya mengubah arah.
+
+“Mulai ketika saya memberi aba-aba,” kata Han.
+
+Luo Peng berdiri di garis awal dengan pita merah terikat pada lengan kiri. Xu berada di sisi kanan. Seorang murid lain, Gao Ming, menunggu di dekat jalur tengah. Tang mengambil posisi di sisi dalam, sementara Qian berdiri lebih dekat ke jalur luar.
+
+Aba-aba diberikan.
+
+Luo berlari ke depan, tetapi tidak langsung memilih jalur. Ia memperlambat langkah di dekat percabangan. Xu bergerak mendekat dari kanan. Qian melihat bahu Xu mengarah ke jalur luar, tetapi kaki depannya belum menapak penuh.
+
+Ia tidak bergerak.
+
+Luo justru memutar tubuh dan masuk ke jalur tengah. Tang menggeser pijakan untuk menutup jalan. Gao Ming bergerak dari sisi berlawanan, membuat Luo mengubah arah sekali lagi.
+
+Qian maju setengah langkah. Ia menjaga jalur luar tanpa meninggalkan ruang tengah sepenuhnya. Ketika Luo mencoba memotong di antara mereka, Tang memberi tanda dengan suara pendek. Qian menutup sudut yang terbuka, dan Luo harus kembali ke garis awal.
+
+Han mengangkat tangan.
+
+“Berhenti. Ulangi.”
+
+Mereka kembali ke posisi. Tidak ada yang tersentuh. Putaran pertama selesai tanpa hasil, tetapi Han tidak menyebutnya kemenangan.
+
+“Qian, kamu menunggu sampai kaki Xu menapak sebelum bergerak. Itu lebih baik daripada mengikuti bahunya. Namun, jangan hanya memperhatikan orang yang berdiri di depanmu. Lihat juga jalur yang mungkin dipilih pembawa tanda.”
+
+Qian mengangguk.
+
+Putaran kedua dimulai dengan peran yang sama.
+
+Luo kembali bergerak ke tengah. Xu tidak mendekati Qian seperti sebelumnya. Ia berlari ke arah Tang, lalu memotong langkah tepat sebelum mencapai garis dalam. Tang mundur setengah langkah untuk menghindari tabrakan. Pada saat yang sama, Luo mengubah arah menuju jalur luar.
+
+Qian melihat perubahan itu. Ia dapat menutup jalur luar dengan dua langkah, tetapi Tang kini berdiri terlalu dekat dengan Gao Ming. Kaki Tang tersangkut pada penanda rendah yang bergeser ketika ia mundur. Tubuhnya miring, dan satu lutut hampir menyentuh tanah.
+
+Qian bergerak ke arahnya.
+
+Ia tidak sempat memikirkan jalur luar. Tang kehilangan pijakan di tengah gerakan Xu, dan tongkat lunak Xu masih berada dekat sisi tubuhnya. Jika Qian membiarkan Tang jatuh ke arah itu, keduanya dapat bertabrakan.
+
+Qian melangkah menyilang, menempatkan bahu kirinya di antara Tang dan tongkat. Ia tidak menyentuh tubuh Tang. Ia hanya mengambil ruang yang cukup agar Tang dapat mengembalikan pijakan tanpa terdesak.
+
+“Luar!” seru Tang.
+
+Qian menoleh.
+
+Luo telah melewati garis luar. Pita merah pada lengannya menyentuh kain penanda di ujung jalur.
+
+Han segera mengangkat tangan. “Berhenti.”
+
+Tang menegakkan tubuh. Xu mundur dua langkah. Luo melepaskan pita merah dan kembali ke garis awal.
+
+“Lututmu?” tanya Qian.
+
+“Tidak apa-apa. Hanya tersangkut penanda.”
+
+Qian melihat penanda rendah yang bergeser. Ia tidak mengulurkan tangan kanan untuk membetulkannya. Ia menggunakan kaki kiri untuk mendorong benda itu menjauh dari jalur, lalu menunggu Han memeriksa posisinya.
+
+Han memanggil mereka ke tengah.
+
+“Qian, kenapa kamu meninggalkan jalur luar?”
+
+“Tang kehilangan pijakan. Xu masih berada dekat dengannya. Saya khawatir mereka akan bertabrakan.”
+
+“Apakah kamu melihat Luo berpindah?”
+
+“Ya.”
+
+“Apakah kamu tahu dia akan mencapai penanda?”
+
+Qian diam sejenak. “Saya melihat jalurnya terbuka, tetapi saya memilih membantu Tang.”
+
+Han memandang Tang. “Kamu meminta bantuan?”
+
+“Tidak. Saya sedang mencoba menjaga keseimbangan.”
+
+“Kalau begitu, Qian mengambil keputusan berdasarkan keadaan yang dilihatnya, bukan aba-aba darimu.”
+
+Han kembali kepada Qian. “Kamu memilih mencegah rekanmu jatuh dan terkena tongkat. Akibatnya, jalur luar terbuka. Dalam latihan ini, itu berarti kalian kehilangan sasaran. Dalam keadaan sungguhan, pilihan semacam itu mungkin menyelamatkan seseorang. Namun, kamu harus memahami harga yang menyertainya.”
+
+Qian menatap garis kapur di tanah.
+
+“Apakah saya seharusnya tetap menjaga jalur?”
+
+“Tidak ada jawaban yang berlaku untuk setiap keadaan. Jika Tang hanya kehilangan pijakan sesaat dan masih dapat mengatasinya, mungkin tugasmu tetap menutup jalur. Jika ia benar-benar akan jatuh ke lintasan senjata, membantunya dapat menjadi pilihan yang tepat. Masalahnya, kamu belum menilai seberapa besar bahaya itu. Kamu melihat gerak tubuhnya dan langsung mengambil keputusan.”
+
+Tang mengusap lututnya. “Aku memang hampir jatuh. Tetapi aku masih bisa menahan tubuh.”
+
+“Dan kamu tidak memberi tanda,” kata Han. “Kalian harus belajar berkomunikasi sebelum keadaan menjadi kacau. Penjaga tidak bisa membaca pikiran rekannya.”
+
+Xu Cheng mengangkat tangan. “Pengajar, apakah penyerang boleh sengaja mengubah arah untuk membuat penjaga memilih antara sasaran dan rekannya?”
+
+“Boleh, selama gerakan tetap terkendali dan tidak membahayakan orang.”
+
+Xu mengangguk. Ia tidak memandang Qian ketika kembali ke tempatnya.
+
+Han mengubah posisi penanda rendah dan meminta kelompok mengulang dengan kecepatan lebih lambat. Kali ini Tang dan Qian harus menyebutkan wilayah masing-masing sebelum aba-aba. Mereka juga harus memberi tanda jika pijakan atau posisi rekan berubah.
+
+“Jalur dalam milikku,” kata Tang.
+
+“Jalur luar milikku. Kalau salah satu kehilangan pijakan, beri tanda sebelum bergerak,” jawab Qian.
+
+Putaran ketiga dimulai.
+
+Luo bergerak ke tengah. Xu mendekati Tang, tetapi tidak membuat gerakan yang sama seperti sebelumnya. Ia berhenti lebih jauh, lalu mengubah arah ke sisi luar. Tang tidak mengejarnya. Ia menjaga jalur dalam dan memberi tanda ketika Luo mulai memotong.
+
+“Dalam.”
+
+Qian melihat Luo mengubah lintasan. Ia menutup jalur luar, tetapi tidak bergerak terlalu jauh. Xu kini berada di belakang garis yang dijaga Tang. Qian tidak dapat melihat seluruh tubuh Xu tanpa memutar kepala, tetapi ia mendengar langkah yang mendekat.
+
+“Belakangmu,” serunya.
+
+Tang berputar setengah badan. Xu menghentikan gerakan sebelum mencapai garis dalam. Luo memanfaatkan jeda itu untuk berpindah ke jalur tengah.
+
+Qian harus memilih. Ia dapat kembali ke luar dan membiarkan Tang menangani Luo, atau menutup jalur tengah yang kini terbuka. Ia memilih tengah. Tang tetap menjaga sisi dalam, sementara Xu tidak mendapat ruang untuk memotong dari belakang.
+
+Luo berhenti sebelum menyentuh penanda. Ia mengangkat tangan.
+
+Han memberi aba-aba berhenti.
+
+“Tidak ada sasaran yang tersentuh,” kata Han. “Tetapi jangan menganggap kalian sudah berhasil menguasai latihan. Kalian hanya menjaga dua jalur dengan komunikasi yang lebih baik. Penyerang juga menghentikan gerakan ketika garis tertutup.”
+
+Tang mengangguk. Napasnya sedikit lebih berat.
+
+Qian merasakan telapak kanannya berdenyut ringan. Ia tidak menggerakkan jari untuk menguji rasa sakit.
+
+Han meminta mereka bertukar peran. Qian tetap tidak menjadi penyerang karena tangan kanannya belum boleh menerima tekanan. Ia diminta mengamati dari tepi lapangan dan menyebutkan kapan seorang penjaga meninggalkan wilayahnya tanpa alasan yang cukup.
+
+Dari beberapa putaran, Qian melihat bahwa penyerang tidak harus selalu mengejar sasaran. Kadang-kadang mereka bergerak untuk memaksa penjaga memilih. Namun, ia juga melihat satu kelompok yang gagal karena kedua penjaga terlalu takut meninggalkan wilayah masing-masing. Pembawa tanda lewat di tengah tanpa seorang pun berani mengubah posisi.
+
+Han menghentikan latihan kelompok itu.
+
+“Wilayah adalah tanggung jawab, bukan batas yang membuat kalian buta,” katanya. “Jika keadaan berubah, kalian harus menilai ulang. Tetapi jangan bergerak hanya karena lawan menginginkan kalian bergerak.”
+
+Setelah latihan selesai, Qian menghampiri Tang.
+
+“Lututmu benar-benar tidak sakit?”
+
+“Tidak. Penandanya hanya tersangkut di ujung sepatu.”
+
+“Aku melihat tubuhmu miring.”
+
+“Aku juga merasakannya. Tetapi aku masih bisa menahan diri.”
+
+Qian mengangguk. “Aku bergerak terlalu cepat.”
+
+Tang mengangkat bahu. “Kamu tidak tahu seberapa jauh aku kehilangan keseimbangan. Aku juga tidak memberi tanda. Kita berdua harus memperbaikinya.”
+
+Ia mengambil perlengkapannya dan berjalan menuju tempat penyimpanan.
+
+Qian tetap di halaman sampai murid lain selesai membereskan penanda. Ia tidak merasa keputusan untuk membantu Tang salah. Namun, ia juga tidak dapat mengabaikan bahwa Luo berhasil mencapai sasaran karena ia meninggalkan jalurnya. Dalam latihan, hasil itu tercatat sebagai kegagalan. Dalam keadaan lain, mungkin hasilnya berbeda. Ia belum memiliki cukup pengalaman untuk mengetahui batas antara keduanya.
+
+Di ruang perawatan, tabib memeriksa telapak kanannya. Tidak ada pembengkakan baru. Kekakuan di pangkal ibu jari masih ada, tetapi tidak bertambah.
+
+“Kamu tidak menggunakan tangan itu untuk menahan tubuh?” tanya tabib.
+
+“Tidak.”
+
+“Bagus. Pertahankan. Jangan tergoda menguji kekuatannya hanya karena hari ini tidak terasa lebih sakit.”
+
+Qian mengangguk.
+
+Saat meninggalkan ruang perawatan, ia melihat Tang menunggu di dekat pintu halaman. Mereka berjalan kembali tanpa membicarakan latihan.
+
+Qian mulai memahami bahwa mengamati gerakan lawan bukan satu-satunya hal yang harus ia pelajari. Ia juga harus membaca keadaan orang di sekitarnya, menentukan bahaya yang paling mendesak, dan menerima bahwa satu pilihan dapat membuka celah di tempat lain.
+
+Ia belum tahu bagaimana menimbang semua itu dengan cepat.
+
+Hari ini, ia memilih mencegah Tang jatuh dan membiarkan sasaran terbuka. Ia tidak menyesali pilihan itu, tetapi ia juga tidak akan berpura-pura bahwa tidak ada harga yang harus dibayar.
