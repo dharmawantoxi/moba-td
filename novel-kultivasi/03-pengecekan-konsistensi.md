@@ -545,3 +545,22 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Belum ada balasan Balai Tugas dan belum ada laporan baru pascapemeriksaan pos.
 - [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 28 tercatat di `61-audit-pembacaan-prosa-era2-bab28.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 34. Pemeriksaan tambahan prosa Era 2 — Bab 29
+
+- [ ] Bab 29 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Zhou meminta bantuan kepala dusun Li Shun untuk menemui Han Du; tidak ada pemaksaan atau interogasi sepihak.
+- [ ] Li Shun menunjukkan catatan pembagian tugas dan bahan pemeliharaan; Han Du terdaftar sebagai penjaga pos.
+- [ ] Han Du mengakui melepas pasak retak empat hari sebelumnya dan membawanya ke bengkel Duan Kui.
+- [ ] Han Du mengambil tali pengganti dari gudang dan membawanya ke pos pada hari sebelum pemeriksaan, tetapi belum memasangnya.
+- [ ] Duan Kui menunjukkan pasak lama yang retak; pasak pengganti belum dibuat karena bahan yang dibawa tidak sesuai.
+- [ ] Hilangnya pasak memiliki penjelasan yang dapat diperiksa, tetapi kondisi tali cabang yang aus belum terjelaskan.
+- [ ] Han Du tidak dinyatakan sengaja merusak pos; kelalaiannya adalah melepas pasak tanpa memberi tahu pengurus dusun dan menunda perbaikan.
+- [ ] Li Shun berencana memberi peringatan sementara kepada pengguna jalur utara; pemasangannya belum dikonfirmasi.
+- [ ] Zhou mengirim laporan kepada Balai Tugas melalui pembawa pesan pada sore hari; belum ada balasan.
+- [ ] Qian tetap pembantu pencatatan dan berhenti ketika pangkal ibu jari menegang.
+- [ ] Gerobak dan muatan tetap di rumah singgah, dijaga Wei Shun dan petugas perlengkapan.
+- [ ] Peti ketiga dan lembar harian yang hilang belum ditemukan.
+- [ ] Tidak ada pertarungan, teknik bernama, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 29 tercatat di `62-audit-pembacaan-prosa-era2-bab29.md`; nilai model bukan pengganti uji pembaca manusia.
