@@ -1,6 +1,6 @@
 # Pengecekan Konsistensi Novel: LANGIT KEDUA
 
-Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bible dan roadmap kanon terbaru, premis Era 1 terbaru yang disetujui penulis berlaku.
+Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama dari kritik. Semua status kanon bersifat sementara dan dapat direvisi. Jika konsistensi bertentangan dengan kualitas dramatik, jangan menambal cerita secara paksa demi mempertahankan versi lama; evaluasi dan pilih versi cerita yang lebih kuat, lalu selaraskan dokumen.
 
 ## 1. Status Kanon dan Naskah
 
@@ -474,3 +474,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Hindari pengulangan pola konflik. Jika dua arc berturut-turut memakai pola pekerjaan/perebutan sumber daya/kelompok lokal/peningkatan teknik, arc berikutnya harus menawarkan struktur konflik atau tujuan yang berbeda.
 - [ ] Akhir novel ditentukan oleh penyelesaian konflik utama, misteri, dan perjalanan karakter; bukan target jumlah bab.
 - [ ] Catat keputusan perubahan roadmap dan alasan dramatiknya agar dokumen lain tetap selaras.
+
+
+## 21. Gerbang Kualitas Cerita dan Hak Revisi
+
+Checklist ini berlaku untuk outline, naskah, tokoh, teknik, sistem kultivasi, dan seluruh era. Konsistensi tidak boleh menjadi alasan mempertahankan bagian yang membosankan.
+
+- [ ] Setiap bab mengubah keadaan, pengetahuan, hubungan, risiko, tujuan, atau posisi tokoh; jika tidak, padatkan atau hapus.
+- [ ] Setiap arc memiliki konflik dan pengalaman pembaca yang khas; jangan mengulang pola pekerjaan → perebutan sumber daya → kelompok lokal → peningkatan teknik.
+- [ ] Aksi bela diri, intrik, perjalanan, misteri, hubungan, dan perkembangan dunia hadir sesuai kebutuhan, bukan mengikuti formula tetap.
+- [ ] Tokoh pendukung memiliki tujuan dan keputusan sendiri; mereka tidak hanya menjadi pemberi misi, lawan latihan, tabib, atau alat kemajuan Qian.
+- [ ] Qian mengalami kemenangan, kekalahan, kesalahan, pilihan sulit, dan konsekuensi yang mengubah dirinya; jangan menjadikan kenaikan kultivasi sebagai satu-satunya ukuran perkembangan.
+- [ ] Setiap konflik memiliki taruhan yang terasa bagi pembaca dan penyelesaian yang tidak mudah ditebak hanya dari pola arc sebelumnya.
+- [ ] Periksa apakah adegan/konflik dapat dipotong tanpa kehilangan dampak. Jika bisa, potong atau gabungkan.
+- [ ] Jangan mempertahankan tokoh, kematian, teknik, hasil duel, urutan peristiwa, atau pembagian era hanya karena pernah disetujui.
+- [ ] Sebelum revisi besar, catat alasan dramatik, dampak terhadap sebab-akibat, dan dokumen yang perlu diselaraskan.
+- [ ] Setelah revisi, lakukan audit ulang motivasi, pengetahuan tokoh, waktu tempuh, usia, luka, kemampuan, kepemilikan teknik, dan konsekuensi.
+- [ ] Tandai apakah sebuah keputusan adalah fondasi identitas, pilihan plot sementara, atau detail yang masih terbuka. Jangan mencampur ketiganya.
