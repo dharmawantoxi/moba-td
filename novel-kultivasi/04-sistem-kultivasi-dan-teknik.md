@@ -36,7 +36,7 @@ Kombinasi kedua bakat tersebut membentuk potensi gaya bertarung Qian, tetapi tid
 
 ## 2. Sistem Kultivasi Umum Tetap Sembilan Lapis
 
-Sembilan lapis wuxia dalam Bible tetap berlaku dan tidak diganti oleh jenjang Jaringan Simpul Tiga Arus:
+Sembilan lapis wuxia dalam Bible tetap berlaku. Sistem pascadantian Qian tidak memakai jenjang Jaringan Simpul:
 
 1. **Lian Ti** — fondasi tubuh.
 2. **Tong Jin** — kekuatan tersalur melalui tendon.
