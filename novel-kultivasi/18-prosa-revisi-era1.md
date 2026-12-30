@@ -12,7 +12,7 @@ Tiga potong. Yang paling besar berada di dekat tepi, kulitnya masih menempel pad
 
 Pagi belum sepenuhnya terang. Asap tipis dari tungku dapur menggantung di atas halaman belakang, bercampur bau ubi rebus, kayu basah, dan pakaian yang belum kering. Para budak berdiri dalam dua baris. Tidak ada yang berbicara keras. Suara pengawas dari dekat meja pembagian sudah cukup membuat mereka menahan kata-kata.
 
-Qian duduk di ujung bangku panjang. Punggungnya menempel pada dinding, sehingga tidak ada orang yang bisa berdiri di belakangnya tanpa ia sadari. Ia makan perlahan. Potongan pertama ditelan tanpa dikunyah lama. Potongan kedua disimpan di dalam mulut sampai ia selesai meneguk air. Yang terbesar baru dimakan setelah ia memastikan tidak ada tugas tambahan yang diumumkan.
+Qian duduk di ujung bangku panjang. Ia memilih tempat duduk dengan punggung menghadap dinding agar tidak ada orang yang dapat mendekatinya dari belakang tanpa ia sadari. Ia makan perlahan. Ia menghabiskan potongan pertama dengan cepat. Potongan kedua ditahannya di mulut sampai selesai meneguk air. Yang terbesar baru dimakan setelah ia memastikan tidak ada tugas tambahan yang diumumkan.
 
 Seorang anak kurus di seberang bangku menatap mangkuknya.
 
@@ -20,11 +20,11 @@ Qian melihat tatapan itu, lalu menunduk lagi.
 
 Anak itu tidak meminta. Qian tidak menawarkan.
 
-Di tempat ini, makanan yang diberikan hari ini tidak menjamin jatah esok. Orang yang menghabiskan tenaga untuk menyenangkan orang lain bisa saja menerima pekerjaan mereka ketika orang itu jatuh sakit. Qian telah melihatnya cukup sering untuk tidak menganggap berbagi sebagai kebajikan yang selalu aman.
+Di tempat ini, makanan yang diberikan hari ini tidak menjamin jatah esok. Ia pernah melihat pekerja yang sering membantu orang lain justru harus mengambil alih pekerjaan mereka ketika orang-orang itu jatuh sakit. Karena itu, Qian tidak menganggap berbagi sebagai tindakan yang selalu aman.
 
-Ia dibeli Sekte Lingjian ketika berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Dari bangku panjang itu, ia dapat melihat menara jaga di atas gerbang. Setiap kereta yang keluar diperiksa, dan pekerja harus tercatat dalam daftar pengawas.
+Sekte Lingjian membelinya ketika ia berusia sekitar empat tahun. Ia tidak mengingat jalan menuju sekte atau orang yang membawanya. Ingatan paling awal yang masih jelas adalah tempat tinggal pekerja dan gerbang luar yang dijaga. Dari bangku panjang itu, ia dapat melihat menara jaga di atas gerbang. Setiap kereta yang keluar diperiksa, dan pekerja harus tercatat dalam daftar pengawas.
 
-Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki bekal untuk hidup di luar, dan tidak ada tempat yang dapat ia tuju.
+Beberapa tahun lalu, seorang budak pernah melarikan diri. Penjaga menemukannya di jalan menuju kota dan membawanya kembali. Lelaki itu tidak memiliki uang, tempat berlindung, atau orang yang bersedia melindunginya. Setelah kembali, ia menerima hukuman dan ditempatkan di bawah pengawasan lebih ketat. Qian tidak pernah menganggap gerbang itu sebagai jalan aman menuju kebebasan. Ia belum memiliki uang atau tempat tinggal di luar sekte, dan tidak ada orang yang dapat memberinya perlindungan.
 
 Tongkat kayu mengetuk tiang dua kali.
 
@@ -84,7 +84,7 @@ Qian menoleh ke depan ketika pekerja di belakangnya hampir menabrak bahunya.
 
 Qian kembali bergerak.
 
-Ia tidak tahu apa yang baru saja dilakukan murid tersebut. Ia hanya tahu ada sesuatu selain kekuatan lengan yang membuat bilah itu melukai kayu tanpa menyentuhnya. Ia juga melihat bahwa murid itu tidak dapat mengulang gerakan tanpa perubahan pada napas dan ketegangan pergelangan tangannya. Ia menarik napas panjang sebelum kembali ke posisi awal.
+Ia tidak tahu apa yang baru saja dilakukan murid tersebut. Ia hanya tahu ada sesuatu selain kekuatan lengan yang membuat bilah itu melukai kayu tanpa menyentuhnya. Setelah gerakan itu, napas murid tersebut berubah dan pergelangan tangannya sempat bergetar. Murid itu menarik napas panjang sebelum kembali ke posisi awal.
 
 "Jangan menatap terlalu lama."
 
@@ -172,7 +172,7 @@ Murid kedua menyentuhkan tumitnya ke batu tanpa langsung menekan seluruh berat. 
 
 Qian memperhatikan debu di bawah kaki mereka.
 
-Pada gerakan pertama, debu terdorong sebelum bahu berhenti. Pada gerakan kedua, debu baru bergeser setelah pinggang mulai kembali ke posisi semula.
+Pada gerakan pertama, debu di bawah kaki depan terseret ketika murid menghentikan bilah. Pada gerakan kedua, pijakannya tetap saat bilah berhenti. Debu baru bergeser ketika ia memutar tubuh kembali.
 
 Ia mencoba mengingat urutannya: tumit, pinggang, bahu, bilah. Bukan sekadar ke mana pedang bergerak, melainkan bagian mana yang lebih dahulu menerima berat.
 
@@ -268,7 +268,7 @@ Sasaran batu jatuh miring ke sisi kereta.
 
 Salah satu pekerja melompat mundur. Deng Shun menarik pekerja lain menjauh. Qian berusaha menahan rangka kereta agar tidak menghantam kaki mereka, tetapi tangan kanannya tersangkut pada tonjolan logam di sisi rangka.
 
-Rasa sakit tajam terasa di telapak tangannya.
+Tonjolan logam menggores telapak tangannya. Rasa sakit tajam langsung terasa.
 
 Ia menarik tangan. Kulit di bawah ibu jari terbuka, darah mengalir di sela jarinya. Kereta menghantam tanah. Sasaran batu retak lebih lebar dan sebagian pecah menjadi kepingan besar.
 
@@ -359,7 +359,7 @@ Tabib mengoleskan ramuan berbau tajam pada luka. Rasa panas menyebar dari pangka
 
 "Itu urusan pengawasmu. Luka tidak akan menutup lebih cepat karena kamu diperintah bekerja."
 
-Tabib membungkus telapak Qian dengan kain bersih. Ikatan dibuat melingkari pergelangan tanpa menekan jari. Ia lalu memeriksa bahu Qian yang terbentur rangka kereta. Tidak ada tulang yang patah, tetapi ototnya memar dan gerakan mengangkat lengan terasa sakit.
+Tabib membungkus telapak Qian dengan kain bersih. Tabib melilitkan kain pada pergelangan tanpa menekan jari. Ia lalu memeriksa bahu Qian yang terbentur rangka kereta. Tidak ada tulang yang patah, tetapi ototnya memar dan gerakan mengangkat lengan terasa sakit.
 
 "Jangan tidur menindih bahu itu."
 
@@ -447,7 +447,7 @@ Ia memandang pintu gudang. Deng Shun tidak ada di sana.
 
 "Ketika Tuan Ma memerintahkan pekerjaan dilanjutkan, Deng Shun berada paling dekat dengannya," kata Qian. "Dia mendengar peringatan tentang tali."
 
-Ma Zhen memutar kepala.
+Ma Zhen menoleh.
 
 Petugas menulis nama itu. "Deng Shun. Apakah dia melihat keadaan tali sebelum kereta bergerak?"
 
@@ -547,7 +547,7 @@ Qian tidak membantah.
 
 "Kamu punya waktu untuk memikirkan siapa yang akan menanggung akibatnya."
 
-Qian menatap balutan di telapak tangannya. Ia tidak menemukan jawaban yang dapat mengubah apa yang telah dicatat.
+Qian melihat balutan di telapak tangannya. Tidak ada jawaban yang dapat mengubah keterangan yang sudah dicatat.
 
 Deng mengambil kembali kayu yang sedang dihaluskan. "Aku belum memutuskan apakah akan memberi keterangan. Jangan menganggap aku sudah memilih pihakmu."
 
@@ -600,7 +600,7 @@ Qian memulai pekerjaan dengan tangan kiri.
 
 Tumpukan kayu di dekat gudang harus dipisahkan menurut panjang dan ketebalannya. Kayu yang masih lurus diletakkan di rak atas. Potongan yang retak atau melengkung dimasukkan ke keranjang untuk bahan bakar. Pekerjaan itu tidak memerlukan banyak tenaga, tetapi lebih lambat ketika ia hanya dapat menggunakan satu tangan.
 
-Ia mencoba menjepit sebatang kayu dengan siku kiri, lalu memindahkannya dengan telapak. Kayu itu terlepas dan jatuh ke tanah.
+Ia menjepit sebatang kayu di antara lengan kiri dan tubuh, lalu memindahkannya dengan tangan kiri. Kayu itu terlepas dan jatuh ke tanah.
 
 Pekerja di sebelahnya menoleh.
 
@@ -722,11 +722,11 @@ Ia menyimpan keterangan itu dan tidak meminta lebih.
 
 Lelaki itu kembali memilah tali. Percakapan selesai.
 
-Qian meninggalkan gudang dengan satu keterangan baru, tetapi tidak memiliki saksi yang bersedia bicara. Ia juga telah menghabiskan sebagian jatahnya. Informasi itu belum cukup untuk membuktikan bahwa Ma Zhen sengaja membahayakan pekerja, tetapi cukup untuk menunjukkan bahwa tali tersebut telah diperiksa sebelum digunakan.
+Qian meninggalkan gudang dengan satu keterangan baru, tetapi belum memiliki saksi lain yang bersedia bicara. Ia juga telah menghabiskan sebagian jatahnya. Informasi itu belum cukup untuk membuktikan bahwa Ma Zhen sengaja membahayakan pekerja, tetapi cukup untuk menunjukkan bahwa tali tersebut telah diperiksa sebelum digunakan.
 
 Di halaman belakang, ia melihat Deng Shun sedang memperbaiki pegangan keranjang. Lelaki tua itu mengikat bilah kayu yang retak dengan tali tipis. Lutut kanannya ditekuk sedikit, tetapi ia tidak membebani kaki itu terlalu lama.
 
-Qian berhenti pada jarak beberapa langkah.
+Qian berhenti beberapa langkah darinya.
 
 "Deng Shun."
 
@@ -784,7 +784,7 @@ Deng meletakkan keranjang. "Itu bukan alasan bagimu untuk menentukan pilihanku."
 
 Qian tidak memaksa. Ia pergi sebelum percakapan berubah menjadi pertengkaran lain.
 
-Sore hari, petugas Balai Urusan Dalam kembali ke gudang. Ia meminta pekerja yang bertugas mengikat tali untuk menjelaskan pemeriksaan terakhir. Qian berada di dekat pintu saat petugas itu bertanya. Pekerja tersebut menjawab bahwa ia tidak ingat tanggalnya dengan pasti dan tidak melihat siapa yang mengambil gulungan itu.
+Sore hari, petugas Balai Urusan Dalam kembali ke gudang. Ia meminta pekerja pengikat tali menjelaskan pemeriksaan terakhir. Qian berada di dekat pintu saat petugas bertanya. Pekerja itu mengatakan tidak ingat tanggalnya dengan pasti dan tidak melihat siapa yang mengambil gulungan tersebut. Qian mengenali jawaban itu sebagai penarikan keterangan yang sebelumnya disampaikan kepadanya. Pekerja itu menghindari pandangannya.
 
 Petugas mencatat keterangannya. Ia tidak menekan lebih jauh.
 
@@ -975,7 +975,7 @@ Saat Qian kembali ke halaman, Ma Zhen sudah menunggunya.
 
 "Saya menemukan potongan dari tali yang putus."
 
-Ma Zhen mengangkat potongan kayu kecil yang ia bawa. Ia mengetuknya pada telapak tangan kiri Qian. Tidak keras, tetapi cukup untuk membuat Qian menarik tangan.
+Ma Zhen mengetukkan ujung tongkat hitamnya pada telapak tangan kiri Qian. Tidak keras, tetapi cukup untuk membuat Qian menarik tangan.
 
 "Jangan gunakan tanganmu untuk mencari perkara yang bukan urusanmu."
 
@@ -1065,13 +1065,13 @@ Deng memandangnya beberapa saat. "Bagus."
 
 Hanya itu yang ia katakan.
 
-Qian membawa mangkuk ke tempat pencucian. Ia tidak merasa telah memperbaiki hubungan mereka. Deng masih menjaga jarak, dan ia masih harus menanggung akibat keputusan sebelumnya.
+Qian membawa mangkuk ke tempat pencucian. Deng masih menjaga jarak, dan Qian tetap harus menanggung akibat keputusannya.
 
 Namun kali ini ia tidak memakai nama orang lain untuk memperoleh keterangan. Ia membawa benda yang dapat diperiksa dan membiarkan petugas menentukan artinya.
 
 Sebelum tidur, Qian memeriksa balutan tangan kanannya. Ada sedikit noda darah pada kain dekat ibu jari. Ia harus meminta tabib menggantinya esok pagi.
 
-Di luar, suara langkah terdengar berhenti di depan bangunan pekerja. Seseorang berbicara singkat dengan penjaga.
+Langkah kaki berhenti di depan bangunan pekerja. Seseorang berbicara singkat dengan penjaga.
 
 Qian mengenali suara Ma Zhen.
 
@@ -1166,7 +1166,7 @@ Ma Zhen menarik tongkat kembali. "Kamu belajar menghindar?"
 
 "Semua orang di sini tidak ingin dipukul."
 
-Ma Zhen maju lagi. Kali ini ia tidak mengangkat tongkat tinggi. Ia menggerakkan tangan kanan pendek ke arah rusuk Qian sambil menjaga tubuh tetap rendah.
+Ma Zhen maju lagi. Kali ini ia tidak mengangkat tongkat tinggi. Ia mengayunkan tongkat dengan gerakan pendek ke arah rusuk Qian sambil menjaga tubuh tetap rendah.
 
 Qian melihat bahu Ma Zhen bergerak, tetapi kaki depannya tidak menekan tanah dengan cara yang sama. Ia mengira serangan itu hanya gerak untuk memancingnya mundur.
 
@@ -1692,9 +1692,9 @@ Qian tidak bergerak.
 
 Murid luar mengangkat pedang kayu setinggi bahu. Kaki depannya bergerak masuk, tetapi tumit tidak menekan penuh. Bahunya turun dan ujung pedang mengarah ke lengan kiri Qian. Qian memperkirakan bilah akan menyapu dari sisi luar, lalu menggeser tubuh dan mengangkat lengan kiri untuk menghindar.
 
-Gerakan itu ternyata umpan. Murid itu tidak memindahkan berat ke kaki depan. Ia memutar pinggang dari posisi belakang dan mengayunkan pedang rendah ke arah kaki Qian. Qian terlambat menurunkan pusat berat. Bilah menghantam sisi paha, kakinya kehilangan tumpuan, dan ia jatuh ke satu lutut.
+Gerakan itu ternyata umpan. Murid itu tidak memindahkan berat ke kaki depan. Ia memutar pinggang dengan tumpuan pada kaki belakang, lalu mengayunkan pedang rendah ke arah kaki Qian. Qian terlambat menurunkan pusat berat. Bilah menghantam sisi paha, kakinya kehilangan tumpuan, dan ia jatuh ke satu lutut.
 
-Sebelum Qian dapat bangkit, murid itu maju satu langkah dan menghantam sisi dadanya dengan pangkal pedang kayu. Tenaga dalam yang dialirkan ke bilah memberi tekanan singkat di balik benturan.
+Sebelum Qian dapat bangkit, murid itu maju satu langkah dan menghantam sisi dadanya dengan pangkal pedang kayu. Tenaga dalam yang dialirkan ke bilah menambah daya benturan. Tekanan itu terasa pada dada Qian meski bilah hanya mengenai sisi tubuhnya.
 
 Napas Qian terputus. Rasa sakit pada rusuk yang belum pulih menjalar sampai punggungnya.
 
@@ -1881,7 +1881,7 @@ Han mencatat jawaban itu. "Tetua Gu akan bertanya tentang insiden di halaman. Ja
 
 Qian mengangguk.
 
-Gu Shouyuan masuk dari pintu samping. Ia berjalan tanpa tergesa. Jubah kelabunya tidak memiliki hiasan, dan rambut yang mulai memutih terikat rapi. Ia berhenti di belakang meja, lalu memandang Qian.
+Gu Shouyuan masuk dari pintu samping dan berhenti di belakang meja. Ia memandang Qian.
 
 "Chen Qian?"
 
@@ -2096,7 +2096,7 @@ Qian memperhatikan kaki kedua murid.
 
 Gu tidak langsung menjawab. Ia meminta kedua murid mengulang gerakan, kali ini dengan aba-aba berhenti yang diberikan pada waktu berbeda.
 
-Ketika aba-aba datang saat pedang murid pertama masih bergerak, ia menghentikan bilah dan menggeser kaki belakang untuk menjaga keseimbangan. Murid kedua menghentikan bilah tanpa menggeser kaki, lalu mengambil satu langkah pendek ke samping.
+Ketika aba-aba datang saat pedang murid pertama masih bergerak, ia menghentikan bilah dan menggeser kaki belakang untuk menjaga keseimbangan. Murid kedua menghentikan bilah tanpa menggeser kaki. Setelah itu, ia mengambil satu langkah pendek ke samping.
 
 Gu memandang Qian. "Apakah jawabanmu benar?"
 
@@ -2222,7 +2222,7 @@ Gu menutup buku catatan kecil di hadapannya. "Kamu boleh kembali."
 
 Qian memberi hormat. Ia keluar bersama Han.
 
-Di luar halaman kecil, Han berjalan beberapa langkah sebelum berbicara.
+Di luar halaman kecil, Setelah berjalan beberapa langkah, Han berbicara.
 
 "Jangan mengira pengujian tadi membuatmu lebih kuat."
 
@@ -2242,7 +2242,7 @@ Han mengantarnya sampai pintu. "Kembali ke tabib. Jangan menambah pekerjaan."
 
 Qian berjalan keluar.
 
-Ia telah benar membaca dua gerakan dan salah membaca satu gerakan lain. Pada gerakan Gu, ia bahkan tidak dapat menemukan perbedaan yang dicari. Ia tidak merasa mendapat jawaban. Namun ia tahu bahwa ada hal yang dapat ia pelajari dari gerak manusia, selama ia tidak menganggap dugaan sebagai kepastian.
+Ia berhasil membaca dua gerakan, tetapi salah menyimpulkan arah serangan pada gerakan berikutnya. Pada gerakan Gu, ia bahkan tidak dapat menemukan perbedaan yang dicari. Ia tidak merasa mendapat jawaban. Namun ia tahu bahwa ada hal yang dapat ia pelajari dari gerak manusia, selama ia tidak menganggap dugaan sebagai kepastian.
 
 Di belakangnya, Gu meminta Han mengirim salinan hasil pengujian kepada petugas Balai Urusan Dalam. Perkara Ma Zhen belum selesai. Kesaksian Deng Shun juga belum diterima.
 
@@ -2521,7 +2521,7 @@ Deng lebih dahulu berbicara.
 
 "Belum. Aku hanya dipindahkan sementara."
 
-Qian membiarkan jawaban itu berhenti di sana.
+Qian tidak bertanya lagi.
 
 Deng memeriksa simpul yang dibuatnya. "Kamu tidak perlu terus menanyakan urusanku."
 
@@ -2720,7 +2720,7 @@ Qian masuk dengan langkah hati-hati. Telapak kanan masih dibalut, dan bahunya be
 
 "Belum ada keputusan. Kami ingin mendengar jawabanmu. Jika dibebaskan, apa yang akan kamu lakukan?"
 
-Qian menatap meja. Ia telah memikirkan pertanyaan itu, tetapi belum pernah menyampaikan jawabannya kepada orang-orang yang dapat mengubah hidupnya.
+Qian melihat meja di hadapannya. Ia telah memikirkan pertanyaan itu, tetapi belum pernah menyampaikan jawabannya kepada orang-orang yang dapat menentukan statusnya.
 
 "Saya ingin belajar bela diri."
 
@@ -2760,7 +2760,7 @@ Dewan meminta Qian menunggu di luar.
 
 Pintu ditutup. Para tetua kembali membahas pengajuan. Tetua pengelola tetap keberatan terhadap hilangnya tenaga kerja dan risiko preseden. Tetua lain menilai bukti penyalahgunaan cukup kuat dan rekomendasi Gu dapat dipertanggungjawabkan. Mereka tidak membahas pembebasan pekerja lain karena perkara itu tidak diajukan.
 
-Keputusan diambil setelah perbedaan pendapat dicatat.
+Setelah semua pendapat dicatat, para tetua mengambil keputusan.
 
 Qian dipanggil masuk kembali.
 
@@ -2804,13 +2804,13 @@ Di luar, Han Zhenyu menunggu. "Kamu sudah bebas. Jangan kembali ke tempat tingga
 
 Qian berjalan menuju gudang perbaikan.
 
-Deng Shun sedang duduk di meja kerja. Ia mengangkat kepala ketika melihat Qian datang. Matanya berhenti pada tanda kayu di tangan Qian.
+Deng Shun sedang duduk di meja kerja. Ia mengangkat kepala ketika melihat Qian datang. Pandangannya tertuju pada tanda kayu di tangan Qian.
 
 "Sudah diputuskan?"
 
 Qian mengangguk. "Saya bebas."
 
-Deng memandangnya beberapa saat, lalu kembali mengikat tali yang sedang diperbaiki.
+Deng melihat tanda kayu itu, lalu kembali mengikat tali yang sedang diperbaiki.
 
 "Bagus."
 
