@@ -112,3 +112,26 @@ Sebelum membuat outline bab baru:
 5. Baru pecah menjadi bab dengan panjang fleksibel.
 
 Kesimpulan: Qian tidak harus melanjutkan dari Fen Zhi. Status kultivasi aktif setelah Bab 330 perlu dirancang ulang dari keadaan dantian hancur dan pengalaman yang benar-benar dipertahankan. Cerita baru dimulai dari kebutuhan dramatik, bukan dari angka Bab 530.
+
+
+## 11. Rancangan Aktif: Sirkulasi Tanpa Pusat
+
+Mekanisme rinci telah dikembangkan dalam [dokumen Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md). Prinsip yang berlaku untuk rancangan baru:
+- Qian menyerap qi dari lingkungan melalui pernapasan dan proses kultivasi; makanan dan istirahat mendukung tubuh, bukan menjadi sumber qi langsung.
+- Qi dimurnikan melalui putaran sirkulasi berulang untuk menyelaraskannya dengan tubuh. Pemurnian bukan pemadatan menjadi cadangan.
+- Qi harus terus bergerak. Tidak ada dantian, dantian mini, atau tempat penyimpanan simpul.
+- Napas mengatur ritme, gerak tubuh membantu dorongan aliran; keduanya bukan organ atau sumber qi pengganti.
+- Aliran Inti menjaga kesinambungan; Cabang mengarahkan aliran; Silang mengubah atau menggabungkan jalur.
+- Aliran awal kecil, lambat, dan mudah terputus. Tidak ada pengisian ulang instan atau serangan qi jarak jauh pada tahap awal.
+- Perkembangan dicatat melalui kemampuan yang terbukti, bukan nama tahap atau jumlah simpul.
+- Sistem ini bukan lebih unggul secara mutlak daripada dantian biasa.
+
+## 12. Konflik Jianghu Pertama: Sumpah Batu Hitam
+
+Rancangan konflik aktif pertama berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai menjadi pengawas pertukaran tawanan. Kedua kelompok sama-sama menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian. Gu Yan, mantan anggota Beiting dan saksi yang juga memiliki kesalahan, menjadi pusat perebutan kesaksian. Jia Mo merekrut Qian untuk mengantarkannya dengan imbalan jalur aman dan identitas sementara.
+
+Qian terlibat demi kepentingannya sendiri. Klan Wen ingin kesaksian menyalahkan Beiting; He Zhen dari Beiting ingin menggunakan saksi untuk menekan Klan Wen meski ia menyembunyikan dosa pihaknya sendiri; Zhu Ke dari Balai Sumpah lebih mengutamakan kelangsungan gencatan senjata daripada kebenaran; Jia Mo menjual informasi ke lebih dari satu pihak. Qian harus menilai tawaran dan motif berdasarkan apa yang ia lihat dan cari tahu, bukan pengetahuan mendadak.
+
+Arah akhir yang disarankan: Qian menggagalkan penyerahan Gu Yan setelah menyadari bahwa ia sendiri akan dijadikan kambing hitam. Ia menggunakan kekacauan untuk keluar, tidak menyelamatkan semua orang, dan tidak mengungkap seluruh kebenaran. Gencatan senjata menjadi rapuh atau runtuh; Qian memperoleh jalan keluar tetapi menambah musuh dan rumor buruk. Tidak ada kenaikan kultivasi yang diwajibkan dalam konflik ini.
+
+Nama, peristiwa, dan akhir konflik masih dapat direvisi setelah diuji; jangan menulis outline bab sebelum sebab-akibat dan kepentingan masing-masing pihak matang.
