@@ -5325,3 +5325,143 @@ Namun, untuk pertama kalinya sejak tugas luar dimulai, ia melihat dengan jelas j
 Jarak itu tidak dapat diatasi hanya dengan menambah catatan.
 
 Besok, mereka akan menyelesaikan laporan dan menunggu petunjuk Balai Tugas. Setelah itu, Qian harus kembali berlatih. Bukan untuk meniru gerakan Fang atau pria bergolok tadi, melainkan untuk memahami apa yang dapat dilakukan tubuhnya sendiri sebelum ia mencoba memahami tubuh orang lain.
+
+## Bab 35 — Sudut yang Tidak Cukup
+
+Pagi berikutnya, Zhou Liang menyelesaikan laporan pemeriksaan Pos Penghubung Beili. Qian membaca ulang bagian yang ditulisnya dan mengubah satu kalimat yang terlalu tegas. Ia mengganti “pos tidak memiliki penjaga” menjadi “tidak ditemukan catatan penugasan penjaga sementara”. Tidak ada bukti bahwa tak seorang pun pernah singgah di sana; yang dapat dipastikan hanyalah tidak adanya penugasan resmi dalam catatan yang diperiksa.
+
+Petugas Balai Tugas bernama Gao Ren menerima laporan itu menjelang siang. Ia mencocokkan nomor surat dari kantor jalur, lalu memasukkan berkas ke tabung dokumen.
+
+“Balai Tugas akan menentukan apakah pemeriksaan tambahan diperlukan,” katanya. “Kalian tidak perlu menunggu. Urusan peti ketiga dan lembar harian tetap dicatat sebagai perkara terpisah.”
+
+“Apakah ada petunjuk baru mengenai keduanya?” tanya Zhou.
+
+“Belum ada.”
+
+Zhou menerima jawaban itu tanpa memperpanjang pertanyaan. Kelompok kembali ke rumah singgah, memeriksa gerobak dan muatan bersama Wei Shun, lalu meninggalkan pasar. Tidak ada barang yang hilang selama mereka bertugas.
+
+Perjalanan pulang berlangsung tanpa gangguan. Fang menjaga sisi gerobak, sementara Zhou memeriksa jalur. Qian berjalan di belakang Tang. Pikirannya beberapa kali kembali pada pertukaran senjata di pasar: cara Fang menggeser posisi sebelum golok terhunus, membiarkan bilah lawan meluncur di sisi sarung pedang, lalu menyerang pergelangan ketika lawan kehilangan keseimbangan.
+
+Qian tidak mencoba mempraktikkannya di jalan. Tanah tidak rata, gerobak bergerak di dekat mereka, dan telapak kanannya belum cukup kuat untuk menahan benturan. Menguji gerakan di tempat yang tidak aman hanya akan menambah risiko.
+
+Menjelang sore, mereka tiba di gerbang luar Lingjian. Petugas mencatat kepulangan kelompok dan memeriksa tanda tugas Zhou. Setelah urusan itu selesai, mereka dibebaskan dari tugas lapangan.
+
+Tang meregangkan bahu. “Aku harus menyerahkan catatan perjalanan kepada pengurus perlengkapan. Besok aku kembali ke halaman latihan.”
+
+“Aku juga,” jawab Qian.
+
+“Periksakan tanganmu lebih dahulu.”
+
+Qian mengangguk. Tang berbalik menuju bangunan perlengkapan.
+
+Qian menyimpan catatan lapangannya, lalu pergi ke ruang perawatan. Tabib membuka balutan dan memeriksa pangkal ibu jari. Bengkak tidak bertambah, tetapi kekakuan masih terasa ketika jari digerakkan terlalu jauh. Tabib memintanya menggenggam gulungan kain. Qian mampu menahannya dengan tekanan ringan, tetapi rasa nyeri muncul saat diminta memperkuat genggaman.
+
+“Genggaman ringan masih boleh,” kata tabib. “Benturan dan tekanan berulang belum. Kamu boleh berlatih pijakan tanpa kontak, selama berhenti ketika nyeri bertambah.”
+
+“Baik.”
+
+“Jangan menganggap izin itu sebagai perintah untuk mengejar latihan orang lain. Pemulihan bukan perlombaan.”
+
+Setelah balutan diganti, Qian kembali ke halaman timur. Han Zhenyu sedang memeriksa pedang kayu yang dikembalikan murid-murid. Qian menunggu sampai pengajar itu selesai.
+
+“Pengajar, saya ingin melanjutkan latihan pijakan. Tabib mengizinkan gerakan ringan tanpa benturan.”
+
+Han memandang tangan kanannya. “Kita tidak menggunakan pedang. Ikuti saya.”
+
+Ia membawa Qian ke sisi halaman yang kosong. Tiga garis kapur saling berpotongan di tanah. Han berdiri pada salah satunya, kaki kiri sedikit di depan dan kaki kanan menjadi tumpuan belakang.
+
+“Ceritakan apa yang kamu lihat di pasar.”
+
+Qian menjelaskan posisi kaki pria berompi cokelat, perubahan bahu sebelum golok terhunus, serangan mendatar, dan cara Fang mengalihkan tekanan dengan sarung pedang.
+
+“Bagian mana yang ingin kamu uji?” tanya Han.
+
+“Bagaimana mengubah sudut tubuh tanpa menahan tekanan secara lurus.”
+
+“Itu bukan satu gerakan. Ada jarak, tumpuan, dan arah tekanan. Kalau kamu hanya meniru posisi sarung pedang Fang, kamu mungkin menerima benturan pada sudut yang salah.”
+
+“Saya ingin memahami prinsip yang membuatnya tidak melawan tekanan secara langsung.”
+
+Han mengangguk. “Kita mulai dari pijakan.”
+
+Ia memperagakan perpindahan kaki ke luar garis tengah, diikuti perubahan berat tubuh dan putaran pinggang yang terbatas. Tumit belakangnya tidak terangkat sebelum telapak depan menerima beban.
+
+“Kalau langkah terlalu lebar, kamu sulit mengubah arah. Kalau terlalu sempit, dorongan kecil dapat membuatmu kehilangan tumpuan.”
+
+Qian mencoba. Pada percobaan pertama, ia menggeser kaki terlalu jauh dan tubuhnya ikut condong. Ia buru-buru mengembalikan posisi, membuat pangkal ibu jari kanan menegang karena tangannya refleks mengepal.
+
+“Jangan kepalkan tangan. Kamu sedang melatih pijakan.”
+
+Qian membuka jari dan mengulang. Kali ini ia menahan berat tubuh terlalu lama di kaki belakang. Pinggangnya berputar sebelum kaki depan benar-benar menapak.
+
+“Kamu melihat kaki saya bergerak, lalu buru-buru mengikuti,” kata Han. “Rasakan perpindahan berat tubuhmu sendiri. Jangan memaksa pinggang menyelesaikan gerakan sebelum pijakan siap.”
+
+Qian mencoba beberapa kali. Gerakannya mulai lebih teratur, tetapi saat bergerak ke kanan, bahunya masih cenderung mendahului pinggang.
+
+Han mengambil tongkat kayu pendek.
+
+“Saya akan memberi tekanan ringan. Jangan menahannya dengan tangan. Ubah posisi sehingga tekanan tidak datang tepat ke tengah tubuh.”
+
+Tongkat diarahkan ke bahu kiri Qian. Ia menunggu sampai tongkat mulai bergerak, lalu melangkah ke luar. Langkahnya terlalu jauh. Han mengubah arah tongkat dan menempatkan ujungnya di dekat sisi tubuh Qian.
+
+“Berhenti. Kamu menghindari garis pertama, tetapi membuka sisi lain. Kalau serangan diteruskan, kamu tidak punya ruang untuk mengubah arah lagi.”
+
+Qian kembali ke garis awal.
+
+Pada percobaan berikutnya, ia menunggu perubahan berat tubuh Han, lalu menggeser kaki secukupnya. Tongkat melewati sisi bahunya. Qian tetap berdiri, tetapi tubuhnya belum siap melakukan gerakan lanjutan.
+
+“Lebih baik,” kata Han. “Apa yang kamu rasakan?”
+
+“Tekanan tidak datang dari ujung tongkat saja. Perpindahan berat tubuh menentukan arah geraknya.”
+
+“Benar. Tetapi jangan menganggap setiap perpindahan berat berarti serangan akan diteruskan. Lawan dapat berhenti atau mengubah arah.”
+
+Han mengubah posisi tongkat. “Sekarang saya akan menghentikan gerakan di tengah.”
+
+Tongkat bergerak menuju bahu Qian. Ia melihat bahu Han berputar dan mulai menggeser kaki. Namun, Han menghentikan tongkat sebelum mencapai garis tengah. Qian tetap meneruskan langkahnya. Ketika mencoba kembali ke posisi semula, tumitnya terangkat dan tubuhnya condong.
+
+Han menyentuhkan tongkat ke sisi pinggangnya.
+
+“Terkena.”
+
+Qian menarik napas. “Saya bergerak karena melihat bahu Pengajar berputar.”
+
+“Dan kamu menganggap putaran itu pasti diteruskan. Kesalahan yang sama seperti saat berlatih bersama Tang.”
+
+Qian tidak membantah.
+
+“Apakah saya harus menunggu lebih lama?”
+
+“Tidak selalu. Kalau menunggu terlalu lama, kamu terlambat. Kamu harus menilai hubungan antara kaki, pinggang, bahu, dan arah serangan. Satu bagian tubuh tidak cukup untuk memastikan apa yang akan dilakukan lawan.”
+
+Latihan dilanjutkan. Han beberapa kali menghentikan tongkat, mengubah sudut, atau menariknya kembali. Qian dua kali bergerak terlalu dini. Sekali ia terlambat dan tongkat menyentuh bahunya. Pada percobaan berikutnya, ia berhasil menahan pijakan ketika bahu Han bergerak tanpa diikuti perpindahan berat tubuh.
+
+Ia tidak membalas. Ia hanya menjaga posisi dan tidak kehilangan keseimbangan.
+
+Han menarik tongkat. “Cukup.”
+
+Napas Qian sedikit lebih berat, tetapi rasa sakit di telapak kanan tidak bertambah.
+
+“Apakah saya sudah benar?”
+
+“Pada satu gerakan, kamu tidak salah mengambil keputusan. Itu belum berarti kamu mampu menghindari serangan dalam pertarungan.”
+
+Han meletakkan tongkat. “Fang mengatur jarak sebelum sarung pedangnya menyentuh golok. Kalau terlalu dekat, benturan tetap menekan lengannya. Kalau terlalu jauh, ia tidak dapat mencapai pergelangan lawan. Sudut hanya berguna jika jarak dan pijakanmu tepat.”
+
+Qian memandang garis kapur. Ia mulai memahami hubungan ketiganya, tetapi belum mampu menyatukannya. Ketika memperhatikan kaki, ia terlambat membaca bahu. Ketika mengikuti bahu, ia lupa menjaga jarak.
+
+“Besok kamu boleh mengulang latihan ini, tetapi jangan lebih lama dari yang diizinkan tabib,” kata Han. “Jangan berlatih sendiri dengan tongkat atau meminta murid lain menyerangmu.”
+
+“Baik, Pengajar.”
+
+“Dan jangan menganggap gerakan Fang sebagai teknik yang sekarang menjadi milikmu. Yang kamu pelajari hari ini adalah pijakan dan perubahan sudut dari kurikulum dasar. Cara Fang menggunakannya dalam pertarungan adalah urusannya sendiri.”
+
+Qian memberi hormat.
+
+Han kembali ke rak perlengkapan. Qian mengulang satu perpindahan kaki tanpa tongkat, perlahan. Ia menjaga tumit belakang tetap menapak sampai berat tubuhnya benar-benar berpindah. Ia tidak memutar bahu lebih dahulu.
+
+Gerakannya masih sederhana. Tidak ada serangan, tenaga dalam yang dilepaskan, atau lawan yang dikalahkan. Namun, ia mulai memahami bahwa mengamati bukan sekadar mengingat apa yang dilakukan seseorang. Ia harus membedakan bagian yang menjadi sebab, bagian yang mengikuti, dan bagian yang dapat berubah.
+
+Ketika rasa kaku muncul di pangkal ibu jari, Qian berhenti. Ia membersihkan garis kapur dan mengembalikan tongkat ke rak.
+
+Untuk hari itu, satu keberhasilan kecil sudah cukup: ia tidak memaksa tubuhnya melewati batas hanya karena pikirannya ingin bergerak lebih cepat.
