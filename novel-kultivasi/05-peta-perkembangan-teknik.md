@@ -359,3 +359,28 @@ Tabel berikut membedakan kapan teknik boleh muncul dari kapan teknik layak diseb
 
 **Aturan penggunaan istilah:** Qian boleh melakukan gerakan yang kelak menjadi bagian teknik sebelum teknik itu diberi nama. Narasi tidak boleh menyebutnya sebagai teknik matang sebelum proses pembentukannya selesai. Sebaliknya, teknik yang sudah diberi nama tetap dapat gagal, berubah, atau ditinggalkan.
 
+---
+
+## 10. Penempatan Teknik pada Era 4 (Bab 121–180)
+
+Outline Era 4 kini menetapkan titik pengujian berikut. Penempatan ini tidak berarti semua teknik matang pada bab tersebut.
+
+| Bab | Teknik/prinsip | Status dan hasil |
+|---|---|---|
+| 124 | Membaca jarak tombak | Pengalaman observasi; Qian salah memperkirakan jangkauan dan nyaris terkena serangan. Belum menjadi teknik pribadi. |
+| 133–136 | Prinsip jarak dan kendali kipas | Qian kalah dari pengguna kipas. Ia memahami sebagian fungsi jarak dan perubahan bentuk senjata, tetapi gagal menyalin gerakannya. Ia mengambil prinsip umum yang dapat diuji pada pedang. |
+| 137 | Langkah Patah Irama | Prototipe pertama. Perubahan tempo membuat keseimbangan Qian rusak; teknik belum diberi status matang. |
+| 139 | Tiga Langkah Pemutus Irama | Pei Zhaolin memotong ruang dan membaca kebiasaan Qian. Qian kalah; kelemahan teknik terhadap lawan yang disiplin dan mampu mengantisipasi ritme diperjelas. |
+| 146 | Pengamatan senjata rantai | Qian terjerat karena salah membaca panjang dan perubahan lintasan. Ini pengalaman, bukan penguasaan senjata rantai. |
+| 147 | Pertahanan Alih Arus | Prototipe awal gagal karena salah memilih sudut pengalihan. Qian memahami bahwa tekanan tidak dapat dialihkan tanpa pijakan dan waktu yang tepat. |
+| 147 | Langkah Patah Irama | Percobaan lanjutan gagal ketika perubahan tempo membuat langkah terlambat. Qian belum mampu menggunakannya konsisten dalam pertarungan. |
+| 148 | Pedang Arus Bersilang | Prototipe berhasil mengubah garis serang, tetapi daya tebas menurun dan hasilnya belum dapat diulang secara konsisten. |
+| 149 | Adaptasi Tiga Langkah | Qian memakai prinsip yang telah dipelajari untuk membuka celah, tetapi kemenangan melawan Gao bergantung pada kerja sama dan situasi, bukan teknik baru yang sempurna. |
+| 158–167 | Dasar Lingjian dan teknik pribadi | Han Zhenyu memaksa Qian memperbaiki dasar. Seleksi memperlihatkan bahwa improvisasi tidak menggantikan fondasi dan bahwa teknik Qian masih memiliki celah. |
+
+**Larangan dan batas Era 4**
+- Qian belum mengalami penghancuran dantian dan belum membentuk Simpul Arus. Ia tidak menggunakan Penjagaan Simpul, Langkah Pindah Arus berbasis jaringan, Jaring Tiga Arus, atau teknik pascadantian.
+- Langkah Patah Irama, Pertahanan Alih Arus, dan Pedang Arus Bersilang masih merupakan prototipe pada akhir Era 4. Jangan menulisnya sebagai teknik matang atau teknik rahasia yang dikenal luas.
+- Qian tidak menguasai kipas, busur, tongkat, tombak, atau rantai hanya karena menghadapinya. Ia mengambil prinsip umum yang bisa diuji pada kemampuan sendiri.
+- Tiga Langkah Pemutus Irama tetap memiliki kelemahan. Pei Zhaolin menunjukkan bahwa lawan yang membaca kebiasaan Qian dapat memotong rangkaiannya.
+- Tidak ada pelepasan qi eksternal tingkat tinggi yang muncul tanpa syarat kultivasi umum yang sesuai.
