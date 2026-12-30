@@ -80,10 +80,10 @@ Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak d
 Hitungan kata terbaru:
 - Bab 1: 2.401
 - Bab 2: 3.085
-- Bab 3: 2.777
+- Bab 3: 2.780
 - Bab 4: 2.677
 - Bab 5: 2.419
-- Bab 6: 2.498
+- Bab 6: 2.506
 - Bab 7: 2.594
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
