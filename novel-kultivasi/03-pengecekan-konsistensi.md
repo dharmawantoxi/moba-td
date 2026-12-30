@@ -425,3 +425,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada dantian kedua, serangan qi jarak jauh, atau pemulihan kemampuan lama.
 - [ ] Lu Wenxiu tidak menjadi guru tetap dan tidak mengetahui struktur bawaan Qian.
 - [ ] Tidak ada romance sebelum Qian dewasa; durasi perjalanan dan usia dicatat.
+
+
+## 18. Checklist Arc Keempat Era 8 (Bab 451–490)
+
+- [ ] Tiga simpul yang terbentuk pada Bab 410, 440, dan 446 menjadi dasar; tidak ada penambahan simpul baru.
+- [ ] Qian tidak langsung mampu menghubungkan ketiga simpul dalam gerak atau pertarungan.
+- [ ] Getar Nadi diperkenalkan sebagai teknik umum dari buku terbuka, bukan teknik eksklusif perguruan.
+- [ ] Sumber pengetahuan Qian tentang nama dan prinsip Getar Nadi dijelaskan; pengamatan tidak memberinya penguasaan teknik.
+- [ ] Jiang Huai menggunakan penggaris besi sebagai penghantar getaran; kontak dan hantaran berulang adalah syarat penting.
+- [ ] Qian terluka dan mengalami kegagalan saat jalur penghubung terganggu.
+- [ ] Qian menemukan cara mengubah sudut, memutus kontak, dan mengalihkan urutan aliran tanpa menyalin Getar Nadi.
+- [ ] Du Shiqi hanya menjelaskan sifat logam dan hantaran getaran, bukan jaringan qi.
+- [ ] Kemenangan Qian atas Jiang Huai mahal dan didapat melalui taktik serta pemanfaatan medan.
+- [ ] Bab 490 mencapai Lian Luo: tiga simpul terhubung dalam rangkaian pendek, dapat diulang saat bergerak dan menghadapi gangguan sedang.
+- [ ] Jaringan masih kecil, kapasitas rendah, dan tidak tahan gangguan berat atau kerusakan sambungan.
+- [ ] Qian belum mencapai Fen Zhi, belum memiliki 18 simpul, belum dapat membagi qi simultan, dan tidak memiliki serangan qi eksternal.
+- [ ] Dantian tetap hancur permanen; tidak ada pemulihan kemampuan lama atau dantian kedua.
+- [ ] Durasi perjalanan, pemulihan, dan usia Qian dicatat. Tidak ada romance sebelum dewasa.
