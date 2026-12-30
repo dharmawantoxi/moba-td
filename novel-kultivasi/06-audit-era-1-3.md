@@ -248,3 +248,18 @@ Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa
 - Tidak ada dantian kedua. Dantian tetap hancur permanen.
 
 **Risiko yang harus diawasi pada bab berikutnya:** jangan membuat satu simpul pertama memberi cadangan besar; jangan membuat Lu Wenxiu mengetahui struktur bawaan Qian; jangan membuat Xie San kembali dengan jawaban lengkap; jangan memperkenalkan Lian Luo sebelum Qian membentuk beberapa simpul dan jalur penghubung yang stabil.
+
+
+## Audit Arc Ketiga Era 8 (Bab 411–450)
+
+**Keputusan kesinambungan:** Qian tetap pada Kai Xuan sampai akhir Bab 450. Simpul kedua berhasil pada Bab 440, simpul ketiga pada Bab 446, dan hubungan awal antara dua simpul diuji pada Bab 449–450. Hubungan ini belum cukup untuk menyatakan Lian Luo.
+
+- Uji pertama membuktikan Simpul Arus dapat memberi penguatan lokal sangat singkat, tetapi aktivasi terlambat, biaya tinggi, dan tidak dapat langsung memperkuat bilah.
+- Konflik Yanshi berasal dari pekerjaan pengawalan dan perampasan muatan. Guo Biao bukan anggota konspirasi Luo Tian. Qian kalah dalam bentrokan langsung dan selamat melalui taktik, medan, serta bantuan Wei Shun.
+- Simpul kedua dan ketiga dibentuk melalui pemeriksaan jalur, penguatan jaringan, percobaan, kegagalan, dan pemulihan. Keduanya tidak menyalin prosedur simpul pertama secara mekanis.
+- Ketiga simpul belum otomatis diklasifikasikan sebagai Inti, Cabang, atau Silang. Penetapan kelompok menunggu rancangan jaringan yang lebih lengkap.
+- Pada akhir Bab 450, hanya dua simpul yang memiliki hubungan awal. Qi yang berpindah sangat sedikit dan hanya dalam kondisi tenang; hubungan mudah terputus ketika tubuh bergerak. Simpul ketiga belum tersambung.
+- Lian Luo belum tercapai. Jangan membuat Qian mengeluarkan serangan qi eksternal, mengisi ulang cepat, atau bertarung setara dengan pendekar berdantian.
+- Lu Wenxiu tetap tabib yang membantu pemeriksaan dan prinsip umum; ia tidak menjadi guru kultivasi dan tidak mengetahui struktur bawaan Qian.
+
+**Risiko bab berikutnya:** jangan mempercepat konektivitas hanya karena jumlah simpul bertambah. Tantangan berikutnya adalah membuat hubungan stabil di bawah gerakan, tekanan, dan gangguan lawan, sambil memperluas Jianghu di luar jalur Yanshi.
