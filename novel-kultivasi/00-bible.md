@@ -196,6 +196,16 @@ Semua detail Era 1 mengikuti roadmap kanon Bab 1–35. Naskah Bab 1 lama yang me
 - Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 3.
 - Jangan memaksakan kenaikan lapis kultivasi. Perkembangan Era 2 berfokus pada penguasaan dasar pedang, kendali qi, ketepatan langkah, kemampuan bertarung, dan pengalaman.
 
+
+### Tokoh Pendukung Era 2 yang Dikunci
+
+- **Han Zhenyu:** pengajar Balai Pengajaran, sekitar 45 tahun, tegas dan teliti. Ia mengajar dasar pedang Lingjian dan menilai Qian berdasarkan hasil latihan. Ia bukan musuh Qian atau guru rahasia.
+- **Xu Cheng:** rival murid luar berusia 16 tahun, berasal dari keluarga yang memiliki hubungan dengan lingkungan sekte. Ia arogan dan meremehkan latar belakang Qian. Ia memiliki dasar pedang lebih matang, tetapi bukan antagonis utama seluruh sekte.
+- **Tang Mu:** kenalan murid luar berusia 15 tahun dari keluarga pedagang kecil. Ia memperlakukan Qian dengan wajar, tetapi bukan sahabat atau anggota tim tetap. Ia memiliki kepentingan dan rasa takut sendiri.
+- **Pei Zhaolin:** murid tamu Sekte Yunjin berusia 17 tahun. Gaya pedangnya berbeda dari Lingjian dan menjadi tantangan eksternal pertama bagi Qian. Ia bukan musuh abadi atau sekutu tetap.
+- **Sekte Yunjin:** perguruan pedang regional yang memiliki hubungan kunjungan dan pertukaran terbatas dengan Lingjian. Sejarah, pemimpin, dan wilayahnya belum dikunci.
+- Rupa, usia, ciri fisik, dan watak di atas menjadi acuan konsistensi. Perkembangan hubungan dan keputusan mereka tetap harus ditunjukkan dalam adegan, bukan dianggap sudah dekat sejak awal.
+
 ## 11. Xie San / Devan
 
 - **Nama samaran di dunia fana:** Xie San (Tiongkok).
