@@ -320,3 +320,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Dantian Qian hancur permanen hanya setelah proses tuduhan dan keputusan sekte di Era 7. Tidak ada pemulihan atau dantian kedua.
 - [ ] Pertemuan dengan Xie San terjadi setelah pelarian. Jaringan Simpul Tiga Arus dibangun bertahap pada Era 8, bukan selesai seketika.
 - [ ] Bab dan era boleh diperpanjang jika pembangunan sebab-akibat, motivasi, atau konsekuensi belum cukup; jangan memaksa kejadian besar demi nomor bab.
+
+
+## Checklist Era 6 — Pemenang di Dalam Sekte (Bab 221–260)
+
+- [ ] Era 6 memiliki 40 bab berurutan, 221–260.
+- [ ] Qian berusia sekitar tujuh belas tahun; tidak ada romance sebelum dewasa.
+- [ ] Luo Tian baru menemui dan memperhatikan Qian secara pribadi setelah final turnamen.
+- [ ] Manual Inti memiliki bagian dasar, hubungan napas-bilah, dan catatan lanjutan dengan izin khusus.
+- [ ] Qian hanya membaca bagian yang diizinkan, di bawah pengawasan; tidak membawa, menyalin, atau mengajarkan naskah.
+- [ ] Qian tidak langsung memahami atau menguasai metode Manual Inti. Ketidakcocokan aliran tenaga tidak membuatnya langsung mengidentifikasi Jaringan Meridian Tiga Arus.
+- [ ] Han Zhenyu dan Gu Shouyuan memberi nasihat sesuai pengetahuan dan kewenangan mereka; tidak ada yang tiba-tiba mengetahui struktur meridian Qian.
+- [ ] Qian tetap aktif: latihan, evaluasi, tugas lapangan, pertarungan, dan keputusan taktis mengubah kemampuannya.
+- [ ] Kemenangan Qian tidak membuatnya mengalahkan Xu Cheng atau Luo Tian secara otomatis. Kesenjangan pengalaman, tenaga, dan teknik tetap terlihat.
+- [ ] Luo Tian mengajukan akses lanjutan melalui jalur resmi; penundaan memiliki alasan penilaian yang jelas.
+- [ ] Pemimpin sekte tetap dingin dan berpihak pada kepentingan sekte serta putranya secara bertahap, bukan langsung melakukan kejahatan terbuka.
+- [ ] Tetua Wei Jingshan diperkenalkan dan profilnya konsisten. Ia menjaga catatan izin, waktu, bagian manual, pendamping, dan pengembalian.
+- [ ] Sistem penjagaan tidak dibuat lalai. Setiap manipulasi pada Era 7 harus punya pelaku, kewenangan, bantuan, dan celah yang telah ditanam.
+- [ ] Era 6 berakhir tanpa pencurian Manual Inti, pembunuhan tetua, fitnah, penghancuran dantian, atau pelarian Qian.
