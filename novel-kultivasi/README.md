@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat: batas akses Manual Inti, kekalahan dan kegagalan Qian, motivasi Luo Tian, serta sistem pencatatan dan penjagaan kini lebih jelas. Era 7 Bab 261–330 tetap menjadi kerangka pengkhianatan Luo Tian dan wajib diperpanjang bila bantuan orang dalam, akses, manipulasi bukti, atau kegagalan pembelaan belum memiliki sebab-akibat yang cukup. Era 8 dimulai setelah pelarian Qian dan berfokus pada kebangkitan tanpa dantian. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon.
+ > **Status: KANON PERANCANGAN** — Outline Era 1–5 (Bab 1–220) telah disusun dan direvisi setelah audit kesinambungan. Outline Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah direvisi setelah audit dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 Bab 76–120 dan Era 4 Bab 121–180 telah direvisi dan diselaraskan dengan Bible, panduan tokoh, peta teknik, serta daftar konsistensi. Era 5 Bab 181–220 telah memiliki outline rinci; Era 6 Bab 221–260 telah diaudit dan outline-nya diperkuat: batas akses Manual Inti, kekalahan dan kegagalan Qian, motivasi Luo Tian, serta sistem pencatatan dan penjagaan kini lebih jelas. Era 7 Bab 261–330 tetap menjadi kerangka pengkhianatan Luo Tian dan wajib diperpanjang bila bantuan orang dalam, akses, manipulasi bukti, atau kegagalan pembelaan belum memiliki sebab-akibat yang cukup. Era 8 dimulai setelah pelarian Qian dan berfokus pada kebangkitan tanpa dantian. Naskah Bab 1 lama tidak sesuai dengan premis baru dan berstatus non-kanon. Audit lintas era telah menemukan serta memperbaiki sejumlah catatan pendamping yang tertinggal dari versi kanon lama; outline belum sama dengan naskah bab final.
 
 ---
 
@@ -11,7 +11,7 @@
 - **Judul:** *Langit Kedua*
 - **Skala target:** 3000+ bab, ±3400 bab
 - **Panjang per bab:** 2000–3000 kata
-- **Fase bawah (wuxia):** ±1000 bab pertama
+- **Fase wuxia:** sekitar Bab 1–1500 atau lebih, mengikuti kebutuhan cerita
 - **Fase atas (xianxia):** 7 lapis Saptaloka, ±2400 bab berikutnya, pembagian per Langit fleksibel
 - **Genre:** Tragedi, dark martial arts, revenge, anti-hero, romance tragis, cultivation, gore, intrik
 - **Nada:** Dark & brutal realistis, berdarah, tanpa pertolongan murah
@@ -26,14 +26,14 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 
 | File | Isi |
 |---|---|
-| [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, guru Xie San/Devan, senjata, dan aturan konsistensi |
-| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: outline Era 1–4, arah Era 5, fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
+| [`00-bible.md`](./00-bible.md) | Bible final: keputusan yang disepakati, dunia, sistem 9 lapis wuxia, Saptaloka, tokoh, pengkhianatan Lingjian, tokoh Xie San/Devan dan petunjuknya, senjata, dan aturan konsistensi |
+| [`01-roadmap-3400-bab.md`](./01-roadmap-3400-bab.md) | Roadmap ±3400 bab: outline Era 1–8 dan fase wuxia, dan pembagian Saptaloka yang fleksibel sampai ending tertutup |
 | [`bab-01-dua-nama-di-daftar-tambang.md`](./bab-01-dua-nama-di-daftar-tambang.md) | Naskah Bab 1 versi lama — tidak sesuai kanon baru, wajib ditulis ulang |
 | [`02-rupa-tokoh.md`](./02-rupa-tokoh.md) | Rupa semua tokoh dalam prosa — panduan visual tertulis (tanpa gambar) |
 | [`03-pengecekan-konsistensi.md`](./03-pengecekan-konsistensi.md) | Sistem pengecekan anti-kontradiksi antar-bab: fakta terkunci, keadaan tokoh, dan log audit |
 | [`04-sistem-kultivasi-dan-teknik.md`](./04-sistem-kultivasi-dan-teknik.md) | Sistem Meridian Tiga Arus, metode kultivasi Qian, Jaringan Simpul pascadantian, enam jenjang, dan identitas teknik bela dirinya |
 | [`05-peta-perkembangan-teknik.md`](./05-peta-perkembangan-teknik.md) | Urutan perkembangan teknik Chen Qian dari Era 1 hingga fase Xianxia, termasuk sumber, kegagalan, revisi, dan syarat penguasaan |
-| [`06-audit-era-1-3.md`](./06-audit-era-1-3.md) | Temuan audit dan revisi struktur Era 1–4 sebelum penulisan ulang naskah |
+| [`06-audit-lintas-era.md`](./06-audit-era-1-3.md) | Audit lintas Era 1–7, daftar kontradiksi, keputusan koreksi, dan prasyarat Era 8 |
 
 ## Aturan penting proyek
 
@@ -49,7 +49,7 @@ Chen Qian dijual sebagai budak ketika masih kecil dan dibeli Sekte Lingjian seki
 10. **Dua bakat Qian:** Jaringan Meridian Tiga Arus adalah struktur bawaan yang sangat langka; kemampuan memahami prinsip bela diri melalui pengamatan adalah bakat terpisah. Keduanya berkembang bertahap dan tidak memberi pengetahuan atau kekuatan otomatis.
 11. **Ambisi:** Qian belum ingin menjadi pendekar terkuat pada awal cerita. Ambisi itu tumbuh setelah pengalaman Jianghu.
 12. **Jianghu lebih luas daripada Lingjian.** Konflik tidak boleh terus berputar pada satu sekte.
-13. **Xie San/Devan** bertemu Qian saat pelariannya setelah dantian dihancurkan; peristiwa ini berlangsung setelah Turnamen Tujuh Sekte dan nomor babnya belum dikunci.
+13. **Xie San/Devan** bertemu Qian saat pelariannya setelah dantian dihancurkan; peristiwa ini berlangsung setelah Turnamen Tujuh Sekte pada Bab 330.
 14. **Pedang adalah senjata sejati Qian**, tetapi ia juga mampu memakai senjata lain dan tangan kosong.
 15. **Antihero:** Qian pragmatis dan sulit percaya, tetapi bukan penjahat tanpa motivasi.
 16. **Naskah Bab 1 lama perlu ditulis ulang.** Ia masih berisi versi anak tambang yatim dan tidak sesuai dengan kanon Era 1 baru.
