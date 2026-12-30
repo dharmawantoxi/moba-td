@@ -36,11 +36,11 @@ Era 1 telah dikunci. Cerita dibuka ketika Chen Qian berusia 14 tahun. Ia dibeli 
 | 14 | Bukan Sekadar Meniru | Qian menyatukan beberapa prinsip gerak menjadi rangkaian sederhana untuk menghindar dan menjaga keseimbangan. Rangkaian itu belum menjadi teknik matang. |
 | 15 | Masa Lalu yang Sederhana | Pekerja tua menceritakan masa mudanya sebagai pengikut perguruan kecil dan batas pengetahuannya. Ia tidak mengaku sebagai pendekar hebat. |
 | 16 | Menguatkan Tubuh | Qian menjalani latihan kekuatan dasar, daya tahan, kelenturan, dan keseimbangan yang disesuaikan dengan kondisi serta waktu yang tersedia. |
-| 17 | Napas dan Tenaga | Pekerja tua mengajarkan cara mengenali perubahan tenaga di dalam tubuh. Qian mulai membedakan kelelahan biasa dari sensasi awal aliran tenaga. |
-| 18 | Murid yang Terluka | Seorang murid luar cedera saat latihan. Qian menyaksikan tabib sekte menggunakan tenaga dalam dan ramuan untuk pemulihan, sekaligus melihat ketimpangan akses pengobatan antara murid dan budak. |
+| 17 | Napas dan Tenaga | Pekerja tua mengajarkan cara mengenali perubahan tenaga di dalam tubuh. Saat latihan napas, Qian merasakan aliran yang tidak merata dan sulit dijelaskan. Pekerja tua menganggapnya sebagai kendali napas yang belum stabil; ia tidak mengenali struktur meridian khusus. |
+| 18 | Murid yang Terluka | Seorang murid luar cedera saat latihan. Qian menyaksikan tabib sekte menggunakan tenaga dalam dan ramuan untuk pemulihan, sekaligus melihat ketimpangan akses pengobatan antara murid dan budak. Saat tabib memeriksa Qian yang kelelahan, respons qi di tubuhnya terasa tidak seragam, tetapi dianggap akibat latihan tersembunyi dan kelelahan. |
 | 19 | Latihan yang Terputus | Pengawas mengetahui Qian berlatih dan melarangnya. Pekerja tua berusaha melindungi Qian, tetapi tidak memiliki kedudukan untuk menentang pengawas. |
 | 20 | Mempertahankan Hasil | Qian mengubah cara berlatih dengan memanfaatkan gerakan kerja dan waktu singkat untuk melatih keseimbangan, kekuatan, dan pernapasan. |
-| 21 | Aliran Pertama | Qian merasakan aliran tenaga yang sangat tipis setelah latihan berulang. Ini awal kesadaran terhadap tenaga dalam, bukan lonjakan tingkat kultivasi. |
+| 21 | Aliran Pertama | Qian merasakan aliran tenaga yang sangat tipis setelah latihan berulang. Alirannya terasa berpindah melalui jalur yang tidak biasa, tetapi Qian tidak memahami penyebabnya. Ini hanya kesadaran awal terhadap qi, bukan lonjakan tingkat kultivasi atau pengungkapan bakat meridiannya. |
 | 22 | Gerakan yang Tidak Diajarkan | Qian mengenali prinsip serupa pada gerakan dari beberapa murid dan mencoba menyatukannya sesuai kemampuan tubuhnya. |
 | 23 | Langkah Menyamping | Qian mengembangkan pola langkah sederhana untuk mengubah sudut serangan dan menghindari serangan langsung. |
 | 24 | Pertarungan Pertama | Qian terlibat bentrokan dengan pekerja yang lebih kuat. Ia bertahan dengan pengamatan dan posisi, tetapi tetap menerima cedera. |
@@ -60,7 +60,8 @@ Era 1 telah dikunci. Cerita dibuka ketika Chen Qian berusia 14 tahun. Ia dibeli 
 - Qian berusia 14 tahun pada Bab 1 dan sekitar empat tahun ketika dibeli Lingjian. Ia tidak memiliki ingatan tentang keluarga atau asal-usulnya.
 - Ambisi menjadi pendekar terkuat belum muncul pada Era 1. Tujuan awalnya adalah bertahan hidup, memperoleh kebebasan, dan menentukan hidupnya sendiri.
 - Qian adalah antihero: pragmatis, sulit percaya, tidak merasa wajib menyelamatkan semua orang, dan dapat memakai tipu daya atau cara keras bila diperlukan. Ia bukan penjahat tanpa motivasi.
-- Bakat khasnya adalah memahami prinsip bela diri melalui pengamatan, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Ia tidak menyalin sempurna secara instan. Pengamatan bisa tidak lengkap atau keliru; pemahaman tidak otomatis membuat tubuh mampu melakukannya; tenaga dalam dan pengalaman tetap membatasi hasil.
+- Qian memiliki dua bakat berbeda yang belum dikenali pada Era 1: struktur meridian bawaan yang sangat langka dan kemampuan memahami prinsip bela diri melalui pengamatan. Era 1 hanya menanamkan gejala samar pada aliran qi; tidak ada tokoh yang mengidentifikasi struktur tersebut.
+- Bakat pengamatannya membuat Qian memahami prinsip gerak yang benar-benar terlihat, lalu mengadaptasi dan kelak menciptakan teknik sendiri. Ia tidak menyalin sempurna secara instan. Pengamatan bisa tidak lengkap atau keliru; pemahaman tidak otomatis membuat tubuh mampu melakukannya; tenaga dalam dan pengalaman tetap membatasi hasil.
 - Dasar kultivasi awal berasal dari pekerja tua yang pernah menjadi pengikut perguruan kecil. Ia mengajarkan pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal terhadap tenaga. Ia bukan guru besar atau pemilik manual legendaris.
 - Qian belum mengembangkan teknik khas yang matang pada akhir Era 1. Ia baru memiliki rangkaian gerak sederhana hasil percobaan.
 
@@ -104,9 +105,9 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 | 43 | Murid yang Menantang | Murid luar arogan yang memiliki hubungan keluarga dengan lingkungan sekte menantang Qian. Qian menerima setelah menilai bahwa terus menghindar hanya akan memperburuk kedudukannya. |
 | 44 | Kekalahan Pertama | Qian kalah dalam duel resmi. Lawannya unggul dalam kecepatan, kekuatan, dan pengalaman. Qian membaca beberapa pola serangan, tetapi tubuhnya belum mampu merespons tepat waktu. |
 | 45 | Membaca Kekalahan | Qian mengurai penyebab kekalahannya. Pengamatan saja tidak cukup; ia harus membangun kecepatan, kekuatan, ketepatan keputusan, dan pengalaman. |
-| 46 | Dasar Tenaga Dalam | Qian mulai mempelajari pengumpulan dan pengendalian qi secara resmi. Aliran tenaganya masih tipis dan tidak stabil. |
-| 47 | Jalur yang Berbeda | Qian menyadari bahwa murid-murid yang mempelajari jurus sama memiliki kebiasaan dan aliran tenaga berbeda. Ia mulai memahami bahwa bentuk luar bukan satu-satunya dasar teknik. |
-| 48 | Tebasan Kedua | Qian berlatih mengubah arah tebasan di tengah gerakan. Percobaannya membuat keseimbangan tubuh rusak dan pedangnya terlepas. Ia kembali mengulang dasar. |
+| 46 | Dasar Tenaga Dalam | Qian mulai mempelajari metode pengumpulan dan pengendalian qi Lingjian secara resmi. Aliran tenaganya masih tipis dan tidak stabil; pada pola tertentu ia merasakan aliran tersendat atau menyimpang, tetapi belum memahami penyebabnya. Pengajar menilai kendalinya belum matang. |
+| 47 | Jalur yang Berbeda | Qian menyadari bahwa murid-murid yang mempelajari jurus sama memiliki kebiasaan dan aliran tenaga berbeda. Ia mulai memahami bahwa bentuk luar bukan satu-satunya dasar teknik. Ia juga menyadari metode sirkulasi Lingjian tidak selalu terasa alami baginya, tetapi belum berani mengubahnya dan belum mengetahui struktur meridiannya. |
+| 48 | Tebasan Kedua | Qian berlatih mengubah arah tebasan di tengah gerakan. Percobaannya membuat keseimbangan tubuh rusak dan pedangnya terlepas. Ketika mencoba mengalirkan qi mengikuti perubahan gerak, aliran terasa terlambat. Ia kembali mengulang dasar dan tidak mengubah metode kultivasi Lingjian secara sepihak. |
 | 49 | Ujian Batu Besi | Murid luar menjalani ujian kekuatan dan kendali. Qian belum unggul dalam tenaga, tetapi menunjukkan ketepatan serta pengendalian gerak yang mulai membaik. |
 | 50 | Peringkat Halaman Luar | Hasil ujian menentukan peringkat dan akses sumber daya. Qian berada di kelompok bawah-menengah dan memakai hasil itu untuk mengukur jarak kemampuannya dari murid lain. |
 | 51 | Perebutan Tempat Latihan | Sekelompok murid menguasai tempat latihan yang lebih baik. Qian menggunakan aturan dan mengajukan tantangan resmi, bukan menyerang secara gegabah. |
@@ -155,7 +156,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Qian memulai Era 2 pada usia 14 tahun, baru dibebaskan dan diterima sebagai murid luar pada Bab 35.
 - Ia tidak langsung menjadi pendekar unggul. Kekalahan Bab 44 wajib bermakna dan memengaruhi cara berlatih serta bertarung.
 - Qian belum menjadi wakil resmi Lingjian dalam Turnamen Tujuh Sekte pada akhir Bab 75; ia baru masuk daftar awal seleksi.
-- Luo Tian belum memberi perhatian pribadi kepada Qian pada Era 2. Perhatian dan dendam pribadinya baru muncul setelah kemenangan Qian atas Shen Qingyuan di final Era 3.
+- Luo Tian belum memberi perhatian pribadi kepada Qian pada Era 2, Era 3, maupun Era 4. Perhatian dan dendam pribadinya baru muncul setelah kemenangan Qian atas Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5.
 - Jangan mengubah rangkaian tiga langkah menjadi teknik rahasia legendaris atau jurus sempurna.
 - Era 2 harus tetap berpusat pada ilmu pedang, qi, duel, pertarungan, dan pembukaan dunia Jianghu. Urusan administrasi hanya boleh muncul sebagai pemicu konflik, bukan isi utama.
 
@@ -199,11 +200,11 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 | 98 | Keterangan Sang Tetua | Tetua perguruan menjelaskan bahwa teknik dalam manual adalah warisan internal dan tidak diajarkan kepada orang luar. Qian mempelajari aturan pewarisan melalui penjelasan langsung ini. |
 | 99 | Malam Pengepungan | Pihak yang mengincar manual menyerbu perguruan. Qian membantu mempertahankan halaman luar, tetapi kekuatan lawan membuatnya terdesak. |
 | 100 | Lima Serangan Beruntun | Seorang ahli tangan kosong menekan Qian dengan rangkaian serangan. Qian tidak mengetahui nama atau asal tekniknya; ia hanya berusaha membaca arah, tempo, dan celah yang terlihat. |
-| 101 | Tulang yang Retak | Qian mengalami patah tulang dan luka berat. Tabib perguruan menggunakan tenaga dalam serta ramuan untuk menstabilkan cedera. Pemulihan memerlukan waktu dan memengaruhi kemampuan bertarungnya. |
+| 101 | Tulang yang Retak | Qian mengalami patah tulang dan luka berat. Tabib perguruan menggunakan tenaga dalam serta ramuan untuk menstabilkan cedera. Saat memeriksa sirkulasi qi, tabib merasakan respons yang tidak lazim, tetapi menganggapnya sebagai akibat benturan dan gangguan meridian sementara. Pemulihan memerlukan waktu dan memengaruhi kemampuan bertarungnya. |
 | 102 | Harga Sebuah Warisan | Konflik mereda, tetapi manual belum ditemukan. Qian melihat bahwa perebutan ilmu bela diri dapat memecah perguruan dan menimbulkan korban. |
 | 103 | Pemulihan | Qian menjalani tahap pemulihan dan mengulang kesalahan yang membuatnya terluka. Ia tidak langsung kembali bertarung dengan kemampuan penuh. |
 | 104 | Ilmu yang Tidak Dikenal | Qian menyaksikan serangan jari yang memusatkan tenaga dalam. Seorang murid perguruan menjelaskan bahwa teknik semacam itu memerlukan latihan khusus, tetapi tidak mengetahui seluruh rahasianya. |
-| 105 | Batas Kemampuan | Qian mengakui bahwa ia tidak dapat menyimpulkan bagaimana qi dialirkan ke ujung jari hanya dari pengamatan. Ia mencari penjelasan, tetapi tidak semua orang bersedia memberikannya. |
+| 105 | Batas Kemampuan | Qian mengakui bahwa ia tidak dapat menyimpulkan bagaimana qi dialirkan ke ujung jari hanya dari pengamatan. Ia mencari penjelasan, tetapi tidak semua orang bersedia memberikannya. Dalam latihan pemulihan, ia kembali merasakan jalur qi tubuhnya merespons berbeda dari pola yang diajarkan; ia belum tahu apakah ini akibat cedera atau sesuatu yang lain. |
 | 106 | Dua Golok | Qian menghadapi petarung bergolok ganda dalam bentrokan baru yang terkait dengan jalur perdagangan gelap. Lawan mengubah sudut dan irama, sehingga pengamatan Qian kembali diuji. |
 | 107 | Membaca dan Menjawab | Qian mulai menemukan pola lawan, tetapi lawan juga menyesuaikan gerakannya. Qian bertahan dengan dasar Lingjian dan pengalaman, bukan menyalin teknik lawan. |
 | 108 | Tiga Langkah yang Berubah | Qian mengubah rangkaian tiga langkahnya untuk mengatasi perubahan irama. Percobaan itu berhasil sekali, tetapi belum stabil. |
@@ -217,7 +218,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 | 116 | Tombak Sang Ahli | Qian menghadapi pengguna tombak yang jauh lebih berpengalaman. Ia tidak mengetahui nama atau asal teknik lawan kecuali diberi tahu. |
 | 117 | Serangan yang Tidak Terbaca | Qian salah membaca perubahan arah serangan dan kalah dalam pertukaran langsung. Ia bertahan dengan memanfaatkan medan dan bantuan yang masuk akal. |
 | 118 | Kerugian | Rombongan kehilangan sesuatu yang penting—barang, sumber daya, kepercayaan, atau keselamatan anggota. Kerugian harus nyata dan berpengaruh pada keputusan berikutnya. |
-| 119 | Luasnya Jianghu | Seorang tokoh yang memang memiliki pengalaman menjelaskan hubungan beberapa perguruan dan aturan pewarisan yang telah Qian temui. Penjelasan dibatasi pada pengetahuan tokoh tersebut; tidak menjadi kuliah tentang seluruh Jianghu. |
+| 119 | Luasnya Jianghu | Seorang tokoh yang memang memiliki pengalaman menjelaskan hubungan beberapa perguruan dan aturan pewarisan yang telah Qian temui. Ia juga menunjukkan catatan tua yang menyebut kelainan sirkulasi langka, tetapi catatan itu terpotong dan tidak cukup untuk mengidentifikasi kondisi Qian. Qian belum tahu apakah catatan tersebut berkaitan dengan dirinya. Penjelasan dibatasi pada pengetahuan tokoh tersebut; tidak menjadi kuliah tentang seluruh Jianghu. |
 | 120 | Jalan yang Dipilih | Qian melanjutkan perjalanan dengan pemahaman bahwa kebebasan saja tidak cukup untuk melindunginya. Keinginannya memperoleh kekuatan lebih besar mulai tumbuh, tetapi ambisi menjadi pendekar terkuat belum menjadi tujuan matang. |
 
 **Catatan tokoh, pengetahuan, dan teknik Era 3**
