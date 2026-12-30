@@ -427,3 +427,13 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 ### Status Revisi Era 8 — Outline Lama Bab 331–530 Ditarik
 
 Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti rancangan kerja dalam `09-sirkulasi-dan-konflik-jianghu.md`.
+
+## 18. Konflik Jianghu Pertama — Sumpah Batu Hitam
+
+Rancangan konflik utama pertama Era 8 berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai mengawasi pertukaran tawanan. Kedua pihak menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian; tidak ada pihak yang sepenuhnya bersih.
+
+Qian menerima pekerjaan dari perantara Jia Mo untuk membawa Gu Yan, mantan anggota Beiting dan saksi pertikaian, ke tempat pertukaran. Ia melakukannya demi jalur aman dan identitas sementara, bukan karena dorongan menegakkan keadilan. Gu Yan sendiri menyembunyikan kesalahan dan tidak memiliki seluruh kebenaran. Wen Shuqing dari Klan Wen ingin menghentikan pertikaian tanpa menghancurkan keluarganya. He Zhen dari Beiting menuntut pengakuan Klan Wen sambil menyembunyikan kesalahan pihaknya. Zhu Ke dari Balai Sumpah lebih mengutamakan kelangsungan gencatan senjata daripada mengungkap seluruh kebenaran. Jia Mo menjual informasi kepada lebih dari satu pihak.
+
+Arah akhir kerja: Qian menggagalkan penyerahan Gu Yan setelah menyadari dirinya sendiri akan dijadikan kambing hitam. Ia menggunakan kekacauan untuk keluar, tidak menyelamatkan semua orang, dan tidak mengungkap seluruh kebenaran. Gencatan senjata menjadi rapuh atau runtuh; Qian memperoleh jalan keluar tetapi menambah musuh dan rumor buruk.
+
+Konflik ini tidak wajib menghasilkan peningkatan kultivasi. Qian boleh menyelesaikannya tanpa berhasil mengalirkan qi. Rincian agenda, tahapan dramatik, ragam pertarungan, dan profil tokoh terdapat di 09-sirkulasi-dan-konflik-jianghu.md serta 02-rupa-tokoh.md. Semua detail tetap dapat direvisi setelah diuji terhadap kualitas cerita.
