@@ -198,7 +198,7 @@ Ia belum tahu apa yang tidak ia perhitungkan.
 
 "Jangan menghalangi jalur!"
 
-Suara Ma Zhen memotong pengamatannya.
+Suara Ma Zhen terdengar dari depan dan membuatnya mengalihkan pandangan.
 
 Pengawas itu berdiri di dekat tempat penyimpanan. Di belakangnya, tiga pekerja sedang menyiapkan sasaran batu yang retak. Benda itu berbentuk silinder pendek dengan permukaan penuh bekas tebasan dan retakan di sisi bawah. Beratnya cukup untuk membuat kereta rendah miring jika muatannya tidak diikat dengan benar.
 
@@ -264,7 +264,7 @@ Sasaran batu jatuh miring ke sisi kereta.
 
 Salah satu pekerja melompat mundur. Deng Shun menarik pekerja lain menjauh. Qian berusaha menahan rangka kereta agar tidak menghantam kaki mereka, tetapi tangan kanannya tersangkut pada tonjolan logam di sisi rangka.
 
-Rasa sakit menyambar telapak tangannya.
+Rasa sakit tajam terasa di telapak tangannya.
 
 Ia menarik tangan. Kulit di bawah ibu jari terbuka, darah mengalir di sela jarinya. Kereta menghantam tanah. Sasaran batu retak lebih lebar dan sebagian pecah menjadi kepingan besar.
 
@@ -330,4 +330,4 @@ Qian mengikuti mereka dengan tangan tertekan ke dada.
 
 Di belakangnya, Deng Shun tetap berdiri di dekat kereta. Ia tidak memanggil Qian.
 
-Untuk pertama kalinya pagi itu, Qian tidak tahu apakah lelaki tua itu sedang marah kepadanya atau hanya takut ikut terseret.
+Untuk pertama kalinya pagi itu, Qian tidak tahu apakah lelaki tua itu sedang marah kepadanya atau takut namanya ikut disebut dalam perkara.
