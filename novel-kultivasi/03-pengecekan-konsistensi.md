@@ -172,3 +172,15 @@ Hasil pemeriksaan:
 - Pei Zhaolin berasal dari Sekte Yunjin. Ia murid tamu dengan gaya pedang berbeda, bukan musuh abadi atau sekutu tetap.
 - Deskripsi visual pertama setiap tokoh harus sesuai dengan `02-rupa-tokoh.md` dan ditampilkan di dalam bab saat pertama muncul.
 - Jangan menambahkan sejarah rinci, kedudukan tinggi, hubungan rahasia, atau kekuatan luar biasa kepada tokoh-tokoh ini tanpa kebutuhan cerita dan persetujuan penulis.
+
+
+## 10. Pemeriksaan Perkembangan Teknik Qian
+
+Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md) untuk memeriksa urutan teknik, sumber pengetahuan, bentuk awal, kegagalan, revisi, dan syarat penggunaannya.
+- [ ] Era 1 tidak memiliki teknik pribadi bernama atau penguasaan jurus resmi.
+- [ ] Era 2 membangun fondasi teknik Lingjian secara sah dan rangkaian tiga langkah masih berupa prototipe.
+- [ ] Tiga Langkah Pemutus Irama baru diberi nama sebagai teknik pribadi pada Era 3 dan tetap memiliki kelemahan.
+- [ ] Teknik target Era 4 tidak dianggap kanon bab sebelum outline Era 4 disetujui.
+- [ ] Turnamen Era 5 menguji teknik yang telah dibangun; tidak menjadi alasan untuk memberi Qian jurus matang secara mendadak.
+- [ ] Setelah dantian hancur, teknik qi lama tidak otomatis dapat digunakan dan harus dibangun ulang sesuai kematangan Jaringan Simpul.
+- [ ] Teknik pelepasan qi eksternal hanya digunakan setelah tingkat kultivasi umum memungkinkan atau mekanisme xianxia setara telah dijelaskan.
