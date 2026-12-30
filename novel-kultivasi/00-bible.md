@@ -95,7 +95,7 @@ Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia buk
 
 Kewenangannya mencakup menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan memberikan suara dalam Dewan Tetua. Pengaruhnya cukup kuat untuk memperjuangkan pembebasan Qian, tetapi tidak mutlak sehingga ia tidak dapat menghapus seluruh keburukan sistem sekte sendirian.
 
-Gu Shouyuan menemukan bakat Qian setelah menyaksikan dan menguji pemahamannya terhadap prinsip gerakan. Ia memperjuangkan perubahan status Qian dari budak menjadi orang bebas dan penerimaannya sebagai murid luar melalui prosedur resmi. Rangkaian konflik yang membawanya ke keputusan tersebut sedang didesain ulang agar Qian memiliki agensi dan Gu tidak menjadi penyelamat tunggal. Qian menghormatinya, tetapi kepercayaan di antara mereka berkembang perlahan.
+Gu Shouyuan memperoleh informasi tentang Qian melalui laporan insiden di area latihan, lalu memeriksa dan menguji pemahamannya terhadap prinsip gerakan. Ia dapat mengajukan rekomendasi dan menjamin calon murid, tetapi tidak dapat membebaskan budak seorang diri. Pembebasan permanen memerlukan persetujuan Pemimpin Sekte atau Dewan Tetua; penerimaan sebagai murid luar dilakukan setelah status bebas diputuskan. Dalam Era 1, Gu memperjuangkan keputusan itu berdasarkan tindakan Qian yang mencegah kerugian lebih besar, bukti dan kesaksian penyalahgunaan Ma Zhen, serta hasil pengujian Qian. Ia menghadapi penolakan dari pihak yang berkepentingan mempertahankan tenaga budak. Qian menghormatinya, tetapi kepercayaan di antara mereka berkembang perlahan.
 
 ## 5. Dunia Fase Xianxia — Saptaloka
 
