@@ -28,6 +28,8 @@ Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar,
 
 ## 2. Xie San / Devan
 
+**Pertemuan pertama dengan Chen Qian berlangsung pada Bab 330, setelah Qian melarikan diri dari Lingjian.** Pada pertemuan itu ia hanya menghentikan pendarahan dan memberi petunjuk awal; ia tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung menjadi guru tetap Qian.
+
 **Pengemis berpakaian biru compang-camping yang sesekali berdiri terlalu diam untuk manusia biasa — dan saat diam itulah ia paling menakutkan.**
 
 Xie San tampak seperti lelaki akhir empat puluhan yang telah kalah lebih banyak daripada yang bisa dihitung. Rambut hitamnya panjang, kusut dan beruban di pelipis, jatuh berantakan melewati bahu dan tidak pernah terikat rapi; sesekali ia mengikatnya dengan tali tani, lain kali membiarkannya menutupi separuh wajah. Kulitnya legam terbakar matahari gunung, berkerut di sudut mata dan di dahi bukan karena usia semata, melainkan karena bertahun-tahun menahan sakit yang tidak bisa ia jelaskan kepada siapa pun. Ada bekas luka lama yang memotong alis kirinya sampai ke kelopak mata, menyebabkan mata kirinya tampak sedikit lebih sipit daripada yang kanan — kerusakan kecil yang membuat wajahnya selalu terbaca seperti sedang menilai sesuatu dari jauh.
