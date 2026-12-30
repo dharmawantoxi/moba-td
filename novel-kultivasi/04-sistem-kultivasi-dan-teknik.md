@@ -146,9 +146,11 @@ Kai Xuan tidak tercapai hanya dengan menemukan titik persimpangan. Qian harus me
 2. Jalur meridian yang akan dipakai sudah stabil setelah perawatan; jalur yang masih meradang tidak boleh dipaksa.
 3. Qian memiliki cara menarik energi dalam jumlah sangat kecil melalui petunjuk napas Devan, tetapi petunjuk itu tidak memurnikan atau menyimpan energi secara otomatis.
 4. Ia memperoleh pemahaman anatomi melalui pemeriksaan tabib dan bagan meridian umum. Tabib tidak mengajarkan metode kultivasi baru.
-5. Qian memilih satu persimpangan yang responsnya paling stabil berdasarkan pemeriksaan dan pengujian tubuhnya sendiri.
-6. Jaringan di sekitar persimpangan diperkuat secara bertahap dengan latihan aliran sangat kecil dan bahan spiritual pendukung. Bahan itu tidak menjadi sumber qi.
-7. Aliran masuk harus dihentikan sebelum tekanan balik muncul. Simpul hanya dianggap terbentuk jika dapat menahan sedikit qi untuk waktu singkat tanpa merusak jalur.
+5. Ia menggunakan prinsip dasar pemurnian qi yang pernah dipelajari secara sah di Lingjian sebagai pembanding, bukan menerapkan kembali metode Lingjian secara utuh. Petunjuk napas Devan membantu menarik dan menenangkan energi, sedangkan bagan tabib membantu memilih jalur yang diperiksa.
+6. Qian harus menyatukan ketiga sumber tersebut melalui pengamatan dan percobaan sendiri; tidak satu pun sumber menyediakan metode lengkap.
+7. Qian memilih satu persimpangan yang responsnya paling stabil berdasarkan pemeriksaan dan pengujian tubuhnya sendiri.
+8. Jaringan di sekitar persimpangan diperkuat secara bertahap dengan latihan aliran sangat kecil dan bahan spiritual pendukung. Bahan itu tidak menjadi sumber qi.
+9. Aliran masuk harus dihentikan sebelum tekanan balik muncul. Simpul hanya dianggap terbentuk jika dapat menahan sedikit qi untuk waktu singkat tanpa merusak jalur.
 
 Percobaan awal wajib gagal setidaknya dua kali sebelum keberhasilan Bab 410. Kegagalan menimbulkan rasa sakit, peradangan, dan kebutuhan pemulihan. Simpul pertama tidak menghasilkan serangan qi, tidak menggantikan dantian, dan tidak membuat Qian setara dengan pendekar yang masih memiliki dantian.
 
