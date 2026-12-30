@@ -255,6 +255,18 @@ Semua detail Era 1 mengikuti roadmap revisi Bab 1–35. Naskah bab lama yang tid
 - Dantian Qian tetap hancur permanen. Tidak ada dantian kedua, pemulihan dantian, atau pemulihan kemampuan lama secara otomatis.
 - Qian berusia sekitar 17 tahun dalam fase ini; catatan waktu naskah harus memastikan pertambahan usia melalui durasi perjalanan dan pemulihan. Tidak ada romance sebelum ia dewasa.
 
+### Ketentuan Kanon Era 8 — Tiga Simpul dan Hubungan Awal (Bab 411–450)
+
+- Bab 411–415 menguji Simpul Arus pertama. Qian hanya dapat menguatkan bagian tubuh tertentu sesaat; qi terlambat, cepat habis, tidak dapat langsung dialirkan ke bilah, dan tidak mengembalikan kemampuan lama.
+- Qian meninggalkan Qingshi setelah perawatan Lu Wenxiu selesai. Lu tidak menjadi guru tetap dan tidak ikut mengembara.
+- Bab 417–431 membawa Qian ke jalur perdagangan Yanshi melalui kontrak pengawalan. Konflik dengan Guo Biao adalah konflik lokal perampasan muatan, bukan bagian konspirasi Luo Tian.
+- Qian memakai simpul pertama untuk penguatan setempat, tetapi pola itu terbaca dan tidak cukup untuk mengalahkan pengguna qi. Ia mengandalkan pedang, medan, taktik, dan kerja sama sementara.
+- Simpul kedua berhasil pada Bab 440 dan simpul ketiga pada Bab 446. Ketiganya belum ditetapkan sebagai kelompok Inti, Cabang, atau Silang; pengelompokan mengikuti rancangan jaringan yang lebih lengkap.
+- Pada Bab 450 hanya sebagian qi yang dapat berpindah antara simpul pertama dan kedua dalam kondisi tenang. Hubungan belum stabil ketika bergerak atau bertarung; simpul ketiga belum tersambung.
+- Qian belum mencapai Lian Luo pada Bab 450. Ia masih pada Kai Xuan dengan tiga simpul awal dan prototipe jalur penghubung.
+- Dantian tetap hancur permanen. Tidak ada dantian kedua, pemulihan dantian, serangan qi jarak jauh, atau pemulihan teknik lama secara otomatis.
+- Usia Qian harus dicatat sesuai durasi perjalanan dan pemulihan. Tidak ada romance sebelum ia dewasa.
+
 ### Ketentuan Kanon Era 2
 
 - Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
