@@ -410,9 +410,11 @@ Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konfl
 
 ## Era 6 — Manual Inti dan Perkembangan Qian (Bab 221–260)
 
-- **Akses Manual Inti:** Qian memperoleh hak membaca bagian yang disetujui dan diawasi. Ia mempelajari prinsip hubungan napas dan bilah, bukan teknik instan atau metode baru yang langsung cocok dengan meridiannya.
-- **Penyesuaian sirkulasi:** Qian menguji perubahan kecil pada waktu pengaliran tenaga, tetapi hasilnya belum stabil untuk rangkaian panjang. Ia belum mengubah metode Lingjian secara bebas dan belum mengetahui Jaringan Meridian Tiga Arus.
-- **Tiga Langkah Pemutus Irama:** tetap menjadi teknik eksperimental yang bisa dibaca lawan. Qian membatalkan atau gagal menggunakannya ketika kondisi tidak cocok; tidak ada peningkatan mendadak menjadi teknik sempurna.
-- **Perkembangan lain:** prinsip napas-bilah dapat membantu Qian mengatur tenaga dalam serangan pendek, tetapi ia belum mampu mempertahankan aliran saat arah dan tempo berubah berulang. Kapasitas, kendali, dan efisiensi tetap menjadi batas berbeda.
-- **Lawan yang lebih kuat:** Xu Cheng dan Luo Tian tetap memiliki keunggulan dalam kematangan teknik atau tenaga. Qian dapat membaca sebagian gerak mereka tanpa mampu mengeksekusi balasan yang setara.
-- **Batas Manual Inti:** Qian tidak boleh menyalin atau mengajarkan bagian yang dibaca. Pengetahuan yang ia peroleh harus dibedakan dari teknik eksklusif yang belum diwariskan atau diizinkan untuk dipelajari.
+- **Akses Manual Inti:** Qian hanya membaca bagian dasar sirkulasi dan hubungan napas-bilah yang secara khusus disetujui. Catatan lanjutan tetap tertutup baginya; ia tidak membawa, menyalin, atau mengajarkan isi naskah.
+- **Penyesuaian sirkulasi:** Qian menguji perubahan kecil pada waktu pengaliran tenaga. Satu serangan pendek menjadi lebih stabil, tetapi rangkaian panjang tetap membuat aliran tersendat dan menghabiskan qi lebih banyak. Ia belum mengubah metode Lingjian secara bebas dan belum mengetahui Jaringan Meridian Tiga Arus.
+- **Prinsip napas-bilah:** pengetahuan dari Manual Inti menjadi bahan pemahaman, bukan teknik eksklusif baru. Qian menguji prinsip umum melalui latihan dan pertarungan, tetapi tidak mereproduksi atau mengajarkan isi naskah.
+- **Tiga Langkah Pemutus Irama:** tetap eksperimental dan dapat dibaca lawan. Qian tidak memperoleh teknik baru yang matang selama Era 6; ia justru belajar bahwa perubahan tempo dan pemahaman gerak tidak cukup tanpa posisi, tenaga, dan kendali yang tepat.
+- **Batas kemampuan:** Qian kalah dari Xu Cheng dan Luo Tian. Ia dapat membaca sebagian perubahan gerak, tetapi tidak selalu memiliki tenaga, kecepatan, atau posisi untuk memanfaatkannya.
+- **Konsekuensi tugas lapangan:** penerapan prinsip napas-bilah gagal ketika lawan mengubah arah. Qian selamat karena keputusan mundur dan menjaga jalur, bukan karena tekniknya berhasil.
+- **Manual dan akses:** catatan akses lebih dari satu pihak dan pemeriksaan silang menjadi bagian kesinambungan. Tidak boleh ada teknik rahasia yang dikuasai Qian hanya karena melihat atau membaca bagian yang tidak diizinkan.
+
