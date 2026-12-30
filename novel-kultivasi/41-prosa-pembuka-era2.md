@@ -2219,3 +2219,189 @@ Perbedaan itu tampak kecil ketika ditulis di papan. Namun, jika ia keliru, catat
 Ia menyimpan papan itu dan berjalan kembali ke asrama. Telapak kanannya belum cukup kuat untuk latihan penuh. Ia juga belum mengetahui bagaimana rasanya membaca gerakan ketika dirinya sendiri menjadi sasaran serangan.
 
 Untuk saat ini, ia hanya mendapat satu tugas: melihat dengan teliti, menulis dengan jujur, dan menerima koreksi ketika pengamatannya keliru.
+
+## Bab 18 — Catatan yang Bergerak
+
+Sesi lanjutan itu dijadwalkan setelah latihan pagi.
+
+Qian datang membawa papan catatan dan dua lembar kertas yang disediakan Balai Pengajaran. Telapak kanannya masih terasa kaku ketika ia mengikat tali papan dengan tangan kiri. Ia tidak membawa pedang. Tabib belum mengizinkan latihan yang melibatkan benturan, dan tugas hari ini memang hanya mengamati.
+
+Lin Yue sudah berada di sisi halaman. Ia memeriksa ujung arang tulisnya, lalu menyisihkan sepotong yang terlalu pendek.
+
+“Kamu mendapat lembar tambahan?” tanyanya.
+
+“Dua.”
+
+“Bagus. Han mengatakan kita harus mencatat dua pasangan. Satu pasangan akan mengulang rangkaian, pasangan lain menjalankan latihan dengan perubahan jarak.”
+
+Qian melihat ke tengah halaman. Empat murid senior sedang memasang pelindung lengan. Dua orang membawa pedang kayu, sementara dua lainnya memeriksa tongkat pendek yang digunakan untuk menandai batas gerak.
+
+“Apakah kita mencatat semuanya?” tanya Qian.
+
+“Tidak mungkin. Kita harus tahu apa yang diminta pengajar untuk diperiksa.”
+
+Han Zhenyu tiba beberapa saat kemudian. Ia membawa papan jadwal dan sebuah jam pasir kecil. Di belakangnya berjalan seorang murid senior bertubuh kurus dengan rambut yang disisir ke belakang. Sebuah bekas luka melintang di dagunya. Ia memperkenalkan diri sebagai Sun Ke, pengawas latihan hari itu.
+
+Han menunjuk dua pasangan yang telah bersiap.
+
+“Pasangan pertama mengulang serangan lurus dan perubahan sudut. Pasangan kedua akan melakukan latihan masuk-keluar jarak dengan tempo yang berubah. Kalian mencatat hal yang berbeda. Lin Yue, urutan gerak pasangan pertama. Qian, perubahan jarak pasangan kedua.”
+
+Qian mengangguk.
+
+“Jangan menulis setiap langkah,” lanjut Han. “Saya ingin tahu kapan jarak berubah, apa yang memaksanya berubah, dan apakah perubahan itu membuat salah satu pihak kehilangan pilihan gerak. Jangan mengarang sebab yang tidak terlihat.”
+
+Sun Ke menambahkan, “Jika kalian tidak sempat mencatat, tandai bagian yang terlewat. Jangan mengisi kekosongan dengan perkiraan.”
+
+Han membalik jam pasir. “Mulai.”
+
+Pasangan pertama bergerak lebih dahulu. Seorang murid menyerang dengan tebasan lurus, lalu menggeser kaki untuk mengubah sudut. Lawannya menahan bilah dan mundur. Lin Yue mencatat tanpa mengangkat kepala terlalu lama.
+
+Di sisi lain, pasangan kedua mengambil jarak lebih lebar. Murid yang memegang pedang kayu maju dua langkah, berhenti, lalu mundur setengah langkah. Lawannya tidak langsung mengejar. Ia menunggu sampai jarak kembali menyempit, kemudian mengubah arah masuk dari sisi kiri.
+
+Qian mencatat jarak awal, dua langkah maju, jeda, dan mundur setengah langkah. Ketika lawannya mengubah arah, ia menambahkan tanda pada sisi kertas.
+
+Rangkaian itu diulang. Kali ini Sun Ke memberi aba-aba agar pasangan kedua mempercepat perubahan tempo. Penyerang maju lebih cepat, tetapi lawannya tidak mundur. Ia memutar kaki depan dan keluar dari garis serang. Jarak mereka justru menyempit sesaat sebelum terbuka kembali.
+
+Qian menulis bahwa pihak bertahan memotong sudut masuk, lalu mengubah jarak. Ia mengangkat kepala untuk memastikan posisi kaki. Pada pengulangan berikutnya, ia melihat hal yang sama: pihak bertahan tidak selalu mundur ketika lawan mendekat.
+
+“Berhenti,” kata Sun Ke.
+
+Kedua pasangan menurunkan senjata.
+
+“Pasangan kedua, ulangi bagian terakhir. Kali ini pihak yang bertahan jangan keluar ke kiri. Pertahankan garis, tetapi jangan mundur lebih dari satu langkah.”
+
+Mereka mengambil posisi kembali. Penyerang maju. Pihak bertahan menahan garis, mundur satu langkah, lalu menggeser kaki belakang. Jarak tetap rapat. Ketika penyerang mengubah lintasan, pihak bertahan terlambat memindahkan bahu dan bilahnya menyentuh pelindung lengan lawan.
+
+Sun Ke menghentikan latihan.
+
+Qian segera menulis: jarak dipertahankan terlalu rapat; perubahan lintasan terlambat dihadapi; bilah menyentuh pelindung lengan.
+
+Ia menambahkan bahwa pihak bertahan gagal karena tidak cukup cepat menggeser kaki belakang.
+
+“Catatan sementara,” kata Han dari belakang mereka. “Jangan serahkan dulu.”
+
+Qian menoleh. Han sedang mengamati kertasnya.
+
+“Apa yang belum kamu pastikan?” tanya pengajar itu.
+
+Qian membaca kembali tulisannya. “Saya belum tahu apakah keterlambatan berasal dari kaki belakang atau posisi bahu.”
+
+“Bagus. Jangan putuskan sebelum ada pembanding.”
+
+Han meminta pasangan itu mengulang dengan keadaan awal yang sama. Kali ini pihak bertahan menggeser kaki belakang lebih awal, tetapi tetap menjaga bahu menghadap lawan. Ketika serangan berubah lintasan, bilahnya masih terlambat naik. Ujung pedang lawan menyentuh pelindung lengan sekali lagi.
+
+Qian memandang gerakan itu, lalu melihat catatannya. Dugaan tentang kaki belakang tidak cukup menjelaskan hasil. Ia mencoret bagian tersebut dan menulis bahwa perubahan kaki saja tidak menghilangkan keterlambatan tangkisan.
+
+Pada saat yang sama, Lin Yue mendekat setelah pasangan pertama menyelesaikan rangkaian.
+
+“Kamu mencatat sentuhan bilah sebagai akibat jarak yang terlalu rapat?” tanyanya.
+
+“Jaraknya memang tetap rapat.”
+
+“Tetapi lihat posisi tangan penyerang.” Lin Yue menunjuk ke arah dua murid senior. “Pada pengulangan kedua, tangannya sudah berada di sisi luar sebelum pihak bertahan menggeser kaki. Jaraknya hampir sama dengan pengulangan pertama, tetapi lintasan bilah berbeda.”
+
+Qian melihat kembali pasangan itu. Ia menyadari bahwa ia terlalu berfokus pada jarak dan mengabaikan posisi senjata saat perubahan lintasan dimulai.
+
+“Benar,” katanya. “Catatanku membuat jarak seolah-olah menjadi sebab utama.”
+
+“Jarak tetap penting,” kata Lin Yue. “Hanya saja, itu bukan satu-satunya perubahan.”
+
+Qian menambahkan keterangan di sisi catatan: posisi tangan penyerang mendahului perubahan lintasan; jarak rapat mempersempit waktu tanggapan, tetapi tidak menjelaskan seluruh keterlambatan.
+
+Han membaca tambahan itu. “Lebih tepat. Apa yang masih belum kamu ketahui?”
+
+“Apakah pihak bertahan akan terlambat jika posisi tangan penyerang berbeda.”
+
+“Bagaimana kamu dapat memeriksanya?”
+
+Qian tidak segera menjawab. Ia melihat Sun Ke sedang berbicara dengan pasangan kedua. Pengawas itu mengubah aturan latihan lagi.
+
+“Ulangi,” kata Sun Ke. “Penyerang boleh mengubah lintasan, tetapi harus memulai dari posisi tangan yang lebih rendah. Pihak bertahan tidak diberi tahu kapan perubahan dilakukan.”
+
+Pasangan itu bergerak. Penyerang maju dengan tebasan mendatar. Pihak bertahan menggeser kaki dan mengangkat bilah. Penyerang mengubah lintasan menjadi dorongan pendek. Kali ini pihak bertahan berhasil menggeser bahu dan menutup garis serang sebelum ujung pedang menyentuh pelindungnya.
+
+Qian mengamati posisi tangan, bahu, dan jarak. Ia tidak dapat memastikan apakah keberhasilan itu semata-mata karena posisi awal yang berbeda. Namun, ia dapat mencatat bahwa perubahan lintasan yang sama menghasilkan akibat berbeda ketika tangan penyerang memulai dari posisi lebih rendah.
+
+“Jangan simpulkan terlalu jauh,” kata Lin Yue pelan. “Satu pengulangan belum cukup.”
+
+Qian mengangguk. Ia menuliskan hasilnya sebagai perbedaan yang terlihat, bukan aturan umum.
+
+Sementara itu, pasangan pertama mengalami masalah lain. Salah seorang murid mengeluh bahwa lawannya selalu mengubah sudut setelah serangan pertama, sehingga ia tidak sempat menyelesaikan urutan yang diminta. Sun Ke meminta mereka bertukar peran. Ketika murid yang mengeluh menjadi penyerang, ia sendiri mengubah sudut sebelum rangkaian selesai.
+
+“Kamu melakukan hal yang sama,” kata Sun Ke.
+
+“Saya hanya menyesuaikan gerakan.”
+
+“Lawanmu juga sedang menyesuaikan gerakan. Jika kamu ingin menguji urutan, jalankan sesuai batas latihan. Jika ingin menguji perubahan sudut, katakan sejak awal.”
+
+Murid itu menunduk dan kembali ke posisi.
+
+Qian sempat menulis bahwa pasangan pertama tidak konsisten menjalankan instruksi. Ia lalu melihat Lin Yue menandai waktu perubahan peran dan aba-aba Sun Ke. Catatan itu membuatnya sadar bahwa perubahan tersebut bukan semata-mata kesalahan murid; instruksi awal memang tidak menetapkan apakah sudut boleh diubah setelah serangan pertama.
+
+Ia mencoret kata “tidak konsisten” dan menggantinya dengan keterangan bahwa batas rangkaian belum ditetapkan secara jelas sebelum pengulangan.
+
+Han membaca catatan itu tanpa komentar. Ia kemudian meminta kedua pasangan berhenti dan memanggil Sun Ke.
+
+“Bagian mana yang perlu kita perbaiki sebelum latihan berikutnya?” tanya Han.
+
+Sun Ke memeriksa catatan Lin Yue, lalu catatan Qian. “Instruksi untuk pasangan pertama harus menetapkan kapan perubahan sudut diperbolehkan. Untuk pasangan kedua, kita perlu memisahkan pengujian jarak dari pengujian perubahan lintasan. Jika keduanya berubah bersamaan, pengamat sulit mengetahui faktor yang memengaruhi hasil.”
+
+Han mengangguk. “Itu yang saya perlukan.”
+
+Ia mengambil papan catatan Qian dan membaca bagian yang telah dicoret.
+
+“Kamu sempat menulis bahwa jarak rapat menyebabkan tangkisan terlambat.”
+
+“Ya, Pengajar. Saya terlalu cepat menentukan sebab.”
+
+“Lalu kamu mengubahnya.”
+
+“Setelah melihat pengulangan berikutnya dan membandingkan posisi tangan penyerang.”
+
+“Bagaimana jika Lin Yue tidak menunjukkan bagian itu?”
+
+Qian memandang catatannya. “Saya mungkin tetap menganggap jarak sebagai sebab utama.”
+
+“Jadi pengamatanmu belum cukup lengkap.”
+
+“Belum.”
+
+Han mengembalikan papan itu. “Namun, kamu tidak mempertahankan kesimpulan hanya karena sudah menuliskannya. Itu lebih berguna daripada terlihat yakin.”
+
+Qian menerima papan tersebut. Ia tidak merasa telah menyelesaikan tugas dengan baik. Catatannya membantu menemukan satu kekurangan instruksi, tetapi ia juga hampir membuat kesimpulan yang salah tentang penyebab keterlambatan tangkisan. Tanpa pengulangan dan catatan Lin Yue, kesalahan itu mungkin ikut masuk ke laporan.
+
+“Apakah kami akan mendapat sesi berikutnya?” tanya Lin Yue.
+
+Han menutup jam pasir. “Kegiatan pengamatan khusus ini selesai. Kalian tidak akan terus duduk di tepi halaman. Catatan hari ini akan saya periksa, lalu saya tentukan tugas yang sesuai.”
+
+Luo Peng, yang ternyata ikut membantu mengembalikan senjata, mendengar jawaban itu. “Apakah berarti mereka akan mendapat latihan lapangan?”
+
+“Tidak,” kata Han. “Jangan menyamakan tugas pengamatan dengan izin lapangan.”
+
+Luo Peng mengangguk dan membawa pedang kayu ke rak.
+
+Han kembali menatap Qian. “Besok, Balai Pengajaran akan menguji pencatatan perlengkapan dan pemeriksaan sasaran latihan sebelum kelompok dimulai. Ada beberapa murid yang akan membantu. Kamu boleh mendaftar jika ingin mencoba.”
+
+Qian mengerutkan dahi. “Apakah itu masih bagian dari pengamatan?”
+
+“Bukan. Kamu akan memeriksa keadaan sasaran, penyangga, dan ruang gerak sebelum latihan. Jika menemukan sesuatu, laporkan. Jangan memperbaikinya sendiri dan jangan mengubah susunan tanpa izin.”
+
+Qian teringat pekerjaan gudang yang pernah dilakukannya. Saat itu ia keliru menganggap kayu kotor sebagai kayu rusak. Tugas baru ini memiliki tanggung jawab yang berbeda: kesalahan pemeriksaan dapat mengganggu latihan orang lain, tetapi ia juga tidak berwenang mengambil tindakan sendiri.
+
+“Saya akan mendaftar,” katanya.
+
+“Pendaftaran tidak menjamin kamu dipilih. Dan tugas itu bukan jalan pintas menuju latihan lapangan.”
+
+“Saya mengerti.”
+
+Han beralih kepada Lin Yue dan menjelaskan bahwa catatan urutan geraknya akan disimpan bersama laporan sesi. Lin Yue memasukkan lembar kertas ke dalam map tanpa menunggu Qian. Mereka tidak membuat janji untuk bertemu lagi.
+
+Qian merapikan papan catatannya. Telapak kanan masih terasa kaku ketika ia mengangkat tali pengikat dengan tangan kiri. Ia memeriksa kembali kalimat yang tadi dicoret. Di sana masih terlihat bekas tulisan tentang jarak yang terlalu rapat.
+
+Ia tidak menghapusnya sampai kertas robek. Ia membiarkan jejak koreksi itu tetap terlihat, lalu menambahkan satu catatan terakhir: perubahan yang terjadi bersamaan belum tentu memiliki hubungan sebab-akibat.
+
+Hari ini ia berhasil menemukan satu kekurangan dalam instruksi latihan. Namun, ia juga hampir menyesatkan laporan dengan menganggap satu faktor sebagai penyebab utama. Ia belum mampu membaca seluruh keadaan hanya dengan melihat gerakan.
+
+Untuk pertama kalinya, tugas berikutnya tidak meminta dirinya terus mengamati orang yang berlatih. Ia akan diminta memeriksa benda dan ruang yang dipakai orang lain, lalu bertanggung jawab atas ketepatan laporannya.
+
+Qian menyimpan papan catatan dan meninggalkan halaman bersama murid-murid lain. Ia belum mendapat izin bertarung di luar sekte. Namun, kesempatan kecil berikutnya menuntut sesuatu yang berbeda: bukan hanya melihat gerakan, melainkan memastikan bahwa apa yang ia laporkan benar-benar ada.
