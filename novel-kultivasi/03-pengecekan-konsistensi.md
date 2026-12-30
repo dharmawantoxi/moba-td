@@ -370,7 +370,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - Roadmap menjadi sumber tunggal untuk judul dan urutan bab. Daftar Era 1 di dokumen ini telah disamakan dengan roadmap; daftar lama yang menyebut Bab 1 sebagai “Anak yang Tidak Memiliki Nama Keluarga” sudah tidak berlaku.
 - Kronologi pascaturnamen dikunci: Era 5 Bab 181–220; Era 6 Bab 221–260; Era 7 Bab 261–330; dantian hancur pada Bab 322; pertemuan Xie San pada Bab 330; Era 8 dimulai Bab 331.
 - Catatan lama yang menyebut nomor penghancuran dantian atau pertemuan Xie San belum ditetapkan harus dianggap usang.
-- Fase wuxia berlangsung hingga sekitar Bab 1500 atau lebih, bukan berhenti sekitar Bab 1000. Peralihan ke Saptaloka tidak boleh dipaksakan oleh angka bab.
+- Tidak ada patokan jumlah bab untuk berakhirnya fase wuxia atau dimulainya Saptaloka. Peralihan hanya dilakukan jika build-up dunia, konflik, kemampuan, misteri, dan perjalanan Qian telah matang.
 - Sistem umum tetap sembilan lapis wuxia. Enam jenjang Jaringan Simpul adalah ukuran kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis tersebut.
 - Jaringan Meridian Tiga Arus (struktur bawaan), Sirkulasi Tiga Arus (metode sebelum dantian hancur), dan Jaringan Simpul Tiga Arus (sistem pascadantian) adalah tiga hal berbeda.
 - Shen Qingyuan tetap hidup setelah turnamen dan kelak mati dalam pengkhianatan/perang sekte; peristiwa dan penyebab kematiannya belum diberi nomor bab.
@@ -460,3 +460,17 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Kemenangan akhir bergantung pada pembagian qi singkat, taktik, medan, serta bantuan kelompok; bukan tenaga mentah Qian.
 - [ ] Dantian tetap hancur permanen; tidak ada dantian kedua atau pemulihan ajaib.
 - [ ] Durasi pemulihan, perjalanan, dan usia Qian dicatat; tidak ada romance sebelum dewasa.
+
+
+## 20. Gerbang Build-up dan Perubahan Roadmap
+
+- [ ] Tidak ada target jumlah bab keseluruhan, target bab per era, atau jadwal transisi Wuxia–Xianxia yang diperlakukan sebagai kewajiban.
+- [ ] Rentang bab untuk era mendatang adalah perkiraan kerja; perpanjang, pecah, gabung, atau susun ulang bila sebab-akibat, motivasi, konflik, atau konsekuensi belum matang.
+- [ ] Peristiwa besar memiliki persiapan yang dapat ditelusuri: informasi, motivasi, hubungan, sumber daya, kemampuan, ancaman, dan pilihan yang mendahuluinya.
+- [ ] Kenaikan kekuatan tidak terjadi hanya karena kebutuhan outline. Periksa latihan, sumber pengetahuan, kegagalan, biaya, batas, dan dampaknya terhadap pertarungan berikutnya.
+- [ ] Perubahan genre tidak ditentukan oleh nomor bab atau pencapaian satu tingkat kultivasi. Pastikan dunia fana dan konflik wuxia telah mencapai titik dramatik yang wajar sebelum xianxia menjadi genre dominan.
+- [ ] Petunjuk Saptaloka dapat ditanam sejak dini, tetapi tidak boleh membocorkan jawaban atau memaksa transisi sebelum Qian dan pembaca memiliki konteks.
+- [ ] Setiap arc baru harus mengembangkan lebih dari sekadar sistem kultivasi: karakter, hubungan, dunia, konflik, pengetahuan, dan konsekuensi juga bergerak.
+- [ ] Hindari pengulangan pola konflik. Jika dua arc berturut-turut memakai pola pekerjaan/perebutan sumber daya/kelompok lokal/peningkatan teknik, arc berikutnya harus menawarkan struktur konflik atau tujuan yang berbeda.
+- [ ] Akhir novel ditentukan oleh penyelesaian konflik utama, misteri, dan perjalanan karakter; bukan target jumlah bab.
+- [ ] Catat keputusan perubahan roadmap dan alasan dramatiknya agar dokumen lain tetap selaras.
