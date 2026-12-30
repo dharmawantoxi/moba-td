@@ -3751,3 +3751,208 @@ Qian membuka kembali buku catatannya dengan tangan kiri. Di bawah catatan perjal
 Ia membiarkan kalimat itu tetap terbuka, tanpa menambahkan dugaan.
 
 Perjalanan baru dimulai. Dan di luar gerbang Lingjian, tidak semua hal dapat diselesaikan dengan mengetahui apa yang sedang dilihat.
+
+
+## Bab 26 — Pos Timbang yang Tidak Kosong
+
+Pagi di rumah singgah dimulai dengan suara ember dan roda gerobak.
+
+Qian bangun sebelum petugas perlengkapan memanggil kelompok. Ia membasuh wajah di sumur halaman, lalu memeriksa telapak kanannya. Kekakuan di pangkal ibu jari sudah berkurang. Ia tidak mencoba menggenggam kuat-kuat untuk mengujinya. Tabib telah memperingatkan bahwa rasa sakit yang belum muncul bukan berarti jaringan di dalamnya telah pulih.
+
+Ketika ia kembali, Fang sedang membentangkan peta di atas meja kayu.
+
+“Jalur utara dapat dilewati gerobak,” kata Fang. “Tetapi ada bagian dekat saluran air yang menyempit. Kita harus memeriksa sebelum membawa gerobak masuk.”
+
+Zhou berdiri di sampingnya. “Kita tinggalkan gerobak di rumah singgah. Petugas perlengkapan tetap di sini bersama muatan. Kita berjalan ke pos timbang lebih dahulu.”
+
+“Berapa jauh?” tanya Qian.
+
+“Tidak sampai setengah perjalanan menuju pos penanda,” jawab Fang. “Kita akan melihat kondisi jalan dan kembali jika aksesnya buruk.”
+
+Zhou menunjuk peta. “Qian ikut bersama kami, tetapi tetap di tengah. Luo Peng dan Wei Shun menjaga sisi. Jangan mendahului Fang.”
+
+Mereka berangkat tanpa gerobak. Petugas perlengkapan tinggal di rumah singgah untuk menjaga kuda dan barang. Qian membawa kantong catatan di pinggang. Ia tidak membawa air tambahan atau perlengkapan kelompok.
+
+Jalur utara berawal dari persimpangan yang mereka lewati kemarin. Setelah beberapa li, jalan utama berubah menjadi jalur tanah yang diapit semak dan ladang kecil. Ada bekas roda yang mengeras di permukaan, tetapi beberapa bagian berlumpur akibat air yang mengalir dari lereng. Di sebelah kiri, saluran air dangkal memotong sisi jalan. Sebagian batu penahannya runtuh.
+
+Fang memperlambat langkah di tempat sempit. Ia memeriksa tanah di sisi saluran sebelum melanjutkan. Zhou mengamati bekas roda, sementara Luo Peng berjalan beberapa langkah di depan. Wei Shun tetap berada di belakang Qian.
+
+“Apakah gerobak dapat lewat?” tanya Zhou.
+
+“Bisa, jika roda tidak mengambil sisi saluran,” jawab Fang. “Tetapi kita perlu memperkuat bagian yang runtuh atau melewatinya dengan muatan ringan.”
+
+“Catat kondisi ini,” kata Zhou kepada Qian.
+
+Qian mengeluarkan buku. Ia menulis dengan tangan kiri, berhenti beberapa kali untuk memastikan keterangan yang dicatat sesuai dengan apa yang ditunjuk Fang. Ia tidak menggambarkan seluruh jalan, hanya bagian saluran yang runtuh dan posisi bekas roda.
+
+Mereka melanjutkan perjalanan sampai terlihat bangunan rendah beratap genting kusam di balik rumpun bambu. Sebuah papan kayu tergantung di depan halaman. Tulisan “Pos Timbang Utara” masih terbaca, tetapi sebagian catnya mengelupas.
+
+Bangunan itu tidak kosong.
+
+Di halaman terdapat dua gerobak kecil, tumpukan karung, dan rak kayu untuk menjemur alat. Seorang lelaki berusia sekitar lima puluh tahun sedang memindahkan karung dari ambang pintu. Tubuhnya kurus, rambutnya bercampur uban dan diikat dengan tali kain. Lengan bajunya digulung sampai siku. Ketika melihat rombongan datang, ia berhenti dan meletakkan karung.
+
+“Tempat ini sedang digunakan,” katanya.
+
+Zhou maju tanpa menghunus senjata. “Kami dari Sekte Lingjian. Kami hendak memeriksa catatan penurunan barang yang pernah dilakukan di sini.”
+
+Lelaki itu mengamati lambang pada pakaian mereka, kemudian menatap Zhou. “Saya tidak menerima pemberitahuan.”
+
+“Kami tidak meminta mengambil barang. Kami hanya ingin mengetahui apakah sebuah peti perlengkapan pernah diturunkan di sini.”
+
+“Banyak barang pernah diturunkan di sini.”
+
+“Peti itu dikirim dari Lingjian. Pengemudinya mengatakan seseorang menunjukkan surat pemindahan.”
+
+Lelaki itu mengerutkan dahi. “Kalau begitu, tanyakan kepada orang yang membawa surat. Saya hanya menjaga tempat ini.”
+
+“Siapa nama Anda?”
+
+“Xu Da.”
+
+Zhou menyebutkan namanya sendiri dan menjelaskan bahwa kelompoknya sedang menelusuri ketidaksesuaian daftar pengiriman. Ia tidak menyebut Xu Da sebagai orang yang dicurigai. Ia juga tidak menunjukkan sikap seolah lambang sekte memberinya hak untuk memeriksa semua barang.
+
+Xu Da tetap berdiri di ambang pintu. “Tempat ini dipakai oleh para pengangkut dari tiga desa. Mereka membayar untuk menyimpan hasil panen sementara. Saya tidak bisa membiarkan orang luar masuk dan mengacak barang mereka.”
+
+“Kami memahami itu,” kata Zhou. “Kami hanya meminta melihat buku penerimaan tempat ini. Jika tidak ada catatan yang berkaitan, kami tidak akan menyentuh barang.”
+
+Xu Da tidak langsung menjawab.
+
+Fang memperhatikan halaman. Salah satu gerobak kecil memiliki papan samping yang baru diganti. Di dekat roda terdapat tumpukan jerami basah. Luo Peng berdiri agak jauh dari pintu, memberi ruang bagi pembicaraan. Wei Shun mengamati jalan belakang bangunan.
+
+Qian memperhatikan papan nama pos timbang. Di bawah tulisan yang mengelupas, masih tampak bekas cat lain, lebih tua dan hampir hilang. Ia tidak dapat membacanya dari tempat berdiri.
+
+“Buku penerimaan bukan milik saya sendiri,” kata Xu Da akhirnya. “Ada catatan milik pengurus desa. Kalau kalian ingin melihatnya, saya harus meminta izin.”
+
+“Berapa lama?” tanya Zhou.
+
+“Orang yang memegang kunci rumah pengurus sedang berada di ladang. Bisa jadi kembali sebelum tengah hari.”
+
+Zhou mengangguk. “Kami menunggu di luar halaman. Kami tidak akan mengganggu pekerjaan Anda.”
+
+Xu Da tampak sedikit lebih tenang, tetapi belum mengundang mereka masuk. Ia kembali mengangkat karung bersama seorang pemuda yang muncul dari sisi bangunan.
+
+Pemuda itu bertubuh sedang, kulitnya gelap karena sering bekerja di luar, dan rambutnya dipotong tidak rata. Ia mengenakan rompi kain hijau kusam. Saat melewati Xu Da, ia berbisik sesuatu. Xu Da menjawab singkat tanpa menoleh kepada rombongan.
+
+Qian tidak mendengar percakapan itu.
+
+Mereka menunggu di bawah pohon di luar pagar. Zhou meminta Qian mencatat waktu kedatangan dan nama penjaga tempat. Qian menulis dua baris, kemudian menyimpan buku agar tidak terlalu lama menggenggam kuas.
+
+“Apakah kita harus percaya bahwa dia tidak tahu apa-apa?” tanya Luo Peng pelan.
+
+“Kita tidak perlu memutuskan itu sekarang,” jawab Fang. “Kita belum melihat catatannya.”
+
+“Tempat ini jelas masih digunakan,” kata Wei Shun. “Kalau ada peti di dalam, kita tidak bisa langsung membawanya.”
+
+“Benar,” kata Zhou. “Barang yang tidak tercatat sebagai milik kita tidak boleh diambil hanya karena pengemudi menyebut tempat ini.”
+
+Qian memandang halaman lagi. Ada bekas roda yang masuk dari gerbang samping, tetapi jalurnya tertutup sebagian oleh karung. Ia sempat mengira bekas itu berasal dari gerobak yang membawa peti. Namun, jejaknya bercampur dengan beberapa lintasan lain dan tidak menunjukkan kapan gerobak lewat.
+
+Ia tidak menyampaikan dugaan itu.
+
+Menjelang tengah hari, seorang perempuan paruh baya datang dari jalan ladang. Ia membawa ikatan kunci pada pinggang dan sebuah keranjang kecil. Rambutnya disanggul sederhana, dengan beberapa helai lepas di dekat telinga. Xu Da menyambutnya dan menjelaskan kedatangan kelompok Lingjian.
+
+Perempuan itu memperkenalkan diri sebagai Nyonya He, pengurus catatan penyimpanan milik tiga desa. Ia mendengarkan penjelasan Zhou, lalu bertanya, “Apakah peti itu berisi barang yang berbahaya?”
+
+“Perlengkapan sekte. Tidak ada keterangan bahwa isinya berbahaya,” jawab Zhou. “Kami hanya perlu memastikan apakah peti itu pernah diterima di sini dan siapa yang memerintahkannya diturunkan.”
+
+“Kalau begitu, saya dapat memperlihatkan buku penerimaan. Tetapi kalian tidak boleh menyalin nama penduduk yang tidak berkaitan dengan urusan ini.”
+
+Zhou menyetujuinya.
+
+Mereka masuk ke ruang depan. Nyonya He mengambil buku tebal dari lemari kecil. Sampulnya terbuat dari kulit tipis yang mulai retak. Ia membuka halaman sesuai bulan yang disebutkan Zhou.
+
+Qian berdiri di sisi meja, tetapi tidak langsung mendekat. Nyonya He menunjuk satu halaman dan membacakan catatan yang berkaitan dengan penurunan barang sementara. Ada beberapa kiriman kain, alat pertanian, dan dua peti perkakas milik pedagang setempat. Tidak ada catatan yang menyebut Lingjian.
+
+“Apakah semua barang yang diturunkan harus dicatat?” tanya Zhou.
+
+“Jika disimpan lebih dari satu malam, biasanya dicatat,” jawab Nyonya He. “Barang yang hanya dipindahkan dari satu gerobak ke gerobak lain kadang dicatat pada lembar harian, bukan buku ini.”
+
+“Apakah lembar harian masih ada?”
+
+Nyonya He mengeluarkan ikatan kertas dari laci. Beberapa lembar telah menguning. Ia memeriksa tanggal yang diminta, lalu menggeleng.
+
+“Catatan untuk hari itu tidak ada di sini. Pengurus sebelumnya membawa sebagian lembar ke balai desa ketika mereka memperbaiki atap. Saya tidak tahu apakah semuanya sudah dikembalikan.”
+
+Zhou tidak menyembunyikan kekecewaannya. “Apakah Anda ingat ada peti dari Lingjian?”
+
+“Saya tidak mengingat setiap barang yang lewat. Xu Da mungkin lebih tahu. Ia berada di sini hampir setiap hari.”
+
+Xu Da yang berdiri dekat pintu menggeleng. “Saya mengingat beberapa gerobak, tetapi tidak mengingat peti yang kalian maksud.”
+
+Qian memperhatikan buku yang terbuka. Di samping satu catatan pemindahan alat pertanian terdapat tanda kecil berbentuk dua garis silang. Tanda serupa terlihat pada catatan barang yang dipindahkan ke gerobak lain. Ia hampir menganggap tanda itu sebagai penanda pemindahan, tetapi belum mengetahui artinya.
+
+“Bolehkah saya bertanya tentang tanda ini?” katanya kepada Nyonya He.
+
+Perempuan itu mendekat. “Yang mana?”
+
+Qian menunjuk tanpa menyentuh halaman. “Dua garis silang di samping catatan.”
+
+“Itu tanda bahwa barang telah dipindahkan ke kendaraan lain. Bukan tanda bahwa barang sudah diterima oleh pemilik akhirnya.”
+
+Zhou menoleh kepada Qian. “Apakah kamu menemukan sesuatu?”
+
+“Belum, Zhou. Saya hanya ingin memastikan arti tanda ini.”
+
+Nyonya He membalik beberapa halaman dan menunjukkan contoh lain. Tanda yang sama muncul pada beberapa catatan lama, termasuk kiriman yang kemudian dibawa ke desa sebelah.
+
+“Jika peti itu pernah dipindahkan di sini, mungkin ada tanda semacam ini,” kata Qian. “Tetapi halaman untuk tanggal tersebut tidak lengkap.”
+
+“Benar,” jawab Nyonya He. “Tanpa lembar hariannya, kita tidak dapat memastikan.”
+
+Zhou meminta izin menyalin hanya keterangan umum mengenai tanda pemindahan dan tanggal lembar yang hilang. Nyonya He mengizinkan, tetapi meminta nama penduduk lain tidak disalin. Qian menulis catatan ringkas dengan tangan kiri.
+
+Ketika ia selesai, pangkal ibu jarinya terasa tegang lagi. Ia meletakkan kuas.
+
+Fang memperhatikannya. “Cukup. Kita sudah mendapatkan yang bisa diperoleh hari ini.”
+
+Zhou menutup pembicaraan dengan Nyonya He. Ia meminta agar pengurus desa menghubungi Balai Tugas jika lembar harian ditemukan. Ia tidak meninggalkan perintah atau ancaman. Sebagai gantinya, ia memberikan salinan surat tugas yang menjelaskan tujuan pemeriksaan dan tempat yang dapat dihubungi.
+
+Sebelum mereka keluar, Xu Da memanggil Zhou.
+
+“Ada satu hal yang mungkin perlu kalian ketahui,” katanya. “Beberapa pekan lalu, seorang pengangkut meminta tempat untuk menaruh peti sampai gerobak berikutnya tiba. Saya menolak karena tidak ada surat yang jelas. Ia pergi ke arah selatan.”
+
+“Apakah Anda melihat peti itu?”
+
+“Tidak. Ia hanya bertanya apakah bisa menitipkan barang.”
+
+“Apakah Anda mengenali orangnya?”
+
+Xu Da menggeleng. “Tidak. Ia memakai mantel abu-abu dan membawa tanda kayu kecil. Saya tidak tahu apakah ia orang yang sama dengan yang kalian cari.”
+
+Zhou meminta Xu Da mengulang perkiraannya mengenai waktu. Xu Da hanya dapat menyebut bahwa kejadian itu berlangsung beberapa pekan lalu, tidak pada hari yang tercantum dalam daftar pengiriman Lingjian.
+
+“Catat sebagai keterangan terpisah,” kata Zhou kepada Qian. “Jangan hubungkan dengan peti kita.”
+
+Qian mencatat nama pemberi keterangan, isi yang benar-benar dilihat, dan hal-hal yang tidak diketahui. Orang itu tidak melihat peti. Ia hanya mendengar permintaan penitipan.
+
+Ketika kelompok meninggalkan pos timbang, mereka belum menemukan peti ketiga. Buku penerimaan tidak memuat nama Lingjian, sementara lembar harian pada tanggal yang dibutuhkan tidak tersedia. Mereka juga mendapat keterangan tentang seseorang yang pernah bertanya mengenai penitipan peti, tetapi waktunya tidak cocok dan tidak ada bukti bahwa orang itu membawa barang yang sama.
+
+Di luar pagar, Zhou berhenti dan memeriksa peta.
+
+“Kita tidak punya dasar untuk mengatakan peti pernah masuk ke bangunan ini,” katanya. “Namun, tempat ini tetap berada di jalur yang disebut pengemudi. Kita perlu mencari lembar harian yang hilang dan memastikan siapa yang mengelola pemindahan barang pada hari itu.”
+
+“Bagaimana dengan pos penanda?” tanya Fang.
+
+“Kita lanjutkan pemeriksaan rute sesuai rencana. Tetapi sebelum itu, kita kembali ke rumah singgah dan menyusun laporan. Saya ingin Balai Tugas mengirim permintaan resmi kepada pengurus desa untuk mencari lembar tersebut.”
+
+Luo Peng menghela napas. “Kita datang jauh-jauh dan belum menemukan apa pun.”
+
+“Kita menemukan batas dari apa yang dapat dibuktikan,” kata Zhou. “Itu lebih berguna daripada pulang membawa tuduhan yang salah.”
+
+Qian memandang bangunan pos timbang sekali lagi. Tempat itu tidak kosong, tidak dikuasai orang Lingjian, dan tidak wajib membuka semua urusannya hanya karena sekte meminta. Orang-orang di sana memiliki barang, catatan, dan kepentingan sendiri.
+
+Ia telah menemukan arti sebuah tanda dalam buku, tetapi tanda itu tidak membuktikan peti ketiga pernah berada di sana. Ia juga mendengar keterangan baru, tetapi keterangan itu belum cukup untuk menghubungkan siapa pun dengan pengiriman mereka.
+
+Qian menyimpan buku catatan. Kali ini ia tidak mencoba menambahkan kesimpulan.
+
+Mereka kembali melalui jalur yang sama. Di belakang mereka, pos timbang kembali sibuk dengan karung dan gerobak kecil. Tidak ada yang mengejar, tidak ada yang menghalangi, dan tidak ada jawaban yang dapat dibawa pulang.
+
+Namun, ketika mereka mencapai bagian jalan yang menyempit di dekat saluran air, Fang berhenti dan menunjuk bekas roda baru yang melintas di atas tanah basah.
+
+“Gerobak berat melewati sini setelah hujan semalam,” katanya.
+
+Zhou memeriksa jejak itu. “Kita belum tahu dari mana atau ke mana.”
+
+Qian melihat bekas roda tersebut, lalu melihat saluran air yang runtuh. Kali ini ia menunggu sampai Fang dan Zhou selesai memeriksa sebelum menulis apa pun.
+
+Jalur utara menyimpan lebih banyak pertanyaan daripada yang mereka bawa saat berangkat.
