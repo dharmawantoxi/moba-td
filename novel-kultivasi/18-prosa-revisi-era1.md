@@ -30,7 +30,7 @@ Tongkat kayu mengetuk tiang dua kali.
 
 "Kelompok angkut, berkumpul."
 
-Ma Zhen berdiri di depan pintu gudang. Tubuhnya kekar dan lehernya tebal. Hidungnya pernah patah dan menyatu dengan bentuk yang sedikit miring. Tongkat kayu hitam berada di tangan kanannya. Ia tidak perlu mengangkatnya tinggi-tinggi. Para pekerja segera meninggalkan mangkuk.
+Ma Zhen berdiri di depan pintu gudang. Tubuhnya kekar dan lehernya tebal. Hidungnya pernah patah dan sembuh dalam posisi sedikit miring. Tongkat kayu hitam berada di tangan kanannya. Ia tidak perlu mengangkatnya tinggi-tinggi. Para pekerja segera meninggalkan mangkuk.
 
 Qian menyelipkan sisa ubi ke dalam mulut, membersihkan tangan pada kain celananya, lalu berdiri.
 
@@ -1306,7 +1306,7 @@ Di depan bangunan pekerja, Deng Shun sedang duduk dengan lutut kanan diluruskan.
 
 "Ya," jawab Qian.
 
-Deng menghela napas. "Apa yang terjadi?"
+Deng menarik napas panjang. "Apa yang terjadi?"
 
 "Dia meminta saya mengubah keterangan."
 
@@ -1799,7 +1799,7 @@ Untuk pertama kalinya, perkara yang dimulai dari kereta batu akan diperiksa oleh
 
 Han Zhenyu menyerahkan laporan insiden kepada Balai Pengajaran sebelum latihan sore dimulai.
 
-Laporan itu memuat tiga hal: perlengkapan latihan belum tersedia sesuai jadwal, seorang murid luar menggunakan kekerasan terhadap pekerja, dan seorang budak bernama Chen Qian terlibat dalam bentrokan setelah sebelumnya menjadi bagian dari kecelakaan kereta pengangkut. Han juga melampirkan keterangan awal tentang kerusakan sasaran batu dan catatan bahwa Balai Urusan Dalam sedang memeriksa pengawas yang bertanggung jawab.
+Laporan itu memuat tiga hal: perlengkapan latihan belum tersedia sesuai jadwal, seorang murid luar menggunakan kekerasan terhadap pekerja, dan seorang budak bernama Chen Qian terlibat dalam bentrokan setelah sebelumnya terlibat dalam kecelakaan kereta pengangkut. Han juga melampirkan keterangan awal tentang kerusakan sasaran batu dan catatan bahwa Balai Urusan Dalam sedang memeriksa pengawas yang bertanggung jawab.
 
 Ia tidak menulis bahwa Qian memiliki bakat luar biasa. Ia hanya mencatat bahwa anak itu menghindari satu serangan sebelum akhirnya terkena pukulan.
 
@@ -2441,7 +2441,7 @@ Qian memandang tongkat di tangan Deng. "Apakah lutut Anda diperiksa tabib?"
 
 "Jangan menawarkan sesuatu yang belum tentu bisa kamu lakukan."
 
-Qian menutup mulut.
+Qian tidak melanjutkan perkataannya.
 
 Deng berjalan menuju halaman belakang. Qian membiarkannya pergi.
 
@@ -2826,7 +2826,7 @@ Qian tahu Deng tidak sedang mengusirnya. Lelaki itu hanya mengingatkan bahwa keb
 
 "Terima kasih karena bersaksi," kata Qian.
 
-"Aku bersaksi karena itu yang kulihat. Jangan membuatnya menjadi utang yang harus kubayar kembali."
+"Aku bersaksi karena itu yang kulihat. Jangan merasa harus membalas kesaksianku."
 
 Qian menunduk. "Saya mengerti."
 
