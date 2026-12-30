@@ -95,7 +95,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–210.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
 - Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Nomor bab pastinya belum dikunci. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San dalam pelarian.
-- Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul dan memiliki enam jenjang kematangan; rincian ada di dokumen sistem kultivasi.
+- Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang: Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, serta Sanliu Tongtian; rincian ada di dokumen sistem kultivasi.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
 - Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis kultivasi umum.
 - Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Jaringan Simpul Tiga Arus adalah sistem permanennya setelah dantian hancur. Ketiganya tidak boleh disamakan.
