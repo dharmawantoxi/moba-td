@@ -1152,7 +1152,7 @@ Tongkat bergerak.
 
 Ma Zhen mengayunkannya dari sisi kanan menuju bahu kiri Qian. Sebelum tongkat bergerak, berat tubuhnya berpindah ke kaki depan. Tumitnya menekan tanah, pinggangnya berputar, lalu bahu kanan mengikuti.
 
-Qian melihat urutannya. Ia bergerak ke kiri sebelum tongkat mencapai tempat ia berdiri.
+Qian melihat urutannya. Ia melangkah serong ke belakang, ke sisi kanan tubuhnya, sebelum tongkat mencapai tempat ia berdiri.
 
 Pukulan itu melewati bahunya dan menghantam sisi meja. Bunyi kayu terdengar keras. Sebuah mangkuk tinta kecil jatuh dan pecah.
 
@@ -1250,11 +1250,11 @@ Di ruang tabib, balutan Qian dibuka. Luka telapak kembali mengeluarkan darah. Ta
 
 "Siapa yang memukulmu?"
 
-Qian memandang lantai. "Saya terjatuh."
+Qian memandang lantai.
 
 Tabib menahan tangannya. "Luka di telapak berasal dari benda tajam. Memarnya berasal dari benturan. Aku tidak bertanya untuk mengisi catatan."
 
-Qian diam.
+Qian tidak ingin nama Ma Zhen masuk ke catatan tabib sebelum ia tahu siapa saja yang akan membacanya. "Saya terjatuh."
 
 "Jika kamu tidak ingin menjawab, jangan. Tetapi jangan menggerakkan rusuk itu terlalu banyak. Bila napas terasa semakin pendek, kembali ke sini."
 
