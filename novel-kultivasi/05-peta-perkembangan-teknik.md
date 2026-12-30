@@ -118,11 +118,13 @@ Tidak ada teknik berbasis qi yang dapat langsung dipakai Qian setelah dantian ha
 
 - Qian membentuk satu Simpul Arus yang mampu menahan qi sangat sedikit setelah dua percobaan awal gagal, satu percobaan terhenti oleh Lu Wenxiu, dan satu percobaan menyebabkan aliran balik serta cedera.
 - Ia baru dapat melakukan penguatan setempat dalam durasi sangat singkat jika simpul dan jalurnya stabil; pada akhir Bab 410 kemampuan ini belum teruji dalam pertarungan.
-- **Penjagaan Simpul** mulai terbentuk sebagai cara melindungi bagian tubuh tertentu, tetapi masih sempit dan berisiko.
+- **Penjagaan Simpul** mulai terbentuk sebagai cara melindungi bagian tubuh tertentu, tetapi masih sempit dan berisiko. Pada Bab 411–415 teknik ini diuji; aktivasi terlambat dan qi cepat habis.
 - Tidak ada serangan energi jarak jauh, Jaring Tiga Arus, atau teknik puncak. Qian belum dapat memakai teknik lama secara normal dan belum setara dengan pendekar yang memiliki dantian.
 
 ### Lian Luo — Jaringan Penyangga
 
+- Tahap ini belum tercapai pada Bab 450. Tiga simpul awal dan satu hubungan yang belum stabil masih termasuk Kai Xuan.
+- Lian Luo baru dimulai setelah beberapa simpul terhubung stabil, perpindahan qi dapat diulang, dan hubungan tetap berfungsi saat Qian bergerak atau menerima tekanan.
 - Beberapa simpul mulai terhubung dan mampu memindahkan qi secara terbatas.
 - Qian mulai menguji ulang gerakan pedang dan langkah dengan distribusi qi yang baru.
 - **Pertahanan Alih Arus** dapat diadaptasi kembali, tetapi tidak lagi memakai pola lama. Ia harus menemukan cara menyalurkan tekanan ke jalur yang tersedia.
