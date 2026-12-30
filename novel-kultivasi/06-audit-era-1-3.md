@@ -1,10 +1,10 @@
 # Audit Struktur Era 1–3 — Langit Kedua
 
-**Status:** audit selesai; outline Era 1 Bab 1–35 telah direvisi dan diselaraskan dengan Bible serta panduan tokoh. Era 2 dan Era 3 masih menunggu revisi outline. Dokumen ini tetap menjadi daftar kerja untuk tahap berikutnya. Audit ini tidak mengubah fakta kanon utama, usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
+**Status:** Era 1 (Bab 1–35) dan Era 2 (Bab 36–75) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta daftar konsistensi. Era 3 (Bab 76–120) masih menunggu revisi outline. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
 ## Kesimpulan utama
 
-Ketiga era tidak perlu dibuang dan ditulis ulang dari nol. Premis serta beberapa titik penting sudah kuat. Namun, roadmap perlu direvisi secara terarah sebelum naskah bab ditulis ulang. Masalah terbesarnya bukan premis, melainkan tempo, perkembangan bela diri yang belum cukup terasa, dan dua bakat Qian yang belum ditanamkan secara konsisten sejak awal.
+Ketiga era tidak perlu dibuang dan ditulis ulang dari nol. Premis serta beberapa titik penting sudah kuat. Roadmap direvisi secara terarah agar tempo lebih cepat, perkembangan bela diri memiliki sebab-akibat, dan dua bakat Qian ditanamkan konsisten tanpa menjadikannya mahatahu.
 
 ## Era 1 — Bab 1–35: fondasi karakter dan dua bakat
 
@@ -33,25 +33,27 @@ Temuan audit Era 1 telah ditindaklanjuti dalam roadmap. Perubahan utama: konflik
 
 ## Era 2 — Bab 36–75: menjadi murid dan belajar bertarung
 
-### Yang sudah kuat
-- Qian mulai dari dasar resmi Lingjian, bukan langsung menjadi ahli.
-- Kekalahan Bab 44 memberi batas nyata pada bakat pengamatan.
-- Misi luar Bab 56–64 memperluas pengalaman dan menunjukkan keputusan antihero.
-- Pertemuan dengan gaya berbeda dan rival Yunjin memperluas dunia bela diri.
+**Status: outline direvisi dan diselaraskan dengan roadmap, Bible, serta daftar konsistensi.** Naskah bab belum ditulis ulang.
 
-### Masalah yang ditemukan
-1. Bagian Bab 36–55 memiliki banyak judul latihan, ujian, dan duel kecil yang berpotensi menjadi rangkaian latihan repetitif.
-2. Perkembangan qi belum memiliki tanda pembeda yang cukup jelas. Struktur Meridian Tiga Arus belum terhubung dengan pengalaman kultivasi standar Lingjian.
-3. Misi Bab 56–64 berpotensi menjadi satu rangkaian pertempuran yang terlalu mudah diselesaikan oleh pengamatan Qian. Perlu diperjelas tujuan penyerang, keterbatasan Qian, dan harga keputusan Bab 61.
-4. Bab 65–75 kembali ke tantangan, ujian, dan seleksi awal. Perlu dibedakan fungsi tiap pertandingan agar tidak terasa sebagai turnamen kecil berulang.
-5. Catatan akhir roadmap salah menempatkan awal perhatian pribadi Luo Tian pada final Era 3. Ini harus Era 5 setelah Qian mengalahkan Shen Qingyuan.
+### Temuan audit
+1. Bab 36–55 sebelumnya terlalu padat dengan latihan, ujian, dan duel kecil yang memiliki fungsi serupa. Perkembangan Qian terasa seperti daftar materi, bukan rangkaian sebab-akibat.
+2. Gejala ketidakcocokan metode Lingjian belum cukup jelas sebagai penanaman awal Jaringan Meridian Tiga Arus.
+3. Misi Bab 56–64 belum cukup konkret mengenai sasaran penyerang, pilihan Qian, dan kerugian yang timbul.
+4. Bab 65–75 berisiko menjadi turnamen kecil kedua setelah duel dan ujian sebelumnya.
+5. Rangkaian tiga langkah berisiko terlalu cepat dianggap sebagai teknik matang sebelum Tiga Langkah Pemutus Irama dikembangkan pada Era 3.
 
-### Arah revisi yang disarankan
-- Gabungkan latihan yang fungsinya sama dan jadikan latihan sebagai bagian dari konflik, persaingan sumber daya, atau persiapan menghadapi lawan tertentu.
-- Tanamkan ketidakcocokan halus antara metode kultivasi Lingjian dan pola meridian Qian. Pengajar menganggapnya sebagai kendali qi yang belum matang; Qian sendiri belum memahami penyebabnya dan tidak boleh bebas mengubah metode.
-- Buat misi luar memiliki tujuan spesifik, pihak yang mengambil risiko, informasi yang salah, dan konsekuensi nyata dari pilihan Qian.
-- Beri setiap pertarungan fungsi taktis berbeda: jangkauan, tempo, stamina, qi, medan, kerja sama, atau aturan resmi. Hindari kemenangan yang selalu berasal dari menemukan celah.
-- Akhir Era 2 tetap: Qian memiliki dasar pedang Lingjian, kendali qi dasar, pengalaman hidup-mati, dan pola tiga langkah yang belum matang. Ia hanya masuk daftar awal seleksi, bukan wakil resmi.
+### Perubahan yang diterapkan
+- Bab 36–55 kini membentuk satu rangkaian pendidikan dan konflik murid: pengenalan dasar resmi, kekalahan Qian dari Xu Cheng, pengenalan metode qi Lingjian, persaingan akses tempat latihan, pertarungan melawan pengguna tongkat, pembentukan rangkaian tiga perubahan sudut, dan penilaian Gu. Setiap bagian menguji aspek berbeda.
+- Kekalahan Bab 44 dipertahankan sebagai kekalahan tegas. Qian kalah karena kecepatan, ketepatan, dan pengalaman Xu, bukan karena lawan curang.
+- Bab 46–48 menanam ketidakcocokan aliran qi Qian terhadap metode Lingjian. Pengajar menganggap kendalinya belum matang; tidak ada tokoh yang mengidentifikasi struktur meridiannya atau mengizinkannya mengubah metode sendiri.
+- Bab 56–64 menjadi satu misi pengawalan dengan sasaran penyerang yang spesifik: satu kompartemen peti bahan spiritual. Qian terluka, memilih mempertahankan muatan serta menyelamatkan anggota yang terluka alih-alih mengejar tawanan, dan keputusan itu menimbulkan kerugian serta penilaian yang terbelah.
+- Bab 65–70 menjadi pertukaran bela diri terbatas dengan Yunjin, bukan turnamen besar. Pei Zhaolin mengungguli Qian dalam uji tanding; Qian kemudian menunjukkan adaptasi dalam simulasi kelompok, tetapi tetap membuat kesalahan.
+- Bab 71–73 menjadi penilaian awal dengan aspek berbeda: kendali qi dan keputusan, menghadapi murid senior yang lebih matang, lalu ujian akhir yang dimenangkan tipis dengan cedera.
+- Rangkaian tiga langkah tetap prototipe tanpa nama. Nama Tiga Langkah Pemutus Irama ditunda ke Era 3.
+- Akhir Era 2 tetap daftar awal calon peserta, bukan penetapan wakil Lingjian.
+
+### Hasil akhir Era 2 yang harus dipertahankan
+Qian menguasai dasar pedang Lingjian dan kendali qi dasar, tetapi belum menjadi pendekar unggul. Ia memiliki pengalaman duel, pertarungan kelompok, cedera, dan keputusan hidup-mati. Ia mulai dikenal secara terbatas, dengan reputasi yang tidak sepenuhnya baik. Rangkaian tiga langkahnya masih bersyarat dan mudah dipatahkan. Ia belum mengetahui struktur meridiannya, belum mengembangkan metode kultivasi sendiri, dan belum memiliki ambisi matang untuk menjadi pendekar terkuat.
 
 ## Era 3 — Bab 76–120: memasuki Jianghu lebih luas
 
