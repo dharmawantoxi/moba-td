@@ -462,3 +462,25 @@ Checklist ini berlaku untuk outline, naskah, tokoh, teknik, sistem kultivasi, da
 - [ ] Gu Yan melarikan diri melalui jalur berbeda; Qian tidak otomatis menyelamatkan atau mengikutinya.
 - [ ] Qian gagal memperoleh identitas resmi dan tanda lintas. Konflik menambah masalah, bukan memberi hadiah penyelesaian instan.
 - [ ] Konflik Yanshui tidak menghasilkan peningkatan kultivasi; percobaan Sirkulasi Tanpa Pusat berlangsung terpisah dan boleh gagal.
+
+
+## 16. Audit Urutan Adegan Era 8
+
+Gunakan dokumen `10-urutan-adegan-era8.md` sebagai rancangan urutan dramatik, bukan jadwal bab. Periksa hal berikut sebelum mengubahnya menjadi prosa:
+
+- [ ] Pertolongan Xie San hanya menghentikan pendarahan dan memberi petunjuk terbatas; ia tidak memulihkan dantian atau memberi manual lengkap.
+- [ ] Qian memilih Yanshui karena kebutuhan identitas sementara, jalur keluar, dan informasi; bukan karena kebetulan atau takdir.
+- [ ] Jia Mo menempatkan Qian dan Gu Yan di rumah aman yang sama lalu menjual lokasi mereka kepada pembeli berbeda.
+- [ ] Qian dan Gu Yan melarikan diri melalui saluran air yang sama karena jalur lain tertutup; kesepakatan mereka bersifat sementara.
+- [ ] Qian mengetahui identitas dan sebagian kisah Gu Yan melalui lambang perlengkapan, pengakuan, dan peristiwa yang ia saksikan, bukan pengetahuan mendadak.
+- [ ] Qian menawarkan cara menghadirkan Gu Yan dalam pertukaran demi kepentingannya sendiri; ia tidak menjadi pengawal atau penyelamat.
+- [ ] Zhu Ke menyetujui penyerahan Gu Yan kepada Beiting meski mengetahui risiko pembungkaman; motifnya menjaga wibawa dan gencatan senjata.
+- [ ] Gu Yan menyerang He Zhen atas keputusan dan motifnya sendiri.
+- [ ] Qian tidak menggunakan qi di Yanshui, tidak mengalahkan He Zhen, dan tidak mengalahkan semua pengawal.
+- [ ] Qian membunuh seorang penjaga saat membuka jalan keluar. Tuduhan pembunuhan terhadapnya memiliki dasar sebagian, tetapi konteksnya dimanipulasi.
+- [ ] Gu Yan melarikan diri melalui jalur lain; Qian tidak membawanya keluar atau memastikan nasibnya.
+- [ ] Qian gagal memperoleh identitas resmi dan tanda lintas; konflik tidak memberinya hadiah penyelesaian instan.
+- [ ] Konflik Yanshui tidak memberi peningkatan kultivasi.
+- [ ] Percobaan qi pertama terjadi setelah konflik, berasal dari petunjuk dan pengalaman yang jelas, dan belum menghasilkan kemampuan tempur.
+- [ ] Putaran qi singkat saat diam tidak boleh dianggap sebagai penguasaan Aliran Inti atau kemampuan berjalan/bertarung.
+- [ ] Tidak ada jumlah bab, panjang arc, atau jadwal peningkatan kultivasi yang dipaksakan.
