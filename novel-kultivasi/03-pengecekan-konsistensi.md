@@ -208,28 +208,28 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 
 ## 12. Pemeriksaan Konsistensi Era 4 (Bab 121–180)
 
-- [ ] Era 4 berpusat pada konflik lokal jalur pengawalan Lembah Changfeng; bukan organisasi mahakuasa atau konspirasi nasional.
-- [ ] Qian terlibat melalui kontrak pengawalan dan kepentingan yang jelas. Ia tidak mengetahui semua rencana pihak lain tanpa bukti atau penjelasan.
+- [ ] Era 4 berbeda dari Era 3: konflik Changfeng berpusat pada hak penjagaan jalur, pungutan jalan, patok batas, dan perbaikan jembatan; bukan pencurian muatan, manual, atau pelelangan.
+- [ ] Qian mengawal juru ukur, pekerja perbaikan, dan wakil desa berdasarkan kontrak berbayar; ia tidak mengetahui semua rencana pihak lain tanpa bukti atau penjelasan.
 - [ ] Ren Zhaokui, Duan Yingshu, Gao Jinyu, dan Qiao Liansheng sesuai panduan tokoh; masing-masing memiliki kepentingan berbeda.
 - [ ] Perguruan Tombak Canghe dan Panji Retak memiliki sejarah perpecahan yang jelas. Gao pernah mempelajari teknik Canghe secara sah; ia tidak memperoleh teknik itu secara ajaib.
 - [ ] Qian hanya mengetahui status teknik, nama jurus, dan sejarah perguruan melalui pengalaman, pengamatan yang terbatas, atau penjelasan tokoh yang memiliki sumber.
 - [ ] Pertemuan dengan kipas, busur, tongkat, tombak, rantai, dan pedang memiliki fungsi berbeda. Qian tidak otomatis menguasai senjata yang ia hadapi.
 - [ ] Qian kalah dari pengguna kipas dan Pei Zhaolin; kekalahan tersebut memengaruhi cara bertarungnya.
 - [ ] Pertahanan Alih Arus, Langkah Patah Irama, dan Pedang Arus Bersilang masih berupa prototipe pada akhir Era 4.
-- [ ] Pertarungan Changfeng menghasilkan kerugian nyata; sebagian muatan hilang dan beberapa tokoh terluka.
-- [ ] Qiao Liansheng adalah broker lokal yang mengambil keuntungan, bukan pengendali jaringan besar.
-- [ ] Qian kembali ke Lingjian setelah masa tugas/izin luar harus dipertanggungjawabkan. Surat Bab 151 dan laporan Bab 152 menjadi jalur resmi kepulangannya.
+- [ ] Konflik Changfeng menghasilkan kerugian nyata: jembatan rusak, seorang pekerja tewas, beberapa orang terluka, dan keputusan Qian menyelamatkan pekerja tetapi meninggalkan seorang wakil perunding yang tertangkap menimbulkan konsekuensi.
+- [ ] Qiao Liansheng menjual jadwal patroli dan rute pemeriksaan; ia ditahan setelah bukti diserahkan kepada pejabat wilayah, bukan menghilang sebagai dalang baru.
+- [ ] Qian telah menerima surat panggilan awal pada akhir Era 3; surat Bab 151 hanya pengingat karena konflik Changfeng menunda perjalanan pulang. Laporan Bab 152 menjadi jalur resmi kepulangannya.
 - [ ] Qian bertemu kembali dengan Tang Mu dan diuji Han Zhenyu; Gu Shouyuan tidak menjamin kelulusan seleksi.
 - [ ] Seleksi Lingjian menyediakan lima tempat wakil utama. Qian mendapat tempat kelima melalui hasil gabungan, bukan belas kasihan atau kemenangan otomatis.
 - [ ] Xu Cheng tetap rival yang berkembang, bukan antagonis utama. Duel Bab 166 menunjukkan perubahan kemampuan dan hubungan mereka.
 - [ ] Qian tidak menggunakan teknik berbasis Jaringan Simpul karena dantian belum hancur pada Era 4.
 - [ ] Lima wakil Lingjian telah ditetapkan sebagai peserta utama; empat nama lain harus dimasukkan ke panduan tokoh sebelum naskah seleksi.
-- [ ] Naskah Pedang Tujuh Gema adalah nama kerja hadiah turnamen, berbeda dari Manual Inti yang kelak dicuri Luo Tian.
+- [ ] Hadiah khusus Lingjian bagi wakil yang menang adalah hak akses terbatas dan diawasi ke Manual Inti di ruang dalam; tidak ada manual terpisah bernama Naskah Pedang Tujuh Gema. Catatan akses sah Qian kelak dimanfaatkan Luo Tian untuk memfitnahnya.
 - [ ] Shen Qingyuan adalah peserta undangan dari Klan Pedang Shen, bukan wakil sekte kedelapan. Qian hanya mengenalnya dari daftar dan laporan.
 - [ ] Shen Qingyuan dan Qian belum bertemu atau berinteraksi sebelum turnamen Era 5.
-- [ ] Luo Tian tidak memantau atau memperhatikan Qian secara pribadi selama Era 4. Perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final.
+- [ ] Luo Tian menginginkan Manual Inti untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya, tetapi belum memperhatikan Qian secara pribadi. Dendam baru muncul setelah Qian mengalahkan Shen Qingyuan dan memperoleh hak akses manual tersebut.
 - [ ] Usia Qian sekitar enam belas pada awal Era 4 dan mendekati tujuh belas saat turnamen; jangan memulai romance sebelum dewasa.
-- [ ] Bab 180 berakhir saat delegasi tiba dan turnamen belum dimulai; pertandingan berlangsung pada Era 5.
+- [ ] Bab 180 berakhir saat delegasi tiba dan turnamen belum dimulai; Shen Qingyuan hanya terlihat dari kejauhan dan belum berinteraksi dengan Qian.
 
 ## 13. Audit dan Revisi Era 1–3
 
