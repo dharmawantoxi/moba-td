@@ -222,8 +222,13 @@ Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, mot
 - Peta waktu usia Qian dan durasi perjalanan belum rinci. Buat catatan waktu saat naskah mulai menetapkan musim, bulan, perjalanan, pemulihan, atau ulang tahun.
 - Mekanisme pembentukan 18 simpul perlu dibangun dalam cerita secara bertahap; angka 18 adalah susunan dasar jangka panjang, bukan target yang harus selesai dalam Era 8 awal.
 - Pengetahuan Devan, Shen Yao, tabib/ahli meridian, dan catatan kuno harus memiliki batas serta sumber yang berbeda. Tidak satu pun boleh memberi jawaban lengkap.
-- Era 8 belum memiliki outline bab rinci sebelum revisi ini. Rancang pembukaan dengan urutan: bertahan hidup → stabilisasi luka dan meridian → perlindungan dari pengejar → pemahaman batas dantian → percobaan awal yang gagal → pencarian sumber pengetahuan dan tempat aman. Jangan langsung membentuk Jaringan Simpul.
+- Arc pembuka Era 8 Bab 331–370 kini memiliki outline rinci. Urutannya: bertahan hidup → stabilisasi luka dan meridian → perlindungan dari pengejar → pemahaman batas dantian → percobaan awal yang gagal → pencarian sumber pengetahuan dan tempat aman. Jangan langsung membentuk Jaringan Simpul.
 
 ### Gerbang persetujuan untuk Era 8
 
 Era 8 hanya boleh bergerak ke pembentukan simpul pertama setelah Qian dapat bertahan tanpa perawatan darurat, meridiannya cukup stabil untuk menerima percobaan, dan ia memperoleh prinsip awal dari lebih dari satu sumber yang dapat dibandingkan. Xie San memberi petunjuk, bukan manual; tabib menjelaskan kondisi tubuh, bukan teknik kultivasi lengkap; Qian tetap melakukan eksperimen dan menanggung akibatnya.
+
+
+## Pembaruan Audit: Arc Pembuka Era 8 (Bab 331–370)
+
+Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa qi yang dapat digunakan. Bai Shulan menjadi sumber pemeriksaan dan perawatan terbatas; Xie San memberi petunjuk tidak lengkap dan pergi; catatan lama hanya memberi petunjuk pengobatan. Qian mengalami pengejaran, pertarungan fisik tanpa qi, percobaan napas yang gagal, dan memilih perjalanan berikutnya. Bab 370 berakhir tanpa pembentukan Simpul Arus. Ini menjaga perbedaan antara pemulihan luka, kestabilan meridian, dan pembangunan sistem kultivasi baru.
