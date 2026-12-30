@@ -257,8 +257,11 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 
 Era pengkhianatan awal membuat jianghu sesudahnya jauh lebih panjang daripada arc tambang/sekte.
 
-- Xie San (Devan) mengajari Qian **napas xianxia terdegradasi** untuk bangkit dengan dantian yang hancur. Ajaran ini tetap diperlakukan sebagai sesuatu yang asing dan belum sepenuhnya dipahami dalam dunia wuxia.
-- Xie San datang-pergi tak menentu; Qian berlatih sendirian di antara pertemuan-pertemuan ganjil itu. Proses memahami napas tersebut berlangsung panjang, bertahap, dan penuh kegagalan yang bermakna.
+- Setelah dantian Qian dihancurkan permanen, ia tidak dapat kembali berkultivasi melalui dantian lama dan tidak memperoleh dantian kedua. Ia kehilangan cadangan qi dan pusat pengolahan; teknik lama tidak otomatis berfungsi.
+- Xie San (Devan) memperkenalkan **napas xianxia terdegradasi** sebagai petunjuk asing tentang cara menarik, memurnikan, dan menstabilkan energi tanpa dantian biasa. Ajaran itu tidak memulihkan dantian, bukan manual lengkap, dan tidak langsung membentuk sistem baru.
+- Qian harus menjaga meridiannya dengan bantuan tabib/ahli meridian, mempelajari petunjuk Devan, lalu melalui percobaan panjang membangun **Jaringan Simpul Tiga Arus**. Kegagalan, kerusakan, keterbatasan sumber daya, dan pengujian dalam pertarungan harus diperlihatkan.
+- Jaringan dasar memiliki 18 simpul (3 Simpul Inti, 6 Simpul Cabang, 9 Simpul Silang) dan enam jenjang kematangan: Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian. Jenjang ini bukan pengganti sembilan lapis kultivasi wuxia.
+- Jaringan Simpul menjadi sistem kultivasi permanen Qian dan dapat berkembang ke fase Xianxia melalui peningkatan kualitas energi serta prinsip sirkulasi yang ditemukan bertahap.
 - Qian berkelana sebagai pendekar tanpa sekte: mengawal karavan, melawan bajak laut jalanan, menolong/mengkhianati orang demi bertahan hidup sebagai anti-hero.
 - Revenge menjadi mesin tragis wuxia: Qian memburu Luo Tian dan jaringan sekte yang menghancurkannya, tetapi setiap langkah balas dendam mengikis kemanusiaannya.
 - Romance tragis muncul saat Qian dewasa, bukan sebagai penyelamat, melainkan sebagai luka yang dapat berakhir dengan kematian, pengorbanan, atau pengkhianatan.
@@ -314,6 +317,19 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 7. **Jangan memberi kekuatan tanpa proses, tetapi jangan mengecilkan potensi.** Chen Qian dapat tumbuh menjadi sosok yang melampaui batas manusia. Perkembangan harus memiliki tahapan, harga, dan kesinambungan; bukan batas realistis yang mematikan imajinasi.
 8. **Antihero Chen Qian.** Qian tidak memulai cerita dengan cita-cita menjadi pendekar terkuat. Ambisi itu tumbuh dari kerasnya Jianghu. Ia pragmatis, tidak wajib menolong semua orang, sulit percaya, dan dapat memakai tipu daya atau kekejaman saat kepentingannya menuntut; tindakannya tetap harus memiliki motivasi, prinsip, dan konsekuensi.
 9. **Pertarungan sinematik tanpa sanitasi.** Setiap pertarungan memiliki koreografi jelas, intensitas, perubahan tempo, taktik, serta dampak fisik dan emosional. Cedera dan kekerasan digambarkan terus terang sesuai kejadian—tulang patah berarti patah, luka terbuka berdarah, dan kematian dinyatakan jelas—tanpa gore kosong atau penghalusan yang menghilangkan bobotnya.
+
+### Sistem Kultivasi Pribadi dan Identitas Bela Diri Chen Qian
+
+- Dua bakat Qian harus dibedakan: Jaringan Meridian Tiga Arus (struktur bawaan langka) dan bakat memahami prinsip bela diri melalui pengamatan. Keduanya saling melengkapi, tetapi tidak memberi pengetahuan atau penguasaan instan.
+- Sebelum dantian hancur, Qian bergerak dari metode Lingjian menuju penyesuaian sirkulasi dan Sirkulasi Tiga Arus yang ia kembangkan sendiri.
+- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan tidak dipulihkan. Jaringan Simpul Tiga Arus bukan dantian kedua.
+- Pembentukan sistem baru dimulai setelah masa pemulihan dan penjagaan meridian. Petunjuk napas xianxia terdegradasi dari Devan bukan obat pemulih dantian dan bukan jawaban lengkap.
+- Jaringan dasar terdiri dari 18 Simpul Arus: 3 Simpul Inti, 6 Simpul Cabang, dan 9 Simpul Silang. Enam jenjang kematangannya adalah Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian.
+- Enam jenjang jaringan tidak menggantikan sembilan lapis kultivasi umum. Perkembangannya tidak harus sejajar; kapasitas, kestabilan, konektivitas, efisiensi, dan kualitas qi dapat berbeda.
+- Identitas bela diri Qian tumbuh dari perubahan ritme, distribusi tenaga, perubahan lintasan, dan serangan berlapis. Pedang tetap senjata utama, tetapi ia dapat belajar prinsip senjata lain tanpa otomatis mahir.
+- Qian tidak diberi nama aliran bela diri resmi sejak awal. Teknik pribadinya tumbuh melalui pengamatan, percobaan, kegagalan, revisi, dan pertarungan.
+- Teknik lama tidak otomatis berfungsi setelah dantian hancur. Teknik yang dirancang untuk Jaringan Simpul harus mengikuti tingkat kultivasi, kapasitas, biaya qi, serta kelemahan yang ditetapkan.
+- Rincian sistem, jenjang, teknik, kepemilikan, dan batasnya berada dalam dokumen pendamping `04-sistem-kultivasi-dan-teknik.md`.
 
 ### Batas Pengetahuan Tokoh dan Kepemilikan Teknik
 
