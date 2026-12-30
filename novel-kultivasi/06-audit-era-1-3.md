@@ -200,7 +200,7 @@ Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, mot
 2. **Nomor penghancuran dantian:** Bible, panduan tokoh, dan catatan konsistensi memiliki kalimat lama yang menyatakan nomor belum ditetapkan. Kanon terbaru adalah Bab 322. Bible, panduan tokoh, sistem kultivasi, dan daftar konsistensi telah diselaraskan.
 3. **Pertemuan Xie San:** catatan lama menyebut nomor belum ditetapkan. Kanon terbaru adalah Bab 330; Era 8 dimulai Bab 331. Bible, README, dan daftar konsistensi telah diselaraskan.
 4. **Rentang Era 7 dan Era 8:** catatan audit lama masih menyebut Era 7 Bab 261–320 dan Era 8 Bab 321. Rentang yang berlaku adalah Era 7 Bab 261–330 dan Era 8 mulai Bab 331. Catatan audit telah diperbarui.
-5. **Panjang fase wuxia:** README lama menyebut ±1000 bab, bertentangan dengan Bible dan roadmap yang menempatkan transisi sekitar Bab 1500 atau sesudahnya. README telah diselaraskan dengan acuan sekitar Bab 1500+ yang fleksibel.
+5. **Patokan jumlah bab dan transisi:** dokumen lama masih memuat target ±3400 bab, perkiraan transisi sekitar Bab 1500, serta estimasi durasi tiap Langit. Semua angka tersebut dicabut sebagai patokan. Tidak ada target total, target per era/Langit, atau jadwal Wuxia–Xianxia.
 6. **Sistem kultivasi:** beberapa ringkasan berpotensi mencampur sembilan lapis kultivasi wuxia dengan enam jenjang kematangan Jaringan Simpul. Keduanya adalah ukuran terpisah. Sistem inti tetap sembilan lapis umum dan enam jenjang jaringan pribadi Qian.
 7. **Tiga konsep meridian:** struktur bawaan Jaringan Meridian Tiga Arus, metode pra-penghancuran Sirkulasi Tiga Arus, dan sistem pascadantian Jaringan Simpul Tiga Arus harus dibedakan. Dokumen sistem dan checklist sudah memuat pembedaan ini; aturan tersebut dipertahankan.
 8. **Shen Qingyuan:** ia mewakili delegasi Yunjin melalui hubungan resmi Klan Shen dengan Yunjin, bukan delegasi terpisah. Ia tidak mati dalam turnamen; nasib kanonnya adalah mati dalam pengkhianatan/perang sekte pada masa berikutnya. Nomor dan penyebab rinci kematian belum ditetapkan.
@@ -294,3 +294,37 @@ Outline pembuka telah ditambahkan ke roadmap. Qian masih tanpa dantian dan tanpa
 - Dantian tetap hancur permanen dan tidak ada dantian kedua.
 
 **Risiko bab berikutnya:** jangan langsung membentuk empat Simpul Cabang tersisa. Kembangkan kendali, efisiensi, dan kelemahan distribusi terlebih dahulu. Simpul Silang baru boleh dirintis setelah cabang cukup stabil dan Qian memperoleh sumber pengetahuan yang masuk akal.
+
+
+## Audit Build-up Lintas Era 1–8 sampai Bab 530
+
+**Cakupan dan batas audit:** pemeriksaan ini membandingkan roadmap, Bible, sistem kultivasi, peta teknik, panduan tokoh, dan checklist. Ini adalah audit rancangan dan kesinambungan dokumen; bukan klaim bahwa seluruh naskah prosa Bab 1–530 telah dibaca baris demi baris.
+
+### Penilaian rangkaian besar
+
+- **Era 1–3:** fondasi sebab-akibat cukup kuat. Masa budak membentuk sifat dan tujuan awal Qian; pembelajaran bela diri memiliki sumber; pengalaman Qinghe mengubah pemahamannya tentang Jianghu dan mendorong tumbuhnya keinginan menjadi lebih kuat. Saat penulisan, jaga agar pekerjaan dan investigasi tidak menenggelamkan aksi.
+- **Era 4–5:** jalur menuju turnamen dan kemenangan Qian telah memiliki tahapan. Variasi lawan berguna jika tiap pertarungan menguji persoalan taktis atau mengubah hubungan/reputasi, bukan sekadar parade senjata.
+- **Era 6–7:** pemisahan kecemburuan, persiapan kejahatan, pencurian, fitnah, sidang, penghancuran dantian, dan pelarian memberi ruang sebab-akibat yang lebih baik. Risiko utamanya adalah prosedur dan investigasi mengambil terlalu banyak ruang sehingga intensitas konflik melemah.
+- **Era 8 sampai Bab 530:** pembangunan sistem pascadantian memiliki tahapan dan batas yang jelas. Namun, lima arc berturut-turut terlalu terpusat pada stabilisasi, pembentukan simpul, eksperimen, bahan, dan konflik kelompok lokal. Fondasi ini tidak perlu dibongkar, tetapi pola arc berikutnya harus lebih beragam dan lebih luas secara sosial, geografis, serta konflik.
+
+### Temuan utama
+
+1. **Kekuatan fondasi:** perubahan tujuan Qian dari bertahan hidup, mencari kebebasan, memperoleh pengalaman, hingga menyadari pentingnya kekuatan memiliki jalur sebab-akibat yang dapat dikembangkan.
+2. **Risiko pengulangan Era 8:** pola mencari sumber/pekerjaan, menguji jaringan, berhadapan dengan kelompok lokal, lalu memperoleh kemajuan teknis berpotensi terasa mekanis jika diulang.
+3. **Kebutuhan eskalasi dunia:** Jianghu perlu bergerak tanpa selalu berpusat pada Qian. Perguruan, keluarga, organisasi, tokoh kuat, dan konflik regional harus memiliki tujuan sendiri serta saling memengaruhi.
+4. **Kenaikan kekuatan:** kemajuan Jaringan Simpul harus mengubah pilihan dan taktik Qian, tetapi tidak boleh otomatis membuatnya menang. Lawan dengan sistem dantian normal, pengalaman, teknik, dan sumber daya berbeda tetap dapat mengunggulinya.
+5. **Motivasi antihero:** ambisi menjadi pendekar terkuat harus terus tumbuh melalui pengalaman dan pilihan, bukan hanya disebutkan sebagai tujuan. Kemanusiaan, batas moral, kepentingan pribadi, dan harga kemenangan perlu diuji dalam konflik yang beragam.
+6. **Transisi genre:** petunjuk Saptaloka dan Devan harus berkembang perlahan. Tidak ada nomor bab atau tingkat kultivasi yang otomatis memicu transisi.
+7. **Akhir cerita:** tujuh Langit tetap rancangan dunia atas. Tidak ada jumlah bab atau tenggat ending; cerita selesai setelah konflik utama, misteri, dan perjalanan karakter memperoleh penyelesaian yang matang.
+
+### Arahan untuk arc berikutnya
+
+- Jangan langsung membuat empat Simpul Cabang tersisa atau memulai Simpul Silang hanya untuk memenuhi jenjang sistem. Fen Zhi tahap awal perlu diuji dalam situasi yang berbeda dan memiliki konsekuensi nyata.
+- Jangan mengulang konflik perebutan bahan atau pengawalan sebagai konflik utama. Pilih konflik yang memperluas dunia atau menantang prinsip, hubungan, dan keputusan Qian.
+- Seimbangkan perkembangan kultivasi dengan pertarungan, persaingan perguruan, konflik keluarga/organisasi, misteri, perjalanan, dan kehidupan tokoh pendukung.
+- Biarkan tokoh lain mengambil keputusan dan menggerakkan konflik tanpa menunggu Qian hadir.
+- Susun arc berdasarkan kebutuhan cerita setelah audit konteks terbaru, bukan berdasarkan asumsi bahwa setiap arc harus memiliki 40 bab.
+
+### Keputusan baru yang berlaku
+
+Prinsip lama tentang target ±3400 bab, transisi sekitar Bab 1500, dan estimasi jumlah bab per Langit tidak berlaku lagi. Nomor bab yang telah dipakai sampai Bab 530 tetap menjadi penanda kontinuitas materi yang sudah dirancang, tetapi tidak menentukan durasi atau urutan perkembangan mendatang. Roadmap, Bible, README, dan checklist telah diarahkan pada prinsip ini.
