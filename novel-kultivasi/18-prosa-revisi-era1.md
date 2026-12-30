@@ -2805,7 +2805,7 @@ Qian tidak langsung bergerak.
 
 "Statusmu akan diubah dalam catatan Balai Urusan Dalam. Mulai hari ini, kamu tidak lagi berada di bawah pengawasan Ma Zhen sebagai budak."
 
-Qian menatap Gu. Ia telah menunggu kata itu selama bertahun-tahun, tetapi tidak ada kegembiraan yang langsung membuatnya lupa pada semua yang terjadi.
+Qian menatap Gu. Ia telah membayangkan kata itu selama bertahun-tahun. Namun kata itu belum menjawab apakah ia boleh belajar bela diri.
 
 "Apakah saya sudah diterima sebagai murid luar?"
 
