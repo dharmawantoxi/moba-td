@@ -100,7 +100,7 @@ Qian telah menciptakan teknik pribadi pertamanya yang bernama, Tiga Langkah Pemu
 - Dua bakat Qian berbeda: struktur meridian bawaan dan kemampuan memahami prinsip bela diri melalui pengamatan.
 - Struktur meridian tidak otomatis memberi tingkat kultivasi, kekuatan, atau pengetahuan.
 - Luo Tian baru memberi perhatian pribadi setelah final Turnamen Tujuh Sekte Era 5.
-- Turnamen tetap Bab 181–210; pengkhianatan dan penghancuran dantian terjadi sesudahnya.
+- Turnamen berlangsung pada Bab 181–220; Era 6 membangun konflik dan kecemburuan Luo Tian, sedangkan pengkhianatan serta penghancuran dantian terjadi pada Era 7 setelah pembangunan yang memadai.
 - Jianghu adalah martial arts fantasy; jangan mereduksi cerita menjadi realisme administrasi atau pekerjaan sehari-hari.
 - Teknik eksklusif, nama jurus, sejarah, dan rahasia harus memiliki jalur pengetahuan/perolehan yang jelas.
 
