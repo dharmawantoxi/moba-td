@@ -229,54 +229,67 @@ Untuk setiap era, hasil kerja harus mencakup:
 
 ---
 
-## 6. Audit mendalam Era 1 — keputusan desain
+## 6. Audit mendalam Era 1 — rancangan struktur selesai
 
-### Diagnosis
+### Diagnosis awal yang dipertahankan
 
-Outline lama memiliki banyak adegan yang masuk akal secara terpisah, tetapi fungsi dramatiknya berulang. Pengamatan pedang, pijakan, qinggong, kebiasaan serangan, dan latihan dari pagar terlalu sering mengulang informasi bahwa Qian cepat memahami gerak tetapi tubuhnya belum mampu mengikuti. Latihan napas dan tubuh juga berulang tanpa selalu mengubah keadaan di luar diri Qian.
+Outline lama mengulang pengamatan pedang, pijakan, qinggong, dan latihan tubuh tanpa selalu mengubah keadaan. Bentrokan gudang, sumur, dan halaman memiliki fungsi serupa. Ma Zhen berulang kali menekan melalui jatah, catatan, dan hukuman, sedangkan Qian berisiko hanya menunggu Gu melihat bakatnya.
 
-Bentrokan gudang, sumur, dan halaman sama-sama memperlihatkan Qian bertahan dengan posisi serta lingkungan. Jika semua dipertahankan, pertarungan kehilangan eskalasi. Ma Zhen juga terlalu sering menekan melalui jatah, catatan, dan hukuman yang serupa. Ia perlu bereaksi terhadap tindakan Qian sehingga ancaman berkembang, bukan sekadar diulang.
+### Pusat dramatik yang dipilih
 
-### Pusat dramatik pengganti
+Era 1 kini digerakkan pertanyaan: **bagaimana seorang budak yang tidak punya kuasa dapat mengubah nasibnya ketika pengawas yang mengendalikan hidupnya mulai menganggapnya sebagai ancaman?**
 
-Era 1 tidak lagi berpusat pada pertanyaan kapan Qian cukup terampil untuk diperhatikan Gu. Pusatnya adalah: **bagaimana seorang budak yang tidak punya kuasa membuat pilihan, melindungi kepentingan terbatasnya, dan mengubah posisinya ketika orang yang mengendalikan hidupnya mulai menargetkannya?**
+Konflik utama disatukan menjadi satu rangkaian sebab-akibat:
+1. Ma Zhen menekan budak untuk mempertahankan kuota dan menutupi kelalaiannya.
+2. Qian mencegah kecelakaan kerja dengan mengubah posisi penyangga dan jalur angkut.
+3. Ma Zhen membalas dan menimpakan kesalahan kepada Qian serta pekerja tua.
+4. Qian mencari saksi dan bukti fisik, sementara saksi takut menerima pembalasan.
+5. Pekerja tua menentukan sendiri apakah akan bersaksi.
+6. Konflik menjalar ke area latihan ketika seorang murid luar menghukum pekerja secara berlebihan; Qian turun tangan dan kalah.
+7. Laporan insiden membawa Gu ke persoalan itu. Ia memeriksa, menguji Qian secara terbatas, dan menelusuri penyalahgunaan Ma Zhen.
+8. Gu mengajukan pembebasan serta penerimaan Qian sebagai murid luar. Pihak yang diuntungkan oleh tenaga budak menentang; Qian menyampaikan pilihannya sendiri.
+9. Otoritas sekte menyetujui pembebasan. Setelah bebas, Qian diterima melalui rekomendasi dan pemeriksaan dasar Balai Pengajaran.
 
-Bakat bela diri tetap penting, tetapi bukan satu-satunya mesin cerita. Ikatan Qian dengan pekerja tua, kekerasan Ma Zhen, pilihan sosial Qian, dan konflik kepentingan Lingjian harus saling menyebabkan.
+### Mekanisme pembebasan yang ditetapkan
 
-### Keputusan terhadap materi lama
+- Budak terdaftar sebagai tenaga kerja di bawah Balai Urusan Dalam dan tidak memiliki hak pendidikan bela diri resmi.
+- Pembebasan permanen memerlukan persetujuan Pemimpin Sekte atau Dewan Tetua.
+- Gu dapat mengajukan dan menjamin rekomendasi, tetapi tidak dapat memutuskan sendiri.
+- Pembebasan dan penerimaan sebagai murid luar adalah dua keputusan berurutan. Qian harus lebih dahulu bebas sebelum diterima dan mengikuti pendidikan resmi.
+- Dasar pengajuan: tindakan nyata Qian yang mencegah kerugian lebih besar, bukti dan kesaksian penyalahgunaan Ma Zhen, hasil pengujian kemampuan belajar Qian, serta jaminan Gu.
+- Penolakan berasal dari pihak yang berkepentingan mempertahankan tenaga budak atau menutup penyalahgunaan. Tidak semua anggota Lingjian menentang atau mendukung.
+- Proses tidak boleh berkembang menjadi sidang administratif berulang.
+
+### Keputusan kreatif terhadap materi lama
 
 | Materi | Keputusan |
 |---|---|
-| Pengamatan pedang, qinggong, dan latihan dari pagar | Gabungkan menjadi sedikit adegan dengan fungsi berbeda; jangan mengulang demonstrasi |
-| Latihan tubuh dan napas | Pertahankan hanya saat muncul dari kebutuhan kerja, cedera, atau ancaman |
-| Tekanan jatah dan catatan Ma Zhen | Jatah sebagai tekanan awal; eskalasi ke pembalasan, bahaya kerja, dan upaya menimpakan kesalahan |
-| Bentrokan gudang dan sumur | Tidak wajib dipertahankan; pilih konflik fisik yang benar-benar mengubah posisi |
-| Pekerja tua | Beri tujuan, ketakutan, batas, masa lalu, dan pilihan mandiri; bukan guru tersembunyi |
-| Murid luar menyerang Qian | Pertahankan hanya jika lahir dari konflik yang dibangun dan Qian membayar harga |
-| Gu melihat bakat Qian | Jalur informasi harus masuk akal; Qian sendiri menentukan apa yang ia ungkapkan |
-| Pembebasan | Bangun dari tindakan Qian, bukti/kesaksian, kepentingan institusi, dan perlawanan pihak yang diuntungkan |
+| Demonstrasi pedang, qi, dan qinggong | Pertahankan sebagai adegan awal yang berdampak |
+| Pengamatan berulang dari pagar/lorong | Gabungkan dan batasi pada pengamatan yang mengubah tindakan |
+| Latihan napas dan tubuh | Padatkan menjadi dasar praktis yang diuji saat bekerja |
+| Jatah dan hukuman Ma Zhen | Satu tekanan awal, lalu eskalasi menjadi pembalasan dan tuduhan |
+| Bentrokan gudang, sumur, dan lorong | Hapus sebagai rangkaian terpisah; ganti satu kecelakaan kerja dengan akibat nyata |
+| Tongkat Ma Zhen | Satu konfrontasi utama; Qian terluka dan tidak menang |
+| Bentrokan dengan murid luar | Pertahankan sebagai konsekuensi konflik kerja; Qian kalah |
+| Gu menemukan bakat | Ganti jalur kebetulan dengan laporan insiden, pemeriksaan, dan ujian terbatas |
+| Pembebasan oleh Gu | Ganti dengan keputusan resmi yang didukung bukti, kesaksian, kepentingan sekte, dan pengajuan Gu |
 
-### Agensi Qian
+### Agensi dan batas karakter
 
-Qian harus mengambil beberapa keputusan yang mengubah arah cerita: mendahulukan kelangsungan hidupnya dan menanggung akibat sosial; mengubah situasi kerja berbahaya melalui pengamatan; mengambil risiko mencari bukti atau saksi ketika Ma Zhen menimpakan kesalahan; dan menentukan apa yang akan ia katakan ketika kesempatan pembebasan muncul. Ia boleh salah dan gagal. Namun ia tidak boleh hanya mengamati peristiwa sambil menunggu diselamatkan.
+Qian memilih bertahan, mengubah situasi kerja, mencari saksi, mengambil risiko, melindungi pekerja tua karena hubungan yang telah dibangun, dan menentukan apa yang akan ia ungkapkan. Ia tetap dapat salah, kalah, dan terluka.
 
-### Tokoh dan fantasi bela diri
+Pekerja tua memiliki ketakutan dan kepentingan sendiri. Ia bukan guru tersembunyi dan tidak otomatis menjadi sekutu yang selalu patuh. Ma Zhen adalah ancaman lokal melalui jabatan dan kekerasan, bukan dalang besar. Gu memperoleh informasi melalui jalur yang terlihat dan tidak memiliki kuasa mutlak.
 
-- **Ma Zhen** berbahaya karena menguasai pekerjaan, jatah, hukuman, dan akses kepada orang yang lebih berkuasa. Ia bukan pendekar kuat atau kriminal jenius.
-- **Pekerja tua** hanya memiliki dasar dari perguruan kecil. Ia bukan pemilik manual rahasia dan harus memiliki keputusan sendiri.
-- **Gu Shouyuan** membuka jalan melalui kewenangan yang sudah ditetapkan, tetapi menghadapi kepentingan orang lain. Ia tidak menyelesaikan seluruh masalah Qian.
-- **Murid luar** perlu alasan konkret untuk menyalahgunakan statusnya, bukan menjadi penjahat generik.
-- Demonstrasi qi dan qinggong dipertahankan agar genre martial arts fantasy terasa sejak awal. Qian tidak mengetahui nama jurus, asal perguruan, tingkat kultivasi, atau mekanisme qi hanya dari melihat.
-- Tabib boleh merasakan respons qi yang tidak seragam, tetapi tidak mengenali Jaringan Meridian Tiga Arus. Qian belum dapat mengendalikan qi untuk bertarung.
+Fantasi bela diri harus hadir melalui qi, qinggong, demonstrasi pedang, dan bentrokan. Qian tidak mengetahui nama atau asal jurus hanya dengan melihat dan belum dapat menggunakan qi untuk bertarung. Gejala Meridian Tiga Arus, jika ditanam, tetap samar dan tidak didiagnosis.
 
-### Hal yang belum selesai
+### Hasil akhir dan kesinambungan
 
-Mekanisme resmi pembebasan budak dan penerimaan murid luar belum cukup rinci. Sebelum prosa final, tetapkan siapa berwenang mengubah status, dasar aturan, proses persetujuan, dan kepentingan pihak yang menentang. Jangan menciptakan prosedur panjang hanya untuk mengisi bab.
+Qian dibebaskan dan diterima sebagai murid luar. Ia memiliki dasar tubuh, napas, pijakan, dan kesadaran awal terhadap qi; belum memiliki ilmu pedang resmi atau teknik pribadi bernama. Ia belum bercita-cita menjadi pendekar terkuat. Ma Zhen kehilangan kendali langsung atas kelompok kerja, tetapi ketidakadilan sistem budak tidak selesai. Pekerja tua tetap memiliki pilihan dan nasib sendiri.
 
-Audit ini menilai outline. Pencarian repository berdasarkan judul Era 1 dan istilah pembuka tidak menemukan naskah prosa bab yang dapat diperiksa. Karena itu belum ada klaim tentang kualitas kalimat, dialog, ritme paragraf, atau eksekusi adegan.
+Era 2 hanya dimulai setelah keputusan ini. Qian belum mengenal pengajar, rival, atau kenalan Era 2 tanpa pertemuan yang ditampilkan. Ia tidak memiliki reputasi di luar Lingjian.
 
-### Kriteria kelulusan
+### Batas klaim audit
 
-Era 1 baru dapat dinyatakan kuat setelah pembuka memiliki bahaya dan pilihan karakter; Qian aktif mengubah beberapa peristiwa; latihan tidak mengulang informasi; ancaman Ma Zhen meningkat; pekerja tua memiliki kehendak sendiri; fantasi bela diri hadir tanpa membuat Qian serba tahu; dan pembebasan merupakan hasil sebab-akibat, bukan hadiah dari Gu.
+Rancangan struktur dan sebab-akibat Era 1 kini selesai. Audit prosa belum dilakukan: repository hanya menyediakan naskah Bab 1 versi lama yang tidak sesuai premis baru; belum ada prosa baru untuk menilai kalimat, dialog, ritme paragraf, atau eksekusi adegan.
 
-**Status: struktur bab lama ditarik dari jalur aktif. Desain pengganti disiapkan untuk diuji pada tingkat adegan; belum lolos audit prosa.**
+**Status: rancangan Era 1 selesai pada tingkat struktur. Era 1 belum lolos uji prosa dan belum boleh dianggap siap terbit. Era 2 belum dibuka untuk redesain.**
