@@ -24,7 +24,7 @@
 
 ### 4. Luka yang mengganggu latihan
 - Tabib memeriksa telapak kanan sebelum latihan senjata dilanjutkan. Luka telah menutup, tetapi kulit dekat ibu jari masih kaku dan genggaman kuat menimbulkan rasa sakit.
-- Qian tidak mendapat obat ajaib yang menghapus bekas cedera. Tabib menjelaskan batas penggunaan tangan dan memberi ramuan untuk membantu pemulihan.
+- Qian tidak mendapat obat ajaib yang menghapus bekas cedera. Tabib menjelaskan batas penggunaan tangan dan memberi ramuan untuk membantu pemulihan. Setelah diizinkan, ia kembali memegang pedang dengan tangan kanan secara bertahap; genggaman kuat, benturan, dan latihan panjang tetap memunculkan rasa sakit atau kelemahan.
 - Qian frustrasi karena memahami demonstrasi lebih cepat daripada tubuhnya mampu mengikuti. Ia harus menunda latihan pedang penuh.
 - Adegan ini menegaskan bahwa luka telapak kanan tetap menjadi batas fisik, bukan sekadar detail yang dilupakan setelah Era 1.
 
