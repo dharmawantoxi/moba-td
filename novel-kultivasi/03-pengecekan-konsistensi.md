@@ -41,8 +41,8 @@ Struktur 35 bab lama tidak lagi aktif. Gunakan [Redesain Dramatik Era 1](./12-re
 
 ## 5. Fakta Kanon Era 2
 
-- Era 2 mencakup Bab 36–75. Qian memulai pada usia 14 tahun sebagai murid luar yang baru dibebaskan.
-- Qian baru mempelajari ilmu pedang Lingjian secara resmi setelah Bab 35. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
+- Era 2 dimulai setelah Qian resmi dibebaskan dan diterima sebagai murid luar. Rentang bab fleksibel dan ditentukan oleh kebutuhan alur.
+- Qian baru mempelajari ilmu pedang Lingjian secara resmi setelah pembebasannya pada akhir Era 1. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
 - Qian kalah dalam duel resmi pada Bab 44. Kekalahan itu harus memengaruhi latihan dan pendekatannya.
 - Qian mulai mengembangkan rangkaian tiga langkah pada Bab 54: langkah menyamping, perubahan sudut, dan serangan balasan. Rangkaian ini belum matang dan bukan jurus rahasia.
 - Qian mengikuti misi pengawalan pertama di luar sekte pada Bab 56–64. Ia membuat keputusan pragmatis pada Bab 61 ketika seorang anggota rombongan tertinggal; jangan mengubahnya menjadi penyelamat tanpa pertimbangan.
