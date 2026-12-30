@@ -95,7 +95,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte pada Era 5, Bab 181–220.
 - Luo Tian kemudian membunuh Tetua Penjaga Manual saat mencuri Manual Inti dan memfitnah Qian.
 - Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian. Dantian tidak dipulihkan dan Qian tidak memperoleh dantian kedua. Dantian Qian dihancurkan permanen pada Bab 322. Ia melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330.
-- Setelah masa pemulihan dan penjagaan meridian, Qian membangun Jaringan Simpul Tiga Arus sebagai sistem kultivasi permanen. Sistem dasar terdiri dari 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang: Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, serta Sanliu Tongtian; rincian ada di dokumen sistem kultivasi.
+- Sistem pascadantian lama (18 simpul dan enam jenjang) telah ditarik dari jalur aktif. Arah pengganti yang diuji adalah Sirkulasi Tanpa Pusat; rincian dan pertanyaan mekanisme ada di `08-redesain-era8.md`.
 - Pedang Eksekusi tetap menjadi pedang sejati pertama Qian.
 - Sistem wuxia sembilan lapis dan fase xianxia Saptaloka tetap mengikuti Bible. Enam jenjang Jaringan Simpul mengukur kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis kultivasi umum.
 - Jaringan Meridian Tiga Arus adalah struktur bawaan Qian; Sirkulasi Tiga Arus adalah metode pribadinya sebelum dantian hancur; Jaringan Simpul Tiga Arus adalah sistem permanennya setelah dantian hancur. Ketiganya tidak boleh disamakan.
@@ -143,8 +143,8 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 - [ ] Metode Lingjian, Sirkulasi Adaptif, dan Sirkulasi Tiga Arus berkembang sesuai sumber pengetahuan dan percobaan Qian.
 - [ ] Dantian Qian tetap hancur permanen setelah pengkhianatan pascaturnamen; tidak ada pemulihan atau dantian kedua.
 - [ ] Napas xianxia terdegradasi dari Devan memberi petunjuk, bukan memulihkan dantian atau menyelesaikan sistem baru.
-- [ ] Jaringan Simpul Tiga Arus dibangun bertahap; Simpul Arus bukan organ baru atau dantian mini.
-- [ ] Susunan dasar 18 simpul (3 Inti, 6 Cabang, 9 Silang) dan enam jenjang kematangan konsisten.
+- [ ] Sistem pascadantian tidak menjadi dantian kedua atau wadah qi mini.
+- [ ] Rancangan Sirkulasi Tanpa Pusat hanya disahkan setelah proses menarik, memurnikan, mempertahankan, dan kehilangan qi dijelaskan konsisten.
 - [ ] Enam jenjang Jaringan Simpul tidak menggantikan sembilan lapis kultivasi umum.
 - [ ] Teknik pribadi Qian memiliki prinsip, kebutuhan qi, fungsi, batas, dan kepemilikan yang jelas; teknik lama tidak otomatis berfungsi setelah dantian hancur.
 - [ ] Qian tidak diberi nama aliran bela diri resmi sejak awal; identitasnya muncul melalui perkembangan teknik.
@@ -372,7 +372,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - Catatan lama yang menyebut nomor penghancuran dantian atau pertemuan Xie San belum ditetapkan harus dianggap usang.
 - Tidak ada patokan jumlah bab untuk berakhirnya fase wuxia atau dimulainya Saptaloka. Peralihan hanya dilakukan jika build-up dunia, konflik, kemampuan, misteri, dan perjalanan Qian telah matang.
 - Sistem umum tetap sembilan lapis wuxia. Enam jenjang Jaringan Simpul adalah ukuran kematangan sistem pribadi Qian dan tidak menggantikan sembilan lapis tersebut.
-- Jaringan Meridian Tiga Arus (struktur bawaan), Sirkulasi Tiga Arus (metode sebelum dantian hancur), dan Jaringan Simpul Tiga Arus (sistem pascadantian) adalah tiga hal berbeda.
+- Jaringan Meridian Tiga Arus adalah struktur bawaan; Sirkulasi Tiga Arus adalah metode pribadi sebelum dantian hancur. Sistem pascadantian masih dirancang ulang dan tidak boleh disamakan dengan rancangan Jaringan Simpul lama.
 - Shen Qingyuan tetap hidup setelah turnamen dan kelak mati dalam pengkhianatan/perang sekte; peristiwa dan penyebab kematiannya belum diberi nomor bab.
 - Usia Qian harus ditentukan melalui waktu yang berlalu dalam cerita, bukan dengan menganggap satu bab sama dengan satu hari. Tidak ada romance sebelum usia dewasa dinyatakan jelas dalam naskah; usia 18 tahun atau lebih harus ditegaskan sebelum romance dimulai.
 - Era 8 belum boleh memulai kultivasi normal, memakai qi, atau membentuk simpul sebelum pendarahan, kondisi tubuh, dan kestabilan meridian ditangani. Upaya awal tanpa dantian harus gagal atau berisiko, dan Xie San tidak memberi metode lengkap.
