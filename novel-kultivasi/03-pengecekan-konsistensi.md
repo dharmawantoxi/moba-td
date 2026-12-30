@@ -73,7 +73,18 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 34. Bab 34 — Keputusan Dewan Tetua
 35. Bab 35 — Murid Luar Lingjian
 
-## 5. Fakta Lanjutan yang Tetap Berlaku
+## 5. Fakta Kanon Era 2
+
+- Era 2 mencakup Bab 36–75. Qian memulai pada usia 14 tahun sebagai murid luar yang baru dibebaskan.
+- Qian baru mempelajari ilmu pedang Lingjian secara resmi setelah Bab 35. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
+- Qian kalah dalam duel resmi pada Bab 44. Kekalahan itu harus memengaruhi latihan dan pendekatannya.
+- Qian mulai mengembangkan rangkaian tiga langkah pada Bab 54: langkah menyamping, perubahan sudut, dan serangan balasan. Rangkaian ini belum matang dan bukan jurus rahasia.
+- Qian mengikuti misi pengawalan pertama di luar sekte pada Bab 56–64. Ia membuat keputusan pragmatis pada Bab 61 ketika seorang anggota rombongan tertinggal; jangan mengubahnya menjadi penyelamat tanpa pertimbangan.
+- Pada Bab 74–75 Qian hanya masuk daftar awal calon peserta Turnamen Tujuh Sekte. Ia belum ditetapkan sebagai wakil resmi Lingjian.
+- Luo Tian belum memperhatikan Qian secara pribadi selama Era 2.
+- Nama dan rupa rinci pengajar, rival murid luar, kenalan murid luar, serta murid tamu dari sekte lain belum dikunci. Tetapkan dan masukkan ke panduan tokoh sebelum menulis bab yang menampilkan mereka.
+
+## 6. Fakta Lanjutan yang Tetap Berlaku
 
 - Luo Tian tidak memperhatikan Qian secara pribadi sebelum kemenangan Qian di Turnamen Tujuh Sekte.
 - Qian mengalahkan Shen Qingyuan di final Turnamen Tujuh Sekte.
@@ -84,7 +95,7 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - Qian tidak memiliki ambisi menjadi pendekar terkuat sejak Bab 1. Ambisi itu tumbuh dari pengalaman Jianghu.
 - Tidak ada romance sebelum Qian dewasa.
 
-## 6. Daftar Cek Setiap Bab
+## 7. Daftar Cek Setiap Bab
 
 - [ ] Umur, status, nama, rupa, hubungan, dan lokasi tokoh konsisten.
 - [ ] Qian tetap berstatus budak sampai pembebasan resmi pada Bab 34–35.
@@ -95,13 +106,18 @@ Dokumen ini menjadi acuan kesinambungan. Jika naskah lama bertentangan dengan Bi
 - [ ] Gu Shouyuan bertindak sesuai pengaruh dan batas kewenangannya.
 - [ ] Tidak semua anggota Lingjian digambarkan jahat.
 - [ ] Kebebasan Qian terjadi melalui keputusan resmi, bukan pelarian.
+- [ ] Pada Era 2, Qian belajar ilmu pedang resmi secara bertahap dan tidak langsung menjadi ahli.
+- [ ] Kekalahan Bab 44 berpengaruh nyata terhadap latihan dan keputusan Qian.
+- [ ] Rangkaian tiga langkah tetap belum matang dan dapat dipatahkan lawan.
+- [ ] Keputusan Qian pada misi Bab 56–64 konsisten dengan sifat antihero pragmatis.
+- [ ] Pada akhir Bab 75, Qian baru masuk daftar awal seleksi turnamen, bukan wakil resmi.
 - [ ] Pertarungan memiliki koreografi, taktik, bahaya, dan akibat yang jelas.
 - [ ] Fantasi bela diri tidak dikecilkan demi realisme sehari-hari.
 - [ ] Cedera ditangani melalui sistem tabib dan pemulihan fantasi.
 - [ ] Bahasa Indonesia baku, mengalir, dan pilihan kata ganti sesuai hubungan.
 - [ ] Fakta baru yang penting dimasukkan ke Bible atau panduan tokoh.
 
-## 7. Template Catatan Bab Baru
+## 8. Template Catatan Bab Baru
 
 ```text
 Bab ke-:
