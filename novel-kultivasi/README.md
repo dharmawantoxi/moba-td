@@ -2,7 +2,7 @@
 
 > Novel serial **tragedi martial arts** yang gelap dan berdarah — **revenge, anti-hero, romance tragis, cultivation, gore, dan intrik** — dimulai sebagai **wuxia Tiongkok klasik fiktif**, lalu bertransisi menjadi **xianxia Sanskrit Saptaloka** saat tokoh utamanya mencapai puncak wuxia.
 >
- > **Status: KANON PERANCANGAN** — Era 1 Bab 1–35 telah disetujui. Naskah Bab 1 lama tidak sesuai dengan premis baru dan harus ditulis ulang sebelum dianggap kanon.
+ > **Status: KANON PERANCANGAN** — Era 1 Bab 1–35 dan Era 2 Bab 36–75 telah disetujui. Naskah Bab 1 lama tidak sesuai dengan premis baru dan harus ditulis ulang sebelum dianggap kanon.
 
 ---
 
@@ -35,7 +35,8 @@ Chen Qian, anak dari keluarga pendekar kecil yang tidak dikenal, dijual sebagai 
 ## Aturan penting proyek
 
 1. **Era 1 kanon:** Bab 1–35 mengikuti roadmap terbaru. Qian berusia 14 tahun, dibeli Lingjian sebagai budak sekitar usia empat tahun, tidak mengingat keluarga atau asal-usulnya, dan dibebaskan secara resmi sebagai murid luar pada Bab 35.
-2. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
+2. **Era 2 kanon:** Bab 36–75 mengikuti roadmap terbaru: pendidikan pedang resmi, kekalahan pertama Qian, pengembangan rangkaian tiga langkah, misi luar sekte, tantangan antarsekte, dan daftar awal seleksi Turnamen Tujuh Sekte. Qian belum menjadi wakil resmi pada akhir Era 2.
+3. **Tidak ada pembantaian keluarga:** kebencian Qian kepada Lingjian berasal dari perlakuan kejam selama menjadi budak. Tidak ada dendam atas pembunuhan orang tua atau fitnah pengkhianatan keluarga.
 3. **Sekte Lingjian:** sekte pedang besar tingkat regional dengan Pemimpin Sekte, Dewan Tetua, empat balai utama, murid dalam/luar, pekerja, pelayan, dan budak. Tidak semua anggotanya jahat.
 4. **Gu Shouyuan:** tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berpengaruh tetapi tidak mahakuasa; ia memperjuangkan pembebasan Qian melalui prosedur resmi.
 5. **Dasar bela diri Qian:** berasal dari pekerja tua mantan pengikut perguruan kecil, bukan guru tersembunyi.
