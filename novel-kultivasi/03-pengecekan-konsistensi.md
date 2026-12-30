@@ -377,3 +377,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - Usia Qian harus ditentukan melalui waktu yang berlalu dalam cerita, bukan dengan menganggap satu bab sama dengan satu hari. Tidak ada romance sebelum usia dewasa dinyatakan jelas dalam naskah; usia 18 tahun atau lebih harus ditegaskan sebelum romance dimulai.
 - Era 8 belum boleh memulai kultivasi normal, memakai qi, atau membentuk simpul sebelum pendarahan, kondisi tubuh, dan kestabilan meridian ditangani. Upaya awal tanpa dantian harus gagal atau berisiko, dan Xie San tidak memberi metode lengkap.
 
+
+
+## 15. Checklist Arc Pembuka Era 8 (Bab 331–370)
+
+- [ ] Qian memulai Era 8 setelah dantian hancur permanen pada Bab 322 dan pertemuan awal dengan Xie San pada Bab 330.
+- [ ] Qian tidak memiliki cadangan qi yang dapat digunakan, tidak berkultivasi normal, dan tidak memakai teknik yang membutuhkan qi.
+- [ ] Prioritas awal adalah menghentikan pendarahan, bertahan hidup, menjaga meridian, dan menghindari pengejar; bukan langsung membangun jaringan baru.
+- [ ] Xie San memberi petunjuk terputus-putus. Hubungan mereka belum langsung menjadi guru-murid dan Qian tidak mempercayainya begitu saja.
+- [ ] Bai Shulan hanya menstabilkan luka dan jalur meridian yang masih dapat ditangani. Ia tidak memulihkan dantian atau mengenali struktur bawaan Qian.
+- [ ] Catatan pengobatan lama hanya memberi petunjuk tentang kerusakan jalur dan aliran balik; bukan manual Jaringan Simpul.
+- [ ] Percobaan napas awal gagal dan menimbulkan akibat. Tidak ada Simpul Arus yang terbentuk sampai fondasi, sumber pengetahuan, dan kestabilan meridian cukup.
+- [ ] Pertarungan Qian menggunakan tubuh, pedang, medan, dan taktik; ia dapat kalah, terluka, atau harus melarikan diri.
+- [ ] Pedang Eksekusi adalah senjata fisik, tidak memilih Qian, tidak menyembuhkan, dan tidak menyimpan qi.
+- [ ] Pada akhir Bab 370, Qian belum membentuk Simpul Arus dan belum kembali menggunakan qi dalam pertarungan.
+- [ ] Usia Qian harus konsisten dengan durasi cerita. Romance tetap dilarang sebelum kedewasaan dinyatakan jelas dalam naskah.
