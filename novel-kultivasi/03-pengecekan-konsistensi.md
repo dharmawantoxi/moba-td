@@ -247,3 +247,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Era 3: motivasi memperoleh kekuatan pada Bab 120 lahir dari kerugian/pengalaman konkret, bukan pernyataan mendadak.
 - [ ] Luo Tian tidak memiliki perhatian pribadi kepada Qian sebelum final Turnamen Tujuh Sekte pada Era 5.
 - [ ] Jangan menulis ulang naskah bab sebelum revisi outline Era 1–3 disetujui; naskah lama yang bertentangan tetap non-kanon.
+
+## Pemeriksaan Khusus Outline Revisi Era 1
+
+- [ ] Bab 1–35 mengikuti urutan outline revisi di roadmap; adegan latihan/pengamatan tidak boleh diulang tanpa fungsi baru.
+- [ ] Qian tetap budak sampai keputusan resmi Bab 35 dan tidak mengikuti pendidikan bela diri resmi sebelum itu.
+- [ ] Unsur martial arts fantasy tampak sejak awal melalui demonstrasi qi, qinggong, dan kemampuan murid, tetapi Qian belum menguasainya.
+- [ ] Pengamatan Qian terbatas pada hal yang benar-benar terlihat. Ia tidak mengetahui nama, asal, kepemilikan, atau metode qi teknik yang disaksikannya.
+- [ ] Ma Zhen menjadi antagonis lokal melalui penyalahgunaan jatah dan catatan kerja; ia bukan pendekar besar atau musuh utama seluruh novel.
+- [ ] Pekerja tua hanya mengajarkan dasar napas, kuda-kuda, keseimbangan, dan penguatan tubuh; tidak memiliki manual atau masa lalu rahasia.
+- [ ] Dua bakat Qian tetap terpisah. Bakat pengamatan tampak melalui kesimpulan gerak yang dapat salah; Jaringan Meridian Tiga Arus hanya memberi gejala samar respons qi.
+- [ ] Tidak ada tokoh yang mengidentifikasi struktur meridian Qian pada Era 1.
+- [ ] Qian mengalami kegagalan, cedera, keputusan egois, dan kemenangan terbatas; ia tidak mengalahkan murid terlatih atau menguasai qi secara ajaib.
+- [ ] Gu Shouyuan mengetahui kemampuan Qian melalui laporan saksi dan pengujian langsung, bukan pengetahuan mendadak.
+- [ ] Pembebasan Bab 35 melalui prosedur resmi, bukti, dan penolakan pihak yang diuntungkan oleh tenaga budak.
+- [ ] Akhir Era 1: Qian memiliki dasar tubuh, kesadaran qi sangat awal, dan rangkaian gerak sederhana tanpa nama; belum menguasai ilmu pedang resmi atau teknik khas matang.
