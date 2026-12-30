@@ -6,6 +6,8 @@
 
 Chen Qian menghitung potongan ubi di mangkuknya sebelum menyentuhnya.
 
+Usianya empat belas tahun. Tubuhnya ramping dan padat karena pekerjaan berat, tetapi belum memiliki bentuk tubuh seorang pendekar. Rambut hitamnya dipotong pendek tanpa aturan khusus. Alisnya tegas, matanya gelap dan waspada, dan telapak tangannya telah menebal oleh kapalan. Pakaian kerja dari kain kasar menggantung longgar di bahunya yang belum lebar.
+
 Tiga potong. Yang paling besar berada di dekat tepi, kulitnya masih menempel pada satu sisi. Ia memindahkan potongan itu ke belakang dua potong lain, lalu mengangkat mangkuk agar tidak tersenggol pekerja yang berdesakan mengambil jatah.
 
 Pagi belum sepenuhnya terang. Asap tipis dari tungku dapur menggantung di atas halaman belakang, bercampur bau ubi rebus, kayu basah, dan pakaian yang belum kering. Para budak berdiri dalam dua baris. Tidak ada yang berbicara keras. Suara pengawas dari dekat meja pembagian sudah cukup membuat mereka menahan kata-kata.
