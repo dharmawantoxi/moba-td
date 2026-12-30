@@ -91,12 +91,12 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 - Dantian Chen Qian dihancurkan permanen pada Bab 322 setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian.
 - Dantian lama rusak permanen dan tidak dipulihkan.
 - Qian tidak membentuk atau menerima dantian kedua.
-- Jaringan Simpul Tiga Arus bukan dantian baru dan tidak boleh ditulis sebagai dantian yang tersebar di seluruh tubuh.
-- Sistem permanen Qian setelah peristiwa itu adalah **Jaringan Simpul Tiga Arus**.
+- Rancangan Jaringan Simpul Tiga Arus bukan dantian baru, tetapi rancangan tersebut telah ditarik dari jalur aktif dan bukan sistem permanen yang sudah diputuskan.
+- Sistem kultivasi permanen Qian setelah peristiwa itu masih dalam redesain. Arah yang sedang diuji adalah Sirkulasi Tanpa Pusat, sesuai `08-redesain-era8.md`.
 
 ### 4.2 Kondisi Setelah Kehancuran
 
-Kehancuran dantian menghilangkan pusat penyimpanan dan pengolahan qi yang sebelumnya ia gunakan. Cadangan qi yang tersimpan hilang atau tercerai, sirkulasi menjadi tidak stabil, dan pola Sirkulasi Tiga Arus yang lama kehilangan pusat kerjanya.
+Kehancuran dantian menghilangkan pusat penyimpanan dan pengolahan qi yang sebelumnya ia gunakan. Cadangan qi yang tersimpan hilang atau tercerai, sirkulasi menjadi tidak stabil, dan pola Sirkulasi Tiga Arus yang lama kehilangan pusat kerjanya. Cara Qian membangun kembali kemampuan kultivasi belum diputuskan; uraian rinci lama pada dokumen ini adalah arsip konsep, bukan kesinambungan aktif.
 
 Qian tidak langsung dapat berkultivasi atau menggunakan teknik lama. Pertama-tama ia harus menjaga agar kerusakan meridian tidak bertambah, memahami kondisi tubuhnya, dan menemukan cara baru mengolah serta menyimpan qi.
 
