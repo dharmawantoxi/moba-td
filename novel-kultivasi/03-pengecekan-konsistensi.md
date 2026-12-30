@@ -303,3 +303,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pekerjaan ini bukan tugas lapangan. Qian belum memperoleh izin Gu Shouyuan untuk tugas luar berisiko.
 - [ ] Tidak ada teknik baru, qi tempur, kemajuan kultivasi, atau pengungkapan Meridian Tiga Arus.
 - [ ] Audit pembacaan internal Bab 13 tercatat di `46-audit-pembacaan-prosa-era2-bab13.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 19. Pemeriksaan tambahan prosa Era 2 — Bab 14
+
+- [ ] Bab 14 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian mengikuti metode kultivasi dasar Lingjian yang diajarkan secara resmi; tidak ada metode rahasia atau metode pribadi baru.
+- [ ] Qian baru merasakan aliran qi sesaat dan mempertahankan bagian awal secara terbatas; ia belum menguasai putaran penuh.
+- [ ] Ketika tekanan tidak merata dan napas memendek, Qian berhenti. Tidak ada pemaksaan yang menghasilkan kemajuan instan.
+- [ ] Pengamatan terhadap napas, bahu, dan postur pengajar tidak memberinya pengetahuan tentang sirkulasi qi internal orang lain.
+- [ ] Ketidakstabilan aliran tidak didiagnosis sebagai Meridian Tiga Arus; struktur tersebut tetap belum dikenali.
+- [ ] Tidak ada qi tempur, pelepasan qi, teknik bernama, atau perubahan tingkat kultivasi.
+- [ ] Telapak kanan tetap dibalut dan tidak digunakan untuk latihan senjata atau menahan benturan.
+- [ ] Bahan pembantu kultivasi memiliki persediaan terbatas dan syarat penggunaan; Qian belum menerimanya.
+- [ ] Uji penggunaan pedang tetap menunggu izin tabib dan penilaian dasar berikutnya.
+- [ ] Audit pembacaan internal Bab 14 tercatat di `47-audit-pembacaan-prosa-era2-bab14.md`; nilai model bukan pengganti uji pembaca manusia.
