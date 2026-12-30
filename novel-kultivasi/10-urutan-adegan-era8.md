@@ -336,3 +336,16 @@ Potong atau gabungkan adegan jika:
 3. Apakah Gu Yan akan kembali sebagai tokoh penting atau hanya menjadi simpul konflik yang selesai di Yanshui? Jangan mempertahankannya jika kemunculan ulang tidak memperkuat cerita.
 4. Apa sumber catatan umum tentang napas dan meridian yang ditemukan Qian setelah Yanshui? Sumber itu tidak boleh menjadi manual lengkap atau mengungkap Meridian Tiga Arus.
 5. Bagaimana Qian memperoleh makanan, tempat istirahat, dan perawatan setelah gagal mendapatkan tanda lintas? Jawab melalui kebutuhan adegan, bukan menjadikannya arc pekerjaan rutin.
+
+
+## G. Rancangan penampilan tokoh konflik Yanshui
+
+Deskripsi berikut adalah rancangan visual kerja agar tokoh tidak muncul hanya sebagai nama atau fungsi plot. Penampilan dapat disesuaikan ketika naskah prosa ditulis, tetapi setiap tokoh harus memiliki ciri yang mudah dibedakan.
+
+- **Jia Mo:** laki-laki sekitar 35 tahun, tubuh ramping, rambut hitam disisir rapi ke belakang, cuping telinga kiri memiliki bekas sobekan kecil. Ia mengenakan jubah cokelat kusam dengan lapisan biru tua. Kuku jarinya selalu bersih meski bekerja di lingkungan pasar. Saat berbicara, ia jarang menatap lawan bicara terlalu lama dan lebih sering memperhatikan tangan atau barang yang dibawa orang.
+- **Gu Yan:** laki-laki sekitar 27 tahun, tubuh kurus berotot, rambut diikat rendah dengan kain biru pudar, bekas sayatan tipis di bawah pipi kanan, dan lengan kiri jubahnya pernah ditambal. Ia berdiri dengan berat tubuh sedikit bertumpu pada kaki belakang dan selalu memperhatikan pintu atau jalur keluar. Geraknya menunjukkan pengalaman bertarung, tetapi tidak berarti ia lebih kuat daripada Qian.
+- **Wen Shuqing:** laki-laki sekitar 29 tahun, tinggi dan bertubuh ramping, rambut diikat dengan pengikat giok sederhana, bekas luka pendek memotong ujung alis kiri. Jubahnya berkualitas baik tetapi bagian manset mulai aus. Ia berbicara terukur dan tidak meninggikan suara ketika berhadapan dengan pihak yang menentangnya.
+- **He Zhen:** laki-laki sekitar 58 tahun, bahu lebar dan lengan kanan lebih berotot akibat latihan tombak bertahun-tahun. Rambutnya telah banyak memutih dan dipotong pendek; ada bekas luka lama di sepanjang rahang bawah. Ia jarang bergerak tanpa alasan dan menuntut orang lain menjaga jarak ketika berbicara dengannya.
+- **Zhu Ke:** laki-laki sekitar 51 tahun, tubuh sedang dengan perut sedikit menonjol, kumis tipis yang mulai memutih, serta jari telunjuk kanan bernoda tinta. Ia memakai jubah berlapis warna abu-abu dan membawa papan catatan kecil. Ia menjaga tata cara bicara dan posisi duduk, terutama ketika ada pihak luar yang menyaksikan.
+
+Jangan menjelaskan seluruh ciri dalam satu paragraf biodata. Masukkan ciri yang terlihat melalui gerak, posisi, pakaian, dan kebiasaan saat tokoh pertama kali hadir. Hindari mengulang semua ciri pada setiap kemunculan.
