@@ -847,29 +847,7 @@ Ia meminta pelayan memanggil petugas Balai Urusan Dalam yang menangani laporan k
 
 * * *
 
-Petugas Balai Urusan Dalam datang ke Balai Pengajaran pada sore hari. Ia bernama Duan Rui, pria berusia sekitar lima puluh tahun dengan tubuh pendek, rambut tipis yang mulai memutih, dan noda tinta di jari telunjuk. Ia membawa laporan kecelakaan kereta batu serta catatan pemindahan kerja Qian.
-
-Gu mempersilakannya duduk.
-
-“Laporan menyebut Chen Qian mengubah penyangga tanpa izin,” kata Duan Rui. “Pengawas Ma Zhen menyatakan muatan jatuh karena perubahan itu.”
-
-“Apakah tali pengikat diperiksa?”
-
-“Tidak secara khusus. Kerusakan dicatat sebagai akibat jatuhnya sasaran batu.”
-
-“Kalau begitu, bagaimana laporan menyimpulkan perubahan penyangga sebagai penyebab?”
-
-Duan Rui membuka catatannya. “Itu keterangan pengawas.”
-
-Gu menggeser laporan instruktur halaman latihan ke hadapannya. “Dalam perkara lain, murid luar menyatakan pekerja itu mengganggu latihan. Instruktur yang bertugas menyebut pekerja tersebut sedang memindahkan perlengkapan atas perintah kerja. Saya ingin kedua kejadian diperiksa tanpa menganggap keterangan pengawas sebagai kesimpulan.”
-
-Duan Rui membaca laporan itu. “Apa hubungan kedua perkara?”
-
-“Pengawas yang sama. Pekerja yang sama. Dan ada laporan bahwa pengawas menggunakan kekerasan setelah pekerja tersebut mempertanyakan penyebab kerusakan.”
-
-Duan Rui menutup lembaran. “Saya dapat memeriksa kereta dan meminta keterangan pekerja yang berada di lokasi. Namun saya tidak bisa menjanjikan hasil tertentu.”
-
-“Saya tidak meminta kamu menjanjikan hasil.”
+Gu meminta petugas Balai Urusan Dalam, Duan Rui, memeriksa kereta dan meminta keterangan para pekerja. Duan Rui, pria berusia sekitar lima puluh tahun dengan tubuh pendek, rambut tipis yang mulai memutih, dan noda tinta di jari telunjuk, menerima laporan kecelakaan serta catatan pemindahan kerja Qian. Ia bersedia memeriksa bukti, tetapi tidak menjanjikan hasil tertentu.
 
 Pemeriksaan dilakukan di gudang pada pagi berikutnya. Gu tidak ikut datang. Ia hanya mengirim permintaan agar bagian tali yang masih terikat pada kereta tidak dibuang sebelum diperiksa.
 
@@ -929,29 +907,11 @@ Pekerja tua tidak menjawab. Ia mengangkat keranjang dan berjalan kembali ke guda
 
 Qian berdiri di dekat pintu. Ia mendengar ancaman itu, tetapi tidak mendekat. Ia tahu pekerja tua telah memilih berbicara atas kemauannya sendiri. Ia tidak ingin membuat lelaki itu harus membela dirinya lagi.
 
-Sore itu, Duan Rui membawa hasil pemeriksaan kepada Gu. Keausan tali tidak dapat ditentukan waktunya secara pasti. Namun, dua pekerja lain membenarkan bahwa peringatan tentang roda telah disampaikan sebelum kereta bergerak.
+Hasil pemeriksaan menunjukkan tali memang aus, tetapi waktunya tidak dapat dipastikan. Dua pekerja lain membenarkan bahwa peringatan tentang roda telah disampaikan sebelum kereta bergerak. Duan Rui mencatat bahwa Qian tetap mengubah penyangga tanpa izin, sementara Ma Zhen melanjutkan pekerjaan setelah menerima peringatan. Tidak ada bukti bahwa tindakan Qian merupakan satu-satunya penyebab kerusakan.
 
-“Ma Zhen tetap menyatakan Qian menyebabkan kerusakan,” kata Duan Rui. “Dan Qian memang mengubah penyangga tanpa izin.”
+Duan Rui menyerahkan catatan itu kepada Gu. “Saya hanya mencatat keterangan dan keadaan yang ditemukan. Keputusan mengenai hukuman dan status pekerja tetap berada pada pihak yang berwenang.”
 
-“Apakah kamu menemukan bukti bahwa perubahan itu satu-satunya penyebab?”
-
-“Tidak.”
-
-“Apakah ada dasar untuk menyatakan Ma Zhen mengabaikan peringatan?”
-
-“Ada keterangan saksi. Belum semua pekerja bersedia bicara.”
-
-Gu mengangguk. “Catat sesuai yang mereka katakan. Jangan menambah atau mengurangi.”
-
-Duan Rui berdiri. “Apa yang akan dilakukan Balai Pengajaran?”
-
-“Saya akan mengajukan agar Qian tidak dijatuhi hukuman atas kerusakan itu sebelum Dewan menilai hasil pemeriksaan. Soal status budaknya bukan keputusan saya.”
-
-“Pengawas Ma mungkin tidak akan menerima.”
-
-“Dia tidak perlu menerima. Dia harus mengikuti keputusan yang sah.”
-
-Duan Rui membawa laporan itu pergi.
+“Saya akan mengajukan agar Qian tidak dijatuhi hukuman atas kerusakan itu sebelum Dewan menilai hasil pemeriksaan,” kata Gu. “Soal status budaknya bukan keputusan saya.”
 
 Pada hari yang sama, Ma Zhen dipanggil oleh kepala Balai Urusan Dalam. Ia tidak dicopot dari jabatan dan tidak langsung dihukum. Namun ia diperintahkan menyerahkan pengawasan sementara atas kelompok pemindahan sampai pemeriksaan selesai. Ia juga dilarang memberi hukuman kepada saksi yang telah dimintai keterangan.
 
@@ -959,9 +919,7 @@ Ma Zhen keluar dari balai dengan wajah kaku.
 
 Seorang pekerja memberi tahu Qian bahwa Ma Zhen untuk sementara tidak lagi mengawasi kelompok pemindahan. Itu belum menjamin keselamatan para saksi, tetapi setidaknya Ma Zhen tak bisa langsung mengatur tugas dan hukuman mereka.
 
-Sore harinya, Gu membaca ulang catatan tentang Qian. Ia belum melihat seorang pendekar yang siap dilatih. Qian masih seorang budak dengan tubuh yang belum terlatih, tetapi ia berani mengambil keputusan saat orang lain ragu dan mampu menangkap perubahan gerak yang luput dari perhatian kebanyakan pekerja. Itu belum cukup untuk menjamin masa depannya. Namun, cukup untuk membuat Gu mempertimbangkan apakah Lingjian sebaiknya terus menahannya sebagai tenaga kerja.
 
-Gu belum mengajukan pembebasan. Ia terlebih dahulu meminta data masa kerja Qian, catatan pelanggaran, dan siapa yang memiliki kewenangan mengubah statusnya. Jika ia hendak mengajukan sesuatu kepada Dewan Tetua, ia harus tahu apa yang akan ditentang dan oleh siapa.
 
 
 ---
@@ -1138,7 +1096,17 @@ Pekerja tua menunggunya di luar gudang. Ia telah mendengar keputusan dari pekerj
 
 “Saya tahu.”
 
-Pekerja tua mengangguk, lalu kembali ke tempat kerjanya. Ia tetap budak Lingjian; pembebasan Qian tidak mengubah nasibnya.
+Qian berhenti sebelum berbalik. “He Shun.”
+
+Lelaki tua itu menoleh.
+
+“Saya akan mengingat siapa yang bersedia bicara.”
+
+“Jangan jadikan itu utang yang harus dibayar.”
+
+“Saya tidak mengatakan begitu.”
+
+He Shun mengangguk sekali, lalu kembali ke tempat kerjanya. Ia tetap budak Lingjian; pembebasan Qian tidak mengubah nasibnya.
 
 Qian menyimpan surat pembebasan di bagian dalam bajunya. Ia berjalan menuju ruang calon murid. Di sana, ia akan dinilai bukan sebagai pekerja yang mengangkat beban, melainkan sebagai seseorang yang mungkin layak mempelajari bela diri.
 
