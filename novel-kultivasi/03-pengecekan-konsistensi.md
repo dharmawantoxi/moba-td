@@ -349,3 +349,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian belum mendapat izin tugas luar dari Gu Shouyuan.
 - [ ] Tidak ada sirkulasi qi saat bergerak, qi tempur, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
 - [ ] Audit pembacaan internal Bab 16 tercatat di `49-audit-pembacaan-prosa-era2-bab16.md`; nilai model bukan pengganti uji pembaca manusia.
+
+## 22. Pemeriksaan tambahan prosa Era 2 — Bab 17
+
+- [ ] Bab 17 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Pendaftaran pengamatan menindaklanjuti pengumuman Bab 16; pendaftaran bukan penerimaan otomatis.
+- [ ] Han menguji calon pengamat dengan rangkaian gerak nyata dan kriteria yang jelas: catat kejadian, perubahan jarak, dan pisahkan dugaan tentang niat.
+- [ ] Qian membuat kesimpulan yang belum terbukti, menyadarinya, dan mengoreksi catatan; bakat pengamatan tidak dianggap sempurna.
+- [ ] Luo Peng dan Lin Yue memiliki cara mengamati serta kelemahan berbeda; jangan menjadikan mereka sekadar alat pujian atau koreksi pada kemunculan berikutnya.
+- [ ] Qian dipilih hanya untuk satu sesi lanjutan pencatatan perubahan jarak dan posisi; bukan kenaikan status, hak mengajar, atau izin tugas lapangan.
+- [ ] Lin Yue mencatat urutan gerak; pembagian tugas tidak membuat keduanya menguasai teknik.
+- [ ] Qian hanya mengamati dari luar garis latihan; tidak ikut benturan atau latihan berpasangan dengan senjata.
+- [ ] Telapak kanan tetap dalam pemulihan; tidak digunakan untuk menahan benturan atau latihan penuh.
+- [ ] Tidak ada qi tempur, sirkulasi qi saat bergerak, teknik bernama, pengungkapan Meridian Tiga Arus, atau kenaikan tingkat kultivasi.
+- [ ] Qian belum mendapat izin tugas luar dari Gu Shouyuan.
+- [ ] Audit pembacaan internal Bab 17 tercatat di `50-audit-pembacaan-prosa-era2-bab17.md`; nilai model bukan pengganti uji pembaca manusia.
