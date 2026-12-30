@@ -456,5 +456,5 @@ Era 6 memberi ruang untuk mempelajari Manual Inti secara sah dan membangun konfl
 - **Bab 322 — dantian hancur:** cadangan dan pusat pengolahan qi hilang permanen. Semua teknik yang membutuhkan pengumpulan, penyimpanan, atau pelepasan qi berhenti berfungsi secara normal. Tidak ada dantian kedua atau pemulihan instan.
 - **Bab 324–328 — pelarian:** Qian mengandalkan kekuatan tubuh yang tersisa, teknik pedang fisik, pijakan, medan, dan keputusan taktis. Ia tidak mengeluarkan tebasan qi, tidak memulihkan tenaga secara ajaib, dan tidak menang karena lawan mendadak lemah.
 - **Pedang Eksekusi:** pedang fisik perlengkapan hukuman Lingjian. Ia tidak memiliki kesadaran, tidak memilih Qian, dan tidak memulihkan kemampuan kultivasi. Qian merebutnya saat melarikan diri.
-- **Bab 330 — Xie San:** pertemuan pertama hanya memberi pertolongan untuk pendarahan dan petunjuk awal. Tidak ada teknik pascadantian yang langsung dikuasai. Pembangunan Jaringan Simpul Tiga Arus dimulai melalui proses panjang pada Era 8, Bab 331 dan seterusnya.
+- **Bab 330 — Xie San:** pertemuan pertama hanya memberi pertolongan untuk pendarahan dan petunjuk awal. Tidak ada teknik pascadantian yang langsung dikuasai. Pengembangan kemampuan kultivasi pascadantian masih dalam redesain; jangan menganggap Jaringan Simpul Tiga Arus sebagai sistem final.
 
