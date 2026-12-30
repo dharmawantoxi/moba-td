@@ -1,4 +1,4 @@
-# Audit Struktur Era 1–5 — Langit Kedua
+# Audit Lintas Era 1–7 dan Persiapan Era 8 — Langit Kedua
 
 **Status:** Era 1–5 (Bab 1–220) telah direvisi pada tingkat outline dan diselaraskan dengan Bible serta dokumen pendamping. Era 6–8 telah dipisahkan sebagai tahapan pascaturnamen agar pengkhianatan dan kebangkitan Qian memiliki ruang yang cukup. Naskah bab belum ditulis ulang. Audit ini tidak mengubah usia awal Qian, pembebasan pada Bab 35, posisi turnamen di Era 5, atau pengkhianatan pascaturnamen.
 
@@ -157,8 +157,8 @@ Pengkhianatan, pembunuhan Tetua Penjaga Manual, fitnah, penghancuran dantian, pe
 
 ### Keputusan revisi
 - **Era 6, Bab 221–260 — Pemenang di Dalam Sekte:** Qian menjalani hadiah Manual Inti, hubungan di Lingjian berubah, dan Luo Tian membangun kecemburuan serta mencari jalan memperoleh pengakuan. Tidak ada pencurian atau pembunuhan pada era ini.
-- **Era 7, Bab 261–320 — Pedang Eksekusi:** Luo Tian menyiapkan akses dan bantuan, mencuri Manual Inti, membunuh Tetua Penjaga Manual, menyusun fitnah dengan catatan akses Qian dan saksi palsu, lalu mendorong hukuman sekte. Dantian Qian dihancurkan permanen setelah proses tuduhan dan keputusan. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San setelah pelarian.
-- **Era 8, mulai Bab 321 — Pengembaraan dan Kebangkitan:** Qian menjaga meridian dan membangun Jaringan Simpul Tiga Arus melalui proses panjang. Devan tidak menyembuhkan atau memberi metode lengkap secara instan.
+- **Era 7, Bab 261–330 — Pedang Eksekusi:** Luo Tian menyiapkan akses dan bantuan, mencuri Manual Inti, membunuh Tetua Penjaga Manual, menyusun fitnah dengan catatan akses Qian dan saksi palsu, lalu mendorong hukuman sekte. Dantian Qian dihancurkan permanen setelah proses tuduhan dan keputusan. Qian melarikan diri dengan Pedang Eksekusi dan bertemu Xie San pada Bab 330 setelah pelarian.
+- **Era 8, mulai Bab 331 — Pengembaraan dan Kebangkitan:** Qian menjaga meridian dan membangun Jaringan Simpul Tiga Arus melalui proses panjang. Devan tidak menyembuhkan atau memberi metode lengkap secara instan.
 
 Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, motivasi, atau konsekuensi belum cukup. Nomor bab tidak boleh mengalahkan kebutuhan sebab-akibat cerita.
 
@@ -187,4 +187,43 @@ Rentang Era 6–8 adalah struktur kerja yang dapat diperpanjang bila adegan, mot
 - Jangan mengubah hadiah akses terbatas menjadi hak memiliki manual.
 - Jangan membuat Qian menyalin teknik eksklusif hanya dengan melihat atau membaca bagian yang tidak diizinkan.
 - Jangan membuat Pemimpin Sekte atau Gu Shouyuan mengetahui seluruh motif Luo Tian.
-- Jangan memaksa Era 7 mengikuti 60 bab bila pengkhianatan membutuhkan ruang lebih panjang.
+- Jangan memaksa Era 7 mengikuti 70 bab bila pengkhianatan membutuhkan ruang lebih panjang.
+
+
+## Audit Lintas Era 1–7 — Pemeriksaan Kontradiksi
+
+**Cakupan:** Bible, roadmap, panduan rupa tokoh, daftar konsistensi, sistem kultivasi, peta perkembangan teknik, serta catatan audit terdahulu. Pemeriksaan ini adalah audit kesinambungan dokumen perancangan; bukan klaim bahwa seluruh naskah prosa Bab 1–330 telah selesai dibaca atau direvisi. Naskah Bab 1 lama masih non-kanon dan harus ditulis ulang.
+
+### Kontradiksi dan ketertinggalan dokumen yang ditemukan
+
+1. **Daftar judul Era 1:** daftar pada dokumen konsistensi masih memakai judul versi lama (Bab 1 “Anak yang Tidak Memiliki Nama Keluarga” dan urutan judul lama), sedangkan roadmap revisi dimulai dengan “Jatah Makan”. Daftar konsistensi telah disamakan dengan roadmap.
+2. **Nomor penghancuran dantian:** Bible, panduan tokoh, dan catatan konsistensi memiliki kalimat lama yang menyatakan nomor belum ditetapkan. Kanon terbaru adalah Bab 322. Bible, panduan tokoh, sistem kultivasi, dan daftar konsistensi telah diselaraskan.
+3. **Pertemuan Xie San:** catatan lama menyebut nomor belum ditetapkan. Kanon terbaru adalah Bab 330; Era 8 dimulai Bab 331. Bible, README, dan daftar konsistensi telah diselaraskan.
+4. **Rentang Era 7 dan Era 8:** catatan audit lama masih menyebut Era 7 Bab 261–320 dan Era 8 Bab 321. Rentang yang berlaku adalah Era 7 Bab 261–330 dan Era 8 mulai Bab 331. Catatan audit telah diperbarui.
+5. **Panjang fase wuxia:** README lama menyebut ±1000 bab, bertentangan dengan Bible dan roadmap yang menempatkan transisi sekitar Bab 1500 atau sesudahnya. README telah diselaraskan dengan acuan sekitar Bab 1500+ yang fleksibel.
+6. **Sistem kultivasi:** beberapa ringkasan berpotensi mencampur sembilan lapis kultivasi wuxia dengan enam jenjang kematangan Jaringan Simpul. Keduanya adalah ukuran terpisah. Sistem inti tetap sembilan lapis umum dan enam jenjang jaringan pribadi Qian.
+7. **Tiga konsep meridian:** struktur bawaan Jaringan Meridian Tiga Arus, metode pra-penghancuran Sirkulasi Tiga Arus, dan sistem pascadantian Jaringan Simpul Tiga Arus harus dibedakan. Dokumen sistem dan checklist sudah memuat pembedaan ini; aturan tersebut dipertahankan.
+8. **Shen Qingyuan:** ia mewakili delegasi Yunjin melalui hubungan resmi Klan Shen dengan Yunjin, bukan delegasi terpisah. Ia tidak mati dalam turnamen; nasib kanonnya adalah mati dalam pengkhianatan/perang sekte pada masa berikutnya. Nomor dan penyebab rinci kematian belum ditetapkan.
+9. **Usia dan romance:** Qian mulai pada usia 14 tahun, sekitar 16 pada awal Era 4, dan mendekati 17 saat turnamen. Lama waktu dalam setiap bab belum dipetakan secara harian. Karena itu, usia dewasa harus dinyatakan secara eksplisit dalam naskah sebelum romance dimulai; jangan menghitung umur hanya dari nomor bab.
+
+### Pemeriksaan sebab-akibat dan batas kemampuan per era
+
+- **Era 1:** Qian tetap budak sampai Bab 35. Ia tidak mendapat pendidikan resmi sebelum bebas. Dasar awal berasal dari pekerja tua; pengamatan hanya memberi prinsip gerak yang tampak. Gejala meridian belum dikenali. Bab 1 versi naskah lama bukan kanon.
+- **Era 2:** Qian baru belajar ilmu pedang Lingjian setelah Bab 35. Kekalahan, cedera, misi luar, dan prototipe tiga langkah memiliki konsekuensi. Akhir Bab 75 hanya daftar awal seleksi.
+- **Era 3:** perjalanan Qinghe bukan misi luar pertamanya. Tiga Langkah Pemutus Irama diberi nama setelah kegagalan dan tetap eksperimental. Qian tidak mempelajari teknik eksklusif Batu Sela; petunjuk tabib tidak mengidentifikasi struktur meridiannya.
+- **Era 4:** konflik Changfeng berbeda dari konflik Qinghe. Teknik pribadi tetap prototipe; Qian belum menggunakan teknik Jaringan Simpul. Luo Tian belum memperhatikan Qian secara pribadi.
+- **Era 5:** turnamen Bab 181–220 memiliki 35 peserta, enam peserta peringkat terendah memainkan tiga pertandingan pendahuluan, dan Qian menjalani enam pertandingan. Luo baru memperhatikan Qian setelah final dan pengumuman hadiah pada Bab 220.
+- **Era 6:** akses Manual Inti sah, terbatas, dan diawasi. Luo membangun kecemburuan melalui jalur resmi yang gagal. Belum ada pencurian, pembunuhan, fitnah, atau penghancuran dantian.
+- **Era 7:** Luo memakai bantuan Zhao Wenliang dan Peng Lu dengan kewenangan yang terbatas; mereka tidak membuka ruang Manual Inti. Catatan utama dan salinan administrasi berbeda. Qian menyelidiki secara aktif. Pemimpin Sekte memilih melindungi putranya. Dantian hancur permanen pada Bab 322; pelarian Bab 324–328 tidak menggunakan qi; Xie San bertemu Qian pada Bab 330.
+
+### Risiko yang masih terbuka sebelum naskah ditulis
+
+- Outline Era 1–7 telah diperiksa sebagai rangkaian, tetapi belum semua bab prosa final. Setiap naskah harus diperiksa terhadap outline dan keadaan tokoh aktual.
+- Peta waktu usia Qian dan durasi perjalanan belum rinci. Buat catatan waktu saat naskah mulai menetapkan musim, bulan, perjalanan, pemulihan, atau ulang tahun.
+- Mekanisme pembentukan 18 simpul perlu dibangun dalam cerita secara bertahap; angka 18 adalah susunan dasar jangka panjang, bukan target yang harus selesai dalam Era 8 awal.
+- Pengetahuan Devan, Shen Yao, tabib/ahli meridian, dan catatan kuno harus memiliki batas serta sumber yang berbeda. Tidak satu pun boleh memberi jawaban lengkap.
+- Era 8 belum memiliki outline bab rinci sebelum revisi ini. Rancang pembukaan dengan urutan: bertahan hidup → stabilisasi luka dan meridian → perlindungan dari pengejar → pemahaman batas dantian → percobaan awal yang gagal → pencarian sumber pengetahuan dan tempat aman. Jangan langsung membentuk Jaringan Simpul.
+
+### Gerbang persetujuan untuk Era 8
+
+Era 8 hanya boleh bergerak ke pembentukan simpul pertama setelah Qian dapat bertahan tanpa perawatan darurat, meridiannya cukup stabil untuk menerima percobaan, dan ia memperoleh prinsip awal dari lebih dari satu sumber yang dapat dibandingkan. Xie San memberi petunjuk, bukan manual; tabib menjelaskan kondisi tubuh, bukan teknik kultivasi lengkap; Qian tetap melakukan eksperimen dan menanggung akibatnya.
