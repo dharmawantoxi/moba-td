@@ -391,7 +391,7 @@ Ketika keluar, ia menemukan seorang pekerja menunggu di dekat pintu. Lelaki itu 
 
 "Pekerja yang di sisi kiri hanya memar. Deng Shun juga kembali bekerja."
 
-Qian melihat ke arah halaman. "Dengan lututnya?"
+Qian menoleh ke arah halaman. "Dengan lututnya?"
 
 Lelaki itu mengangkat bahu. "Tanyakan sendiri."
 
@@ -461,7 +461,7 @@ Qian tidak menambahkan bahwa Deng belum menyatakan bersedia memberi keterangan. 
 
 Petugas menutup catatan sementara. "Saya akan meminta keterangan Deng Shun secara terpisah. Jika ada perbedaan, pemeriksaan dilanjutkan."
 
-Ma Zhen mengetuk tongkatnya ke lantai.
+Ma Zhen menatap Qian.
 
 "Anak ini sudah membuat kerusakan, sekarang dia ingin menyeret pekerja lain."
 
@@ -537,7 +537,7 @@ Qian melihat kaki kanan Deng yang diluruskan. Deng menghaluskan kayu sambil meng
 
 "Kalau saya diam, saya yang akan menanggung kerusakan."
 
-Deng mengangguk pelan. "Benar. Kamu memilih menyelamatkan diri."
+Deng mengangguk pelan. "Benar. Kamu memilih menyelamatkan diri sendiri."
 
 Qian tidak membantah.
 
@@ -716,7 +716,7 @@ Lelaki itu langsung menggeleng. "Tidak."
 
 "Namaku tidak perlu disebut agar Ma Zhen tahu siapa yang mengikat tanda itu. Aku tidak mau kehilangan pekerjaan."
 
-Ia menyimpan keterangan itu dan tidak meminta lebih.
+Qian menyimpan keterangan itu tanpa meminta pekerja tersebut memberi lebih banyak.
 
 "Potongan ubi itu tetap milikmu," katanya.
 
@@ -760,7 +760,7 @@ Deng menarik simpul sampai rapat, lalu memotong sisa tali dengan pisau kecil. "A
 
 "Bagus."
 
-Qian mengusap ujung balutan di telapak kanannya. Ia ingin menjelaskan bahwa ia hanya membutuhkan keterangan tentang perintah Ma Zhen, tetapi ia tahu penjelasan itu tidak mengubah cara Deng diperlakukan.
+Qian mengusap ujung balutan di telapak kanannya. Ia ingin menjelaskan bahwa ia hanya membutuhkan keterangan tentang perintah Ma Zhen. Namun, penjelasan itu tidak akan mengubah cara Deng diperlakukan.
 
 Deng mengangkat keranjang dan mengujinya dengan satu tangan. "Pengurus gudang belum memberi jawaban tentang penempatanku."
 
@@ -925,7 +925,7 @@ Pekerja itu memandang tanda tersebut. "Biasanya."
 
 "Aku tidak tahu."
 
-Qian memperhatikan wajahnya. Lelaki itu tidak terlihat ingin membantu, tetapi juga tidak berusaha menyangkal tanda tersebut.
+Lelaki itu tidak menawarkan bantuan, tetapi juga tidak menyangkal keberadaan tanda tersebut.
 
 "Kalau saya membawa potongan ini kepada petugas, apakah Anda akan mengatakan bahwa tanda itu sudah ada?"
 
@@ -935,7 +935,7 @@ Qian memperhatikan wajahnya. Lelaki itu tidak terlihat ingin membantu, tetapi ju
 
 "Aku melihat tanda pada tali yang sudah rusak. Aku tidak melihat kapan tanda itu dibuat."
 
-Ia menerima batas keterangan itu. Jawaban tersebut tidak memberi lebih banyak daripada yang benar-benar diketahui lelaki itu.
+Qian tidak meminta pekerja itu memberi keterangan lebih jauh. Lelaki itu hanya melihat tanda tersebut setelah tali rusak; ia tidak tahu kapan tanda itu dibuat.
 
 Ia membawa potongan tali ke meja petugas Balai Urusan Dalam. Petugas yang sama dari hari sebelumnya sedang memeriksa daftar perlengkapan. Qian meletakkan tali di hadapannya.
 
@@ -1473,7 +1473,7 @@ Deng berdiri perlahan. Ia menempatkan kedua kaki selebar bahu, lalu sedikit mene
 
 "Ini bukan jurus," katanya. "Hanya cara berdiri agar beban tidak jatuh ke satu bagian tubuh."
 
-Qian mencoba menirukan gerakan pinggang itu sambil duduk. Gerakan pinggang membuat rusuknya sakit.
+Qian mencoba menirukan gerakan pinggang itu sambil duduk. Gerakan itu membuat rusuknya sakit.
 
 "Jangan lakukan sekarang," kata Deng. "Kamu belum pulih."
 
