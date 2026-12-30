@@ -291,3 +291,22 @@ Lu Wenxiu mengelola Paviliun Nadi Bening, klinik kecil di Qingshi. Ia berpengala
 **Laki-laki sekitar tiga puluh dua tahun, bertubuh ramping, memiliki bekas luka melintang di leher, dan menggunakan tombak kait.**
 
 Huo Cheng memimpin kelompok pemalak kecil yang menguasai sebagian jalur distribusi obat di sekitar Qingshi. Ia menggunakan tombak kait dan penguatan qi sederhana untuk mengendalikan jarak. Ia bukan tokoh besar Jianghu atau anggota jaringan Luo Tian. Motivasinya adalah menguasai jalur barang dan memaksa pedagang membayar. Ia mengalahkan Qian dalam bentrokan langsung karena Qian belum memiliki qi, tetapi dapat dipukul mundur melalui taktik dan medan. Konfliknya berakhir sebagai ancaman lokal, bukan musuh utama novel.
+
+
+## Ma Lianyu — Pengelola Karavan Yanshi
+
+**Perempuan sekitar tiga puluh empat tahun, bertubuh tegap, kulit kecokelatan, dan rambut dikepang dengan tusuk perunggu.**
+
+Ma Lianyu mengelola karavan yang mengangkut perkakas dan bahan tambang melalui jalur Yanshi. Ia tegas menghitung upah, kerugian, dan risiko perjalanan. Ia bukan pendekar besar dan tidak memiliki hubungan dengan Lingjian atau jaringan Luo Tian. Ia mempekerjakan Qian karena membutuhkan pengawal tambahan, bukan karena mengetahui masa lalunya. Setelah muatan rusak, ia membayar sesuai kontrak dan menolak bonus yang tidak terpenuhi.
+
+## Wei Shun — Pengawal Karavan
+
+**Laki-laki sekitar dua puluh sembilan tahun, tinggi dan kurus, dengan satu gigi seri atas tanggal; ia menggunakan dua kait pendek.**
+
+Wei Shun adalah pengawal karavan berpengalaman menjaga gerobak dan melawan perampok. Ia tidak memiliki hubungan dengan sekte besar. Ia meragukan Qian karena tidak merasakan qi darinya, tetapi kemudian mengakui kecermatan Qian membaca medan. Ia membantu Qian keluar dari serangan Guo Biao, namun bukan murid, sahabat tetap, atau pengikutnya.
+
+## Guo Biao — Pemimpin Perampas Jalur Yanshi
+
+**Laki-laki sekitar empat puluh satu tahun, bahu lebar, jari kelingking kiri hilang, dan menggunakan golok kait.**
+
+Guo Biao memimpin kelompok perampas yang mengincar karavan di jalur Yanshi. Ia menggunakan tenaga dalam untuk memperkuat tarikan dan benturan senjata, tetapi bukan tokoh besar Jianghu atau bagian dari konspirasi Luo Tian. Ia mengalahkan Qian dalam bentrokan langsung karena perbedaan tenaga dan pengalaman. Ia mundur ketika medan dan susunan karavan membuat risiko kehilangan anak buah lebih besar daripada hasil rampasan.
