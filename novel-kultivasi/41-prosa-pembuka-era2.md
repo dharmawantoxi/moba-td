@@ -5024,3 +5024,146 @@ Untuk pertama kalinya, pemeriksaan mereka tidak berakhir dengan daftar keadaan y
 Peti ketiga dan lembar harian tetap belum ditemukan. Hubungan keduanya dengan pos penghubung juga belum terbukti.
 
 Namun, kini kelompok tahu kepada siapa pertanyaan berikutnya harus diajukan.
+
+
+## Bab 33 — Catatan yang Tertinggal
+
+Pagi berikutnya, Zhou Liang memastikan sekali lagi bahwa gerobak dan muatan tetap berada dalam penjagaan Wei Shun. Mereka tidak membawa barang apa pun selain bekal pribadi, peta, dan catatan pemeriksaan. Kantor jalur berada di sisi selatan pasar, sehingga perjalanan dari rumah singgah tidak memerlukan gerobak.
+
+Qian berjalan di belakang Fang Jichuan. Buku catatannya terselip di sisi kiri ikat pinggang. Sejak bangun, pangkal ibu jari kanannya terasa kaku. Ia tidak mencoba menggerakkan jari itu berulang kali. Catatan yang perlu dibawa sudah disalin malam sebelumnya.
+
+Pasar mulai ramai ketika mereka tiba. Beberapa pedagang sedang menurunkan keranjang, sementara seorang pengangkut mendorong gerobak kosong melewati jalan utama. Bangunan kantor jalur berdiri di antara gudang kain dan tempat penimbangan. Papan namanya kusam, tetapi huruf-hurufnya masih terbaca.
+
+Di dalam, dua meja panjang dipisahkan oleh rak-rak berisi gulungan dokumen. Seorang pria kurus sedang mengikat bundel kertas dengan tali. Rambutnya dipotong pendek, ada bekas luka tipis melintasi alis kiri, dan noda tinta memanjang di lengan bajunya. Ia berhenti ketika Zhou menyebut nama Balai Tugas Lingjian.
+
+“Untuk urusan penugasan pos, sampaikan kepada petugas pencatatan,” katanya. “Saya Lu Wen.”
+
+Zhou memperkenalkan kelompok dan menjelaskan bahwa mereka memeriksa jalur pengiriman serta Pos Penghubung Beili. Ia tidak langsung menuduh adanya kelalaian. Ia menunjukkan peta, lalu menyampaikan bahwa kelompok menemukan bangunan tanpa petugas saat tiba, papan arah tidak terpasang, dan beberapa bagian bangunan tampak rusak.
+
+Lu Wen mengulurkan tangan meminta catatan. Zhou menyerahkan salinan Qian, tetapi tetap menyimpan peta.
+
+“Dari mana nama Guo Liang ini?” tanya Lu Wen setelah membaca halaman pertama.
+
+“Dari buku pembagian jaga dan persediaan dusun. Ia tercatat menerima kunci utama dua belas hari lalu. Tidak ada catatan serah terima berikutnya di buku yang diperlihatkan kepada kami.”
+
+Lu Wen mengangguk kecil. “Buku dusun memang tidak selalu memuat perubahan yang dicatat di sini. Tunggu sebentar.”
+
+Ia mengambil sebuah gulungan dari rak bagian bawah. Tali pengikatnya lebih baru daripada gulungan lain. Setelah membuka lembar demi lembar, ia berhenti pada daftar penugasan pos di wilayah utara.
+
+“Guo Liang mendapat giliran awal selama lima hari,” katanya. “Pada hari kelima, ia mengembalikan kunci ke kantor ini. Ada tanda penerimaan.”
+
+Fang mencondongkan badan untuk melihat, tetapi tidak menyentuh dokumen. “Jadi ia tidak memegang kunci setelah masa tugas awal?”
+
+“Menurut catatan kantor, benar. Setelah itu kunci diberikan kepada Han Yao.”
+
+“Apakah Han Yao petugas berikutnya?”
+
+“Petugas penghubung pengganti. Ia bukan warga dusun.” Lu Wen menggeser gulungan agar Zhou dapat membaca tanggal dan tanda tangan. “Penerimaan kunci tercatat pada hari yang sama.”
+
+Zhou membandingkan tanggal tersebut dengan salinan yang dibuat Qian. “Mengapa perubahan ini tidak tercatat di buku dusun?”
+
+“Pengiriman salinan jadwal ke dusun dilakukan bersama kiriman persediaan. Catatan ini menunjukkan salinannya disiapkan, tetapi tidak ada tanda bahwa lembar itu sudah diterima.” Lu Wen membuka bundel lain dan mencari nomor pengiriman. “Bisa jadi belum dibawa. Saya tidak dapat memastikan dari daftar ini.”
+
+Qian menuliskan dua hal secara terpisah: pengembalian kunci oleh Guo Liang ke kantor jalur, dan penerimaan kunci oleh Han Yao. Ia menambahkan bahwa keduanya bersumber dari daftar kantor, bukan dari keterangan warga.
+
+“Apakah Han Yao masih bertugas?” tanya Zhou.
+
+Lu Wen memeriksa lembar berikutnya. “Tidak. Ia mengajukan izin pulang karena ayahnya sakit. Permohonan itu disetujui tiga hari lalu. Tetapi pengganti berikutnya belum tercatat menerima kunci.”
+
+“Siapa yang seharusnya menggantikannya?”
+
+“Nama yang diajukan adalah Ren Kai. Ia bertugas di pos selatan dan dijadwalkan pindah ke Beili.” Lu Wen memeriksa bagian bawah halaman. “Ada catatan bahwa ia belum berangkat karena menunggu pengiriman bahan perbaikan.”
+
+Fang bertanya, “Apakah itu berarti pos tidak memiliki petugas selama tiga hari terakhir?”
+
+“Tidak bisa disimpulkan begitu. Ren Kai belum menerima kunci, tetapi mungkin ada petugas lain yang diperintahkan sementara. Saya harus memeriksa lembar perintah harian.”
+
+Lu Wen mencari bundel kedua. Beberapa lembar terlipat dan ujungnya mulai rapuh. Ia memeriksanya satu per satu, kemudian menggeleng.
+
+“Perintah sementara untuk Beili tidak ada di sini. Jika dibuat, salinannya mungkin masih berada di meja kepala kantor atau belum dikembalikan.”
+
+“Apakah kepala kantor ada?” tanya Zhou.
+
+“Sedang memeriksa gudang bahan di sebelah timur. Saya bisa menyampaikan bahwa kalian datang, tetapi ia mungkin baru kembali menjelang siang.”
+
+Zhou tidak meminta Lu Wen meninggalkan pekerjaannya untuk mencari kepala kantor. Ia melanjutkan pemeriksaan pada catatan perawatan.
+
+Lu Wen mengambil buku berukuran lebih kecil. “Tentang papan arah, ada permintaan penggantian yang masuk sembilan hari lalu. Papan lama dilaporkan hilang dari persimpangan utara. Permintaan itu belum selesai.”
+
+“Siapa yang melaporkannya?” tanya Fang.
+
+“Petugas jalur bernama Han Yao. Ia menulis bahwa papan tidak ditemukan di tempat pemasangan. Tidak ada keterangan apakah papan patah, dicabut, atau terbawa.”
+
+“Apakah papan baru sudah dibuat?”
+
+“Belum. Bagian pertukangan menerima permintaan, tetapi bahan untuk papan berukuran itu belum dikirim. Ada dua pekerjaan lain yang lebih dahulu menggunakan kayu kering.”
+
+Zhou mencatat tanggal laporan. “Apakah ada perkiraan kapan papan baru dipasang?”
+
+Lu Wen menggeleng. “Saya tidak berwenang menjanjikan tanggal. Kalau bahan tersedia, bagian pertukangan dapat mengerjakannya. Setelah itu, petugas jalur harus memasangnya.”
+
+“Apakah laporan itu menyebut kerusakan atap atau dinding Pos Penghubung Beili?”
+
+Lu Wen menelusuri halaman lain. “Tidak ada laporan kerusakan bangunan dari Han Yao. Hanya papan arah.”
+
+“Berarti keadaan atap dan dinding yang kami lihat belum pernah dilaporkan melalui catatan ini,” kata Luo Peng.
+
+“Belum tentu,” jawab Lu Wen. “Saya hanya dapat mengatakan bahwa tidak ada laporan tersebut di buku yang saya pegang. Laporan bisa disampaikan melalui jalur lain atau belum sampai ke meja pencatatan.”
+
+Fang mengangguk. “Kami akan mencatat batas itu.”
+
+Zhou meminta salinan atau izin menyalin bagian yang berhubungan dengan pergantian kunci dan permintaan papan. Lu Wen memeriksa permintaan tersebut, lalu mengizinkan mereka menyalin tanggal, nama petugas, dan status pekerjaan. Ia tidak mengizinkan seluruh halaman dibawa keluar karena memuat penugasan pos lain.
+
+Qian menyalin dengan tangan kiri. Ia menjaga jarak antara dua catatan agar pengembalian kunci Guo Liang tidak tercampur dengan penerimaan kunci Han Yao. Ketika jari kanannya terasa tertarik, ia berhenti. Kali ini ia tidak mencoba menyelesaikan seluruh halaman sekaligus.
+
+Fang memeriksa salinan itu. “Tanggalnya sudah benar. Bagian ini tulis bahwa jadwal pengganti belum memiliki tanda penerimaan, bukan bahwa tidak ada orang yang datang.”
+
+Qian memperbaiki kalimatnya.
+
+Lu Wen memperhatikan koreksi tersebut. “Kalian tidak sedang mencari satu orang untuk disalahkan?”
+
+“Kami sedang memeriksa jalur dan catatan tugas,” jawab Zhou. “Kalau ada kelalaian, kami perlu tahu di bagian mana. Kalau catatannya tidak lengkap, itu juga harus dilaporkan sebagai keterbatasan.”
+
+Lu Wen mengikat kembali gulungan daftar penugasan. “Kalau begitu, kalian perlu berbicara dengan kepala kantor. Ia yang dapat memastikan apakah ada perintah sementara untuk Beili.”
+
+“Apakah kami bisa menemuinya hari ini?”
+
+“Saya akan menyampaikan kedatangan kalian. Namun, jangan menunggu di sini jika kalian memiliki pemeriksaan lain. Kepala kantor biasanya kembali sebelum tengah hari.”
+
+Zhou meminta Lu Wen mencatat bahwa kelompok Lingjian datang untuk meminta pemeriksaan catatan penugasan dan perawatan Pos Penghubung Beili. Ia juga menyebut bahwa mereka belum meminta kantor mengirim petugas atau bahan. Mereka hanya memerlukan kepastian mengenai catatan yang belum ditemukan.
+
+Setelah urusan itu selesai, kelompok keluar dari kantor. Pasar semakin padat. Zhou mengajak mereka berhenti di sisi jalan yang tidak menghalangi orang lewat.
+
+“Sekarang kita tahu Guo Liang mengembalikan kunci,” katanya. “Jadi dugaan bahwa ia meninggalkan tugas tidak berdasar. Han Yao menerima kunci setelahnya, lalu mengajukan izin pulang. Penggantinya belum tercatat menerima kunci.”
+
+“Namun, kita belum tahu apakah ada perintah sementara,” kata Fang.
+
+“Dan papan arah memang sudah dilaporkan hilang sembilan hari lalu,” tambah Luo Peng. “Tetapi belum diganti karena bahan belum tersedia.”
+
+Zhou mengangguk. “Itu menjelaskan mengapa papan belum ada, tetapi tidak menjelaskan bagaimana papan itu hilang. Kita juga belum tahu siapa yang bertanggung jawab sementara atas pos.”
+
+Qian membaca kembali catatannya. Pemeriksaan hari itu telah menghapus satu dugaan yang semula tampak mungkin: Guo Liang bukan orang yang terakhir memegang kunci menurut catatan kantor. Namun, pergantian berikutnya belum jelas. Hilangnya papan juga memiliki laporan resmi, tetapi penyebabnya tidak diketahui.
+
+“Apakah kita perlu kembali ke pos?” tanya Qian.
+
+“Belum,” jawab Zhou. “Kita menunggu keterangan kepala kantor tentang perintah sementara. Kalau ia tidak dapat memastikan, kita laporkan bahwa rantai penugasan belum lengkap. Kembali ke bangunan tidak akan menjawab siapa yang menerima perintah.”
+
+Fang menunjuk catatan perawatan. “Kita juga perlu memastikan apakah laporan papan arah sudah diteruskan ke bagian pertukangan. Jangan sampai kita menganggap pekerjaan tertunda padahal sudah diproses di tempat lain.”
+
+Zhou setuju. Ia meminta Qian menambahkan pertanyaan itu ke daftar untuk kepala kantor, bukan menuliskannya sebagai temuan.
+
+Mereka kembali ke rumah singgah menjelang tengah hari. Wei Shun melaporkan bahwa gerobak tetap aman. Tidak ada kabar dari Balai Tugas dan tidak ada petugas yang datang mencari kelompok.
+
+Zhou memutuskan mereka akan menunggu sampai kepala kantor jalur dapat ditemui. Jika keterangan itu tidak diperoleh hari ini, ia akan mengirim laporan sementara melalui jalur resmi dan meminta petunjuk lanjutan. Kelompok tidak akan menahan pemeriksaan tanpa batas hanya untuk menunggu satu orang.
+
+Qian menata ulang catatannya di atas meja. Ia membuat tiga bagian: pengamatan langsung di pos, keterangan dari dusun, dan catatan kantor jalur. Di bagian terakhir, ia menuliskan bahwa Guo Liang telah mengembalikan kunci, Han Yao menerimanya, lalu mengajukan izin pulang. Nama Ren Kai tercantum sebagai calon pengganti, tetapi belum ada tanda penerimaan kunci.
+
+Ia menambahkan satu catatan lagi: papan arah dilaporkan hilang sembilan hari lalu dan penggantinya belum dibuat karena bahan belum tersedia. Penyebab hilangnya papan belum diketahui.
+
+Pangkal ibu jarinya terasa kaku ketika ia selesai. Qian menutup buku dan meletakkannya di meja, tidak memaksakan diri menyalin ulang bagian yang sudah terbaca.
+
+Peti ketiga dan lembar harian masih belum ditemukan. Pemeriksaan pos penghubung juga belum menjelaskan keberadaan keduanya.
+
+Namun, satu hal telah berubah. Kelompok tidak lagi mencari Guo Liang sebagai orang yang mungkin meninggalkan pos. Mereka kini harus memastikan siapa yang memegang tanggung jawab setelah Han Yao mengajukan izin, dan apakah laporan papan arah benar-benar diteruskan untuk ditangani.
+
+Jawabannya berada pada kepala kantor jalur, bukan pada bangunan kosong di punggung bukit.
