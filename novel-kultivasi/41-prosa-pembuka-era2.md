@@ -979,3 +979,170 @@ Ia tidak tahu apakah latihan itu akan berhasil.
 
 Kali ini, ia tidak ingin menebak hasilnya sebelum mencobanya.
 
+## Bab 12 — Jarak yang Berubah
+
+Tang datang setelah latihan kelompok selesai, tetapi tidak langsung menghampiri Qian.
+
+Ia lebih dahulu mengembalikan pedang kayu ke rak, membersihkan debu dari lengan jubah, lalu berbicara singkat dengan seorang murid yang sedang menghitung perlengkapan. Qian menunggu di dekat garis arang yang dibuatnya kemarin. Ia tidak memanggil Tang untuk mempercepat urusan.
+
+Ketika Tang akhirnya datang, ia membawa dua batang kayu pendek. Keduanya bukan senjata latihan, hanya penanda batas.
+
+“Kita lakukan di sisi halaman ini,” katanya. “Tidak mengganggu kelompok lain.”
+
+Qian melihat dua batang kayu itu. “Untuk menandai jarak?”
+
+“Untuk menandai tempat kita mulai. Kalau kamu bergerak terlalu jauh, kita berhenti dan mengulang dari awal.”
+
+Tang menancapkan satu batang di tanah, lalu meletakkan yang lain beberapa langkah di depannya. Ia berdiri di dekat penanda pertama.
+
+“Pengajar Han mengatakan latihanmu tanpa kontak. Aku tidak akan menyerang atau menyentuhmu. Aku hanya bergerak mendekat, menjauh, atau mengubah arah. Kamu harus menjaga jarak tanpa keluar dari batas yang disepakati.”
+
+Qian mengangguk. “Aku akan mencoba membaca langkahmu.”
+
+“Jangan hanya membaca. Bergeraklah ketika perlu. Kalau kamu terus menunggu, aku bisa sampai di depanmu tanpa kamu sempat mengubah pijakan.”
+
+Tang menunjuk tanah di antara kedua penanda. “Kita berhenti jika salah satu kehilangan keseimbangan. Tidak ada yang perlu membuktikan apa pun.”
+
+Qian berdiri menghadapnya. Kaki kirinya sedikit di depan, sementara kaki kanan berada di belakang dengan jarak yang cukup untuk berpindah. Ia berusaha mengingat koreksi Han: jangan mengunci lutut, jangan condong terlalu jauh, dan jangan memindahkan berat tubuh sebelum pijakan siap.
+
+“Mulai?” tanya Tang.
+
+“Mulai.”
+
+Tang tidak segera bergerak. Ia berdiri beberapa saat, kemudian menggeser kaki depan setengah langkah.
+
+Qian menunggu.
+
+Tang menggeser kaki belakang, lalu maju satu langkah penuh. Qian memindahkan kaki kirinya ke samping dan mundur sedikit. Jarak di antara mereka tetap terjaga.
+
+“Bagus,” kata Tang. “Sekali lagi.”
+
+Mereka kembali ke penanda awal.
+
+Kali ini Tang menggerakkan bahu lebih dahulu. Kakinya belum berpindah. Qian melihat perubahan itu dan hampir menggeser tubuh, tetapi menahan gerakan. Baru setelah telapak kaki Tang menekan tanah, Qian memindahkan pijakannya.
+
+Tang berhenti sebelum mencapai batas.
+
+“Kamu menunggu lebih lama.”
+
+“Bahu bergerak, tetapi kakimu belum menentukan arah.”
+
+“Benar. Tapi jangan menganggapnya selalu begitu. Ada orang yang sengaja menggerakkan kaki tanpa memindahkan berat tubuh.”
+
+Tang mengubah posisi. Ia tidak menjelaskan gerakan berikutnya.
+
+Pada percobaan ketiga, ia maju cepat dengan dua langkah pendek. Qian terlambat menggeser kaki. Tang sudah mendekat sebelum Qian selesai memindahkan berat tubuh. Qian mundur terlalu jauh untuk memulihkan jarak, tumitnya menyentuh garis batas, dan tubuhnya condong ke belakang.
+
+Tang segera berhenti.
+
+“Jangan lanjutkan.”
+
+Qian menahan diri agar tidak melangkah lagi. Ia merendahkan pusat tubuh dan mengembalikan kaki belakang ke tanah. Keseimbangannya pulih, tetapi jarak di antara mereka kini terlalu lebar.
+
+“Aku terlambat,” katanya.
+
+“Kamu terlambat pada langkah pertama. Setelah itu kamu mencoba mengganti keterlambatan dengan mundur sejauh mungkin.” Tang menunjuk bekas tumit Qian di dekat garis. “Kalau tadi ada dinding di belakangmu, kamu tidak punya ruang untuk itu.”
+
+Qian melihat garis tersebut. Ia mengira mundur akan mengembalikan jarak, tetapi gerakannya justru membuat tubuhnya kehilangan tumpuan.
+
+“Aku melihat langkah keduamu, tetapi tidak memperhitungkan langkah pertama.”
+
+“Kamu melihatnya. Namun, kamu masih menunggu sampai seluruh gerakan terlihat jelas.” Tang mengambil salah satu penanda dan menggesernya sedikit. “Dalam latihan ini, kita bisa berhenti. Dalam pertarungan, orang lain tidak akan menunggu sampai kamu selesai memahami.”
+
+Qian tidak membantah. Ia mengatur kembali jarak kaki.
+
+Tang memeriksa posisi penanda. “Kita lanjut dua kali lagi. Setelah itu aku harus pergi. Ada urusan di tempat penyimpanan.”
+
+Qian mengangguk. Ia tidak meminta tambahan waktu.
+
+Mereka kembali ke posisi awal. Tang bergerak mendekat, tetapi kali ini ia berhenti di tengah langkah. Kaki depannya menapak, sementara berat tubuh tetap berada di belakang. Bahunya sedikit berputar seolah hendak mengubah arah.
+
+Qian menggeser kaki ke kiri.
+
+Tang tidak meneruskan gerakan. Ia justru menarik kaki depan dan mundur.
+
+Pijakan Qian sudah telanjur berpindah. Ia berusaha mengembalikan tubuh ke tengah, tetapi jarak kedua kakinya terlalu lebar. Lutut kirinya menekuk berlebihan dan ia harus mengangkat tumit kanan untuk mencegah tubuh jatuh.
+
+Tang mengangkat tangan.
+
+“Berhenti.”
+
+Qian kembali berdiri tegak. “Itu gerakan pancingan.”
+
+“Bisa disebut begitu. Tetapi aku tidak sedang menguji apakah kamu tahu namanya. Aku ingin melihat apakah kamu dapat menjaga pijakan ketika gerakan yang kamu baca ternyata tidak diteruskan.”
+
+Qian memandang posisi kaki Tang. “Aku mengira putaran bahumu akan diikuti perpindahan berat.”
+
+“Aku memang memutar bahu. Namun, kakiku belum berpindah. Kamu menganggap gerakan yang pernah kamu lihat akan berlanjut dengan urutan yang sama.”
+
+Qian menunduk melihat tanah. Ia telah menghafal beberapa tanda dari latihan sebelumnya: bahu, pinggang, tumit, lalu perpindahan berat. Ia menggunakan urutan itu seperti aturan tetap. Padahal, orang di hadapannya dapat mengubah urutan tersebut.
+
+Tang menancapkan kembali penanda yang bergeser.
+
+“Sekarang percobaan terakhir. Aku akan bergerak dengan cara yang berbeda. Jangan mengejar setiap perubahan. Jaga agar kakimu tetap bisa berhenti.”
+
+Mereka mengambil posisi.
+
+Tang memulai dengan langkah kecil ke kanan. Qian tidak segera bergerak. Ia menjaga jarak, menunggu sampai kaki belakang Tang ikut berpindah dan tubuhnya benar-benar bergerak ke arah itu. Ketika perubahan berat terlihat, Qian menggeser kaki kiri ke samping, tidak terlalu jauh, lalu menempatkan kaki kanan untuk menjaga tumpuan.
+
+Tang maju satu langkah lagi.
+
+Qian tidak mundur lurus. Ia memiringkan posisi tubuh sedikit, menjaga jarak tanpa membelakangi Tang. Gerakannya tidak cepat, tetapi kali ini ia tidak kehilangan keseimbangan.
+
+Tang berhenti.
+
+“Cukup.”
+
+Qian masih mempertahankan posisi. Ia menunggu sampai Tang benar-benar mundur sebelum mengendurkan lutut.
+
+“Apa yang berbeda?” tanya Tang.
+
+“Aku tidak bergerak ketika bahumu berubah. Aku menunggu sampai berat tubuhmu ikut berpindah.”
+
+“Itu membantu kali ini.”
+
+“Namun, kalau kamu mengubah langkah setelahnya, aku mungkin terlambat lagi.”
+
+Tang mengangguk. “Mungkin. Kamu tidak perlu menyimpulkan lebih jauh dari satu percobaan.”
+
+Qian memandang jarak di antara mereka. “Tadi aku berhasil menjaga jarak.”
+
+“Ya. Tetapi jangan menyebutnya berhasil menghindari serangan. Aku tidak menyerangmu. Aku hanya bergerak.”
+
+Perbedaan itu terasa penting. Qian dapat menjaga jarak ketika Tang memberi ruang dan berhenti sesuai kesepakatan. Ia belum membuktikan bahwa ia mampu menghadapi pedang, perubahan kecepatan yang lebih tajam, atau lawan yang benar-benar berniat melukainya.
+
+Tang mencabut kedua penanda. “Latihan selesai.”
+
+Qian mengangguk. “Terima kasih.”
+
+“Aku mendapat latihan juga.” Tang membersihkan tanah dari ujung batang kayu. “Biasanya aku terlalu cepat menarik kaki setelah maju. Tadi aku mencoba menahan langkah agar tidak melewati jarak yang aman.”
+
+“Gerakanmu menjadi lebih sulit dibaca.”
+
+“Bukan itu tujuanku. Aku ingin tidak kehilangan keseimbangan saat harus berhenti.” Tang menyimpan penanda di dekat rak perlengkapan. “Besok aku kembali ke kelompok. Aku tidak bisa berlatih bersamamu setiap hari.”
+
+“Aku tidak memintamu.”
+
+Tang menatapnya sejenak, lalu mengangguk. “Bagus. Jangan menunggu orang lain menyediakan waktunya.”
+
+Ia mengambil botol air dan berjalan menuju bangunan penyimpanan. Qian tidak mengikutinya.
+
+Qian tetap berada di sisi halaman. Ia mengulang satu perpindahan tanpa lawan: menunggu pijakan lawan benar-benar berubah, menjaga jarak, lalu memindahkan kaki secukupnya agar tubuh tetap dapat berhenti. Gerakan itu lebih kecil daripada yang ia lakukan sebelumnya. Ia tidak lagi berusaha menghindari setiap gerakan yang terlihat.
+
+Namun, ketika ia mencoba mempercepat perpindahan, tumit belakangnya terangkat terlalu dini. Tubuhnya condong dan ia harus mengulang dari awal.
+
+Ia berhenti setelah tiga kali percobaan. Bukan karena telah menguasainya, melainkan karena gerakan berikutnya mulai kehilangan bentuk.
+
+Di tepi halaman, Han Zhenyu sedang berbicara dengan seorang murid senior. Pengajar itu sempat melihat Qian berlatih, tetapi tidak memanggilnya. Qian juga tidak menghampiri. Ia belum memiliki hasil yang cukup untuk meminta penilaian baru.
+
+Sebelum meninggalkan halaman, ia menghapus garis arang yang sudah tidak diperlukan. Dua penanda Tang telah dikembalikan. Tanah kembali tampak seperti semula, kecuali beberapa bekas pijakan yang akan hilang setelah orang-orang berlatih esok hari.
+
+Qian kini memiliki satu hal yang lebih jelas daripada kemarin: gerakan yang terlihat bukan janji tentang gerakan berikutnya. Ia harus memperhatikan apa yang benar-benar berubah, menjaga tubuh agar masih dapat berhenti, dan menerima bahwa lawan dapat membatalkan atau mengubah gerakannya.
+
+Pengetahuan itu belum memberinya keunggulan dalam pertarungan. Ia bahkan masih mudah kehilangan keseimbangan ketika dipaksa bergerak cepat.
+
+Namun, untuk pertama kalinya, ia menguji pengamatannya bersama orang lain tanpa mengandalkan pola yang telah ia susun sendiri. Hasilnya tidak sepenuhnya gagal, juga tidak cukup untuk disebut penguasaan.
+
+Besok, Tang akan kembali pada urusannya. Qian harus melanjutkan latihan tanpa menganggap satu sesi itu sebagai janji bantuan berikutnya.
+
+Ia meninggalkan halaman dengan langkah pelan. Telapak kanannya masih terbalut, dan ia belum memegang pedang. Jalan menuju penguasaan ilmu pedang tetap panjang.
