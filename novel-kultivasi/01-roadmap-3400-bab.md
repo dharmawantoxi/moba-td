@@ -508,7 +508,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 - Gu Shouyuan dan Han Zhenyu membantu melalui jalur yang sesuai kewenangan. Mereka menemukan ketidakcocokan waktu, kualitas kesaksian, dan asal catatan, tetapi tidak memiliki kuasa untuk membatalkan keputusan Pemimpin Sekte.
 - Pemimpin Sekte mulai curiga setelah bukti tertentu mengarah kepada Luo. Ia meminta penjelasan pribadi dan mendapat penyangkalan. Ia tidak mengetahui seluruh rencana sebelumnya, tetapi akhirnya memilih menutup penyelidikan dan menjatuhkan hukuman kepada Qian demi melindungi putranya, menjaga kedudukan keluarga, dan mencegah skandal sekte.
 - Hukuman resmi adalah penghancuran dantian permanen dan pengusiran dari Lingjian, bukan pemulihan atau pembentukan dantian kedua. Qian melarikan diri saat pelaksanaan hukuman dan membawa Pedang Eksekusi, pedang fisik yang digunakan dalam upacara penghancuran dantian.
-- Xie San/Devan baru ditemui setelah Qian berhasil keluar dari wilayah Lingjian. Ia menghentikan pendarahan dan memberi petunjuk awal, tetapi tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung membangun Jaringan Simpul Tiga Arus.
+- Xie San/Devan baru ditemui setelah Qian berhasil keluar dari wilayah Lingjian. Ia menghentikan pendarahan dan memberi petunjuk awal, tetapi tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung mengajarkan sistem kultivasi baru.
 
 **Rangkaian bab revisi**
 
@@ -661,13 +661,13 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 
 - Dua bakat Qian harus dibedakan: Jaringan Meridian Tiga Arus (struktur bawaan langka) dan bakat memahami prinsip bela diri melalui pengamatan. Keduanya saling melengkapi, tetapi tidak memberi pengetahuan atau penguasaan instan.
 - Sebelum dantian hancur, Qian bergerak dari metode Lingjian menuju penyesuaian sirkulasi dan Sirkulasi Tiga Arus yang ia kembangkan sendiri.
-- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan tidak dipulihkan. Sistem kultivasi pascadantian masih dalam redesain; jangan menganggap Jaringan Simpul Tiga Arus sebagai sistem final.
+- Dantian Qian dihancurkan permanen setelah Turnamen Tujuh Sekte dan tidak dipulihkan. Sistem pascadantian yang sedang dikembangkan adalah Sirkulasi Tanpa Pusat; tidak ada dantian kedua atau penyimpanan qi melalui simpul.
 - Pembentukan sistem baru dimulai setelah masa pemulihan dan penjagaan meridian. Petunjuk napas xianxia terdegradasi dari Devan bukan obat pemulih dantian dan bukan jawaban lengkap.
-- Rancangan lama 18 Simpul Arus dan enam jenjang kematangan telah ditarik dari jalur aktif. Arah pengganti yang diuji adalah Sirkulasi Tanpa Pusat; lihat `08-redesain-era8.md`.
-- Enam jenjang jaringan tidak menggantikan sembilan lapis kultivasi umum. Perkembangannya tidak harus sejajar; kapasitas, kestabilan, konektivitas, efisiensi, dan kualitas qi dapat berbeda.
+- Rancangan lama 18 Simpul Arus dan enam jenjang kematangan telah ditarik dari jalur aktif. Mekanisme Sirkulasi Tanpa Pusat dan konflik Jianghu pertama tercatat di `09-sirkulasi-dan-konflik-jianghu.md`.
+- Perkembangan Sirkulasi Tanpa Pusat tidak menggunakan jenjang kematangan bernama. Kemajuan dicatat melalui kemampuan nyata yang terbukti dalam cerita.
 - Identitas bela diri Qian tumbuh dari perubahan ritme, distribusi tenaga, perubahan lintasan, dan serangan berlapis. Pedang tetap senjata utama, tetapi ia dapat belajar prinsip senjata lain tanpa otomatis mahir.
 - Qian tidak diberi nama aliran bela diri resmi sejak awal. Teknik pribadinya tumbuh melalui pengamatan, percobaan, kegagalan, revisi, dan pertarungan.
-- Teknik lama tidak otomatis berfungsi setelah dantian hancur. Teknik yang dirancang untuk Jaringan Simpul harus mengikuti tingkat kultivasi, kapasitas, biaya qi, serta kelemahan yang ditetapkan.
+- Teknik lama tidak otomatis berfungsi setelah dantian hancur. Teknik pascadantian harus disesuaikan dengan Sirkulasi Tanpa Pusat, laju aliran, biaya qi, gangguan, serta kelemahan yang ditetapkan.
 - Rincian sistem, jenjang, teknik, kepemilikan, dan batasnya berada dalam dokumen pendamping `04-sistem-kultivasi-dan-teknik.md`.
 
 ### Peta Waktu Perkembangan Teknik Chen Qian
@@ -675,7 +675,7 @@ Prinsip ini berlaku untuk seluruh roadmap, dari era wuxia hingga tujuh langit.
 - Urutan teknik per era, sumber pengetahuan, bentuk awal, kegagalan, revisi, syarat kultivasi, dan bentuk matang mengikuti dokumen [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md).
 - Era 1 tidak memberi Qian teknik pribadi bernama; Era 2 membangun fondasi Lingjian dan prototipe rangkaian tiga langkah; Era 3 memperkenalkan Tiga Langkah Pemutus Irama sebagai teknik pribadi eksperimental.
 - Teknik Era 4 mengikuti outline kanon Bab 121–180 dan peta perkembangan teknik. Teknik Era 5 harus menggunakan fondasi yang sudah dibangun, bukan muncul sebagai jurus matang mendadak.
-- Setelah dantian hancur, teknik berbasis qi tidak langsung dapat digunakan. Teknik harus disesuaikan dan dibangun ulang sejalan dengan pembentukan Jaringan Simpul.
+- Setelah dantian hancur, teknik berbasis qi tidak langsung dapat digunakan. Teknik harus disesuaikan dan dibangun ulang sejalan dengan perkembangan Sirkulasi Tanpa Pusat.
 
 ### Batas Pengetahuan Tokoh dan Kepemilikan Teknik
 
