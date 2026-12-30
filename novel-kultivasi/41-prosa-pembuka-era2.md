@@ -4480,7 +4480,7 @@ Han Du mengangguk. “Mungkin. Saya melewati sisi bukit untuk menuju bengkel. Gu
 
 “Apakah gulungan itu masih bersama Anda?”
 
-“Tidak. Saya meninggalkannya di rumah setelah mencoba mengukur panjang yang diperlukan. Saya bisa menunjukkannya.”
+“Masih di rumah. Kemarin saya membawanya ke pos untuk mengukur panjang yang diperlukan, lalu membawanya pulang karena belum bisa memasangnya. Saya bisa menunjukkannya.”
 
 Li Shun menghela napas. “Mengapa kamu tidak menyampaikan semua ini sejak awal?”
 
