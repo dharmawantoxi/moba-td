@@ -49,6 +49,7 @@ Tujuh bab memperlihatkan demonstrasi tenaga dalam, tebasan yang memberi dampak d
 ### E. Sistem dan konsekuensi
 
 - Gu tidak memiliki kuasa mutlak; ia menguji, mengajukan, dan menjamin kelayakan untuk diuji.
+- Tetua pengelola Balai Urusan Dalam yang hadir pada Bab 6 dan Bab 7 kini diselaraskan sebagai orang yang sama: sekitar enam puluh tahun, berambut putih keabu-abuan, dan berjubah cokelat.
 - Pembebasan dan penerimaan murid luar adalah dua keputusan terpisah.
 - Dewan mempertimbangkan kepentingan tenaga kerja dan preseden, bukan hanya mengikuti Gu.
 - Qian mengakui bagian kesalahannya dalam kerusakan kereta.
@@ -82,8 +83,8 @@ Hitungan kata terbaru:
 - Bab 3: 2.777
 - Bab 4: 2.677
 - Bab 5: 2.419
-- Bab 6: 2.496
-- Bab 7: 2.480
+- Bab 6: 2.498
+- Bab 7: 2.594
 
 Bab 2 sedikit melampaui panduan 3.000 kata. Ini belum menjadi alasan untuk memotongnya secara mekanis. Penyuntingan harus didasarkan pada pengulangan informasi dan ritme adegan, bukan sekadar mengejar angka.
 
