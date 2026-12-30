@@ -19,7 +19,7 @@ Era 2 dinilai **lulus pada tingkat struktur kerja**. Empat rangkaian dramatiknya
 - Para penyerang adalah perampas jalur lokal yang memiliki tujuan ekonomi sederhana. Mereka tidak ditarik menjadi organisasi rahasia atau ancaman besar sebelum waktunya.
 - Tang Mu memiliki alasan pribadi yang wajar: keluarganya sesekali mengirim barang kecil melalui jalur tersebut, sehingga tugas memberi upah sekaligus informasi tentang keamanan rute.
 - Qian memperoleh keberhasilan terbatas sebelum gagal: ia membaca tanda yang membantu kelompok menghindari serangan awal. Ia tidak menyelamatkan Song Jue atau mempertahankan laporan.
-- Song Jue diselamatkan oleh regu lanjutan, tetapi tetap kecewa kepada Qian. Tang dapat berterima kasih karena ditarik keluar tanpa menyatakan misi berhasil.
+- Song Jue diselamatkan oleh regu lanjutan yang menemukan jalur melalui laporan Fang dan jejak yang diamati Qian, tetapi tetap kecewa kepada Qian. Tang dapat berterima kasih karena ditarik keluar tanpa menyatakan misi berhasil.
 - Pei Zhaolin melihat pengamatan Qian secara langsung dalam demonstrasi pertukaran yang telah dijadwalkan. Tidak ada rumor tanpa sumber atau alasan mendadak untuk duel.
 
 ## 3. Penilaian sebagai pembaca
@@ -33,7 +33,7 @@ Era 2 dinilai **lulus pada tingkat struktur kerja**. Empat rangkaian dramatiknya
 **Risiko yang masih harus diawasi**
 - Bagian latihan dapat terasa seperti katalog pelajaran jika tiap sesi ditulis sebagai adegan mandiri. Gabungkan latihan pedang, qi, jarak, dan prototipe bila satu rangkaian dapat memperlihatkan lebih dari satu perkembangan.
 - Xu dan Pei sama-sama mengalahkan Qian. Perbedaan koreografi harus jelas: Xu menang lewat dasar, kecepatan, dan penutupan jarak; Pei menang lewat perubahan irama dan jangkauan. Jangan mengulang pola duel yang sama.
-- Misi Song Jue tidak boleh menjadi miniatur konflik besar atau pintu masuk konspirasi. Dampaknya cukup lokal: laporan hilang, saksi harus diperiksa ulang, dan patroli tertunda.
+- Misi Song Jue tidak boleh menjadi miniatur konflik besar atau pintu masuk konspirasi. Dampaknya cukup lokal: laporan hilang, saksi harus diperiksa ulang dan diperingatkan, serta patroli tertunda.
 - Keputusan mundur harus terlihat melalui posisi, jumlah lawan, luka, jalur keluar, dan peluang yang tersedia. Jangan menjelaskannya hanya lewat laporan setelah kejadian.
 - Pertukaran Yunjin harus tetap menjadi peristiwa antarsekte yang wajar. Jangan membesar-besarkan reputasi Qian hanya karena Pei tertarik mengujinya.
 
