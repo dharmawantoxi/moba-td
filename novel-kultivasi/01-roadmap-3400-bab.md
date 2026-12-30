@@ -613,7 +613,7 @@ Pada akhir Bab 35, Qian telah bebas dan menjadi murid luar. Ia belum memiliki am
 4. **Cara Hidup Tanpa Dantian:** Sirkulasi Tanpa Pusat berkembang sebagai jalur kedua. Konflik pertama tidak wajib menghasilkan kemajuan kultivasi. Qian menyelesaikan konflik tanpa menggunakan qi. Ia membunuh seorang penjaga saat melarikan diri; tuduhan publik terhadapnya memiliki dasar sebagian, tetapi konteksnya dimanipulasi. Gu Yan melarikan diri melalui jalur lain. Qian gagal memperoleh identitas resmi dan tanda lintas, sehingga konflik menambah masalah alih-alih memberinya hadiah.
 5. **Jianghu yang Lebih Luas:** reputasi Qian tumbuh melalui pilihan dan konsekuensi, bukan hanya kemenangan duel. Dendam terhadap Luo Tian tetap menjadi benang jangka panjang, bukan alasan tunggal setiap konflik.
 
-Rincian mekanisme kultivasi dan arsitektur konflik terdapat dalam [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md). Jangan membuat outline bab sebelum motif pihak-pihak, konsekuensi pilihan Qian, dan cara kerja sirkulasi diuji. Panjang arc ditentukan setelah konflik matang.
+Rincian mekanisme kultivasi dan arsitektur konflik terdapat dalam [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md). Urutan dramatik dari pelarian, Yanshui, akibat konflik, hingga percobaan sirkulasi pertama tercatat dalam [Urutan Adegan Era 8](./10-urutan-adegan-era8.md). Ini masih urutan adegan, bukan outline bab. Jangan menetapkan nomor atau panjang arc sebelum kebutuhan adegan dan konsekuensinya matang.
 
 ### Cakrawala Lanjutan — Perkembangan Dunia Fana
 
