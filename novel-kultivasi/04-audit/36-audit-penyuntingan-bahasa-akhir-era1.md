@@ -1,10 +1,12 @@
 # Audit Penyuntingan Bahasa Akhir — Era 1
 
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa yang dinilai dalam dokumen ini telah dihapus. Roadmap global sedang direkonstruksi; semua nomor bab, status kelulusan, urutan adegan, dan keputusan plot di sini hanya catatan proses lama. Jangan gunakan sebagai instruksi penulisan atau sebagai penetapan kanon baru.
+
 > **Status: audit editorial internal setelah penyuntingan baris terakhir tujuh bab.** Ini bukan uji pembaca manusia. Draf belum kanon dan belum dinyatakan masterpiece.
 
 ## 1. Ruang lingkup pekerjaan
 
-Penyuntingan langsung dilakukan pada 18-prosa-revisi-era1.md, mencakup seluruh tujuh bab. Fokusnya:
+Penyuntingan dahulu dilakukan pada prosa Era 1 yang kini telah dihapus. Fokusnya:
 - Mengganti kalimat yang terdengar mekanis atau tidak alami dengan susunan yang lebih langsung.
 - Mengurangi pengulangan informasi, terutama deskripsi napas, gerak, dan respons tokoh.
 - Memperjelas siapa yang melakukan tindakan dan apa akibat fisiknya.
