@@ -70,3 +70,63 @@ Itu adalah dorongan cerita yang cukup kuat untuk membuka babak berikutnya.
 ### Keputusan revisi Era 1
 
 Era 1 tidak perlu dibongkar dari nol. Rekomendasi adalah **revisi pemadatan terarah**, terutama pada Bab 2–6 dan sebagian dialog Dewan pada Bab 7. Targetnya menghapus pengulangan prosedural, bukan menghilangkan sebab-akibat, pilihan moral, konsekuensi fisik, atau unsur bela diri fantasi. Tidak ada perubahan kanon yang disahkan oleh audit ini; semua usulan masih menunggu hasil audit keseluruhan sebelum naskah diedit.
+
+
+## 7. Audit ulang ritme Era 2 — Bab 8–54
+
+**Status audit ulang: BELUM LULUS sebagai rangkaian prosa yang efisien.** Materi pentingnya ada, tetapi urutan dan jumlah ruang yang dipakai belum sesuai dengan struktur Era 2 yang sudah disetujui. Ini adalah sumber utama kesan bahwa novel berjalan lambat.
+
+### Temuan struktur aktual
+
+Naskah aktif memuat **47 bab, Bab 8–54**, tanpa nomor yang hilang. Pemeriksaan awal sebelumnya melewatkan Bab 14, 15, 30, dan 31 karena empat judul tersebut memakai satu tingkat heading Markdown yang berbeda. Keempatnya tetap bab aktif; format heading perlu diseragamkan saat revisi.
+
+| Rentang | Fungsi yang benar-benar terjadi | Putusan ritme |
+|---|---|---|
+| Bab 8–13 | Kehidupan murid luar, dasar pedang, cedera, latihan individu, observasi, tugas kecil dan upah | Terlalu banyak adegan latihan dan penjelasan berdiri sendiri. Beberapa bab dapat digabung tanpa menghilangkan perkembangan. Bab 13 memberi nilai tambah karena Qian mulai memperoleh uang dan mengatur kepentingannya sendiri. |
+| Bab 14–19 | Metode qi, koordinasi napas-gerak, pengamatan latihan, pencatatan, dan pemeriksaan perlengkapan | Prinsip napas, pijakan, pengamatan, serta batas kemampuan dijelaskan berulang. Sebagian materi perlu digabung ke latihan atau konflik yang memiliki taruhan, bukan dijadikan rangkaian pelajaran terpisah. |
+| Bab 20–24 | Laporan pos penanda, jalur utara, ketidaksesuaian peti, dokumen pengiriman, seleksi tugas luar | Terlalu panjang untuk mengantar Qian ke tugas pertama. Banyak adegan mengulang batas informasi dan pencocokan dokumen. Peti ketiga muncul sebagai benang konflik baru yang belum terbukti berhubungan dengan misi utama Song Jue. |
+| Bab 25–34 | Perjalanan ke pos timbang, pencarian peti ketiga, pemeriksaan pos penanda dan Pos Penghubung Beili, wawancara warga/kantor jalur, lalu insiden pungutan liar di pasar | Bagian ini menjadi investigasi administratif kedua yang sangat panjang. Dua pos berbeda, catatan kunci, papan arah, atap, tali, peti, dan pergantian petugas menambah banyak nama serta fakta, tetapi tidak mendorong konflik utama Qian sebanding dengan ruang yang digunakan. Insiden Fang di pasar memberi aksi yang lebih kuat, tetapi datang setelah rangkaian pemeriksaan yang panjang. |
+| Bab 35–40 | Kembali ke latihan: pijakan, pedang, napas, latihan kelompok, evaluasi pengamatan oleh Han dan Gu | Mengulang sejumlah pelajaran dari Bab 8–19. Ada kemajuan kecil, tetapi belum cukup berbeda untuk membenarkan enam bab tambahan. Lebih penting lagi, konflik/kekalahan terawasi dari Xu Cheng yang direncanakan sebagai tolok ukur kemampuan Qian belum terlaksana sampai Bab 40. |
+| Bab 41–46 | Misi Pos Batu Lonceng dan pencarian Song Jue; serangan, keputusan mundur, penyelamatan lanjutan, laporan dan konsekuensi | Ini bagian dengan dorongan dramatik paling kuat: tujuan jelas, bahaya nyata, pilihan Qian, kegagalan, dan akibat bagi hubungan. Misi ini seharusnya menjadi tulang punggung tugas lapangan pertama, bukan baru muncul setelah 33 bab Era 2. |
+| Bab 47–54 | Kunjungan Yunjin, demonstrasi, pemulihan cedera, latihan terbatas, pengenalan prinsip jarak dan jangkauan | Kunjungan Yunjin memberi variasi dunia dan prinsip pedang. Namun, delapan bab setelah misi kembali banyak memakai latihan kecil dan penjelasan. Cedera memang harus dihormati, tetapi perkembangan setelahnya perlu lebih cepat bergerak ke ujian nyata dengan Pei setelah tabib mengizinkan, bukan terus mengulang pelajaran tanpa perubahan situasi. |
+
+### Masalah utama yang wajib diperbaiki
+
+1. **Tugas lapangan pertama terlambat terlalu jauh.** Struktur yang disetujui menempatkan pencarian Song Jue sebagai uji awal kemampuan Qian di Jianghu. Dalam prosa, pembaca melewati rangkaian latihan, tugas kecil, ketidaksesuaian peti, dua pemeriksaan pos, dan wawancara kantor jalur sebelum misi itu dimulai. Ini menunda konflik utama.
+2. **Benang peti ketiga/Pos Penghubung Beili tidak memiliki hubungan yang cukup kuat dengan misi Song Jue.** Ia tampak seperti misi investigasi tersendiri yang memakan sekitar lima belas bab (Bab 20–34), lalu berhenti tanpa payoff dramatik sebanding. Jika dipertahankan, ia harus dipadatkan drastis dan memiliki konsekuensi langsung pada konflik utama; jika tidak, sebagian besar harus dipotong atau dilebur menjadi latar singkat.
+3. **Kekalahan dari Xu Cheng belum menjadi peristiwa utama.** Xu muncul dan berinteraksi dalam latihan, tetapi sampai Bab 54 ia belum memberi Qian kekalahan terawasi yang tegas sebagaimana ditetapkan roadmap dan peta adegan. Ini membuat rivalitas dan ukuran perkembangan kemampuan Qian kurang nyata.
+4. **Pelajaran yang sama terlalu sering diulang.** “Jangan menyimpulkan dari satu tanda”, “pengamatan bukan kemampuan eksekusi”, “jangan memaksakan tangan”, “jaga pijakan dan jarak”, serta “jangan menganggap gerakan berikutnya pasti” muncul berkali-kali. Prinsip itu penting, tetapi harus berkembang menjadi keputusan dan akibat yang berbeda, bukan diulang melalui variasi latihan yang serupa.
+5. **Qian terlalu lama menjadi pengamat/pencatat.** Tugas mencatat dapat menjadi kekuatan khasnya, tetapi ia perlu mengambil keputusan yang berdampak dan mengalami akibatnya. Misi Song Jue sudah mulai melakukan ini; bagian sebelum misi terlalu pasif.
+6. **Banyak tokoh dan tempat administratif hanya muncul sekali.** Petugas, penjaga, warga, dan pengelola pos memberi tekstur dunia, tetapi jumlahnya membuat pembaca harus mengingat banyak nama yang tidak punya fungsi berkelanjutan. Pertahankan hanya yang mengubah keputusan, hubungan, atau konflik.
+7. **Bab 47–54 mulai mengulang siklus latihan setelah misi.** Pemulihan Qian dan Tang masuk akal, tetapi latihan perlu dipilih berdasarkan satu tujuan perkembangan yang jelas. Tidak semua prinsip perlu diberi bab tersendiri.
+
+### Bagian yang harus dipertahankan
+
+- Kebiasaan Qian sebagai mantan budak yang belum hilang, kepentingan mandiri Tang Mu, dan sikap Han yang tegas.
+- Cedera telapak kanan sebagai batas nyata; pemulihan tidak boleh instan atau diabaikan.
+- Metode kultivasi Lingjian diajarkan secara sah. Respons qi yang tidak seragam belum dikenali sebagai Jaringan Meridian Tiga Arus.
+- Bakat pengamatan Qian tetap bukan penyalinan instan: ia dapat salah membaca, tertipu, terlambat, dan tidak mampu mengeksekusi apa yang dipahami.
+- Misi Song Jue, peran Fang sebagai pemimpin, mundurnya kelompok, penyelamatan Song oleh regu lanjutan, laporan yang hilang, dan kekecewaan Song terhadap Qian.
+- Pertukaran Yunjin dan perbedaan prinsip pedang. Pei bukan musuh abadi; ia harus menguji Qian melalui kemampuan, bukan rumor.
+- Perkembangan motivasi Qian tetap berangkat dari keinginan mengendalikan nasib sendiri, bukan ambisi menjadi pendekar terkuat.
+
+### Putusan revisi Era 2
+
+Era 2 **tidak perlu ditulis ulang dari nol**, tetapi memerlukan redesain urutan dan pemadatan besar sebelum dilanjutkan. Rekomendasi:
+
+- Gabungkan materi dasar Bab 8–19 menjadi beberapa unit perkembangan yang masing-masing mengubah kemampuan atau hubungan secara jelas. Pertahankan tugas kecil Bab 13 jika fungsinya sebagai langkah awal kemandirian Qian tetap penting.
+- Pangkas atau lebur investigasi peti ketiga dan Pos Penghubung Beili pada Bab 20–34. Jangan mempertahankan dua misi investigasi yang berbeda hanya karena sudah ditulis. Jika informasi rute tetap diperlukan, cukup satu rangkaian singkat yang langsung mengantar pada tugas Song Jue.
+- Tempatkan konflik dan kekalahan Qian dari Xu Cheng pada posisi yang memberi ukuran kemampuan nyata sebelum misi lapangan, atau jelaskan dengan kuat jika desain karakter/urutan baru membuat duel itu tidak lagi diperlukan. Jangan biarkan Xu hanya menjadi pengamat/rival di papan jadwal.
+- Pertahankan misi Song Jue sebagai pusat perkembangan Era 2 dan percepat perpindahan dari latihan menuju misi.
+- Padatkan latihan Bab 35–40 dan Bab 49–54. Setiap latihan yang tersisa harus menghasilkan perubahan yang dapat diuji dalam adegan berikutnya.
+- Pertahankan pertukaran Yunjin, tetapi pastikan uji Pei menjadi peristiwa yang benar-benar mengubah pemahaman Qian, bukan hanya tambahan pelajaran jarak.
+
+**Keputusan akhir audit ritme sementara:** Era 1 = lulus dengan pemadatan terarah; Era 2 = belum lulus dan harus dipadatkan/diurutkan ulang. Jangan menulis Bab 55 sebelum redesain ini diselesaikan dan kesinambungan naskah, Bible, peta adegan, serta panduan konsistensi diselaraskan.
+
+### Pemeriksaan teknis dan bahasa
+
+- Bab 14, 15, 30, dan 31 menggunakan heading `# Bab`, sedangkan bab lain menggunakan `## Bab`. Seragamkan menjadi `## Bab` saat revisi, tanpa mengubah nomor atau isi secara otomatis.
+- Pemindaian kata ganti menemukan **13 penggunaan “kau”** dalam naskah Era 2 dan tidak ada dalam Era 1. Ganti dengan “kamu” pada revisi sesuai aturan bahasa yang berlaku, sambil tetap memeriksa konteks “aku/saya” berdasarkan hubungan tokoh.
+- Jumlah kata per bab bervariasi. Bab 50–53 relatif pendek, tetapi tidak perlu dipanjangkan demi mengejar angka; yang perlu dinilai adalah fungsi adegan dan apakah perubahan cerita terasa.
+
+Audit ini adalah pembacaan internal model, bukan pengujian pembaca manusia. Semua usulan revisi harus diperiksa terhadap Bible, roadmap, peta adegan, rupa tokoh, serta pedoman konsistensi sebelum diterapkan ke naskah.
