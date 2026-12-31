@@ -472,7 +472,7 @@ Qian meninggalkan ruang perawatan dan berjalan kembali ke asrama. Ia belum tahu 
  
 
 
-## Bab 10 — Tugas di Luar Gerbang
+## Bab 10 — Tugas dan Jejak Pertama
 
 Keesokan paginya, Qian baru saja keluar dari ruang perawatan ketika seorang murid pelayan menghampirinya.
 
@@ -666,8 +666,7 @@ Ia menarik napas dan memeriksa tanah di hadapannya.
 
 Tugas mereka baru dimulai.
 
-
-## Bab 11 — Tanda yang Diputus
+***
 
 Fang mengangkat dua jari, lalu menunjuk ke sisi lereng yang lebih rendah. Kelompok bergerak mengikuti arah itu. Mereka tidak mendekati Pos Batu Lonceng melalui jalur setapak yang terbuka, melainkan menyusuri batas semak dan batu-batu rendah yang memecah pandangan dari bangunan.
 
@@ -810,8 +809,7 @@ Qian menahan napas, menjaga posisi di balik batu.
 Mereka belum melihat siapa pun. Tetapi kini mereka tahu bahwa pos itu tidak kosong.
 
 
-
-## Bab 12 — Orang di Balik Dinding
+## Bab 11 — Serangan di Pos Batu Lonceng
 
 Bunyi kayu yang bergeser terdengar sekali lagi.
 
@@ -987,8 +985,7 @@ Mereka membawa pulang tiga orang yang terluka dan pengetahuan tentang tempat par
 
 Kali ini, mereka tidak pulang dengan tugas yang selesai.
 
-
-## Bab 13 — Yang Dibawa Pulang
+***
 
 Langit mulai gelap ketika mereka tiba di jalan utama menuju Lingjian. Perjalanan yang biasanya dapat ditempuh dengan langkah teratur kini terasa jauh lebih panjang. Zhao Ning tidak mampu menapak dengan mantap. Tang Mu harus menopang sebagian berat tubuhnya, sementara Fang Jichuan berjalan di belakang mereka dengan lengan kiri yang kaku.
 
@@ -1157,7 +1154,7 @@ Untuk pertama kalinya sejak tugas lapangan dimulai, ia memahami bahwa kegagalan 
 Dan kali ini, ia tidak dapat memperbaikinya hanya dengan mengamati lebih lama.
 
 
-## Bab 14 — Orang yang Tertinggal
+## Bab 12 — Orang yang Tertinggal
 
 Menjelang tengah hari, Qian masih berada di ruang perawatan. Balutan di pinggangnya belum boleh dilepas, dan memar di punggung membuatnya sulit duduk terlalu lama. Du Heng telah mengizinkannya berjalan sebentar di sekitar bangunan, tetapi melarangnya kembali ke halaman latihan atau mengikuti tugas luar.
 
@@ -1365,7 +1362,7 @@ Untuk saat ini, ia hanya dapat menerima bahwa orang yang diselamatkan oleh orang
 
 Dan orang yang memilih mundur tetap harus hidup dengan orang yang tertinggal.
 
-## Bab 15 — Harga Sebuah Keterangan
+***
 
 Pagi berikutnya, Qian sudah dapat berjalan tanpa harus berhenti setiap beberapa langkah. Nyeri di pinggangnya belum hilang, tetapi tidak lagi menusuk seperti kemarin. Du Heng tetap melarangnya berlatih, mengangkat beban, atau melakukan gerakan yang memutar tubuh dengan cepat.
 
@@ -1509,7 +1506,8 @@ Ia belum tahu bagaimana mencegah hal semacam itu terjadi lagi.
 
 Untuk sekarang, ia harus pulih sebelum dapat memilih tugas berikutnya.
 
-## Bab 16 — Rombongan dari Yunjin
+
+## Bab 13 — Dua Cara Membaca Jarak
 
 Empat hari berlalu sebelum Du Heng mengizinkan Qian meninggalkan ruang perawatan untuk waktu yang lebih lama.
 
@@ -1667,7 +1665,7 @@ Ia akan memperhatikan terlebih dahulu.
 
 Selebihnya, tubuh dan kemampuannya tetap harus membuktikan apa yang benar-benar dapat ia lakukan.
 
-## Bab 17 — Dua Cara Membaca Jarak
+***
 
 Aula latihan telah dibersihkan ketika Qian dan Tang tiba keesokan paginya. Bangku-bangku disusun di sepanjang dinding, menyisakan ruang luas di tengah. Para murid Lingjian berdiri dalam kelompok kecil, sementara rombongan Yunjin menempati sisi berlawanan.
 
@@ -1799,7 +1797,8 @@ Namun, kini ia memiliki pertanyaan yang lebih tepat daripada sekadar bagaimana m
 
 Bagaimana seseorang menjaga pijakan ketika lawan terus mengubah arah?
 
-## Bab 18 — Izin yang Tidak Datang Seketika
+
+## Bab 14 — Jarak yang Dikuasai Lawan
 
 Dua hari setelah demonstrasi Yunjin, Qian kembali ke ruang perawatan. Rasa nyeri di pinggangnya berkurang. Ia dapat berjalan tanpa memperpendek setiap langkah, tetapi gerakan memutar badan masih menimbulkan tarikan. Telapak tangan kanannya tetap kaku pada pangkal ibu jari.
 
@@ -1881,7 +1880,7 @@ Malam itu ia tidak mengulang gerakan dengan pedang. Ia hanya mengingat demonstra
 
 ***
 
-## Bab 19 — Jarak yang Dikuasai Lawan
+***
 
 Pemeriksaan singkat Du Heng tidak menemukan pembengkakan baru. Pangkal ibu jari masih kaku, tetapi Qian dapat menggenggam pedang kayu ringan tanpa rasa sakit selama tidak menambah tekanan.
 
@@ -1991,7 +1990,7 @@ Hari itu tidak memberinya teknik baru. Ia hanya mengetahui bahwa perubahan jarak
 
 ***
 
-## Bab 20 — Isyarat yang Terlambat
+***
 
 Beberapa hari setelah uji tanding, Du Heng mengizinkan Qian kembali melakukan latihan pijakan dan satu rangkaian pedang ringan. Telapak kanan belum pulih sepenuhnya. Ia masih tidak boleh menerima benturan atau melakukan latihan berulang dalam waktu lama.
 
