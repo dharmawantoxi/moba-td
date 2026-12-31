@@ -1,10 +1,12 @@
 # Redesain Era 8 — Langit Kedua
 
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa yang dinilai dalam dokumen ini telah dihapus. Roadmap global sedang direkonstruksi; semua nomor bab, status kelulusan, urutan adegan, dan keputusan plot di sini hanya catatan proses lama. Jangan gunakan sebagai instruksi penulisan atau sebagai penetapan kanon baru.
+
 ## Status Keputusan
 
 Audit ini menggantikan outline Era 8 lama Bab 331–530 yang terdiri dari lima arc pembentukan simpul. Outline lama tidak lagi menjadi jalur cerita aktif. Jika ada naskah prosa dari rentang tersebut, evaluasi setiap bagian secara terpisah; jangan otomatis menghapus seluruh naskah atau menganggapnya wajib dipertahankan.
 
-Dantian Qian tetap hancur permanen. Tidak ada pemulihan dantian lama atau dantian kedua. Yang dibatalkan adalah pola cerita dan mekanisme peningkatan pascadantian yang terlalu terikat pada jumlah simpul, jenjang, bahan, dan nomor bab.
+Penghancuran dantian Qian belum diputuskan dalam roadmap baru. Tidak ada pemulihan dantian lama atau dantian kedua. Yang dibatalkan adalah pola cerita dan mekanisme peningkatan pascadantian yang terlalu terikat pada jumlah simpul, jenjang, bahan, dan nomor bab.
 
 ## 1. Diagnosis Pola Monoton
 
@@ -105,7 +107,7 @@ Sebelum membuat outline bab baru:
 4. Putuskan nasib Pedang Eksekusi, Gu Yan, dan gencatan senjata berdasarkan konsekuensi paling kuat.
 5. Baru pecah menjadi bab dengan panjang fleksibel.
 
-Kesimpulan: Qian tidak harus melanjutkan dari Fen Zhi. Status kultivasi aktif setelah Bab 330 perlu dirancang ulang dari keadaan dantian hancur dan pengalaman yang benar-benar dipertahankan. Cerita baru dimulai dari kebutuhan dramatik, bukan dari angka Bab 530.
+Kesimpulan historis: sistem pascadantian lama tidak boleh dianggap aktif. Jika penghancuran dantian dipilih, seluruh metode baru harus dirancang dari kebutuhan dan pengalaman yang telah dibangun. Cerita baru dimulai dari kebutuhan dramatik, bukan dari angka Bab 530.
 
 
 ## 11. Rancangan Aktif: Sirkulasi Tanpa Pusat
