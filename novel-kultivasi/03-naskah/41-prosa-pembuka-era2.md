@@ -7663,3 +7663,135 @@ Namun, untuk pertama kalinya sejak tugas lapangan, ia memiliki kesempatan meliha
 Ia akan memperhatikan terlebih dahulu.
 
 Selebihnya, tubuh dan kemampuannya tetap harus membuktikan apa yang benar-benar dapat ia lakukan.
+
+## Bab 48 — Dua Cara Membaca Jarak
+
+Aula latihan telah dibersihkan ketika Qian dan Tang tiba keesokan paginya. Bangku-bangku disusun di sepanjang dinding, menyisakan ruang luas di tengah. Para murid Lingjian berdiri dalam kelompok kecil, sementara rombongan Yunjin menempati sisi berlawanan.
+
+Qian memilih tempat duduk dekat tiang. Ia tidak ingin berdiri terlalu lama. Luka pinggangnya masih terasa jika ia mengubah posisi dengan tergesa-gesa, dan telapak tangan kanannya belum cukup kuat untuk menggenggam sesuatu dalam waktu lama.
+
+Tang duduk di sebelahnya. Bahunya masih kaku, tetapi ia dapat menggerakkan lengan tanpa bantuan.
+
+Han Zhenyu berdiri di tengah aula bersama pengajar senior Yunjin. Perempuan itu memperkenalkan diri sebagai Shen Lanyue, pengajar pedang yang memimpin rombongan. Suaranya tenang dan jelas. Ia tidak membawa murid-muridnya untuk mempertontonkan keunggulan, melainkan untuk memperlihatkan beberapa prinsip yang disepakati kedua pihak.
+
+“Pagi ini kita tidak akan membuka teknik rahasia,” kata Shen. “Yang diperlihatkan adalah dasar pengaturan jarak dan perubahan irama. Kalian boleh mengamati, tetapi jangan menganggap satu demonstrasi mewakili seluruh ilmu pedang Yunjin.”
+
+Han mengangguk. “Lingjian juga akan memperlihatkan dasar yang boleh dipelajari pihak luar. Perbedaan harus dipahami dari gerakan yang terlihat, bukan dari dugaan.”
+
+Dua murid dewasa maju ke tengah. Seorang murid Lingjian membawa pedang kayu, sedangkan murid Yunjin membawa pedang latihan dengan panjang serupa. Keduanya berdiri pada jarak beberapa langkah.
+
+Atas aba-aba Han, murid Lingjian memulai dengan langkah lurus. Ia menjaga garis bilah di depan tubuh, lalu mengubah pijakan untuk mempersempit ruang lawan. Serangannya tidak cepat, tetapi setiap gerakan berusaha mempertahankan garis yang mengarah ke sasaran. Ketika lawan mundur, ia tidak mengejar dengan langkah panjang. Ia menggeser kaki belakang dan menjaga keseimbangan sebelum maju lagi.
+
+“Lingjian menjaga garis serang dan pijakan,” bisik Tang.
+
+Qian mengangguk. Ia pernah menerima pelajaran serupa dari Han. Yang diperlihatkan di aula bukan hal baru baginya, tetapi ia dapat melihat hubungan antarbagian dengan lebih jelas ketika dua orang bergerak berhadapan.
+
+Murid Yunjin kemudian mengambil giliran. Ia tidak segera masuk ke garis tengah. Pedangnya bergerak dalam lintasan lebih lebar, sementara langkahnya menyilang pendek untuk mengubah sudut. Ketika lawan maju, ia mundur setengah langkah, membiarkan jarak terbuka, lalu bergerak ke samping sebelum ujung pedang lawan mencapai sasaran.
+
+Gerakannya tidak sekadar mundur. Ia mengubah arah pertemuan, memaksa lawan memutar tubuh untuk mempertahankan garis serang.
+
+Qian memperhatikan kaki murid itu. Setiap kali bilah bergerak ke luar, pijakannya tidak selalu mengikuti arah yang sama. Ada saat ketika tubuhnya tampak membuka sisi, tetapi kaki belakang telah disiapkan untuk memindahkan berat.
+
+“Dia tidak berusaha menahan garis lawan,” kata Qian pelan. “Dia membuat lawan mengubah arah sebelum jaraknya tertutup.”
+
+Tang mengamati beberapa saat. “Jadi mereka lebih mengutamakan sudut?”
+
+“Dalam gerakan tadi, sepertinya begitu.”
+
+Qian berhenti sebelum menambahkan kesimpulan. Ia hanya melihat satu rangkaian demonstrasi. Ia belum tahu apakah prinsip itu digunakan dalam semua keadaan atau hanya cocok untuk latihan tersebut.
+
+Di tengah aula, kedua murid bertukar peran. Kali ini murid Yunjin mengambil posisi maju, sedangkan murid Lingjian bertahan. Perbedaan terlihat lebih jelas. Murid Lingjian berusaha menjaga bilah tetap berada di antara tubuhnya dan lawan. Murid Yunjin beberapa kali mengubah arah langkah, tetapi tidak selalu berhasil memperoleh sudut yang diinginkan. Ketika ia terlambat memindahkan kaki belakang, murid Lingjian berhasil menutup jalurnya dan menyentuhkan pedang kayu ke bahunya.
+
+Shen Lanyue mengangkat tangan. Keduanya berhenti.
+
+“Perubahan sudut tidak berguna jika pijakan tertinggal,” katanya kepada murid Yunjin. “Kamu membuka ruang, tetapi tidak cukup cepat menempati ruang yang baru.”
+
+Ia kemudian menoleh kepada para penonton. “Gerakan yang tampak menghindar belum tentu menghasilkan posisi yang lebih baik. Jika langkah berikutnya tidak tersedia, kalian hanya menunda benturan.”
+
+Han meminta kedua murid mundur. Ia lalu memanggil dua peserta lain untuk memperlihatkan bagaimana Lingjian mengubah jarak tanpa mengejar lawan secara berlebihan. Demonstrasi kedua lebih singkat. Seorang murid Lingjian maju dengan langkah rapat, berhenti ketika lawannya menggeser kaki, lalu mengubah lintasan pedang kayu dari garis tengah ke sisi luar. Ia tidak memaksa serangan ketika jarak belum sesuai.
+
+Qian memperhatikan perubahan berat tubuh lawan. Ketika kaki depan lawan mulai menapak, bahunya bergerak sedikit ke belakang. Qian menduga lawan akan menarik diri untuk memancing serangan susulan.
+
+Namun, murid itu justru memutar pinggang dan menggeser kaki belakang. Pedang kayunya masuk dari sisi yang terbuka. Pasangannya terlambat menutup garis.
+
+Qian mengerutkan kening. Ia telah membaca gerakan bahu, tetapi mengabaikan posisi kaki belakang.
+
+“Dia sengaja menunggu sampai lawannya mengubah pijakan,” kata Tang.
+
+“Ya. Aku terlalu memperhatikan bahunya.”
+
+Tang tidak mengejek. “Setidaknya kamu melihat kesalahanmu sendiri.”
+
+Di tengah aula, Han menghentikan demonstrasi dan meminta para murid menyampaikan apa yang mereka perhatikan. Beberapa murid menjawab tentang kecepatan dan kekuatan. Seorang murid lain menyebut panjang lintasan pedang Yunjin.
+
+Han mendengarkan, lalu memandang ke arah bangku.
+
+“Qian. Kamu sudah cukup lama mengamati latihan. Apa yang kamu lihat?”
+
+Beberapa kepala menoleh. Qian tidak segera berdiri. Ia menunggu sampai Han memberi isyarat bahwa ia boleh menjawab dari tempat duduk.
+
+“Pada demonstrasi pertama, murid Yunjin mengubah sudut sebelum lawannya menutup jarak,” kata Qian. “Ia tidak hanya mundur. Ia membuat lawan memutar tubuh untuk mengejar garis serang. Tetapi ketika pijakan belakangnya terlambat, lawan Lingjian dapat menutup ruang yang dibukanya.”
+
+Shen Lanyue mengangguk kecil. “Itu pengamatan yang tepat untuk gerakan tadi.”
+
+Han bertanya, “Bagaimana dengan demonstrasi kedua?”
+
+Qian ragu sejenak. “Saya mengira perubahan bahu menunjukkan ia akan mundur. Ternyata ia hanya mengubah berat tubuh sebelum memutar pinggang. Saya tidak memperhatikan kaki belakangnya.”
+
+“Bagus karena kamu menyebut bagian yang tidak kamu baca,” kata Han. “Tetapi apakah kamu tahu kapan serangan itu benar-benar dimulai?”
+
+Qian menggeleng. “Belum.”
+
+“Gerakan bahu saja tidak cukup. Kaki, pinggang, jarak bilah, dan arah pandang harus dibaca bersama. Bahkan jika semuanya terlihat, lawan masih dapat mengubah keputusan.”
+
+Shen Lanyue menambahkan, “Pengamatan dapat memberi kalian kemungkinan, bukan kepastian. Dalam pertarungan, orang yang kalian hadapi juga sedang mengamati kalian.”
+
+Qian mengangguk. Ia mengingat peringatan Han dari latihan sebelumnya. Melihat urutan gerak tidak berarti memahami alasan setiap gerakan, apalagi mampu mengulanginya.
+
+Di sisi rombongan Yunjin, Pei Zhaolin berdiri bersama dua murid lain. Ia telah memperhatikan jawaban Qian. Ketika para pengajar mulai menyiapkan demonstrasi berikutnya, Pei berbicara singkat kepada Shen Lanyue. Perempuan itu mendengarkan tanpa segera menjawab.
+
+Pei kemudian melangkah ke sisi aula dan berhenti pada jarak yang sopan dari Han.
+
+“Pengajar Han,” katanya, “bolehkah saya meminta satu latihan terbatas setelah sesi pengamatan selesai?”
+
+Han memandangnya. “Dengan siapa?”
+
+Pei mengarahkan pandangan ke bangku tempat Qian duduk. “Dengan murid yang tadi menjelaskan perubahan sudut. Saya ingin mengetahui apakah pengamatannya tetap sama ketika jarak dan irama berubah di hadapannya.”
+
+Qian menatap Pei. Ia tidak menduga pemuda itu akan menyebut dirinya.
+
+Han tidak langsung menjawab. “Qian masih dalam pemulihan. Ia tidak dapat mengikuti latihan senjata.”
+
+“Saya mengerti,” kata Pei. “Saya tidak meminta latihan hari ini jika kondisinya belum memungkinkan. Saya hanya mengajukan permintaan untuk waktu setelah ia mendapat izin.”
+
+Shen Lanyue memandang Pei. “Kamu meminta latihan, bukan menguji orang yang sedang cedera. Jangan mengubahnya menjadi tantangan.”
+
+Pei menundukkan kepala. “Saya memahami.”
+
+Han menoleh kepada Qian. “Kamu tidak perlu menjawab sekarang. Kondisimu lebih dahulu.”
+
+“Saya mengerti, Guru.”
+
+Pei tidak mendesak. Ia kembali ke tempat rombongannya berdiri.
+
+Tang mencondongkan tubuh sedikit ke arah Qian. “Kamu baru saja mendapat undangan latihan.”
+
+“Belum. Han belum menyetujuinya.”
+
+“Dan tabib juga belum.”
+
+Qian memandang telapak tangan kanannya. Kekakuan di pangkal ibu jari masih terasa, bahkan tanpa menggenggam apa pun. Luka pinggangnya pun belum pulih. Ia tidak dapat menerima latihan hanya karena ingin membuktikan bahwa pengamatannya benar.
+
+“Aku tahu,” katanya.
+
+Demonstrasi berlanjut dengan gerakan yang lebih sederhana. Qian tetap memperhatikan, tetapi kali ini ia berusaha mencatat hal-hal yang tidak ia pahami, bukan mengisi kekosongan dengan dugaan.
+
+Ia mulai melihat bahwa perbedaan kedua perguruan bukan sekadar cepat dan lambat, maju dan mundur. Lingjian berusaha menguasai garis dan menutup ruang dengan pijakan yang terjaga. Yunjin lebih sering mengubah sudut dan memaksa lawan menyesuaikan arah, tetapi tetap bergantung pada ketepatan langkah.
+
+Keduanya memiliki celah. Keduanya juga dapat gagal ketika tubuh terlambat mengikuti keputusan.
+
+Qian belum mampu menggunakan prinsip itu dalam pertarungan. Ia bahkan belum yakin telah memahami seluruh bagian yang diperlihatkan.
+
+Namun, kini ia memiliki pertanyaan yang lebih tepat daripada sekadar bagaimana meniru gerakan mereka.
+
+Bagaimana seseorang menjaga pijakan ketika lawan terus mengubah arah?
