@@ -5,7 +5,7 @@ Pusat kerja perencanaan novel. **Tahap aktif: menyempurnakan arsitektur global, 
 ## Dokumen utama
 
 1. **[Bible](00-pedoman/00-bible.md)** — fondasi karakter, dunia, gaya, dan aturan konsistensi.
-2. **[Roadmap utama](01-roadmap/01-roadmap-3400-bab.md)** — arsitektur sebab-akibat dari pembukaan hingga ending; masih draf kerja dan belum disetujui. Angka pada nama file adalah nama lama, bukan target panjang.
+2. **[Roadmap utama](01-roadmap/01-roadmap-3400-bab.md)** — kerangka perjalanan global, identitas penulisan tiap tahap, dan rekonsiliasi rancangan era historis. Angka pada nama file adalah nama lama, bukan target panjang.
 3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — pagar konsistensi yang berlaku untuk roadmap dan ringkasan bab.
 4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam, meridian, dan batas kultivasi.
 5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — perkembangan bela diri Qian tanpa jadwal bab atau teknik wajib.
@@ -23,7 +23,7 @@ Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Deta
 ## Status kerja
 
 - Seluruh file prosa telah dihapus dari `03-naskah/`.
-- Roadmap global sudah memiliki arsitektur sebab-akibat dan putusan uji kritis pertama, tetapi masih draf dan belum disetujui.
+- Kerangka perjalanan global dan prinsip penulisan tiap tahap telah dipertahankan; rekonsiliasi nama era historis dan status plot lama dicatat di Bagian 3D roadmap. Rincian tiap era masih perlu dibahas sebelum ringkasan bab.
 - Turnamen Tujuh Sekte, hadiah Manual Inti, konspirasi Luo Tian, penghancuran dantian, serta waktu pertemuan Xie San/Devan belum dikunci.
 - Sumpah Batu Hitam adalah calon arc pascakeretakan, bukan otomatis konflik Jianghu pertama.
 - Belum ada ringkasan bab yang ditetapkan sebagai rencana final.
