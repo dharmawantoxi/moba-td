@@ -77,7 +77,7 @@ Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte uta
 - **Tambang Besi Beishan** — tambang bijih besi milik Sekte Lingjian. Latar geografis milik Sekte Lingjian; tidak terkait dengan masa kecil Qian dalam kanon baru kecuali kelak ditetapkan melalui rancangan tersendiri.
 - **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
 - **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
-- **Turnamen Tujuh Sekte** — turnamen pedang besar antar-sekte di Zhongyuan; kemenangan Qian di sini membuatnya terkenal.
+- **Turnamen Tujuh Sekte** — rancangan ajang pedang regional antar-sekte di Zhongyuan. Keberadaan, fungsi, waktu, hasil, dan dampaknya terhadap Qian belum diputuskan; kemenangan Qian tidak diasumsikan.
 
 ## 4A. Sekte Lingjian
 
@@ -138,7 +138,7 @@ Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis adalah kerangka kul
 | 8 | Yin Jin | Tenaga tersembunyi — tenaga dipadatkan & dikendalikan |
 | 9 | Dian Feng | Puncak — wuxia tertinggi manusia fana |
 
-Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Chen Qian dihancurkan setelah Turnamen Tujuh Sekte dan pengkhianatan Luo Tian; nomor bab pastinya ditetapkan ulang setelah outline era pascaturnamen disusun.
+Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Nasib dantian Qian belum diputuskan. Penghancuran permanen hanya dipilih jika roadmap membuktikan kebutuhan dramatik dan konsekuensinya.
 
 ## 7. Sistem Xianxia — Tahap Sanskrit Buatan
 
@@ -169,7 +169,7 @@ Nama-nama di atas boleh dipoles penulis, tetapi sumbernya harus tetap konsisten:
 
 ### Pedang Eksekusi
 
-Pedang sejati pertama Chen Qian tetap Pedang Eksekusi Sekte Lingjian, yang kelak digunakan dalam hukuman penghancuran dantiannya setelah Turnamen Tujuh Sekte. Qian membawanya saat melarikan diri setelah hukuman tersebut. Peristiwa ini terjadi jauh setelah Era 1.
+Pedang Eksekusi adalah pedang fisik yang terkait dengan perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian. Pedang ini dapat menjadi senjata yang kelak diperoleh Qian jika jalur konflik Lingjian mengarah ke sana; kaitannya dengan penghancuran dantian dan pelarian belum ditetapkan.
 
 ## 8A. Batas Pengetahuan Tokoh dan Asal-Usul Informasi
 
@@ -236,24 +236,17 @@ Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, o
 
 Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia menemukan bakat Qian melalui pengamatan dan pengujian, lalu memperjuangkan pembebasannya secara resmi.
 
-**Aturan Manual Inti dan penjagaan pascaturnamen**
-Manual Inti memiliki bagian dasar sirkulasi, hubungan napas-bilah, dan catatan lanjutan. Hadiah Qian hanya mencakup bagian yang disetujui, dengan sesi terbatas dan pengawasan; ia tidak boleh membawa, menyalin, atau mengajarkan isi naskah. Akses ke catatan lanjutan merupakan izin terpisah yang memerlukan penilaian kendali tenaga. Karena itu, akses terbatas Qian bukan hak yang lebih tinggi daripada permohonan Luo Tian.
+**Manual Inti, turnamen, dan konflik internal Lingjian — pilihan plot terbuka**
 
-Tetua Wei Jingshan menjaga ruang dan naskah. Izin, waktu, bagian yang dibaca, pendamping, serta pengembalian dicatat oleh lebih dari satu petugas dan dicocokkan dengan salinan pemeriksaan Balai Urusan Dalam. Penjagaan koridor, pengesahan izin, dan pengawasan ruang baca merupakan kewenangan yang berbeda. Sistem dapat mengalami kesalahan pencatatan, tetapi selisih harus diperiksa melalui catatan dan kesaksian; satu orang tidak dapat mengubah seluruh jejak akses. Pengkhianatan Era 7 harus dibangun melalui bantuan orang dalam, penyalahgunaan kewenangan, dan bukti yang dimanipulasi secara masuk akal, bukan kelalaian penjaga.
+Manual Inti, hadiah akses, penjagaan naskah, dan penyalahgunaan catatan akses berasal dari rancangan plot lama. Semuanya dapat dipakai kembali hanya jika memiliki fungsi dramatik yang lebih kuat daripada alternatifnya. Jika Manual Inti dipertahankan, isi, kepemilikan, aturan akses, pencatatan, dan akibat penyalahgunaannya harus jelas. Sistem penjagaan yang ketat tidak boleh ditembus oleh satu orang atau satu dokumen tanpa rangkaian bantuan dan bukti yang dapat diuji.
 
 ### Luo Tian
 
-Putra Pemimpin Sekte Lingjian. Sebelum Turnamen Tujuh Sekte, Luo Tian tidak memperhatikan Qian secara pribadi dan tidak memerintahkan orang mengawasinya. Dendam Luo Tian baru tumbuh setelah Qian memenangkan turnamen dan mengalahkan Shen Qingyuan di final, memperoleh hak akses sah dan diawasi ke Manual Inti yang telah lama diinginkan Luo Tian untuk menyempurnakan pedangnya dan memperoleh pengakuan ayahnya, serta mulai dibandingkan dan dipuji oleh para tetua.
-
-Pada Era 6, Luo Tian mengajukan akses resmi ke bagian lanjutan Manual Inti, tetapi permohonannya ditunda sampai ia lulus penilaian kendali tenaga. Qian menjalankan hadiah aksesnya secara sah, terbatas, dan diawasi. Kecemburuan Luo Tian tumbuh melalui penolakan prosedural, perbandingan hasil, dan rasa bahwa Qian memperoleh pengakuan yang ia inginkan.
-
-Pada Era 7, setelah bantuan, kesempatan, dan penyalahgunaan kewenangan dibangun, Luo Tian mencuri Manual Inti dari ruang dalam dan membunuh Tetua Wei Jingshan yang memergokinya. Ia mengalihkan tuduhan kepada Qian dengan memanfaatkan catatan akses yang sah dan saksi palsu. Tuduhan resmi kepada Qian adalah membunuh tetua, mencuri Manual Inti, dan mengkhianati sekte. Setelah proses tuduhan dan keputusan sekte, dantian Qian dihancurkan permanen sebagai hukuman. Pemimpin sekte mengorbankan Qian demi putranya.
-
-Urutan emosi Luo Tian: tidak peduli, harga diri tersentuh, kesal, melihat Qian sebagai ancaman, lalu mencari cara menyingkirkannya. Jangan membuatnya memantau Qian sejak Era 1.
+Luo Tian adalah putra Pemimpin Sekte Lingjian dalam rancangan karakter saat ini. Kedudukannya dapat memberi akses, harapan, tekanan keluarga, dan konflik kepentingan, tetapi tidak otomatis menjadikannya antagonis utama. Jika ia dipertahankan sebagai lawan besar Qian, motivasinya harus melampaui kecemburuan: ia memerlukan pandangan tentang warisan, hak, kedudukan, dan kekuasaan; pilihan yang ia buat harus memiliki kesempatan, batas, sekutu, risiko, dan akibat. Ia tidak boleh mengawasi Qian sejak awal tanpa alasan atau melakukan pengkhianatan besar hanya karena Qian mendapat hadiah.
 
 ### Shen Qingyuan
 
-Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi atau sekutu tetap; nasibnya kelak berakhir dalam pengkhianatan atau perang sekte.
+Shen Qingyuan adalah tokoh pendekar muda dari klan pedang dalam rancangan turnamen lama. Peran, hubungan dengan Qian, hasil pertemuan, dan nasibnya belum ditetapkan. Jangan menulis kemenangan final Qian atau menjadikannya rival abadi sebelum fungsi tokoh tersebut lolos uji roadmap.
 
 ## 10. Catatan Alur Lama (Historis, Bukan Roadmap Aktif)
 
@@ -289,7 +282,7 @@ Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenja
 - Tidak ada subplot investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili yang berdiri sendiri dalam susunan Era 2 revisi. Informasi jalur yang diperlukan boleh muncul singkat sebagai konteks, tetapi tidak boleh menambah rangkaian administrasi panjang atau konspirasi baru.
 - Kunjungan Sekte Yunjin adalah pertukaran terbatas yang wajar, bukan permusuhan turun-temurun. Pei Zhaolin melihat sendiri pengamatan Qian dalam demonstrasi, lalu menguji Qian setelah izin tabib memungkinkan. Pei mengalahkan Qian melalui penguasaan jarak dan perubahan irama; kekalahan ini berbeda dari kekalahan Xu.
 - Pada akhir Era 2, Qian memiliki dasar resmi pedang Lingjian, kendali qi awal, pengalaman lapangan yang berakhir dengan kegagalan sebagian, dan prototipe rangkaian gerak yang belum matang. Ia belum menjadi nama besar Jianghu, belum masuk daftar awal Turnamen Tujuh Sekte, belum memiliki teknik khas matang, dan belum bercita-cita menjadi pendekar terkuat.
-- Era 2 berakhir dengan kesiapan terbatas untuk mengambil tugas luar, bukan promosi besar atau pengakuan berlebihan. Era 3 dapat dibuka melalui kontrak pengawalan menuju Qinghe yang memiliki fungsi berbeda dari misi pencarian Song Jue.
+- Era 2 berakhir dengan kesiapan terbatas untuk mengambil tugas luar, bukan promosi besar atau pengakuan berlebihan. Jalur pertama Qian ke Jianghu harus dipilih ulang melalui roadmap. Hindari misi pengawalan berulang dan jangan menganggap kontrak Qinghe sebagai pembuka wajib.
 - Tidak ada jumlah bab atau nomor bab tetap. Urutan peristiwa ditentukan oleh sebab-akibat, kematangan kemampuan, konsekuensi, dan pengalaman pembaca.
 
 ### Tokoh Pendukung Era 2 yang Dikunci
@@ -307,9 +300,9 @@ Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenja
 - **Nama asli dari Saptaloka:** **Devan** (Sanskrit).
 - **Siapa dia:** Kultivator jatuh buronan dari Saptaloka yang kultivasinya hancur sebagian. Buronannya terkait misteri segel Saptaloka (*usulan bible: ia melarikan diri setelah membantu/meretakkan segel antar-lapis, dan Saptaloka memburunya karena ia tahu asal-usul susunan tujuh langit*).
 - **Kondisi mental:** Rusak setelah jatuh dari langit. Bicara dan perilakunya tidak menentu; ia bisa brilian sesaat lalu hilang akal.
-- **Pertemuan:** **Bukan di Bab 1 dan bukan di akhir wuxia.** Qian bertemu Xie San saat kabur setelah dantian dihancurkan, dalam rangkaian peristiwa setelah Turnamen Tujuh Sekte. Waktu dan keadaan pertemuan pertama belum ditetapkan; harus ditentukan oleh roadmap global setelah motif dan jalur Devan matang.
+- **Pertemuan:** Bukan pada pembukaan. Xie San/Devan masuk setelah perjalanan Qian dan petunjuk dunia atas cukup matang. Ia dapat muncul setelah keretakan besar atau pelarian jika pilihan itu terbukti kuat, tetapi pertemuan tidak dikunci pada penghancuran dantian atau turnamen.
 - **Peran setelah itu:** Datang-pergi tak menentu. Mengajar hanya sepotong-sepotong, lalu menghilang, lalu muncul lagi. Pertemuan awal tidak langsung membentuk hubungan guru-murid; Qian tetap curiga dan harus menilai sendiri apakah petunjuk Devan dapat dipercaya.
-- **Ajaran:** **Napas xianxia yang terdegradasi**, disesuaikan agar tubuh wuxia Qian yang dantiannya hancur bisa bangkit dan mendaki jianghu lagi.
+- **Ajaran:** Petunjuk napas dan hukum kultivasi Saptaloka yang terdegradasi. Bentuk ajaran harus disesuaikan dengan keadaan Qian yang benar-benar dipilih dalam roadmap; bukan manual lengkap atau pemulihan instan.
 - **Fungsi jangka panjang:** Suara dan ingatan ajarannya menemani Qian sampai puncak wuxia, lalu menjadi benih transisi ke Saptaloka. Kebenaran Devan adalah salah satu misteri utama yang ditutup di Langit Ketujuh.
 
 ## 12. Format Penulisan
@@ -364,7 +357,9 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 - Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
 
 
-## Kanon Struktur Era 2 (rancangan kerja, rentang bab fleksibel)
+## Catatan Historis Struktur Era 2 — Tidak Mengikat
+
+> Bagian ini dan catatan struktur Era 3–4 di bawah merekam rancangan lama. Nomor bab, urutan, kontrak, hasil duel, dan hubungan sebab-akibatnya tidak berlaku otomatis. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap utama.
 
 Era 2 dimulai setelah Qian dibebaskan dan diterima sebagai murid luar. Nomor bab dan panjang era tidak ditetapkan sebelum kebutuhan alur serta build-up diperiksa. Seluruh draf prosa Era 2 telah dihapus. Rancangan Era 2 terdahulu adalah bahan historis dan harus diuji ulang dalam roadmap global.
 
@@ -380,7 +375,7 @@ Pada akhir Era 2, Qian memiliki dasar resmi pedang Lingjian, kendali qi awal, pe
 
 
 
-## Kanon Struktur Era 3 (Bab 76–120)
+## Catatan Historis Struktur Era 3 — Nomor Bab Dicabut
 
 Era 3 berlangsung di Qinghe dan berpusat pada satu rangkaian konflik lokal: pengalihan muatan barang, pencurian manual warisan Perguruan Batu Sela, perpecahan internal perguruan, kerja sama mantan murid Duan He dengan broker He Shun, dan pelelangan tersembunyi. He Shun hanya broker regional, bukan pengendali organisasi besar. Duan He pernah memperoleh akses sah untuk mempelajari sebagian teknik Batu Sela, tetapi mencuri manual fisik dan menjualnya tanpa hak. Keluhannya mengenai pembagian sumber daya memiliki dasar, tetapi tidak membenarkan pengalihan muatan dan pengorbanan pengangkut.
 
@@ -393,7 +388,7 @@ Qian mengalami patah tulang rusuk dan cedera lengan pada Bab 97. Perawatan Shen 
 Pada akhir Bab 120, Qian kehilangan kesempatan memperoleh imbalan, seorang pengawal karavan tewas, Tang Mu kehilangan peluang kontrak dagang, dan He Shun menghilang. Qian kembali menuju Lingjian untuk seleksi berikutnya. Ia mulai menginginkan kekuatan lebih besar karena menyadari keterbatasannya, tetapi belum memiliki ambisi matang menjadi pendekar terkuat. Era 3 berakhir di Qinghe dan Era 4 dimulai dengan perjalanan pulang.
 
 
-## Kanon Struktur Era 4 (Bab 121–180)
+## Catatan Historis Struktur Era 4 — Nomor Bab Dicabut
 
 Era 4 harus terasa berbeda dari konflik Qinghe pada Era 3. Konflik Changfeng berpusat pada hak penjagaan jalur, pungutan jalan, patok batas wilayah, dan perbaikan jembatan. Tidak ada pencurian manual, pelelangan barang curian, atau pengalihan muatan sebagai tulang punggung konflik. Biro Pengawal Jiyun mengawal juru ukur, pekerja perbaikan, dan wakil desa. Perguruan Tombak Canghe mempertahankan perjanjian penjagaan lama; Panji Retak menuntut pembagian hak dan keuntungan yang lebih adil, tetapi sebagian anggotanya menggunakan barikade dan pungutan paksa. Qiao Liansheng menjual jadwal patroli dan rute pemeriksaan kepada pihak yang membayar. Ia ditahan setelah bukti diserahkan kepada pejabat wilayah; ia bukan dalang organisasi besar.
 
@@ -440,14 +435,16 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 - Pemimpin Sekte tidak mengatur pencurian sejak awal. Setelah menyadari bukti mengarah kepada putranya, ia memilih membatasi penyelidikan dan mengorbankan Qian demi melindungi Luo, kedudukan keluarga, dan stabilitas Lingjian.
 - Hukuman Qian adalah penghancuran dantian permanen dan pengusiran dari Lingjian. Waktu penghancuran belum ditetapkan. Tidak ada pemulihan dantian lama, dantian kedua, atau teknik qi baru setelahnya.
 - Pedang Eksekusi adalah pedang fisik milik perlengkapan hukuman Lingjian, bukan pusaka mistis dan tidak memilih Qian. Pedang itu digunakan untuk menghancurkan dantian Qian; ia merebutnya saat melarikan diri pada waktu yang belum ditetapkan.
-- Qian bertemu Xie San setelah pelarian (waktu belum ditetapkan) setelah keluar dari wilayah Lingjian. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Perjalanan pascadantian dimulai setelahnya; sistem kultivasi baru masih dalam redesain dan tidak boleh diasumsikan sebagai Jaringan Simpul 18 simpul.
+- Pertemuan Qian dengan Xie San/Devan belum ditetapkan; ia harus muncul ketika jalur karakter dan misteri dunia atas telah siap. Xie San hanya menghentikan pendarahan dan memberi petunjuk awal. Perjalanan pascadantian dimulai setelahnya; sistem kultivasi baru masih dalam redesain dan tidak boleh diasumsikan sebagai Jaringan Simpul 18 simpul.
 
 
 ### Catatan Historis Era 8 — Outline Lama Tidak Mengikat
 
 Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti rancangan kerja dalam `09-sirkulasi-dan-konflik-jianghu.md`.
 
-## 18. Konflik Jianghu Pertama — Sumpah Batu Hitam
+## 18. Calon Konflik Jianghu Pascakeretakan — Sumpah Batu Hitam
+
+> Rancangan ini adalah kandidat arc untuk tahap setelah keretakan besar, bukan konflik Jianghu pertama yang wajib terjadi. Gunakan hanya jika posisi Qian, kebutuhan identitas/perlindungan, serta hubungan para pihak cocok dengan roadmap final.
 
 Rancangan konflik utama pertama Era 8 berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai mengawasi pertukaran tawanan. Kedua pihak menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian; tidak ada pihak yang sepenuhnya bersih.
 
