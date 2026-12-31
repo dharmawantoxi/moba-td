@@ -16,7 +16,7 @@ Telapak kanannya masih dibalut. Pangkal ibu jari terasa kaku ketika ia menggerak
 
 “Kalau kamu terus memeriksa roti itu, lonceng akan berbunyi sebelum kamu selesai.”
 
-Pemuda di ranjang seberang sedang mengikat rambut. Tubuhnya sedang, wajahnya bulat, dan bekas luka kecil tampak di punggung tangan kanannya. Ikatan rambutnya sedikit miring, seolah ia lebih mementingkan agar rambut tidak jatuh ke wajah daripada membuatnya rapi.
+Pemuda di ranjang seberang sedang mengikat rambut. Tubuhnya sedang, wajahnya bulat, dan bekas luka kecil tampak di punggung tangan kanannya. Ikatan rambutnya sedikit miring; ia lebih mementingkan agar rambut tidak jatuh ke wajah daripada membuatnya rapi.
 
 Qian menoleh.
 
@@ -208,7 +208,7 @@ Qian tidak menjawab ejekan itu. Ia tidak ingin membuat pertengkaran yang dapat m
 
 “Apa kamu keberatan saya mengikuti jadwal yang ditetapkan Balai Pengajaran?” tanya Qian.
 
-“Saya keberatan jika orang yang belum dapat mengendalikan pedang ditempatkan dalam latihan yang menuntut pasangan menjaga keselamatan satu sama lain.”
+“Aku keberatan jika orang yang belum dapat mengendalikan pedang ditempatkan dalam latihan yang menuntut pasangan menjaga keselamatan satu sama lain.”
 
 “Kalau begitu, biarkan pengajar menilai.”
 
@@ -251,7 +251,6 @@ Xu memberi hormat singkat. “Saya mengerti.”
 ***
 
 
-
 ## Bab 9 — Kekalahan dan Batas Tubuh
 
 Uji gerak dilakukan di halaman kecil dengan dua pengajar sebagai pengawas. Murid-murid lain diminta menjaga jarak. Han berdiri di sisi utara, sedangkan seorang pengajar senior bernama Sun Ke mengawasi dari sisi berlawanan.
@@ -286,7 +285,7 @@ Kali ini Qian tidak segera bergerak. Xu mengangkat pedang, lalu menurunkan ujung
 
 Tetapi Xu tidak menyerang dari garis itu. Ia menggeser kaki belakang ke luar dan memutar pinggang. Bilahnya bergerak menyilang dari sudut yang lebih rendah.
 
-Qian terlambat mengubah pijakan. Ia mencoba memutar pedang untuk menutup garis serang, tetapi perubahan arah membuat pangkal ibu jarinya tertarik. Rasa nyeri menyentak genggamannya. Jari-jarinya terbuka tanpa ia kehendaki, dan pedang kayu itu jatuh sebelum bilah Xu menyentuhnya.
+Qian terlambat mengubah pijakan. Ia mencoba memutar pedang untuk menutup garis serang, tetapi perubahan arah membuat pangkal ibu jarinya tertarik. Rasa nyeri membuat genggamannya terlepas. Jari-jarinya terbuka tanpa ia kehendaki, dan pedang kayu itu jatuh sebelum bilah Xu menyentuhnya.
 
 Pedang Qian membentur tanah.
 
@@ -602,7 +601,7 @@ Zhao Ning tidak ikut menanggapi. Ia memeriksa tali sarung pedangnya, lalu bertan
 
 Fang membuka kantong dan memeriksa air, kain pembalut, tali, serta bekal kering. Ia membagi sebagian kepada Tang dan Zhao Ning, kemudian menyerahkan sebuah papan catatan tipis kepada Qian.
 
-“Kamu mencatat temuan. Jangan menulis dugaan seolah-olah itu fakta. Jika tidak yakin, katakan tidak yakin.”
+“Kamu mencatat temuan. Jangan menulis dugaan sebagai fakta. Jika tidak yakin, katakan tidak yakin.”
 
 Qian menerima papan itu dengan tangan kiri. “Saya paham.”
 
@@ -736,7 +735,7 @@ Fang memandang semak itu beberapa saat. Ia tidak menemukan bentuk tubuh atau kil
 
 Ia mengangkat tangan, memberi tanda agar semua tetap merunduk.
 
-Suara mendesing memecah udara.
+Suara mendesing terdengar dari arah semak.
 
 Sebuah batu melesat dari arah semak timur dan menghantam tanah terbuka di tempat yang sebelumnya menjadi jalur paling langsung menuju pos. Pecahan tanah dan kerikil memercik ke samping.
 
@@ -798,7 +797,7 @@ Fang memberi isyarat agar kelompok menunggu.
 
 Qian memandang pintu yang terbuka sedikit. Ia mulai memahami perbedaan antara melihat tanda bahaya dan mengetahui seluruh bahaya. Pengamatan dapat mengubah satu keputusan, tetapi tidak menghapus ketidakpastian.
 
-Dari balik dinding pos terdengar bunyi pendek, seperti kayu yang bergeser.
+Dari balik dinding pos terdengar bunyi pendek dari kayu yang bergeser.
 
 Semua orang menahan gerak.
 
@@ -821,7 +820,7 @@ Tidak ada jawaban.
 
 Fang menggeser kaki ke sisi kanan. Ujung pedangnya tetap mengarah ke pintu, tetapi tubuhnya tidak berdiri tepat di hadapan bukaan. Ia memberi isyarat kepada Zhao Ning untuk mengawasi sudut belakang bangunan.
 
-Qian melihat tanah di dekat ambang. Garis-garis gelap yang sebelumnya tampak seperti bekas seretan ternyata bercampur dengan noda merah kecokelatan. Salah satunya masih basah di bagian tengah. Di dekat tiang, sebuah tali pendek tergeletak. Salah satu ujungnya terurai, sedangkan ujung lain masih terikat pada potongan kulit.
+Qian melihat tanah di dekat ambang. Garis-garis gelap di dekat ambang ternyata bercampur dengan noda merah kecokelatan; salah satunya masih basah di bagian tengah. Salah satunya masih basah di bagian tengah. Di dekat tiang, sebuah tali pendek tergeletak. Salah satu ujungnya terurai, sedangkan ujung lain masih terikat pada potongan kulit.
 
 “Fang,” kata Qian lirih. “Ada darah di dekat pintu. Belum kering.”
 
@@ -887,7 +886,7 @@ Qian bangkit dengan susah payah. Ia tidak mencoba mendekat lagi.
 
 Di sisi lain, Zhao Ning berhasil menahan tongkat lawan dengan bilah pedangnya, tetapi penyerang memutar tongkat dan menghantam sisi lututnya. Zhao Ning kehilangan keseimbangan. Ia jatuh dengan satu kaki terlipat, lalu mengayunkan pedang untuk menjaga lawan tetap jauh.
 
-Fang masih bertarung di depan pintu. Lelaki berjaket cokelat menyerang dengan golok dan tongkat pendek secara bergantian. Fang menangkis satu serangan, tetapi tongkat menyusup dari bawah dan menghantam sisi lengannya. Pedang Fang hampir terlepas. Ia mundur, menahan rasa sakit, lalu menebas ke arah kaki lawan. Penyerang melompat ke belakang dan masuk kembali ke bangunan.
+Fang masih bertarung di depan pintu. Lelaki berjaket cokelat menyerang dengan golok dan tongkat pendek secara bergantian. Fang menangkis satu serangan, tetapi tongkat bergerak dari bawah dan menghantam sisi lengannya. Pedang Fang hampir terlepas. Ia mundur, menahan rasa sakit, lalu menebas ke arah kaki lawan. Penyerang melompat ke belakang dan masuk kembali ke bangunan.
 
 “Jumlah mereka lebih dari dua!” teriak Tang.
 
@@ -981,7 +980,7 @@ Di belakang, Pos Batu Lonceng kembali tertutup semak dan batu.
 
 Qian sempat menoleh sekali. Ia telah melihat gerakan yang menyelamatkan mereka dari serangan pertama. Namun, ketika serangan datang dari sisi yang berbeda, pengamatan itu tidak cukup. Ia terlambat membaca perubahan pijakan, tidak mampu menahan benturan, dan tidak dapat mencapai kurir yang mereka cari.
 
-Mereka membawa pulang tiga orang yang terluka dan pengetahuan tentang tempat para perampas bersembunyi. Song Jue tetap tertinggal. Laporan bersegel masih berada di tangan orang-orang yang menyerang mereka.
+Mereka membawa pulang empat orang yang terluka dan pengetahuan tentang tempat para perampas bersembunyi. Song Jue tetap tertinggal. Laporan bersegel masih berada di tangan orang-orang yang menyerang mereka.
 
 Kali ini, mereka tidak pulang dengan tugas yang selesai.
 
@@ -1448,7 +1447,7 @@ Zhou mencatat keterangannya.
 
 “Mungkin, tetapi kami belum memiliki petunjuk baru. Song Jue belum cukup kuat untuk diperiksa panjang. Kami tidak akan memaksanya memberi keterangan sebelum tabib mengizinkan.”
 
-Zhou menggulung peta sebagian. “Ada satu hal lagi. Balai Tugas mencatat bahwa kelompok kalian membawa pulang tiga orang terluka dan gagal membawa kurir serta laporan. Regu lanjutan menemukan Song Jue karena petunjuk yang kalian berikan. Kedua hal itu akan dicatat bersama, bukan saling menghapus.”
+Zhou menggulung peta sebagian. “Ada satu hal lagi. Balai Tugas mencatat bahwa kelompok kalian membawa pulang empat orang terluka dan gagal membawa kurir serta laporan. Regu lanjutan menemukan Song Jue karena petunjuk yang kalian berikan. Kedua hal itu akan dicatat bersama, bukan saling menghapus.”
 
 Fang mengangguk. “Saya memahami.”
 
@@ -1500,7 +1499,7 @@ Mereka berhenti di persimpangan lorong. Tang harus kembali ke ruang perawatan, s
 
 Qian mengangguk lalu berjalan ke arah ruang tabib.
 
-Hari itu tidak memberinya teknik baru, kemenangan, atau tugas berikutnya. Ia hanya mengetahui bahwa sebuah keputusan di jalan dapat menjangkau orang-orang yang tidak pernah dilihatnya, dan bahwa laporan yang hilang dapat membuat kerugian kecil menyebar lebih jauh daripada luka yang tampak.
+Hari itu tidak memberinya teknik baru, kemenangan, atau tugas berikutnya. Ia baru mengetahui bahwa sebuah keputusan di jalan dapat memengaruhi orang-orang yang tidak pernah dilihatnya, dan bahwa laporan yang hilang dapat menimbulkan kerugian bagi banyak orang yang tidak mengalami luka fisik.
 
 Ia belum tahu bagaimana mencegah hal semacam itu terjadi lagi.
 
@@ -1697,7 +1696,7 @@ Qian memperhatikan kaki murid itu. Setiap kali bilah bergerak ke luar, pijakanny
 
 Tang mengamati beberapa saat. “Jadi mereka lebih mengutamakan sudut?”
 
-“Dalam gerakan tadi, sepertinya begitu.”
+“Dalam gerakan tadi, saya menduga begitu.”
 
 Qian berhenti sebelum menambahkan kesimpulan. Ia hanya melihat satu rangkaian demonstrasi. Ia belum tahu apakah prinsip itu digunakan dalam semua keadaan atau hanya cocok untuk latihan tersebut.
 
@@ -1880,8 +1879,6 @@ Malam itu ia tidak mengulang gerakan dengan pedang. Ia hanya mengingat demonstra
 
 ***
 
-***
-
 Pemeriksaan singkat Du Heng tidak menemukan pembengkakan baru. Pangkal ibu jari masih kaku, tetapi Qian dapat menggenggam pedang kayu ringan tanpa rasa sakit selama tidak menambah tekanan.
 
 “Batasnya tetap sama,” kata Du Heng. “Tiga rangkaian pendek. Jangan menahan benturan. Setelah itu, saya periksa lagi.”
@@ -1987,8 +1984,6 @@ Qian memandangnya. “Kamu melihat bagian kedua?”
 Qian mengangguk. Tang tidak memberi penilaian lebih jauh. Ia memiliki pengamatannya sendiri dan tidak berusaha menghibur Qian.
 
 Hari itu tidak memberinya teknik baru. Ia hanya mengetahui bahwa perubahan jarak dapat memaksanya mengambil keputusan sebelum ia siap, dan lawan yang menguasai irama dapat membuat satu gerakan yang benar menjadi terlambat.
-
-***
 
 ***
 
