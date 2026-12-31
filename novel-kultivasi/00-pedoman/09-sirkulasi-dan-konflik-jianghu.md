@@ -1,6 +1,6 @@
 # Sirkulasi Pascadantian dan Konflik Jianghu Pertama — Langit Kedua
 
-> **Status:** rancangan kerja yang siap diuji dalam pengembangan cerita, bukan kanon kebal revisi. Dokumen ini melengkapi Bible dan Redesain Era 8. Tidak ada nomor bab atau panjang arc yang ditetapkan.
+> **Status: bahan historis, bukan acuan aktif.** Sistem Sirkulasi Tanpa Pusat dan konflik yang dirancang di sini belum disahkan sebagai alur final. Gunakan hanya setelah diuji terhadap roadmap global baru. Tidak ada nomor bab atau panjang arc yang mengikat.
 
 # Bagian I — Sirkulasi Tanpa Pusat
 
