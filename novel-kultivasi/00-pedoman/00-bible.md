@@ -214,7 +214,7 @@ Aliran Inti menjaga kesinambungan, Aliran Cabang mengarahkan sebagian aliran ke 
 
 Rancangan lama Jaringan Simpul Tiga Arus, 18 simpul, dan enam jenjang telah ditarik dari jalur aktif. Nama Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian tidak lagi menjadi jenjang wajib. Perkembangan Qian dicatat melalui kemampuan yang benar-benar ia buktikan, bukan nomor bab atau tangga level.
 
-Xie San/Devan memberi petunjuk napas xianxia terdegradasi, bukan manual lengkap dan bukan pemulih dantian. Tabib atau ahli meridian dapat membantu pemeriksaan dan perawatan, tetapi tidak otomatis mengenali struktur langka Qian. Pengetahuan harus berasal dari pengalaman, sumber yang jelas, percobaan, kegagalan, dan pengujian. Rincian aktif tercatat di [dokumen Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md).
+Xie San/Devan memberi petunjuk napas xianxia terdegradasi, bukan manual lengkap dan bukan pemulih dantian. Tabib atau ahli meridian dapat membantu pemeriksaan dan perawatan, tetapi tidak otomatis mengenali struktur langka Qian. Pengetahuan harus berasal dari pengalaman, sumber yang jelas, percobaan, kegagalan, dan pengujian. Rincian bersyarat mengenai Sirkulasi Tanpa Pusat hanya berlaku jika penghancuran dantian permanen dipilih; prinsip dan batasnya tercantum pada Bagian 4 dokumen Sistem Kultivasi dan Teknik. Calon konflik Yanshui belum menjadi alur aktif dan harus dirancang ulang jika kelak dipilih.
 
 ## 8D. Identitas Bela Diri Chen Qian
 
@@ -266,7 +266,7 @@ Bagian ini mempertahankan keputusan dan rancangan terdahulu sebagai arsip kontek
 8. **Rancangan era pascakejatuhan:** pengembaraan Qian setelah kemungkinan kehilangan dantian. Outline lama telah ditarik dari jalur aktif; rancangan pascadantian tetap bahan historis dan harus diuji ulang.
 9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
-Rancangan Era 1 lama tersimpan dalam dokumen pendukung yang kini berstatus historis. Prosa pembuka telah dihapus. Premis yang masih menjadi fondasi adalah Qian sebagai budak Lingjian sejak kecil, berusia 14 tahun pada awal cerita, dan berusaha memperoleh kebebasan; urutan adegan harus diuji kembali terhadap roadmap global.
+Catatan historis Era 1 di Bible bukan rancangan adegan yang mengikat. Rancangan kerja Era 1 yang sedang dibahas berada di Bagian 3A roadmap; ia belum menjadi kanon final sampai disetujui. Prosa pembuka telah dihapus.
 
 
 ### Catatan Historis Era 8 — Tidak Mengikat Roadmap Baru
@@ -456,4 +456,4 @@ Qian memasuki Yanshui untuk membeli identitas sementara dan tanda lintas dari Ji
 
 Arah akhir kerja: Qian menolak menjadi kambing hitam dan memanfaatkan kekacauan untuk keluar. Ia membunuh seorang penjaga yang menghalangi jalannya; Gu Yan melarikan diri melalui jalur lain. Qian gagal memperoleh identitas resmi dan tanda lintas, tetap menjadi buronan, dan kini menghadapi tuduhan pembunuhan yang memiliki dasar sebagian. Gencatan senjata menjadi rapuh atau runtuh.
 
-Konflik ini tidak wajib menghasilkan peningkatan kultivasi. Qian boleh menyelesaikannya tanpa berhasil mengalirkan qi. Rincian agenda, tahapan dramatik, ragam pertarungan, dan profil tokoh terdapat di 09-sirkulasi-dan-konflik-jianghu.md serta 02-rupa-tokoh.md. Semua detail tetap dapat direvisi setelah diuji terhadap kualitas cerita.
+Konflik ini tidak wajib menghasilkan peningkatan kultivasi. Qian boleh menyelesaikannya tanpa berhasil mengalirkan qi. Rincian agenda dan tahapan dramatik konflik Yanshui belum menjadi acuan aktif dan harus dirancang ulang jika kelak dipilih. Profil tokoh yang telah tercatat di 02-rupa-tokoh.md tetap perlu diuji terhadap roadmap sebelum digunakan.
