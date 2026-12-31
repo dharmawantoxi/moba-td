@@ -964,3 +964,17 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Du Heng memeriksa tangan setelah latihan; tidak ada pembengkakan atau nyeri baru, tetapi kekakuan tetap ada. Izin pedang tetap satu rangkaian pendek, tanpa latihan berpasangan atau menerima benturan.
 - [ ] Tidak ada jurus pribadi baru, teknik bernama, qi tempur, kemajuan kultivasi, kemenangan, atau duel.
 - [ ] Kemampuan observasi Qian tetap memiliki batas: ia dapat mengingat gerak, tetapi kesimpulannya bisa salah dan ia belum mampu mengeksekusi gerakan senjata lain.
+
+## 58. Pemeriksaan tambahan prosa Era 2 — Bab 54
+
+- [ ] Latihan berlangsung tanpa senjata dan tanpa kontak fisik; Han menguji keputusan, jarak, sudut, serta pijakan melalui petak dan penanda.
+- [ ] Qian tetap mengikuti batas Du Heng: tidak ada latihan berpasangan, benturan, tumpuan telapak kanan, atau tambahan latihan pedang.
+- [ ] Qian membuat kesalahan terukur ketika memilih jalur terlalu cepat, melangkah terlalu lebar, dan bergerak sebelum perubahan jarak benar-benar terjadi.
+- [ ] Qian belajar memisahkan gerak yang terlihat dari dugaan tentang maksud lawan; satu celah yang tampak belum tentu aman atau dapat digunakan untuk menyerang.
+- [ ] Kerangka tiga tahap mulai terbentuk sebagai gagasan pribadi: langkah menyamping untuk keluar dari garis serang, perubahan sudut, lalu serangan balasan hanya jika celah benar-benar terbuka.
+- [ ] Kerangka tersebut belum bernama, belum menjadi jurus matang, tidak wajib dilakukan dalam urutan tetap, dan dapat gagal atau dihentikan sebelum tahap serangan.
+- [ ] Tidak ada penggunaan teknik eksklusif, peniruan sempurna, qi tempur, kemajuan kultivasi, kemenangan, atau pertarungan nyata.
+- [ ] Qian belum mengembangkan ambisi menjadi pendekar terkuat; motivasinya tetap bertambahnya kemampuan untuk menentukan tindakan dan menjaga keselamatan diri.
+- [ ] Du Heng memeriksa tangan setelah latihan; tidak ada pembengkakan atau nyeri baru, tetapi kekakuan tetap ada dan izin pedang tidak bertambah.
+- [ ] Bab 54 menjadi awal kerangka prototipe tiga tahap sesuai Bible Era 2; nama Tiga Langkah Pemutus Irama tidak digunakan sebelum perkembangan yang ditetapkan pada Era 3.
+- [ ] Tidak dibuat berkas audit baru; pemeriksaan dicatat di dokumen konsistensi yang sudah ada.
