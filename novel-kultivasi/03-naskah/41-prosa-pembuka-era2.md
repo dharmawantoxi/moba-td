@@ -1363,7 +1363,7 @@ Dan orang yang memilih mundur tetap harus hidup dengan orang yang tertinggal.
 
 ***
 
-Pagi berikutnya, Qian sudah dapat berjalan tanpa harus berhenti setiap beberapa langkah. Nyeri di pinggangnya belum hilang, tetapi tidak lagi menusuk seperti kemarin. Du Heng tetap melarangnya berlatih, mengangkat beban, atau melakukan gerakan yang memutar tubuh dengan cepat.
+Pagi berikutnya, Qian sudah dapat berjalan tanpa harus berhenti setiap beberapa langkah. Nyeri di pinggangnya berkurang dibandingkan kemarin, tetapi belum hilang. Du Heng tetap melarangnya berlatih, mengangkat beban, atau melakukan gerakan yang memutar tubuh dengan cepat.
 
 Qian menerima larangan itu tanpa berdebat. Ia tahu tabib tidak akan mengubah keputusan hanya karena ia merasa mampu berdiri.
 
