@@ -32,12 +32,12 @@
 ## 3. Lingjian dan tokoh awal
 
 - Lingjian adalah sekte pedang besar tingkat regional, bukan penguasa seluruh Jianghu.
-- Budak bukan murid dan tidak otomatis memiliki hak belajar bela diri.
+- Budak bukan murid dan tidak otomatis memiliki hak belajar bela diri. Lingjian memiliki Daftar Budak Tugas Berisiko untuk mengalokasikan budak ke pekerjaan berbahaya yang dibutuhkan balai, kelompok tugas, atau murid luar/dalam.
 - Lingjian memiliki orang baik, netral, arogan, korup, dan kejam; jangan menggambarkan seluruh sekte sebagai satu watak.
 - Qian tidak dapat pergi begitu saja pada awal cerita karena keterbatasan perlindungan, sumber daya, dan risiko ditangkap kembali.
 - Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua, bukan Pemimpin Sekte atau pendekar terkuat.
-- Gu dapat menguji, menyelidiki, merekomendasikan, dan memberikan suara; ia tidak dapat membebaskan Qian seorang diri.
-- Pembebasan budak dan penerimaan sebagai murid luar merupakan dua keputusan terpisah.
+- Gu dapat meminta pemeriksaan tanggung jawab Balai Pengajaran, menguji atau merekomendasikan sesuai kewenangannya, dan memberikan suara; ia tidak dapat membebaskan Qian seorang diri.
+- Daftar Budak Tugas Berisiko bukan jalur pembebasan: budak tetap berstatus budak, tidak otomatis memperoleh upah atau hak murid, dan sering ditempatkan pada bagian tugas paling berbahaya. Budak yang menunjukkan kecakapan dapat direkomendasikan mengikuti Uji Calon Murid, tetapi tetap budak selama proses dan tidak otomatis bebas jika lulus.
 - Ma Zhen adalah pengawas budak lokal yang kejam dengan kewenangan terbatas, bukan antagonis mahakuasa.
 - Deng Shun adalah pekerja tua dengan pengalaman bela diri terbatas, bukan guru tersembunyi yang dapat memberi jalan pintas.
 - Pembebasan Qian tidak otomatis membebaskan budak lain.
@@ -45,7 +45,7 @@
 - Deng terseret tanpa persetujuannya dan boleh mempertahankan kemarahan serta kepentingannya sendiri; kerusakan peluang kerjanya harus melalui kuasa lokal Ma yang masuk akal, bukan larangan administratif ajaib.
 - Insiden yang membawa perkara kepada Gu harus memiliki bukti fisik, catatan penugasan yang memang tersedia, dan keterangan lebih dari satu orang; ucapan Qian saja tidak cukup.
 - Gu dapat meminta pemeriksaan dan merekomendasikan keputusan, tetapi tidak dapat menghukum Ma secara final, membebaskan Qian sendiri, atau mereformasi sistem perbudakan.
-- Pembebasan Qian harus menjadi keputusan individual berdasarkan perkara konkret dan kepentingan sekte; penerimaan sebagai murid luar berlangsung melalui penilaian terpisah setelah ia bebas.
+- Jangan membebaskan Qian melalui kemurahan hati Gu atau penebusan pribadi. Jalur perkembangan yang kini dirancang adalah penugasan berisiko sebagai budak, lalu kemungkinan rekomendasi Uji Calon Murid setelah kecakapannya terbukti dalam tugas. Perubahan status tetap memerlukan proses terpisah dan belum terjadi pada Era 1.
 - Alasan Qian menerima status murid luar adalah kebutuhan nyata akan tempat tinggal, perlindungan, dan akses belajar; keputusan itu tidak berarti ia memaafkan atau setia kepada Lingjian.
 
 ## 4. Aturan bela diri dan kultivasi
