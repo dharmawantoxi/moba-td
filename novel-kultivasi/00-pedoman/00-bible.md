@@ -2,6 +2,15 @@
 
 Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Langit Kedua*. Tidak ada unsur cerita yang kebal revisi. Label "kanon" pada bagian mana pun berarti versi yang terakhir disepakati dan dipakai sebagai acuan sementara, bukan larangan untuk mengubahnya. Jika suatu keputusan membuat cerita monoton, tidak masuk akal, melemahkan karakter, atau menghambat pengalaman pembaca, keputusan itu wajib dievaluasi dan boleh diganti. Revisi harus menjaga sebab-akibat dan memperbarui seluruh dokumen terkait.
 
+## Protokol Produksi yang Berlaku
+
+- Seluruh prosa bab telah dihapus. Folder `03-naskah/` sengaja kosong.
+- Dilarang menulis atau melanjutkan prosa sebelum roadmap global dari awal hingga akhir selesai, seluruh ringkasan bab seluruh era selesai diaudit, dan roadmap disetujui pengguna.
+- Urutan wajib: audit fondasi → roadmap global → peta era → ringkasan bab per era → audit lintas era → persetujuan lengkap → penulisan prosa.
+- Rancangan era dan audit prosa lama adalah bahan historis. Isinya tidak otomatis berlaku dan tidak boleh mengarahkan cerita baru tanpa evaluasi.
+- Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
+- Dokumen roadmap utama menjadi sumber arah plot setelah disetujui. Sampai saat itu, seluruh pembagian dan urutan plot berstatus hipotesis kerja.
+
 ---
 
 ## 1. Fondasi dan Keputusan yang Saat Ini Berlaku (Dapat Direvisi)
@@ -195,7 +204,7 @@ Chen Qian memiliki dua bakat berbeda: **Jaringan Meridian Tiga Arus (三流异�
 
 Sebelum dantian hancur, Qian menggunakan metode Lingjian dan kemudian mengembangkan **Sirkulasi Tiga Arus (三流循环, Sanliu Xunhuan)** melalui pengalaman serta percobaan sendiri.
 
-Dantian Qian dihancurkan permanen pada Bab 322. Ia tidak dipulihkan dan Qian tidak membentuk dantian kedua. Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Qian menyerap qi dalam jumlah kecil, menyelaraskannya melalui sirkulasi berulang, lalu mempertahankannya sebagai aliran yang terus bergerak. Ia tidak menyimpan qi dalam dantian mini atau kumpulan simpul. Napas mengatur ritme; gerak tubuh membantu dorongan aliran; keduanya bukan sumber qi atau pusat penyimpanan pengganti.
+Jika keputusan penghancuran dantian dipertahankan dalam roadmap final, kehancurannya bersifat permanen; dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu, penyebab, serta konsekuensi peristiwa ini belum dikunci dan harus ditentukan oleh kebutuhan dramatik. Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Qian menyerap qi dalam jumlah kecil, menyelaraskannya melalui sirkulasi berulang, lalu mempertahankannya sebagai aliran yang terus bergerak. Ia tidak menyimpan qi dalam dantian mini atau kumpulan simpul. Napas mengatur ritme; gerak tubuh membantu dorongan aliran; keduanya bukan sumber qi atau pusat penyimpanan pengganti.
 
 Aliran Inti menjaga kesinambungan, Aliran Cabang mengarahkan sebagian aliran ke tubuh atau senjata, dan Aliran Silang mengalihkan atau menggabungkan jalur. Pada awalnya aliran kecil, sulit dipertahankan, dan rentan putus. Laju penyerapan terbatas; luka, sesak napas, racun, dan gangguan ritme dapat memutusnya. Tidak ada cadangan besar atau pengisian ulang instan. Pelepasan qi eksternal bukan kemampuan awal.
 
@@ -246,7 +255,9 @@ Urutan emosi Luo Tian: tidak peduli, harga diri tersentuh, kesal, melihat Qian s
 
 Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen Tujuh Sekte. Ia bukan rival abadi atau sekutu tetap; nasibnya kelak berakhir dalam pengkhianatan atau perang sekte.
 
-## 10. Alur Besar Kerja (Dapat Direvisi)
+## 10. Catatan Alur Lama (Historis, Bukan Roadmap Aktif)
+
+Bagian ini mempertahankan keputusan dan rancangan terdahulu sebagai arsip konteks. Urutan, nomor bab, peristiwa, hasil pertarungan, dan status tokoh di bawah tidak mengikat roadmap baru. Jika bertentangan dengan `01-roadmap/01-roadmap-3400-bab.md` versi rekonstruksi, gunakan roadmap baru setelah disetujui; sebelum persetujuan, perlakukan keduanya sebagai bahan yang perlu diuji.
 
 1. **Era 1:** Chen Qian berusia 14 tahun dan telah menjadi budak Sekte Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau asal-usulnya. Ia belajar dasar tubuh dan pernapasan dari Deng Shun, pekerja tua Lingjian yang pernah menjadi pengikut perguruan kecil dan sedang berusaha pindah ke bagian perbaikan perlengkapan karena lututnya rusak. Hubungan mereka berkembang melalui bantuan praktis, keretakan kepercayaan ketika Qian memakai nama Deng sebagai saksi tanpa izin, dan pilihan Deng untuk bersaksi atas kehendaknya sendiri. Qian memperlihatkan bakat memahami prinsip gerakan melalui pengamatan, serta menunjukkan gejala samar aliran qi yang tidak biasa tanpa diketahui penyebabnya. Ia diuji Gu Shouyuan, lalu dibebaskan secara resmi dan diterima sebagai murid luar pada akhir era. Prototipe lima bab lama telah disisihkan sebagai bahan revisi. Penulisan ulang terbaru kini membentuk tujuh bab kerja utuh dalam `18-prosa-revisi-era1.md`. Lima revisi terarah setelah audit kesatuan—agensi Deng saat insiden halaman latihan, variasi koreografi kekalahan Qian, kejelasan riwayat bela diri Deng, alasan pelarian yang tertanam pada ruang dan pengalaman, serta penutup yang membedakan pembebasan dari penerimaan murid—telah diterapkan. Era 1 telah lulus pembacaan internal model sebagai pembaca dan disetujui sebagai fondasi kerja untuk membuka audit struktural Era 2. Putusan dan batas kelulusan dicatat dalam `37-putusan-pembaca-era1-dan-pembukaan-era2.md`. Kelulusan ini bukan klaim masterpiece, bukan pengganti uji pembaca manusia, dan tidak membuat prosa kebal revisi. Era 2 terbuka untuk audit/redesain struktural; prosa Era 2 belum boleh ditulis sebelum audit itu selesai.
 2. **Era 2 (rancangan tertutup):** Bagian ini belum boleh dikembangkan atau ditulis sebelum pengguna menyetujui Era 1. Setelah menjadi murid luar, Qian direncanakan menjalani pendidikan resmi, mempelajari dasar pedang Lingjian dan metode pengendalian qi yang ternyata tidak sepenuhnya cocok dengan respons tubuhnya. Ia mengalami kekalahan duel pertamanya, mengembangkan rangkaian tiga langkah yang belum matang, lalu mengikuti misi pengawalan berbahaya dan tantangan antarsekte. Ia masuk daftar awal calon peserta Turnamen Tujuh Sekte, tetapi belum menjadi wakil resmi Lingjian. Ketidakcocokan metode hanya berupa gejala yang belum dipahami Qian. Urutan dan rentang bab mengikuti kematangan alur.
@@ -261,9 +272,9 @@ Pendekar muda terkenal dari klan pedang yang dikalahkan Qian di final Turnamen T
 Detail Era 1 mengikuti redesain dramatik fleksibel dalam `12-redesain-era1.md`, draf lima bab pembuka dalam `14-uji-prosa-pembuka-era1.md`, dan audit pembaca dalam `15-audit-prosa-era1.md`. Draf terbaru berakhir saat Qian resmi dibebaskan dan diterima sebagai murid luar; versi ini lulus pembacaan internal model sebagai fondasi kerja dan tetap revisable. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan tidak termasuk jalur aktif.
 
 
-### Status Revisi Era 8 — Menggantikan Outline Lama Bab 331–450
+### Catatan Historis Era 8 — Tidak Mengikat Roadmap Baru
 
-Outline terperinci Era 8 Bab 331–450 yang sebelumnya menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Dantian tetap hancur permanen; Qian tetap bertemu Xie San setelah pelarian; rincian konflik, tokoh, kemampuan, serta sistem pascadantian mengikuti `08-redesain-era8.md`.
+Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Dantian tetap hancur permanen; Qian tetap bertemu Xie San setelah pelarian; rincian konflik, tokoh, kemampuan, serta sistem pascadantian mengikuti `08-redesain-era8.md`.
 
 ### Ketentuan Kanon Era 2
 
