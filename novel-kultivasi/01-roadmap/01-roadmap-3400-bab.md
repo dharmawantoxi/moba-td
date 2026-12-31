@@ -511,7 +511,7 @@ Pedoman A–H pada Bagian 3C memberi identitas tahap besar. Daftar berikut mener
 
 ### Putusan lintas era
 
-**Yang tetap menjadi fondasi:** Qian sebagai budak sejak kecil; kebencian yang lahir dari perlakuan Lingjian; kebebasan sebagai tujuan awal; antihero yang pragmatis; bakat memahami prinsip melalui pengamatan tanpa menyalin instan; Meridian Tiga Arus; luka telapak kanan sebagai batas fisik; pedang sebagai senjata utama; Jianghu yang luas; perkembangan ambisi melalui pengalaman; dunia fana yang memperoleh klimaks wuxia; dan Saptaloka sebagai cakrawala xianxia.
+**Yang tetap menjadi fondasi:** Qian sebagai budak sejak kecil; kebencian yang lahir dari perlakuan Lingjian; kebebasan sebagai tujuan awal; antihero yang pragmatis; bakat memahami prinsip melalui pengamatan tanpa menyalin instan; Meridian Tiga Arus; luka telapak kanan sebagai batas fisik selama kondisinya belum pulih, dengan kemungkinan perubahan melalui pengobatan fantasi; pedang sebagai senjata utama; Jianghu yang luas; perkembangan ambisi melalui pengalaman; dunia fana yang memperoleh klimaks wuxia; dan Saptaloka sebagai cakrawala xianxia.
 
 **Yang harus dibangun ulang sebelum ringkasan bab:** pembukaan Era 1 dari sebab teknis insiden hingga pembebasan; rangkaian Era 2 agar pendidikan tidak monoton; keterlibatan Qian dan hubungan antarkonflik Qinghe serta Changfeng; serta jalur sebab-akibat dari pengalaman Jianghu menuju benturan regional dan keretakan besar.
 
