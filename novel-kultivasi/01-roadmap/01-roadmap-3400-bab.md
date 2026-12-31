@@ -53,145 +53,149 @@ Mesin dramatik saga:
 
 Dengan demikian, eskalasi tidak hanya berarti lawan semakin kuat. Yang meningkat adalah jangkauan akibat keputusan Qian, kompleksitas pilihan, skala bela diri, serta pertanyaan yang harus ia jawab.
 
-## 3. Perjalanan besar — hipotesis struktur saga
+## 3. Arsitektur perjalanan — urutan sebab-akibat yang harus diuji
 
-Pembagian berikut adalah **gerak dramatik**, bukan jumlah era final. Satu gerak dapat menjadi satu era, beberapa era, atau digabung dengan gerak lain setelah ringkasan bab diuji.
+Bagian ini adalah arsitektur makro, bukan daftar era final. Gerak-gerak di bawah dapat digabung, dipecah, dipindahkan, atau dihapus setelah ringkasan bab diuji. Urutannya menggambarkan kebutuhan sebab-akibat, bukan jadwal atau jumlah bab.
 
-### Gerak I — Budak di Bawah Pedang Lingjian
+### A. Lingjian: bertahan hidup, memilih risiko, merebut kebebasan
 
-**Pertanyaan dramatik:** apakah seseorang yang seluruh hidupnya dikendalikan dapat merebut hak menentukan nasibnya sendiri?
+**Pertanyaan dramatik:** apa yang harus dikorbankan seseorang untuk memperoleh hak menentukan hidupnya sendiri?
 
-Qian hidup sebagai budak di bawah Sekte Lingjian. Kekuasaan dan aturan sekte hadir melalui pekerjaan, pengawasan, hukuman, ketimpangan, dan kepentingan orang-orang yang berbeda. Lingjian bukan kumpulan penjahat seragam: ada pelaku kejam, orang yang mengambil keuntungan, orang yang acuh, dan orang yang memiliki integritas tetapi dibatasi kewenangannya.
+Qian memulai sebagai budak Lingjian. Pembukaan harus membuat pembaca merasakan cara sistem itu mengendalikan hidup melalui jatah, kerja, hukuman, akses, dan ketimpangan kuasa. Jangan membuka dengan sejarah panjang atau penjelasan organisasi. Tampilkan sistem melalui akibat pada tubuh dan pilihan sehari-hari.
 
-Konflik pembuka berpusat pada satu rangkaian sebab-akibat yang membuat perlakuan terhadap Qian tidak lagi menjadi urusan tersembunyi. Ia berusaha melindungi dirinya dan orang lain tanpa memiliki kedudukan atau kekuatan yang memadai. Gu Shouyuan dapat membantu melalui kewenangan yang benar-benar ia miliki, tetapi tidak dapat membebaskan Qian seorang diri atau menghapus sistem sekte.
+Rancangan Era 1 yang sudah ada memiliki bahan sebab-akibat yang layak dipertahankan untuk diuji: insiden kerja yang tidak sepenuhnya dapat dibebankan kepada satu pihak; pilihan Qian yang menyelamatkan keadaan tetapi memindahkan risiko kepada Deng Shun tanpa persetujuan; retaknya kepercayaan; benturan yang memperlihatkan jarak antara pengamatan dan kemampuan bertarung; penyelidikan yang melibatkan kewenangan terbatas Gu Shouyuan; dan keputusan pembebasan yang tidak otomatis membebaskan pekerja lain. Rangkaian itu tidak boleh diubah menjadi sidang administrasi panjang.
 
-**Perubahan Qian:** dari sekadar bertahan menuju tindakan sadar untuk memperoleh kebebasan. Ia belum menjadi pendekar dan belum memiliki ambisi besar.
+**Putusan desain:** pertahankan fondasi budak, Ma Zhen sebagai antagonis lokal, Deng Shun sebagai manusia dengan tujuan sendiri, dan Gu Shouyuan sebagai orang berintegritas dengan kewenangan terbatas. Detail adegan boleh diubah jika ditemukan sebab-akibat yang lebih kuat. Qian harus melakukan pilihan yang memiliki konsekuensi; ia tidak boleh dibebaskan hanya karena seseorang melihat bakatnya.
 
-**Hasil yang harus dicapai:** kebebasan Qian diperoleh melalui keputusan yang masuk akal; penerimaan sebagai murid luar adalah keputusan terpisah. Kebebasannya tidak otomatis menyelamatkan budak lain atau menghapus kebenciannya kepada Lingjian.
+**Masalah yang wajib dijawab dalam ringkasan bab:** mengapa keputusan Qian masuk akal dari pengetahuan dan ketakutannya saat itu; apa harga yang dibayar Deng; mengapa bukti cukup untuk membuka pemeriksaan; siapa yang berkepentingan mempertahankan status budak; dan mengapa pembebasan serta penerimaan murid luar merupakan dua keputusan berbeda.
 
-### Gerak II — Belajar Pedang, Mengenal Batas
+### B. Murid luar: kesempatan belajar yang tetap mengikat secara sosial
 
-**Pertanyaan dramatik:** apakah kemampuan mengamati cukup untuk mengatasi tubuh, pengalaman, dan kekuatan yang belum dimiliki?
+**Pertanyaan dramatik:** apakah Qian dapat belajar dari lembaga yang pernah memperlakukannya sebagai barang?
 
-Sebagai murid luar, Qian mulai memperoleh akses sah terhadap pendidikan bela diri dan metode kultivasi Lingjian. Ia harus menghadapi ketimpangan kemampuan, aturan perguruan, persaingan yang memiliki kepentingan nyata, serta batas fisiknya sendiri. Latihan hanya dipertahankan bila menghasilkan perubahan, konflik, atau pemahaman yang penting.
+Qian menerima status murid luar bukan karena memaafkan Lingjian. Pada saat itu, jalur tersebut memberi akses paling masuk akal terhadap pendidikan bela diri, perlindungan, tempat tinggal, dan kesempatan membangun kekuatan. Kebenciannya tidak hilang; rasa terima kasih kepada Gu tidak sama dengan kesetiaan kepada seluruh sekte.
 
-Kekalahan harus memperlihatkan perbedaan antara memahami gerakan dan mampu menjalankannya. Hubungan Qian dengan Tang Mu, Han Zhenyu, Gu Shouyuan, Xu Cheng, dan tokoh lain harus berkembang melalui tindakan serta kepentingan masing-masing, bukan sekadar menjadi daftar teman dan rival.
+Ia mempelajari ilmu pedang dan metode kultivasi melalui pengajaran sah. Luka telapak kanan membatasi genggaman dan beban latihan. Bakat pengamatan membantunya menyusun dugaan, tetapi tubuh, qi, jarak, tempo, dan pengalaman membuat pelaksanaan sering gagal.
 
-Metode kultivasi Lingjian menjadi pengetahuan awal yang sah. Ketidakcocokan tubuh Qian muncul sebagai gejala yang belum dipahami. Tidak seorang pun boleh langsung mendiagnosis struktur Meridian Tiga Arus hanya dari satu kejadian.
+**Putusan desain:** pendidikan tidak boleh menjadi rangkaian latihan dasar yang berulang. Setiap adegan latihan harus mempersiapkan ujian yang segera datang, mengubah hubungan, membuka prinsip bela diri yang baru, atau memperlihatkan harga kegagalan. Kekalahan dari Xu Cheng dapat dipertahankan bila menguji kelemahan berbeda dari kekalahan berikutnya. Ia tidak boleh sekadar menjadi rival yang mengulang fungsi yang sama.
 
-**Perubahan Qian:** mulai menyadari bahwa pengamatan adalah alat, bukan pengganti kemampuan. Ia mulai membangun cara bertarung yang sesuai dengan tubuh dan pemahamannya.
+Tugas lapangan pertama yang pernah dirancang—memeriksa pos sinyal yang gagal dan mencari kurir Song Jue—lebih berguna daripada misi pengawalan generik karena tujuan awalnya adalah penyelidikan, bukan menjaga barang dari titik A ke titik B. Kegagalan kelompok, keputusan mundur, cedera anggota, dan pesan yang dirampas harus mengubah hubungan serta pemahaman Qian tentang tugas sekte. Song Jue bukan alat untuk membuat Qian tampak heroik; kekecewaannya terhadap Qian harus masuk akal.
 
-**Hasil yang harus dicapai:** dasar pedang, tubuh, dan qi yang masih terbatas; pengalaman pertama menghadapi akibat keputusan di lapangan; prototipe gerak pribadi yang belum matang.
+Pertukaran dengan Yunjin dan Pei Zhaolin hanya dipertahankan jika benar-benar menguji prinsip yang berbeda dari Xu Cheng: kendali jarak dan perubahan irama, bukan sekadar lawan yang lebih cepat. Jika tidak, gabungkan atau hapus.
 
-### Gerak III — Jianghu Pertama: Kepentingan di Luar Sekte
+**Jalur Qian ke luar Lingjian:** jangan membuatnya terkurung di markas hanya karena ia murid luar, dan jangan membuatnya bebas tanpa konsekuensi. Tugas luar, kebutuhan sumber daya, kepentingan pribadi, hubungan dengan pengajar, serta risiko kehilangan akses atau perlindungan dapat membawanya keluar. Tidak perlu segel, rantai mistis, atau kontrak perbudakan baru. Kewajiban murid harus proporsional dan berbeda secara moral dari status budak.
 
-**Pertanyaan dramatik:** apa arti kebebasan ketika dunia di luar sekte ternyata memiliki bentuk penindasan dan kepentingannya sendiri?
+### C. Jianghu: dari pengalaman bertahan menjadi pilihan yang lebih besar
 
-Qian mulai terlibat dalam urusan Jianghu di luar Lingjian. Konflik harus berangkat dari kepentingan yang konkret—kontrak, jalur dagang, perebutan pengaruh, perpecahan perguruan, perlindungan, atau utang—dan berkembang menjadi persoalan bela diri serta pilihan moral. Ia masuk karena tujuan yang masuk akal baginya, bukan karena selalu menjadi penyelamat.
+**Pertanyaan dramatik:** apakah kebebasan pribadi cukup ketika ketidakadilan dan perebutan kuasa berada di mana-mana?
 
-Dunia memperlihatkan banyak aliran, senjata, metode, dan watak pendekar. Qian dapat mengamati prinsip yang tampak, tetapi teknik eksklusif tetap memiliki pemilik dan jalur pewarisan. Ia tidak memperoleh rahasia perguruan hanya dengan menyaksikan pertarungan.
+Qian mulai berhubungan dengan dunia di luar Lingjian melalui tugas, perjalanan, kontrak, kepentingan, dan hubungan yang berkembang secara alami. Jianghu harus terasa luas dan memiliki kehidupan di luar sekte. Setiap kelompok mempunyai tujuan sendiri; tidak semua konflik terhubung ke Lingjian, Luo Tian, atau Devan.
 
-Kegagalan teknik harus mengubah cara berpikirnya. Teknik pribadi lahir dari prototipe, kegagalan, revisi, dan syarat penggunaan yang makin jelas—bukan dari pemberian nama pada rangkaian serangan biasa.
+Awal keterlibatan Qian tidak boleh berupa pola pengawalan berulang. Konflik harus memiliki tujuan yang spesifik: menyelidiki kehilangan, memperoleh akses, menukar informasi, mencari perlindungan, menyelesaikan utang, atau memanfaatkan perselisihan dua pihak. Qian terlibat karena kebutuhan atau pilihannya sendiri. Ia tidak berubah menjadi pendekar penegak keadilan.
 
-**Perubahan Qian:** mulai menginginkan kekuatan lebih besar karena ia merasakan langsung harga ketidakberdayaan. Ambisi itu tumbuh bertahap; belum otomatis menjadi tekad menjadi yang terkuat.
+Bakat pengamatannya berkembang dengan cara yang dapat diuji: ia melihat sesuatu, membangun dugaan, mencoba menerapkannya, lalu menghadapi bagian yang luput. Penggunaan senjata lain oleh lawan memperluas pemahamannya tentang jarak dan prinsip, bukan memberinya kemahiran instan. Teknik pribadi lahir melalui revisi dan pengujian, bukan hanya pemberian nama.
 
-**Hasil yang harus dicapai:** Qian memiliki pengalaman Jianghu, lawan dengan prinsip bela diri berbeda, serta satu atau beberapa teknik pribadi awal yang masih memiliki kelemahan jelas.
+**Perubahan tujuan:** setelah beberapa pengalaman nyata menghadapi lawan yang lebih kuat, Qian mulai menginginkan kekuatan lebih besar. Ambisi menjadi yang terkuat hanya boleh tumbuh jika pengalaman berulang membuatnya percaya bahwa kekuatan adalah satu-satunya perlindungan yang dapat ia kendalikan. Perubahan ini harus bertahap dan dapat diperdebatkan oleh tindakan Qian sendiri.
 
-### Gerak IV — Nama, Kedudukan, dan Dunia yang Lebih Luas
+**Putusan desain:** konflik Jianghu awal, konflik wilayah, dan konflik antarkelompok harus berbeda dalam objek perebutan, taktik, dan konsekuensi. Jangan menukar nama tempat dan kelompok sambil mengulang struktur cerita yang sama.
 
-**Pertanyaan dramatik:** apakah pengakuan dan kedudukan benar-benar memberi kebebasan, atau justru menciptakan ikatan baru?
+### D. Benturan dengan Lingjian: pilihan kembali, bukan kewajiban plot
 
-Qian menghadapi konflik wilayah yang berbeda dari konflik pertamanya. Sekte, keluarga, biro pengawal, kelompok bersenjata, pemerintah fana, pedagang, dan organisasi lain memiliki kepentingan yang tidak selalu sejalan. Setiap pihak mempunyai alasan, sumber daya, batas, dan kelemahan.
+**Pertanyaan dramatik:** kapan seseorang yang pernah dibebaskan oleh sebuah lembaga menyadari bahwa ia masih terikat oleh kepentingan lembaga itu?
 
-Lingjian dapat memanggil Qian kembali untuk seleksi, tugas, atau kepentingan sekte. Ia tidak boleh kembali hanya karena cerita membutuhkan turnamen. Jika seleksi atau turnamen dipertahankan, fungsinya harus lebih dari parade duel: hasilnya mengubah kedudukan, hubungan, akses pengetahuan, atau keseimbangan kekuasaan.
+Lingjian dapat kembali menjadi pusat konflik setelah Qian memperoleh pengalaman dan hubungan di luar. Namun, kepulangan harus memiliki pemicu yang dapat dipercaya: kebutuhan pengetahuan, kewajiban yang telah ia terima, hubungan yang ingin ia pertahankan, ancaman yang menyentuh kepentingannya, atau pilihan strategisnya sendiri. Jangan memanggil Qian kembali hanya agar plot lama tentang turnamen dan Manual Inti dapat terjadi.
 
-Pertemuan dengan pendekar yang lebih kuat harus menguji kelemahan yang berbeda. Variasi senjata dan aliran bela diri menjadi bagian alami dunia. Qian tidak harus menang dalam setiap pertemuan; kekalahan dapat mengubah taktik, hubungan, reputasi, atau tujuan.
+**Turnamen Tujuh Sekte tidak wajib.** Rancangan lama yang membuat Qian menang di final, memperoleh akses Manual Inti, lalu memicu kecemburuan Luo Tian terlalu bergantung pada satu hadiah dan satu reaksi antagonis. Turnamen hanya boleh dipakai jika:
+- memiliki taruhan yang memengaruhi kekuasaan, akses, hubungan, atau keselamatan setelah acara selesai;
+- lawan dan hasilnya sesuai dengan kemampuan Qian yang sudah dibangun;
+- kemenangan bukan satu-satunya cara agar Qian mendapat perhatian atau kedudukan;
+- rangkaian pertandingan tidak mengulang duel yang sama;
+- hasilnya tidak otomatis menjadikan Qian terkenal di seluruh Jianghu.
 
-**Perubahan Qian:** mulai memahami bahwa nama dan pengakuan dapat menjadi alat sekaligus beban. Ia belajar memilih kepentingan yang ingin ia pertahankan.
+Jika turnamen tidak memberi fungsi yang lebih kuat daripada konflik non-turnamen, hapus. Jika Qian menang, kemenangan harus memiliki alasan taktis dan harga yang masuk akal; tidak ada kemenangan final yang diwajibkan.
 
-**Hasil yang harus dicapai:** pembaca merasakan luasnya Jianghu dan melihat Qian mulai memiliki posisi yang diperoleh melalui tindakan, bukan hadiah yang datang tanpa harga.
+**Manual Inti juga tidak wajib menjadi pusat konspirasi.** Pengetahuan penting dapat diperoleh melalui banyak jalur yang lebih alami. Jika Manual Inti dipertahankan, hak akses, penjagaan, batas pembacaan, dan konsekuensi penyalahgunaannya harus jelas. Satu catatan akses tidak boleh cukup untuk memfitnah Qian jika prosedur sekte telah digambarkan ketat.
 
-### Gerak V — Retaknya Lingjian dan Harga Kepercayaan
+### E. Keretakan besar: kehilangan yang mengubah jalan, bukan tombol reset
 
-**Pertanyaan dramatik:** apa yang terjadi ketika tempat yang pernah memberi Qian jalan keluar kembali menuntut harga yang jauh lebih besar?
+**Pertanyaan dramatik:** apa yang tersisa ketika cara yang selama ini digunakan Qian untuk menjadi kuat tidak lagi dapat diandalkan?
 
-Konflik Lingjian dapat kembali menjadi pusat cerita, tetapi harus lahir dari hubungan yang sudah dibangun: akses terhadap ilmu, kepentingan keluarga pemimpin, penjagaan warisan, kedudukan murid, serta keputusan-keputusan yang memiliki akibat. Tokoh seperti Luo Tian harus memiliki motivasi, kesempatan, dan pilihan yang berkembang; kecemburuan tidak cukup menjadi satu-satunya sebab pengkhianatan besar.
+Keretakan Lingjian atau konflik institusional besar dapat menjadi titik balik, tetapi harus lahir dari keputusan, hubungan, dan kepentingan yang telah dibangun. Antagonis tidak boleh tiba-tiba melakukan kejahatan besar hanya karena iri. Jika Luo Tian dipertahankan sebagai antagonis utama, ia harus memiliki pandangan tentang hak, warisan, kedudukan, dan kekuasaan; rasa iri dapat menjadi pemicu, tetapi bukan keseluruhan motivasi. Ia harus memiliki kesempatan, sekutu, batas, serta risiko yang nyata.
 
-Jika Manual Inti, pencurian, pembunuhan, fitnah, atau penghancuran dantian dipertahankan, semua harus disiapkan melalui akses yang dapat dilacak, kelemahan prosedur yang masuk akal, motif berlapis, dan bukti yang dapat dimanipulasi. Jangan membuat semua orang mendadak bodoh agar konspirasi berhasil.
+**Penghancuran dantian belum diputuskan.** Rancangan lama menjadikannya hukuman setelah Qian difitnah. Itu belum cukup kuat sebagai alasan final. Peristiwa ini hanya layak dipertahankan jika:
+- telah disiapkan melalui konflik dan ancaman yang dapat dipercaya;
+- merupakan akibat keputusan atau kekuatan lawan yang telah dibangun, bukan hukuman yang muncul hanya demi mengganti sistem kultivasi;
+- mengubah tubuh, strategi, identitas, hubungan, dan tujuan Qian secara permanen;
+- tidak dipulihkan, tidak diganti dantian kedua, dan tidak segera diatasi oleh guru atau metode baru;
+- konsekuensi jangka panjangnya lebih besar daripada sekadar membuka kemampuan baru.
 
-Kejatuhan Qian harus merupakan konsekuensi dari konflik dan pilihan yang telah dibangun. Ia tidak boleh terjadi hanya untuk memulai sistem kultivasi baru. Bila penghancuran dantian dipertahankan, itu harus menjadi kehilangan permanen yang mengubah cara hidup dan bertarungnya.
+Jika syarat tersebut tidak dapat dipenuhi, cari kehilangan lain yang sama kuat dan lebih sesuai dengan karakter serta tema. Jangan mempertahankan penghancuran dantian hanya karena Sirkulasi Tanpa Pusat pernah dirancang.
 
-**Perubahan Qian:** kepercayaan terhadap lembaga, guru, teman, dan dirinya sendiri diuji. Dendam dapat tumbuh, tetapi arah serta batasnya harus diperjuangkan dalam cerita.
+### F. Setelah keretakan: Jianghu tanpa perlindungan lama
 
-**Hasil yang harus dicapai:** sebuah perubahan keadaan yang tak dapat dibatalkan, dengan harga fisik, sosial, dan emosional yang nyata. Bentuk persis kejatuhan Lingjian masih harus diuji dalam rancangan era.
+**Pertanyaan dramatik:** apakah Qian dapat membangun jalan sendiri tanpa mengulang bentuk kekuasaan yang pernah menindasnya?
 
-### Gerak VI — Setelah Kehilangan: Membangun Jalan Sendiri
+Jika Qian menjadi buronan, kehilangan dantian, atau terputus dari Lingjian, keadaan baru harus mengubah cara ia bergerak dan mengambil keputusan. Ia tidak boleh sekadar berpindah ke kota lain lalu mengulang konflik yang sama. Sumber daya, identitas, hubungan, luka, dan cara bertarungnya harus berubah.
 
-**Pertanyaan dramatik:** jika cara lama untuk menjadi kuat telah direnggut, apakah Qian dapat menemukan jalan baru tanpa menjadikannya jalan pintas?
+Konflik **Sumpah Batu Hitam** di Yanshui adalah calon arc yang kuat untuk tahap ini, bukan otomatis konflik Jianghu pertamanya. Rancangannya memberi Qian alasan pribadi memasuki kota, mempertemukannya dengan Gu Yan melalui transaksi Jia Mo yang dapat ditelusuri, dan menempatkannya di antara dua pihak yang sama-sama memiliki kesalahan. Qian menawarkan bantuan demi jalur keluar dan tanda lintas, bukan karena tiba-tiba menjadi pembela keadilan. Arc ini harus tetap menjadi konflik lokal dengan akibat yang berarti, bukan konspirasi yang menguasai seluruh Jianghu.
 
-Qian harus menghadapi akibat kehilangan, pelarian, cedera, status buronan atau keterasingan, serta keterbatasan sumber daya. Perjalanan ini bukan sekadar rangkaian pencarian bahan kultivasi. Konflik harus memiliki tujuan manusiawi, pertarungan, lawan, dan konsekuensi yang mendorong Qian bergerak.
+Xie San/Devan dapat masuk dalam perjalanan setelah hubungan antara Qian, konflik dunia fana, dan petunjuk dunia atas cukup matang. Ia bukan penyelamat yang muncul tepat waktu untuk menyembuhkan Qian atau memberi manual lengkap. Pengetahuannya memiliki celah, motif, dan konsekuensi. Waktu pertemuan belum ditetapkan.
 
-Xie San/Devan dapat menjadi sumber petunjuk yang tidak lengkap dan tidak selalu dapat dipercaya. Ia bukan guru serba tahu yang memberi jawaban, pemulihan instan, atau metode sempurna. Pengetahuan yang ia berikan harus memiliki celah, harga, dan kemungkinan salah tafsir.
+Jika Sirkulasi Tanpa Pusat dipilih, ia harus lahir dari kebutuhan, sumber pengetahuan, percobaan, kegagalan, dan pemahaman Qian sendiri. Ia bukan sistem yang lebih unggul daripada dantian biasa. Bila dantian tidak dihancurkan, struktur Meridian Tiga Arus dan metode Qian tetap perlu berkembang dengan cara yang konsisten; jangan memaksakan sistem pascadantian.
 
-Jika Sirkulasi Tanpa Pusat dipertahankan, perkembangannya harus diperlihatkan melalui percobaan kecil, kegagalan, keterbatasan aliran, risiko gangguan, dan cara bertarung yang berubah. Tidak ada dantian kedua, simpul penyimpanan pengganti, atau jenjang baru yang dibuat hanya untuk mengganti sistem lama.
+### G. Penyelesaian dunia fana: tutup janji wuxia sebelum membuka xianxia
 
-**Perubahan Qian:** mulai membangun identitas yang tidak bergantung pada sekte atau metode yang diwariskan. Ambisinya diuji: apakah ia ingin bebas, membalas, melindungi sesuatu, atau melampaui batas yang selama ini mengurungnya?
+**Pertanyaan dramatik:** apa arti menjadi kuat di dunia fana, dan batas apa yang sebenarnya sedang ia hadapi?
 
-**Hasil yang harus dicapai:** metode dan identitas bela diri yang benar-benar lahir dari pengalaman Qian, tetapi tetap lebih sulit dan lebih terbatas dalam beberapa hal daripada jalur kultivasi umum.
+Dunia fana harus memperoleh konflik dan klimaksnya sendiri. Qian perlu berhadapan dengan kekuatan regional, jaringan kepentingan, aliran bela diri yang berbeda, serta akibat dari pilihan yang ia buat. Jangan buru-buru membuka Saptaloka untuk menyelamatkan cerita dari konflik fana yang belum selesai.
 
-### Gerak VII — Dunia Fana yang Belum Selesai
+Puncak wuxia harus dibangun melalui kualitas teknik, pemahaman qi, strategi, reputasi, hubungan, dan konsekuensi. Batas dunia fana harus terasa nyata sebelum retak. Petunjuk tentang dunia atas boleh muncul jauh sebelumnya, tetapi tidak boleh mengambil alih konflik lokal.
 
-**Pertanyaan dramatik:** apakah Qian telah memahami dunia fana, atau hanya mengenal sebagian kecil dari kekuatannya?
+Transisi terjadi hanya ketika konflik dunia fana, perkembangan Qian, dan misteri batas dunia telah mencapai kematangan. Qian tidak otomatis menjadi penguasa di dunia baru.
 
-Sebelum membuka dunia atas, cerita harus memberi ruang bagi dunia fana untuk terasa luas dan lengkap. Qian dapat menjumpai konflik antarkekuatan regional, pergolakan kekaisaran, aliran bela diri yang tidak dikenalnya, warisan yang memiliki sejarah, dan pendekar yang menguji batas metode barunya.
+### H. Saptaloka dan penyelesaian akhir
 
-Tidak semua konflik harus berkaitan dengan Devan atau Saptaloka. Jianghu dan dunia fana harus memiliki kehidupan, tujuan, dan pertentangan sendiri. Qian tidak boleh menjadi pusat setiap peristiwa; ia masuk ke dalam konflik karena jalur, kepentingan, hubungan, atau pilihan yang dapat dijelaskan.
+Tujuh Langit adalah struktur kosmologi, bukan kewajiban membuat tujuh saga yang identik. Setiap lapisan harus memiliki hukum, konflik, kepentingan, dan perubahan pemahaman yang berbeda. Sebagian dapat dipadatkan, dilewati melalui sebab yang masuk akal, atau didesain ulang jika tidak memberi nilai dramatik.
 
-Puncak wuxia bukan sekadar angka tingkat tertinggi. Pembaca harus melihat apa yang dapat dilakukan pendekar puncak, apa batas dunia fana, mengapa batas itu dipercaya mutlak, dan apa konsekuensi ketika batas tersebut mulai retak.
+Qian harus kembali menjadi orang yang harus belajar, salah menilai, dan membayar harga. Teknik dan reputasi fana tidak otomatis membuatnya unggul. Hubungan antara Saptaloka, segel, Devan, dan judul *Langit Kedua* harus diungkap bertahap melalui bukti yang memiliki sumber.
 
-**Perubahan Qian:** cita-cita dan prinsipnya telah berubah melalui pengalaman. Ia harus menghadapi pertanyaan apakah kekuatan tertinggi akan membebaskannya atau hanya membuatnya menjadi penguasa dengan bentuk penindasan baru.
+Akhir menutup perjalanan Qian, konflik utama, misteri yang dijanjikan, dan konsekuensi pilihannya. Ia tidak harus menjadi penguasa tertinggi atau menang tanpa kehilangan. Yang penting, keputusan akhirnya menjawab tema kebebasan, kekuasaan, dan harga untuk menentukan jalan sendiri.
 
-**Hasil yang harus dicapai:** dunia fana memperoleh penyelesaian dramatiknya sendiri sebelum cakrawala baru dibuka. Transisi tidak boleh terasa seperti pergantian genre mendadak.
+## 3A. Putusan uji kritis atas rancangan lama
 
-### Gerak VIII — Ambang Saptaloka
+| Unsur rancangan lama | Putusan kerja | Alasan |
+|---|---|---|
+| Qian budak Lingjian sejak kecil, usia awal 14 tahun | Pertahankan | Identitas dan motivasi awal kuat serta konsisten dengan Bible. |
+| Deng Shun, Ma Zhen, Gu Shouyuan dan konflik pembebasan | Pertahankan sebagai fondasi uji | Memiliki kepentingan, batas kewenangan, dan sebab-akibat yang bisa dikembangkan. |
+| Pendidikan murid luar dan kekalahan awal | Pertahankan dengan pemadatan | Penting untuk membuktikan bahwa pengamatan tidak sama dengan penguasaan. Hindari latihan berulang. |
+| Misi pencarian kurir Song Jue | Pertahankan sebagai kandidat kuat | Memberi kegagalan lapangan yang spesifik dan konsekuensi emosional, bukan kemenangan heroik. |
+| Pertukaran Yunjin/Pei Zhaolin | Bersyarat | Dipakai hanya jika menguji prinsip pertarungan yang berbeda dari rival sebelumnya. |
+| Turnamen Tujuh Sekte dan kemenangan final Qian | Tidak wajib; jangan dijadikan tulang punggung | Terlalu mudah menjadikan Qian terkenal dan memberi hadiah plot yang memicu konflik berikutnya secara artifisial. |
+| Manual Inti sebagai hadiah dan pusat fitnah | Bersyarat atau diganti | Satu benda dan satu catatan akses tidak cukup kuat untuk menopang konspirasi besar tanpa banyak sebab. |
+| Luo Tian sebagai putra pemimpin sekte | Dapat dipertahankan, motivasi harus dibangun ulang | Status keluarga saja tidak cukup; ia memerlukan ideologi, kepentingan, pilihan, dan harga. |
+| Penghancuran dantian permanen | Belum diputuskan | Nilai dramatiknya harus lebih besar daripada fungsi sebagai tombol reset kultivasi. |
+| Sirkulasi Tanpa Pusat | Kandidat, bukan kepastian | Hanya relevan jika kerusakan dantian dipilih dan mekanismenya tumbuh dari sebab yang jelas. |
+| Sumpah Batu Hitam/Yanshui | Pertahankan sebagai calon arc pascakeretakan | Memiliki konflik kepentingan dan pilihan moral yang tidak bergantung pada turnamen atau perebutan manual. |
+| Xie San/Devan | Pertahankan sebagai misteri jangka panjang | Tidak boleh menjadi guru mahatahu atau jalan pintas. |
+| Tujuh Langit | Pertahankan sebagai kerangka dunia, bukan tujuh pola arc | Skala harus berkembang tanpa repetisi. |
 
-**Pertanyaan dramatik:** jika dunia fana bukan keseluruhan kenyataan, apa yang membuat batas itu dibangun dan siapa yang diuntungkan?
+## 3B. Rantai sebab-akibat global
 
-Petunjuk mengenai dunia atas, segel, dan Devan dapat muncul jauh sebelumnya, tetapi harus tetap samar dan memiliki penjelasan alternatif. Ketika batas dunia fana benar-benar terbuka, pembaca harus merasa bahwa peristiwa itu merupakan hasil akumulasi, bukan kejutan yang tidak dipersiapkan.
+Rantai berikut menjadi tes wajib saat menyusun era dan ringkasan bab:
 
-Qian memasuki cakrawala xianxia sebagai pendekar yang berpengalaman tetapi bukan penguasa dunia baru. Reputasi, teknik, dan kekuatan dari dunia fana tidak otomatis membuatnya unggul. Ia harus mempelajari hukum, bahasa, struktur kekuatan, dan bahaya baru melalui pengalaman.
+1. **Perbudakan** membentuk naluri bertahan dan ketidakpercayaan Qian.
+2. **Pilihan moral yang merugikan orang lain** memaksanya menghadapi akibat tindakannya sendiri.
+3. **Pembebasan dan status murid luar** memberinya akses, tetapi tidak menghapus masa lalu atau konflik dengan Lingjian.
+4. **Kegagalan pendidikan dan tugas lapangan** membuktikan batas bakat pengamatan serta membangun pengalaman yang tidak dapat diperoleh hanya dari latihan.
+5. **Pertemuan dengan Jianghu** memperluas dunia, memberi Qian pilihan dan kepentingan baru, serta menumbuhkan ambisi melalui pengalaman.
+6. **Hubungan dan reputasi** membuat keputusan Qian berdampak pada orang dan kelompok di luar dirinya.
+7. **Keretakan institusional** hanya terjadi jika kepentingan, bukti, dan pilihan yang telah dibangun saling bertabrakan.
+8. **Kehilangan besar** mengubah jalan hidup dan bela diri Qian; jika tidak mengubahnya secara permanen, peristiwa itu tidak cukup kuat untuk menjadi titik balik.
+9. **Penyelesaian dunia fana** menguji apakah Qian memahami kekuasaan dan batas yang selama ini ia kejar.
+10. **Saptaloka** memperbesar pertanyaan cerita, bukan mengganti identitas martial arts fantasy dengan sistem level dan perebutan sumber daya semata.
+11. **Ending** menyelesaikan konflik dan janji yang telah ditanam, bukan hanya menghentikan perjalanan setelah lawan terakhir kalah.
 
-**Perubahan Qian:** ia menyadari bahwa menjadi kuat di satu dunia tidak sama dengan memahami keseluruhan dunia. Ia harus menentukan apakah masih mengejar tujuan lamanya atau telah berubah.
-
-**Hasil yang harus dicapai:** transisi Wuxia ke Xianxia terasa sebagai perubahan skala dan hukum, tetapi identitas martial arts fantasy tetap menjadi pusat.
-
-### Gerak IX — Saptaloka dan Tujuh Langit
-
-Tujuh Langit adalah kerangka kosmologi sementara, bukan kewajiban membuat tujuh petualangan yang bentuknya sama. Setiap lapisan hanya dipertahankan jika memberi perubahan nyata pada konflik, pemahaman, karakter, atau hukum bela diri.
-
-| Cakrawala | Fungsi naratif yang perlu diuji |
-|---|---|
-| Prathama-loka | Memperkenalkan hukum dunia atas dan meruntuhkan anggapan bahwa pencapaian fana menjamin keunggulan. |
-| Dwitiya-loka | Membuka hubungan yang lebih dalam dengan misteri judul *Langit Kedua* dan sejarah Devan. |
-| Tritiya-loka | Memperlihatkan bahwa susunan dunia memiliki sejarah dan kepentingan yang saling bertentangan. |
-| Caturtha-loka | Mengungkap bagian penting dari ancaman dan keputusan yang terkait Devan. |
-| Pancama-loka | Menguji garis moral Qian melalui harga kekuatan, kekuasaan, dan pengorbanan. |
-| Sastha-loka | Menghubungkan petunjuk tentang segel, susunan langit, dan asal-usul tatanan. |
-| Saptama-loka | Menjadi lokasi penyelesaian konflik utama, misteri yang dijanjikan, dan pilihan akhir Qian—jika tujuh lapisan tetap terbukti diperlukan. |
-
-Jangan mengisi setiap Langit dengan pola yang sama: tiba di wilayah baru, bertemu sekte baru, ikut turnamen, mengalahkan penguasa, lalu naik ke Langit berikutnya. Setiap lapisan harus memiliki identitas, konflik, hukum, dan konsekuensi yang berbeda. Sebagian lapisan dapat dipadatkan atau diubah jika tidak memberi nilai dramatik.
-
-### Gerak X — Penyelesaian Akhir
-
-Akhir novel harus menutup janji utama cerita:
-- nasib dan pilihan akhir Chen Qian;
-- konsekuensi dari jalan kekuatan yang ia bangun;
-- kebenaran inti tentang Saptaloka, segel, dan Devan;
-- jawaban yang memadai terhadap pertanyaan yang ditanam oleh judul *Langit Kedua*;
-- nasib hubungan dan tokoh penting yang masih relevan;
-- dampak pilihan Qian terhadap dunia yang ia tinggalkan.
-
-Ending harus tertutup secara emosional dan kausal, tetapi tidak harus menjelaskan setiap detail dunia. Qian tidak harus menjadi penguasa tertinggi atau memperoleh kemenangan sempurna. Yang penting, pilihan akhirnya menjawab perjalanan karakter dan tema kebebasan, kekuasaan, serta harga untuk menentukan nasib sendiri.
+Jika satu mata rantai tidak dapat dijelaskan, jangan menutupinya dengan peristiwa kejutan atau tokoh baru yang kebetulan datang.
 
 ## 4. Benang karakter lintas perjalanan
 
