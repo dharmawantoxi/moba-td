@@ -2,7 +2,7 @@
 
 > **Status revisable:** sistem, jenjang, jumlah simpul, nama teknik, batas kemampuan, dan kronologi perkembangan adalah rancangan kerja. Jangan memaksa plot mengikuti sistem. Sistem boleh disederhanakan, diubah, atau dibangun ulang bila justru membuat pertarungan repetitif atau perkembangan Qian terasa seperti menaikkan level.
 
-Dokumen pendamping Bible kerja *Langit Kedua*. Sistem pascadantian aktif adalah **Sirkulasi Tanpa Pusat**, rancangan kerja yang dijelaskan pada Bagian 4 dan dokumen `09-sirkulasi-dan-konflik-jianghu.md`. Seluruh uraian Jaringan Simpul 18 simpul dan enam jenjang pada versi terdahulu telah dihapus dari jalur aktif. Sistem pra-dantian tetap menjadi acuan sementara dan dapat direvisi.
+Dokumen pendamping Bible kerja *Langit Kedua*. Metode kultivasi sebelum kemungkinan keretakan dantian menjadi fokus rancangan saat ini. **Sirkulasi Tanpa Pusat adalah kandidat bersyarat**, hanya digunakan jika roadmap kelak menetapkan dantian Qian hancur permanen. Dokumen `09-sirkulasi-dan-konflik-jianghu.md` juga berstatus bahan historis, bukan alur aktif. Seluruh uraian Jaringan Simpul 18 simpul dan enam jenjang pada versi terdahulu telah dihapus dari jalur aktif.
 
 ---
 
@@ -84,9 +84,9 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 
 ---
 
-## 4. Dantian Hancur dan Sirkulasi Tanpa Pusat
+## 4. Jika Dantian Hancur: Kandidat Sirkulasi Tanpa Pusat
 
-### 4.1 Ketetapan
+### 4.1 Syarat rancangan
 
 - Penghancuran dantian permanen adalah kemungkinan plot yang belum dikunci. Jika dipertahankan, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu serta sebabnya ditentukan oleh roadmap final, bukan nomor bab.
 - Dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
@@ -205,18 +205,18 @@ Kegagalan koordinasi, gangguan simpul, salah membaca lawan, atau cadangan qi yan
 
 ---
 
-## 7. Perkembangan Sebelum dan Sesudah Dantian Hancur
+## 7. Dua Kemungkinan Jalur Kultivasi Setelah Keretakan Besar
 
-| Aspek | Sebelum dantian hancur | Sesudah dantian hancur |
+| Aspek | Jika dantian tetap utuh | Jika dantian hancur permanen |
 |---|---|---|
-| Pusat penyimpanan | Dantian | Tidak ada pusat atau cadangan penyimpanan |
-| Metode | Fondasi Lingjian, penyesuaian, lalu Sirkulasi Tiga Arus | Sirkulasi Tanpa Pusat; masih harus dibangun melalui proses |
-| Penggunaan qi | Dapat mengumpulkan, menyimpan, lalu mengedarkan qi sesuai kemampuan | Harus mempertahankan aliran kecil yang terus bergerak |
+| Pusat penyimpanan | Dantian tetap menjadi pusat sesuai kondisi dan kemampuan Qian | Tidak ada pusat atau cadangan penyimpanan |
+| Metode | Fondasi Lingjian, penyesuaian, dan kemungkinan Sirkulasi Tiga Arus | Sirkulasi Tanpa Pusat menjadi kandidat jalur baru; harus dibangun melalui proses |
+| Penggunaan qi | Mengumpulkan, menyimpan, dan mengedarkan qi sesuai kemampuan | Mempertahankan aliran kecil yang terus bergerak |
 | Distribusi | Melalui meridian dengan pusat dantian | Melalui Aliran Inti, Cabang, dan Silang tanpa pusat |
-| Teknik lama | Digunakan sesuai kemampuan dan cadangan qi | Tidak otomatis berfungsi; harus diubah atau dipelajari kembali |
+| Teknik lama | Berkembang melalui pengujian dan penyesuaian | Tidak otomatis berfungsi; harus diubah atau dipelajari kembali |
 | Kelemahan utama | Kapasitas, kendali, pengalaman, dan efisiensi | Tidak ada cadangan, laju aliran terbatas, rentan gangguan napas dan sirkulasi |
 
-Kehancuran dantian mengubah tubuh, metode kultivasi, teknik, dan kehidupan Qian. Sirkulasi Tanpa Pusat bukan versi yang lebih unggul secara mutlak. Keunikannya adalah kemampuan mempertahankan serta mengubah aliran tanpa pusat penyimpanan, dengan harga berupa keterbatasan cadangan, kebutuhan konsentrasi, dan risiko gangguan.
+Jika dantian hancur permanen, perubahan itu akan memengaruhi tubuh, metode kultivasi, teknik, dan kehidupan Qian. Sirkulasi Tanpa Pusat bukan versi yang lebih unggul secara mutlak. Jika jalur ini dipilih, keunikannya adalah kemampuan mempertahankan serta mengubah aliran tanpa pusat penyimpanan, dengan harga berupa keterbatasan cadangan, kebutuhan konsentrasi, dan risiko gangguan. Jika dantian tidak dihancurkan, rancangan pascadantian ini tidak menjadi bagian perjalanan Qian.
 
 ---
 
