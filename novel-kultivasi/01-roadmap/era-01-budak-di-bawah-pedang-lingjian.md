@@ -216,21 +216,21 @@ Qian tidak memulai cerita dengan luka permanen pada telapak tangan atau cacat fi
 
 ### Klimaks
 
-Klimaks bukan kemenangan duel atau pengakuan bakat. Klimaks adalah saat Qian harus memilih apakah akan terus diam demi menghindari risiko, atau menggunakan fakta dan kesempatan yang tersedia untuk melawan status yang menahannya. Ia mengambil langkah itu, perkara diperiksa, dan pembebasan akhirnya diputuskan oleh otoritas yang tepat.
+Klimaks Era 1 bukan pembebasan atau kemenangan atas Ma. Puncaknya adalah perubahan posisi Qian dari budak yang hanya berusaha menghindari bahaya menjadi budak yang ditempatkan secara resmi untuk menanggung bahaya yang lebih besar. Setelah insiden Balai Pengajaran, Qian memahami bahwa membela diri dengan fakta dapat menyelamatkan dirinya dari tuduhan tertentu, tetapi tidak mengubah struktur yang menguasai hidupnya. Penempatan ke Daftar Budak Tugas Berisiko menjadi konsekuensi sekaligus pintu menuju konflik berikutnya.
 
 ### Harga yang tertinggal
 
-- Deng tidak lagi mempercayai Qian seperti sebelumnya.
-- Ma kehilangan sebagian kewenangan lokal, tetapi tidak seluruh sistem yang membuatnya berkuasa.
-- Pekerja lain tetap menjadi budak; Qian tidak mampu menyelamatkan mereka semua.
-- Qian bebas, tetapi belum memiliki kemampuan untuk hidup mandiri di Jianghu.
-- Ia masuk ke jalur murid luar yang menawarkan perlindungan dan pendidikan sekaligus menuntut kepatuhan serta disiplin.
+- Deng kehilangan peluang pindah kerja dan hubungannya dengan Qian retak karena namanya disebut tanpa persetujuan.
+- Ma menghadapi pemeriksaan atau pembatasan yang sesuai dengan kewenangan lokalnya, tetapi tidak dijatuhkan secara total.
+- Pekerja lain tetap menjadi budak; Qian tidak mampu mengubah nasib mereka.
+- Qian tetap tidak bebas, tidak menerima upah pribadi, dan tidak memperoleh hak pendidikan resmi.
+- Ia ditempatkan dalam tugas yang dapat menjadikannya umpan atau tenaga yang dikorbankan demi keselamatan murid.
 
 ### Jembatan ke Era 2
 
-Era 2 tidak boleh dimulai dengan Qian langsung menjadi petarung. Ia kini memiliki hak belajar, tetapi berhadapan dengan kurikulum resmi dan murid yang sejak kecil memperoleh pendidikan. Ia harus menerima bahwa pengamatan yang selama ini membantunya bertahan belum cukup untuk bertarung.
+Era berikutnya harus meneruskan pengalaman Qian sebagai budak tugas, bukan memulai dengan status murid luar. Penugasan berisiko membawanya lebih dekat ke medan Jianghu, beragam senjata, teknik, kelompok, dan konflik di luar urusan internal Lingjian. Pengamatan Qian dapat berkembang melalui situasi nyata, tetapi ia tetap harus menghadapi keterbatasan tubuh, pengalaman, dan aksesnya terhadap ilmu bela diri.
 
-Kebenciannya kepada Lingjian juga belum selesai. Ia menerima manfaat dari sekte tanpa menganggap dirinya telah menjadi bagian darinya.
+Kesempatan mengikuti Uji Calon Murid hanya boleh muncul setelah beberapa penugasan membuktikan kecakapan Qian dan pihak yang berwenang memiliki alasan nyata untuk merekomendasikannya. Uji tersebut tidak otomatis membebaskan atau menerima Qian sebagai murid.
 
 ## 9. Risiko yang harus dijaga saat revisi
 
@@ -239,8 +239,8 @@ Kebenciannya kepada Lingjian juga belum selesai. Ia menerima manfaat dari sekte 
 - Jangan mengubah Deng menjadi orang yang mengorbankan diri demi Qian.
 - Jangan membuat Qian sengaja memalsukan kesaksian atau menyusun jebakan untuk Deng; ia menyebut fakta demi membela diri dan harus menanggung akibatnya.
 - Jangan membuat Ma terlalu kuat hingga mampu mengendalikan Dewan Tetua, atau terlalu bodoh hingga mudah dijatuhkan.
-- Jangan menjadikan Gu pahlawan yang menyelesaikan seluruh masalah. Ia membuka jalur yang sebelumnya tertutup, bukan memberi kebebasan tanpa proses.
-- Jangan membuat pembebasan tampak sebagai hadiah untuk bakat. Perkara konkret dan kepentingan sekte harus tetap menjadi dasar.
+- Jangan menjadikan Gu pahlawan yang menyelesaikan seluruh masalah. Ia hanya memastikan tanggung jawab Balai Pengajaran tidak dialihkan seluruhnya kepada budak.
+- Jangan membebaskan Qian pada Era 1 atau menjadikan penempatan tugas sebagai hadiah. Daftar Budak Tugas Berisiko adalah mekanisme eksploitasi institusional, bukan jalur pembebasan.
 - Jangan menambah duel panjang dengan murid luar. Benturan dengan Han hanya memperlihatkan keterbatasan Qian dan jalur laporan.
 - Jangan membuat Qian menguasai jurus, qi, atau struktur meridian terlalu dini.
 - Jangan mengulang penderitaan yang sama tanpa perubahan taruhan.
@@ -275,7 +275,7 @@ Era 1 baru dianggap disetujui setelah pengguna menerima:
 
 **Status:** rancangan era telah disetujui; garis besar bab berikut masih menunggu pembahasan dan persetujuan pengguna.
 
-Jumlah sementara: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, penyelidikan, keretakan hubungan, serta dua proses terpisah—pembebasan dan penerimaan murid luar—memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
+Jumlah sementara: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, pemeriksaan tanggung jawab, keretakan hubungan, dan perpindahan Qian ke Daftar Budak Tugas Berisiko memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
 
 ### Bab 1 — Harga Sebuah Hari
 
