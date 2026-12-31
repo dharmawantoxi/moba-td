@@ -29,7 +29,31 @@ Dua keistimewaannya harus dibedakan:
 
 Kedua keistimewaan itu baru bernilai melalui pengalaman, sumber pengetahuan yang sah atau jelas, eksperimen, kegagalan, dan kemampuan tubuh yang benar-benar telah dicapai. Telapak tangan kanan Qian tetap menjadi batas fisik yang perlu memiliki dampak nyata dan perkembangan yang masuk akal.
 
-## 2. Perjalanan besar — hipotesis struktur saga
+## 2. Benang pemersatu dan mesin konflik
+
+Agar perjalanan panjang tidak terasa seperti kumpulan petualangan yang ditempelkan, seluruh saga perlu diuji melalui satu pertanyaan tematik:
+
+**Siapa yang berhak menentukan jalan kekuatan, menguasai pengetahuan, dan menetapkan batas bagi kehidupan orang lain?**
+
+Pertanyaan ini berkembang dalam skala berbeda:
+- **Lingjian:** siapa yang berhak memperoleh kebebasan, pendidikan, dan perlakuan manusiawi?
+- **Jianghu:** siapa yang berhak memiliki teknik, warisan, jalur dagang, perlindungan, dan pengaruh?
+- **Dunia fana:** siapa yang menetapkan hukum kekuatan dan menentukan siapa yang boleh melampaui batas kemampuan manusia?
+- **Saptaloka:** siapa yang membentuk tatanan langit, mengendalikan akses antarlapis, dan berhak menentukan batas keberadaan?
+
+Ini adalah benang tema, bukan bukti bahwa semua konflik dikendalikan satu organisasi atau satu dalang. Setiap kelompok harus tetap memiliki sejarah, kebutuhan, kepentingan, dan kesalahan sendiri. Hubungan antarkonflik muncul melalui pola kekuasaan dan pilihan tokoh, bukan konspirasi universal yang menjelaskan segalanya.
+
+Mesin dramatik saga:
+1. Qian membutuhkan sesuatu yang konkret: keselamatan, kebebasan, pengetahuan, perlindungan, atau jawaban.
+2. Untuk mendapatkannya, ia masuk ke dalam hubungan kuasa yang memiliki aturan dan kepentingan.
+3. Ia mengamati, belajar, membuat pilihan, dan menggunakan kemampuan yang belum sempurna.
+4. Pilihannya menyelesaikan sebagian masalah tetapi menciptakan harga atau musuh baru.
+5. Konsekuensi mengubah tujuan Qian dan memperluas pemahamannya tentang dunia.
+6. Pada skala yang lebih tinggi, pola tersebut diuji kembali dengan hukum dan harga yang berbeda.
+
+Dengan demikian, eskalasi tidak hanya berarti lawan semakin kuat. Yang meningkat adalah jangkauan akibat keputusan Qian, kompleksitas pilihan, skala bela diri, serta pertanyaan yang harus ia jawab.
+
+## 3. Perjalanan besar — hipotesis struktur saga
 
 Pembagian berikut adalah **gerak dramatik**, bukan jumlah era final. Satu gerak dapat menjadi satu era, beberapa era, atau digabung dengan gerak lain setelah ringkasan bab diuji.
 
@@ -169,7 +193,7 @@ Akhir novel harus menutup janji utama cerita:
 
 Ending harus tertutup secara emosional dan kausal, tetapi tidak harus menjelaskan setiap detail dunia. Qian tidak harus menjadi penguasa tertinggi atau memperoleh kemenangan sempurna. Yang penting, pilihan akhirnya menjawab perjalanan karakter dan tema kebebasan, kekuasaan, serta harga untuk menentukan nasib sendiri.
 
-## 3. Benang karakter lintas perjalanan
+## 4. Benang karakter lintas perjalanan
 
 | Tokoh / hubungan | Fungsi lintas cerita | Syarat pengembangan |
 |---|---|---|
@@ -184,7 +208,7 @@ Ending harus tertutup secara emosional dan kausal, tetapi tidak harus menjelaska
 
 Daftar ini tidak membatasi tokoh baru. Setiap tokoh baru harus memiliki fungsi, kehendak, batas pengetahuan, serta ciri yang membedakannya.
 
-## 4. Benang misteri lintas perjalanan
+## 5. Benang misteri lintas perjalanan
 
 Misteri utama harus dibangun dalam beberapa tingkat:
 1. **Misteri personal:** asal kondisi tubuh Qian dan mengapa struktur meridiannya berbeda. Jawaban tidak boleh membuat bakatnya menjadi takdir yang menyelesaikan semua masalah.
@@ -195,7 +219,7 @@ Misteri utama harus dibangun dalam beberapa tingkat:
 
 Setiap misteri wajib memiliki: petunjuk awal, tafsir yang mungkin keliru, penguatan bukti, pengungkapan parsial, dan konsekuensi. Jangan mengungkap seluruh jawaban dalam satu dialog.
 
-## 5. Peta perkembangan bela diri
+## 6. Peta perkembangan bela diri
 
 Perkembangan berikut adalah dimensi yang harus dilacak, bukan tangga bab atau jadwal kenaikan.
 
@@ -209,7 +233,7 @@ Perkembangan berikut adalah dimensi yang harus dilacak, bukan tangga bab atau ja
 
 Peta teknik rinci tetap berada di `00-pedoman/05-peta-perkembangan-teknik.md`, tetapi harus diselaraskan setelah kerangka era disetujui. Tidak ada teknik atau kemampuan yang wajib muncul hanya karena pernah tercantum di dokumen lama.
 
-## 6. Aturan konflik dan pengalaman pembaca
+## 7. Aturan konflik dan pengalaman pembaca
 
 - Setiap arc memiliki tujuan, hambatan, eskalasi, keputusan, klimaks, dan akibat.
 - Tidak semua konflik diselesaikan dengan duel; tetapi bela diri harus tetap hadir sebagai kekuatan yang membentuk dunia.
@@ -223,7 +247,7 @@ Peta teknik rinci tetap berada di `00-pedoman/05-peta-perkembangan-teknik.md`, t
 - Teknik eksklusif memerlukan pengajaran/pewarisan sah atau jalur memperoleh manual yang jelas seperti pencurian, perampasan, atau pembocoran.
 - Informasi harus memiliki sumber. Qian hanya mengetahui hal yang ia lihat, pelajari, dengar, baca, atau simpulkan dengan dasar yang ditunjukkan.
 
-## 7. Hal yang belum boleh dikunci
+## 8. Hal yang belum boleh dikunci
 
 Berikut sengaja dibuka untuk diuji sebelum menjadi keputusan final:
 - apakah Turnamen Tujuh Sekte tetap menjadi klimaks penting dunia fana atau diganti bentuk konflik lain;
@@ -238,7 +262,7 @@ Berikut sengaja dibuka untuk diuji sebelum menjadi keputusan final:
 
 Keputusan tersebut tidak dibiarkan kabur selamanya. Masing-masing akan diputuskan melalui perbandingan pilihan plot, uji sebab-akibat, dan dampak terhadap keseluruhan cerita.
 
-## 8. Gerbang persetujuan
+## 9. Gerbang persetujuan
 
 Roadmap global baru boleh dianggap siap ketika:
 - awal dan akhir cerita saling terhubung secara tematik dan kausal;
