@@ -347,6 +347,81 @@ Bagian ini menjaga hasil rancangan panjang yang pernah disepakati tanpa menghidu
 | **Cakrawala Lanjutan — Perkembangan Dunia Fana** | G: penyelesaian wuxia | **Pertahankan sebagai bagian global yang wajib mendapat penyelesaian dramatik.** Dunia fana tidak boleh menjadi prolog yang buru-buru ditinggalkan. Perkembangan regional, politik, aliran bela diri, misteri batas dunia, dan klimaks wuxia harus matang sebelum pusat cerita bergeser ke xianxia. Tidak ada nomor bab atau tingkat kultivasi yang menjadi tenggat. |
 | **Cakrawala Dunia Atas — Saptaloka** | H: perjalanan xianxia dan akhir | **Pertahankan sebagai cakrawala kosmologi dan arah penyelesaian.** Tujuh Langit adalah struktur dunia, bukan kewajiban membuat tujuh arc dengan pola identik. Nama, hukum, konflik, fungsi, dan urutan pengungkapan harus mengikuti rancangan dunia yang matang. Misteri Devan, segel, dan judul *Langit Kedua* tetap benang jangka panjang; detail akhirnya belum boleh dipaksakan sebelum bukti dan build-up memadai. |
 
+
+### Identitas penceritaan khusus untuk setiap era historis
+
+Pedoman A–H pada Bagian 3C memberi identitas tahap besar. Daftar berikut menerjemahkannya ke bentuk penceritaan yang lebih spesifik untuk rancangan era historis, agar setiap era tidak memakai formula yang sama.
+
+**Era 1 — Budak di Bawah Pedang Lingjian**
+- Bentuk: drama survival yang dekat dengan pengalaman harian Qian, dengan tekanan fisik dan sosial yang terus meningkat.
+- Fokus adegan: kerja paksa, pembagian jatah, ancaman Ma, hubungan Qian–Deng, pengamatan diam-diam, serta benturan kepentingan yang dapat dilihat dan dirasakan.
+- Gerak konflik: satu insiden konkret memicu tuduhan; pilihan Qian menyeret Deng; dampak terhadap Deng memperburuk hubungan; bukti dan saksi membuka pemeriksaan; keputusan pembebasan muncul sebagai hasil konflik, bukan hadiah karena bakat.
+- Cara bertarung: terbatas, kasar, dan tidak seimbang. Qian belum menjadi petarung; kemampuan mengamati belum sama dengan kemampuan mengeksekusi.
+- Larangan: jangan menjadikannya sidang administrasi, kisah reformasi sekte, atau kisah latihan bela diri panjang.
+
+**Era 2 — Jalan Pedang dan Darah**
+- Bentuk: kisah pendidikan bela diri yang segera diuji oleh kegagalan dan pengalaman lapangan.
+- Fokus adegan: pengajaran resmi, persaingan murid yang punya kepentingan, uji kemampuan, perawatan luka fantasi, dan tugas yang menempatkan Qian pada situasi di luar kendali pengajar.
+- Gerak konflik: dasar yang dipelajari diuji oleh lawan; kekalahan menunjukkan kesalahan spesifik; Qian memperbaiki satu hal tetapi masih memiliki kelemahan; tugas lapangan menguji apakah ia dapat menerapkan pengamatan ketika keselamatan orang lain dipertaruhkan.
+- Cara bertarung: pertarungan singkat namun taktis, dengan perbedaan jelas antara teknik yang dapat dibaca dan kemampuan tubuh untuk melaksanakannya.
+- Larangan: montase latihan berulang, duel rival yang fungsinya sama, promosi yang tidak diperoleh, atau kemampuan pribadi matang yang muncul mendadak.
+
+**Era 3 — Menjelajahi Jianghu**
+- Bentuk: petualangan konflik lokal dengan investigasi, transaksi, kepentingan perguruan, dan pertarungan yang saling mengubah posisi.
+- Fokus adegan: Qian memasuki wilayah dan kelompok baru karena kebutuhan konkret; pembaca mengenal Jianghu lewat tindakan, kebiasaan, aturan, dan benturan kepentingan.
+- Gerak konflik: kepentingan pribadi membawa Qian ke persoalan; bukti awal membuka perselisihan yang lebih luas; pihak-pihak membuat kesepakatan dan pengkhianatan yang dapat ditelusuri; klimaks mengubah nasib konflik serta hubungan Qian dengan pihak yang terlibat.
+- Cara bertarung: setiap bentrokan harus mengubah akses, bukti, posisi, atau pilihan. Ragam senjata muncul sesuai pihak yang bertarung, bukan sebagai parade.
+- Larangan: Qian menjadi penyelamat semua orang, semua pihak ternyata dikendalikan satu dalang, atau konflik hanya berupa pengawalan barang yang berulang.
+
+**Era 4 — Memperluas Nama dan Pengalaman**
+- Bentuk: drama konflik wilayah dan perebutan kendali atas jalur, akses, atau sumber daya yang berdampak pada banyak kelompok.
+- Fokus adegan: peta kepentingan antarkelompok, medan, jalur perjalanan, keamanan, negosiasi, dan akibat keputusan terhadap masyarakat setempat.
+- Gerak konflik: Qian masuk karena pekerjaan atau kepentingan yang masuk akal; ia perlahan memahami bahwa sengketa bukan sekadar pertarungan dua kelompok; perubahan aliansi dan penguasaan medan mengubah strategi; akhir konflik menentukan apakah Qian dapat melanjutkan tujuan pribadinya atau harus membayar harga.
+- Cara bertarung: pertempuran kecil, penyergapan, penguasaan posisi, dan duel terpilih harus punya fungsi berbeda. Qian tidak selalu menjadi pusat atau pemimpin kelompok.
+- Larangan: mengulang pola pencurian manual Era 3, menjadikan Qian pemecah semua masalah, atau memakai rangkaian pengawalan sebagai mesin utama lagi.
+
+**Era 5 — Turnamen Tujuh Sekte (jika dipilih)**
+- Bentuk: kompetisi bela diri regional yang memiliki taruhan sosial dan strategis di luar gelanggang.
+- Fokus adegan: persiapan yang relevan, aturan yang memengaruhi taktik, perbedaan aliran, kondisi tubuh, hubungan delegasi, dan konsekuensi hasil.
+- Gerak konflik: tiap pertandingan menguji persoalan berbeda; kemenangan dan kekalahan mengubah strategi serta kondisi untuk pertandingan berikut; konflik di luar gelanggang hanya masuk jika memengaruhi kompetisi atau taruhan utama.
+- Cara bertarung: koreografi tiap lawan harus khas. Qian harus beradaptasi, bukan menyalin teknik atau menang karena jurus baru mendadak.
+- Larangan: duel beruntun tanpa perkembangan, kemenangan final yang diwajibkan, dan reputasi seluruh Jianghu yang muncul hanya dari satu turnamen.
+
+**Era 6 — Pemenang di Dalam Sekte (jika fungsi era ini tetap diperlukan)**
+- Bentuk: drama internal sekte tentang akses, legitimasi, warisan ilmu, dan kepentingan yang saling bertentangan.
+- Fokus adegan: Qian menghadapi perubahan perlakuan setelah pengalaman regional; pengajar, tetua, murid, dan pihak yang memiliki akses mempunyai tujuan berbeda.
+- Gerak konflik: hak atau pengetahuan yang diperoleh Qian menimbulkan konsekuensi; akses dibatasi dan diuji; pilihan Qian memengaruhi hubungan serta posisinya; ketegangan meningkat melalui tindakan dan kepentingan, bukan gosip tanpa akibat.
+- Cara bertarung: uji kemampuan, latihan terapan, atau bentrokan hanya dipakai ketika mengungkap perbedaan pemahaman dan kekuasaan.
+- Larangan: mengulang Era 2 sebagai sekolah bela diri kedua atau menjadikan Manual Inti satu-satunya sumber perkembangan Qian.
+
+**Era 7 — Pedang Eksekusi (jika keretakan Lingjian memakai rancangan ini)**
+- Bentuk: thriller pengkhianatan dan tragedi institusional yang berujung pada aksi pelarian atau kehancuran hubungan.
+- Fokus adegan: motif yang berlapis, persiapan antagonis, petunjuk yang dapat ditelusuri, batas kewenangan, konflik loyalitas, dan meningkatnya bahaya bagi Qian.
+- Gerak konflik: ancaman dibangun sebelum ledakan; tindakan antagonis menimbulkan jejak dan risiko; Qian berusaha memahami tuduhan atau jebakan dengan informasi terbatas; klimaks memaksanya memilih antara melawan, menyelamatkan sesuatu, atau melarikan diri.
+- Cara bertarung: pertarungan harus memperlihatkan perbedaan antara kekuatan, posisi, informasi, dan jumlah pihak. Pelarian bukan kemenangan mudah.
+- Larangan: satu dokumen palsu menyelesaikan konspirasi, semua tokoh Lingjian jahat, atau penghancuran dantian dipaksakan demi membuka sistem baru.
+
+**Era 8 — Pengembaraan Setelah Kehancuran Dantian (jika dantian hancur)**
+- Bentuk: perjalanan survival seorang buronan atau orang yang kehilangan landasan hidupnya.
+- Fokus adegan: identitas, tempat berlindung, sumber daya, kesepakatan, ancaman, perawatan tabib, dan usaha memahami kondisi tubuh.
+- Gerak konflik: tiap tempat memberi masalah dan peluang berbeda; Qian harus memilih kapan bersembunyi, bertransaksi, bertarung, atau mengkhianati kesepakatan; satu konflik besar dapat mengubah status buronannya tetapi tidak otomatis menyelesaikan masalah.
+- Cara bertarung: Qian mengandalkan kemampuan yang masih dimiliki, taktik, pedang, dan pemahaman tubuh; bila memakai Sirkulasi Tanpa Pusat, setiap keberhasilan kecil harus dibayar dan dapat gagal.
+- Larangan: mengulang konflik lokal dengan nama kota berbeda, memberi guru penyelamat yang langsung menyelesaikan masalah, atau membuat sistem pascadantian lebih unggul tanpa harga.
+
+**Cakrawala Lanjutan — Perkembangan Dunia Fana**
+- Bentuk: epic wuxia dengan konflik regional dan nasional yang tetap berakar pada kepentingan manusia serta perguruan.
+- Fokus adegan: jaringan kekuatan, benturan aliran, perubahan politik, perjalanan, perang atau krisis besar, dan misteri batas dunia.
+- Gerak konflik: konflik-konflik yang sebelumnya lokal mulai saling memengaruhi; Qian tidak mengendalikan semuanya; keputusan lama kembali sebagai akibat; puncak dunia fana harus menjawab janji wuxia yang sudah dibangun.
+- Cara bertarung: skala tenaga dalam dan fenomena bela diri meningkat, tetapi taktik, medan, aliran, dan karakter tetap menentukan hasil.
+- Larangan: mengubah semua konflik menjadi konspirasi tunggal atau mempercepat xianxia karena kehabisan konflik fana.
+
+**Cakrawala Dunia Atas — Saptaloka**
+- Bentuk: xianxia eksploratif dan kosmologis, bukan pengulangan pola wuxia dengan angka kekuatan lebih besar.
+- Fokus adegan: hukum dunia, budaya, struktur kekuasaan, teknik, sumber daya, dan cara pandang yang berbeda pada setiap lapisan.
+- Gerak konflik: setiap Langit membuka pertanyaan baru sekaligus menguji asumsi dari lapisan sebelumnya; petunjuk tentang Devan dan segel diperoleh melalui beberapa sumber; klimaks akhir menyelesaikan hubungan antara kekuasaan, kebebasan, dan tatanan dunia.
+- Cara bertarung: skala fantastis berkembang, tetapi identitas pedang, perubahan ritme, distribusi tenaga, lintasan, dan adaptasi Qian tetap berkembang.
+- Larangan: tujuh Langit menjadi tujuh arc identik, eksposisi kosmologi panjang tanpa pengalaman, atau Qian otomatis unggul karena pengalaman fana.
+
 ### Putusan lintas era
 
 **Yang tetap menjadi fondasi:** Qian sebagai budak sejak kecil; kebencian yang lahir dari perlakuan Lingjian; kebebasan sebagai tujuan awal; antihero yang pragmatis; bakat memahami prinsip melalui pengamatan tanpa menyalin instan; Meridian Tiga Arus; luka telapak kanan sebagai batas fisik; pedang sebagai senjata utama; Jianghu yang luas; perkembangan ambisi melalui pengalaman; dunia fana yang memperoleh klimaks wuxia; dan Saptaloka sebagai cakrawala xianxia.
