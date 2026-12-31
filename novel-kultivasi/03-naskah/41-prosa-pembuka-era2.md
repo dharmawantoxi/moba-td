@@ -8289,3 +8289,131 @@ Qian menerima petunjuk itu.
 Halaman Lingjian kembali ramai setelah kunjungan Yunjin berakhir. Murid-murid kembali berlatih, para pengajar kembali memberi pelajaran, dan urusan sekte berjalan seperti biasa. Qian belum dapat mengikuti semuanya. Namun, ia tidak lagi hanya menunggu di ruang perawatan.
 
 Ia mulai menemukan tempatnya kembali di antara kegiatan murid luar, meskipun ruang geraknya masih dibatasi oleh cedera dan kemampuan yang belum matang.
+
+## Bab 53 — Jangkauan yang Berbeda
+
+Pagi itu, halaman latihan bagian timur digunakan oleh tiga kelompok murid luar. Kelompok pertama berlatih pedang, kelompok kedua menggunakan tombak kayu, sedangkan kelompok terakhir membawa tongkat pendek dan panjang. Mereka tidak berlatih bersama. Masing-masing kelompok menempati ruang yang telah ditentukan agar ujung senjata tidak memasuki jalur latihan orang lain.
+
+Qian datang bersama Han Zhenyu. Ia tidak membawa pedang. Du Heng belum mengubah izin latihan tangannya, sehingga hari itu ia hanya boleh mengamati dan melakukan gerakan pijakan ringan tanpa senjata.
+
+“Perhatikan jarak mereka,” kata Han. “Jangan hanya melihat ujung senjata. Lihat kaki, pinggang, dan ruang yang mereka butuhkan.”
+
+Qian berdiri di belakang garis pembatas.
+
+Kelompok tombak sedang berlatih menusuk sasaran jerami. Setiap murid menempatkan satu kaki di depan, lalu mendorong pangkal tombak dengan tangan belakang. Ujung senjata melesat lurus, berhenti sebelum mengenai sasaran, kemudian ditarik kembali ke posisi awal.
+
+Salah seorang murid bergerak terlalu jauh ke depan. Ujung tombaknya memang mencapai sasaran, tetapi tubuhnya tertinggal dan kaki belakang terangkat sedikit. Pengajar kelompok itu segera menghentikannya.
+
+“Jangkauan senjata tidak berarti kamu harus mengejar sasaran dengan tubuh,” tegurnya. “Jika pijakanmu lepas, kamu memberikan kesempatan kepada lawan untuk masuk.”
+
+Qian memperhatikan jarak antara kaki depan dan sasaran. Tombak dapat mencapai tempat yang tidak bisa dijangkau pedang tanpa langkah tambahan. Namun, ketika tombak ditarik kembali, ada waktu ketika ujungnya belum kembali melindungi garis depan.
+
+Ia mencatat hal itu di benaknya.
+
+Di kelompok tongkat, latihan terlihat berbeda. Seorang murid menggunakan tongkat panjang untuk menahan serangan dari sisi luar, kemudian memutar ujungnya ke arah bahu sasaran. Rekannya menggunakan tongkat yang lebih pendek. Ia harus bergerak lebih dekat untuk menyentuh sasaran, tetapi dapat mengubah arah dengan lebih cepat di ruang sempit.
+
+Qian sempat mengira murid bertongkat panjang akan selalu memiliki keunggulan. Namun, ketika keduanya berlatih di antara dua tiang kayu yang dipasang berdekatan, ujung tongkat panjang beberapa kali menyentuh tiang sebelum mencapai sasaran.
+
+Pengajar mereka memindahkan latihan ke ruang terbuka, lalu mengulanginya di jalur yang lebih sempit.
+
+“Senjata yang lebih panjang memberi jangkauan, tetapi ruang juga menentukan bagaimana kamu dapat menggunakannya,” jelas pengajar itu. “Jangan menilai senjata hanya dari jarak terjauh yang bisa dicapainya.”
+
+Qian memandang kedua tiang tersebut. Ia memahami penjelasan itu, tetapi belum dapat membayangkan seluruh cara menghadapinya dalam pertarungan.
+
+Han tidak meminta jawaban.
+
+***
+
+Setelah kelompok tombak menyelesaikan latihan sasaran, pengajar mereka meminta dua murid memperagakan latihan jarak dengan pedang kayu. Salah seorang tetap memegang tombak, sedangkan lawannya menggunakan pedang. Keduanya bergerak perlahan dan berhenti setiap kali jarak menjadi terlalu dekat atau terlalu jauh untuk gerakan yang sedang dilatih.
+
+Murid berp edang mencoba maju setelah tombak ditarik. Pada percobaan pertama, ia bergerak terlalu cepat. Pemegang tombak mengubah sudut ujung senjata dan membuatnya harus menghentikan langkah.
+
+Pada percobaan berikutnya, murid pedang menunggu sampai tombak mulai kembali. Ia bergerak menyamping, bukan lurus ke depan. Namun, pemegang tombak memutar pangkal senjata dan mengubah arah ujungnya. Murid pedang terpaksa mundur sebelum dapat memasuki jarak serang.
+
+Qian memperhatikan perubahan itu. Ia mengira kesempatan masuk muncul tepat ketika tombak ditarik. Akan tetapi, lawan dapat mengubah arah senjata selama proses penarikan. Jarak yang tampak terbuka ternyata belum tentu aman.
+
+“Bagaimana menurutmu?” tanya Han.
+
+“Pedang harus masuk setelah tombak ditarik.”
+
+Han menatapnya sejenak. “Itu baru kesimpulan dari satu gerakan. Apakah tombak selalu ditarik dengan cara yang sama?”
+
+Qian kembali melihat latihan.
+
+Pada percobaan berikutnya, pemegang tombak tidak menarik senjata lurus ke belakang. Ia menggeser pangkalnya dan mengarahkan ujung tombak ke sisi luar, memaksa lawan mengubah langkah sebelum dapat mendekat.
+
+Qian menyadari kesalahannya. Ia telah menganggap penarikan senjata sebagai satu gerakan tunggal, padahal pemegangnya masih dapat mengendalikan arah selama tombak bergerak kembali.
+
+“Tidak,” jawab Qian. “Saya terlalu cepat menyimpulkan.”
+
+“Jangkauan panjang tidak hanya membuat lawan sulit didekati. Senjata itu juga dapat mengubah jalur yang harus kamu lewati. Jika kamu hanya menunggu satu celah, lawan dapat menutupnya.”
+
+Qian mengangguk. Ia tidak mencoba menirukan gerakan pemegang tombak. Ia bahkan belum memahami bagaimana berat senjata itu dibagi antara kedua tangan.
+
+Han menunjuk kelompok tongkat. “Masalahnya berbeda di sana. Tongkat panjang bisa kehilangan ruang gerak di tempat sempit. Namun, jangan menganggap itu berarti lawan bertongkat selalu harus dibawa ke tempat sempit. Lawan juga dapat menolak bergerak ke sana.”
+
+“Jadi, saya harus memperhatikan tempat dan senjatanya sekaligus.”
+
+“Tempat, senjata, tubuh, dan keputusan orang yang memegangnya. Tidak ada satu jawaban yang berlaku untuk semua.”
+
+***
+
+Menjelang siang, latihan berpindah ke kelompok pedang. Han meminta Qian memperhatikan satu pasangan yang berlatih perubahan jarak. Qian mengenali pola dasar yang pernah ia pelajari, tetapi kali ini ia tidak diminta menebak siapa yang akan menyerang.
+
+Mereka diminta mengamati apa yang berubah ketika salah satu murid mengganti panjang langkah.
+
+Qian melihat murid di sebelah kiri menggeser kaki depan sedikit ke luar. Ia mengira murid itu hendak membuka sudut serangan. Namun, ketika gerakan berlanjut, murid tersebut justru menarik kaki belakang dan mundur setengah langkah untuk menghindari bilah lawannya.
+
+Qian tidak segera mengubah kesimpulan. Ia menunggu sampai latihan dihentikan.
+
+“Apa yang kamu lihat?” tanya Han.
+
+“Kaki depannya bergerak ke luar, tetapi ia tidak masuk menyerang. Ia menarik kaki belakang dan mundur.”
+
+“Lalu mengapa kamu mengira ia akan membuka sudut serangan?”
+
+“Karena saya hanya melihat arah kaki depan.”
+
+Han mengangguk. “Kamu mulai memisahkan apa yang terjadi dari dugaanmu. Itu lebih berguna daripada menebak dengan cepat.”
+
+Qian memandang pasangan itu sekali lagi. Ia tidak tahu apakah gerakan tersebut berasal dari kebiasaan pribadi, pelajaran dasar, atau sekadar keputusan yang diambil pada saat itu. Tidak ada alasan untuk memberinya nama atau menganggapnya teknik khusus.
+
+***
+
+Selesai latihan, Han membawa Qian ke halaman kosong di sisi aula. Ia meletakkan tiga penanda kayu pada jarak berbeda.
+
+“Tanpa senjata. Kita hanya menguji apakah kamu dapat menjaga pijakan ketika jarak berubah.”
+
+Qian berdiri di belakang penanda pertama. Han berjalan perlahan mendekat, lalu berhenti sebelum mencapai jarak sentuh. Ia bergerak sedikit ke samping dan mengubah panjang langkah.
+
+Qian mengikuti perubahan itu dengan satu langkah pendek. Pada percobaan pertama, ia bergerak terlalu jauh dan membuka sisi tubuhnya.
+
+“Jangan meniru jarak langkah saya,” kata Han. “Sesuaikan dengan perubahan yang benar-benar terjadi.”
+
+Qian mengulanginya. Kali ini ia menunggu sampai kaki Han mendarat sebelum mengubah pijakan. Ia tidak kehilangan keseimbangan, meskipun terlambat sedikit ketika Han mengubah arah.
+
+Han menghentikan latihan setelah beberapa percobaan. “Cukup. Kamu boleh mengingat apa yang dilihat hari ini, tetapi jangan menganggapnya sebagai kemampuan menggunakan tombak atau tongkat.”
+
+“Saya belum tahu cara menggunakannya.”
+
+“Dan mengamati latihan dasar bukan berarti kamu memahami semua cara seorang ahli menggunakan senjata itu.”
+
+Qian mengangguk. Ia tahu bahwa gerakan yang dilihatnya hanya bagian kecil dari pelajaran. Bahkan untuk pedang yang telah ia pelajari, ia masih kesulitan menjaga garis bilah ketika tubuh bergerak.
+
+***
+
+Di ruang perawatan, Du Heng memeriksa pangkal ibu jari Qian. Tidak ada pembengkakan baru dan tidak ada nyeri setelah latihan pijakan. Namun, kekakuan masih terasa ketika ibu jari ditekuk ke arah telapak.
+
+“Latihan tanpa senjata boleh dilanjutkan seperti hari ini,” kata Du Heng. “Untuk pedang, tetap satu rangkaian pendek. Belum ada izin untuk latihan berpasangan atau menerima benturan.”
+
+“Saya mengerti.”
+
+Du Heng mengganti salep dan memeriksa balutan. “Kamu boleh belajar banyak hal dengan mata, tetapi tanganmu tetap harus pulih dengan waktunya sendiri.”
+
+Qian meninggalkan ruang perawatan setelah menerima petunjuk berikutnya.
+
+Hari itu ia melihat bagaimana tombak menjaga jarak, bagaimana tongkat panjang dibatasi ruang, dan bagaimana pedang harus mencari jalan masuk tanpa menganggap setiap penarikan senjata sebagai kesempatan. Ia belum mengetahui cara menggunakan senjata-senjata itu. Bahkan kesimpulannya tentang satu gerakan saja terbukti keliru.
+
+Namun, ia mulai memahami bahwa menghadapi lawan bukan sekadar membaca gerakan pertama. Ia harus memperhatikan ruang yang tersedia, jangkauan senjata, dan kemungkinan lawan mengubah keputusan.
+
+Untuk saat ini, pengetahuan itu hanya menjadi bahan pengamatan. Belum menjadi kemampuan yang dapat ia andalkan dalam pertarungan.
