@@ -2,7 +2,7 @@
 
 > **Status revisable:** sistem, jenjang, jumlah simpul, nama teknik, batas kemampuan, dan kronologi perkembangan adalah rancangan kerja. Jangan memaksa plot mengikuti sistem. Sistem boleh disederhanakan, diubah, atau dibangun ulang bila justru membuat pertarungan repetitif atau perkembangan Qian terasa seperti menaikkan level.
 
-Dokumen pendamping Bible kerja *Langit Kedua*. Metode kultivasi sebelum kemungkinan keretakan dantian menjadi fokus rancangan saat ini. **Sirkulasi Tanpa Pusat adalah kandidat bersyarat**, hanya digunakan jika roadmap kelak menetapkan dantian Qian hancur permanen. Dokumen `09-sirkulasi-dan-konflik-jianghu.md` juga berstatus bahan historis, bukan alur aktif. Seluruh uraian Jaringan Simpul 18 simpul dan enam jenjang pada versi terdahulu telah dihapus dari jalur aktif.
+Dokumen pendamping Bible kerja *Langit Kedua*. Metode kultivasi sebelum kemungkinan keretakan dantian menjadi fokus rancangan saat ini. **Sirkulasi Tanpa Pusat adalah kandidat bersyarat**, hanya digunakan jika roadmap kelak menetapkan dantian Qian hancur permanen. Seluruh uraian Jaringan Simpul 18 simpul dan enam jenjang pada versi terdahulu telah dihapus dari jalur aktif.
 
 ---
 
@@ -135,7 +135,7 @@ Tidak satu sumber pun memberikan jawaban lengkap. Setiap penemuan harus memiliki
 
 ### 4.6 Status Rancangan Lama
 
-Jaringan Simpul Tiga Arus, 18 simpul, Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian adalah arsip konsep yang telah ditarik dari jalur aktif. Jangan menggunakannya sebagai kesinambungan Qian atau menggantinya dengan nama-nama tingkat baru. Rincian aktif dan pertanyaan pengujian tercatat di [Sirkulasi Pascadantian dan Konflik Jianghu Pertama](./09-sirkulasi-dan-konflik-jianghu.md).
+Jaringan Simpul Tiga Arus, 18 simpul, Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian adalah arsip konsep yang telah ditarik dari jalur aktif. Jangan menggunakannya sebagai kesinambungan Qian atau menggantinya dengan nama-nama tingkat baru. Rincian bersyarat Sirkulasi Tanpa Pusat dan pertanyaan pengujiannya tercantum pada Bagian 4 dokumen ini; penggunaannya tetap bergantung pada keputusan roadmap mengenai dantian Qian.
 
 ---
 
