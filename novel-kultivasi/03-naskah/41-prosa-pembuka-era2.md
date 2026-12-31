@@ -5296,17 +5296,17 @@ Fang telah mengubah posisi sebelum golok terhunus. Ia tidak menunggu bilah berge
 
 Qian menunduk melihat tangan kanannya. Ia tahu ia tidak akan mampu melakukan hal yang sama dengan genggaman yang masih lemah. Bahkan jika ia memahami urutan gerak itu, tubuhnya belum tentu dapat menjalankannya.
 
-“Jangan mengira kau sudah memahami gerak tadi hanya karena melihatnya,” kata Fang tanpa menoleh.
+“Jangan mengira kamu sudah memahami gerak tadi hanya karena melihatnya,” kata Fang tanpa menoleh.
 
 Qian mengangkat wajah.
 
 “Ya.”
 
-“Kau melihat serangan pertama dan perubahan bahunya. Bagus. Tetapi kau tidak tahu apakah ia memiliki gerak lanjutan. Kalau aku salah membaca, peringatanmu juga tidak akan menyelamatkanku.”
+“kamu melihat serangan pertama dan perubahan bahunya. Bagus. Tetapi kamu tidak tahu apakah ia memiliki gerak lanjutan. Kalau aku salah membaca, peringatanmu juga tidak akan menyelamatkanku.”
 
 “Saya tahu.”
 
-“Belum tentu.” Fang meliriknya sekilas. “Simpan apa yang kau lihat. Jangan mengubahnya menjadi keyakinan sebelum kau mengujinya.”
+“Belum tentu.” Fang meliriknya sekilas. “Simpan apa yang kamu lihat. Jangan mengubahnya menjadi keyakinan sebelum kamu mengujinya.”
 
 Qian tidak membantah. Ia menuliskan beberapa kata dengan tangan kiri ketika mereka berhenti di tepi jalan: perubahan bahu, ayunan mendatar, tarikan kembali, serangan rendah. Ia tidak menuliskan nama jurus atau aliran. Ia juga tidak menyimpulkan bahwa pria itu petarung terlatih. Yang ia lihat hanyalah rangkaian gerak yang dapat dicatat.
 
@@ -7248,7 +7248,7 @@ Song Jue tidak menjawab pertanyaan itu. Matanya tetap tertuju kepada Qian.
 
 Qian mengangguk. “Ya.”
 
-“Kau melihatku di pos.”
+“kamu melihatku di pos.”
 
 “Ya.”
 
@@ -7260,7 +7260,7 @@ Zhou menatap keduanya, tetapi tidak menyela. Du Heng memberi isyarat kepada pemb
 
 Song Jue menarik napas. Wajahnya menegang ketika gerakan itu menarik luka di rusuknya.
 
-“Aku melihatmu bergerak ke arahku,” katanya. “Aku kira kau akan melepaskan ikatanku.”
+“Aku melihatmu bergerak ke arahku,” katanya. “Aku kira kamu akan melepaskan ikatanku.”
 
 Qian terdiam sejenak. “Aku tidak berhasil mencapai tempatmu.”
 
@@ -7272,11 +7272,11 @@ Song Jue memandangnya cukup lama. “Aku tahu kalian terluka. Orang-orang yang m
 
 Qian tidak menjawab.
 
-“Aku juga tahu kau bukan pemimpin kelompok itu,” lanjut Song Jue. “Tetapi kau sempat melihatku. Kau sempat bergerak.”
+“Aku juga tahu kamu bukan pemimpin kelompok itu,” lanjut Song Jue. “Tetapi kamu sempat melihatku. kamu sempat bergerak.”
 
 “Aku melihatmu.”
 
-“Lalu kau pergi.”
+“Lalu kamu pergi.”
 
 “Ya.”
 
@@ -7284,7 +7284,7 @@ Tidak ada pembelaan yang dapat mengubah kejadian itu. Qian tidak akan mengatakan
 
 Song Jue memejamkan mata sesaat. “Aku tidak tahu apakah aku akan bisa mempercayai orang yang datang menolongku lagi.”
 
-Du Heng melangkah mendekat. “Cukup. Kau perlu beristirahat sebelum luka itu bertambah buruk.”
+Du Heng melangkah mendekat. “Cukup. kamu perlu beristirahat sebelum luka itu bertambah buruk.”
 
 Song Jue tidak membantah. Tandu kembali bergerak melewati pintu ruang perawatan. Sebelum masuk, ia sempat memandang Qian sekali lagi, tetapi tidak mengatakan apa-apa.
 
@@ -7298,7 +7298,7 @@ Tang, yang datang perlahan dari bangku dekat jendela, berhenti di sampingnya. �
 
 “Ya.”
 
-Tang mengamati wajah Qian. “Kau tidak perlu meminta maaf karena mengikuti perintah Fang.”
+Tang mengamati wajah Qian. “kamu tidak perlu meminta maaf karena mengikuti perintah Fang.”
 
 “Aku tidak sedang meminta maaf.”
 
@@ -8264,7 +8264,7 @@ Saat keluar dari halaman, Qian melihat Tang sedang berbicara dengan seorang muri
 
 “Ini Luo Peng. Ia sering membantu mencatat barang yang masuk untuk kebutuhan aula.”
 
-Luo Peng bertubuh sedang dengan rambut dipotong pendek. Ia mengangguk kepada Qian, lalu kembali memeriksa daftar di tangannya.
+Luo Peng bertubuh tinggi, sama seperti yang pernah dilihat Qian di halaman latihan. Ia mengangguk kepada Qian, lalu kembali memeriksa daftar di tangannya.
 
 “Barang keluarga saya sudah diterima,” kata Tang. “Saya hanya perlu memastikan jumlahnya cocok dengan catatan.”
 
