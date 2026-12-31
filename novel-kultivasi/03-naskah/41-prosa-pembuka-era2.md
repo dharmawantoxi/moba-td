@@ -6983,3 +6983,172 @@ Qian sempat menoleh sekali. Ia telah melihat gerakan yang menyelamatkan mereka d
 Mereka membawa pulang tiga orang yang terluka dan pengetahuan tentang tempat para perampas bersembunyi. Song Jue tetap tertinggal. Laporan bersegel masih berada di tangan orang-orang yang menyerang mereka.
 
 Kali ini, mereka tidak pulang dengan tugas yang selesai.
+
+
+## Bab 44 — Yang Dibawa Pulang
+
+Langit mulai gelap ketika mereka tiba di jalan utama menuju Lingjian. Perjalanan yang biasanya dapat ditempuh dengan langkah teratur kini terasa jauh lebih panjang. Zhao Ning tidak mampu menapak dengan mantap. Tang Mu harus menopang sebagian berat tubuhnya, sementara Fang Jichuan berjalan di belakang mereka dengan lengan kiri yang kaku.
+
+Qian mengikuti dari sisi luar. Setiap kali kaki kirinya menapak terlalu keras, nyeri dari pinggang menjalar ke punggung. Luka di bawah tulang rusuk tidak banyak mengeluarkan darah, tetapi kain yang menempel di sana terasa lengket. Ia tidak tahu seberapa dalam goresannya.
+
+Fang beberapa kali meminta mereka berhenti. Bukan untuk beristirahat lama, melainkan memastikan tidak ada orang yang mengikuti dari belakang. Setiap kali berhenti, ia memeriksa jalan dan lereng sebelum memberi tanda agar mereka melanjutkan perjalanan.
+
+Tidak ada pengejar yang terlihat.
+
+Ketika gerbang luar Lingjian akhirnya tampak, penjaga segera mengenali pakaian mereka yang kotor dan keadaan Zhao. Seorang penjaga berlari memanggil petugas Balai Tugas, sedangkan yang lain membantu membawa Zhao ke ruang perawatan.
+
+“Laporkan keadaan kalian setelah diperiksa tabib,” kata Fang. “Aku akan menyampaikan tugas ini.”
+
+Tang menolak ketika seorang penjaga hendak mengambil alih tubuh Zhao. “Lututnya jangan dipaksa lurus. Bantu dari sisi kanan.”
+
+Penjaga itu mengikuti arahannya. Qian berjalan di belakang mereka, berusaha menjaga langkah tetap rata. Ia ingin segera melaporkan apa yang dilihatnya, tetapi luka di pinggang mulai terasa berdenyut.
+
+Di ruang perawatan, seorang tabib tua bernama Du Heng memeriksa mereka satu demi satu. Rambutnya yang memutih diikat sederhana. Lengan jubahnya digulung sampai siku, memperlihatkan jemari panjang dengan bekas noda ramuan di sela kuku. Ia tidak banyak bertanya sebelum memeriksa nadi dan melihat luka.
+
+“Duduk. Jangan bergerak dahulu,” katanya kepada Qian.
+
+Qian duduk di bangku rendah. Du Heng membuka bagian kain yang menutupi pinggangnya. Goresan itu memanjang di bawah tulang rusuk, tidak dalam, tetapi tepinya kotor oleh debu dan serpihan kain.
+
+“Benturan di punggung?”
+
+“Mengenai batu.”
+
+“Pusing? Pandangan berkunang-kunang?”
+
+“Tidak.”
+
+Du Heng menekan beberapa titik di sekitar punggung dan sisi pinggang. Qian menahan napas ketika tekanan mencapai bagian yang memar.
+
+“Memarnya lebih luas daripada lukanya,” kata tabib. “Tidak tampak tanda tulang retak, tetapi jangan menganggap tubuhmu baik-baik saja hanya karena masih bisa berdiri.”
+
+Ia membersihkan luka dengan cairan ramuan, lalu menaburkan serbuk obat berwarna cokelat muda. Rasa panas menyebar di kulit. Setelah itu, luka ditutup dengan balutan tipis.
+
+“Untuk beberapa hari, jangan mengangkat beban atau melakukan gerakan memutar dengan paksa. Jika nyeri bertambah ketika bernapas atau tubuhmu melemah, segera kembali.”
+
+Qian mengangguk.
+
+Du Heng memegang pergelangan tangan kanannya. Ia memeriksa nadi, kemudian menggerakkan ibu jari Qian perlahan. Kekakuan di pangkal ibu jari masih ada.
+
+“Luka lama ini belum pulih. Benturan tadi mungkin memperburuknya, meskipun belum terlihat pembengkakan baru.”
+
+“Apakah saya masih boleh berlatih ringan?”
+
+“Bukan malam ini. Untuk telapak kanan, izin sebelumnya tetap berlaku: genggaman ringan tanpa tekanan, dan tidak boleh menerima benturan. Jangan mencari celah dalam larangan itu.”
+
+Qian menarik tangannya kembali. “Saya mengerti.”
+
+Di sisi ruangan, Tang duduk dengan lengan baju terpotong. Luka pada lengan atasnya dibersihkan dan dijahit dengan benang halus. Du Heng mengoleskan salep ramuan sebelum membalutnya. Tang meringis, tetapi tidak mengeluh.
+
+Zhao Ning mendapat pemeriksaan paling lama. Lututnya membengkak dan nadi di sekitar sendi terasa tidak teratur. Du Heng mengalirkan sedikit tenaga dalam melalui dua jari, lalu menghentikannya ketika Zhao menegang.
+
+“Sendinya mengalami pergeseran ringan. Belum tampak kerusakan berat, tetapi ia tidak boleh berjalan jauh selama beberapa hari. Kalian beruntung tidak memaksanya terus berjalan di jalan pulang.”
+
+Fang duduk paling akhir. Lengan kirinya membiru di sekitar siku. Du Heng memeriksa gerak sendi dan memastikan tidak ada tulang yang bergeser. Ia mengoleskan ramuan hangat, kemudian membalut lengan itu agar tidak banyak bergerak.
+
+Setelah pemeriksaan selesai, Du Heng menatap mereka berempat.
+
+“Luka kalian tidak sama, jadi jangan saling meniru cara pemulihannya. Yang satu perlu mengistirahatkan sendi, yang lain harus menjaga luka terbuka tetap bersih. Tidak ada yang kembali ke halaman latihan sebelum saya memeriksa ulang.”
+
+Fang mengangguk. “Kami akan mematuhinya.”
+
+“Bagus. Saya tidak ingin menerima kalian lagi karena menganggap luka sebagai urusan kecil.”
+
+***
+
+Laporan disampaikan di Balai Tugas setelah tabib mengizinkan Fang berjalan. Malam sudah turun. Aula utama hampir kosong, hanya beberapa petugas jaga yang masih menyelesaikan pencatatan.
+
+Fang berdiri di hadapan petugas penerima laporan. Ia tidak menutupi kegagalan misi, juga tidak membesar-besarkan jumlah lawan. Ia menjelaskan tanda serangan di Pos Batu Lonceng, jalur pendekatan yang mereka gunakan, jumlah penyerang yang terlihat, posisi Song Jue, dan alasan kelompok mundur.
+
+“Apakah kalian memastikan kurir itu Song Jue?” tanya petugas.
+
+“Saya melihat pakaian kurir kelabu, tali biru pada rambut, dan bekas sayatan di dagu. Ia terikat di halaman belakang. Saya tidak dapat memeriksa tanda pengenal atau memastikan apakah ia masih membawa laporan.”
+
+“Jadi laporan bersegel belum ditemukan.”
+
+“Benar.”
+
+Petugas mencatatnya. “Kalian meninggalkan seorang kurir dalam penguasaan para penyerang.”
+
+“Kami mundur karena dua anggota tidak dapat bertahan dalam pertarungan. Saya memutuskan membawa mereka keluar sebelum jalur ditutup.”
+
+Petugas itu mengangkat wajah. “Saya tidak sedang menuduh. Saya perlu mencatat keputusan komandan kelompok.”
+
+“Catat bahwa keputusan itu milik saya.”
+
+Qian berdiri di belakang Fang. Ia memperhatikan cara Fang menyampaikan laporan: tidak ada alasan panjang, tidak ada upaya mengalihkan tanggung jawab kepada anggota lain. Namun, nama Song Jue tetap masuk ke catatan sebagai orang yang belum diselamatkan.
+
+Petugas meminta Qian menyampaikan pengamatan mengenai jalur dan tanda-tanda yang ia lihat. Qian menjelaskan jejak roda kecil, tali penanda yang terputus, abu tungku isyarat, dan gerakan semak yang membuat Fang mengubah pendekatan. Ia juga menyebutkan bahwa serangan kedua datang dari beberapa sisi dan bahwa ia terlambat membaca perubahan pijakan salah satu penyerang.
+
+“Apakah kamu melihat jalur lain menuju halaman belakang?” tanya petugas.
+
+“Tidak cukup jelas untuk memastikan jalurnya aman. Ada sisi lereng di belakang pos, tetapi saya tidak tahu apakah mereka menjaganya.”
+
+“Berapa orang yang kamu lihat?”
+
+“Tiga orang menyerang dari sisi depan dan samping. Saya melihat bayangan lain bergerak di belakang bangunan. Jumlah seluruhnya belum dapat saya pastikan.”
+
+Petugas mengulang jawabannya sebelum menulis. Qian menahan tangan kirinya di atas meja. Pangkal ibu jari kanan terasa kaku, tetapi ia tidak mencoba menggunakannya untuk menahan tubuh.
+
+Setelah semua keterangan dicatat, petugas menutup buku.
+
+“Laporan awal akan diteruskan malam ini. Jangan kembali ke pos tanpa perintah. Balai Tugas akan menentukan regu lanjutan setelah memeriksa keterangan kalian.”
+
+Fang menerima salinan catatan dan mengajak yang lain keluar.
+
+Di lorong, Tang berhenti. “Kalau regu lanjutan berangkat besok, mereka mungkin masih sempat menyusul.”
+
+“Mungkin,” jawab Fang.
+
+“Kalau orang-orang itu memindahkan Song Jue malam ini?”
+
+“Kita sudah menyampaikan lokasi dan keadaan terakhir yang kita lihat. Regu berikutnya harus bergerak dengan persiapan yang lebih baik.”
+
+Tang mengatupkan rahang. Ia tidak membantah, tetapi wajahnya menunjukkan bahwa jawaban itu belum cukup menenangkan.
+
+Qian menatap pintu Balai Tugas yang tertutup. “Kalau mereka pergi sebelum regu itu tiba, jejaknya bisa hilang.”
+
+Fang memandangnya. “Itulah sebabnya kita harus memberi keterangan yang tepat, bukan membuat dugaan menjadi fakta. Regu lanjutan perlu tahu apa yang benar-benar kita lihat.”
+
+Qian tidak menjawab.
+
+Ia teringat Song Jue yang berusaha bergerak di dekat tiang. Pemuda itu tidak tahu bahwa mereka sedang menghitung jumlah lawan, luka, dan jalur mundur. Ia hanya melihat orang-orang yang datang mencarinya, lalu pergi tanpa membawanya.
+
+Bagi Fang, mundur adalah keputusan untuk menjaga anggota kelompok tetap hidup. Bagi Song Jue, jika ia masih berada di sana ketika regu berikutnya datang, alasan itu mungkin tidak berarti apa-apa.
+
+***
+
+Keesokan paginya, Qian kembali ke ruang perawatan untuk pemeriksaan singkat. Du Heng mengganti balutan di pinggangnya dan memeriksa nadi. Tidak ada tanda luka dalam, tetapi memar di punggung masih terasa ketika disentuh.
+
+“Jangan ikut latihan,” kata Du Heng. “Kamu boleh berjalan seperlunya. Itu saja.”
+
+Qian menerima larangan itu tanpa membantah. Ia tahu tubuhnya belum siap, dan kali ini tidak ada latihan yang perlu dibuktikan.
+
+Saat keluar, ia melihat seorang petugas Balai Tugas berjalan cepat melewati halaman menuju gerbang dalam. Di tangannya ada gulungan perintah dengan cap merah. Dua murid luar bersenjata mengikuti dari belakang.
+
+Qian berhenti.
+
+“Apakah itu regu lanjutan?” tanyanya kepada penjaga yang berdiri dekat lorong.
+
+Penjaga itu mengangguk. “Mereka diperintahkan memeriksa Pos Batu Lonceng dan mencari kurir yang tertinggal. Mereka akan membawa tabib lapangan.”
+
+“Siapa yang memimpin?”
+
+“Zhou Shilang dari regu patroli barat.”
+
+Qian tidak mengenal nama itu. Ia hanya melihat rombongan tersebut melewati gerbang, membawa perlengkapan yang lebih lengkap daripada kelompok mereka kemarin.
+
+Ia ingin ikut, tetapi balutan di pinggang dan larangan tabib tidak memberinya ruang untuk meminta.
+
+Dari kejauhan, Tang berdiri dengan lengan terbalut. Ia juga memperhatikan rombongan itu.
+
+“Mereka berangkat,” kata Tang.
+
+“Ya.”
+
+“Semoga tidak terlambat.”
+
+Qian melihat jalan yang kini kosong. Ia telah membawa pulang keterangan, bukan Song Jue. Ia tidak tahu apakah regu lanjutan akan menemukan kurir itu dalam keadaan hidup, apakah laporan bersegel masih berada di pos, atau apakah para perampas sudah meninggalkan tempat tersebut.
+
+Untuk pertama kalinya sejak tugas lapangan dimulai, ia memahami bahwa kegagalan tidak selalu selesai ketika seseorang kembali ke tempat aman. Ada orang lain yang tetap menanggung akibatnya.
+
+Dan kali ini, ia tidak dapat memperbaikinya hanya dengan mengamati lebih lama.
