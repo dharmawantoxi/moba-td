@@ -22,7 +22,7 @@ Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Deta
 ## Status kerja
 
 - Seluruh file prosa telah dihapus dari `03-naskah/`.
-- Kerangka perjalanan global dan prinsip penulisan tiap tahap telah dipertahankan; rekonsiliasi nama era historis dan status plot lama dicatat di Bagian 3D roadmap. Rincian tiap era masih perlu dibahas sebelum ringkasan bab.
+- Kerangka perjalanan global dan prinsip penulisan tiap tahap telah dipertahankan; rekonsiliasi nama era historis dan status plot lama dicatat di Bagian 3D roadmap. Proposal desain Era 1 telah diperdalam (insiden rak, pilihan Qian, posisi Deng dan Ma, jalur Han–Gu, serta pembebasan dan penerimaan murid luar), tetapi belum disetujui sebagai kanon. Rincian Era 1 tetap dibahas dan direvisi sebelum desain Era 2, ringkasan bab, atau prosa.
 - Turnamen Tujuh Sekte, hadiah Manual Inti, konspirasi Luo Tian, penghancuran dantian, serta waktu pertemuan Xie San/Devan belum dikunci.
 - Sumpah Batu Hitam adalah calon arc pascakeretakan, bukan otomatis konflik Jianghu pertama.
 - Belum ada ringkasan bab yang ditetapkan sebagai rencana final.
