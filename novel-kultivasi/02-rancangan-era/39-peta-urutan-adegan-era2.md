@@ -233,4 +233,33 @@ Urutan ini memakai fungsi adegan, bukan nomor bab:
 - Cedera telapak kanan, metode qi Lingjian, larangan menyalin teknik eksklusif, rupa tokoh, kata ganti, dan tingkat kemampuan sesuai Bible.
 - Nomor bab baru ditetapkan setelah pemadatan selesai. Jangan memaksakan target jumlah bab atau mempertahankan nomor lama.
 
-**Keputusan:** naskah aktif Bab 8–54 diperlakukan sebagai bahan draf. Urutan baru di atas menjadi dasar revisi; Bab 55 ditahan sampai rangkaian Era 2 yang sudah ditulis selesai disusun ulang dan diperiksa kesinambungannya.
+**Keputusan yang telah diterapkan:** bahan prosa lama telah disusun ulang menjadi draf aktif Bab 8–14 dalam `41-prosa-pembuka-era2.md`. Penomoran baru mengikuti hasil pemadatan; tidak ada target jumlah bab. Bab 55 tetap ditahan sampai audit kesinambungan, bahasa, dan pembacaan ulang draf baru selesai.
+
+
+## G. Hasil penerapan redesain pada prosa aktif
+
+**Status: redesain prosa utama sudah diterapkan; naskah masih menunggu audit akhir.** Urutan kerja aktif kini terdiri dari tujuh bab, bukan mempertahankan nomor lama:
+
+1. **Bab 8 — Hak untuk Belajar:** kebiasaan Qian setelah bebas, Tang Mu, pengajaran Han, dan batas telapak kanan.
+2. **Bab 9 — Kekalahan dan Batas Tubuh:** latihan berpasangan yang gagal, konflik praktis dengan Xu Cheng, kekalahan terawasi, pengajaran metode qi Lingjian, gejala aliran tidak seragam, latihan jangkauan, dan prototipe tiga tahap tanpa nama.
+3. **Bab 10 — Tugas dan Jejak Pertama:** evaluasi Gu, izin tugas terbatas, komando Fang, kepentingan Tang, dan perjalanan ke Pos Batu Lonceng.
+4. **Bab 11 — Serangan di Pos Batu Lonceng:** tanda pendekatan, serangan, luka, keputusan mundur, dan kegagalan membawa Song serta laporan.
+5. **Bab 12 — Orang yang Tertinggal:** laporan, penyelamatan Song oleh regu lanjutan, laporan yang tetap hilang, dan ketidakpuasan Song kepada Qian.
+6. **Bab 13 — Dua Cara Membaca Jarak:** kunjungan Yunjin dan demonstrasi prinsip pedang; Pei menyaksikan sendiri pengamatan Qian.
+7. **Bab 14 — Jarak yang Dikuasai Lawan:** uji tanding Pei setelah izin tabib, simulasi kelompok dengan isyarat Qian yang terlambat, dan evaluasi akhir bahwa Qian hanya layak mengikuti tugas luar terbatas.
+
+### Materi yang dikeluarkan atau digabung
+
+- Investigasi mandiri peti ketiga, Pos Timbang, dan Pos Penghubung Beili dihapus dari alur aktif. Tidak ada konspirasi pengganti.
+- Latihan dasar berulang dari Bab 8–19 dan 35–40 digabung ke dalam perkembangan yang punya akibat: kegagalan berpasangan, kekalahan Xu, metode qi, latihan jangkauan, dan prototipe.
+- Rangkaian pemulihan dan latihan berulang Bab 49–54 digabung menjadi pemulihan terukur, uji Pei, dan simulasi kelompok.
+- Nomor lama Bab 41–54 tidak dipertahankan; bab aktif kini berurutan 8–14.
+
+### Catatan audit setelah penerapan
+
+- Kekalahan Xu dan Pei memiliki sebab serta hasil berbeda. Xu unggul dalam dasar, tempo, dan kecepatan; Pei unggul dalam jarak dan perubahan irama.
+- Qian tidak menyelamatkan Song sendiri. Ia dan kelompok mundur; regu lanjutan menemukan Song melalui petunjuk yang mereka bawa. Laporan bersegel tidak ditemukan.
+- Song tidak dipaksa memaafkan Qian. Ia menyatakan kekecewaan dan ketidakpastian untuk mempercayai penolong berikutnya.
+- Simulasi kelompok bukan kemenangan bersih. Qian terlambat memberi isyarat dan satu anggota kelompok terkena sentuhan latihan.
+- Qian belum terkenal, belum masuk daftar turnamen, belum memiliki jurus matang, dan belum mengembangkan ambisi menjadi pendekar terkuat.
+- Draf baru belum otomatis lulus penyuntingan bahasa atau audit pembaca. Lakukan pembacaan ulang tanpa mengandalkan peta untuk mengisi informasi yang tidak hadir dalam prosa.
