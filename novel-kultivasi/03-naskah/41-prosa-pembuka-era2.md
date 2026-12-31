@@ -8047,3 +8047,129 @@ Ia mulai memahami bahwa menguasai gerakan bukan hanya soal mengetahui arah bilah
 Untuk saat ini, ia belum siap menghadapi Pei dengan pedang.
 
 Qian tidak menyukai kenyataan tersebut, tetapi ia tidak akan mengubahnya menjadi alasan untuk mencederai tangannya sendiri.
+
+## Bab 51 — Garis yang Dapat Dipertahankan
+
+Pemeriksaan berikutnya berlangsung empat hari kemudian. Du Heng meminta Qian duduk di bangku rendah, lalu memeriksa pangkal ibu jari dan aliran tenaga di sekitar pergelangan tangannya.
+
+Di atas meja terdapat semangkuk salep berwarna hijau pucat. Aromanya getir, bercampur bau akar kering. Du Heng mengoleskan sedikit pada bagian yang kaku, kemudian menyalurkan tenaga dalam melalui dua titik nadi di pergelangan. Kehangatan perlahan menyebar ke telapak.
+
+Qian menahan napas ketika rasa hangat itu mencapai pangkal ibu jari. Tidak ada rasa sakit tajam, tetapi bagian tersebut terasa berat seolah-olah aliran tenaga tertahan di sana.
+
+“Jangan menggerakkan tangan selama penyaluran berlangsung,” kata Du Heng.
+
+Qian tetap diam.
+
+Beberapa saat kemudian, Du Heng menarik tangannya. Ia meminta Qian menggerakkan ibu jari, membuka telapak, lalu menggenggam kain gulung dengan tekanan ringan. Kali ini rasa nyeri tidak segera muncul. Ketika tekanan dinaikkan sedikit, pangkal ibu jari terasa tertarik, tetapi tidak sampai membuat Qian harus melepaskan kain.
+
+“Perkembangannya cukup baik,” kata Du Heng. “Aliran tenaga di sekitar luka tidak lagi setegang sebelumnya. Namun, bagian yang cedera belum kuat menahan tekanan berulang.”
+
+“Apakah saya boleh berlatih pedang?”
+
+“Boleh melakukan satu rangkaian gerak dasar dengan pedang ringan. Gerakannya lambat, tanpa benturan, tanpa tangkisan, dan tidak diulang sampai lelah. Jika rasa sakit muncul, latihan selesai.”
+
+Du Heng menatapnya untuk memastikan ia memahami batas tersebut.
+
+“Jangan menganggap izin ini sebagai tanda bahwa tanganmu sudah pulih.”
+
+“Saya mengerti.”
+
+Du Heng mengganti salep dan membalut bagian pangkal ibu jari dengan kain tipis. Ia juga memberikan bungkusan kecil berisi ramuan untuk digunakan sesuai petunjuknya. Qian tidak diminta mengoleskannya sesuka hati; tabib menentukan kapan dan seberapa banyak ramuan itu boleh dipakai.
+
+***
+
+Han Zhenyu menerima penjelasan Du Heng sebelum membawa Qian ke aula latihan. Ia tidak langsung menyerahkan pedang. Mula-mula, ia meminta Qian berdiri dalam posisi dasar dan memindahkan berat tubuh dari kaki belakang ke kaki depan.
+
+Qian melakukannya beberapa kali. Pinggangnya tidak lagi terasa tertarik seperti sebelumnya, meskipun ia tetap menjaga putaran tubuh agar tidak berlebihan.
+
+“Sekarang pedangnya,” kata Han.
+
+Ia memberikan pedang latihan ringan yang sama seperti sebelumnya. Qian menggenggamnya perlahan. Pangkal ibu jarinya masih terasa kaku, tetapi kali ini ia dapat menutup jari sedikit lebih rapat tanpa menambah tekanan.
+
+Han berdiri di sampingnya. “Kita menggunakan satu gerakan pengantar dari Tiga Belas Tebasan Dasar. Tidak perlu menyelesaikan seluruh rangkaian. Perhatikan garis bilah, pijakan, dan posisi siku.”
+
+Qian mengangkat pedang ke posisi awal. Ujung bilah sedikit turun, tetapi ia tidak berusaha menahannya dengan ibu jari. Ia menyesuaikan siku dan bahu seperti yang telah diperlihatkan Han.
+
+“Jangan mengangkat bahu,” kata Han.
+
+Qian menurunkannya.
+
+“Sekarang pindahkan berat tubuh. Biarkan kaki memulai gerakan, bukan tangan.”
+
+Qian melangkah perlahan. Pedang bergerak mengikuti perubahan posisi tubuh, tetapi ujung bilah menyimpang ke luar garis yang ditentukan. Han menghentikannya sebelum gerakan selesai.
+
+“Lihat kakimu. Kamu memindahkan berat terlalu jauh ke depan. Tubuhmu mengejar bilah, lalu bahumu menarik tangan.”
+
+Qian kembali ke posisi awal. Ia mencoba sekali lagi dengan langkah lebih pendek. Kali ini garis bilah lebih dekat dengan arah yang diminta, tetapi siku kanannya bergerak terlalu jauh dari tubuh.
+
+Han membetulkan posisi tanpa menarik tangan yang cedera. “Jangan mencari jalan untuk membuat gerakan tampak lebih kuat. Kita sedang mencari gerakan yang dapat kamu kendalikan.”
+
+Qian mengulang gerakan dengan lebih lambat. Kakinya berpindah, berat tubuh mengikuti, lalu bilah bergerak melalui garis pendek. Ujung pedang tetap sedikit bergetar, tetapi tidak keluar jauh dari arah sasaran.
+
+Han mengangkat tangan. “Berhenti di sana.”
+
+Qian menahan posisi. Pangkal ibu jarinya terasa tegang, tetapi belum sakit.
+
+“Bagaimana tanganmu?”
+
+“Masih kaku. Belum terasa nyeri.”
+
+“Jangan lanjutkan hanya karena belum sakit.”
+
+Han meminta Qian menurunkan pedang dan beristirahat. Setelah beberapa saat, ia memeriksa posisi genggaman Qian sekali lagi. Tidak ada pembengkakan baru, tetapi Han tidak mengizinkan pengulangan tambahan.
+
+“Untuk hari ini, satu rangkaian sudah cukup,” katanya. “Kamu berhasil menjaga garis lebih baik karena pijakanmu tidak memaksa bahu bergerak mendahului tubuh. Itu kemajuan kecil. Jangan mengubahnya menjadi alasan untuk menambah latihan.”
+
+Qian mengangguk. Ia tahu gerakan tadi belum cukup untuk digunakan dalam pertarungan. Bahkan dalam latihan tanpa lawan, ia masih harus memikirkan setiap bagian tubuh agar pedang tidak menyimpang.
+
+***
+
+Ketika Qian meletakkan pedang di rak, Tang Mu datang dari sisi aula. Bahunya sudah dapat digerakkan lebih leluasa, meskipun ia belum kembali mengikuti latihan berat.
+
+“Kamu sudah boleh berlatih pedang?” tanyanya.
+
+“Gerakan dasar yang sangat terbatas.”
+
+Tang melihat tangan kanan Qian. “Masih sakit?”
+
+“Kalau tekanannya bertambah.”
+
+“Berarti belum waktunya menguji pedang dengan orang lain.”
+
+“Belum.”
+
+Tang tidak mendesaknya. Ia hanya mengatakan bahwa Han telah menjadwalkan latihan kelompok ringan untuk murid yang kembali pulih. Qian belum tentu dapat ikut, sebab latihan itu melibatkan perpindahan posisi bersama dan kemungkinan benturan tidak sengaja.
+
+Han yang mendengar percakapan tersebut menegaskan bahwa Qian tidak akan dimasukkan ke kelompok itu sebelum tabib memberi izin. Untuk sementara, ia akan berlatih sendiri dengan pengawasan dan batas waktu yang ditentukan.
+
+Qian tidak membantah. Ia tidak ingin cedera tangan menjadi lebih buruk hanya karena ingin mengejar latihan yang dilakukan murid lain.
+
+Di ujung aula, Pei Zhaolin sedang berbicara dengan salah satu pengajar Yunjin. Rombongan mereka akan meninggalkan Lingjian setelah menyelesaikan pertemuan terakhir. Pei sempat melihat Qian, lalu memberi hormat dari kejauhan.
+
+Qian membalasnya.
+
+Tidak ada pembicaraan tentang uji tanding. Han juga tidak membuka kemungkinan latihan berpasangan sebelum kondisi Qian benar-benar memungkinkan.
+
+***
+
+Sebelum meninggalkan aula, Qian melihat bekas garis pedang pada sasaran kayu yang digunakan murid lain. Beberapa tebasan membentuk alur lurus, sementara yang lain menyimpang dan hanya meninggalkan guratan dangkal.
+
+Ia mengingat gerakan yang baru dilakukannya. Ia memahami mengapa bilahnya menyimpang ketika bahu bergerak lebih dahulu, tetapi pemahaman itu belum menjamin tangannya mampu menjaga arah dalam gerakan yang lebih cepat.
+
+Han berdiri di samping rak pedang. “Apa yang sedang kamu pikirkan?”
+
+“Gerakan tadi lebih stabil ketika kaki dan berat tubuh bergerak lebih dahulu. Tetapi saya belum tahu apakah saya dapat mempertahankan garis itu jika arah gerak berubah.”
+
+“Kamu belum perlu menjawabnya sekarang.”
+
+Qian mengembalikan pandangan ke sasaran kayu. “Saya ingin mencobanya setelah tangan saya lebih kuat.”
+
+“Jika tabib mengizinkan. Bukan sebelum itu.”
+
+Qian mengangguk.
+
+Hari itu ia hanya berhasil menyelesaikan satu gerakan dasar dengan kendali yang lebih baik. Ia belum mampu mengulanginya berkali-kali, belum boleh menangkis, dan belum siap menghadapi pedang orang lain.
+
+Namun, untuk pertama kalinya sejak cedera itu, ia dapat merasakan hubungan antara pijakan dan lintasan bilah tanpa harus menutupi kelemahan tangannya dengan genggaman yang dipaksakan.
+
+Itu bukan kemenangan. Hanya satu bagian kecil dari dasar yang masih harus ia bangun.
