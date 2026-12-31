@@ -1,6 +1,6 @@
 # Putusan Audit Pembaca atas Struktur Era 2 — Jalan Pedang dan Darah
 
-> **Status: struktur layak masuk tahap prosa; belum menjadi kanon final.** Putusan ini menilai sebab-akibat dan fungsi dramatik rancangan, bukan mutu naskah yang belum ditulis.
+> **Status diperbarui: struktur dasar masih layak, tetapi prosa aktif Bab 8–54 belum lulus audit ritme.** Putusan lulus di bawah menilai rancangan empat rangkaian, bukan bukti bahwa semua peristiwa tersebut sudah hadir dalam prosa. Audit terbaru menemukan kekalahan Xu Cheng belum ditulis, investigasi peti/pos terlalu panjang, dan latihan berulang. Arahan revisi prosa yang berlaku ada di bagian F `39-peta-urutan-adegan-era2.md`.
 
 ## 1. Putusan
 
@@ -52,3 +52,16 @@ Era 2 dinilai **lulus pada tingkat struktur kerja**. Empat rangkaian dramatiknya
 Struktur ini boleh mulai diterjemahkan menjadi prosa. Namun, jangan memaksakan 25 unit menjadi 25 bab. Satukan atau pecah unit berdasarkan ritme, dan hapus adegan yang tidak menghasilkan perubahan, tekanan, informasi, atau konsekuensi.
 
 Saat prosa tersedia, lakukan pembacaan tanpa melihat outline terlebih dahulu untuk menguji apakah pembaca memahami tujuan, posisi tokoh, koreografi, dan akibat pilihan. Kelulusan struktur ini tidak menggantikan audit prosa, penyuntingan bahasa, atau penilaian pembaca manusia.
+
+
+## 6. Putusan setelah pembandingan dengan prosa aktual
+
+Putusan struktur pada bagian 1–5 **tidak boleh dibaca sebagai kelulusan naskah**. Setelah Bab 8–54 dibaca, ditemukan bahwa beberapa peristiwa yang dirancang belum muncul atau tertunda terlalu lama:
+
+- Kekalahan terawasi Qian dari Xu Cheng belum terjadi dalam prosa aktif. Ini tetap wajib ditulis sebelum misi Song Jue.
+- Misi peti ketiga/Pos Timbang/Pos Penghubung Beili berkembang menjadi investigasi mandiri yang tidak terdapat dalam struktur pengganti dan tidak memiliki hubungan kausal kuat dengan Song Jue. Rangkaian itu dikeluarkan dari urutan revisi.
+- Banyak latihan di awal dan setelah misi mengulang fungsi pengamatan, pijakan, jarak, napas, dan keterbatasan tangan. Adegan dipilih dan digabung berdasarkan perubahan yang dibawanya.
+- Uji tanding Pei Zhaolin belum terjadi. Demonstrasi Yunjin dan latihan jarak tanpa kontak tidak memenuhi rancangan uji tanding. Pei baru menguji Qian setelah izin tabib memungkinkan.
+- Misi Song Jue tetap dipertahankan beserta kegagalan parsial dan akibat sosialnya.
+
+**Status produksi sekarang:** peta revisi dan dokumen acuan telah diperbarui. Naskah lama masih berstatus bahan draf; revisi prosa aktual harus mengikuti bagian F dokumen 39. Bab 55 tetap ditahan. Tidak ada target nomor atau jumlah bab baru.
