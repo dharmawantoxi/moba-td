@@ -1,6 +1,6 @@
 # Audit dan Redesain Struktural Era 2 — Jalan Pedang dan Darah
 
-> **Status diperbarui: redesain utama prosa Era 2 sudah diterapkan dalam draf Bab 8–14, tetapi belum dinyatakan lulus audit akhir.** Empat rangkaian dramatik dalam dokumen ini tetap menjadi fondasi. Investigasi peti/pos yang tidak terhubung dengan Song Jue telah dikeluarkan; latihan berulang dipadatkan; kekalahan Xu dan uji Pei kini hadir dalam prosa. Rincian hasil penerapan dan susunan bab aktif berada di bagian G dokumen `39-peta-urutan-adegan-era2.md`. Naskah tetap memerlukan audit kesinambungan, bahasa, dan pembacaan ulang.
+> **Status diperbarui: redesain utama prosa Era 2 sudah diterapkan dalam draf Bab 8–14, tetapi belum dinyatakan lulus audit akhir.** Empat rangkaian dramatik dalam dokumen ini tetap menjadi fondasi. Investigasi peti/pos yang tidak terhubung dengan Song Jue telah dikeluarkan; latihan berulang dipadatkan; kekalahan Xu dan uji Pei kini hadir dalam prosa. Rincian hasil penerapan dan susunan bab aktif berada di bagian G dokumen `39-peta-urutan-adegan-era2.md`. Audit kesinambungan utama, penyuntingan bahasa terarah, dan pembacaan ulang internal telah dilakukan; uji pembaca manusia belum dilakukan.
 
 ## 1. Titik awal yang benar
 
