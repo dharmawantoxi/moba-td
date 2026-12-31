@@ -6662,3 +6662,146 @@ Fang bergerak ke sisi kiri lereng. Tang mengikuti dari belakang, sementara Zhao 
 Ia menarik napas dan memeriksa tanah di hadapannya.
 
 Tugas mereka baru dimulai.
+
+
+## Bab 42 — Tanda yang Diputus
+
+Fang mengangkat dua jari, lalu menunjuk ke sisi lereng yang lebih rendah. Kelompok bergerak mengikuti arah itu. Mereka tidak mendekati Pos Batu Lonceng melalui jalur setapak yang terbuka, melainkan menyusuri batas semak dan batu-batu rendah yang memecah pandangan dari bangunan.
+
+Qian menjaga jarak beberapa langkah di belakang Fang. Ia berusaha melihat tanah tanpa terus menunduk. Jika hanya memperhatikan jejak, ia bisa melewatkan perubahan di sekitar. Jika terlalu sering mengangkat kepala, ia mungkin tidak melihat pijakan yang buruk.
+
+Di dekat rumpun semak pertama, Fang berhenti. Ia berjongkok dan menyentuh tanah dengan ujung sarung pedangnya.
+
+“Jangan maju dulu.”
+
+Tang dan Zhao Ning berhenti. Qian ikut menahan langkah.
+
+Di hadapan mereka terdapat tali tipis yang menggantung dari batang semak ke pasak pendek di tanah. Salah satu ujungnya terpotong. Seratnya mengarah keluar, menjauhi pos.
+
+“Penanda jalur?” bisik Tang.
+
+“Bisa jadi,” jawab Fang. “Jangan sentuh.”
+
+Qian memperhatikan tali itu. Ia melihat potongan serat yang tidak rata, tetapi tidak tahu kapan tali tersebut diputus. Di tanah sekitarnya terdapat bekas gesekan dan beberapa daun yang terinjak. Jejak itu saling menimpa sehingga sulit membedakan mana yang lebih baru.
+
+“Talinya menghadap ke jalan,” kata Qian pelan. “Kalau dulu dipakai sebagai penanda, orang dari jalan utama mungkin bisa melihatnya.”
+
+Fang mengangguk. “Mungkin. Kita belum tahu apakah ini penanda atau bagian dari alat lain.”
+
+Ia memeriksa sisi semak tanpa menyentuh tali. Beberapa langkah dari sana, tanah berubah menjadi lapisan abu tipis yang menyebar tidak merata di atas batu datar. Abu itu lebih gelap pada bagian tengah, tetapi tepinya telah tercampur tanah dan daun kering.
+
+Qian mengamati permukaan batu. “Abu tungku isyarat?”
+
+“Bisa berasal dari sana,” kata Fang. “Namun, kita tidak tahu apakah dibawa angin, diinjak, atau sengaja disebar.”
+
+Fang mengangkat pandangan ke arah pos. Tiang isyarat masih terlihat miring. Dari tempat mereka berdiri, bagian bawah bangunan tertutup semak.
+
+“Dua tanda yang mungkin berkaitan,” katanya. “Tali terputus dan abu tersebar. Kita perlakukan sebagai petunjuk, bukan kesimpulan.”
+
+Qian mengangguk. Ia mencatat letak tali, arah potongan, dan posisi batu berabu. Tulisan tangan kirinya tidak serapi ketika ia memakai tangan kanan sebelum cedera, tetapi masih dapat dibaca.
+
+Fang mengamati lereng terbuka di sebelah timur. Jalur paling mudah menuju pos melewati tanah miring yang hanya memiliki sedikit perlindungan. Jika mereka naik dari sana, seluruh kelompok akan terlihat dari bangunan.
+
+“Kita tidak lewat timur,” katanya. “Ikuti batu rendah di sisi barat. Zhao, jaga belakang. Tang, tetap dekat denganku.”
+
+Mereka bergerak lagi.
+
+Jalur barat lebih sempit. Akar semak muncul di antara batu dan tanah. Qian harus memperpendek langkah agar tidak tersandung. Ia tidak menggunakan tangan kanan untuk menjaga keseimbangan. Setiap kali tanah menurun, ia menempatkan kaki terlebih dahulu sebelum memindahkan berat tubuh.
+
+Fang berhenti di balik batu besar. Dari sana, mereka dapat melihat sebagian halaman pos. Pintu bangunan terbuka sedikit. Tiang isyarat berdiri miring, dan tali yang seharusnya menahan palang atas tampak menggantung.
+
+Tidak ada suara orang.
+
+Fang memberi isyarat agar mereka merendah. Ia menunjuk satu bagian lereng yang lebih terbuka, lalu menggeser telunjuk ke sisi barat. Qian memahami bahwa mereka harus tetap berada di balik batu dan tidak melintasi tanah terbuka.
+
+Saat ia mengubah posisi, pandangannya menangkap gerakan pendek di antara dua semak dekat sisi timur. Bukan gerakan yang jelas. Daun bagian atas bergoyang, tetapi ranting di bawahnya tetap diam. Angin yang menyusuri lereng justru bergerak dari arah berlawanan.
+
+Qian tidak langsung menunjuk. Ia menunggu satu tarikan napas. Daun itu bergerak lagi, kali ini lebih rendah.
+
+“Fang,” bisiknya. “Di balik semak sebelah timur. Ada gerakan yang tidak searah angin.”
+
+Fang tidak segera menoleh. Ia menggeser tubuh sedikit agar dapat melihat dari sisi batu tanpa mengangkat kepala terlalu tinggi.
+
+“Berapa orang?”
+
+“Saya tidak tahu. Saya hanya melihat semak bergerak dua kali.”
+
+“Bisa hewan?”
+
+“Bisa.”
+
+Fang memandang semak itu beberapa saat. Ia tidak menemukan bentuk tubuh atau kilatan senjata. Namun, ia juga tidak melihat alasan untuk membawa kelompok ke jalur terbuka.
+
+Ia mengangkat tangan, memberi tanda agar semua tetap merunduk.
+
+Suara mendesing memecah udara.
+
+Sebuah batu melesat dari arah semak timur dan menghantam tanah terbuka di tempat yang sebelumnya menjadi jalur paling langsung menuju pos. Pecahan tanah dan kerikil memercik ke samping.
+
+Tang menahan napas. Zhao Ning segera merapat ke sisi batu. Qian merasakan tubuhnya menegang, tetapi ia tidak bergerak keluar dari perlindungan.
+
+Fang menghunus pedang. “Tetap di sini.”
+
+Ia menunggu, mengamati semak yang tadi bergerak. Tidak ada serangan kedua. Tidak ada orang yang muncul.
+
+“Apakah mereka melihat kita?” bisik Tang.
+
+“Mungkin mereka mengira kita akan melewati jalur terbuka,” jawab Fang. “Jangan anggap mereka hanya satu.”
+
+Qian melihat titik hantaman di tanah. Batu itu cukup besar untuk melukai seseorang jika mengenai kepala atau bahu. Ia kembali menatap semak. Kini gerakannya telah berhenti.
+
+“Kalau kita tetap lewat jalur timur, kita akan berada di tempat itu,” katanya.
+
+“Benar,” ujar Fang. “Pengamatanmu berguna. Tetapi jangan mengira kita sudah tahu posisi semua orang.”
+
+Fang memberi isyarat untuk mundur beberapa langkah ke balik batu. Ia memeriksa jalur barat yang lebih rendah. Di sana terdapat celah sempit di antara dua bongkah batu, cukup untuk dilewati satu orang pada satu waktu.
+
+“Kita pindah melalui celah itu. Aku lebih dulu. Zhao terakhir.”
+
+Tang mengangguk. Qian bersiap mengikuti, tetapi Fang menahan bahunya dengan tangan kiri.
+
+“Kamu di tengah. Jangan mendahului Tang.”
+
+Mereka bergerak satu per satu. Fang melewati celah, lalu Tang. Qian mengikuti dengan langkah hati-hati. Ketika melewati bagian yang menurun, ujung sepatu kirinya tergelincir pada kerikil. Ia segera mengembalikan pijakan tanpa menjatuhkan tubuh ke depan. Telapak kanan tetap dekat dada, tidak digunakan untuk menahan batu.
+
+Zhao Ning menyusul setelah memastikan tidak ada gerakan di belakang.
+
+Dari balik bongkah batu berikutnya, pos terlihat lebih dekat. Mereka dapat melihat bagian dinding samping dan tiang isyarat. Di bawah tiang terdapat bekas abu yang lebih luas. Sebuah potongan kain gelap tersangkut pada paku di dekat tiang, bergerak pelan tertiup angin.
+
+Qian memperhatikannya.
+
+“Itu mungkin bagian pakaian,” katanya.
+
+Fang mengikuti arah pandangnya. “Mungkin. Jangan mendekat hanya untuk mengambilnya.”
+
+“Warnanya sama dengan kain yang biasa dipakai kurir?” tanya Tang.
+
+“Kita belum tahu pakaian Song Jue,” jawab Qian. “Saya hanya melihat kain gelap.”
+
+Fang mengangguk. “Catat. Kita periksa setelah memastikan sisi bangunan tidak dijaga.”
+
+Mereka berhenti di balik batu terakhir sebelum halaman pos. Fang memberi tanda kepada Zhao Ning untuk mengawasi lereng belakang. Tang menjaga jarak dari pintu. Qian tetap di sisi batu, berusaha melihat bagian bawah bangunan tanpa mengangkat tubuh terlalu tinggi.
+
+Di dekat ambang pintu, tanah tampak lebih gelap daripada bagian lain. Ada beberapa garis yang menyerupai bekas seretan, tetapi dari jarak itu Qian tidak dapat memastikan apakah berasal dari barang berat, kaki, atau aliran air.
+
+Ia ingin mendekat agar dapat melihat lebih jelas. Namun, Fang belum memberi perintah.
+
+Qian menahan diri.
+
+Tali yang diputus, abu yang tersebar, gerakan semak, dan batu yang menghantam jalur terbuka menunjukkan bahwa pos itu tidak sekadar ditinggalkan. Setidaknya ada seseorang yang mengawasi pendekatan mereka. Namun, mereka belum mengetahui berapa banyak orang yang berada di sekitar, apakah Song Jue masih di sana, atau ke mana laporan bersegel dibawa.
+
+Fang memberi isyarat agar kelompok menunggu.
+
+“Kita sudah menghindari satu serangan,” katanya lirih. “Itu tidak berarti jalan masuk aman.”
+
+Qian memandang pintu yang terbuka sedikit. Ia mulai memahami perbedaan antara melihat tanda bahaya dan mengetahui seluruh bahaya. Pengamatan dapat mengubah satu keputusan, tetapi tidak menghapus ketidakpastian.
+
+Dari balik dinding pos terdengar bunyi pendek, seperti kayu yang bergeser.
+
+Semua orang menahan gerak.
+
+Fang mengangkat pedangnya sedikit. “Jangan masuk sampai aku memberi tanda.”
+
+Qian menahan napas, menjaga posisi di balik batu.
+
+Mereka belum melihat siapa pun. Tetapi kini mereka tahu bahwa pos itu tidak kosong.
