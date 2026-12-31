@@ -910,3 +910,17 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada teknik bernama, qi tempur, kemajuan kultivasi, atau kemampuan meniru jurus Yunjin.
 - [ ] Pei tetap murid tamu Yunjin dan tantangan eksternal, bukan musuh abadi atau sekutu otomatis.
 - [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke dokumen yang sudah ada.
+
+## 54. Pemeriksaan tambahan prosa Era 2 — Bab 50
+
+- [ ] Bab 50 berlangsung setelah jeda tiga hari sejak latihan pijakan bersama Pei; pemulihan bergerak bertahap.
+- [ ] Du Heng memeriksa pinggang dan tangan kanan secara terpisah. Pinggang membaik dan mengizinkan pijakan biasa, tetapi gerak mendadak/putaran penuh tetap dibatasi.
+- [ ] Telapak kanan menunjukkan kemajuan terbatas: Qian dapat memegang benda ringan sebentar, tetapi tekanan genggaman menimbulkan nyeri di pangkal ibu jari.
+- [ ] Izin tabib hanya untuk memegang pedang ringan sebentar tanpa ayunan bertenaga atau tangkisan. Bukan izin latihan penuh atau latihan berpasangan.
+- [ ] Han mengawasi dan menghentikan percobaan ketika Qian mencoba mengompensasi genggaman lemah dengan tekanan ibu jari.
+- [ ] Qian dapat mengamati susunan lengan, siku, bahu, dan garis bilah, tetapi tidak langsung mampu menerapkannya dengan stabil.
+- [ ] Tidak ada latihan berulang setelah rasa sakit muncul; Qian melaporkan kondisi kepada tabib dan menerima batasan.
+- [ ] Pei tidak memaksa latihan dan tidak membuat janji atau tantangan. Uji pedang Pei–Qian tetap belum berlangsung.
+- [ ] Tidak ada jurus bernama, teknik Yunjin yang ditiru, qi tempur, kemajuan kultivasi, atau kemenangan.
+- [ ] Luka telapak kanan tetap menjadi batas fisik berkelanjutan; kemajuan kecil tidak berarti pulih sepenuhnya.
+- [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke dokumen yang sudah ada.
