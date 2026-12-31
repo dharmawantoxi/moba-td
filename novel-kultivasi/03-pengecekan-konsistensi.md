@@ -755,3 +755,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian tidak melakukan serangan, duel, teknik bernama, penyalinan jurus eksklusif, atau qi tempur.
 - [ ] Tidak ada kemajuan kultivasi atau perubahan metode kultivasi.
 - [ ] Audit pembacaan internal Bab 39 tercatat di `72-audit-pembacaan-prosa-era2-bab39.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 45. Pemeriksaan tambahan prosa Era 2 — Bab 40
+
+- [ ] Bab 40 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Qian menemui Han Zhenyu di balai latihan senjata sebagai pengamat; ia tidak mengikuti latihan bersenjata.
+- [ ] Telapak kanan masih dibalut dan membatasi latihan; tidak ada penggunaan senjata atau beban pada tangan cedera.
+- [ ] Tiga pasangan memperlihatkan perubahan lintasan, jarak, pijakan, dan ritme; adegan berbeda dari simulasi jalur Bab 38–39.
+- [ ] Qian membuat kesalahan interpretasi yang dapat ditelusuri: mengabaikan pijakan dan menganggap hasil gerakan sebagai bukti niat.
+- [ ] Han membedakan pengamatan, dugaan, dan hal yang belum diketahui; Qian tidak dianggap selalu benar.
+- [ ] Pemahaman gerak tidak disamakan dengan kemampuan tubuh mengeksekusi, pengalaman bertarung, atau penguasaan tenaga dalam.
+- [ ] Han menegaskan bahwa melihat atau memahami teknik eksklusif tidak memberi hak untuk menggunakannya.
+- [ ] Qian belum menyalin atau menguasai teknik baru; tidak ada jurus bernama pribadi.
+- [ ] Tidak ada kemajuan kultivasi, qi tempur, atau sirkulasi qi melalui pedang.
+- [ ] Ambisi menjadi yang terkuat belum muncul.
+- [ ] Audit pembacaan internal Bab 40 tercatat di `73-audit-pembacaan-prosa-era2-bab40.md`; nilai model bukan pengganti uji pembaca manusia.
