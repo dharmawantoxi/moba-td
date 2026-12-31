@@ -279,31 +279,31 @@ Jumlah sementara: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai bud
 
 ### Bab 1 — Harga Sebuah Hari
 
-Qian menjalani rutinitas sebagai budak Lingjian. Pembagian jatah dan penugasan memperlihatkan bagaimana Ma Zhen menggunakan kewenangan lokal untuk menekan pekerja. Qian bertahan dengan mengamati kebiasaan pengawas, menghemat tenaga, dan menghindari perhatian. Perlakuan tidak manusiawi ditampilkan melalui tindakan konkret, bukan uraian panjang tentang masa lalunya. Bab ditutup ketika Qian melihat peluang untuk meninggalkan area kerja, tetapi menyadari bahwa keluar dari gerbang belum berarti bebas.
+Qian menjalani rutinitas sebagai budak Lingjian. Saat pembagian makanan, ia menyadari jatahnya dan beberapa pekerja lain dikurangi, sementara catatan pembagian tetap menunjukkan jumlah penuh. Ia tahu ada kecurangan, tetapi memilih tidak menuduh siapa pun tanpa bukti karena tuduhan terbuka hanya akan membuatnya menjadi sasaran Ma Zhen. Ia menghemat sebagian makanan dan mengatur tenaga agar tetap sanggup menyelesaikan giliran kerja. Dalam tugas berikutnya, ia melihat kesempatan untuk mencapai jalur luar area kerja dan mulai memperhatikan pola penjagaan. Bab ditutup ketika ia menyadari bahwa peluang keluar dari satu gerbang belum tentu memberinya jalan untuk hidup bebas.
 
 **Fungsi:** memperkenalkan keadaan Qian, kuasa Ma, dan tujuan awal Qian untuk bertahan hidup serta memperoleh kebebasan.
 
 ### Bab 2 — Gerbang yang Tidak Bisa Dilewati
 
-Kesempatan pergi membuat Qian menghitung bekal, uang, perlindungan, dan bahaya ditangkap kembali. Ia mengurungkan pelarian bukan karena setia atau takut semata, melainkan karena belum memiliki sarana untuk hidup di luar. Dalam tugas sehari-hari, ia melihat bagaimana pekerja yang tidak memiliki keterampilan atau hubungan mudah dipindahkan dan dihukum. Qian mulai memahami bahwa kebebasan membutuhkan lebih dari sekadar keberanian melarikan diri.
+Qian memanfaatkan tugas mengantar barang ke gudang luar untuk menguji jalur yang sempat diamatinya. Ia mengetahui bahwa penjagaan gerbang bergantung pada tanda izin dan pencatatan pekerja; keluar tanpa tanda akan membuatnya mudah ditangkap, sementara ia tidak memiliki uang, tempat berlindung, atau orang yang bersedia menyembunyikannya. Ia membatalkan percobaan sebelum tertangkap dan kembali bekerja dengan alasan yang tidak menarik perhatian. Dalam perjalanan pulang, ia melihat pekerja lain dipindahkan setelah dianggap tidak lagi berguna. Qian memahami bahwa ia membutuhkan bekal, kemampuan, dan kesempatan yang lebih baik sebelum mencoba pergi lagi.
 
 **Fungsi:** menegaskan alasan Qian belum dapat meninggalkan Lingjian dan memperjelas kebebasan sebagai tujuan praktis.
 
 ### Bab 3 — Pertukaran dengan Deng Shun
 
-Qian dan Deng Shun berinteraksi melalui pekerjaan. Deng menunjukkan cara mengatur napas, menjaga keseimbangan ketika membawa beban, dan menghemat tenaga agar tubuh tidak cepat habis. Bantuan itu terbatas dan berangkat dari pengalaman Deng sendiri, bukan janji untuk menjadikan Qian pendekar. Qian membalas melalui bantuan praktis yang masuk akal. Hubungan mereka mulai terbentuk sebagai pertukaran kecil yang rapuh.
+Qian dan Deng Shun berinteraksi melalui pekerjaan. Deng menunjukkan cara mengatur napas, menjaga keseimbangan ketika membawa beban, dan menghemat tenaga agar tubuh tidak cepat habis. Dari percakapan singkat, Qian mengetahui bahwa Deng pernah menjadi pengikut sebuah perguruan kecil sebelum jatuh ke dalam kehidupan sebagai pekerja Lingjian. Pengetahuannya terbatas pada dasar yang masih diingat dan tidak memberinya kedudukan sebagai pendekar. Qian membalas melalui bantuan praktis yang masuk akal. Hubungan mereka mulai terbentuk sebagai pertukaran kecil yang rapuh, bukan hubungan guru dan murid.
 
 **Fungsi:** memperkenalkan Deng, dasar awal tubuh dan napas, serta hubungan yang memiliki kepentingan dua arah.
 
 ### Bab 4 — Mata yang Menghitung Gerak
 
-Saat berada dekat area Balai Pengajaran, Qian menyaksikan latihan atau demonstrasi gerak pedang dari kejauhan. Ia memperhatikan pijakan, perpindahan berat, bahu, pinggang, dan jarak, lalu mencoba memahami mengapa gerakan tertentu menghasilkan posisi yang lebih baik. Ia tidak mengetahui nama jurus atau rahasia tenaga dalam. Ketika mencoba menerapkan satu hal sederhana dalam pekerjaan, hasilnya tidak sepenuhnya berhasil; tubuh dan pengalamannya belum memadai. Deng mengingatkan bahwa melihat gerak tidak sama dengan sanggup melakukannya.
+Saat berada dekat area Balai Pengajaran, Qian menyaksikan seorang murid senior memperagakan tebasan pedang bertenaga dalam. Tebasan itu menghantam sasaran kayu tebal dan membuat bagian dalamnya pecah sebelum permukaannya terbelah, sementara bilah pedang hanya menyentuh sasaran sesaat. Para murid lain menyaksikan dengan kagum. Qian justru memperhatikan pijakan, perpindahan berat, putaran pinggang, arah bilah, dan jeda napas sebelum tebasan dilepaskan. Ia dapat menduga bagaimana tubuh menghasilkan daya, tetapi tidak memahami cara tenaga dalam disalurkan dan tidak mampu menirunya. Ketika mencoba menerapkan perubahan pijakan sederhana saat bekerja, tubuhnya kehilangan keseimbangan. Deng mengingatkan bahwa melihat gerak bukan berarti memahami seluruh ilmunya, apalagi sanggup melakukannya.
 
 **Fungsi:** menanamkan bakat pengamatan beserta batasnya melalui adegan, bukan penjelasan kemampuan.
 
 ### Bab 5 — Tali yang Berjumbai
 
-Deng ditugaskan membantu persiapan perlengkapan untuk demonstrasi teknik pedang di Balai Pengajaran. Ia menemukan tali penarik yang mulai berjumbai dan roda pemandu yang sesekali macet. Deng melaporkan kerusakan itu kepada Ma dan meminta pemeriksaan sebelum digunakan. Ma menolak menunda pekerjaan karena jadwal demonstrasi dan kepentingannya sendiri. Qian mengetahui peringatan tersebut, tetapi tidak punya kuasa untuk menghentikan persiapan.
+Deng ditugaskan membantu persiapan perlengkapan untuk demonstrasi teknik pedang di Balai Pengajaran. Ia menemukan tali penarik yang mulai berjumbai dan roda pemandu yang sesekali macet. Karena Ma mengawasi pembagian tenaga budak, Deng melaporkan kerusakan itu kepadanya dan meminta agar pekerjaan dihentikan sementara sampai pihak perlengkapan memeriksanya. Ma bukan penanggung jawab teknis, tetapi ia dapat menghentikan atau meneruskan tenaga kerja yang berada di bawah pengawasannya. Ia menolak menghentikan persiapan dan meneruskan laporan itu sebagai keausan ringan, bukan kerusakan yang mendesak. Qian mengetahui peringatan Deng, tetapi tidak memiliki kewenangan untuk mengubah keputusan tersebut.
 
 **Fungsi:** menanam sebab fisik insiden dan memperlihatkan pilihan Ma yang kelak membawa akibat.
 
@@ -315,7 +315,7 @@ Para budak diperintahkan mengoperasikan rangka sasaran bergerak untuk demonstras
 
 ### Bab 7 — Demonstrasi yang Patah
 
-Tebasan dilepaskan. Hantaman tenaga memutus tali yang telah aus; roda pemandu macet dan rangka sasaran berayun keluar lintasan menuju area pekerja. Qian melanggar aba-aba, melepaskan kendali tali, lalu menarik seorang pekerja menjauh. Pekerja lain tetap terkena rangka dan mengalami cedera berat. Qian sendiri tidak menghentikan tebasan atau mengalahkan pendekar; ia hanya berhasil menyelamatkan satu orang dengan keputusan cepat. Kekacauan membuat demonstrasi terhenti dan perlengkapan rusak.
+Tebasan dilepaskan. Tenaga dalam yang dihantarkan melalui pedang menghantam sasaran dengan daya jauh lebih besar daripada ayunan biasa. Tali penarik yang telah aus putus saat menerima hentakan rangka, sementara roda pemandu yang macet membuat rangka sasaran berayun keluar lintasan menuju area pekerja. Qian melanggar aba-aba, melepaskan kendali tali, lalu menarik seorang pekerja menjauh. Pekerja lain tetap terkena rangka dan mengalami cedera berat. Qian tidak menghentikan tebasan atau mengalahkan pendekar; ia hanya membaca arah bahaya dan bertindak dalam jeda yang sangat singkat. Kekacauan membuat demonstrasi terhenti dan perlengkapan rusak.
 
 **Fungsi:** menjadi pemicu utama Era 1, menghasilkan korban, kerusakan aset, dan bukti fisik yang dapat diperiksa.
 
@@ -327,13 +327,13 @@ Ma segera menyalahkan para budak yang mengoperasikan rangka. Ia berusaha membing
 
 ### Bab 9 — Setelah Rangka Itu Jatuh
 
-Setelah demonstrasi dihentikan, para pekerja diperintahkan membersihkan area dan memindahkan perlengkapan yang rusak. Pekerja yang terluka dibawa untuk mendapat pertolongan, sementara para budak lain harus kembali bekerja. Qian tidak mendapat pujian karena menyelamatkan seseorang; ia justru dianggap melanggar aba-aba karena meninggalkan tali. Ma memerintahkan agar Qian tetap bekerja dan memperingatkan bahwa hukuman akan menyusul. Qian melihat bahwa keselamatan seorang budak tidak menjadi prioritas setelah bahaya berlalu.
+Setelah demonstrasi dihentikan, para pekerja diperintahkan membersihkan area dan memindahkan perlengkapan yang rusak. Pekerja yang terluka dibawa kepada tabib Lingjian. Tabib memeriksa tulang, napas, dan denyut nadinya untuk menentukan luka dalam serta bagian tubuh yang harus ditangani; pertolongan itu tidak menghapus beratnya cedera atau menjamin pemulihan cepat. Para budak lain tetap diperintahkan bekerja. Qian tidak mendapat pujian karena menyelamatkan seseorang; ia justru dianggap melanggar aba-aba karena meninggalkan tali. Ma memerintahkannya menyelesaikan pekerjaan dan memperingatkan bahwa hukuman akan menyusul. Qian melihat bahwa keselamatan seorang budak bukan prioritas setelah bahaya berlalu.
 
 **Fungsi:** menunjukkan akibat langsung kecelakaan dan menegaskan bahwa tindakan Qian tidak mengubah statusnya.
 
 ### Bab 10 — Hukuman Seorang Budak
 
-Ma menjatuhkan hukuman kepada Qian karena meninggalkan pos saat demonstrasi. Qian tidak melawan secara fisik karena ia tidak memiliki kemampuan bela diri dan tahu perlawanan terbuka hanya akan memperburuk keadaan. Ia berusaha membatasi kerugian dan tetap mempertahankan bahwa ia bertindak karena rangka bergerak ke arah pekerja. Pekerja lain memiliki reaksi berbeda: ada yang menganggap Qian menyelamatkan nyawa, ada yang menyalahkannya karena tindakannya membuat pengawasan terhadap mereka semakin ketat.
+Ma menjatuhkan hukuman kepada Qian karena meninggalkan pos saat demonstrasi. Qian dipukul dengan tongkat rotan pada punggung dan pahanya, lalu diperintahkan menyelesaikan pekerjaan dengan tubuh yang mulai kaku dan nyeri. Ia tidak melawan secara fisik karena belum memiliki kemampuan bela diri dan tahu perlawanan terbuka hanya akan memperburuk keadaan. Ia berusaha melindungi bagian tubuh yang paling rentan dan menahan diri agar tidak memberi Ma alasan untuk memperberat hukuman. Meski demikian, rasa sakit membuat geraknya melambat selama beberapa hari. Pekerja lain bereaksi berbeda: ada yang menganggap Qian menyelamatkan nyawa, ada yang menyalahkannya karena tindakannya membuat pengawasan terhadap mereka semakin ketat.
 
 **Fungsi:** memperlihatkan ketimpangan kuasa dan batas nyata kemampuan Qian sebagai budak yang belum belajar bela diri.
 
