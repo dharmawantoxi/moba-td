@@ -1,37 +1,39 @@
 # Langit Kedua
 
-Pusat kerja perencanaan novel. **Tahap aktif adalah roadmap dan ringkasan bab; penulisan prosa ditahan sampai seluruh roadmap disetujui.**
+Pusat kerja perencanaan novel. **Tahap aktif: menyempurnakan arsitektur global, kemudian menyusun ringkasan bab untuk seluruh perjalanan. Prosa belum boleh ditulis.**
 
 ## Dokumen utama
 
 1. **[Bible](00-pedoman/00-bible.md)** — fondasi karakter, dunia, gaya, dan aturan konsistensi.
-2. **[Roadmap utama](01-roadmap/01-roadmap-3400-bab.md)** — perjalanan cerita dari pembukaan hingga akhir; draf global yang sedang diuji. Angka pada nama file hanya nama lama, bukan target bab.
-3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — daftar periksa kesinambungan yang berlaku untuk perencanaan dan kelak untuk ringkasan bab.
-4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam dan batas bela diri.
-5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — bahan kerja perkembangan teknik Qian; harus diselaraskan dengan roadmap yang disetujui.
-6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual dan identitas tokoh.
-7. **[Konflik Jianghu dan sirkulasi](00-pedoman/09-sirkulasi-dan-konflik-jianghu.md)** — rancangan pendamping yang masih terbuka untuk revisi.
+2. **[Roadmap utama](01-roadmap/01-roadmap-3400-bab.md)** — arsitektur sebab-akibat dari pembukaan hingga ending; masih draf kerja dan belum disetujui. Angka pada nama file adalah nama lama, bukan target panjang.
+3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — pagar konsistensi yang berlaku untuk roadmap dan ringkasan bab.
+4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam, meridian, dan batas kultivasi.
+5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — perkembangan bela diri Qian tanpa jadwal bab atau teknik wajib.
+6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual; profil tokoh dari plot lama tetap kandidat sampai dipilih.
+7. **[Sirkulasi dan konflik Jianghu](00-pedoman/09-sirkulasi-dan-konflik-jianghu.md)** — bahan historis pascadantian dan calon konflik Yanshui; belum menjadi alur aktif.
 
 ## Struktur folder
 
 - `00-pedoman/` — Bible, karakter, sistem, dan aturan.
-- `01-roadmap/` — perjalanan global dan ringkasan bab yang kelak disetujui.
-- `02-rancangan-era/` — rancangan pendukung; dokumen lama tidak otomatis menjadi acuan aktif.
+- `01-roadmap/` — arsitektur global dan kelak ringkasan bab yang disetujui.
+- `02-rancangan-era/` — rancangan lama yang diarsipkan sebagai bahan, bukan acuan aktif.
 - `03-naskah/` — sengaja kosong selama tahap perencanaan.
-- `04-audit/` — catatan audit historis; bukan pengganti evaluasi roadmap baru.
+- `04-audit/` — audit historis atas prosa lama; tidak mengesahkan atau menentukan roadmap baru.
 
 ## Status kerja
 
-- Seluruh file prosa telah dihapus dari folder `03-naskah/`.
-- Roadmap global sedang direkonstruksi. Dokumen roadmap baru berstatus hipotesis kerja, belum disetujui.
+- Seluruh file prosa telah dihapus dari `03-naskah/`.
+- Roadmap global sudah memiliki arsitektur sebab-akibat dan putusan uji kritis pertama, tetapi masih draf dan belum disetujui.
+- Turnamen Tujuh Sekte, hadiah Manual Inti, konspirasi Luo Tian, penghancuran dantian, serta waktu pertemuan Xie San/Devan belum dikunci.
+- Sumpah Batu Hitam adalah calon arc pascakeretakan, bukan otomatis konflik Jianghu pertama.
 - Belum ada ringkasan bab yang ditetapkan sebagai rencana final.
-- Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk transisi Wuxia–Xianxia maupun ending.
+- Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
 - Tidak ada penulisan prosa sampai roadmap seluruh cerita dan ringkasan babnya selesai dievaluasi serta disetujui.
 
 ## Urutan kerja wajib
 
 1. Audit dan selaraskan fondasi.
-2. Sempurnakan perjalanan global dari awal hingga akhir.
+2. Sempurnakan sebab-akibat global dari pembukaan hingga ending.
 3. Tetapkan era berdasarkan perubahan dramatik yang benar-benar diperlukan.
 4. Susun ringkasan bab untuk seluruh era.
 5. Audit kesinambungan lintas era dan perbaiki bagian lemah.
@@ -40,4 +42,4 @@ Pusat kerja perencanaan novel. **Tahap aktif adalah roadmap dan ringkasan bab; p
 
 ## Aturan prioritas
 
-Bible menyimpan fondasi dan aturan. Roadmap yang telah disetujui menentukan arah cerita. Rancangan era lama dan audit prosa adalah bahan historis kecuali secara eksplisit dipilih kembali. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
+Bible menyimpan fondasi dan aturan. Roadmap yang telah disetujui menentukan arah cerita. Peta teknik menjabarkan kemampuan yang benar-benar telah dibangun. Rancangan era, profil tokoh pendukung lama, dan audit prosa adalah bahan historis kecuali dipilih kembali. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
