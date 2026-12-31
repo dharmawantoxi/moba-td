@@ -17,7 +17,7 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 
 | Urutan kerja | Rancangan era | Dokumen | Status |
 |---|---|---|---|
-| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan revisi; menunggu persetujuan pengguna |
+| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan revisi; pemicu demonstrasi tebasan diperbarui; menunggu persetujuan pengguna |
 | 2 | Era berikutnya | Akan dibuat sebagai dokumen tersendiri setelah rancangan era ini dibahas | Belum dirancang |
 
 Daftar ini akan diperbarui ketika rancangan era berikutnya dibuat. Nama dan jumlah era setelah Era 1 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
