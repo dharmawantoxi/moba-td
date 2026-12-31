@@ -8326,7 +8326,7 @@ Han tidak meminta jawaban.
 
 Setelah kelompok tombak menyelesaikan latihan sasaran, pengajar mereka meminta dua murid memperagakan latihan jarak dengan pedang kayu. Salah seorang tetap memegang tombak, sedangkan lawannya menggunakan pedang. Keduanya bergerak perlahan dan berhenti setiap kali jarak menjadi terlalu dekat atau terlalu jauh untuk gerakan yang sedang dilatih.
 
-Murid berp edang mencoba maju setelah tombak ditarik. Pada percobaan pertama, ia bergerak terlalu cepat. Pemegang tombak mengubah sudut ujung senjata dan membuatnya harus menghentikan langkah.
+Murid berpedang mencoba maju setelah tombak ditarik. Pada percobaan pertama, ia bergerak terlalu cepat. Pemegang tombak mengubah sudut ujung senjata dan membuatnya harus menghentikan langkah.
 
 Pada percobaan berikutnya, murid pedang menunggu sampai tombak mulai kembali. Ia bergerak menyamping, bukan lurus ke depan. Namun, pemegang tombak memutar pangkal senjata dan mengubah arah ujungnya. Murid pedang terpaksa mundur sebelum dapat memasuki jarak serang.
 
