@@ -8417,3 +8417,203 @@ Hari itu ia melihat bagaimana tombak menjaga jarak, bagaimana tongkat panjang di
 Namun, ia mulai memahami bahwa menghadapi lawan bukan sekadar membaca gerakan pertama. Ia harus memperhatikan ruang yang tersedia, jangkauan senjata, dan kemungkinan lawan mengubah keputusan.
 
 Untuk saat ini, pengetahuan itu hanya menjadi bahan pengamatan. Belum menjadi kemampuan yang dapat ia andalkan dalam pertarungan.
+
+## Bab 54 — Celah yang Tidak Menunggu
+
+Keesokan paginya, Han Zhenyu tidak membawa Qian ke halaman pedang. Ia mengajaknya ke lapangan kecil di belakang gudang perlengkapan, tempat beberapa petak latihan dipisahkan oleh garis kapur. Di sana terdapat tiang pendek, dua sasaran jerami, dan beberapa bilah kayu tipis yang ditancapkan sebagai penanda batas.
+
+Qian berhenti di tepi lapangan.
+
+“Latihan apa ini?”
+
+“Menentukan jalan yang masih terbuka ketika keadaan berubah.” Han menunjuk tiga petak yang saling berhubungan. “Kamu tidak akan menggunakan senjata. Du Heng belum mengizinkan latihan berpasangan, jadi tidak ada sentuhan atau benturan. Kita hanya menguji keputusan dan pijakan.”
+
+Han meminta Qian berdiri di petak pertama. Sebuah sasaran jerami diletakkan di petak ketiga. Di antara keduanya terdapat jalur sempit yang dibatasi garis kapur.
+
+“Anggap sasaran itu harus kamu capai. Saya akan mengubah jalur yang tersedia. Kamu tidak perlu bergerak cepat. Jangan melewati garis dan jangan memaksakan langkah ketika ruangnya tertutup.”
+
+Qian mengamati lapangan. Jalur paling langsung tampak terbuka, tetapi Han berdiri di dekat sisi kirinya. Sisi kanan dibatasi tiang dan garis kapur.
+
+“Mulai.”
+
+Qian melangkah maju. Han menggeser satu bilah kayu tipis hingga menutup jalur lurus. Qian segera mengubah arah ke kanan, tetapi langkahnya terlalu lebar. Ujung kakinya melewati garis kapur.
+
+“Berhenti,” kata Han.
+
+Qian menunduk melihat kakinya.
+
+“Kamu melihat jalur depan tertutup, lalu memilih jalur yang tampak kosong. Kamu tidak memeriksa lebar ruang yang tersisa.”
+
+“Saya terlalu cepat memilih.”
+
+“Ulangi. Kali ini jangan mengejar sasaran.”
+
+Qian kembali ke titik awal. Ia memperhatikan jarak antara tiang dan garis kapur. Ketika Han menutup jalur depan, Qian menggeser kaki ke samping dengan langkah lebih pendek. Ia menjaga tubuh tetap menghadap sasaran, lalu bergerak melewati celah tanpa menginjak garis.
+
+Namun, sebelum mencapai petak ketiga, Han memindahkan bilah kayu kedua. Jalur yang baru saja dipilih Qian kembali tertutup.
+
+Qian berhenti. Ia tidak memaksakan langkah berikutnya.
+
+“Sekarang?” tanya Han.
+
+Qian memeriksa sisi lain. Ruang di dekat tiang terlalu sempit untuk dilewati tanpa memutar tubuh. Ia mundur setengah langkah, mengubah sudut berdiri, lalu mengambil jalur di belakang penanda pertama.
+
+Ia berhasil mencapai sasaran, tetapi gerakannya lambat.
+
+Han tidak memujinya. Ia hanya memindahkan kembali bilah kayu dan meminta Qian mengulanginya.
+
+***
+
+Pada percobaan berikutnya, Han mengubah susunan penanda tanpa memberi tahu Qian. Jalur lurus terbuka lebih lebar, sedangkan sisi kanan kini tertutup oleh dua bilah kayu.
+
+Qian sempat bergerak ke arah jalur yang biasa ia gunakan. Ia segera menyadari perubahan itu dan menghentikan langkah sebelum kakinya melewati batas.
+
+“Jangan mengandalkan jalan yang berhasil sebelumnya,” kata Han.
+
+Qian mengatur napas. Ia melihat sasaran, garis pembatas, dan posisi Han. Kali ini ia bergerak ke kiri dengan langkah pendek, kemudian mengubah sudut tubuh ketika jalur menyempit. Ia tidak langsung meneruskan langkah. Ia menunggu sampai Han menggeser bilah kayu berikutnya.
+
+Ketika celah terbuka, Qian melangkah melewatinya.
+
+Han memindahkan bilah terakhir tepat sebelum Qian mencapai sasaran. Qian berhenti lagi. Ia sudah berada dekat petak ketiga, tetapi tidak memiliki ruang untuk melanjutkan langkah tanpa menyentuh batas.
+
+“Kalau ini pertarungan, apa yang kamu lakukan?” tanya Han.
+
+Qian melihat posisi Han. “Saya mencari sisi lain.”
+
+“Jika sisi lain juga tertutup?”
+
+Qian terdiam. Ia memandang jalur yang baru dilewatinya. Untuk kembali, ia harus melewati ruang yang sama, tetapi Han dapat menutupnya.
+
+“Saya harus membuat lawan mengubah posisinya.”
+
+“Bagaimana?”
+
+Qian tidak segera menjawab. Ia tahu bahwa mengubah posisi lawan tidak selalu berarti menyerang. Namun, ia belum memiliki cara yang dapat diandalkan untuk memaksanya.
+
+Han menggeser satu penanda ke dekat kaki Qian. “Kamu terlalu sibuk mencari jalan menuju sasaran. Dalam pertarungan, lawan tidak akan membiarkanmu memilih jalur dengan tenang. Kadang-kadang kamu harus membuatnya bereaksi sebelum celah muncul.”
+
+“Dengan serangan?”
+
+“Bisa. Bisa juga dengan ancaman gerak, perubahan jarak, atau menempatkan tubuh di sudut yang tidak ia inginkan. Tetapi jangan menyebut semua itu sebagai satu jawaban. Kamu harus tahu apa yang sedang dihadapi.”
+
+Qian mengingat latihan tombak dan tongkat kemarin. Jangkauan senjata dapat menutup jalur sebelum lawan mendekat. Ruang sempit dapat membatasi gerak senjata panjang, tetapi lawan tidak harus mengikuti arah yang diinginkan.
+
+Ia melihat kembali tiga petak itu.
+
+“Kalau saya hanya menghindar, saya akan terus memberi ruang kepada lawan.”
+
+Han mengangguk. “Itu salah satu masalahnya. Menghindar dapat menyelamatkanmu dari serangan, tetapi tidak selalu mengubah keadaan.”
+
+***
+
+Han kemudian memindahkan sasaran jerami ke sisi lapangan. Ia meminta Qian berdiri di tengah, sementara dirinya bergerak mengitari penanda.
+
+“Sekarang perhatikan perubahan jarak. Jangan bergerak sebelum ada alasan.”
+
+Han mendekat dari depan, berhenti, lalu bergeser ke kiri. Qian menunggu sampai kaki Han menapak sebelum mengubah posisi. Ia mengambil langkah menyamping dan menjaga jarak.
+
+Han tiba-tiba mundur, kemudian masuk kembali melalui sudut yang berbeda. Qian masih menghadap ke arah semula. Ia terlambat memutar kaki dan harus mengambil dua langkah kecil untuk mengembalikan keseimbangan.
+
+“Jangan hanya mengikuti bahu,” kata Han. “Perhatikan kaki dan arah pinggang. Tetapi jangan menganggap keduanya selalu memberi tahu apa yang akan dilakukan.”
+
+Qian mengatur posisi lagi.
+
+Pada percobaan berikutnya, Han mendekat dari sisi kanan. Qian menggeser kaki ke luar, menjaga jarak, lalu memutar tubuh secukupnya agar tidak membelakangi Han. Ia tidak mengejar ketika Han mundur.
+
+Han kembali masuk. Kali ini Qian menunggu perubahan pijakan, lalu bergeser ke sudut yang lebih aman. Ketika Han berhenti, Qian melihat ruang di sisi tubuhnya terbuka sesaat.
+
+Ia mengangkat tangan kiri, menunjuk ruang itu, lalu berhenti.
+
+Han menurunkan tangannya. “Mengapa kamu berhenti?”
+
+“Saya belum tahu apakah celah itu benar-benar terbuka. Saya hanya melihat posisi tubuh Bapak berubah.”
+
+“Benar. Kamu tidak boleh menganggap setiap ruang kosong sebagai kesempatan menyerang. Lawan mungkin sedang menyiapkan gerakan berikutnya.”
+
+Qian menurunkan tangan. Ia tidak merasa telah berhasil. Ia hanya tidak mengulangi kesalahan dengan memaksakan keputusan dari satu petunjuk.
+
+Han mengubah arah pendekatannya. Kali ini ia bergerak lebih lambat, tetapi mengubah panjang langkah tanpa banyak menggerakkan bahu. Qian mengira jarak telah cukup dekat untuk bergeser. Ia bergerak terlalu dini, sehingga ketika Han melanjutkan langkah, sisi tubuh Qian terbuka.
+
+“Kesalahanmu?”
+
+“Saya bergerak sebelum jaraknya benar-benar berubah.”
+
+“Dan apa yang kamu abaikan?”
+
+“Langkah Bapak belum selesai.”
+
+Han mengangguk. “Kamu mulai mengenali kesalahan yang sama dalam keadaan berbeda. Itu belum berarti kamu selalu dapat menghindarinya.”
+
+***
+
+Latihan dihentikan sejenak. Han mengambil sepotong kayu kecil dan meletakkannya di atas sasaran jerami.
+
+“Bayangkan kamu sudah berhasil mengubah sudut dan lawan kehilangan garis serangnya. Apa yang seharusnya terjadi berikutnya?”
+
+“Serangan balasan.”
+
+“Dengan apa?”
+
+Qian melihat tangan kanannya. Ia tidak menjawab.
+
+“Belum perlu memaksakan gerakan,” kata Han. “Kamu belum diizinkan menggunakan pedang dalam latihan seperti ini. Kita hanya membicarakan urutannya.”
+
+Qian memperhatikan posisi penanda. Ia membayangkan satu rangkaian: bergerak ke samping untuk keluar dari garis serang, mengubah sudut agar tidak terus berada di depan lawan, lalu menyerang ketika celah benar-benar terbuka.
+
+Tiga bagian itu terdengar sederhana. Namun, setiap bagian bergantung pada keputusan lawan. Jika langkah pertama terlalu lebar, keseimbangannya hilang. Jika sudut kedua salah, ia justru masuk ke jalur serangan lain. Jika ia melakukan serangan balasan sebelum celah terbuka, lawan dapat menghentikannya.
+
+“Saya bisa mencoba mengingat urutannya,” kata Qian.
+
+“Jangan menghafal urutan seolah-olah lawan akan menunggu giliranmu. Itu hanya kerangka untuk menguji keputusan. Kadang-kadang kamu tidak perlu melakukan bagian pertama. Kadang-kadang kamu harus berhenti setelah mengubah sudut. Tidak semua keadaan memberi kesempatan untuk menyerang.”
+
+Qian mengangguk.
+
+Han menyuruhnya mengulangi latihan petak sekali lagi. Kali ini Qian tidak mencoba mencapai sasaran secepat mungkin. Ia menggeser kaki ketika jalur tertutup, mengubah sudut saat ruang menyempit, lalu berhenti ketika Han memindahkan penanda terakhir.
+
+Ia tidak mencapai sasaran.
+
+“Kenapa berhenti?” tanya Han.
+
+“Jalur berikutnya tertutup. Kalau saya memaksa masuk, pijakan saya akan melewati batas.”
+
+“Bagus. Mengetahui kapan tidak menyerang juga bagian dari keputusan.”
+
+Qian memandang sasaran yang belum tercapai. Ia tidak puas, tetapi memahami alasan latihan dihentikan.
+
+***
+
+Sebelum kembali ke aula, Han meminta Qian menjelaskan apa yang ia pelajari.
+
+“Langkah pertama untuk keluar dari garis serang. Lalu mengubah sudut agar tidak tetap berada di depan lawan. Setelah itu menyerang jika ada celah.”
+
+“Apakah itu selalu harus dilakukan berurutan?”
+
+“Tidak. Kalau langkah pertama sudah membuat lawan kehilangan keseimbangan, kamu mungkin tidak perlu mengubah sudut lagi. Kalau tidak ada celah, kamu tidak boleh memaksakan serangan.”
+
+Han menatapnya dengan tenang. “Kamu baru memiliki gagasan. Jangan memberinya nama, jangan menganggapnya jurus, dan jangan membawanya ke pertarungan sebelum bisa diuji dengan benar.”
+
+Qian mengingat susunan itu. Ia belum memiliki gerakan pedang yang dapat menjalankannya. Tangan kanannya masih belum mampu menahan tekanan berulang, sedangkan tubuhnya belum cukup terlatih untuk berpindah arah tanpa kehilangan keseimbangan.
+
+Namun, untuk pertama kalinya, ia mulai menyusun pengamatan menjadi satu kemungkinan cara bertindak. Bukan tiruan dari gerakan orang lain, melainkan urutan keputusan yang masih harus diuji.
+
+***
+
+Du Heng memeriksa tangan Qian pada sore hari. Pangkal ibu jari masih kaku, tetapi latihan pijakan tidak menimbulkan pembengkakan atau rasa sakit baru.
+
+“Apakah kamu menggunakan tangan kanan sebagai tumpuan?” tanyanya.
+
+“Tidak.”
+
+“Apakah kamu menerima benturan?”
+
+“Tidak. Han hanya mengubah jalur dan jarak. Saya bergerak sendiri.”
+
+Du Heng memeriksa telapak dan pergelangan sekali lagi. “Kalau begitu, lanjutkan latihan tanpa senjata sesuai batas yang sudah diberikan. Jangan menambahkan latihan pedang.”
+
+Qian menerima petunjuk itu.
+
+Saat meninggalkan ruang perawatan, ia masih memikirkan tiga bagian yang dibicarakan Han. Ia tidak tahu kapan gagasan itu akan dapat digunakan. Ia juga tidak tahu apakah susunan tersebut akan bertahan ketika berhadapan dengan lawan sungguhan.
+
+Untuk saat ini, ia hanya memiliki kerangka yang belum matang: keluar dari garis serang, mengubah sudut, lalu membalas ketika kesempatan benar-benar ada.
+
+Dan bahkan kerangka itu belum tentu berhasil.
