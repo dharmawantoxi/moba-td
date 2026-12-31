@@ -6,10 +6,12 @@ Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Lan
 
 - Seluruh prosa bab telah dihapus. Folder `03-naskah/` sengaja kosong.
 - Dilarang menulis atau melanjutkan prosa sebelum roadmap global dari awal hingga akhir selesai, seluruh ringkasan bab seluruh era selesai diaudit, dan roadmap disetujui pengguna.
-- Urutan wajib: audit fondasi → roadmap global → peta era → ringkasan bab per era → audit lintas era → persetujuan lengkap → penulisan prosa.
-- Rancangan era dan audit prosa lama adalah bahan historis. Isinya tidak otomatis berlaku dan tidak boleh mengarahkan cerita baru tanpa evaluasi.
+- Urutan wajib: audit fondasi → persetujuan arsitektur global dan identitas penulisan tiap tahap → peta era lengkap → ringkasan bab per era → audit lintas era dan seluruh ringkasan → persetujuan lengkap → penulisan prosa.
+- Setiap era wajib memiliki rancangan cara penulisan: mesin dramatik, pertanyaan utama, pembukaan, perkembangan konflik, ritme, variasi adegan, fungsi pertarungan, perkembangan bela diri, klimaks, harga, dan jembatan ke era berikutnya. Cara penulisan tiap era harus memiliki identitas berbeda; jangan memakai formula konflik yang sama berulang kali.
+- Rancangan era dan audit prosa lama adalah bahan historis. Isinya tidak otomatis berlaku dan tidak boleh mengarahkan cerita baru tanpa evaluasi. Keputusan terbaru pengguna mengungguli catatan lama yang bertentangan.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
-- Dokumen roadmap utama menjadi sumber arah plot setelah disetujui. Sampai saat itu, seluruh pembagian dan urutan plot berstatus hipotesis kerja.
+- Arsitektur global yang telah disepakati tidak boleh dirombak sepihak ketika mengaudit bagian tertentu. Perbaiki masalah pada tingkat yang tepat; perubahan terhadap arah global harus dibahas dan disetujui pengguna.
+- Dokumen roadmap utama menjadi sumber arah plot setelah disetujui. Sampai saat itu, seluruh pembagian rinci era dan bab tetap menunggu pembahasan serta persetujuan.
 
 ---
 
