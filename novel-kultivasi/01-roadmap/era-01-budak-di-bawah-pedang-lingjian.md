@@ -351,21 +351,37 @@ Gu Shouyuan datang ke lokasi setelah menerima laporan bahwa demonstrasi Balai Pe
 
 ### Bab 13 — Tanggung Jawab yang Dilempar
 
-Ma tetap berusaha membebankan kesalahan kepada para budak dan menekan Deng melalui kewenangan lokalnya. Gu menolak agar tanggung jawab Balai Pengajaran dialihkan seluruhnya kepada pekerja yang tidak memiliki kuasa menentukan keselamatan demonstrasi. Ia meminta persoalan penggunaan tenaga budak dan penanganan insiden diteruskan melalui jalur internal yang tepat. Qian tidak menjadi penyelidik dan tidak mengumpulkan bukti; ia hanya menjawab ketika diminta menjelaskan tindakannya. Pemeriksaan atas Ma berlangsung di luar kendali Qian, sementara nasib Deng dan para pekerja belum langsung berubah.
+Ma tetap berusaha membebankan kesalahan demonstrasi kepada para budak. Gu menolak pengalihan tanggung jawab tersebut dan meminta Balai Pengajaran meneruskan perkara melalui jalur pemeriksaan internal. Ia meminta keterangan dari pihak-pihak yang terlibat, termasuk Qian, tetapi tidak menjadikan Qian penyelidik atau saksi utama yang menentukan hasil perkara.
 
-**Fungsi:** memperlihatkan konflik antara tanggung jawab institusi dan penyalahgunaan kuasa lokal tanpa berubah menjadi plot detektif.
+Pemeriksaan tidak selesai dalam satu pertemuan. Selama beberapa hari berikutnya, Qian tetap menjalankan pekerjaan budak seperti biasa. Ia melihat para pekerja yang terlibat masih harus bekerja, sementara penanggung jawab perlengkapan dan pihak yang mengatur demonstrasi mulai dimintai keterangan. Ma belum kehilangan seluruh kewenangannya, tetapi tindakannya terhadap para pekerja mulai mendapat perhatian lebih besar.
+
+Di sisi lain, Deng belum memperoleh kembali kesempatan pindah kerja. Hubungannya dengan Qian tetap renggang. Qian menyadari bahwa pemeriksaan dapat mengungkap kesalahan seseorang, tetapi tidak otomatis mengubah kedudukan para budak.
+
+**Fungsi:** memperlihatkan proses pemeriksaan berlangsung secara bertahap, mempertahankan akibat insiden, dan menunjukkan bahwa kehidupan Qian tetap berjalan meskipun perkara belum selesai.
 
 ### Bab 14 — Daftar untuk Orang yang Bisa Dikorbankan
 
-Setelah perkara demonstrasi tidak mengubah status budak, kebutuhan tenaga untuk tugas berisiko membuka jalur baru bagi Qian. Balai Urusan Dalam menerima permintaan tenaga dari kelompok tugas yang akan menjalankan pekerjaan di luar area aman. Ma mengusulkan Qian karena ingin memindahkan pekerja yang dianggap merepotkan dari pengawasannya, sementara pihak peminta membutuhkan orang yang terbiasa bekerja berat dan mampu memperhatikan keadaan sekitar. Catatan Qian tentang insiden demonstrasi membuatnya terlihat tanggap, tetapi bukan pendekar atau calon jenius. Namanya dimasukkan ke Daftar Budak Tugas Berisiko. Ia tidak menerima upah atau hak murid, dan tidak dapat menolak penempatan tanpa menghadapi konsekuensi.
+Ketika pemeriksaan masih berjalan, Balai Urusan Dalam menerima permintaan tenaga dari sebuah kelompok tugas yang membutuhkan pekerja untuk penugasan berisiko di luar area aman Lingjian. Kelompok tersebut membutuhkan orang untuk membawa perlengkapan, memeriksa jalur, dan menjalankan pekerjaan awal yang tidak ingin dibebankan kepada murid.
 
-**Fungsi:** memperkenalkan mekanisme institusional yang mengeksploitasi budak sekaligus mengubah jenis bahaya yang dihadapi Qian.
+Ma mengetahui adanya permintaan itu. Ia melihat kesempatan untuk memindahkan Qian dari bawah pengawasannya, terlebih karena Qian dianggap merepotkan setelah insiden demonstrasi. Ma kemudian mengusulkan nama Qian melalui jalur administrasi yang berlaku.
+
+Pihak peminta mempertimbangkan kebutuhan mereka. Qian terbiasa melakukan pekerjaan berat, mampu memperhatikan keadaan sekitar, dan pernah menunjukkan ketanggapan ketika terjadi kecelakaan. Namun, catatan itu tidak menjadikannya pendekar atau calon jenius. Ia hanya dianggap tenaga yang cukup berguna untuk ditempatkan di barisan berisiko.
+
+Setelah penempatan disetujui, Qian diberi tahu bahwa namanya masuk ke Daftar Budak Tugas Berisiko. Ia tidak memperoleh upah pribadi, hak murid, atau kebebasan untuk menolak penugasan tersebut.
+
+**Fungsi:** memperlihatkan bagaimana kebutuhan kelompok tugas, kepentingan Ma, dan administrasi Lingjian bertemu hingga menghasilkan penempatan Qian. Perpindahan ini bukan hadiah dan bukan akibat otomatis dari keputusan Gu.
 
 ### Bab 15 — Barisan Paling Depan
 
-Qian bergabung dengan kelompok tugas sebagai budak, bukan murid. Ia menerima perlengkapan minimum dan instruksi singkat dari murid yang memimpin tugas. Para murid membicarakan rute serta sasaran utama, sementara para budak diberi peran memeriksa jalur, membawa perlengkapan, dan bergerak lebih dahulu ketika ada tanda bahaya. Qian melihat perbedaan perlakuan: murid memiliki hak menolak atau meminta penjelasan tertentu, sedangkan budak hanya diberi perintah. Ia menyadari bahwa tugas ini dapat memberinya kesempatan mengamati teknik dan dunia luar Lingjian, tetapi juga menjadikannya umpan pertama jika keadaan memburuk. Ia tetap tidak menguasai bela diri dan tidak memperoleh jaminan promosi.
+Qian dikumpulkan bersama budak lain yang dialokasikan untuk kelompok tugas. Mereka menerima perlengkapan minimum dan penjelasan singkat mengenai pekerjaan yang harus dilakukan. Murid yang memimpin kelompok menjelaskan rute, sasaran, dan pembagian tugas kepada sesama murid, sedangkan para budak hanya diberi instruksi yang perlu mereka jalankan.
 
-**Fungsi:** menutup Era 1 dengan perubahan posisi yang nyata tetapi pahit: Qian tetap budak, kini dipakai untuk tugas yang lebih berbahaya dan berada lebih dekat dengan dunia bela diri.
+Dalam perjalanan menuju lokasi penugasan, Qian mulai melihat perbedaan cara murid dan budak diperlakukan. Murid dapat meminta penjelasan lebih jauh, mempertanyakan keputusan pemimpin, atau menyampaikan keberatan. Para budak tidak memperoleh keleluasaan yang sama.
+
+Ketika kelompok tiba di jalur awal penugasan, Qian dan beberapa budak lain diperintahkan memeriksa bagian depan. Ia memperhatikan jejak, perubahan tanah, dan tanda-tanda yang tidak diperhatikan murid di belakangnya. Ia belum tahu apakah tanda-tanda itu menunjukkan bahaya, tetapi menyadari bahwa mereka sedang ditempatkan di bagian yang paling mungkin menghadapi ancaman terlebih dahulu.
+
+Bab berakhir ketika kelompok mulai bergerak memasuki wilayah tugas dan Qian menyadari bahwa ia tidak lagi sekadar bekerja di bawah pengawas Lingjian. Kini ia berada di tengah penugasan yang melibatkan dunia bela diri, sementara dirinya sendiri belum memiliki kemampuan untuk melindungi diri.
+
+**Fungsi:** menutup Era 1 dengan perubahan posisi yang nyata. Qian tetap budak, tetapi mulai memasuki lingkungan yang akan mempertemukannya dengan bahaya, teknik bela diri, dan dunia Jianghu di luar rutinitas Lingjian.
 
 ### Pemeriksaan kesinambungan antarbab
 
@@ -375,8 +391,8 @@ Qian bergabung dengan kelompok tugas sebagai budak, bukan murid. Ia menerima per
 - Bab 8–10 menunjukkan Qian membela diri secara verbal, lalu menghadapi akibat sebagai budak; tidak ada duel atau kemampuan bela diri mendadak.
 - Bab 11 memperdalam keretakan Qian–Deng melalui kerugian konkret yang dialami Deng.
 - Bab 12 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
-- Bab 13 memperlihatkan Gu menolak pengalihan seluruh tanggung jawab kepada budak, sementara pemeriksaan Ma berlangsung melalui jalur internal.
-- Bab 14 memperkenalkan Daftar Budak Tugas Berisiko sebagai kebutuhan administratif Lingjian, bukan hadiah atau pembebasan.
-- Bab 15 menempatkan Qian sebagai budak dalam kelompok tugas; ia belum mengikuti Uji Calon Murid dan belum memperoleh status atau hak murid.
+- Bab 13 memperlihatkan Gu meminta pemeriksaan melalui jalur internal; proses berlangsung selama beberapa hari sementara Qian dan para pekerja tetap menjalankan tugas budak.
+- Bab 14 memperlihatkan permintaan tenaga berisiko muncul ketika pemeriksaan masih berjalan, lalu Ma mengusulkan Qian dan Balai Urusan Dalam memproses penempatannya.
+- Bab 15 membawa Qian bersama kelompok tugas hingga penugasan mulai bergerak; ia tetap budak, belum mengikuti Uji Calon Murid, dan belum memperoleh status atau hak murid.
 
 **Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
