@@ -106,7 +106,7 @@ Budak bukan tingkatan murid dan tidak otomatis memiliki hak mengikuti pendidikan
 
 Gu Shouyuan adalah tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia bukan Pemimpin Sekte dan bukan pendekar terkuat Lingjian. Ia dihormati karena kemampuan bela diri, ketegasan, ketenangan, dan integritasnya.
 
-Kewenangannya mencakup menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan memberikan suara dalam Dewan Tetua. Pengaruhnya cukup kuat untuk memperjuangkan pembebasan Qian, tetapi tidak mutlak sehingga ia tidak dapat menghapus seluruh keburukan sistem sekte sendirian.
+Kewenangannya mencakup menguji calon murid, terlibat dalam penerimaan murid luar, mengajukan perubahan status, dan memberikan suara dalam Dewan Tetua. Pengaruhnya cukup kuat untuk meminta pemeriksaan perkara dan memperjuangkan agar tanggung jawab Balai Pengajaran tidak dialihkan kepada budak, tetapi tidak memberinya kuasa untuk membebaskan Qian atau menghapus sistem perbudakan.
 
 Gu Shouyuan memperoleh informasi tentang Qian melalui laporan insiden yang menyangkut cedera atau kerusakan aset di area kerja. Ia tidak langsung mengangkat Qian karena bakat. Gu dapat meminta pemeriksaan, menguji konsistensi keterangan dan pemahaman Qian terhadap prinsip gerakan, serta membawa rekomendasi kepada pihak yang berwenang. Bukti perkara harus mencakup kondisi fisik insiden, catatan penugasan yang tersedia, dan keterangan lebih dari satu orang; satu ucapan Qian tidak cukup. Gu tidak dapat menjatuhkan keputusan final atas Ma, membebaskan budak seorang diri, atau mereformasi sistem Lingjian.
 
@@ -236,11 +236,11 @@ Musuh langsung Qian pada masa awal adalah orang-orang yang menyalahgunakan kedud
 
 **Ma Zhen** adalah pengawas budak yang menjadi tekanan antagonistik lokal pada Era 1. Ia menyalahgunakan kendali atas jatah, catatan kerja, dan giliran pekerja. Kekuatannya berasal dari jabatan, bukan tingkat bela diri tinggi. Rupa serta perilakunya mengikuti panduan tokoh. Ia bukan musuh utama seluruh novel.
 
-Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan adalah tokoh baik yang memperjuangkan kebebasan Qian, tetapi keberadaannya tidak menghapus tanggung jawab institusi atas sistem perbudakan.
+Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan berintegritas dan menolak pengalihan tanggung jawab Balai Pengajaran kepada budak, tetapi ia tidak menjadi penyelamat Qian dan tidak memperjuangkan pembebasan pribadinya.
 
 ### Gu Shouyuan
 
-Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia menemukan bakat Qian melalui pengamatan dan pengujian, lalu memperjuangkan pembebasannya secara resmi.
+Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia tidak langsung mengenali atau menguji bakat Qian. Ia pertama kali terlibat karena tanggung jawab Balai Pengajaran atas insiden yang melukai pekerja budak.
 
 **Manual Inti, turnamen, dan konflik internal Lingjian — pilihan plot terbuka**
 
@@ -368,7 +368,7 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 
 > Bagian ini dan catatan struktur Era 3–4 di bawah merekam rancangan lama. Nomor bab, urutan, kontrak, hasil duel, dan hubungan sebab-akibatnya tidak berlaku otomatis. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap utama.
 
-Era 2 dimulai setelah Qian dibebaskan dan diterima sebagai murid luar. Nomor bab dan panjang era tidak ditetapkan sebelum kebutuhan alur serta build-up diperiksa. Seluruh draf prosa Era 2 telah dihapus. Rancangan Era 2 terdahulu adalah bahan historis dan harus diuji ulang dalam roadmap global.
+Era 2 tidak boleh mengasumsikan Qian telah bebas atau menjadi murid luar sebelum mekanisme dan perkembangan tersebut dibangun serta disetujui dalam roadmap. Nomor bab dan panjang era tidak ditetapkan sebelum kebutuhan alur serta build-up diperiksa. Seluruh draf prosa Era 2 telah dihapus. Rancangan Era 2 terdahulu adalah bahan historis dan harus diuji ulang dalam roadmap global.
 
 Qian mempelajari ilmu pedang dasar Lingjian dan metode kultivasi resmi secara bertahap. Materi Tiga Belas Tebasan Dasar adalah pelajaran pengantar murid luar, bukan teknik rahasia. Han Zhenyu mengajar dengan tegas tanpa memberi jalan pintas. Qian tidak membawa luka permanen telapak tangan kanan sebagai batas karakter. Cedera selama perjalanan hanya berlaku jika ditimbulkan oleh peristiwa cerita dan tidak otomatis menjadi cacat jangka panjang.
 
