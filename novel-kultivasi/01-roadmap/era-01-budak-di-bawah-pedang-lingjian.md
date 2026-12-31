@@ -259,3 +259,117 @@ Era 1 baru dianggap disetujui setelah pengguna menerima:
 - klimaks, konsekuensi, dan jembatan ke Era 2.
 
 **Tahap kerja berikutnya:** revisi rancangan era ini berdasarkan tanggapan pengguna. Jangan menentukan jumlah bab atau membuat garis besar per bab sampai seluruh era dari awal hingga akhir selesai dirancang dan disetujui.
+
+
+---
+
+## 12. Garis Besar Bab Era 1 — Draf Pembahasan
+
+<text></text>
+
+**Status:** rancangan era telah disetujui; garis besar bab berikut masih menunggu pembahasan dan persetujuan pengguna.
+
+Jumlah sementara: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, penyelidikan, keretakan hubungan, serta dua proses terpisah—pembebasan dan penerimaan murid luar—memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
+
+### Bab 1 — Harga Sebuah Hari
+
+Qian menjalani rutinitas sebagai budak Lingjian. Pembagian jatah dan penugasan memperlihatkan bagaimana Ma Zhen menggunakan kewenangan lokal untuk menekan pekerja. Qian bertahan dengan mengamati kebiasaan pengawas, menghemat tenaga, dan menghindari perhatian. Perlakuan tidak manusiawi ditampilkan melalui tindakan konkret, bukan uraian panjang tentang masa lalunya. Bab ditutup ketika Qian melihat peluang untuk meninggalkan area kerja, tetapi menyadari bahwa keluar dari gerbang belum berarti bebas.
+
+**Fungsi:** memperkenalkan keadaan Qian, kuasa Ma, dan tujuan awal Qian untuk bertahan hidup serta memperoleh kebebasan.
+
+### Bab 2 — Gerbang yang Tidak Bisa Dilewati
+
+Kesempatan pergi membuat Qian menghitung bekal, uang, perlindungan, dan bahaya ditangkap kembali. Ia mengurungkan pelarian bukan karena setia atau takut semata, melainkan karena belum memiliki sarana untuk hidup di luar. Dalam tugas sehari-hari, ia melihat bagaimana pekerja yang tidak memiliki keterampilan atau hubungan mudah dipindahkan dan dihukum. Qian mulai memahami bahwa kebebasan membutuhkan lebih dari sekadar keberanian melarikan diri.
+
+**Fungsi:** menegaskan alasan Qian belum dapat meninggalkan Lingjian dan memperjelas kebebasan sebagai tujuan praktis.
+
+### Bab 3 — Pertukaran dengan Deng Shun
+
+Qian dan Deng Shun berinteraksi melalui pekerjaan. Deng menunjukkan cara mengatur napas, menjaga keseimbangan ketika membawa beban, dan menghemat tenaga agar tubuh tidak cepat habis. Bantuan itu terbatas dan berangkat dari pengalaman Deng sendiri, bukan janji untuk menjadikan Qian pendekar. Qian membalas melalui bantuan praktis yang masuk akal. Hubungan mereka mulai terbentuk sebagai pertukaran kecil yang rapuh.
+
+**Fungsi:** memperkenalkan Deng, dasar awal tubuh dan napas, serta hubungan yang memiliki kepentingan dua arah.
+
+### Bab 4 — Mata yang Menghitung Gerak
+
+Saat berada dekat area Balai Pengajaran, Qian menyaksikan latihan atau demonstrasi gerak pedang dari kejauhan. Ia memperhatikan pijakan, perpindahan berat, bahu, pinggang, dan jarak, lalu mencoba memahami mengapa gerakan tertentu menghasilkan posisi yang lebih baik. Ia tidak mengetahui nama jurus atau rahasia tenaga dalam. Ketika mencoba menerapkan satu hal sederhana dalam pekerjaan, hasilnya tidak sepenuhnya berhasil; tubuh dan pengalamannya belum memadai. Deng mengingatkan bahwa melihat gerak tidak sama dengan sanggup melakukannya.
+
+**Fungsi:** menanamkan bakat pengamatan beserta batasnya melalui adegan, bukan penjelasan kemampuan.
+
+### Bab 5 — Tali yang Berjumbai
+
+Deng ditugaskan membantu persiapan perlengkapan untuk demonstrasi teknik pedang di Balai Pengajaran. Ia menemukan tali penarik yang mulai berjumbai dan roda pemandu yang sesekali macet. Deng melaporkan kerusakan itu kepada Ma dan meminta pemeriksaan sebelum digunakan. Ma menolak menunda pekerjaan karena jadwal demonstrasi dan kepentingannya sendiri. Qian mengetahui peringatan tersebut, tetapi tidak punya kuasa untuk menghentikan persiapan.
+
+**Fungsi:** menanam sebab fisik insiden dan memperlihatkan pilihan Ma yang kelak membawa akibat.
+
+### Bab 6 — Di Sisi Lintasan Tebasan
+
+Para budak diperintahkan mengoperasikan rangka sasaran bergerak untuk demonstrasi pedang. Qian dan pekerja lain ditempatkan dekat lintasan serta area ayunan rangka tanpa perlindungan memadai. Qian mengamati pendekar yang akan memperagakan tebasan: pijakan, perubahan bahu dan pinggang, serta ketegangan tali membuatnya menyadari bahwa lintasan sasaran akan menyimpang dari perkiraan. Ia memperingatkan pekerja di sisi yang terancam, tetapi aba-aba sudah berjalan dan peringatannya diabaikan.
+
+**Fungsi:** membangun ketegangan sebelum kecelakaan dan menunjukkan pengamatan Qian bekerja pada hal yang dapat dilihat.
+
+### Bab 7 — Demonstrasi yang Patah
+
+Tebasan dilepaskan. Hantaman tenaga memutus tali yang telah aus; roda pemandu macet dan rangka sasaran berayun keluar lintasan menuju area pekerja. Qian melanggar aba-aba, melepaskan kendali tali, lalu menarik seorang pekerja menjauh. Pekerja lain tetap terkena rangka dan mengalami cedera berat. Qian sendiri tidak menghentikan tebasan atau mengalahkan pendekar; ia hanya berhasil menyelamatkan satu orang dengan keputusan cepat. Kekacauan membuat demonstrasi terhenti dan perlengkapan rusak.
+
+**Fungsi:** menjadi pemicu utama Era 1, menghasilkan korban, kerusakan aset, dan bukti fisik yang dapat diperiksa.
+
+### Bab 8 — Kambing Hitam
+
+Ma segera menyalahkan para budak yang mengoperasikan rangka. Ia berusaha membingkai kejadian sebagai kelalaian pekerja agar tanggung jawab atas penolakan perbaikan tidak kembali kepadanya. Qian membantah dan menyebut bahwa Deng sebelumnya telah melaporkan tali serta roda pemandu. Qian menyampaikan fakta untuk melindungi dirinya dari tuduhan, tetapi mengambil keputusan itu tanpa meminta izin Deng. Deng tersinggung karena namanya diseret ke perkara yang dapat merusak peluang kerjanya.
+
+**Fungsi:** memperlihatkan sifat pragmatis Qian dan menciptakan harga hubungan yang tidak dapat dibatalkan begitu saja.
+
+### Bab 9 — Serat, Besi, dan Kesaksian
+
+Pemeriksaan awal dilakukan terhadap rangka sasaran, sisa tali, roda pemandu, bekas gesekan, serta posisi akhir perlengkapan. Keterangan operator lain tidak sepenuhnya seragam karena mereka takut kehilangan jatah atau menerima hukuman. Deng mengakui bahwa ia pernah melaporkan kerusakan, tetapi menegaskan bahwa Qian menyebut namanya tanpa persetujuan. Bukti mulai menunjukkan bahwa masalah tidak semata-mata berasal dari cara pekerja mengoperasikan alat, tetapi belum otomatis menyelesaikan perkara.
+
+**Fungsi:** mengubah konflik dari tuduhan sepihak menjadi perkara yang dapat diuji, sambil mempertahankan ketidakpastian dan kepentingan saksi.
+
+### Bab 10 — Benturan di Balai Pengajaran
+
+Ketegangan setelah demonstrasi merembet ke pekerjaan. Seorang murid luar yang merasa terganggu atau kehilangan muka merendahkan dan mendorong pekerja. Qian bereaksi untuk melindungi diri. Ia membaca perubahan pijakan dan arah tangan lawan sehingga dapat menghindari sebagian serangan, tetapi gagal membalas dengan baik karena tubuh dan keterampilannya belum terlatih. Han Zhenyu menghentikan benturan sebelum berubah menjadi duel panjang, lalu membuat laporan sesuai tanggung jawabnya di area Balai Pengajaran.
+
+**Fungsi:** memperlihatkan bahwa pengamatan tidak menggantikan kemampuan bertarung dan menyediakan jalur laporan yang wajar kepada Balai Pengajaran.
+
+### Bab 11 — Pemeriksaan Gu Shouyuan
+
+Gu Shouyuan menerima laporan karena demonstrasi Balai Pengajaran berakhir dengan cedera pekerja dan kerusakan perlengkapan. Ia memeriksa kondisi fisik alat bersama pihak yang bertanggung jawab atas aset, lalu membandingkannya dengan catatan pemeliharaan yang memang tersedia serta keterangan saksi secara terpisah. Gu tidak langsung memihak Qian dan tidak mengambil alih kewenangan Balai Urusan Dalam atau Balai Disiplin. Ia menyimpulkan bahwa perkara layak diperiksa lebih lanjut dan meminta penjelasan Qian tentang apa yang ia lihat sebelum tebasan dilepaskan.
+
+**Fungsi:** memasukkan Gu melalui tanggung jawab institusional dan menjaga proses pemeriksaan tetap masuk akal.
+
+### Bab 12 — Apa yang Dilihat, Apa yang Tidak Dipahami
+
+Gu menguji pengamatan Qian melalui gerakan sederhana atau rekonstruksi posisi pada saat demonstrasi. Qian dapat menjelaskan perubahan pijakan, arah bahu, perpindahan berat, dan ketegangan tali yang ia amati. Namun, ia tidak dapat menjelaskan nama teknik, struktur tenaga dalam, atau mengeksekusi gerakan pendekar tersebut. Gu melihat ketelitian dan potensi belajar, bukan penguasaan atau takdir seorang jenius. Keterangan Qian dibandingkan dengan bukti dan kesaksian, bukan diterima sebagai kebenaran tunggal.
+
+**Fungsi:** menguji bakat Qian secara terukur dan membatasi pengakuan Gu agar tidak menjadi jalan pintas.
+
+### Bab 13 — Harga dari Sebuah Nama
+
+Selama pemeriksaan berjalan, Ma berusaha mempertahankan kendali atas pekerja dan menekan Deng melalui penugasan atau rekomendasi pemindahan kerja yang memang berada dalam jangkauannya. Deng tidak mengubah keterangannya demi menyenangkan Qian; ia tetap menyampaikan fakta sekaligus mempertahankan kepentingannya sendiri. Qian menyadari bahwa menyebut nama Deng telah membawa akibat nyata. Ia tidak perlu tiba-tiba meminta maaf secara sentimental, tetapi harus menghadapi jarak dan ketidakpercayaan yang muncul. Bukti dan laporan yang terkumpul memberi dasar bagi otoritas sekte untuk menilai penyalahgunaan kuasa Ma.
+
+**Fungsi:** memastikan harga pilihan Qian berlangsung dalam tindakan dan hubungan, bukan hanya disebutkan setelah konflik selesai.
+
+### Bab 14 — Kebebasan Bukan Hadiah
+
+Balai Urusan Dalam memeriksa status Qian dan perkara penyalahgunaan kuasa. Gu memperjuangkan rekomendasi pembebasan, tetapi keputusan diambil oleh otoritas sekte yang berwenang. Dasarnya adalah perkara konkret, cedera pekerja, kerusakan aset, dan kepentingan Lingjian menghentikan penyalahgunaan kuasa yang merugikan sekte—bukan hadiah atas bakat Qian. Ma kehilangan sebagian kendali langsung atas pembagian tenaga budak atau perlengkapan dan dipindahkan ke tugas dengan kewenangan lebih rendah. Sistem perbudakan tetap berjalan; pekerja lain tidak otomatis dibebaskan.
+
+**Fungsi:** menyelesaikan konflik status budak dengan konsekuensi institusional yang terbatas dan tidak mengubah Lingjian menjadi sekte yang adil.
+
+### Bab 15 — Murid Luar
+
+Setelah resmi bebas, Qian menjalani penilaian terpisah untuk menjadi murid luar. Penilaian berfokus pada dasar tubuh, kemampuan mengikuti arahan, ketekunan, dan potensi belajar; ia belum menguasai pedang atau qi. Gu menjamin kesempatan dan merekomendasikan pembinaan, tetapi Qian tetap harus melewati penilaian. Ia diterima sebagai murid luar tingkat awal dan memperoleh tempat tinggal, perlindungan, serta akses ke pendidikan resmi. Qian menerima semua itu karena manfaat dan peluang menentukan hidupnya sendiri, bukan karena memaafkan Lingjian. Deng tetap menjaga jarak, sementara budak lain masih bekerja di bawah sistem yang sama. Era ditutup dengan Qian memasuki Balai Pengajaran sebagai orang bebas yang kini harus belajar dari dasar, menyadari bahwa pengamatan saja tidak cukup untuk bertahan di Jianghu.
+
+**Fungsi:** menuntaskan perubahan status Qian dan membuka konflik Era 2: pendidikan resmi, ketimpangan kemampuan, dan hubungan ambivalennya dengan Lingjian.
+
+### Pemeriksaan kesinambungan antarbab
+
+- Bab 1–2 menetapkan kondisi hidup dan alasan Qian belum dapat kabur.
+- Bab 3–4 membangun hubungan Deng dan bakat pengamatan tanpa memberi Qian kemampuan bela diri yang belum diperoleh.
+- Bab 5–7 menanam sebab, peringatan, pilihan Qian, dan akibat insiden demonstrasi.
+- Bab 8–9 membangun perkara melalui kesaksian dan bukti yang tidak sempurna.
+- Bab 10 memberi jalur laporan tambahan serta memperlihatkan batas kemampuan fisik Qian.
+- Bab 11–12 memperkenalkan Gu melalui kewenangan yang tepat dan menguji pengamatan Qian.
+- Bab 13 memastikan pilihan Qian memiliki harga personal.
+- Bab 14–15 memisahkan pembebasan dari penerimaan murid luar serta menutup era tanpa menyelesaikan sistem perbudakan.
+
+**Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
