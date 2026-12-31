@@ -1,6 +1,6 @@
 # Audit dan Redesain Struktural Era 2 — Jalan Pedang dan Darah
 
-> **Status diperbarui: struktur dasar tetap berguna, tetapi prosa Era 2 Bab 8–54 BELUM LULUS audit ritme.** Empat rangkaian dramatik dalam dokumen ini tetap menjadi fondasi, namun prosa aktif terlalu melebar pada latihan berulang dan investigasi peti/pos yang tidak terhubung kuat dengan misi Song Jue. Peta perlakuan terhadap bahan prosa dan urutan revisi terbaru berada di bagian F dokumen `39-peta-urutan-adegan-era2.md`. Tidak ada jumlah bab atau rentang bab yang dikunci; kelulusan struktur tidak menjamin mutu prosa.
+> **Status diperbarui: redesain utama prosa Era 2 sudah diterapkan dalam draf Bab 8–14, tetapi belum dinyatakan lulus audit akhir.** Empat rangkaian dramatik dalam dokumen ini tetap menjadi fondasi. Investigasi peti/pos yang tidak terhubung dengan Song Jue telah dikeluarkan; latihan berulang dipadatkan; kekalahan Xu dan uji Pei kini hadir dalam prosa. Rincian hasil penerapan dan susunan bab aktif berada di bagian G dokumen `39-peta-urutan-adegan-era2.md`. Naskah tetap memerlukan audit kesinambungan, bahasa, dan pembacaan ulang.
 
 ## 1. Titik awal yang benar
 
@@ -179,3 +179,18 @@ Audit keseluruhan menemukan perbedaan besar antara struktur yang disetujui dan p
 - Peta 39 bagian F adalah arahan penyuntingan aktif.
 - Bab 55 ditahan sampai revisi rangkaian Era 2 selesai, uji Xu dan Pei memiliki posisi yang benar, dan kesinambungan Bible/roadmap diperbarui.
 - Pembacaan ini merupakan audit internal model, bukan uji pembaca manusia.
+
+
+## 9. Status setelah redesain prosa
+
+Draf aktif Era 2 kini tersusun dalam Bab 8–14. Redesain sudah menerapkan keputusan pokok:
+
+- pembukaan dan pelajaran dasar dipadatkan;
+- kekalahan terawasi dari Xu Cheng ditulis sebelum misi;
+- metode qi Lingjian, respons aliran yang tidak seragam, dan prototipe tanpa nama disisipkan tanpa diagnosis Meridian Tiga Arus;
+- misi Song Jue dipertahankan sebagai pengalaman lapangan utama dengan keputusan mundur, penyelamatan oleh regu lanjutan, laporan hilang, dan ketidakpuasan Song;
+- pertukaran Yunjin, uji tanding Pei, dan simulasi kelompok ditulis dalam satu rangkaian yang berakhir dengan kesiapan tugas terbatas.
+
+Investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili dan latihan berulang yang tidak menghasilkan perubahan telah dikeluarkan dari alur aktif. Penomoran baru adalah hasil pemadatan, bukan target jumlah bab.
+
+**Putusan sementara:** struktur prosa sekarang lebih sejalan dengan rancangan dan ritme yang disepakati. Namun, jangan menyebutnya final sebelum audit baris demi baris, pengecekan fakta kesinambungan, dan pembacaan ulang tanpa outline selesai. Bab berikutnya ditahan sampai tahap tersebut.
