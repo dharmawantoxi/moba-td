@@ -1,6 +1,8 @@
 # Rancangan Final Kerja Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: dokumen rancangan dasar dan acuan sebab-akibat; bukan status naskah aktif.** Prototipe lima bab lama telah disisihkan. Versi prosa terbaru kini memuat tujuh bab kerja dalam `18-prosa-revisi-era1.md`; hasil dan kelemahannya diperiksa melalui audit 32–34. Rancangan ini tetap berguna untuk menjaga premis, agensi tokoh, dan mesin konflik, tetapi perubahan prosa terbaru harus menjadi acuan ketika ada perbedaan. Draf belum kanon dan Era 2 tetap tertutup.
+> **ARSIP RANCANGAN LAMA — BUKAN ACUAN AKTIF.** Seluruh prosa telah dihapus dan roadmap global sedang direkonstruksi. Dokumen ini dipertahankan hanya sebagai bahan ide dan catatan sebab-akibat. Jangan mengikuti perintah penulisan prosa, status era, jumlah unit, atau keputusan plot di dalamnya tanpa mengujinya terhadap roadmap utama yang baru.
+
+> **Status: dokumen rancangan dasar dan acuan sebab-akibat; bukan status naskah aktif.** Prototipe lima bab lama telah disisihkan. Versi prosa lama telah dihapus; tidak ada naskah aktif. Rancangan ini tetap berguna untuk menjaga premis, agensi tokoh, dan mesin konflik, tetapi perubahan prosa terbaru harus menjadi acuan ketika ada perbedaan. Draf belum kanon dan Roadmap global, bukan urutan dokumen lama, menentukan kapan tahap berikutnya dikembangkan.
 
 ## 1. Identitas dan tujuan era
 
