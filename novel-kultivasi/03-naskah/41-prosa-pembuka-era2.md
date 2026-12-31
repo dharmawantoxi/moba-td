@@ -286,9 +286,9 @@ Kali ini Qian tidak segera bergerak. Xu mengangkat pedang, lalu menurunkan ujung
 
 Tetapi Xu tidak menyerang dari garis itu. Ia menggeser kaki belakang ke luar dan memutar pinggang. Bilahnya bergerak menyilang dari sudut yang lebih rendah.
 
-Qian terlambat mengubah pijakan. Ia mencoba mengangkat pedang untuk menutup garis serang, tetapi genggaman kanannya tidak cukup kuat untuk menerima tekanan. Xu tidak menghantam keras. Ia hanya menekan sisi bilah Qian dengan sudut yang tepat, membuat pedang kayu itu terlepas dari jari.
+Qian terlambat mengubah pijakan. Ia mencoba memutar pedang untuk menutup garis serang, tetapi perubahan arah membuat pangkal ibu jarinya tertarik. Rasa nyeri menyentak genggamannya. Jari-jarinya terbuka tanpa ia kehendaki, dan pedang kayu itu jatuh sebelum bilah Xu menyentuhnya.
 
-Pedang Qian jatuh ke tanah.
+Pedang Qian membentur tanah.
 
 Sebelum Qian sempat mengambil langkah mundur, ujung pedang Xu telah berhenti di depan bahunya.
 
