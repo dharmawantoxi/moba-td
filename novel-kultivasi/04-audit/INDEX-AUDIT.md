@@ -67,8 +67,5 @@ Gunakan halaman ini sebagai satu pintu masuk. Audit lengkap tetap dipisahkan aga
 - [74-audit-pembacaan-prosa-era2-bab41.md](74-audit-pembacaan-prosa-era2-bab41.md)
 - [75-audit-pembacaan-prosa-era2-bab42.md](75-audit-pembacaan-prosa-era2-bab42.md)
 - [76-audit-pembacaan-prosa-era2-bab43.md](76-audit-pembacaan-prosa-era2-bab43.md)
-- [Audit Bab 41](74-audit-pembacaan-prosa-era2-bab41.md)
-- [Audit Bab 42](75-audit-pembacaan-prosa-era2-bab42.md)
-- [Audit Bab 43](76-audit-pembacaan-prosa-era2-bab43.md)
 
 **Catatan:** seluruh skor adalah penilaian internal berbantuan model. Itu bukan pengganti pembacaan dan pengujian oleh pembaca manusia.
