@@ -20,9 +20,9 @@ Ia jarang berbicara tanpa alasan. Saat berhadapan dengan orang lain, ia memperha
 
 Pada awal cerita ia mengenakan pakaian kerja sederhana yang disediakan untuk budak: kain kasar, warna kusam, dan alas kaki sederhana. Tidak ada dua keping kayu bertuliskan nama orang tua atau benda lain yang mengisyaratkan ingatan keluarga.
 
-### Chen Qian setelah menjadi murid luar
+### Chen Qian setelah masuk Daftar Budak Tugas Berisiko
 
-Pada akhir Era 1, Qian resmi dibebaskan dan menerima pakaian serta tanda pengenal murid luar. Waktu dan jumlah bab mengikuti kebutuhan alur. Tubuhnya masih ramping, belum memiliki postur pendekar matang. Perubahan terpenting adalah ia kini memiliki hak mengikuti latihan resmi dan akses terhadap sumber daya dasar. Ia tetap waspada dan belum mempercayai Lingjian sepenuhnya.
+Pada akhir Era 1, Qian masih berstatus budak, tetapi tidak lagi hanya ditempatkan pada pekerjaan rutin. Ia menerima perlengkapan kerja lapangan yang tetap sederhana dan tanda pencatatan tugas, bukan pakaian atau tanda pengenal murid. Tubuhnya masih ramping dan belum memiliki postur pendekar matang. Ia dapat berada lebih dekat dengan kelompok murid dan menyaksikan tugas bela diri dari jarak dekat, tetapi tidak memiliki hak latihan resmi atau perlindungan setara murid. Tatapannya semakin terbiasa menilai medan dan jalan keluar.
 
 ### Chen Qian dewasa, nanti
 
@@ -104,7 +104,7 @@ Ma Zhen mengawasi pembagian jatah, catatan hasil kerja, serta giliran para budak
 
 Han Zhenyu mengenakan jubah pengajar berwarna kelabu gelap dengan ikat pinggang hitam. Ia membawa pedang latihan kayu ketika mengajar dan pedang pribadi sederhana ketika bertugas. Bahunya lebar, telapak tangannya menebal karena latihan pedang bertahun-tahun, dan ia berdiri dengan kedua kaki pada jarak yang stabil. Ia jarang tersenyum, tetapi bukan orang yang gemar mempermalukan murid. Ia tegas, teliti, dan menuntut setiap murid mengulang dasar sampai gerakannya benar. Ia tidak memusuhi Qian karena masa lalunya sebagai budak, tetapi juga tidak memberi kelonggaran hanya karena Gu Shouyuan memperjuangkan penerimaan Qian. Baginya, hasil latihan harus terlihat pada tubuh dan teknik, bukan pada kecerdasan berbicara.
 
-Han Zhenyu pertama kali muncul pada Era 1 ketika menghentikan bentrokan antara Qian dan seorang murid luar di halaman latihan. Ia melaporkan insiden itu melalui jalur Balai Pengajaran, tetapi tidak langsung menjadikan Qian murid khusus atau murid pribadinya. Setelah Qian resmi bebas dan diterima sebagai murid luar, Han mengajar dasar ilmu pedang Lingjian dan membantu mengawasi latihan. Ia memahami teknik pedang dengan baik, tetapi bukan pendekar terkuat sekte atau guru rahasia yang menyimpan ilmu terlarang. Perannya adalah pengajar yang menguji dasar Qian dan memaksanya menguasai teknik resmi sebelum terlalu jauh mengandalkan improvisasi.
+Han Zhenyu pertama kali muncul pada Era 1 ketika menghentikan bentrokan antara Qian dan seorang murid luar di halaman latihan. Ia melaporkan insiden itu melalui jalur Balai Pengajaran, tetapi tidak langsung menjadikan Qian murid khusus atau murid pribadinya. Jika Qian kelak memperoleh status murid luar melalui proses yang sah, Han dapat mengajar dasar ilmu pedang Lingjian dan membantu mengawasi latihan. Ia memahami teknik pedang dengan baik, tetapi bukan pendekar terkuat sekte atau guru rahasia yang menyimpan ilmu terlarang. Perannya adalah pengajar yang menguji dasar Qian dan memaksanya menguasai teknik resmi sebelum terlalu jauh mengandalkan improvisasi.
 
 ### Xu Cheng — Rival Murid Luar
 
