@@ -1272,7 +1272,7 @@ Song Jue memandangnya cukup lama. “Aku tahu kalian terluka. Orang-orang yang m
 
 Qian tidak menjawab.
 
-“Aku juga tahu kamu bukan pemimpin kelompok itu,” lanjut Song Jue. “Tetapi kamu sempat melihatku. kamu sempat bergerak.”
+“Aku juga tahu kamu bukan pemimpin kelompok itu,” lanjut Song Jue. “Tetapi kamu sempat melihatku. Kamu sempat bergerak.”
 
 “Aku melihatmu.”
 
@@ -1298,7 +1298,7 @@ Tang, yang datang perlahan dari bangku dekat jendela, berhenti di sampingnya. �
 
 “Ya.”
 
-Tang mengamati wajah Qian. “kamu tidak perlu meminta maaf karena mengikuti perintah Fang.”
+Tang mengamati wajah Qian. “Kamu tidak perlu meminta maaf karena mengikuti perintah Fang.”
 
 “Aku tidak sedang meminta maaf.”
 
