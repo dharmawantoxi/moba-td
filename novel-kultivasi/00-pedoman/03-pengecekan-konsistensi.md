@@ -1011,8 +1011,15 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [x] Tidak ada penggunaan teknik eksklusif yang diperoleh hanya dengan melihat. Metode qi dipelajari melalui jalur resmi.
 - [x] Telapak kanan tetap menjadi batas fisik; luka pinggang dan pemulihan mengikuti pemeriksaan tabib serta tidak pulih seketika.
 - [x] Kata ganti “kau” tidak ditemukan dalam naskah revisi; “kamu” serta “aku/saya” tetap perlu diperiksa dalam penyuntingan bahasa akhir.
-- [ ] Lakukan audit kalimat, tanda baca, dialog, repetisi frasa, dan konsistensi istilah pada seluruh Bab 8–14.
-- [ ] Lakukan pembacaan ulang tanpa melihat peta adegan untuk menguji apakah tujuan, koreografi, perubahan kemampuan, dan akibat dapat dipahami hanya dari prosa.
+- [x] Audit kalimat, dialog, pilihan kata ganti, repetisi frasa, ungkapan figuratif, dan konsistensi istilah Bab 8–14 telah dilakukan; koreksi terarah diterapkan pada naskah aktif.
+- [x] Pembacaan ulang tanpa peta adegan telah dilakukan secara internal. Tujuan, koreografi misi, perubahan kemampuan, urutan akibat, dan hubungan antartokoh dapat dipahami dari prosa.
+
+- [x] Jumlah anggota kelompok yang terluka pada akhir misi konsisten: Qian, Tang Mu, Zhao Ning, dan Fang Jichuan. Dua penyebutan “tiga orang terluka” diperbaiki menjadi “empat orang terluka”.
+- [x] Ungkapan figuratif yang bertentangan dengan aturan prosa harfiah diperbaiki; dialog Xu kepada Qian menggunakan “aku” sesuai hubungan mereka. “Saya” tetap digunakan dalam percakapan hormat/resmi.
+- [x] Pemisah adegan ganda dibersihkan. Pemindaian akhir tidak menemukan “kau” atau slang yang dilarang.
+- [x] Bab 8–9 tidak dipanjangkan secara artifisial meski sedikit di bawah 2.000 kata. Bab 11 tetap sedikit di atas 3.000 kata karena koreografi dan sebab-akibatnya tidak boleh dipotong demi angka.
+- [ ] Uji pembaca manusia eksternal belum dilakukan; evaluasi internal model tidak boleh disebut sebagai validasi pembaca manusia.
+
 - [ ] Jangan menetapkan draf sebagai kanon final sebelum dua pemeriksaan di atas selesai.
 
 ### Catatan khusus
