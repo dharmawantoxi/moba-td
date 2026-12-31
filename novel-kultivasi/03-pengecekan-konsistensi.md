@@ -787,3 +787,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Bab berakhir ketika kelompok mulai mendekati Pos Batu Lonceng; belum ada penyelesaian misi atau pertarungan.
 - [ ] Tidak ada teknik bernama baru, penyalinan teknik eksklusif, qi tempur, atau kemajuan kultivasi.
 - [ ] Audit pembacaan internal Bab 41 tercatat di `74-audit-pembacaan-prosa-era2-bab41.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 47. Pemeriksaan tambahan prosa Era 2 — Bab 42
+
+- [ ] Bab 42 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Kelompok terdiri dari Fang Jichuan, Qian, Tang Mu, dan Zhao Ning; Fang tetap pemimpin.
+- [ ] Tali penanda yang terputus dan abu tungku isyarat yang tersebar dicatat sebagai petunjuk, bukan bukti pasti tentang pelaku atau waktu kejadian.
+- [ ] Qian melihat gerakan semak yang tidak searah angin, tetapi mengakui bahwa penyebabnya belum pasti.
+- [ ] Fang memeriksa petunjuk dan memutuskan menghindari jalur timur yang terbuka; Qian tidak mengambil alih komando.
+- [ ] Batu menghantam jalur terbuka yang mereka hindari; ini menunjukkan serangan pertama tanpa mengungkap jumlah atau identitas penyerang.
+- [ ] Kelompok menggunakan jalur berbatu yang lebih terlindung dan tetap menjaga posisi sesuai perintah Fang.
+- [ ] Qian tidak menggunakan telapak kanan untuk menopang tubuh atau melakukan benturan; ia tidak bertarung.
+- [ ] Kain gelap dan bekas seretan di dekat pos belum dipastikan berkaitan dengan Song Jue.
+- [ ] Bunyi dari balik dinding menunjukkan pos tidak sepenuhnya kosong, tetapi identitas sumber bunyi belum diketahui.
+- [ ] Song Jue belum ditemukan dan laporan bersegel belum diketahui keberadaannya.
+- [ ] Tidak ada teknik bernama baru, qi tempur, kemajuan kultivasi, atau kemenangan pribadi Qian.
+- [ ] Audit pembacaan internal Bab 42 tercatat di `75-audit-pembacaan-prosa-era2-bab42.md`; nilai model bukan pengganti uji pembaca manusia.
