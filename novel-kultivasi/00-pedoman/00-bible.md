@@ -11,7 +11,7 @@ Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Lan
 - Setiap era wajib memiliki rancangan cara penulisan: mesin dramatik, pertanyaan utama, pembukaan, perkembangan konflik, ritme, variasi adegan, fungsi pertarungan, perkembangan bela diri, klimaks, harga, dan jembatan ke era berikutnya. Cara penulisan tiap era harus memiliki identitas berbeda; jangan memakai formula konflik yang sama berulang kali.
 - Setiap era memiliki satu dokumen `.md` tersendiri di `01-roadmap/`. `00-indeks-roadmap.md` hanya berfungsi sebagai indeks, status, dan navigasi; bukan dokumen yang menampung isi seluruh era.
 - Rancangan era dan audit prosa lama adalah bahan historis. Isinya tidak otomatis berlaku dan tidak boleh mengarahkan cerita baru tanpa evaluasi. Keputusan terbaru pengguna mengungguli catatan lama yang bertentangan.
-- Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending. Jumlah bab baru ditentukan setelah seluruh rancangan era disetujui, berdasarkan kebutuhan cerita.
+- Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending. Jumlah bab setiap era ditentukan berdasarkan kebutuhan cerita segera setelah rancangan era tersebut disetujui.
 - Arsitektur global yang telah disepakati tidak boleh dirombak sepihak ketika mengaudit bagian tertentu. Perbaiki masalah pada tingkat yang tepat; perubahan terhadap arah global harus dibahas dan disetujui pengguna.
 - Indeks roadmap dan dokumen era yang telah disetujui menjadi sumber arah plot. Sampai seluruh rancangan era disetujui, seluruh detail plot tetap terbuka untuk pembahasan.
 
