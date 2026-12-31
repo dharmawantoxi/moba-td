@@ -39,11 +39,11 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 Struktur 35 bab lama tidak lagi aktif. Draf prosa kerja terbaru terdiri dari tujuh bab di `18-prosa-revisi-era1.md`; urutan dramatiknya dijabarkan dalam `17-peta-urutan-adegan-terperinci-era1.md`. Tujuh bab ini belum kanon dan masih dapat diubah setelah audit bahasa dan kesinambungan.
 
-## 5. Rancangan Era 2 — Struktur Siap Prosa
+## 5. Status Era 2 — Draf Revisi
 
-Era 1 telah lulus pembacaan internal model sebagai pembaca. Struktur pengganti Era 2 juga telah lulus audit internal dan boleh masuk tahap prosa. Acuan aktif adalah `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, `40-putusan-audit-struktur-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan lama tidak lagi menjadi instruksi aktif. Kelulusan struktur bukan pengesahan naskah yang belum ditulis.
+Era 1 telah lulus pembacaan internal model sebagai pembaca. Prosa Era 2 telah disusun ulang menjadi draf aktif Bab 8–14 dan lulus sementara pada struktur/ritme internal, tetapi belum final. Acuan aktif adalah Bible, `38-audit-dan-redesain-struktural-era2.md`, `39-peta-urutan-adegan-era2.md`, `40-putusan-audit-struktur-era2.md`, `37-putusan-pembaca-era1-dan-pembukaan-era2.md`, dan bagian Era 2 pada `01-roadmap-3400-bab.md`. Rancangan serta checklist bab lama hanya arsip; gunakan naskah 41 versi terbaru.
 
-- Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda. Draf aktif Bab 8–9 berada di `41-prosa-pembuka-era2.md`; evaluasi pembaca internal dan arahan Bab 10 berada di `42-audit-pembacaan-prosa-era2-bab8-9.md`.
+- Era 2 dimulai setelah Qian menerima tanda murid luar dan tempat tinggal pada akhir Era 1. Jangan mengulang pendaftaran atau penyerahan tanda. Draf aktif Bab 8–14 berada di `41-prosa-pembuka-era2.md`; putusan pembaca terbaru tercatat di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`.
 - Qian mempelajari pedang Lingjian dan metode kultivasi dasar melalui pengajaran sah. Pemahaman prinsip tidak otomatis memberinya kemampuan fisik atau penguasaan jurus.
 - Luka telapak kanan tetap membatasi genggaman, benturan, dan durasi latihan. Pemulihan harus bertahap dan tidak menghapus batas fisiknya.
 - Kekalahan dari Xu Cheng harus tegas dan mengubah cara Qian berlatih. Alasan Qian menerima uji tanding harus praktis, bukan sekadar gengsi.
@@ -980,7 +980,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak dibuat berkas audit baru; pemeriksaan dicatat di dokumen konsistensi yang sudah ada.
 
 
-## 57. Penyelarasan redesain ritme Era 2
+## 59. Penyelarasan redesain ritme Era 2
 
 - [ ] Prosa Era 2 diperlakukan sebagai draf bahan, bukan urutan bab final. Nomor lama tidak mengikat dan nomor baru baru ditetapkan setelah pemadatan.
 - [ ] Kekalahan terawasi Qian dari Xu Cheng wajib ditulis sebelum tugas Song Jue. Tidak boleh dianggap sudah terjadi hanya karena Xu muncul dalam latihan.
@@ -996,9 +996,9 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada berkas audit per bab baru. Perubahan dicatat di dokumen konsistensi dan peta adegan yang sudah ada.
 
 
-## 58. Pemeriksaan draf revisi Era 2 Bab 8–14
+## 60. Pemeriksaan draf revisi Era 2 Bab 8–14
 
-**Status: struktur dan urutan utama telah diterapkan; audit akhir masih terbuka.** Bagian 50–56 berisi pemeriksaan naskah lama dengan nomor Bab 8–54 dan hanya dipertahankan sebagai arsip riwayat; bagian 57 adalah catatan rencana sebelum penerapan. Semua daftar lama tersebut bukan acuan pemeriksaan aktif. Gunakan bagian 58 untuk draf baru Bab 8–14.
+**Status: struktur dan urutan utama telah diterapkan; audit akhir masih terbuka.** Bagian 15–58 berisi checklist naskah lama Bab 8–54 dan dipertahankan hanya sebagai arsip riwayat. Checklist lama tersebut bukan acuan pemeriksaan aktif. Gunakan bagian 59–60 untuk draf baru Bab 8–14.
 
 - [x] Bab 8 memperlihatkan kebiasaan Qian setelah bebas, memperkenalkan Tang secara wajar, dan mengawali pengajaran resmi Han tanpa pengulangan administrasi.
 - [x] Bab 9 menggabungkan batas tabib, kegagalan latihan berpasangan, konflik praktis dengan Xu, kekalahan terawasi, metode qi dasar, gejala aliran tidak seragam, latihan jangkauan, dan prototipe tiga tahap tanpa nama.
