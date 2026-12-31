@@ -1,6 +1,6 @@
 # Putusan Audit Pembaca atas Struktur Era 2 — Jalan Pedang dan Darah
 
-> **Status diperbarui: struktur dasar masih layak, tetapi prosa aktif Bab 8–54 belum lulus audit ritme.** Putusan lulus di bawah menilai rancangan empat rangkaian, bukan bukti bahwa semua peristiwa tersebut sudah hadir dalam prosa. Audit terbaru menemukan kekalahan Xu Cheng belum ditulis, investigasi peti/pos terlalu panjang, dan latihan berulang. Arahan revisi prosa yang berlaku ada di bagian F `39-peta-urutan-adegan-era2.md`.
+> **Status diperbarui: redesain prosa Era 2 telah diterapkan menjadi draf Bab 8–14 dan lulus sementara pada struktur/ritme internal.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi. Naskah baru belum lulus audit bahasa dan kesinambungan akhir.
 
 ## 1. Putusan
 
@@ -65,3 +65,19 @@ Putusan struktur pada bagian 1–5 **tidak boleh dibaca sebagai kelulusan naskah
 - Misi Song Jue tetap dipertahankan beserta kegagalan parsial dan akibat sosialnya.
 
 **Status produksi sekarang:** peta revisi dan dokumen acuan telah diperbarui. Naskah lama masih berstatus bahan draf; revisi prosa aktual harus mengikuti bagian F dokumen 39. Bab 55 tetap ditahan. Tidak ada target nomor atau jumlah bab baru.
+
+
+## 7. Putusan setelah revisi prosa Bab 8–14
+
+Bagian 6 mencatat masalah naskah lama Bab 8–54 dan kini menjadi catatan historis. Setelah penerapan redesain, statusnya berubah sebagai berikut:
+
+- Kekalahan Xu Cheng telah ditulis sebelum misi Song Jue. Xu unggul melalui dasar, tempo, dan kecepatan; Qian kehilangan pedang dan menerima hasil tanpa kemenangan moral palsu.
+- Metode qi Lingjian dan respons aliran tidak seragam telah dimasukkan melalui pengajaran sah. Tidak ada diagnosis Meridian Tiga Arus.
+- Latihan jangkauan senjata dan prototipe tiga tahap telah dipadatkan. Prototipe belum bernama, belum matang, dan tidak menggantikan kurikulum Lingjian.
+- Misi Song Jue tetap menjadi ujian lapangan utama. Fang memimpin; Qian membantu menghindari serangan awal; kelompok mundur karena kondisi anggota; regu lanjutan menyelamatkan Song; laporan tetap hilang; Song menyatakan kekecewaannya kepada Qian.
+- Kunjungan Yunjin dan uji Pei telah ditulis. Pei mengalahkan Qian melalui penguasaan jarak dan perubahan irama setelah tabib memberi izin latihan terbatas.
+- Simulasi kelompok berakhir tanpa kemenangan bersih karena Qian terlambat memberi isyarat.
+- Akhir Era 2 hanya memberi kelayakan tugas luar terbatas. Qian belum terkenal, belum matang, dan belum bercita-cita menjadi pendekar terkuat.
+- Naskah aktif kini berurutan Bab 8–14. Subplot peti ketiga/Pos Timbang/Pos Beili tidak lagi berada dalam alur aktif.
+
+**Putusan sementara:** Era 2 lulus pada struktur dan ritme draf. Belum ada kelulusan akhir untuk bahasa, kesinambungan detail, atau pengalaman pembaca. Lanjutkan dengan audit baris demi baris dan pembacaan ulang tanpa outline; jangan menambah bab setelah Era 2 sebelum pemeriksaan itu selesai.
