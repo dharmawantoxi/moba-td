@@ -176,7 +176,7 @@ Dengan demikian, pilihan Qian bukan sekadar menyelamatkan orang baik dari orang 
 ## 5. Tahapan Dramatis — Tanpa Nomor Bab
 
 ### Tahapan Dramatis — Rincian Aktif
-Urutan adegan, keputusan, dan akibat konflik Yanshui mengikuti dokumen [Urutan Adegan Era 8](./10-urutan-adegan-era8.md). Rancangan lama yang menggambarkan pertemuan kebetulan, pekerjaan pengawalan, atau Qian membawa Gu Yan keluar telah diganti. Qian menawarkan cara menghadirkan Gu Yan dalam pertukaran demi kepentingannya sendiri; Gu Yan kemudian melarikan diri melalui jalur lain. Qian membunuh seorang penjaga saat melarikan diri, gagal memperoleh identitas resmi dan tanda lintas, serta keluar dengan tuduhan pembunuhan yang memiliki dasar sebagian.
+Rincian tahapan, keputusan, dan akibat konflik Yanshui harus dikembangkan dari subbagian berikutnya dalam dokumen ini setelah posisi Qian dalam roadmap final ditentukan. Rancangan lama yang menggambarkan pertemuan kebetulan, pekerjaan pengawalan, atau Qian membawa Gu Yan keluar hanya bahan historis. Qian menawarkan cara menghadirkan Gu Yan dalam pertukaran demi kepentingannya sendiri; Gu Yan kemudian melarikan diri melalui jalur lain. Qian membunuh seorang penjaga saat melarikan diri, gagal memperoleh identitas resmi dan tanda lintas, serta keluar dengan tuduhan pembunuhan yang memiliki dasar sebagian—semua hasil ini masih harus diuji ulang.
 
 ## 6. Ragam Pertarungan
 
@@ -231,7 +231,7 @@ Jangan memutuskan hal-hal tersebut hanya untuk menutup arc dengan rapi. Pilih be
  
 ---
 
-> **Catatan kesinambungan:** Bagian I menjelaskan mekanisme kultivasi. Untuk konflik Yanshui, Bagian III dan dokumen [Urutan Adegan Era 8](./10-urutan-adegan-era8.md) menggantikan semua uraian awal Bagian II yang bertentangan, termasuk pertemuan kebetulan, pekerjaan pengawalan, dan akhir ketika Qian membawa Gu Yan keluar.
+> **Catatan kesinambungan:** Bagian I dan II adalah bahan historis yang belum disahkan. Rincian konflik Yanshui di dalam dokumen ini adalah kandidat untuk diuji ulang terhadap roadmap global. Jangan anggap hasil, urutan, atau kondisi Qian di dalamnya sebagai kanon.
 
 
 # Bagian III — Uji Mekanisme dan Penguatan Sebab-Akibat
