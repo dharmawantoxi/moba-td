@@ -839,3 +839,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Hasil penyelamatan tidak mengubah misi pertama menjadi keberhasilan penuh. Qian membantu melalui pengamatan awal, tetapi kelompoknya gagal menyelamatkan kurir dan mempertahankan laporan.
 - [ ] Tidak ada teknik bernama baru, kemajuan kultivasi, qi tempur, atau peningkatan status Qian akibat peristiwa ini.
 - [ ] Tidak ada audit per bab baru yang dibuat; penilaian kualitas tetap dapat dilakukan tanpa menambah berkas audit terpisah.
+
+## 50. Pemeriksaan tambahan prosa Era 2 — Bab 46
+
+- [ ] Bab 46 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon final.
+- [ ] Bab dibuka setelah Song Jue ditemukan; tidak mengulang adegan penyelamatan atau pertarungan Pos Batu Lonceng.
+- [ ] Qian dan Tang Mu masih dalam pemulihan. Du Heng hanya mengizinkan mereka berjalan singkat untuk memenuhi panggilan Balai Tugas; tidak ada latihan atau tugas lapangan.
+- [ ] Kepentingan dagang keluarga Tang diperlihatkan melalui penundaan pengiriman, biaya jalan memutar, dan dampaknya pada usaha kecil. Tang memiliki suara serta kepentingan sendiri, bukan sekadar pendamping Qian.
+- [ ] Zhou Shilang meminta klarifikasi yang relevan untuk patroli, bukan mengadakan sidang administratif panjang atau mencari kambing hitam.
+- [ ] Qian membedakan jejak yang benar-benar dilihat dari hal yang tidak diketahui; ia tidak mengarang jenis gerobak, pemilik, atau arah akhir jejak.
+- [ ] Tang memberi keterangan berdasarkan pengamatannya sendiri dan tidak mengaku mengetahui identitas atau rencana para perampas.
+- [ ] Balai Tugas mencatat keberhasilan menemukan Song Jue melalui petunjuk kelompok pertama, tetapi juga mencatat kurir dan laporan bersegel sempat gagal dibawa pulang. Kedua fakta tidak saling menghapus.
+- [ ] Kehilangan laporan tetap menimbulkan dampak lokal: pemeriksaan ulang, patroli tambahan, dan penundaan pengiriman pedagang. Tidak berkembang menjadi konspirasi besar atau bencana yang tidak dirancang.
+- [ ] Keputusan mundur tetap menjadi tanggung jawab Fang sebagai pemimpin; tidak diubah menjadi pelanggaran atau kemenangan tanpa konsekuensi.
+- [ ] Qian tidak memaksa Song Jue memaafkannya, tidak mengklaim telah menyelamatkan kurir, dan tidak memperoleh reputasi atau promosi mendadak.
+- [ ] Belum ada tugas baru yang langsung diberikan. Penugasan berikutnya menunggu pemulihan dan penilaian ulang.
+- [ ] Telapak kanan Qian tetap menjadi batas fisik berkelanjutan; tidak ada pemulihan mendadak, kemajuan kultivasi, qi tempur, atau teknik pribadi baru.
+- [ ] Dialog mengikuti aturan kata ganti dan tingkat hormat dalam Bible; kepada petugas senior digunakan bentuk hormat yang sesuai, sedangkan percakapan akrab Qian–Tang tetap wajar.
+- [ ] Tidak dibuat berkas audit per bab baru; pemeriksaan konsistensi ditambahkan ke dokumen pedoman yang sudah ada.
