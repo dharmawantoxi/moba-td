@@ -262,14 +262,14 @@ Bagian ini mempertahankan keputusan dan rancangan terdahulu sebagai arsip kontek
 8. **Rancangan era pascakejatuhan:** pengembaraan Qian setelah kemungkinan kehilangan dantian. Outline lama telah ditarik dari jalur aktif; rancangan pascadantian tetap bahan historis dan harus diuji ulang.
 9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
 
-Detail Era 1 mengikuti redesain dramatik fleksibel dalam `12-redesain-era1.md`, draf lima bab pembuka dalam `14-uji-prosa-pembuka-era1.md`, dan audit pembaca dalam `15-audit-prosa-era1.md`. Draf terbaru berakhir saat Qian resmi dibebaskan dan diterima sebagai murid luar; versi ini lulus pembacaan internal model sebagai fondasi kerja dan tetap revisable. Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim tidak lagi sesuai dengan premis baru dan tidak termasuk jalur aktif.
+Rancangan Era 1 lama tersimpan dalam dokumen pendukung yang kini berstatus historis. Prosa pembuka telah dihapus. Premis yang masih menjadi fondasi adalah Qian sebagai budak Lingjian sejak kecil, berusia 14 tahun pada awal cerita, dan berusaha memperoleh kebebasan; urutan adegan harus diuji kembali terhadap roadmap global.
 
 
 ### Catatan Historis Era 8 — Tidak Mengikat Roadmap Baru
 
-Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Dantian tetap hancur permanen; Qian tetap bertemu Xie San setelah pelarian; rincian konflik, tokoh, kemampuan, serta sistem pascadantian mengikuti `08-redesain-era8.md`.
+Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Rancangan lama menganggap dantian Qian hancur dan ia bertemu Xie San setelah pelarian. Kedua keputusan itu belum dikunci; seluruh detailnya harus diuji terhadap roadmap global baru.
 
-### Ketentuan Kanon Era 2
+### Catatan Historis Struktur Era 2 — Tidak Mengikat
 
 - Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
 - Ia belajar dasar ilmu pedang Lingjian dan pengendalian tenaga dalam melalui pengajaran sah. Bakat pengamatannya membantu membaca prinsip, pola, jarak, dan irama, tetapi bukan peniruan sempurna secara instan dan tidak menggantikan kekuatan, koordinasi, pengalaman, atau ketahanan tubuh.
@@ -440,7 +440,7 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 
 ### Catatan Historis Era 8 — Outline Lama Tidak Mengikat
 
-Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Dantian Qian tetap hancur permanen; sistem pascadantian mengikuti rancangan kerja dalam `09-sirkulasi-dan-konflik-jianghu.md`.
+Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Penghancuran dantian belum diputuskan. Jika dipilih, sistem pascadantian harus dirancang ulang dan tidak otomatis mengikuti dokumen historis `09-sirkulasi-dan-konflik-jianghu.md`.
 
 ## 18. Calon Konflik Jianghu Pascakeretakan — Sumpah Batu Hitam
 
