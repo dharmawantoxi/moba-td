@@ -1248,7 +1248,7 @@ Song Jue tidak menjawab pertanyaan itu. Matanya tetap tertuju kepada Qian.
 
 Qian mengangguk. “Ya.”
 
-“kamu melihatku di pos.”
+“Kamu melihatku di pos.”
 
 “Ya.”
 
@@ -1284,7 +1284,7 @@ Tidak ada pembelaan yang dapat mengubah kejadian itu. Qian tidak akan mengatakan
 
 Song Jue memejamkan mata sesaat. “Aku tidak tahu apakah aku akan bisa mempercayai orang yang datang menolongku lagi.”
 
-Du Heng melangkah mendekat. “Cukup. kamu perlu beristirahat sebelum luka itu bertambah buruk.”
+Du Heng melangkah mendekat. “Cukup. Kamu perlu beristirahat sebelum luka itu bertambah buruk.”
 
 Song Jue tidak membantah. Tandu kembali bergerak melewati pintu ruang perawatan. Sebelum masuk, ia sempat memandang Qian sekali lagi, tetapi tidak mengatakan apa-apa.
 
