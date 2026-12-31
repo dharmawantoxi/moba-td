@@ -1,6 +1,6 @@
 # Rupa Tokoh: LANGIT KEDUA
 
-> **Status revisable:** rupa dan watak di sini adalah acuan versi kerja, bukan borgol kreatif. Tokoh boleh dikembangkan atau didesain ulang jika karakterisasi, konflik, atau dinamika cerita membutuhkannya. Pertahankan konsistensi hanya setelah versi yang lebih kuat dipilih.
+> **Status revisable:** rupa dan watak di sini adalah acuan visual kerja, bukan penetapan bahwa semua tokoh dan arc lama pasti muncul. Tokoh pendukung yang berasal dari rancangan turnamen, konflik Era 3–8, atau plot lama tetap berstatus kandidat sampai dipilih dalam roadmap global. Jangan menulis tokoh hanya karena profilnya sudah tersedia.
 
 > Panduan visual tertulis untuk tokoh yang telah ditetapkan. Tokoh yang hanya muncul dalam draf Bab 2–9 lama tidak lagi dianggap bagian dari kesinambungan aktif. Tidak ada gambar — rupa setiap tokoh sengaja ditulis sebagai prosa, agar hidup saat dibaca dan menjadi acuan konsisten bagi bab-bab berikutnya.
 >
@@ -26,7 +26,7 @@ Pada akhir Era 1, Qian resmi dibebaskan dan menerima pakaian serta tanda pengena
 
 ### Chen Qian dewasa, nanti
 
-Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas penghancuran dantian menjadi luka permanen setelah pengkhianatan pascaturnamen; pada Bab 322. Ia tidak memulihkan dantian tersebut.
+Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas luka dan kondisi tubuh akibat konflik besar harus mengikuti keputusan final roadmap. Penghancuran dantian belum diputuskan; jangan menggambarkannya sebagai fakta sebelum alur menetapkannya.
 
 ## 2. Xie San / Devan
 
@@ -240,7 +240,9 @@ Perguruan Batu Sela adalah perguruan bela diri kecil di wilayah Qinghe. Pergurua
 Manual ini memuat teknik telapak dan kuda-kuda eksklusif Perguruan Batu Sela. Duan He pernah mempelajari sebagian teknik secara sah ketika menjadi murid senior, tetapi kemudian mencuri naskah fisik dan menjualnya kepada He Shun. Orang luar tidak otomatis berhak mempelajari atau menggunakan teknik tersebut. Qian hanya melihat gerakan yang tampak dan ilustrasi yang dilelang; ia tidak memperoleh manual atau menyalin tekniknya.
 
 
-## Peserta Penting Turnamen Tujuh Sekte
+## Arsip Kandidat Peserta Turnamen Tujuh Sekte
+
+> Profil berikut berasal dari rancangan turnamen lama. Nama, rupa, afiliasi, dan peran mereka tidak menjamin turnamen akan dipakai atau tokoh-tokoh ini akan muncul. Pilih hanya jika turnamen lolos uji fungsi dalam roadmap.
 
 ### Lin Qiaoyin — Paviliun Rantai Luoying
 
