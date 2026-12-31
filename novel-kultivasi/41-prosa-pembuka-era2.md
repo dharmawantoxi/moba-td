@@ -6467,3 +6467,198 @@ Selama ini, ia mengira semakin banyak gerakan yang dapat ia ingat, semakin banya
 Di luar balai, suara pedang kayu beradu terdengar lagi. Qian tidak berhenti untuk menonton. Ia berjalan menuju ruang perawatan, menjaga tangan kanannya tetap dekat tubuh.
 
 Untuk pertama kalinya sejak mulai belajar di bawah pengawasan Han, ia tidak merasa perlu segera mencoba sesuatu yang baru.
+
+
+## Bab 41 — Tugas di Luar Gerbang
+
+Qian baru saja keluar dari ruang perawatan ketika seorang murid pelayan menghampirinya.
+
+“Chen Qian?”
+
+Qian berhenti. “Benar.”
+
+“Pengajar Han meminta kamu datang ke Balai Pengajaran. Sekarang.”
+
+Qian melihat balutan di telapak kanannya. “Apakah ada masalah dengan latihan?”
+
+“Aku tidak diberi tahu. Hanya diminta menyampaikan panggilan.”
+
+Qian mengikuti murid itu melintasi halaman. Ia tidak membawa pedang. Setelah pemeriksaan terakhir, tabib belum mengubah batas latihan: gerakan ringan masih diperbolehkan, tetapi genggaman kuat dan benturan tetap dilarang.
+
+Han Zhenyu menunggunya di ruang samping Balai Pengajaran. Di sana juga ada seorang lelaki tua berjubah hijau tua. Rambutnya telah memutih hampir seluruhnya, tetapi disisir rapi ke belakang. Tubuhnya kurus, bahunya tidak lebar, dan sepasang matanya tampak tenang. Sebuah tongkat kayu hitam bersandar pada sisi kursinya.
+
+Qian mengenal wajah itu. Ia pernah melihatnya dari kejauhan ketika masih menjadi budak, tetapi belum pernah berbicara dengannya.
+
+“Ini Tetua Gu Shouyuan,” kata Han.
+
+Qian memberi hormat. “Salam, Tetua.”
+
+Gu membalas dengan anggukan. “Duduklah.”
+
+Qian tetap berdiri sampai Han memberi isyarat agar ia mengambil tempat di bangku seberang.
+
+Gu membuka catatan tipis di atas meja. “Han menyampaikan bahwa kamu dapat mengingat urutan gerak dengan cepat, tetapi sering membuat kesimpulan sebelum seluruh gerakan terlihat.”
+
+“Benar, Tetua.”
+
+“Apakah kamu setuju dengan penilaian itu?”
+
+“Saya pernah mengira gerak bahu berarti serangan akan diteruskan. Beberapa kali saya salah.”
+
+“Lalu apa yang kamu lakukan setelah menyadari kesalahan?”
+
+“Saya mencoba memperhatikan pijakan dan perpindahan berat tubuh. Namun, saya belum selalu dapat menghubungkannya dengan gerakan berikutnya.”
+
+Gu menutup catatan. “Apa yang kamu lihat dari latihan pedang panjang kemarin?”
+
+Qian menjelaskan urutan kaki belakang, putaran pinggang, dan kembalinya bilah ke garis tengah. Ia berhenti ketika sampai pada bagian yang tidak dapat dipastikannya.
+
+“Saya tidak tahu seberapa besar tenaga yang digunakan. Saya juga belum tahu apakah gerakan itu tetap dapat dilakukan jika lawan menekan lebih keras.”
+
+“Bagus. Setidaknya kamu tahu bagian yang tidak kamu ketahui.”
+
+Gu meminta Han mengambil dua pedang kayu. Han meletakkan keduanya di lantai, lalu menggeser satu pedang dengan ujung kaki hingga bilahnya berubah arah.
+
+“Jelaskan apa yang terjadi,” kata Gu.
+
+“Pedang yang di depan bergeser ke kiri. Ujungnya menjauh dari garis tengah.”
+
+“Apakah orang yang memegangnya kehilangan kendali?”
+
+“Saya tidak bisa memastikan. Tidak ada orang yang memegangnya.”
+
+Gu menatap Han sebentar. “Ia tidak tergesa-gesa mengarang jawaban.”
+
+Han mengangguk. “Tetapi ketika bergerak, tubuhnya belum mampu mengikuti pemahaman itu. Tangan kanannya juga masih membatasi latihan.”
+
+Gu kembali memandang Qian. “Kemampuan mengamati dapat berguna. Namun, di luar halaman latihan, kamu tidak akan selalu mendapat kesempatan melihat gerakan dua kali. Kamu juga tidak akan selalu tahu siapa yang sedang berbohong, siapa yang ketakutan, atau siapa yang sengaja memperlihatkan sesuatu kepadamu.”
+
+“Saya mengerti.”
+
+“Jangan jadikan itu alasan untuk merasa sudah siap. Kamu masih murid luar tingkat rendah. Jika ikut tugas, kamu mengikuti perintah orang yang memimpin. Kamu tidak menentukan jalur, tidak mengejar lawan sendirian, dan tidak meninggalkan rekan karena merasa telah membaca keadaan.”
+
+Qian menunduk. “Saya akan mengikuti perintah.”
+
+Gu tidak langsung mengizinkannya pergi. “Kamu membutuhkan pengalaman di luar halaman, tetapi pengalaman bukan hadiah. Itu juga dapat melukaimu. Han, apakah menurutmu dia bisa mengikuti tugas terbatas?”
+
+“Jika ia tidak ditempatkan sebagai petarung utama dan pemimpinnya memahami batas tangannya, bisa. Ia dapat membantu mengamati jalur serta mencatat temuan. Namun, ia belum pantas diberi tanggung jawab mengambil keputusan kelompok.”
+
+“Pendapat saya sama,” kata Gu.
+
+Gu mengeluarkan selembar surat dari laci. “Balai Tugas menerima laporan dari Jalur Sela Barat. Pos Batu Lonceng tidak mengirim tanda rutin. Kurir bernama Song Jue juga belum kembali. Ia membawa laporan bersegel dari beberapa pedagang tentang pungutan liar dan perampasan muatan.”
+
+Qian memperhatikan surat itu, tetapi tidak mengambilnya.
+
+“Kelompok kecil akan berangkat untuk memeriksa pos dan mencari kurir tersebut,” lanjut Gu. “Fang Jichuan memimpin. Tang Mu dan Zhao Ning ikut. Kamu akan menjadi anggota tambahan untuk pengamatan dan pencatatan. Tugasmu bukan menyelesaikan perkara itu sendiri.”
+
+“Apakah saya harus membawa pedang?”
+
+“Bawa perlengkapan yang ditetapkan pemimpin kelompok. Jangan menganggap izin tugas sebagai izin mengabaikan tabib.”
+
+Han menambahkan, “Jika tanganmu tidak mampu menggenggam senjata dengan aman, kamu tidak menggunakannya. Kamu tetap dapat membantu dengan mata dan kakimu, selama tidak menempatkan diri di depan serangan.”
+
+Qian mengangguk. Ia tidak menyukai gagasan pergi ke tempat yang mungkin memiliki perampas bersenjata, tetapi upah tugas luar cukup untuk membuatnya mempertimbangkan risiko. Pengalaman juga berarti ia tidak harus selamanya bergantung pada latihan yang ditentukan orang lain.
+
+Gu menyerahkan surat itu kepada Han, bukan kepada Qian.
+
+“Baca bersama Fang. Ia yang memegang laporan dan menentukan apa yang perlu dilakukan. Jika keadaan berubah, ikuti perintahnya.”
+
+“Baik, Tetua.”
+
+“Pergilah. Jangan terlambat.”
+
+***
+
+Fang Jichuan menunggu di halaman Balai Tugas. Tubuhnya tegap dengan kulit kecokelatan. Rambutnya diikat tali hitam, dan bekas luka lama membentang di pipi kirinya. Pedang lurus tergantung di pinggang. Ia sedang memeriksa tali pengikat sebuah kantong perlengkapan ketika Han datang bersama Qian.
+
+“Fang,” kata Han, “ini Chen Qian. Ia ikut sebagai pembantu pengamatan dan pencatatan.”
+
+Fang mengukur Qian dari kepala sampai kaki. Tatapannya berhenti pada balutan tangan kanan.
+
+“Dia bisa bertarung?”
+
+“Belum untuk tugas yang memerlukan benturan atau genggaman kuat,” jawab Han. “Ia tidak ditempatkan sebagai petarung utama.”
+
+Fang mengangguk tanpa menyembunyikan ketidakpuasannya. “Kalau begitu, ia tidak boleh berdiri di garis depan.”
+
+“Saya tidak meminta ditempatkan di depan,” kata Qian.
+
+“Bagus. Jangan membuatku harus mengulang perintah ketika keadaan sudah buruk.”
+
+Tang Mu datang dari sisi gerbang sambil membawa kantong kecil. Ia mengenakan pakaian perjalanan sederhana dan mengikat rambutnya lebih rapat daripada biasanya. Zhao Ning menyusul beberapa saat kemudian. Tubuhnya kurus, alis kanannya terbelah oleh bekas luka kecil, dan pedang tugas sederhana terikat di pinggang.
+
+Tang melirik Qian. “Kamu juga ikut?”
+
+“Sebagai pencatat.”
+
+“Setidaknya kita tidak hanya mengulang latihan.”
+
+Zhao Ning tidak ikut menanggapi. Ia memeriksa tali sarung pedangnya, lalu bertanya kepada Fang, “Kapan kita berangkat?”
+
+“Setelah perlengkapan dihitung.”
+
+Fang membuka kantong dan memeriksa air, kain pembalut, tali, serta bekal kering. Ia membagi sebagian kepada Tang dan Zhao Ning, kemudian menyerahkan sebuah papan catatan tipis kepada Qian.
+
+“Kamu mencatat temuan. Jangan menulis dugaan seolah-olah itu fakta. Jika tidak yakin, katakan tidak yakin.”
+
+Qian menerima papan itu dengan tangan kiri. “Saya paham.”
+
+“Dan jangan berjalan terlalu jauh di depan. Kalau melihat sesuatu, beri tahu aku. Jangan bergerak sendiri.”
+
+Fang membentangkan peta jalur di atas meja batu. Jalur Sela Barat menghubungkan tiga dusun dengan Pasar Qingshui. Pos Batu Lonceng berdiri dekat percabangan jalan utama dan alur sungai kering. Menurut laporan, tanda rutin dari pos tidak diterima, sedangkan Song Jue belum kembali setelah membawa surat pedagang.
+
+“Tujuan kita memeriksa pos, menemukan jejak kurir, dan membawa pulang orang serta laporannya,” kata Fang. “Kita tidak mengejar siapa pun tanpa mengetahui keadaan. Jika ada lawan yang lebih kuat, kita mundur dan melapor.”
+
+Tang menunjuk jalur di peta. “Keluarga saya sesekali mengirim barang kecil melewati rute ini. Kalau jalurnya tidak aman, saya perlu tahu sebelum pengiriman berikutnya.”
+
+“Itu urusanmu setelah tugas selesai,” kata Fang. “Di lapangan, kamu mengikuti perintah yang sama.”
+
+Tang menarik tangannya dari peta. “Saya tahu.”
+
+Qian memperhatikan garis jalur, lalu bertanya, “Apakah pos berada di sisi jalan utama atau di atas bukit?”
+
+“Di punggung bukit rendah,” jawab Fang. “Kita harus meninggalkan jalan utama untuk mendekatinya. Jangan menganggap jalur setapak itu aman hanya karena tampak lebih pendek.”
+
+Fang menggulung peta.
+
+Mereka meninggalkan gerbang Lingjian menjelang tengah hari. Qian berjalan di belakang Fang, sementara Tang dan Zhao Ning menjaga jarak di kedua sisi. Ia tidak membawa pedang. Sebilah pisau pendek untuk keperluan perjalanan tersimpan di kantong perlengkapan, tetapi Fang telah mengingatkannya agar tidak menganggap benda itu sebagai pengganti kemampuan bertarung.
+
+Jalan utama masih ramai oleh pedagang kecil dan pengangkut barang. Beberapa gerobak bergerak ke arah Pasar Qingshui. Qian memperhatikan roda, muatan, dan orang-orang yang berhenti di tepi jalan. Ia tidak mencari tanda bahaya pada setiap wajah. Han telah memperingatkannya bahwa pengamatan yang tidak dibatasi dapat berubah menjadi dugaan tanpa dasar.
+
+Menjelang sore, mereka melewati sebuah persimpangan dengan tiang penunjuk yang miring. Salah satu papan arah tampak lebih baru daripada papan lainnya. Qian memperlambat langkah.
+
+“Ada apa?” tanya Fang.
+
+“Papan yang mengarah ke utara tampak lebih baru. Kayunya berbeda.”
+
+Fang melihat sekilas. “Itu bisa berarti papan pernah diganti. Tidak membuktikan ada orang yang mengubah arah.”
+
+Qian mengangguk. Ia tidak menambahkan dugaan.
+
+Beberapa puluh langkah kemudian, mereka menemukan bekas roda kecil di tanah yang lebih lunak di sisi jalan. Jejak itu keluar dari jalan utama, lalu menghilang di antara semak rendah. Qian menunjukkannya kepada Fang.
+
+Fang berjongkok, memeriksa lekukan tanah, lalu melihat ke arah semak.
+
+“Bisa berasal dari gerobak kecil,” katanya. “Kita belum tahu kapan lewat atau siapa yang membawanya.”
+
+“Jejaknya menuju alur sungai,” kata Qian.
+
+“Benar. Kita catat arahnya. Jangan mengikutinya sekarang.”
+
+Fang memberi tanda kepada Zhao Ning agar memperhatikan sisi semak, kemudian mengajak kelompok melanjutkan perjalanan melalui jalur utama. Qian mencatat lokasi, arah, dan keadaan tanah. Ia tidak menulis bahwa jejak itu milik para perampas. Belum ada bukti untuk memastikan.
+
+Ketika matahari mulai turun, mereka melihat punggung bukit tempat Pos Batu Lonceng berdiri. Dari kejauhan, tiang isyarat tampak miring. Tidak ada orang di sekitarnya.
+
+Fang mengangkat tangan, memberi tanda agar kelompok berhenti sebelum mencapai lereng terbuka.
+
+“Kita tidak naik langsung,” katanya. “Periksa sekitar dari sini. Jaga jarak dan jangan membuat suara yang tidak perlu.”
+
+Qian menatap pos itu. Ia dapat melihat bentuk bangunan dan tiang isyarat, tetapi tidak dapat mengetahui siapa yang mungkin berada di balik dindingnya. Ia juga tidak tahu apakah Song Jue masih hidup, apakah laporan telah dirampas, atau apakah orang-orang yang dicari masih berada di sekitar pos.
+
+Untuk pertama kalinya sejak menjadi murid luar, pengamatan yang selama ini ia latih harus digunakan tanpa pengajar yang dapat menghentikan gerakan dan mengulangnya.
+
+Fang bergerak ke sisi kiri lereng. Tang mengikuti dari belakang, sementara Zhao Ning menjaga sisi kanan. Qian tetap pada jarak yang diperintahkan.
+
+Ia menarik napas dan memeriksa tanah di hadapannya.
+
+Tugas mereka baru dimulai.
