@@ -1,6 +1,6 @@
 # Prosa Era 2 — Jalan Pedang dan Darah
 
-> **Status: draf kerja, belum kanon.** Bab pembuka ini menerjemahkan unit awal peta adegan Era 2. Penomoran masih dapat berubah jika bab digabung atau dipecah setelah audit ritme.
+> **Status: draf lama dalam penyusunan ulang, belum kanon dan belum menjadi urutan aktif final.** Audit Bab 8–54 menemukan pengulangan latihan serta subplot investigasi peti/pos yang harus dipadatkan atau dikeluarkan. Gunakan bagian F pada `39-peta-urutan-adegan-era2.md` sebagai arahan revisi. Nomor bab lama hanya penanda bahan; penomoran baru ditetapkan setelah pemadatan. Jangan menulis Bab 55 sebelum rangkaian Era 2 disusun ulang, termasuk kekalahan Xu Cheng dan uji tanding Pei Zhaolin.
 
 ## Bab 8 — Hari Pertama dalam Barisan
 
