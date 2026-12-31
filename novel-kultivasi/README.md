@@ -10,7 +10,6 @@ Pusat kerja perencanaan novel. **Tahap aktif: mematangkan rancangan dan cara pen
 4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam, meridian, dan batas kultivasi.
 5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — perkembangan bela diri Qian tanpa jadwal bab atau teknik wajib.
 6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual; profil tokoh pendukung dari plot lama tetap kandidat sampai dipilih.
-7. **[Sirkulasi dan konflik Jianghu](00-pedoman/09-sirkulasi-dan-konflik-jianghu.md)** — bahan historis pascadantian dan calon konflik Yanshui; belum menjadi alur aktif.
 
 ## Struktur folder
 
@@ -18,7 +17,7 @@ Pusat kerja perencanaan novel. **Tahap aktif: mematangkan rancangan dan cara pen
 - `01-roadmap/` — arsitektur global dan kelak ringkasan bab yang disetujui.
 - `03-naskah/` — sengaja kosong selama tahap perencanaan.
 
-Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Detail yang masih berguna dipertahankan di Bible, roadmap, peta teknik, atau dokumen calon konflik; keputusan lama yang tidak dipilih tidak lagi memenuhi folder kerja.
+Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Detail yang masih berguna dari rancangan lama telah dipindahkan atau diringkas ke Bible, roadmap, sistem kultivasi, dan peta teknik. Dokumen historis yang tidak lagi menjadi acuan aktif telah dikeluarkan dari folder kerja.
 
 ## Status kerja
 
