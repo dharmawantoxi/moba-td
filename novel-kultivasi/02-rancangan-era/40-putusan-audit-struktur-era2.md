@@ -1,6 +1,6 @@
 # Putusan Audit Pembaca atas Struktur Era 2 — Jalan Pedang dan Darah
 
-> **Status diperbarui: redesain prosa Era 2 telah diterapkan menjadi draf Bab 8–14 dan lulus sementara pada struktur/ritme internal.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi. Naskah baru telah melewati audit kesinambungan utama, penyuntingan bahasa terarah, dan pembacaan ulang internal; uji pembaca manusia belum dilakukan dan status draf tetap sementara.
+> **Status diperbarui: draf Era 2 Bab 8–14 lulus sementara pada struktur, ritme, bahasa terarah, kesinambungan utama, dan pembacaan ulang internal. Uji pembaca manusia belum dilakukan.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi. Naskah baru telah melewati audit kesinambungan utama, penyuntingan bahasa terarah, dan pembacaan ulang internal; uji pembaca manusia belum dilakukan dan status draf tetap sementara.
 
 ## 1. Putusan
 
