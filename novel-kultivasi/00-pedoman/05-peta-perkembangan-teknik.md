@@ -263,7 +263,7 @@ Nomor bab di bawah hanya dicantumkan jika sudah memiliki dasar kanon. Untuk Era 
 ### 8.1 Tiga Langkah Pemutus Irama
 
 - **Sumber gagasan:** dasar pedang Lingjian yang dipelajari secara sah, pengalaman duel, dan pengamatan terhadap perubahan respons lawan.
-- **Fondasi:** Era 2 Bab 51–55, berupa rangkaian tiga gerak tanpa nama tetap: perubahan sudut, pancingan respons, dan serangan balasan.
+- **Fondasi:** Era 2, setelah kekalahan Xu Cheng dan sebelum tugas Song Jue (pada draf revisi aktif saat ini tercatat di Bab 9). Qian mulai merangkai keputusan tanpa nama tetap: keluar dari garis serang, mengubah sudut, lalu menyerang hanya jika celah benar-benar terbuka. Rangkaian itu belum stabil, tidak harus dilakukan berurutan, dan dapat gagal jika lawan tidak memberi respons yang diperkirakan.
 - **Prototipe bernama:** Era 3 Bab 110. Qian memberi nama setelah beberapa percobaan, bukan saat pertama kali membayangkan rangkaian.
 - **Pengujian pertama yang menentukan:** Bab 111 memperlihatkan bahwa lawan dapat menolak umpan, menjaga jarak, atau mempertahankan posisi. Teknik gagal jika Qian memaksakan urutan.
 - **Revisi:** Bab 108–109 lebih dahulu memperlihatkan perubahan yang berhasil sekali dan kegagalan ketika lawan tidak merespons sesuai dugaan. Setelah Bab 111, Qian memahami bahwa tiga langkah adalah pilihan taktis, bukan urutan wajib.
