@@ -1,10 +1,12 @@
 # Uji Kelayakan Dramatik Era 1
 
+> **ARSIP RANCANGAN LAMA — BUKAN ACUAN AKTIF.** Seluruh prosa telah dihapus dan roadmap global sedang direkonstruksi. Dokumen ini dipertahankan hanya sebagai bahan ide dan catatan sebab-akibat. Jangan mengikuti perintah penulisan prosa, status era, jumlah unit, atau keputusan plot di dalamnya tanpa mengujinya terhadap roadmap utama yang baru.
+
 > Uji struktur setelah redesain. Fokus: sebab-akibat, motivasi, agensi, logika dunia, eskalasi, dan daya tarik pembaca. Ini bukan audit prosa.
 
 ## 1. Putusan umum
 
-**Rancangan sebab-akibat ini tetap menjadi fondasi, tetapi penilaian prosa lima bab awal bersifat historis.** Prototipe lama telah digantikan oleh draf tujuh bab dalam `18-prosa-revisi-era1.md`. Kualitas versi terbaru dinilai dalam audit 32–34; dokumen ini dipakai untuk memeriksa logika konflik, bukan untuk mengesahkan prosa sebagai final.
+**Rancangan sebab-akibat ini tetap menjadi fondasi, tetapi penilaian prosa lima bab awal bersifat historis.** Prototipe lama telah digantikan oleh draf prosa lama yang telah dihapus. Kualitas versi terbaru dinilai dalam audit 32–34; dokumen ini dipakai untuk memeriksa logika konflik, bukan untuk mengesahkan prosa sebagai final.
 
 Titik yang wajib dijaga:
 - kecelakaan kerja harus konkret;
@@ -144,4 +146,4 @@ Hasil ini tidak berarti semua kalimat final atau draf telah menjadi kanon. Draf 
 
 Putusan kelayakan pada bagian 6–7 di atas hanya berlaku untuk rancangan terdahulu dan prototipe lima bab. Audit yang lebih ketat menemukan bahwa kelayakan sebab-akibat belum cukup menjamin pengalaman pembaca yang kuat. Struktur lama terlalu cepat membawa Qian menuju pembebasan.
 
-Rancangan kerja terbaru kini berada di `16-audit-kritis-dan-redesain-struktural-era1.md` dan `17-peta-urutan-adegan-terperinci-era1.md`. Peta 17 memperjelas tujuan mandiri Deng Shun, tindakan Qian yang memindahkan risiko kepada Deng tanpa izin, akibat hubungan yang retak, perkembangan pengamatan Qian, variasi pengalaman bela diri, dan jalur keputusan sekte. Rancangan ini belum dinyatakan lolos; ia harus diuji melalui penulisan prosa dan pembacaan ulang. Nilai 7,4/10 dari prototipe lima bab tidak berlaku sebagai penilaian struktur baru. Era 2 tetap tertutup.
+Rancangan kerja terbaru kini berada di `16-audit-kritis-dan-redesain-struktural-era1.md` dan `17-peta-urutan-adegan-terperinci-era1.md`. Peta 17 memperjelas tujuan mandiri Deng Shun, tindakan Qian yang memindahkan risiko kepada Deng tanpa izin, akibat hubungan yang retak, perkembangan pengamatan Qian, variasi pengalaman bela diri, dan jalur keputusan sekte. Rancangan ini belum dinyatakan lolos; ia harus diuji melalui penulisan prosa dan pembacaan ulang. Nilai 7,4/10 dari prototipe lima bab tidak berlaku sebagai penilaian struktur baru. Roadmap global, bukan urutan dokumen lama, menentukan kapan tahap berikutnya dikembangkan.
