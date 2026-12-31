@@ -130,3 +130,43 @@ Era 2 **tidak perlu ditulis ulang dari nol**, tetapi memerlukan redesain urutan 
 - Jumlah kata per bab bervariasi. Bab 50–53 relatif pendek, tetapi tidak perlu dipanjangkan demi mengejar angka; yang perlu dinilai adalah fungsi adegan dan apakah perubahan cerita terasa.
 
 Audit ini adalah pembacaan internal model, bukan pengujian pembaca manusia. Semua usulan revisi harus diperiksa terhadap Bible, roadmap, peta adegan, rupa tokoh, serta pedoman konsistensi sebelum diterapkan ke naskah.
+
+
+## 8. Pembacaan ulang setelah redesain prosa Era 2
+
+**Draf yang dinilai:** `41-prosa-pembuka-era2.md`, Bab 8–14 versi revisi. Putusan pada bagian sebelumnya adalah audit terhadap naskah lama Bab 8–54 dan kini menjadi catatan historis, bukan status prosa aktif.
+
+### Putusan pembaca internal
+
+<badge color="success">Lulus sementara — struktur dan ritme</badge>
+
+Era 2 kini **lulus sementara pada tingkat struktur dan ritme draf**. Urutan baru lebih langsung dan memiliki kenaikan dramatik yang jelas: hak belajar → kesalahan latihan → kekalahan Xu → pengalaman qi dan pengamatan → tugas lapangan yang gagal sebagian → akibat bagi Song → uji Pei → simulasi kelompok yang tidak bersih.
+
+### Hal yang membaik
+
+- Pembukaan tidak lagi menghabiskan banyak bab untuk menjelaskan latihan dasar yang sama. Tang, Han, dan kondisi tangan Qian diperkenalkan melalui kejadian yang mengubah keputusan.
+- Xu Cheng akhirnya berfungsi sebagai ukuran kemampuan yang nyata. Kekalahan Qian tidak disamarkan sebagai kemenangan moral. Xu menang melalui dasar, tempo, dan kecepatan yang lebih matang; kelemahan tangan Qian memperberat hasil, tetapi bukan satu-satunya sebab.
+- Pengajaran metode qi Lingjian, respons aliran yang tidak seragam, dan latihan senjata bertangkai panjang kini terintegrasi dengan perkembangan. Tidak ada diagnosis Meridian Tiga Arus atau lonjakan kekuatan.
+- Misi Song Jue menjadi pusat Era 2. Qian membantu menghindari serangan awal, tetapi tidak menyelamatkan kurir. Keputusan mundur terlihat melalui posisi, luka, jumlah lawan, dan komando Fang. Regu lanjutan menemukan Song melalui petunjuk kelompok, sedangkan laporan bersegel tetap hilang.
+- Song Jue menyatakan kekecewaan secara langsung. Qian tidak memaksa Song memahami keputusannya atau memberi pengampunan yang tidak pantas.
+- Yunjin memberi tantangan bela diri eksternal tanpa menjadikan mereka musuh. Pei mengalahkan Qian melalui jarak dan perubahan irama, berbeda dari kemenangan Xu. Simulasi kelompok menambahkan konsekuensi komunikasi, bukan kemenangan bersih.
+- Akhir Era 2 tidak memberi Qian reputasi atau ambisi yang belum pantas. Ia hanya memperoleh kelayakan tugas luar terbatas.
+
+### Sisa kelemahan yang perlu diperiksa
+
+1. Bab 8 dan 9 sedikit di bawah pedoman panjang bab. Jangan menambah adegan pengisi; hanya perluas bila ada interaksi atau akibat yang memang belum cukup terasa.
+2. Bab 11 sedikit di atas 3.000 kata. Ada peluang memangkas pengulangan penjelasan jejak dan posisi tanpa mengurangi kejelasan koreografi.
+3. Bab 12 memuat mundur, perjalanan pulang, laporan, penyelamatan Song, dan pertemuan langsung. Urutannya logis, tetapi perlu audit transisi waktu agar pembaca tidak kehilangan orientasi.
+4. Uji Pei dibatasi oleh kondisi tangan Qian. Pastikan pembaca melihat Pei menang karena jarak dan perubahan irama sebelum cedera memaksa penghentian; cedera tidak boleh menjadi satu-satunya alasan Qian kalah.
+5. Simulasi kelompok harus tetap menonjolkan keterlambatan isyarat sebagai kesalahan Qian yang berakibat pada rekan, bukan sekadar catatan pengajar.
+6. Beberapa dialog dan frasa masih perlu penyuntingan akhir. Audit ritme ini bukan bukti bahwa setiap kalimat sudah matang.
+
+### Putusan akhir tahap ini
+
+- **Struktur Era 2:** lulus sementara.
+- **Ritme dan fungsi adegan:** lulus sementara.
+- **Kesinambungan kanon:** telah diperiksa pada tingkat utama; tetap perlu satu pemeriksaan final.
+- **Bahasa dan penyuntingan baris:** belum lulus; perlu tahap khusus.
+- **Kesiapan melanjutkan bab berikutnya:** ditahan sampai audit bahasa dan pembacaan ulang tanpa outline selesai.
+
+Penilaian ini adalah pembacaan internal model, bukan uji pembaca manusia. Draf belum disebut masterpiece atau kanon final.
