@@ -466,23 +466,7 @@ Tabib mengangguk. “Teruskan sesuai arahan pengajar. Jika rasa hangat berubah m
 
 Qian menerima balutan tipis yang baru. Ia tidak menanyakan kapan tangan itu pulih sepenuhnya.
 
-Saat keluar dari ruang perawatan, seorang murid pelayan menghampirinya.
-
-“Chen Qian?”
-
-Qian berhenti.
-
-“Pengajar Han meminta kamu datang ke Balai Pengajaran besok pagi. Ada urusan yang ingin dibicarakan Tetua Gu.”
-
-Qian menatapnya. “Apakah saya harus membawa sesuatu?”
-
-“Tidak ada pesan lain.”
-
-Murid itu pergi.
-
-Qian berjalan kembali ke asrama. Ia memikirkan uji dengan Xu, aliran hangat yang belum dapat ia kendalikan, dan gerakan tongkat yang berubah arah ketika ia mengira lawan akan menariknya. Semua itu belum memberinya kemampuan untuk menang. Bahkan susunan gerak yang mulai ia pikirkan masih dapat gagal sebelum mencapai tahap terakhir.
-
-Ia tidak tahu apa yang akan ditanyakan Gu. Ia hanya tahu bahwa ia belum memiliki alasan untuk menganggap dirinya siap.
+Qian meninggalkan ruang perawatan dan berjalan kembali ke asrama. Ia belum tahu kapan tangan kanannya pulih sepenuhnya. Ia juga belum memiliki alasan untuk menganggap dirinya siap menghadapi tugas yang lebih berat.
 
 ***
  
