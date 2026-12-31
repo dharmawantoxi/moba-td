@@ -107,30 +107,39 @@ Deng tidak otomatis membela Qian. Ia mempertimbangkan keselamatan dan peluang pi
 
 Ma menggunakan kuasa lokal yang memang dimilikinya untuk menekan Deng—misalnya memperlambat rekomendasi penempatan atau mengubah penugasannya. Ia tidak bisa memerintah Dewan Tetua atau mengendalikan Balai Disiplin sesuka hati.
 
-### E. Tekanan kedua dan jalur masuk Balai Pengajaran
+### E. Akibat langsung dan tanggung jawab Balai Pengajaran
 
-Setelah insiden, Qian masih harus bekerja di lingkungan Balai Pengajaran. Dalam ketegangan yang tersisa, seorang murid luar merendahkan atau mendorong pekerja karena demonstrasi terganggu. Qian bereaksi untuk melindungi diri, bukan menantang duel. Ia membaca perubahan pijakan atau arah tangan lawan dan menghindari sebagian serangan, tetapi gagal mengeksekusi balasan dengan baik karena tubuhnya belum terlatih.
+Setelah insiden, para budak tidak langsung dibebaskan dari pekerjaan. Pekerja yang terluka dibawa untuk mendapat pertolongan, sementara pekerja lain diperintahkan membersihkan area dan memindahkan perlengkapan. Qian tetap diperlakukan sebagai budak yang dianggap melanggar aba-aba. Ia tidak melawan secara fisik; ia hanya berusaha menghindari hukuman yang lebih berat dan mempertahankan penjelasan bahwa bahaya telah terlihat sebelum tebasan dilepaskan.
 
-Han Zhenyu menghentikan benturan itu. Adegan ini singkat, bukan duel terpisah. Han tidak mengangkat Qian sebagai murid khusus; ia melaporkan insiden melalui jalur Balai Pengajaran karena terjadi di area tugasnya dan berkaitan dengan pekerja serta perlengkapan pengajaran.
+Gu Shouyuan datang bukan untuk mencari Qian atau menguji bakat. Sebagai tetua senior Balai Pengajaran, ia harus menghadapi akibat demonstrasi yang berlangsung di bawah tanggung jawab balainya. Ia melihat pekerja terluka, kondisi area, dan perlengkapan yang gagal. Ia mendengar laporan dari penanggung jawab serta orang-orang yang terlibat, tetapi tidak mengubah kunjungan itu menjadi penyelidikan panjang. Yang penting baginya adalah bahwa pekerja dipaksa berada dalam zona berbahaya dan peringatan sebelum demonstrasi tidak ditindaklanjuti.
 
-Laporan insiden demonstrasi tebasan dan benturan singkat tersebut memberi Gu Shouyuan alasan yang wajar untuk memeriksa perkara. Gu terlibat karena perlengkapan demonstrasi rusak dan seorang pekerja terluka, bukan karena ia tiba-tiba mendengar rumor bahwa Qian jenius.
+Gu tidak langsung mengenali bakat bela diri Qian. Ia bahkan belum memiliki alasan untuk menyimpulkan bahwa Qian mampu menjadi pendekar. Perhatian Gu tertuju pada tanggung jawab Balai Pengajaran terhadap orang-orang yang dipakainya sebagai tenaga kerja.
 
-### F. Pemeriksaan terbatas dan penilaian Gu
+### F. Ma, Deng, dan akibat yang tidak selesai
 
-Gu memeriksa rangka sasaran, tali penarik, roda pemandu, dan lintasan bersama penjaga perlengkapan atau orang yang bertanggung jawab atas aset. Ia membandingkan kondisi fisik, catatan pemeliharaan yang tersedia, dan keterangan beberapa orang secara terpisah. Pemeriksaan tidak berkembang menjadi sidang panjang.
+Ma menggunakan kewenangan lokalnya untuk menyalahkan para budak dan menghukum Qian karena meninggalkan posisi saat demonstrasi. Ia juga menekan Deng melalui penugasan dan rekomendasi pemindahan kerja yang berada dalam jangkauannya. Ma tidak menguasai Dewan Tetua atau seluruh Balai Urusan Dalam; tekanan yang ia berikan bersifat langsung dan terbatas pada kehidupan pekerja.
 
-Gu kemudian menguji apa yang benar-benar dapat dilakukan Qian. Ia dapat meminta Qian menjelaskan perubahan beban pada rak atau mengamati gerak sederhana seorang pengajar. Qian mampu menjelaskan sebagian hal yang tampak—perpindahan berat, pijakan, arah bahu, dan ketegangan tali—tetapi tidak dapat mengeksekusi gerakan pendekar itu sebagai teknik bela diri.
+Deng tetap menyampaikan bahwa ia pernah memperingatkan Ma, tetapi tidak menjadikan kesaksiannya pembelaan untuk Qian. Ia marah karena Qian menyebut namanya tanpa persetujuan dan karena kesempatan pindah ke bagian perbaikan perlengkapan kini semakin jauh. Qian tidak dapat memperbaiki keadaan Deng hanya dengan meminta maaf. Hubungan mereka memasuki jarak yang nyata.
 
-Gu melihat ketelitian pengamatan dan kemungkinan untuk belajar, bukan penguasaan bela diri atau kepastian bahwa Qian akan menjadi pendekar besar. Struktur Meridian Tiga Arus tidak dikenali dan tidak diungkap dalam era ini.
+Gu menyampaikan keberatannya terhadap cara Balai Pengajaran menggunakan tenaga budak dan meminta agar tanggung jawab atas insiden tidak dibebankan sepihak kepada para pekerja. Ia tidak memimpin sidang, tidak mengumpulkan petunjuk seperti penyelidik, dan tidak menjatuhkan hukuman kepada Ma. Urusan penilaian Ma diserahkan kepada jalur internal yang memang berwenang. Konsekuensi bagi Ma harus terbatas pada kewenangan yang terbukti disalahgunakan; ia tidak otomatis diusir atau menjadi musuh besar.
 
-### G. Pembebasan dan penerimaan sebagai murid luar
+### G. Penebusan status Qian
 
-Ada dua jalur keputusan yang tidak boleh dicampur:
+Pembebasan Qian tidak didasarkan pada bakat, rasa kasihan sesaat, atau anggapan bahwa satu kecelakaan cukup untuk menghapus perbudakan di Lingjian. Mekanisme yang diusulkan adalah **penebusan status secara individual**: catatan Balai Urusan Dalam menetapkan nilai penebusan seorang budak, dan pihak yang memiliki sumber daya dapat membayar nilai tersebut agar status kepemilikan dilepaskan secara resmi. Mekanisme ini tidak menghapus sistem perbudakan; ia hanya menyediakan jalur legal yang jarang digunakan.
 
-1. **Pembebasan:** Gu mengajukan rekomendasi berdasarkan perkara penyalahgunaan kuasa yang terbukti, cedera pekerja, kerusakan aset, dan kepentingan Lingjian untuk menghentikan masalah konkret. Balai Urusan Dalam memeriksa status Qian; otoritas sekte yang berwenang menyetujui pembebasan individual. Gu memperjuangkan dan memberi suara, tetapi tidak memutuskan sendiri.
-2. **Penerimaan murid luar:** setelah bebas, Qian mengikuti penilaian terpisah. Ia belum memiliki teknik atau qi yang matang. Penilaiannya menguji dasar tubuh, kemampuan mengikuti arahan, ketekunan, dan potensi belajar. Gu dapat menjamin kesempatan serta merekomendasikan pembinaan, tetapi Qian tidak diterima hanya karena satu pengamatan atau belas kasihan.
+Gu memilih menebus Qian karena ia menganggap Balai Pengajaran turut bertanggung jawab atas bahaya yang menimpa para pekerja, dan Qian mengambil risiko untuk menarik seorang pekerja keluar dari lintasan rangka. Gu tidak melihatnya sebagai calon jenius. Ia melihat seorang anak yang dipaksa menanggung akibat dari kelalaian orang dewasa dan tidak memiliki jalan untuk keluar. Keputusan itu adalah tanggung jawab moral pribadi Gu, bukan kebijakan baru Lingjian.
 
-Keputusan pembebasan harus memiliki alasan institusional yang lebih kuat daripada hadiah untuk bakat: perkara menunjukkan penyalahgunaan kuasa yang merugikan pekerja dan aset sekte; mempertahankan status Qian sebagai budak setelah perkara itu justru memperpanjang masalah. Penerimaan murid luar adalah keputusan berikutnya yang memiliki alasan dan penilaian sendiri.
+Gu membayar nilai penebusan dari sumber daya pribadinya melalui pencatatan resmi Balai Urusan Dalam. Pembayaran tersebut mengakhiri status budak Qian; tidak ada utang yang dibebankan kepada Qian, tidak ada kewajiban kerja pribadi kepada Gu, dan tidak ada kontrak pengabdian pengganti. Lingjian menerima pembayaran karena transaksi itu sesuai mekanisme yang berlaku dan tidak mengancam sistem perbudakan secara keseluruhan. Qian menjadi orang bebas, sementara budak lain tetap berada dalam status mereka.
+
+Penebusan ini tetap memerlukan persetujuan administratif dan pencatatan oleh Balai Urusan Dalam. Gu dapat mengajukan serta membiayainya, tetapi tidak dapat mengubah catatan sendiri atau memerintahkan pembebasan sepihak. Jika mekanisme penebusan individual belum dapat diterima sebagai aturan dunia, bagian ini harus direvisi sebelum garis besar bab disahkan.
+
+### H. Penerimaan sebagai murid luar
+
+Pembebasan dan penerimaan sebagai murid luar tetap dua keputusan terpisah. Setelah bebas, Qian mengajukan diri melalui jalur penerimaan tingkat awal. Ia mengikuti penilaian dasar yang berlaku bagi calon murid: kondisi tubuh, kemampuan mengikuti instruksi, ketahanan, dan kesediaan menjalani pendidikan. Ia tidak diuji oleh Gu secara khusus dan tidak memperoleh kelulusan karena satu demonstrasi.
+
+Pengalaman kerja membuat tubuh Qian terbiasa dengan beban dan kelelahan, tetapi ia belum memiliki ilmu pedang, kendali qi, atau teknik resmi. Ia diterima pada tingkat paling awal karena memenuhi persyaratan dasar, bukan karena dianggap luar biasa. Gu hanya memastikan Qian memperoleh kesempatan mengikuti proses yang sah.
+
+Qian menerima status murid luar karena status itu memberinya tempat tinggal, perlindungan, dan akses belajar. Ia tidak memaafkan Lingjian dan tidak menganggap pembebasan sebagai alasan untuk setia kepada sekte.
 
 ## 6. Tokoh dan perubahan posisi mereka
 
@@ -317,47 +326,47 @@ Ma segera menyalahkan para budak yang mengoperasikan rangka. Ia berusaha membing
 
 **Fungsi:** memperlihatkan sifat pragmatis Qian dan menciptakan harga hubungan yang tidak dapat dibatalkan begitu saja.
 
-### Bab 9 — Serat, Besi, dan Kesaksian
+### Bab 9 — Setelah Rangka Itu Jatuh
 
-Pemeriksaan awal dilakukan terhadap rangka sasaran, sisa tali, roda pemandu, bekas gesekan, serta posisi akhir perlengkapan. Keterangan operator lain tidak sepenuhnya seragam karena mereka takut kehilangan jatah atau menerima hukuman. Deng mengakui bahwa ia pernah melaporkan kerusakan, tetapi menegaskan bahwa Qian menyebut namanya tanpa persetujuan. Bukti mulai menunjukkan bahwa masalah tidak semata-mata berasal dari cara pekerja mengoperasikan alat, tetapi belum otomatis menyelesaikan perkara.
+Setelah demonstrasi dihentikan, para pekerja diperintahkan membersihkan area dan memindahkan perlengkapan yang rusak. Pekerja yang terluka dibawa untuk mendapat pertolongan, sementara para budak lain harus kembali bekerja. Qian tidak mendapat pujian karena menyelamatkan seseorang; ia justru dianggap melanggar aba-aba karena meninggalkan tali. Ma memerintahkan agar Qian tetap bekerja dan memperingatkan bahwa hukuman akan menyusul. Qian melihat bahwa keselamatan seorang budak tidak menjadi prioritas setelah bahaya berlalu.
 
-**Fungsi:** mengubah konflik dari tuduhan sepihak menjadi perkara yang dapat diuji, sambil mempertahankan ketidakpastian dan kepentingan saksi.
+**Fungsi:** menunjukkan akibat langsung kecelakaan dan menegaskan bahwa tindakan Qian tidak mengubah statusnya.
 
-### Bab 10 — Benturan di Balai Pengajaran
+### Bab 10 — Hukuman Seorang Budak
 
-Ketegangan setelah demonstrasi merembet ke pekerjaan. Seorang murid luar yang merasa terganggu atau kehilangan muka merendahkan dan mendorong pekerja. Qian bereaksi untuk melindungi diri. Ia membaca perubahan pijakan dan arah tangan lawan sehingga dapat menghindari sebagian serangan, tetapi gagal membalas dengan baik karena tubuh dan keterampilannya belum terlatih. Han Zhenyu menghentikan benturan sebelum berubah menjadi duel panjang, lalu membuat laporan sesuai tanggung jawabnya di area Balai Pengajaran.
+Ma menjatuhkan hukuman kepada Qian karena meninggalkan pos saat demonstrasi. Qian tidak melawan secara fisik karena ia tidak memiliki kemampuan bela diri dan tahu perlawanan terbuka hanya akan memperburuk keadaan. Ia berusaha membatasi kerugian dan tetap mempertahankan bahwa ia bertindak karena rangka bergerak ke arah pekerja. Pekerja lain memiliki reaksi berbeda: ada yang menganggap Qian menyelamatkan nyawa, ada yang menyalahkannya karena tindakannya membuat pengawasan terhadap mereka semakin ketat.
 
-**Fungsi:** memperlihatkan bahwa pengamatan tidak menggantikan kemampuan bertarung dan menyediakan jalur laporan yang wajar kepada Balai Pengajaran.
+**Fungsi:** memperlihatkan ketimpangan kuasa dan batas nyata kemampuan Qian sebagai budak yang belum belajar bela diri.
 
-### Bab 11 — Pemeriksaan Gu Shouyuan
+### Bab 11 — Deng Menanggung Akibatnya
 
-Gu Shouyuan menerima laporan karena demonstrasi Balai Pengajaran berakhir dengan cedera pekerja dan kerusakan perlengkapan. Ia memeriksa kondisi fisik alat bersama pihak yang bertanggung jawab atas aset, lalu membandingkannya dengan catatan pemeliharaan yang memang tersedia serta keterangan saksi secara terpisah. Gu tidak langsung memihak Qian dan tidak mengambil alih kewenangan Balai Urusan Dalam atau Balai Disiplin. Ia menyimpulkan bahwa perkara layak diperiksa lebih lanjut dan meminta penjelasan Qian tentang apa yang ia lihat sebelum tebasan dilepaskan.
+Deng kehilangan peluang untuk dipindahkan ke bagian perbaikan perlengkapan karena Ma menahan rekomendasi dan memberinya penugasan yang lebih berat. Deng tidak menyalahkan Qian atas seluruh masalah, tetapi menegaskan bahwa Qian telah menyeret namanya tanpa meminta izin. Qian mencoba bicara dengannya, namun Deng menolak menyelesaikan persoalan itu dengan percakapan singkat. Keduanya kembali bekerja dengan jarak dan ketidakpercayaan yang belum pulih.
 
-**Fungsi:** memasukkan Gu melalui tanggung jawab institusional dan menjaga proses pemeriksaan tetap masuk akal.
+**Fungsi:** membuat harga keputusan Qian terasa melalui hubungan dan kepentingan Deng, bukan melalui laporan atau sidang.
 
-### Bab 12 — Apa yang Dilihat, Apa yang Tidak Dipahami
+### Bab 12 — Tetua Balai Pengajaran
 
-Gu menguji pengamatan Qian melalui gerakan sederhana atau rekonstruksi posisi pada saat demonstrasi. Qian dapat menjelaskan perubahan pijakan, arah bahu, perpindahan berat, dan ketegangan tali yang ia amati. Namun, ia tidak dapat menjelaskan nama teknik, struktur tenaga dalam, atau mengeksekusi gerakan pendekar tersebut. Gu melihat ketelitian dan potensi belajar, bukan penguasaan atau takdir seorang jenius. Keterangan Qian dibandingkan dengan bukti dan kesaksian, bukan diterima sebagai kebenaran tunggal.
+Gu Shouyuan datang ke lokasi setelah menerima laporan bahwa demonstrasi Balai Pengajaran menyebabkan pekerja terluka dan perlengkapan rusak. Ia datang sebagai tetua yang bertanggung jawab atas balai, bukan untuk mencari bakat. Ia melihat kondisi pekerja, area demonstrasi, dan perlengkapan yang gagal, lalu meminta penanggung jawab menjelaskan mengapa pekerja ditempatkan sedekat itu dengan lintasan berbahaya. Qian bukan pusat kunjungan Gu; ia hanya salah satu budak yang terlibat. Gu tidak menguji, mengangkat, atau menjanjikan apa pun kepadanya.
 
-**Fungsi:** menguji bakat Qian secara terukur dan membatasi pengakuan Gu agar tidak menjadi jalan pintas.
+**Fungsi:** memperkenalkan Gu melalui tanggung jawab institusional tanpa membuatnya menjadi detektif atau pengenal jenius.
 
-### Bab 13 — Harga dari Sebuah Nama
+### Bab 13 — Tanggung Jawab yang Dilempar
 
-Selama pemeriksaan berjalan, Ma berusaha mempertahankan kendali atas pekerja dan menekan Deng melalui penugasan atau rekomendasi pemindahan kerja yang memang berada dalam jangkauannya. Deng tidak mengubah keterangannya demi menyenangkan Qian; ia tetap menyampaikan fakta sekaligus mempertahankan kepentingannya sendiri. Qian menyadari bahwa menyebut nama Deng telah membawa akibat nyata. Ia tidak perlu tiba-tiba meminta maaf secara sentimental, tetapi harus menghadapi jarak dan ketidakpercayaan yang muncul. Bukti dan laporan yang terkumpul memberi dasar bagi otoritas sekte untuk menilai penyalahgunaan kuasa Ma.
+Ma tetap berusaha membebankan kesalahan kepada para budak dan menekan Deng melalui kewenangan lokalnya. Gu menolak agar tanggung jawab Balai Pengajaran dialihkan seluruhnya kepada pekerja yang tidak memiliki kuasa menentukan keselamatan demonstrasi. Ia meminta persoalan penggunaan tenaga budak dan penanganan insiden diteruskan melalui jalur internal yang tepat. Qian tidak menjadi penyelidik dan tidak mengumpulkan bukti; ia hanya menjawab ketika diminta menjelaskan tindakannya. Pemeriksaan atas Ma berlangsung di luar kendali Qian, sementara nasib Deng dan para pekerja belum langsung berubah.
 
-**Fungsi:** memastikan harga pilihan Qian berlangsung dalam tindakan dan hubungan, bukan hanya disebutkan setelah konflik selesai.
+**Fungsi:** memperlihatkan konflik antara tanggung jawab institusi dan penyalahgunaan kuasa lokal tanpa berubah menjadi plot detektif.
 
-### Bab 14 — Kebebasan Bukan Hadiah
+### Bab 14 — Harga Sebuah Kebebasan
 
-Balai Urusan Dalam memeriksa status Qian dan perkara penyalahgunaan kuasa. Gu memperjuangkan rekomendasi pembebasan, tetapi keputusan diambil oleh otoritas sekte yang berwenang. Dasarnya adalah perkara konkret, cedera pekerja, kerusakan aset, dan kepentingan Lingjian menghentikan penyalahgunaan kuasa yang merugikan sekte—bukan hadiah atas bakat Qian. Ma kehilangan sebagian kendali langsung atas pembagian tenaga budak atau perlengkapan dan dipindahkan ke tugas dengan kewenangan lebih rendah. Sistem perbudakan tetap berjalan; pekerja lain tidak otomatis dibebaskan.
+Gu mengetahui bahwa Qian tidak memiliki jalan realistis untuk keluar dari status budak hanya melalui perkara demonstrasi. Ia memilih menggunakan mekanisme penebusan individual yang berlaku di Lingjian: nilai penebusan ditetapkan melalui catatan Balai Urusan Dalam, lalu dibayar oleh pihak yang bersedia menebus. Gu mengajukan penebusan dan membayar nilai yang ditetapkan dari sumber daya pribadinya. Balai Urusan Dalam memproses pencatatan dan mengakhiri status budak Qian secara resmi. Pembayaran itu tidak menjadi utang Qian dan tidak mengikatnya sebagai pelayan pribadi Gu. Gu mengambil keputusan karena merasa bertanggung jawab atas penggunaan tenaga budak dalam kegiatan Balai Pengajaran dan karena Qian telah berusaha menyelamatkan pekerja lain; bukan karena menganggap Qian jenius. Lingjian tetap mempertahankan sistem perbudakan dan budak lain tidak dibebaskan.
 
-**Fungsi:** menyelesaikan konflik status budak dengan konsekuensi institusional yang terbatas dan tidak mengubah Lingjian menjadi sekte yang adil.
+**Fungsi:** memberi dasar konkret bagi pembebasan individual, memisahkan keputusan moral Gu dari kebijakan sekte, dan menjaga agar Qian benar-benar bebas tanpa utang pengganti.
 
-### Bab 15 — Murid Luar
+### Bab 15 — Kesempatan Menjadi Murid
 
-Setelah resmi bebas, Qian menjalani penilaian terpisah untuk menjadi murid luar. Penilaian berfokus pada dasar tubuh, kemampuan mengikuti arahan, ketekunan, dan potensi belajar; ia belum menguasai pedang atau qi. Gu menjamin kesempatan dan merekomendasikan pembinaan, tetapi Qian tetap harus melewati penilaian. Ia diterima sebagai murid luar tingkat awal dan memperoleh tempat tinggal, perlindungan, serta akses ke pendidikan resmi. Qian menerima semua itu karena manfaat dan peluang menentukan hidupnya sendiri, bukan karena memaafkan Lingjian. Deng tetap menjaga jarak, sementara budak lain masih bekerja di bawah sistem yang sama. Era ditutup dengan Qian memasuki Balai Pengajaran sebagai orang bebas yang kini harus belajar dari dasar, menyadari bahwa pengamatan saja tidak cukup untuk bertahan di Jianghu.
+Setelah pembebasannya tercatat, Qian mengajukan diri melalui jalur penerimaan murid tingkat awal. Ia mengikuti penilaian dasar yang berlaku bagi calon murid, bukan ujian khusus yang dibuat Gu untuknya. Pengalaman kerja membuat tubuhnya terbiasa dengan beban dan kelelahan, tetapi ia belum menguasai pedang atau qi. Ia memenuhi persyaratan awal dan diterima sebagai murid luar tingkat paling dasar. Gu hanya memastikan Qian memperoleh kesempatan mengikuti proses yang sah. Qian menerima status itu karena membutuhkan tempat tinggal, perlindungan, dan akses belajar; ia tidak menganggapnya sebagai alasan untuk memaafkan Lingjian. Deng masih menjaga jarak, dan para budak lain tetap bekerja di bawah sistem yang sama.
 
-**Fungsi:** menuntaskan perubahan status Qian dan membuka konflik Era 2: pendidikan resmi, ketimpangan kemampuan, dan hubungan ambivalennya dengan Lingjian.
+**Fungsi:** menyelesaikan perubahan status Qian melalui dua keputusan terpisah dan membuka Era 2 tanpa memberi Qian kemampuan bela diri yang belum diperoleh.
 
 ### Pemeriksaan kesinambungan antarbab
 
