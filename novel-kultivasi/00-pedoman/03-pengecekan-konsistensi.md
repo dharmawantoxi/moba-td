@@ -69,6 +69,7 @@
 
 - Apakah era ini mengubah keadaan, tujuan, hubungan, pengetahuan, atau kekuatan Qian?
 - Apakah konflik utama berbeda secara dramatik dari era sebelumnya?
+- Apakah identitas penulisan era ini jelas—pembukaan, mesin konflik, ritme, variasi adegan, klimaks, dan rasa pembaca—serta berbeda dari era lain?
 - Apakah antagonis dan pihak terkait memiliki tujuan serta sumber daya yang masuk akal?
 - Apakah pembukaan menarik dan konflik segera bergerak?
 - Apakah pertarungan menguji prinsip atau kelemahan yang berbeda?
