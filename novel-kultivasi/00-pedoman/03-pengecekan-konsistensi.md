@@ -84,7 +84,45 @@
 - Apakah konsekuensi era memengaruhi era berikutnya?
 - Apakah era ini benar-benar diperlukan, atau dapat dipadatkan/dihapus?
 
-## 7. Pemeriksaan ringkasan bab
+## 7. Audit wajib anti-pengulangan lintas bab dan era
+
+Audit ini wajib dilakukan sebelum mengusulkan, menyusun, atau merevisi garis besar bab. Jangan mengandalkan ingatan umum atau ringkasan percakapan jika dokumen roadmap dan pedoman sumber dapat diperiksa.
+
+### Prosedur cross-check
+
+1. Baca kembali dokumen Bible dan pedoman yang relevan, lalu periksa garis besar lengkap era sebelumnya yang telah disetujui. Untuk revisi dalam era berjalan, periksa juga seluruh bab sebelumnya dalam era tersebut.
+2. Buat perbandingan terhadap pengalaman terdahulu berdasarkan **mesin konflik, situasi pemicu, peran Qian, pilihan yang diambil, fungsi dramatik, jenis hubungan antartokoh, sumber pengetahuan/keterampilan, hasil, dan konsekuensi**.
+3. Periksa kemiripan bukan hanya pada nama tokoh, lokasi, benda, atau jenis musuh, melainkan terutama pada urutan sebab-akibat dan pengalaman yang diterima pembaca.
+4. Tolak rancangan yang hanya mengganti tempat, tokoh, atau ancaman tetapi mengulang fungsi dan pola peristiwa yang sama. Jangan menyamarkan pengulangan sebagai perkembangan.
+5. Jika sebuah motif atau pengalaman memang perlu diulang, pengulangan itu harus disengaja dan memberi perubahan bermakna pada taruhan, pilihan, posisi kuasa, pemahaman, hubungan, atau hasil. Jelaskan fungsi gema tersebut; jika tidak ada perkembangan baru, hapus atau ganti.
+6. Setelah revisi, periksa lagi kesinambungan bab sebelum dan sesudahnya serta dampaknya terhadap keseluruhan era.
+
+### Pola pengulangan yang harus dihindari
+
+- Qian dikirim dalam tugas berbahaya, mengamati ancaman, memberi peringatan atau menyelamatkan seseorang, mengalami korban/teguran, lalu kembali tanpa perubahan berarti—jika pola ini sudah dipakai, jangan mengulangnya hanya dengan lokasi atau lawan berbeda.
+- Qian menemukan kejanggalan kecil dalam pekerjaan, barang, catatan, atau urusan pengawas lalu menyelesaikannya. Jangan menjadikan administrasi dan pemeriksaan logistik sebagai mesin konflik berulang atau pengganti konflik persilatan.
+- Budak yang lebih tua atau tokoh bawahan kembali menjadi pemberi pelajaran bela diri/tenaga dalam dengan pola hubungan guru-murid yang sama seperti pengalaman Qian di era sebelumnya.
+- Qian menyaksikan jurus, mencoba menirunya, gagal, lalu menyimpulkan bahwa melihat tidak sama dengan mampu melakukan—prinsip ini boleh menjadi fondasi bakatnya, tetapi jangan terus diulang sebagai konflik bab tanpa tantangan dan hasil baru.
+- Qian menyelamatkan seseorang, lalu orang itu menyangkal, mengkhianati, tidak berterima kasih, atau membuat Qian dihukum. Jangan menggunakan variasi pengkhianatan kecil sebagai jalan pintas untuk membangun sifat antihero.
+- Perubahan status, rekomendasi, atau kesempatan belajar yang terus-menerus dipicu oleh satu insiden kecil dan pengakuan tokoh berwenang. Perubahan besar harus memiliki sebab, proses, taruhan, dan akumulasi yang layak.
+
+Daftar ini adalah contoh pola yang pernah muncul dalam rancangan Langit Kedua, bukan daftar tertutup. Pola lain yang secara dramatik mengulang pengalaman terdahulu juga harus ditolak.
+
+### Gerbang kelulusan audit
+
+Sebelum rancangan dikirim kepada pengguna, pastikan:
+- setiap bab memberi pengalaman, konflik, pilihan, informasi, hubungan, atau konsekuensi yang berbeda dan diperlukan;
+- tidak ada dua bab yang hanya berbeda lokasi/tokoh tetapi menjalankan fungsi dramatik yang sama;
+- perkembangan Qian tidak berputar pada demonstrasi bakat observasi yang sama;
+- pengalaman Era 1 tidak didaur ulang di Era 2 tanpa alasan tematik dan perkembangan yang jelas;
+- variasi adegan mencakup kebutuhan cerita yang sesungguhnya—misalnya pertarungan, persaingan, intrik, penyelidikan, perjalanan, hubungan, kegagalan, keputusan moral, atau konsekuensi—bukan sekadar mengganti jenis penugasan;
+- jika sebuah bab tidak lolos, bab tersebut harus dirancang ulang, digabung, dipindahkan, atau dihapus sebelum rancangan dikirim.
+
+Jika pengguna meminta rancangan beberapa bab sekaligus, kirim sebagai satu rangkaian yang telah diaudit, bukan meminta persetujuan satu bab demi satu bab kecuali pengguna secara eksplisit meminta proses per bab.
+
+---
+
+## 8. Pemeriksaan ringkasan bab
 
 Setiap ringkasan bab harus menjelaskan:
 1. Fungsi bab dalam keseluruhan era.
@@ -98,7 +136,7 @@ Setiap ringkasan bab harus menjelaskan:
 
 Jangan membuat bab hanya untuk memenuhi jumlah. Bab boleh digabung, dipecah, dipindah, atau dihapus jika ritmenya lebih kuat.
 
-## 8. Gerbang sebelum prosa
+## 9. Gerbang sebelum prosa
 
 Prosa baru boleh dimulai setelah:
 - seluruh perjalanan dari pembukaan hingga ending telah dirancang dalam dokumen era yang terpisah;
