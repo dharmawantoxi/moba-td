@@ -1,10 +1,12 @@
 # Urutan Adegan Era 8 — Langit Kedua
 
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa yang dinilai dalam dokumen ini telah dihapus. Roadmap global sedang direkonstruksi; semua nomor bab, status kelulusan, urutan adegan, dan keputusan plot di sini hanya catatan proses lama. Jangan gunakan sebagai instruksi penulisan atau sebagai penetapan kanon baru.
+
 > **Status:** rancangan urutan dramatik yang dapat direvisi. Ini bukan outline bab dan tidak menetapkan panjang arc, nomor bab, atau jadwal kenaikan kultivasi. Setiap adegan hanya dipertahankan jika mengubah keadaan, hubungan, informasi, atau risiko.
 
 ## A. Prinsip penyusunan
 
-Era 8 dimulai setelah Qian bertemu Xie San pada Bab 330. Dantian Qian telah hancur permanen. Xie San hanya menghentikan pendarahan dan memberi petunjuk terbatas; ia bukan tabib yang memulihkan dantian atau guru yang langsung memberikan metode baru.
+Rancangan ini dahulu dimulai setelah Qian bertemu Xie San dan kehilangan dantian. Kedua keputusan tersebut belum dikunci dalam roadmap baru. Xie San hanya menghentikan pendarahan dan memberi petunjuk terbatas; ia bukan tabib yang memulihkan dantian atau guru yang langsung memberikan metode baru.
 
 Urutan dramatik awal terdiri dari:
 1. akibat langsung pelarian dan keputusan Qian untuk tidak kembali ke Lingjian;
