@@ -8173,3 +8173,119 @@ Hari itu ia hanya berhasil menyelesaikan satu gerakan dasar dengan kendali yang 
 Namun, untuk pertama kalinya sejak cedera itu, ia dapat merasakan hubungan antara pijakan dan lintasan bilah tanpa harus menutupi kelemahan tangannya dengan genggaman yang dipaksakan.
 
 Itu bukan kemenangan. Hanya satu bagian kecil dari dasar yang masih harus ia bangun.
+
+## Bab 52 — Halaman yang Kembali Ramai
+
+Rombongan Yunjin meninggalkan Lingjian pada pagi yang cerah. Para murid yang bertugas mengantar berdiri di sisi gerbang dalam, sementara beberapa pengajar bertukar salam dengan Shen Lanyue sebelum kereta dan para penunggang bergerak menuruni jalan.
+
+Pei Zhaolin berada di antara murid-murid tamu. Sebelum melewati gerbang, ia menoleh ke arah halaman tempat Qian berdiri bersama Han Zhenyu. Ia memberi hormat singkat. Qian membalasnya tanpa mendekat.
+
+Tidak ada janji untuk bertanding. Kunjungan itu selesai sesuai jadwal, dan masing-masing kembali pada urusannya.
+
+Setelah rombongan menghilang di tikungan jalan, halaman depan perlahan kosong. Para murid Lingjian yang sebelumnya menjadi penonton kembali ke tempat latihan. Suara pedang kayu beradu terdengar lagi dari aula, disusul perintah para pengajar.
+
+Qian tidak langsung bergabung. Han telah menyampaikan bahwa ia harus mengikuti jadwal latihan pribadi dan tidak boleh memasuki latihan berpasangan sebelum mendapat izin baru dari Du Heng.
+
+“Mulai hari ini, kamu kembali mengikuti kegiatan murid luar yang tidak membebani tangan,” kata Han. “Kamu boleh hadir dalam pelajaran teori, pengamatan gerak, dan latihan pijakan yang sudah diizinkan. Untuk pedang, kita mengikuti batas tabib.”
+
+“Saya mengerti, Guru.”
+
+“Jangan menganggap semua kegiatan harus kamu ikuti. Jika ada latihan yang berisiko membuat tanganmu terbentur, kamu menepi dan melapor.”
+
+Qian mengangguk.
+
+***
+
+Di aula pengajaran, beberapa murid luar sedang memeriksa catatan gerak dari pelajaran sebelumnya. Tang Mu duduk di bangku dekat jendela. Bahunya sudah pulih cukup baik untuk menulis dan mengangkat benda ringan, meskipun ia belum diperbolehkan mengikuti latihan yang membutuhkan benturan.
+
+Tang menggeser satu bangku kosong ketika melihat Qian masuk.
+
+“Di sini.”
+
+Qian duduk. Di hadapan mereka terdapat lembaran yang menggambarkan posisi awal dan akhir dari beberapa gerak pengantar Tiga Belas Tebasan Dasar. Han meminta murid-murid menjelaskan hubungan antara pijakan dan arah bilah, bukan menghafal urutan gerak semata.
+
+Seorang murid di bangku depan menjelaskan bahwa langkah maju selalu membuat tebasan lebih kuat. Han yang berdiri di dekat papan segera mengoreksinya.
+
+“Tidak selalu. Jika berat tubuh sudah terlalu jauh ke depan, langkah tambahan justru merusak keseimbangan. Kekuatan bukan hanya soal seberapa jauh tubuh bergerak.”
+
+Qian memperhatikan gambar di lembarannya. Ia mengingat kesalahan sendiri ketika bahu bergerak mendahului kaki. Ia menuliskan catatan singkat di tepi kertas, menggunakan tangan kiri agar pangkal ibu jari kanan tidak tertekan.
+
+Tang melirik catatannya. “Kamu menulis dengan tangan kiri sekarang?”
+
+“Tangan kanan belum nyaman untuk menahan kuas lama-lama.”
+
+Tang mengangguk. “Saya pernah mencoba menulis dengan tangan kiri ketika pergelangan saya terkilir. Tulisan saya hampir tidak terbaca.”
+
+“Tulisan saya juga tidak lebih baik.”
+
+Tang tersenyum kecil. “Setidaknya kamu tidak perlu menyerahkannya kepada pengajar.”
+
+Percakapan mereka berhenti ketika Han meminta semua murid memperhatikan penjelasan berikutnya. Tang kembali mencatat. Ia tidak selalu memahami hubungan antara perubahan pijakan dan lintasan bilah, tetapi ia dapat mengenali kapan penjelasan itu berkaitan dengan kesalahan yang pernah mereka lihat dalam latihan.
+
+Ketika pelajaran selesai, Tang menyimpan catatannya dan bertanya apakah Qian akan kembali ke halaman latihan.
+
+“Saya harus menemui Han untuk jadwal berikutnya.”
+
+“Saya akan ke Balai Urusan Dalam. Ada kiriman kecil dari keluarga yang harus saya pastikan sudah dicatat. Setelah itu mungkin saya kembali ke aula.”
+
+Qian tidak bertanya lebih jauh. Tang memiliki urusan sendiri di luar latihan, dan ia tidak perlu selalu menjelaskan semuanya.
+
+***
+
+Han menunggu Qian di sisi halaman yang teduh. Ia tidak membawa pedang. Sebagai gantinya, ia menyiapkan beberapa penanda kayu yang diletakkan pada jarak berbeda.
+
+“Tabib belum memberi izin untuk latihan dengan senjata bersama orang lain,” katanya. “Hari ini kita melatih pijakan dan perubahan arah. Tidak ada lompatan, putaran mendadak, atau gerakan yang memaksa tangan kanan menjadi tumpuan.”
+
+Qian berdiri di titik awal. Han menunjuk penanda pertama, lalu penanda kedua yang terletak sedikit menyamping.
+
+“Berjalan ke sana. Ketika mencapai penanda pertama, ubah arah tanpa memperlebar langkah.”
+
+Qian melangkah. Pada percobaan awal, ia menggeser kaki terlalu jauh ke samping. Pinggangnya tidak sakit, tetapi tubuhnya kehilangan garis keseimbangan.
+
+“Ulangi. Jangan mengejar penanda dengan seluruh tubuh.”
+
+Qian kembali ke titik awal. Kali ini ia memperpendek langkah dan memindahkan berat tubuh sebelum mengubah arah. Gerakannya lebih terkendali, meskipun masih lambat.
+
+Han mengubah posisi salah satu penanda. “Sekarang jangan mengandalkan jarak yang sama. Lihat posisi kaki dan sesuaikan langkahmu.”
+
+Qian sempat bergerak terlalu cepat ketika mengira penanda kedua berada di tempat semula. Ia segera menghentikan langkah dan memperbaiki posisi.
+
+“Lebih baik berhenti daripada memaksakan langkah yang salah,” kata Han. “Namun, jangan selalu berhenti setelah membuat kesalahan. Kenali bagian yang masih dapat kamu koreksi tanpa membahayakan tubuh.”
+
+Qian mencoba lagi. Kali ini ia berhasil mengubah arah dengan langkah pendek, menjaga bahu tetap sejajar, dan tidak membebani tangan kanan. Han mengakhiri latihan setelah beberapa pengulangan terbatas.
+
+“Cukup. Besok kita tidak harus melakukan hal yang sama. Saya akan menyesuaikan latihan dengan hasil pemeriksaan tabib.”
+
+Qian mengangguk. Ia tidak meminta tambahan latihan.
+
+***
+
+Saat keluar dari halaman, Qian melihat Tang sedang berbicara dengan seorang murid luar lain di dekat lorong. Murid itu membawa dua gulung kain pembungkus barang. Tang memperkenalkan mereka secara singkat.
+
+“Ini Luo Peng. Ia sering membantu mencatat barang yang masuk untuk kebutuhan aula.”
+
+Luo Peng bertubuh sedang dengan rambut dipotong pendek. Ia mengangguk kepada Qian, lalu kembali memeriksa daftar di tangannya.
+
+“Barang keluarga saya sudah diterima,” kata Tang. “Saya hanya perlu memastikan jumlahnya cocok dengan catatan.”
+
+“Kalau ada selisih, laporkan kepada petugas balai,” jawab Luo. “Jangan mengubah catatan sendiri.”
+
+Tang mengangguk. Ia lalu berpamitan kepada Luo dan berjalan bersama Qian sampai persimpangan lorong.
+
+“Kamu akan terus berlatih sendiri?” tanya Tang.
+
+“Untuk sementara.”
+
+“Kalau begitu, saya mungkin akan lebih sering berada di aula. Bahu saya sudah membaik, tetapi Han belum mengizinkan latihan berat.”
+
+Mereka berpisah di persimpangan. Tang menuju tempat penyimpanan catatan, sedangkan Qian berjalan ke ruang perawatan untuk melaporkan kondisi tangannya setelah latihan pijakan.
+
+Du Heng memeriksa pangkal ibu jari dan mendengarkan laporan Qian. Tidak ada nyeri baru, tetapi tabib itu tetap meminta agar latihan pedang tidak ditambah sebelum pemeriksaan berikutnya.
+
+“Gerakan tanpa senjata boleh dilanjutkan sesuai arahan Han,” katanya. “Untuk pedang, tetap satu rangkaian pendek seperti sebelumnya. Jangan menambah jumlahnya sendiri.”
+
+Qian menerima petunjuk itu.
+
+Halaman Lingjian kembali ramai setelah kunjungan Yunjin berakhir. Murid-murid kembali berlatih, para pengajar kembali memberi pelajaran, dan urusan sekte berjalan seperti biasa. Qian belum dapat mengikuti semuanya. Namun, ia tidak lagi hanya menunggu di ruang perawatan.
+
+Ia mulai menemukan tempatnya kembali di antara kegiatan murid luar, meskipun ruang geraknya masih dibatasi oleh cedera dan kemampuan yang belum matang.
