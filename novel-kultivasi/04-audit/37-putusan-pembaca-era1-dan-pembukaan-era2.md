@@ -41,3 +41,32 @@ Itu adalah dorongan cerita yang cukup kuat untuk membuka babak berikutnya.
 - Pembukaan Era 2 bukan izin untuk langsung menulis prosa. Outline lama harus diperiksa terhadap naskah Era 1 yang benar-benar berakhir pada penerimaan Qian sebagai murid luar tingkat rendah.
 - Tidak ada kewajiban mempertahankan nomor bab 36–75 atau jumlah bab 40. Urutan dan panjang Era 2 harus ditentukan oleh kebutuhan perkembangan, sebab-akibat, dan pengalaman pembaca.
 - Jangan memajukan perkembangan kultivasi, teknik pribadi, atau reputasi Qian melebihi yang sudah dibangun secara sah.
+
+
+## 6. Audit ulang ritme Era 1 — Bab 1–7
+
+**Status audit ulang: fondasi kuat, tetapi belum efisien sepenuhnya.** Putusan lama bahwa Era 1 layak dibaca tetap berlaku; namun pembacaan ulang dengan fokus khusus pada tempo menemukan beberapa bagian yang perlu dipadatkan. Kelulusan sebelumnya terlalu cepat menyimpulkan bahwa pola pemeriksaan sudah aman.
+
+### Putusan per bab
+
+| Bab | Fungsi utama | Putusan ritme | Tindakan yang disarankan |
+|---|---|---|---|
+| 1 — Jatah, Beban, dan Pedang | Memperkenalkan kehidupan budak, Qian, Deng, Ma Zhen, serta kecelakaan kereta | Kuat dan langsung memiliki taruhan. Adegan tebasan jarak jauh memberi janji genre yang tepat. | Pertahankan. Rapikan sedikit pengulangan pengamatan saat pengangkutan; jangan mengurangi kecelakaan sebagai pemicu utama. |
+| 2 — Nama dan Serat yang Disisihkan | Perawatan, pencatatan kerusakan, dan keputusan Qian menyebut Deng | Dramatis dan penting bagi watak antihero Qian. Namun terlalu banyak urusan administrasi dan percakapan penjelas menumpuk setelah insiden Bab 1. | Padatkan wawancara awal; pertahankan keputusan Qian menyebut Deng dan konfrontasi pribadi mereka. |
+| 3 — Tanda Merah dan Tongkat Hitam | Menemukan bukti tanda tali, tekanan Ma Zhen, dan pemukulan | Memiliki eskalasi yang kuat, tetapi penyelidikan tanda tali mengulang sebagian informasi Bab 2. Adegan pemukulan penting karena membuat ancaman menjadi personal. | Gabungkan penemuan/pemeriksaan tanda tali dengan satu adegan yang paling efektif. Pertahankan pemukulan, tetapi jangan mengulang seluruh perdebatan kecelakaan. |
+| 4 — Pijakan dan Halaman yang Belum Siap | Pemeriksaan saksi, pemulihan, dan bentrokan dengan murid luar | Ada dua fungsi penting: menunjukkan dasar pijakan Deng dan memperluas kekerasan ke lingkungan murid. Namun bagian pemeriksaan saksi mengulang proses Bab 2–3. | Pangkas pemeriksaan ulang. Pertahankan bentrokan halaman karena menghubungkan konflik pekerja dengan Balai Pengajaran, tetapi pastikan alasan penugasan Qian dan Deng di sana terasa wajar. |
+| 5 — Laporan dari Halaman dan Dua Gerak | Gu menerima laporan, meminta keterangan, dan menguji pengamatan Qian | Pengujian observasi efektif dan memberi bukti awal bakat Qian. Namun pertemuan Gu mengulang cukup banyak fakta yang sudah diketahui pembaca dan petugas. | Satukan laporan dan pemeriksaan menjadi transisi lebih singkat; fokuskan ruang pada tes pengamatan, termasuk kesalahan Qian. |
+| 6 — Kesaksian dan Harga Tenaga Kerja | Kesaksian Deng, pemeriksaan lanjutan, dan pengajuan pembebasan | Konsekuensi moral Deng sangat baik. Namun pengulangan keterangan tali, ganjal, dan perintah Ma Zhen dalam beberapa sesi membuat konflik terasa seperti berputar di tempat. | Pangkas pengulangan kesaksian dan ringkas hasil pemeriksaan. Pertahankan pilihan Deng bersaksi dengan syarat ia menyampaikan fakta, bukan membela Qian. |
+| 7 — Keputusan dan Hak untuk Memulai | Keputusan Dewan dan penilaian penerimaan murid | Penutup emosionalnya tepat. Namun argumen pembebasan dan penjelasan bahwa pembebasan berbeda dari penerimaan murid sudah disampaikan beberapa kali. Penilaian dasar juga panjang untuk hasil yang sudah dapat diperkirakan. | Padatkan debat Dewan dan pengulangan syarat. Pertahankan pemisahan keputusan pembebasan dan penerimaan murid, serta akhir yang memberi Qian hak belajar tanpa kemenangan besar. |
+
+### Masalah lintas bab
+
+1. **Terlalu banyak pengulangan prosedural.** Pembaca beberapa kali mendengar ulang kondisi tali, pilihan ganjal, perintah Ma Zhen, dan alasan Qian menyebut Deng. Informasi itu penting, tetapi cukup dibuktikan sekali secara utuh, lalu adegan berikutnya harus membawa akibat atau keputusan baru.
+2. **Puncak konflik terlalu rapat.** Kecelakaan kereta, pemukulan oleh Ma Zhen, lalu bentrokan dengan murid luar memberi tiga eskalasi dalam rentang pendek. Ketiganya punya fungsi, tetapi bentrokan kedua harus terasa sebagai akibat organik keterlambatan perlengkapan, bukan konflik tambahan yang sengaja diciptakan untuk menarik perhatian Gu.
+3. **Bakat Qian diperkenalkan secara tepat, tetapi penjelasan tentang keterbatasannya kadang diulang.** Satu kesalahan nyata dalam pengamatan lebih kuat daripada beberapa dialog yang kembali menyatakan bahwa Qian belum memahami teknik.
+4. **Deng adalah kekuatan emosional Era 1.** Konflik Qian yang memakai nama Deng tanpa izin dan pilihan Deng untuk bersaksi dengan keterangan yang tidak menguntungkan Qian harus dipertahankan. Jangan memangkasnya demi mempercepat cerita.
+5. **Penutup Era 1 berfungsi baik.** Qian memperoleh kebebasan dan akses belajar, bukan kekuatan atau pengakuan. Tidak perlu menambah pertarungan atau hadiah sebelum Era 2.
+
+### Keputusan revisi Era 1
+
+Era 1 tidak perlu dibongkar dari nol. Rekomendasi adalah **revisi pemadatan terarah**, terutama pada Bab 2–6 dan sebagian dialog Dewan pada Bab 7. Targetnya menghapus pengulangan prosedural, bukan menghilangkan sebab-akibat, pilihan moral, konsekuensi fisik, atau unsur bela diri fantasi. Tidak ada perubahan kanon yang disahkan oleh audit ini; semua usulan masih menunggu hasil audit keseluruhan sebelum naskah diedit.
