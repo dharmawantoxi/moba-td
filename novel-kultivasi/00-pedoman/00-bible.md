@@ -268,15 +268,18 @@ Outline terperinci Era 8 Bab 331–450 yang sebelumnya menetapkan pembentukan si
 ### Ketentuan Kanon Era 2
 
 - Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
-- Ia harus belajar dasar ilmu pedang Lingjian dan pengendalian tenaga dalam. Bakat pengamatannya terlihat dari kemampuan membaca prinsip, pola, jarak, irama, dan celah; bukan peniruan sempurna secara instan.
-- Kekalahan resmi pada Bab 44 merupakan bagian penting perkembangan. Pemahaman Qian belum dapat menggantikan kecepatan, kekuatan, kendali qi, dan pengalaman.
-- Rangkaian tiga langkah yang mulai terbentuk pada Bab 54 adalah pola percobaan pribadi: langkah menyamping, perubahan sudut, dan serangan balasan. Pola ini bukan teknik rahasia, bukan jurus matang, dan dapat dibaca atau dipatahkan lawan.
-- Pada misi pertama di luar sekte, Qian mengalami pertarungan yang tidak mengikuti aturan latihan. Ia mengambil keputusan pragmatis untuk mengamankan bahan dan jalur mundur ketika seorang anggota rombongan tertinggal. Keputusan itu menimbulkan pertentangan dan memperlihatkan sisi antihero-nya.
-- Qian mulai dikenal oleh sebagian pendekar luar, tetapi belum menjadi nama besar Jianghu. Pada akhir Bab 75 ia baru masuk daftar awal calon peserta Turnamen Tujuh Sekte, bukan wakil resmi Lingjian.
-- Pengajar Balai Pengajaran harus tegas dan adil; rival murid luar arogan dan memiliki hubungan keluarga dengan lingkungan sekte; seorang murid luar lain memperlakukannya dengan wajar tanpa langsung menjadi sahabat; murid tamu dari sekte lain membuka kontak eksternal. Nama dan rupa mereka telah dikunci dalam panduan tokoh.
-- Gu Shouyuan tidak menjadi penyelesai semua masalah Qian. Luo Tian belum memperhatikan Qian secara pribadi pada Era 2, Era 3, atau Era 4; perhatian pribadinya baru muncul setelah Qian mengalahkan Shen Qingyuan di final Era 5.
-- Jangan memaksakan kenaikan lapis kultivasi. Perkembangan Era 2 berfokus pada penguasaan dasar pedang, kendali qi, ketepatan langkah, kemampuan bertarung, dan pengalaman.
-
+- Ia belajar dasar ilmu pedang Lingjian dan pengendalian tenaga dalam melalui pengajaran sah. Bakat pengamatannya membantu membaca prinsip, pola, jarak, dan irama, tetapi bukan peniruan sempurna secara instan dan tidak menggantikan kekuatan, koordinasi, pengalaman, atau ketahanan tubuh.
+- Sebelum tugas lapangan pertama, Qian harus mengalami kekalahan terawasi yang tegas dari Xu Cheng. Alasannya harus lahir dari kepentingan praktis Qian dan konflik latihan yang masuk akal, bukan duel kehormatan atau aturan duel yang dibuat-buat. Tidak ada nomor bab tetap.
+- Metode kultivasi Lingjian menunjukkan respons yang tidak seragam pada tubuh Qian. Pengajar menganggap kendalinya belum matang; belum seorang pun mengenali Jaringan Meridian Tiga Arus. Qian tidak boleh mengubah metode resmi sesuka hati.
+- Qian mulai menyusun prototipe rangkaian perubahan garis serang, sudut/tempo, dan serangan balasan. Ini bukan jurus matang, bukan teknik rahasia, belum memiliki nama pada Era 2, dan dapat gagal ketika lawan tidak memberi respons yang ia harapkan.
+- Tugas lapangan pertama Era 2 adalah pemeriksaan Pos Batu Lonceng dan pencarian Song Jue, kurir yang membawa laporan bersegel tentang pungutan liar serta perampasan muatan. Fang Jichuan memimpin kelompok; Tang Mu ikut karena kepentingan dagang keluarganya pada jalur itu. Qian adalah anggota tingkat rendah, bukan pemimpin.
+- Pengamatan Qian membantu kelompok menghindari serangan pertama, tetapi serangan berikutnya melukai Tang dan Zhao Ning. Kelompok mundur atas keputusan Fang; Qian memilih membantu rekan yang terluka daripada mengejar Song Jue. Ini keputusan taktis yang masuk akal tetapi tetap meninggalkan kurir dan laporan.
+- Regu lanjutan dari pos penjagaan terdekat menyelamatkan Song Jue dengan mengikuti jejak yang dilaporkan Fang dan Qian. Para perampas utama lolos membawa laporan. Song hidup tetapi kecewa kepada Qian; ia dapat memahami alasan mundur tanpa harus memaafkan atau memusuhinya.
+- Tidak ada subplot investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili yang berdiri sendiri dalam susunan Era 2 revisi. Informasi jalur yang diperlukan boleh muncul singkat sebagai konteks, tetapi tidak boleh menambah rangkaian administrasi panjang atau konspirasi baru.
+- Kunjungan Sekte Yunjin adalah pertukaran terbatas yang wajar, bukan permusuhan turun-temurun. Pei Zhaolin melihat sendiri pengamatan Qian dalam demonstrasi, lalu menguji Qian setelah izin tabib memungkinkan. Pei mengalahkan Qian melalui penguasaan jarak dan perubahan irama; kekalahan ini berbeda dari kekalahan Xu.
+- Pada akhir Era 2, Qian memiliki dasar resmi pedang Lingjian, kendali qi awal, pengalaman lapangan yang berakhir dengan kegagalan sebagian, dan prototipe rangkaian gerak yang belum matang. Ia belum menjadi nama besar Jianghu, belum masuk daftar awal Turnamen Tujuh Sekte, belum memiliki teknik khas matang, dan belum bercita-cita menjadi pendekar terkuat.
+- Era 2 berakhir dengan kesiapan terbatas untuk mengambil tugas luar, bukan promosi besar atau pengakuan berlebihan. Era 3 dapat dibuka melalui kontrak pengawalan menuju Qinghe yang memiliki fungsi berbeda dari misi pencarian Song Jue.
+- Tidak ada jumlah bab atau nomor bab tetap. Urutan peristiwa ditentukan oleh sebab-akibat, kematangan kemampuan, konsekuensi, dan pengalaman pembaca.
 
 ### Tokoh Pendukung Era 2 yang Dikunci
 
