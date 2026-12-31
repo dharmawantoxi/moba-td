@@ -61,32 +61,119 @@ Bagian ini adalah arsitektur global perjalanan Langit Kedua yang telah disepakat
 
 **Pertanyaan dramatik:** apa yang harus dikorbankan seseorang untuk memperoleh hak menentukan hidupnya sendiri?
 
-Qian memulai sebagai budak Lingjian. Pembukaan harus membuat pembaca merasakan cara sistem itu mengendalikan hidup melalui jatah, kerja, hukuman, akses, dan ketimpangan kuasa. Jangan membuka dengan sejarah panjang atau penjelasan organisasi. Tampilkan sistem melalui akibat pada tubuh dan pilihan sehari-hari.
+**Status rancangan berikut: proposal kerja Era 1 untuk dibahas, belum menjadi kanon final dan belum berupa ringkasan bab.** Ia mempertahankan fondasi yang telah disepakati, lalu memberi bentuk sebab-akibat yang lebih konkret. Mekanisme insiden perlengkapan di bawah adalah pilihan rancangan yang direkomendasikan; jika tidak cocok, ubah mekanismenya tanpa mengubah fondasi karakter dan batas kewenangan.
 
-Rancangan Era 1 memiliki fondasi yang layak, tetapi hubungan sebab-akibatnya harus dibuat lebih konkret agar tidak terasa seperti jebakan administrasi.
+#### 1. Janji dramatik dan pengalaman pembaca
 
-**Rantai insiden dan retaknya kepercayaan:**
-1. Insiden kerja bermula dari perintah Ma Zhen dalam kondisi yang berisiko. Kerusakan atau cedera yang terjadi harus meninggalkan bukti fisik yang dapat diperiksa; jangan menjadikan perdebatan kata-kata sebagai satu-satunya dasar.
-2. Setelah Ma berusaha meletakkan tanggung jawab terutama pada Qian, Qian menyebut bahwa Deng berada paling dekat ketika perintah diberikan dan dapat menjelaskan konteksnya. Qian tidak mengarang kesaksian atau menuduh Deng sebagai pelaku, tetapi ia menyebut nama Deng tanpa meminta izin. Motifnya sederhana: ia ingin mematahkan tuduhan bahwa ia bertindak sendiri dan menghindari hukuman yang lebih berat. Ia tidak sedang merancang pengorbanan Deng.
-3. Deng terseret karena keterangannya kini dibutuhkan. Ma memanfaatkan keterlibatan itu untuk merusak peluang Deng pindah ke pekerjaan perbaikan perlengkapan: bukan melalui larangan resmi yang ajaib, melainkan dengan menahan rekomendasi lokal, menyebut Deng tidak dapat dipercaya, dan mempertahankan kendali atas tenaga kerjanya. Lutut Deng yang memburuk membuat perpindahan itu penting baginya. Qian memahami bahwa ucapannya memiliki harga ketika Deng menolak atau menjaga jarak darinya.
-4. Kepercayaan Deng tidak pulih hanya karena Qian kemudian menyesal atau membantu. Deng berhak tetap marah, memilih tidak membantu Qian, dan mengejar kepentingannya sendiri.
+Era 1 adalah drama survival yang sempit, dekat, dan menekan. Pembaca pertama-tama mengenal Lingjian bukan melalui sejarah sekte atau penjelasan struktur, melainkan melalui cara kuasa menyentuh tubuh: siapa mendapat makan, siapa menerima pekerjaan berbahaya, siapa boleh menolak, dan siapa yang dapat mengubah kesalahan menjadi hukuman bagi orang lain.
 
-**Penyelidikan dan batas kewenangan:**
-- Gu Shouyuan tidak muncul karena kebetulan mendengar bakat Qian. Perkara sampai kepadanya karena laporan cedera/kerusakan dan keterangan yang saling bertentangan menyentuh keselamatan pekerja serta aset sekte. Bukti awal harus berupa gabungan kondisi fisik tempat/peralatan, catatan penugasan yang memang lazim dipakai, dan keterangan lebih dari satu orang; satu ucapan Qian tidak cukup.
-- Gu dapat meminta pemeriksaan, menguji konsistensi keterangan, menjaga agar Ma tidak mengendalikan seluruh saksi, dan membawa rekomendasi ke pihak yang berwenang. Ia tidak dapat menjatuhkan hukuman final kepada Ma, membebaskan Qian sendiri, atau mengubah sistem perbudakan Lingjian seorang diri.
-- Ma tetap berbahaya dalam lingkup kerjanya: ia dapat mengatur tugas, jatah, penilaian, dan akses pekerja. Ia tidak boleh memiliki kuasa untuk menghapus bukti, memerintah Balai Disiplin, atau mengendalikan Dewan Tetua.
-- Pemeriksaan harus singkat dan berorientasi pada keputusan: apakah Ma menyalahgunakan kewenangan dan apakah status Qian masih layak dipertahankan. Hindari sidang panjang, banyak formulir, atau prosedur yang hanya menunda cerita.
+Qian tidak memulai sebagai pendekar kecil yang sedang menunggu bakatnya ditemukan. Ia memulai sebagai budak berusia 14 tahun yang telah hidup di bawah Lingjian sejak sekitar usia empat tahun. Ia tidak mengingat keluarga atau kehidupan lain. Ia ingin bertahan, memperoleh kebebasan, dan mengurangi kendali orang lain atas hidupnya. Ia tidak ingin mereformasi sekte atau menyelamatkan semua budak.
 
-**Pembebasan dan penerimaan sebagai murid luar:**
-- Pembebasan Qian diputuskan karena perkara konkret menunjukkan penyalahgunaan kuasa dan risiko bagi sekte bila status serta perlakuan terhadapnya dibiarkan. Gu mengajukan rekomendasi; Balai Urusan Dalam memeriksa status kepemilikan/penempatan; keputusan akhir datang dari otoritas sekte yang memang berwenang. Ini keputusan individual, bukan reformasi sistem dan bukan pembebasan seluruh budak.
-- Setelah bebas, Qian tetap harus menjalani penilaian terpisah untuk menjadi murid luar. Gu boleh menjamin kesempatan dan menilai potensinya, tetapi Qian harus menunjukkan disiplin, dasar kemampuan, dan kesediaan menjalani aturan murid. Bakat pengamatan bukan alasan tunggal penerimaan.
-- Lingjian menerima Qian karena ada manfaat yang dapat dipahami—calon murid dengan dasar pengamatan yang menjanjikan, rekomendasi seorang tetua, dan biaya pembinaan yang masih wajar—serta karena statusnya kini bebas. Penerimaan itu bukan pengakuan bahwa sistem perbudakan salah secara menyeluruh.
-- Qian menerima status murid luar secara pragmatis: itu jalan paling nyata untuk memperoleh tempat tinggal, perlindungan, akses belajar, dan kesempatan membangun kemampuan. Ia tidak berutang kesetiaan batin, tidak memaafkan Lingjian, dan tetap boleh curiga pada lembaga itu.
+Rasa utama era ini: tekanan yang terus meningkat, pilihan pragmatis yang menimbulkan harga, dan kemenangan yang hanya membuka pintu berikutnya—bukan menghapus luka atau ketidakadilan.
 
-**Putusan desain:** pertahankan Qian, Deng, Ma, dan Gu beserta konflik kepentingan mereka, tetapi jangan mengunci detail kecelakaan sebelum sebab teknisnya dirancang. Qian harus menyebut Deng karena tekanan dan perhitungan jangka pendek yang dapat dipahami, bukan karena plot memerlukan Deng dikorbankan. Pembebasan harus lahir dari perkara dan kepentingan institusi; penerimaan murid luar harus menjadi keputusan kedua dengan alasan yang berbeda.
+#### 2. Pembukaan dan kehidupan sehari-hari
 
-**Gerbang sebelum ringkasan bab:** pastikan sebab insiden dapat dipahami secara fisik; bukti tidak bergantung pada satu saksi; tindakan Ma sesuai kewenangan lokalnya; kerugian Deng terasa nyata; Gu tidak menyelesaikan semuanya; pembebasan Qian tidak otomatis mengubah nasib pekerja lain; dan akhir Era 1 membuka akses ke bela diri tanpa membuat Qian tiba-tiba mahir.
+- Buka dengan tugas konkret yang langsung memperlihatkan ketimpangan kuasa, bukan prolog sejarah. Rekomendasi pembuka: pembagian kerja dan jatah pada hari ketika perlengkapan latihan harus dipindahkan sebelum kegiatan Balai Pengajaran dimulai.
+- Qian sudah memiliki luka telapak tangan kanan. Luka itu memengaruhi cara ia menggenggam, mengangkat, dan menahan beban; penyebab awal luka tidak perlu diputuskan dalam rancangan ini. Jangan menyembuhkannya demi memudahkan adegan.
+- Tunjukkan bahwa status budak berarti Qian tidak bebas menolak tugas, tidak memiliki akses pendidikan bela diri resmi, dan tidak dapat meninggalkan Lingjian dengan aman karena tidak punya uang, perlindungan, atau tempat berlindung. Jangan menambahkan segel gaib, rantai mistis, atau kontrak ajaib.
+- Tekanan harian cukup diperlihatkan lewat beberapa detail yang punya akibat—jatah dipotong, tugas diubah, ancaman hukuman, atau akses kerja ditahan. Jangan mengulang adegan penindasan yang tidak mengubah keadaan.
+- Pengetahuan Qian tentang dunia tetap terbatas pada lingkungan kerja dan hal yang sempat ia amati. Ia belum memahami struktur Jianghu.
 
+#### 3. Qian dan Deng Shun
+
+Deng adalah pekerja tua yang pernah menjadi pengikut perguruan kecil. Ia bukan pendekar besar, guru tersembunyi, atau pemilik manual legendaris. Lututnya memburuk dan ia ingin berpindah ke bagian perbaikan perlengkapan agar tidak terus dipaksa melakukan pekerjaan berat.
+
+Hubungan mereka dibangun lewat pertukaran praktis, bukan ikatan guru-murid formal:
+- Qian membantu pekerjaan kecil yang tidak mudah dilakukan Deng karena lututnya.
+- Deng mengajari Qian cara mengatur napas, menjaga keseimbangan, berdiri, dan menghemat tenaga saat bekerja. Pelajaran ini berguna untuk bertahan, tetapi belum menjadi ilmu pedang atau teknik tempur.
+- Pengajaran muncul singkat dalam situasi kerja dan langsung diuji oleh keadaan. Hindari montase latihan dasar.
+- Deng tidak mengajar karena melihat takdir besar pada Qian. Ia punya alasan pribadi untuk menerima bantuan dan sesekali memberi pengetahuan yang masih ia ingat.
+- Deng tetap memiliki tujuan sendiri: menjaga tubuhnya, memperoleh pekerjaan yang lebih ringan, dan mempertahankan sedikit kendali atas hidupnya.
+
+#### 4. Insiden pemicu — mekanisme yang direkomendasikan
+
+**Lokasi kerja:** area penyimpanan perlengkapan latihan yang memasok rak senjata dan senjata latihan untuk Balai Pengajaran. Lokasi ini menghubungkan pekerja yang diawasi Ma dengan aset yang memang berada dalam tanggung jawab Balai Pengajaran.
+
+**Penyebab fisik:**
+1. Sebuah rak kayu berisi senjata latihan harus dipindahkan sebelum kegiatan pengajaran. Salah satu penyangga bawahnya sudah retak dan sebelumnya ditahan dengan ganjal sementara.
+2. Deng melihat kondisi penyangga dan memperingatkan bahwa rak perlu dikosongkan atau diperkuat lebih dahulu. Qian juga melihat beban rak tidak seimbang dari kemiringan kaki dan perubahan tarikan tali, tetapi ia hanya memahami tanda yang tampak—bukan mengetahui seluruh kekuatan struktur.
+3. Ma Zhen memerintahkan pemindahan tetap dilakukan. Dorongannya berasal dari kepentingan kerja yang dapat dipahami: ia ingin memenuhi target dan menghindari laporan keterlambatan yang akan merusak kedudukannya sebagai pengawas. Ia menganggap penyangga sementara masih akan bertahan atau memilih mengabaikan risikonya. Jangan menggambarkannya sebagai penjahat yang sengaja merancang kecelakaan.
+4. Qian dan Deng ditugaskan menahan sisi rak. Saat beban berpindah, penyangga yang telah retak patah dan ganjal meleset. Rak jatuh, beberapa senjata latihan rusak, dan seorang pekerja mengalami cedera. Qian ikut terdampak; luka telapak kanannya membatasi kemampuannya menahan beban, tetapi penyebab utama insiden tetap gabungan kerusakan lama, beban tidak seimbang, dan perintah untuk tetap bekerja.
+5. Ma menyatakan Qian melepaskan penahan terlalu cepat atau salah memasang ganjal. Qian menyebut Deng berada di dekat penyangga, melihat kondisinya, dan mendengar peringatan sebelum perintah diberikan. Qian menyebut nama Deng tanpa izin karena ingin menghindari seluruh kesalahan dibebankan kepadanya—bukan karena sengaja mengorbankan Deng.
+
+**Bukti yang dapat diperiksa:**
+- Patahan penyangga memperlihatkan bagian yang telah melemah sebelum patah sepenuhnya; ganjal sementara dan bekas tekanan menunjukkan rak dipindahkan dalam keadaan tidak aman.
+- Posisi kaki rak, bekas geseran, dan arah jatuh membantu merekonstruksi kejadian. Jangan membuat pemeriksaan seperti forensik modern yang terlalu canggih.
+- Catatan kerja yang memang lazim dipakai hanya membuktikan siapa ditugaskan dan pekerjaan apa yang diperintahkan; catatan itu tidak merekam setiap ucapan Ma.
+- Keterangan Deng dan setidaknya satu pekerja lain menguatkan sebagian urutan kejadian. Mereka tidak harus sepakat pada semua detail.
+- Kerusakan senjata latihan dan cedera pekerja tercatat karena berdampak langsung pada perlengkapan Balai Pengajaran.
+
+Mekanisme ini masih proposal. Jika dipilih, rincian alat, jumlah pekerja, serta bentuk kerusakan harus konsisten di seluruh adegan dan tidak boleh berubah hanya demi membuktikan Ma bersalah.
+
+#### 5. Harga pilihan Qian dan retaknya kepercayaan
+
+- Setelah Qian menyebut nama Deng, Ma menahan rekomendasi lokal yang dibutuhkan Deng untuk pindah ke bagian perbaikan perlengkapan. Ma menyebut Deng tidak dapat dipercaya atau tidak cakap, lalu mengembalikannya ke pekerjaan yang membebani lutut.
+- Ma tidak dapat membatalkan perpindahan melalui kuasa ajaib. Ia hanya dapat memengaruhi rekomendasi, penugasan, jatah, dan penilaian di lingkungan kerja yang berada di bawah pengawasannya.
+- Deng marah karena Qian menyeret namanya tanpa izin. Ia boleh menolak bicara dengan Qian, tidak membantu pembelaannya, atau tetap bersaksi hanya karena ia tidak ingin kebohongan Ma merugikan pekerja lain.
+- Qian tidak langsung berubah menjadi sosok yang rela mengorbankan diri demi Deng. Ia lebih dahulu memikirkan hukuman yang akan diterimanya. Rasa bersalah muncul ketika ia memahami akibat ucapannya, tetapi penyesalan tidak otomatis memulihkan kepercayaan.
+- Jika Qian mencoba memperbaiki keadaan, tindakannya harus memiliki tujuan konkret dan risiko. Jangan membuat satu permintaan maaf menyelesaikan keretakan.
+
+#### 6. Eskalasi dan cara Ma menekan
+
+Ma menggunakan kuasa yang benar-benar ia miliki: mengubah giliran kerja, menahan jatah atau rekomendasi, memberikan tugas yang lebih berat, dan membentuk laporan yang menguntungkan dirinya. Ia dapat mengintimidasi saksi, tetapi tidak boleh menghapus bukti sesuka hati, memerintah Balai Disiplin, mengendalikan Dewan Tetua, atau menghukum siapa pun di seluruh sekte.
+
+Tekanan harus mengarah pada pilihan yang semakin sulit bagi Qian: menerima kesalahan seorang diri agar perkara cepat berakhir, mempertahankan keterangannya dan membuat Deng semakin terlibat, atau mencari cara menunjukkan bahwa penyangga memang telah rusak sebelum dipindahkan. Tidak satu pun pilihan menjamin keselamatan atau kebebasan.
+
+Jangan menambahkan konspirasi besar, pembunuhan keluarga, fitnah politik, atau dalang rahasia. Konflik Era 1 cukup berakar pada penyalahgunaan kuasa lokal dan sistem perbudakan yang memungkinkan tindakan itu.
+
+#### 7. Jalur Gu Shouyuan dan batas penyelidikan
+
+Gu tidak muncul secara kebetulan karena mendengar Qian berbakat. Laporan sampai ke Balai Pengajaran karena rak senjata latihan yang rusak merupakan aset yang digunakan balai, sementara cedera pekerja menimbulkan persoalan keselamatan dan tanggung jawab.
+
+Urutan perannya:
+- Gu meminta kondisi rak dan penyangga diperiksa serta membandingkan temuan fisik dengan catatan kerja dan keterangan para pekerja.
+- Ia mendengar Qian dan Deng secara terpisah. Ia tidak memaksa Deng membela Qian dan tidak menganggap keterangan Qian otomatis benar.
+- Ia memastikan Ma tidak menjadi satu-satunya pihak yang mengatur akses terhadap saksi dan bukti. Pemeriksaan cukup singkat, berorientasi pada keputusan, dan tidak berubah menjadi sidang panjang.
+- Dari cara Qian menjelaskan kemiringan rak dan perpindahan beban, Gu melihat bahwa Qian memperhatikan hubungan gerak dan keseimbangan. Untuk menguji dugaan itu, Gu dapat meminta Qian mengamati demonstrasi gerak sederhana dari seorang murid. Qian mampu menjelaskan sebagian perpindahan berat atau perubahan pijakan, tetapi tidak mampu mengeksekusinya dengan baik.
+- Uji itu hanya menunjukkan potensi pengamatan. Gu tidak langsung mengetahui seluruh bakat Qian, tidak mengenali Meridian Tiga Arus, dan tidak menjanjikan bahwa Qian akan menjadi pendekar hebat.
+
+Gu dapat meminta pemeriksaan, memberi perlindungan terbatas pada proses, dan menyampaikan rekomendasi. Ia tidak dapat menghukum Ma secara final, membebaskan Qian sendirian, atau menghapus sistem perbudakan Lingjian.
+
+#### 8. Klimaks, pembebasan, dan penerimaan murid luar
+
+Klimaks bukan kemenangan duel Qian atas Ma. Qian belum menjadi petarung dan tidak boleh mengalahkan pengawas melalui kekuatan yang belum dimilikinya. Puncak konflik adalah ketika keterangan, bukti fisik, dan keputusan Qian bertemu: apakah ia akan mempertahankan keterangan yang merugikan dirinya dalam jangka pendek, atau membiarkan Ma menetapkan seluruh kesalahan dan nasibnya.
+
+Pembebasan dan penerimaan murid luar adalah dua keputusan berbeda:
+- **Pembebasan:** otoritas sekte yang berwenang memutuskan setelah status Qian diperiksa dan penyalahgunaan kuasa dalam perkara konkret terbukti cukup untuk membuat penempatan Qian sebagai budak tidak lagi dipertahankan. Gu mengajukan rekomendasi; Balai Urusan Dalam memeriksa status; keputusan bukan wewenang pribadi Gu. Ini pembebasan individual, bukan reformasi sistem atau pembebasan semua budak.
+- **Penerimaan murid luar:** setelah bebas, Qian menjalani penilaian terpisah. Rekomendasi Gu membuka kesempatan, tetapi penerimaan harus punya alasan pembinaan yang masuk akal dan mempertimbangkan dasar kemampuan, disiplin, serta kesediaan Qian mengikuti aturan murid. Bakat pengamatan bukan satu-satunya alasan.
+- **Pilihan Qian:** ia menerima status murid luar karena itu pilihan paling berguna untuk memperoleh tempat tinggal, perlindungan, akses belajar, dan kesempatan membangun kemampuan. Ia tidak memaafkan Lingjian, tidak mendadak setia, dan tidak menganggap kebebasan itu hadiah yang menghapus masa lalunya.
+
+#### 9. Keadaan akhir Era 1 dan jembatan ke Era 2
+
+Pada akhir era:
+- Qian telah bebas secara resmi dan diterima sebagai murid luar tingkat rendah.
+- Luka telapak tangan kanan tetap menjadi batas fisik yang nyata.
+- Ia memiliki dasar tubuh dan pernapasan sederhana dari Deng, serta pengamatan gerak yang menjanjikan, tetapi belum menguasai ilmu pedang Lingjian.
+- Ia belum memiliki jurus pribadi bernama, belum menguasai tenaga dalam secara sengaja, dan belum mengetahui bahwa struktur meridiannya adalah Meridian Tiga Arus.
+- Ia memahami bahwa status murid luar memberi akses dan perlindungan, tetapi juga memasukkannya ke lingkungan yang pernah memperlakukannya sebagai barang. Kecurigaan dan kebenciannya tidak hilang.
+- Deng tetap memiliki kehendak dan masalahnya sendiri. Pembebasan Qian tidak otomatis membebaskan Deng, mengembalikan lututnya, atau menjamin perpindahan pekerjaannya.
+- Ma boleh kehilangan sebagian kendali atau menghadapi konsekuensi terbatas, tetapi tidak harus menerima hukuman sempurna. Sistem yang memungkinkan penyalahgunaan kuasa tetap ada.
+
+Jembatan ke Era 2 lahir dari akses baru Qian ke pengajaran resmi dan dari kebutuhan untuk belajar bertahan di lingkungan murid luar—bukan karena ia tiba-tiba mencintai Lingjian atau karena ia sudah siap bertarung.
+
+#### 10. Batas yang tidak boleh dilanggar
+
+- Qian bukan anak tambang; jangan menghidupkan kembali Tambang Besi Beishan sebagai masa kecilnya.
+- Jangan menambahkan keluarga yang dibantai, dendam orang tua, atau fitnah atas keluarga.
+- Jangan menjadikan Ma penguasa seluruh sekte atau Gu penyelamat tanpa batas.
+- Jangan menjadikan Deng guru rahasia atau membuatnya otomatis memaafkan Qian.
+- Jangan mengubah Era 1 menjadi sidang administrasi, kisah reformasi, atau rangkaian latihan dasar.
+- Jangan membuat Qian meniru jurus, menguasai pedang, mengalirkan qi dengan sengaja, atau mengenali Meridian Tiga Arus pada era ini.
+- Jangan menyembuhkan luka telapak kanan atau menjadikannya hambatan yang selalu mengalahkan semua perkembangan.
+- Jangan menyusun ringkasan bab atau prosa sebelum rancangan Era 1 dibahas dan disetujui.
+
+**Gerbang persetujuan Era 1:** mekanisme insiden harus terasa masuk akal secara fisik; pilihan Qian menyebut Deng harus dapat dipahami sebagai tindakan pragmatis yang punya harga; kerugian Deng harus nyata; bukti tidak boleh bergantung pada satu saksi; Gu harus dibatasi kewenangannya; pembebasan dan penerimaan murid luar harus terpisah; serta akhir era harus membuka pendidikan bela diri tanpa membuat Qian terlalu kuat.
+ 
 ### B. Murid luar: kesempatan belajar yang tetap mengikat secara sosial
 
 **Pertanyaan dramatik:** apakah Qian dapat belajar dari lembaga yang pernah memperlakukannya sebagai barang?
