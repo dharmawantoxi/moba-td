@@ -113,13 +113,13 @@ Setelah insiden, Qian masih harus bekerja di lingkungan Balai Pengajaran. Dalam 
 
 Han Zhenyu menghentikan benturan itu. Adegan ini singkat, bukan duel terpisah. Han tidak mengangkat Qian sebagai murid khusus; ia melaporkan insiden melalui jalur Balai Pengajaran karena terjadi di area tugasnya dan berkaitan dengan pekerja serta perlengkapan pengajaran.
 
-Laporan insiden rak dan benturan singkat tersebut memberi Gu Shouyuan alasan yang wajar untuk memeriksa perkara. Gu terlibat karena aset Balai Pengajaran rusak dan seorang pekerja terluka, bukan karena ia tiba-tiba mendengar rumor bahwa Qian jenius.
+Laporan insiden demonstrasi tebasan dan benturan singkat tersebut memberi Gu Shouyuan alasan yang wajar untuk memeriksa perkara. Gu terlibat karena perlengkapan demonstrasi rusak dan seorang pekerja terluka, bukan karena ia tiba-tiba mendengar rumor bahwa Qian jenius.
 
 ### F. Pemeriksaan terbatas dan penilaian Gu
 
-Gu memeriksa rak bersama penjaga perlengkapan atau orang yang bertanggung jawab atas aset. Ia membandingkan kondisi fisik, catatan penugasan yang tersedia, dan keterangan beberapa orang secara terpisah. Pemeriksaan tidak berkembang menjadi sidang panjang.
+Gu memeriksa rangka sasaran, tali penarik, roda pemandu, dan lintasan bersama penjaga perlengkapan atau orang yang bertanggung jawab atas aset. Ia membandingkan kondisi fisik, catatan pemeliharaan yang tersedia, dan keterangan beberapa orang secara terpisah. Pemeriksaan tidak berkembang menjadi sidang panjang.
 
-Gu kemudian menguji apa yang benar-benar dapat dilakukan Qian. Ia dapat meminta Qian menjelaskan perubahan beban pada rak atau mengamati gerak sederhana seorang pengajar. Qian mampu menyebut sebagian hal yang tampak—perpindahan berat, pijakan, atau arah tekanan—tetapi tidak dapat mengeksekusi gerakan itu sebagai teknik bela diri.
+Gu kemudian menguji apa yang benar-benar dapat dilakukan Qian. Ia dapat meminta Qian menjelaskan perubahan beban pada rak atau mengamati gerak sederhana seorang pengajar. Qian mampu menjelaskan sebagian hal yang tampak—perpindahan berat, pijakan, arah bahu, dan ketegangan tali—tetapi tidak dapat mengeksekusi gerakan pendekar itu sebagai teknik bela diri.
 
 Gu melihat ketelitian pengamatan dan kemungkinan untuk belajar, bukan penguasaan bela diri atau kepastian bahwa Qian akan menjadi pendekar besar. Struktur Meridian Tiga Arus tidak dikenali dan tidak diungkap dalam era ini.
 
@@ -176,7 +176,7 @@ Keputusan pembebasan harus memiliki alasan institusional yang lebih kuat daripad
 
 Mereka berfungsi memperlihatkan bahwa Lingjian tidak memiliki satu watak tunggal. Ada yang takut, oportunis, acuh, arogan, atau berintegritas. Jangan menambah tokoh bernama jika fungsi mereka dapat dijalankan oleh tokoh latar.
 
-## 7. Perkembangan bela diri, kultivasi, dan luka
+## 7. Perkembangan bela diri, kultivasi, dan kondisi fisik
 
 ### Pengamatan
 
