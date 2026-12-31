@@ -1799,824 +1799,315 @@ Namun, kini ia memiliki pertanyaan yang lebih tepat daripada sekadar bagaimana m
 
 Bagaimana seseorang menjaga pijakan ketika lawan terus mengubah arah?
 
-## Bab 49 — Batas yang Diizinkan
+## Bab 49 — Izin yang Tidak Datang Seketika
 
-Dua hari setelah demonstrasi Yunjin, Qian kembali ke ruang perawatan untuk pemeriksaan. Rasa nyeri di pinggangnya berkurang. Ia dapat berjalan tanpa harus memperpendek setiap langkah, tetapi gerakan memutar badan masih menimbulkan tarikan. Telapak tangan kanannya tetap terasa kaku pada pangkal ibu jari.
+Dua hari setelah demonstrasi Yunjin, Qian kembali ke ruang perawatan. Rasa nyeri di pinggangnya berkurang. Ia dapat berjalan tanpa memperpendek setiap langkah, tetapi gerakan memutar badan masih menimbulkan tarikan. Telapak tangan kanannya tetap kaku pada pangkal ibu jari.
 
-Du Heng memeriksa pinggangnya lebih dahulu. Tabib itu menekan beberapa bagian di sekitar luka, meminta Qian mengangkat lutut, lalu mengamati cara ia berdiri dan berbalik.
+Du Heng memeriksa pinggangnya lebih dahulu. Ia menekan beberapa bagian di sekitar luka, meminta Qian mengangkat lutut, lalu mengamati cara Qian berdiri dan berbalik.
 
 “Luka ini menutup dengan baik,” katanya. “Kamu boleh berjalan lebih lama dan melakukan gerakan ringan. Jangan berlari, melompat, atau memindahkan berat tubuh secara mendadak.”
 
 Qian mengangguk.
 
-Du Heng kemudian memeriksa telapak tangan kanannya. Ia meminta Qian menggerakkan ibu jari, merapatkan jari-jari, lalu menggenggam kain yang digulung longgar. Ketika tekanan bertambah, Qian merasakan nyeri di pangkal ibu jari.
+Du Heng kemudian memeriksa telapak tangan kanannya. Ia meminta Qian menggerakkan ibu jari, merapatkan jari-jari, lalu menggenggam kain yang digulung longgar. Ketika tekanan bertambah, nyeri muncul di pangkal ibu jari.
 
 “Cukup.”
 
 Qian segera melepaskan kain.
 
-“Pinggangmu membaik, tetapi tangan ini belum siap menerima beban,” kata Du Heng. “Kamu boleh melakukan latihan pijakan tanpa senjata, selama gerakannya lambat dan tidak memaksa telapak kanan menopang tubuh. Tidak boleh menggenggam pedang, menangkis, memukul, atau menerima benturan.”
+“Pinggangmu membaik, tetapi tangan ini belum siap menerima beban. Latihan pijakan tanpa senjata boleh dilakukan selama gerakannya lambat dan telapak kanan tidak menjadi tumpuan. Tidak boleh menggenggam pedang, menangkis, memukul, atau menerima benturan.”
 
 “Berapa lama batasan ini berlaku?”
 
-“Jangan meminta angka sebelum saya melihat perubahan pada tanganmu. Periksa lagi setelah beberapa hari. Jika dipaksakan sekarang, kamu mungkin memperpanjang pemulihan.”
+“Jangan meminta angka sebelum saya melihat perubahan pada tanganmu. Periksa lagi setelah beberapa hari. Jika dipaksakan sekarang, pemulihanmu akan lebih lama.”
 
-Qian tidak menyukai jawaban itu. Namun, ia tahu rasa sakit tersebut belum hilang hanya karena ia ingin kembali berlatih.
+Qian tidak menyukai jawaban itu. Namun, ia tidak punya alasan untuk mengabaikan pemeriksaan.
 
-Du Heng membalut kembali pangkal ibu jarinya dengan kain tipis. “Sampaikan batas ini kepada pengajarmu. Jangan menambah latihan sendiri.”
+Han menerima laporan Du Heng pada siang hari. Ia memanggil Qian ke sisi aula tamu. Pei Zhaolin datang tidak lama kemudian, masih mengenakan jubah biru keabu-abuan dengan sulaman garis awan tipis di bagian lengan.
 
-“Saya akan menyampaikannya.”
+“Tabib belum mengizinkan latihan senjata,” kata Han. “Kalian tidak akan melakukan uji tanding sekarang.”
 
-***
+Pei mengangguk. “Saya tidak akan meminta Qian melanggar batas itu.”
 
-Han Zhenyu menerima laporan Du Heng pada siang hari. Ia membaca catatan singkat tabib itu sebelum memanggil Qian ke sisi halaman latihan.
+“Kalau begitu, tunggu sampai pemeriksaan berikutnya. Jika waktunya tidak sesuai dengan jadwal rombonganmu, kita batalkan.”
 
-“Jadi, hanya pijakan ringan tanpa senjata,” kata Han.
+Pei tidak membantah. “Pertukaran kami masih berlangsung beberapa hari. Saya dapat menunggu selama jadwal pengajar mengizinkan.”
 
-“Benar, Guru.”
-
-“Tidak ada gerakan memutar mendadak, tidak ada tangkisan, dan tangan kanan tidak boleh menjadi tumpuan. Jika pinggang terasa tertarik atau tangan terasa sakit, latihan dihentikan.”
-
-Qian mengangguk.
-
-Han memandang ke arah aula tamu. “Pei Zhaolin telah mendengar bahwa kamu sudah diperiksa. Ia bersedia menunggu sampai ada izin. Saya akan menanyakan apakah ia masih ingin melakukan latihan terbatas dengan batas yang baru.”
-
-“Jika latihan itu tidak dapat dilakukan, saya tidak keberatan menundanya.”
-
-“Bagus. Kamu tidak perlu membuktikan sesuatu hanya karena orang lain mengajukan permintaan.”
-
-Han mengirim seorang murid untuk memanggil Pei. Pemuda Yunjin itu datang beberapa saat kemudian. Pita biru gelap yang mengikat rambutnya masih terpasang rapi. Ia membawa pedang bersarung, tetapi tidak melepaskannya dari pinggang.
-
-Setelah mendengar batas dari Han, Pei mengangguk.
-
-“Kalau begitu, kita tidak menggunakan pedang,” katanya. “Saya hanya ingin melihat bagaimana Qian menyesuaikan pijakan ketika jarak berubah. Jika itu pun tidak sesuai dengan izin tabib, saya akan menunggu.”
-
-Han menjawab, “Gerakan yang diizinkan hanya langkah biasa dan perubahan posisi perlahan. Tidak ada serangan, tangkisan, atau gerak mendadak. Saya mengawasi dari awal sampai akhir.”
-
-Pei menerima ketentuan itu.
-
-Qian berdiri beberapa langkah dari mereka. Ia tidak merasa perlu menyetujui sesuatu yang melampaui izin tabib. Latihan ini hanya dapat berlangsung karena batasnya sudah ditentukan dengan jelas.
-
-Han memilih sisi halaman yang rata dan tidak ramai. Ia meminta dua murid lain menjaga jarak agar tidak ada orang melintas di antara mereka. Qian berdiri tanpa senjata, kedua tangan berada dekat tubuh. Tangan kanannya tidak mengepal.
-
-Pei mengambil posisi berhadapan dengannya. Jarak awal mereka cukup lebar untuk berjalan beberapa langkah tanpa bersentuhan.
-
-“Jangan mencoba menyentuh lawan,” kata Han. “Qian hanya perlu menjaga keseimbangan dan menyebut perubahan jarak yang ia lihat. Pei, jangan mempercepat gerakan. Ubah arah atau berhenti hanya dalam batas gerak biasa.”
-
-Pei mengangguk.
-
-Ia mulai melangkah maju. Qian tetap pada tempatnya sampai jarak berkurang. Ketika Pei berhenti, Qian menyebut bahwa jarak telah menyempit, tetapi belum cukup dekat untuk memaksanya mundur.
-
-Han meminta mereka mengulang dari posisi awal.
-
-Kali ini Pei bergerak menyamping setelah dua langkah maju. Qian menggeser kaki untuk menjaga ruang di hadapannya. Gerakannya terlalu lebar. Pinggangnya tertarik, membuatnya berhenti sejenak.
-
-“Jangan lanjutkan,” kata Han.
-
-Qian mengatur napas. “Pinggang saya tertarik sedikit.”
-
-“Apakah sakitnya bertambah?”
-
-“Tidak, Guru.”
-
-Han menunggu sampai Qian berdiri tegak kembali. “Kecilkan langkah. Kamu tidak sedang mengejar posisi yang paling baik. Kamu sedang memastikan tubuhmu mampu berpindah tanpa kehilangan keseimbangan.”
-
-Pei mundur ke titik awal. Ia tidak memberi komentar.
-
-Latihan dilanjutkan dengan jarak lebih lebar. Pei berjalan maju, lalu berhenti. Setelah jeda singkat, ia mengubah arah ke kiri. Qian menunggu sampai kaki Pei menapak sebelum menggeser posisinya. Kali ini ia tidak melangkah terlalu jauh.
-
-“Jarak masih terbuka,” kata Qian.
-
-Han mengangguk. “Lanjutkan.”
-
-Pei mundur satu langkah biasa, kemudian kembali maju dengan jeda yang lebih pendek. Qian mengira ia akan berhenti lagi dan mulai menggeser kaki terlalu awal. Ketika Pei tetap maju, jarak menyempit lebih cepat daripada perkiraan Qian. Ia segera menghentikan langkahnya agar tidak memaksakan pinggang.
-
-“Berhenti,” kata Han.
-
-Qian mengembalikan posisi tubuhnya. Ia tidak terjatuh, tetapi pijakannya sempat terlalu rapat.
-
-“Apa yang kamu baca?” tanya Han.
-
-“Saya mengira jeda sebelumnya akan terulang.”
-
-“Apakah ada tanda yang memastikan itu?”
-
-“Tidak.”
-
-Pei menunggu sampai Han memberi izin untuk menjawab. “Saya memang mengubah jedanya. Saya tidak bergerak lebih cepat, hanya memulai langkah berikutnya lebih awal.”
-
-Qian memandang posisi kaki Pei. “Saya memperlakukan jeda tadi seolah-olah itu bagian tetap dari gerakanmu.”
-
-“Padahal itu hanya keputusan saya saat itu,” kata Pei.
-
-Han mengangguk. “Itulah batas pengamatanmu. Kamu dapat mengingat urutan sebelumnya, tetapi lawan tidak wajib mengulanginya. Jika kamu sudah mengambil keputusan sebelum perubahan berikutnya terlihat, kamu mungkin bergerak berdasarkan kebiasaan yang kamu simpulkan sendiri.”
-
-Qian mengingat kesalahannya saat demonstrasi. Ia kembali terlalu cepat mengisi bagian yang belum diketahui.
-
-Han meminta mereka berhenti. “Cukup untuk hari ini. Tabib mengizinkan latihan ringan, bukan latihan sampai lelah. Kita tidak akan menguji batas cedera hanya untuk memperoleh satu jawaban.”
-
-Pei membungkuk kepada Han, lalu kepada Qian.
-
-“Terima kasih sudah bersedia mencoba,” katanya. “Saya belum melihat bagaimana kamu akan mengatur jarak ketika pedang digunakan. Namun, latihan tadi sudah menunjukkan bahwa perubahan kecil pada jeda dapat mengubah keputusan.”
-
-Qian membalas hormat. “Saya juga belum memahami cara kamu menentukan kapan harus bergerak.”
-
-“Kalau ada kesempatan lain, kita dapat melanjutkannya setelah kamu pulih.”
-
-Pei tidak meminta janji. Ia kembali ke rombongan Yunjin yang sedang bersiap menghadiri pertemuan para pengajar.
-
-Han menoleh kepada Qian. “Apa yang kamu dapatkan?”
-
-“Saya terlalu cepat menganggap jeda sebelumnya sebagai pola tetap. Ketika Pei mengubahnya, pijakan saya terlambat menyesuaikan.”
-
-“Dan apa yang belum kamu ketahui?”
-
-Qian berpikir sejenak. “Saya belum tahu apakah perubahan itu akan sama jika ia menggunakan pedang. Saya juga belum tahu bagaimana menjaga jarak ketika lintasan bilah ikut berubah.”
-
-“Bagus. Jangan menjawab pertanyaan yang belum kamu uji.”
-
-Han memerintahkan Qian kembali ke ruang perawatan untuk melaporkan kondisi pinggangnya kepada Du Heng. Latihan berikutnya menunggu pemeriksaan tabib. Tidak ada alasan untuk menambah gerakan hari itu.
-
-Qian berjalan perlahan meninggalkan halaman. Ia tidak memperoleh kemenangan atau teknik baru. Ia bahkan belum menyentuh pedang.
-
-Namun, ia mulai memahami satu hal yang tidak tampak dalam demonstrasi: jarak bukan sekadar ruang di antara dua orang. Jarak berubah bersama keputusan, jeda, dan pijakan. Mengingat gerakan lawan tidak cukup jika ia menganggap lawan akan terus bergerak dengan cara yang sama.
-
-Untuk sementara, itulah batas pemahaman yang dapat ia bawa pulang.
-
-## Bab 50 — Genggaman yang Belum Utuh
-
-Tiga hari berlalu sebelum Du Heng memanggil Qian untuk pemeriksaan berikutnya. Selama waktu itu, Qian hanya berjalan dan melakukan gerakan ringan sesuai izin. Ia tidak mengulang latihan bersama Pei, meskipun beberapa kali melihat rombongan Yunjin berlatih di halaman lain.
-
-Pagi itu, Du Heng memeriksa pinggangnya lebih dahulu. Qian diminta membungkuk sedikit, memutar badan dalam batas nyaman, lalu melangkah ke samping. Tarikan yang sebelumnya muncul sudah jauh berkurang.
-
-“Pinggangmu membaik,” kata Du Heng. “Kamu boleh kembali melakukan latihan pijakan biasa, tetapi jangan melakukan gerakan mendadak atau memaksakan putaran penuh.”
-
-Qian mengangguk.
-
-Pemeriksaan beralih ke tangan kanan. Du Heng membuka balutan dan memeriksa pangkal ibu jari. Ia meminta Qian menggerakkan setiap jari, menyentuhkan ibu jari ke ujung telunjuk, lalu menggenggam kain yang digulung.
-
-Qian dapat menggenggamnya lebih baik daripada sebelumnya. Namun, ketika Du Heng meminta tekanan sedikit ditambah, rasa nyeri muncul lagi di pangkal ibu jari.
-
-“Lepaskan.”
-
-Qian menurut.
-
-“Sudah ada kemajuan, tetapi belum cukup untuk menahan benturan atau menggenggam kuat,” kata Du Heng. “Kamu boleh memegang benda ringan sebentar. Jika nyeri muncul, segera lepaskan. Jangan menguji kekuatan tanganmu berulang kali.”
-
-“Apakah saya boleh memegang pedang latihan?”
-
-“Boleh untuk waktu singkat, tanpa mengayunkannya dengan tenaga dan tanpa menangkis. Saya tidak mengizinkan latihan penuh. Jika tanganmu sakit ketika memegangnya, hentikan.”
-
-Qian menerima batas itu. Ia tidak meminta izin tambahan.
-
-Du Heng membalut kembali pangkal ibu jari dengan lapisan yang lebih tipis. “Periksa lagi setelah beberapa hari. Jangan menganggap rasa sakit yang berkurang berarti tanganmu telah pulih.”
-
-***
-
-Han Zhenyu membaca catatan pemeriksaan sebelum membawa Qian ke sisi aula yang tidak digunakan. Ia memilih pedang latihan paling ringan yang tersedia, lalu memeriksa gagangnya untuk memastikan tidak ada bagian yang kasar atau retak.
-
-“Pegang tanpa mengencangkan jari,” kata Han. “Kita hanya akan melihat apakah tanganmu mampu mempertahankan posisi. Tidak ada ayunan penuh.”
-
-Qian menerima pedang itu dengan tangan kanan. Ia menempatkan ibu jari dan jari-jari pada gagang, tetapi tidak menutup genggaman sepenuhnya. Berat pedang terasa ringan, meskipun pangkal ibu jarinya tetap menegang.
-
-Han memperhatikan posisi tangannya. “Jangan mengubah cara menggenggam untuk menutupi rasa sakit. Jika posisi itu tidak dapat dipertahankan, kita berhenti.”
-
-Qian berdiri dengan kaki terbuka selebar bahu. Han mengatur jarak kedua kakinya, lalu meminta ia mengangkat pedang perlahan ke garis tengah.
-
-Pada gerakan pertama, ujung pedang bergeser ke bawah. Qian berusaha memperbaikinya dengan menekan gagang lebih kuat. Rasa nyeri segera muncul.
-
-“Berhenti.”
-
-Qian menurunkan pedang. Ia meletakkannya di atas meja rendah, bukan menyerahkannya dengan gerakan tergesa-gesa.
-
-Han memeriksa tangannya tanpa menekan bagian yang sakit. “Apa yang terjadi?”
-
-“Genggaman saya melemah ketika ujung pedang mulai turun. Saya mencoba menahannya dengan ibu jari.”
-
-“Dan itu menimbulkan nyeri.”
-
-“Benar.”
-
-“Jangan mengulang gerakan yang sama dengan genggaman lebih kuat. Itu bukan perbaikan.”
-
-Han mengambil pedang dan memperlihatkan posisi awal. Ia tidak melakukan ayunan. Ia hanya menunjukkan bagaimana garis bilah dapat dipertahankan melalui susunan lengan, siku, dan bahu tanpa mengandalkan tekanan berlebihan pada ibu jari.
-
-“Ketika tanganmu belum mampu bekerja penuh, bagian tubuh lain dapat membantu menjaga posisi,” katanya. “Tetapi itu bukan alasan untuk membebani bagian yang sedang cedera. Hari ini kita hanya mengamati posisi. Kamu tidak perlu memaksakan gerakan.”
-
-Qian memperhatikan susunan lengan Han. Ia dapat melihat bahwa siku tidak terkunci dan bahu tidak terangkat. Namun, ketika mencoba mengangkat pedang kembali, ujung bilah tetap bergetar sedikit.
-
-Ia menurunkannya sebelum rasa sakit bertambah.
-
-Han mengangguk. “Cukup. Kamu sudah tahu batas hari ini.”
-
-Qian menatap pedang di atas meja. Ia merasa kesal karena gerakan sederhana itu masih sulit dilakukan. Namun, ia tidak menganggap kesulitan tersebut sebagai alasan untuk memaksa tangan.
-
-“Apakah saya boleh mencoba lagi besok?” tanyanya.
-
-“Tidak. Ikuti jadwal pemeriksaan. Latihan tangan tidak dilakukan setiap kali kamu merasa ingin mencoba.”
-
-Qian mengangguk. Ia mengembalikan pedang ke tempatnya.
-
-***
-
-Dari sisi halaman, Pei Zhaolin sempat melihat latihan singkat itu ketika selesai berlatih bersama rombongannya. Ia tidak mendekat sampai Han memberi isyarat bahwa sesi telah berakhir.
-
-“Apakah tangannya sudah lebih baik?” tanya Pei.
-
-“Sedikit,” jawab Han. “Belum cukup untuk latihan berpasangan.”
-
-Pei memandang Qian, tetapi tidak bertanya tentang hasil gerakannya. “Kalau begitu, saya akan menunggu sampai ada izin.”
-
-“Kamu tidak perlu menunggu di sini,” kata Han. “Pertukaran Yunjin akan segera berakhir. Jika jadwal kalian mengharuskan pulang lebih dahulu, tidak perlu mengubahnya karena latihan ini.”
-
-“Saya memahami. Saya hanya ingin melanjutkan jika waktunya memungkinkan.”
-
-Qian membalas hormat kepada Pei. “Saya belum dapat memastikan kapan tangan ini siap.”
-
-“Tidak masalah,” kata Pei. “Latihan yang dilakukan sebelum waktunya tidak akan memberi gambaran yang tepat.”
-
-Pei kembali kepada rombongannya. Tidak ada tantangan atau janji yang dibuat di antara mereka.
-
-Han menyuruh Qian menemui Du Heng untuk melaporkan rasa nyeri yang muncul saat memegang pedang. Setelah mendengar penjelasannya, tabib itu menegaskan bahwa latihan tangan harus tetap singkat dan tidak boleh diulang hari itu.
-
-“Jangan mengejar kemajuan dalam satu pagi,” kata Du Heng. “Tubuh tidak pulih karena kamu tidak sabar.”
-
-Qian menerima balutan baru dan meninggalkan ruang perawatan.
-
-Ia telah kembali memegang pedang, tetapi belum dapat menggunakannya dengan bebas. Genggaman yang lemah membuat ujung bilah sulit dijaga tetap stabil. Jika ia mencoba memperbaikinya dengan menambah tekanan, rasa sakit kembali muncul.
-
-Ia mulai memahami bahwa menguasai gerakan bukan hanya soal mengetahui arah bilah atau membaca pijakan lawan. Tubuhnya sendiri harus mampu menjalankan keputusan itu.
-
-Untuk saat ini, ia belum siap menghadapi Pei dengan pedang.
-
-Qian tidak menyukai kenyataan tersebut, tetapi ia tidak akan mengubahnya menjadi alasan untuk mencederai tangannya sendiri.
-
-## Bab 51 — Garis yang Dapat Dipertahankan
-
-Pemeriksaan berikutnya berlangsung empat hari kemudian. Du Heng meminta Qian duduk di bangku rendah, lalu memeriksa pangkal ibu jari dan aliran tenaga di sekitar pergelangan tangannya.
-
-Di atas meja terdapat semangkuk salep berwarna hijau pucat. Aromanya getir, bercampur bau akar kering. Du Heng mengoleskan sedikit pada bagian yang kaku, kemudian menyalurkan tenaga dalam melalui dua titik nadi di pergelangan. Kehangatan perlahan menyebar ke telapak.
-
-Qian menahan napas ketika rasa hangat itu mencapai pangkal ibu jari. Tidak ada rasa sakit tajam, tetapi bagian tersebut terasa berat seolah-olah aliran tenaga tertahan di sana.
-
-“Jangan menggerakkan tangan selama penyaluran berlangsung,” kata Du Heng.
-
-Qian tetap diam.
-
-Beberapa saat kemudian, Du Heng menarik tangannya. Ia meminta Qian menggerakkan ibu jari, membuka telapak, lalu menggenggam kain gulung dengan tekanan ringan. Kali ini rasa nyeri tidak segera muncul. Ketika tekanan dinaikkan sedikit, pangkal ibu jari terasa tertarik, tetapi tidak sampai membuat Qian harus melepaskan kain.
-
-“Perkembangannya cukup baik,” kata Du Heng. “Aliran tenaga di sekitar luka tidak lagi setegang sebelumnya. Namun, bagian yang cedera belum kuat menahan tekanan berulang.”
-
-“Apakah saya boleh berlatih pedang?”
-
-“Boleh melakukan satu rangkaian gerak dasar dengan pedang ringan. Gerakannya lambat, tanpa benturan, tanpa tangkisan, dan tidak diulang sampai lelah. Jika rasa sakit muncul, latihan selesai.”
-
-Du Heng menatapnya untuk memastikan ia memahami batas tersebut.
-
-“Jangan menganggap izin ini sebagai tanda bahwa tanganmu sudah pulih.”
-
-“Saya mengerti.”
-
-Du Heng mengganti salep dan membalut bagian pangkal ibu jari dengan kain tipis. Ia juga memberikan bungkusan kecil berisi ramuan untuk digunakan sesuai petunjuknya. Qian tidak diminta mengoleskannya sesuka hati; tabib menentukan kapan dan seberapa banyak ramuan itu boleh dipakai.
-
-***
-
-Han Zhenyu menerima penjelasan Du Heng sebelum membawa Qian ke aula latihan. Ia tidak langsung menyerahkan pedang. Mula-mula, ia meminta Qian berdiri dalam posisi dasar dan memindahkan berat tubuh dari kaki belakang ke kaki depan.
-
-Qian melakukannya beberapa kali. Pinggangnya tidak lagi terasa tertarik seperti sebelumnya, meskipun ia tetap menjaga putaran tubuh agar tidak berlebihan.
-
-“Sekarang pedangnya,” kata Han.
-
-Ia memberikan pedang latihan ringan yang sama seperti sebelumnya. Qian menggenggamnya perlahan. Pangkal ibu jarinya masih terasa kaku, tetapi kali ini ia dapat menutup jari sedikit lebih rapat tanpa menambah tekanan.
-
-Han berdiri di sampingnya. “Kita menggunakan satu gerakan pengantar dari Tiga Belas Tebasan Dasar. Tidak perlu menyelesaikan seluruh rangkaian. Perhatikan garis bilah, pijakan, dan posisi siku.”
-
-Qian mengangkat pedang ke posisi awal. Ujung bilah sedikit turun, tetapi ia tidak berusaha menahannya dengan ibu jari. Ia menyesuaikan siku dan bahu seperti yang telah diperlihatkan Han.
-
-“Jangan mengangkat bahu,” kata Han.
-
-Qian menurunkannya.
-
-“Sekarang pindahkan berat tubuh. Biarkan kaki memulai gerakan, bukan tangan.”
-
-Qian melangkah perlahan. Pedang bergerak mengikuti perubahan posisi tubuh, tetapi ujung bilah menyimpang ke luar garis yang ditentukan. Han menghentikannya sebelum gerakan selesai.
-
-“Lihat kakimu. Kamu memindahkan berat terlalu jauh ke depan. Tubuhmu mengejar bilah, lalu bahumu menarik tangan.”
-
-Qian kembali ke posisi awal. Ia mencoba sekali lagi dengan langkah lebih pendek. Kali ini garis bilah lebih dekat dengan arah yang diminta, tetapi siku kanannya bergerak terlalu jauh dari tubuh.
-
-Han membetulkan posisi tanpa menarik tangan yang cedera. “Jangan mencari jalan untuk membuat gerakan tampak lebih kuat. Kita sedang mencari gerakan yang dapat kamu kendalikan.”
-
-Qian mengulang gerakan dengan lebih lambat. Kakinya berpindah, berat tubuh mengikuti, lalu bilah bergerak melalui garis pendek. Ujung pedang tetap sedikit bergetar, tetapi tidak keluar jauh dari arah sasaran.
-
-Han mengangkat tangan. “Berhenti di sana.”
-
-Qian menahan posisi. Pangkal ibu jarinya terasa tegang, tetapi belum sakit.
-
-“Bagaimana tanganmu?”
-
-“Masih kaku. Belum terasa nyeri.”
-
-“Jangan lanjutkan hanya karena belum sakit.”
-
-Han meminta Qian menurunkan pedang dan beristirahat. Setelah beberapa saat, ia memeriksa posisi genggaman Qian sekali lagi. Tidak ada pembengkakan baru, tetapi Han tidak mengizinkan pengulangan tambahan.
-
-“Untuk hari ini, satu rangkaian sudah cukup,” katanya. “Kamu berhasil menjaga garis lebih baik karena pijakanmu tidak memaksa bahu bergerak mendahului tubuh. Itu kemajuan kecil. Jangan mengubahnya menjadi alasan untuk menambah latihan.”
-
-Qian mengangguk. Ia tahu gerakan tadi belum cukup untuk digunakan dalam pertarungan. Bahkan dalam latihan tanpa lawan, ia masih harus memikirkan setiap bagian tubuh agar pedang tidak menyimpang.
-
-***
-
-Ketika Qian meletakkan pedang di rak, Tang Mu datang dari sisi aula. Bahunya sudah dapat digerakkan lebih leluasa, meskipun ia belum kembali mengikuti latihan berat.
-
-“Kamu sudah boleh berlatih pedang?” tanyanya.
-
-“Gerakan dasar yang sangat terbatas.”
-
-Tang melihat tangan kanan Qian. “Masih sakit?”
-
-“Kalau tekanannya bertambah.”
-
-“Berarti belum waktunya menguji pedang dengan orang lain.”
-
-“Belum.”
-
-Tang tidak mendesaknya. Ia hanya mengatakan bahwa Han telah menjadwalkan latihan kelompok ringan untuk murid yang kembali pulih. Qian belum tentu dapat ikut, sebab latihan itu melibatkan perpindahan posisi bersama dan kemungkinan benturan tidak sengaja.
-
-Han yang mendengar percakapan tersebut menegaskan bahwa Qian tidak akan dimasukkan ke kelompok itu sebelum tabib memberi izin. Untuk sementara, ia akan berlatih sendiri dengan pengawasan dan batas waktu yang ditentukan.
-
-Qian tidak membantah. Ia tidak ingin cedera tangan menjadi lebih buruk hanya karena ingin mengejar latihan yang dilakukan murid lain.
-
-Di ujung aula, Pei Zhaolin sedang berbicara dengan salah satu pengajar Yunjin. Rombongan mereka akan meninggalkan Lingjian setelah menyelesaikan pertemuan terakhir. Pei sempat melihat Qian, lalu memberi hormat dari kejauhan.
-
-Qian membalasnya.
-
-Tidak ada pembicaraan tentang uji tanding. Han juga tidak membuka kemungkinan latihan berpasangan sebelum kondisi Qian benar-benar memungkinkan.
-
-***
-
-Sebelum meninggalkan aula, Qian melihat bekas garis pedang pada sasaran kayu yang digunakan murid lain. Beberapa tebasan membentuk alur lurus, sementara yang lain menyimpang dan hanya meninggalkan guratan dangkal.
-
-Ia mengingat gerakan yang baru dilakukannya. Ia memahami mengapa bilahnya menyimpang ketika bahu bergerak lebih dahulu, tetapi pemahaman itu belum menjamin tangannya mampu menjaga arah dalam gerakan yang lebih cepat.
-
-Han berdiri di samping rak pedang. “Apa yang sedang kamu pikirkan?”
-
-“Gerakan tadi lebih stabil ketika kaki dan berat tubuh bergerak lebih dahulu. Tetapi saya belum tahu apakah saya dapat mempertahankan garis itu jika arah gerak berubah.”
-
-“Kamu belum perlu menjawabnya sekarang.”
-
-Qian mengembalikan pandangan ke sasaran kayu. “Saya ingin mencobanya setelah tangan saya lebih kuat.”
-
-“Jika tabib mengizinkan. Bukan sebelum itu.”
-
-Qian mengangguk.
-
-Hari itu ia hanya berhasil menyelesaikan satu gerakan dasar dengan kendali yang lebih baik. Ia belum mampu mengulanginya berkali-kali, belum boleh menangkis, dan belum siap menghadapi pedang orang lain.
-
-Namun, untuk pertama kalinya sejak cedera itu, ia dapat merasakan hubungan antara pijakan dan lintasan bilah tanpa harus menutupi kelemahan tangannya dengan genggaman yang dipaksakan.
-
-Itu bukan kemenangan. Hanya satu bagian kecil dari dasar yang masih harus ia bangun.
-
-## Bab 52 — Halaman yang Kembali Ramai
-
-Rombongan Yunjin meninggalkan Lingjian pada pagi yang cerah. Para murid yang bertugas mengantar berdiri di sisi gerbang dalam, sementara beberapa pengajar bertukar salam dengan Shen Lanyue sebelum kereta dan para penunggang bergerak menuruni jalan.
-
-Pei Zhaolin berada di antara murid-murid tamu. Sebelum melewati gerbang, ia menoleh ke arah halaman tempat Qian berdiri bersama Han Zhenyu. Ia memberi hormat singkat. Qian membalasnya tanpa mendekat.
-
-Tidak ada janji untuk bertanding. Kunjungan itu selesai sesuai jadwal, dan masing-masing kembali pada urusannya.
-
-Setelah rombongan menghilang di tikungan jalan, halaman depan perlahan kosong. Para murid Lingjian yang sebelumnya menjadi penonton kembali ke tempat latihan. Suara pedang kayu beradu terdengar lagi dari aula, disusul perintah para pengajar.
-
-Qian tidak langsung bergabung. Han telah menyampaikan bahwa ia harus mengikuti jadwal latihan pribadi dan tidak boleh memasuki latihan berpasangan sebelum mendapat izin baru dari Du Heng.
-
-“Mulai hari ini, kamu kembali mengikuti kegiatan murid luar yang tidak membebani tangan,” kata Han. “Kamu boleh hadir dalam pelajaran teori, pengamatan gerak, dan latihan pijakan yang sudah diizinkan. Untuk pedang, kita mengikuti batas tabib.”
+Han menoleh kepada Qian. “Kamu juga tidak perlu menerima hanya karena dia menunggu. Jika tabib belum mengizinkan, tidak ada latihan.”
 
 “Saya mengerti, Guru.”
 
-“Jangan menganggap semua kegiatan harus kamu ikuti. Jika ada latihan yang berisiko membuat tanganmu terbentur, kamu menepi dan melapor.”
+Hari-hari berikutnya tidak diisi latihan pedang. Qian melakukan gerakan pijakan ringan di bawah pengawasan Han. Ia mengulang perpindahan berat tubuh, perubahan arah, dan cara menjaga keseimbangan tanpa menumpu pada tangan kanan. Ketika pinggangnya terasa tertarik, ia berhenti. Ia tidak lagi mencoba menyelesaikan rangkaian hanya karena tinggal satu gerakan.
+
+Tang Mu juga mulai kembali ke kegiatan murid luar. Bahunya masih belum cukup kuat untuk latihan berat, tetapi ia telah dapat membantu mengurus perlengkapan dan membaca surat keluarga.
+
+“Pengiriman belum berjalan lagi,” kata Tang suatu sore. “Keluargaku menunggu pemeriksaan jalur. Mereka tidak mau membayar penjaga tambahan tanpa tahu apakah rute itu benar-benar aman.”
+
+“Apakah mereka menyalahkan kelompok kita?”
+
+Tang menggeleng. “Mereka tahu kita tidak berhasil membawa laporan. Tetapi mereka juga tahu kita kembali dengan luka. Ayahku hanya ingin tahu kapan jalur dapat digunakan lagi.”
+
+Qian tidak menjawab. Laporan yang hilang tetap membawa akibat bagi orang-orang yang tidak ikut dalam tugas itu.
+
+Pada pemeriksaan berikutnya, Du Heng kembali membuka balutan telapak kanan. Ia memeriksa pangkal ibu jari, menggerakkan setiap jari, lalu meminta Qian menggenggam gulungan kain dengan tekanan ringan. Kali ini Qian dapat menahan kain tanpa rasa sakit segera muncul. Ketika tekanan ditambah, rasa tertarik masih terasa.
+
+“Lebih baik,” kata Du Heng. “Kamu boleh memegang pedang ringan untuk satu rangkaian pendek. Tidak boleh menangkis, menerima benturan, atau mengulang sampai lelah.”
+
+“Apakah boleh melakukan latihan berpasangan?”
+
+“Belum latihan bebas. Jika pengajarmu mengatur uji gerak yang sangat terbatas, tanpa benturan dan dengan penghentian segera, saya tidak melarang. Tetapi satu rasa nyeri berarti selesai. Jangan menyembunyikan keadaan tanganmu.”
 
 Qian mengangguk.
 
-***
+Han mendengarkan seluruh batas itu sebelum menyetujui permintaan Pei. Ia memilih pedang kayu yang ringan, memeriksa gagangnya, lalu menentukan aturan: tiga rangkaian pendek, tidak ada benturan keras, tidak ada serangan ke tangan, dan setiap sentuhan harus berhenti sebelum menekan tubuh. Jika Qian merasa nyeri atau kehilangan kendali, latihan langsung dihentikan.
 
-Di aula pengajaran, beberapa murid luar sedang memeriksa catatan gerak dari pelajaran sebelumnya. Tang Mu duduk di bangku dekat jendela. Bahunya sudah pulih cukup baik untuk menulis dan mengangkat benda ringan, meskipun ia belum diperbolehkan mengikuti latihan yang membutuhkan benturan.
+“Ini bukan duel untuk menentukan siapa lebih kuat,” kata Han. “Kalian menguji jarak dan perubahan irama. Hasilnya tidak memberi kedudukan atau hak apa pun.”
 
-Tang menggeser satu bangku kosong ketika melihat Qian masuk.
+Pei memberi hormat. “Saya setuju.”
 
-“Di sini.”
+Qian menerima pedang kayu dengan tangan kanan. Genggamannya masih terasa kaku, tetapi ia dapat menahan senjata ringan itu tanpa memaksakan ibu jari.
 
-Qian duduk. Di hadapan mereka terdapat lembaran yang menggambarkan posisi awal dan akhir dari beberapa gerak pengantar Tiga Belas Tebasan Dasar. Han meminta murid-murid menjelaskan hubungan antara pijakan dan arah bilah, bukan menghafal urutan gerak semata.
+Han memeriksa posisinya sekali lagi. “Jika kamu tidak sanggup, katakan sekarang.”
 
-Seorang murid di bangku depan menjelaskan bahwa langkah maju selalu membuat tebasan lebih kuat. Han yang berdiri di dekat papan segera mengoreksinya.
+“Saya bisa mencoba sesuai batas ini.”
 
-“Tidak selalu. Jika berat tubuh sudah terlalu jauh ke depan, langkah tambahan justru merusak keseimbangan. Kekuatan bukan hanya soal seberapa jauh tubuh bergerak.”
+“Baik. Kita lakukan besok setelah pemeriksaan singkat Du Heng.”
 
-Qian memperhatikan gambar di lembarannya. Ia mengingat kesalahan sendiri ketika bahu bergerak mendahului kaki. Ia menuliskan catatan singkat di tepi kertas, menggunakan tangan kiri agar pangkal ibu jari kanan tidak tertekan.
+Pei membungkuk kepada Qian. “Saya akan mengikuti aturan yang ditetapkan.”
 
-Tang melirik catatannya. “Kamu menulis dengan tangan kiri sekarang?”
+Qian membalas hormat. Ia tidak merasa undangan itu sebagai kehormatan. Ia hanya mendapat kesempatan menguji apakah pengamatannya dapat bertahan ketika lawan bergerak dengan tujuan sendiri.
 
-“Tangan kanan belum nyaman untuk menahan kuas lama-lama.”
-
-Tang mengangguk. “Saya pernah mencoba menulis dengan tangan kiri ketika pergelangan saya terkilir. Tulisan saya hampir tidak terbaca.”
-
-“Tulisan saya juga tidak lebih baik.”
-
-Tang tersenyum kecil. “Setidaknya kamu tidak perlu menyerahkannya kepada pengajar.”
-
-Percakapan mereka berhenti ketika Han meminta semua murid memperhatikan penjelasan berikutnya. Tang kembali mencatat. Ia tidak selalu memahami hubungan antara perubahan pijakan dan lintasan bilah, tetapi ia dapat mengenali kapan penjelasan itu berkaitan dengan kesalahan yang pernah mereka lihat dalam latihan.
-
-Ketika pelajaran selesai, Tang menyimpan catatannya dan bertanya apakah Qian akan kembali ke halaman latihan.
-
-“Saya harus menemui Han untuk jadwal berikutnya.”
-
-“Saya akan ke Balai Urusan Dalam. Ada kiriman kecil dari keluarga yang harus saya pastikan sudah dicatat. Setelah itu mungkin saya kembali ke aula.”
-
-Qian tidak bertanya lebih jauh. Tang memiliki urusan sendiri di luar latihan, dan ia tidak perlu selalu menjelaskan semuanya.
+Malam itu ia tidak mengulang gerakan dengan pedang. Ia hanya mengingat demonstrasi Yunjin dan kesalahannya saat membaca jeda. Ia tahu bahwa Pei tidak berkewajiban mengulang gerakan yang pernah diperlihatkan.
 
 ***
 
-Han menunggu Qian di sisi halaman yang teduh. Ia tidak membawa pedang. Sebagai gantinya, ia menyiapkan beberapa penanda kayu yang diletakkan pada jarak berbeda.
+## Bab 50 — Jarak yang Dikuasai Lawan
 
-“Tabib belum memberi izin untuk latihan dengan senjata bersama orang lain,” katanya. “Hari ini kita melatih pijakan dan perubahan arah. Tidak ada lompatan, putaran mendadak, atau gerakan yang memaksa tangan kanan menjadi tumpuan.”
+Pemeriksaan singkat Du Heng tidak menemukan pembengkakan baru. Pangkal ibu jari masih kaku, tetapi Qian dapat menggenggam pedang kayu ringan tanpa rasa sakit selama tidak menambah tekanan.
 
-Qian berdiri di titik awal. Han menunjuk penanda pertama, lalu penanda kedua yang terletak sedikit menyamping.
+“Batasnya tetap sama,” kata Du Heng. “Tiga rangkaian pendek. Jangan menahan benturan. Setelah itu, saya periksa lagi.”
 
-“Berjalan ke sana. Ketika mencapai penanda pertama, ubah arah tanpa memperlebar langkah.”
+Qian mengangguk.
 
-Qian melangkah. Pada percobaan awal, ia menggeser kaki terlalu jauh ke samping. Pinggangnya tidak sakit, tetapi tubuhnya kehilangan garis keseimbangan.
+Latihan berlangsung di halaman samping yang telah dikosongkan. Han berdiri di satu sisi, Shen Lanyue di sisi lain. Beberapa murid Lingjian dan Yunjin menyaksikan dari jarak yang ditentukan. Tang berada di antara mereka, bahunya sudah lebih baik tetapi belum boleh mengikuti latihan.
 
-“Ulangi. Jangan mengejar penanda dengan seluruh tubuh.”
+Pei mengambil pedang kayu yang lebih panjang sedikit daripada pedang Qian. Ia menguji keseimbangan senjatanya dengan satu gerakan kecil, lalu berdiri pada jarak beberapa langkah.
 
-Qian kembali ke titik awal. Kali ini ia memperpendek langkah dan memindahkan berat tubuh sebelum mengubah arah. Gerakannya lebih terkendali, meskipun masih lambat.
+“Jangan memaksakan genggaman,” kata Han kepada Qian. “Kamu boleh menghentikan latihan kapan saja.”
 
-Han mengubah posisi salah satu penanda. “Sekarang jangan mengandalkan jarak yang sama. Lihat posisi kaki dan sesuaikan langkahmu.”
+“Baik, Guru.”
 
-Qian sempat bergerak terlalu cepat ketika mengira penanda kedua berada di tempat semula. Ia segera menghentikan langkah dan memperbaiki posisi.
+Shen Lanyue mengangkat tangan. “Mulailah dengan gerakan lambat. Tidak ada benturan keras.”
 
-“Lebih baik berhenti daripada memaksakan langkah yang salah,” kata Han. “Namun, jangan selalu berhenti setelah membuat kesalahan. Kenali bagian yang masih dapat kamu koreksi tanpa membahayakan tubuh.”
+Keduanya memberi hormat.
 
-Qian mencoba lagi. Kali ini ia berhasil mengubah arah dengan langkah pendek, menjaga bahu tetap sejajar, dan tidak membebani tangan kanan. Han mengakhiri latihan setelah beberapa pengulangan terbatas.
+Pada rangkaian pertama, Pei maju dengan langkah pendek. Pedangnya tetap berada di depan tubuh, tetapi ujungnya tidak mengarah lurus ke dada Qian. Ia menjaga jarak sambil menggeser sudut sedikit demi sedikit.
 
-“Cukup. Besok kita tidak harus melakukan hal yang sama. Saya akan menyesuaikan latihan dengan hasil pemeriksaan tabib.”
+Qian memperhatikan kaki depan Pei. Ia menunggu sampai kaki itu menapak, lalu bergerak ke samping untuk menghindari garis bilah.
 
-Qian mengangguk. Ia tidak meminta tambahan latihan.
+Pei tidak mengejar. Ia menarik langkah, mengubah arah, lalu kembali mendekat dari sisi lain.
 
-***
-
-Saat keluar dari halaman, Qian melihat Tang sedang berbicara dengan seorang murid luar lain di dekat lorong. Murid itu membawa dua gulung kain pembungkus barang. Tang memperkenalkan mereka secara singkat.
-
-“Ini Luo Peng. Ia sering membantu mencatat barang yang masuk untuk kebutuhan aula.”
-
-Luo Peng bertubuh tinggi, sama seperti yang pernah dilihat Qian di halaman latihan. Ia mengangguk kepada Qian, lalu kembali memeriksa daftar di tangannya.
-
-“Barang keluarga saya sudah diterima,” kata Tang. “Saya hanya perlu memastikan jumlahnya cocok dengan catatan.”
-
-“Kalau ada selisih, laporkan kepada petugas balai,” jawab Luo. “Jangan mengubah catatan sendiri.”
-
-Tang mengangguk. Ia lalu berpamitan kepada Luo dan berjalan bersama Qian sampai persimpangan lorong.
-
-“Kamu akan terus berlatih sendiri?” tanya Tang.
-
-“Untuk sementara.”
-
-“Kalau begitu, saya mungkin akan lebih sering berada di aula. Bahu saya sudah membaik, tetapi Han belum mengizinkan latihan berat.”
-
-Mereka berpisah di persimpangan. Tang menuju tempat penyimpanan catatan, sedangkan Qian berjalan ke ruang perawatan untuk melaporkan kondisi tangannya setelah latihan pijakan.
-
-Du Heng memeriksa pangkal ibu jari dan mendengarkan laporan Qian. Tidak ada nyeri baru, tetapi tabib itu tetap meminta agar latihan pedang tidak ditambah sebelum pemeriksaan berikutnya.
-
-“Gerakan tanpa senjata boleh dilanjutkan sesuai arahan Han,” katanya. “Untuk pedang, tetap satu rangkaian pendek seperti sebelumnya. Jangan menambah jumlahnya sendiri.”
-
-Qian menerima petunjuk itu.
-
-Halaman Lingjian kembali ramai setelah kunjungan Yunjin berakhir. Murid-murid kembali berlatih, para pengajar kembali memberi pelajaran, dan urusan sekte berjalan seperti biasa. Qian belum dapat mengikuti semuanya. Namun, ia tidak lagi hanya menunggu di ruang perawatan.
-
-Ia mulai menemukan tempatnya kembali di antara kegiatan murid luar, meskipun ruang geraknya masih dibatasi oleh cedera dan kemampuan yang belum matang.
-
-## Bab 53 — Jangkauan yang Berbeda
-
-Pagi itu, halaman latihan bagian timur digunakan oleh tiga kelompok murid luar. Kelompok pertama berlatih pedang, kelompok kedua menggunakan tombak kayu, sedangkan kelompok terakhir membawa tongkat pendek dan panjang. Mereka tidak berlatih bersama. Masing-masing kelompok menempati ruang yang telah ditentukan agar ujung senjata tidak memasuki jalur latihan orang lain.
-
-Qian datang bersama Han Zhenyu. Ia tidak membawa pedang. Du Heng belum mengubah izin latihan tangannya, sehingga hari itu ia hanya boleh mengamati dan melakukan gerakan pijakan ringan tanpa senjata.
-
-“Perhatikan jarak mereka,” kata Han. “Jangan hanya melihat ujung senjata. Lihat kaki, pinggang, dan ruang yang mereka butuhkan.”
-
-Qian berdiri di belakang garis pembatas.
-
-Kelompok tombak sedang berlatih menusuk sasaran jerami. Setiap murid menempatkan satu kaki di depan, lalu mendorong pangkal tombak dengan tangan belakang. Ujung senjata melesat lurus, berhenti sebelum mengenai sasaran, kemudian ditarik kembali ke posisi awal.
-
-Salah seorang murid bergerak terlalu jauh ke depan. Ujung tombaknya memang mencapai sasaran, tetapi tubuhnya tertinggal dan kaki belakang terangkat sedikit. Pengajar kelompok itu segera menghentikannya.
-
-“Jangkauan senjata tidak berarti kamu harus mengejar sasaran dengan tubuh,” tegurnya. “Jika pijakanmu lepas, kamu memberikan kesempatan kepada lawan untuk masuk.”
-
-Qian memperhatikan jarak antara kaki depan dan sasaran. Tombak dapat mencapai tempat yang tidak bisa dijangkau pedang tanpa langkah tambahan. Namun, ketika tombak ditarik kembali, ada waktu ketika ujungnya belum kembali melindungi garis depan.
-
-Ia mencatat hal itu di benaknya.
-
-Di kelompok tongkat, latihan terlihat berbeda. Seorang murid menggunakan tongkat panjang untuk menahan serangan dari sisi luar, kemudian memutar ujungnya ke arah bahu sasaran. Rekannya menggunakan tongkat yang lebih pendek. Ia harus bergerak lebih dekat untuk menyentuh sasaran, tetapi dapat mengubah arah dengan lebih cepat di ruang sempit.
-
-Qian sempat mengira murid bertongkat panjang akan selalu memiliki keunggulan. Namun, ketika keduanya berlatih di antara dua tiang kayu yang dipasang berdekatan, ujung tongkat panjang beberapa kali menyentuh tiang sebelum mencapai sasaran.
-
-Pengajar mereka memindahkan latihan ke ruang terbuka, lalu mengulanginya di jalur yang lebih sempit.
-
-“Senjata yang lebih panjang memberi jangkauan, tetapi ruang juga menentukan bagaimana kamu dapat menggunakannya,” jelas pengajar itu. “Jangan menilai senjata hanya dari jarak terjauh yang bisa dicapainya.”
-
-Qian memandang kedua tiang tersebut. Ia memahami penjelasan itu, tetapi belum dapat membayangkan seluruh cara menghadapinya dalam pertarungan.
-
-Han tidak meminta jawaban.
-
-***
-
-Setelah kelompok tombak menyelesaikan latihan sasaran, pengajar mereka meminta dua murid memperagakan latihan jarak dengan pedang kayu. Salah seorang tetap memegang tombak, sedangkan lawannya menggunakan pedang. Keduanya bergerak perlahan dan berhenti setiap kali jarak menjadi terlalu dekat atau terlalu jauh untuk gerakan yang sedang dilatih.
-
-Murid berpedang mencoba maju setelah tombak ditarik. Pada percobaan pertama, ia bergerak terlalu cepat. Pemegang tombak mengubah sudut ujung senjata dan membuatnya harus menghentikan langkah.
-
-Pada percobaan berikutnya, murid pedang menunggu sampai tombak mulai kembali. Ia bergerak menyamping, bukan lurus ke depan. Namun, pemegang tombak memutar pangkal senjata dan mengubah arah ujungnya. Murid pedang terpaksa mundur sebelum dapat memasuki jarak serang.
-
-Qian memperhatikan perubahan itu. Ia mengira kesempatan masuk muncul tepat ketika tombak ditarik. Akan tetapi, lawan dapat mengubah arah senjata selama proses penarikan. Jarak yang tampak terbuka ternyata belum tentu aman.
-
-“Bagaimana menurutmu?” tanya Han.
-
-“Pedang harus masuk setelah tombak ditarik.”
-
-Han menatapnya sejenak. “Itu baru kesimpulan dari satu gerakan. Apakah tombak selalu ditarik dengan cara yang sama?”
-
-Qian kembali melihat latihan.
-
-Pada percobaan berikutnya, pemegang tombak tidak menarik senjata lurus ke belakang. Ia menggeser pangkalnya dan mengarahkan ujung tombak ke sisi luar, memaksa lawan mengubah langkah sebelum dapat mendekat.
-
-Qian menyadari kesalahannya. Ia telah menganggap penarikan senjata sebagai satu gerakan tunggal, padahal pemegangnya masih dapat mengendalikan arah selama tombak bergerak kembali.
-
-“Tidak,” jawab Qian. “Saya terlalu cepat menyimpulkan.”
-
-“Jangkauan panjang tidak hanya membuat lawan sulit didekati. Senjata itu juga dapat mengubah jalur yang harus kamu lewati. Jika kamu hanya menunggu satu celah, lawan dapat menutupnya.”
-
-Qian mengangguk. Ia tidak mencoba menirukan gerakan pemegang tombak. Ia bahkan belum memahami bagaimana berat senjata itu dibagi antara kedua tangan.
-
-Han menunjuk kelompok tongkat. “Masalahnya berbeda di sana. Tongkat panjang bisa kehilangan ruang gerak di tempat sempit. Namun, jangan menganggap itu berarti lawan bertongkat selalu harus dibawa ke tempat sempit. Lawan juga dapat menolak bergerak ke sana.”
-
-“Jadi, saya harus memperhatikan tempat dan senjatanya sekaligus.”
-
-“Tempat, senjata, tubuh, dan keputusan orang yang memegangnya. Tidak ada satu jawaban yang berlaku untuk semua.”
-
-***
-
-Menjelang siang, latihan berpindah ke kelompok pedang. Han meminta Qian memperhatikan satu pasangan yang berlatih perubahan jarak. Qian mengenali pola dasar yang pernah ia pelajari, tetapi kali ini ia tidak diminta menebak siapa yang akan menyerang.
-
-Mereka diminta mengamati apa yang berubah ketika salah satu murid mengganti panjang langkah.
-
-Qian melihat murid di sebelah kiri menggeser kaki depan sedikit ke luar. Ia mengira murid itu hendak membuka sudut serangan. Namun, ketika gerakan berlanjut, murid tersebut justru menarik kaki belakang dan mundur setengah langkah untuk menghindari bilah lawannya.
-
-Qian tidak segera mengubah kesimpulan. Ia menunggu sampai latihan dihentikan.
-
-“Apa yang kamu lihat?” tanya Han.
-
-“Kaki depannya bergerak ke luar, tetapi ia tidak masuk menyerang. Ia menarik kaki belakang dan mundur.”
-
-“Lalu mengapa kamu mengira ia akan membuka sudut serangan?”
-
-“Karena saya hanya melihat arah kaki depan.”
-
-Han mengangguk. “Kamu mulai memisahkan apa yang terjadi dari dugaanmu. Itu lebih berguna daripada menebak dengan cepat.”
-
-Qian memandang pasangan itu sekali lagi. Ia tidak tahu apakah gerakan tersebut berasal dari kebiasaan pribadi, pelajaran dasar, atau sekadar keputusan yang diambil pada saat itu. Tidak ada alasan untuk memberinya nama atau menganggapnya teknik khusus.
-
-***
-
-Selesai latihan, Han membawa Qian ke halaman kosong di sisi aula. Ia meletakkan tiga penanda kayu pada jarak berbeda.
-
-“Tanpa senjata. Kita hanya menguji apakah kamu dapat menjaga pijakan ketika jarak berubah.”
-
-Qian berdiri di belakang penanda pertama. Han berjalan perlahan mendekat, lalu berhenti sebelum mencapai jarak sentuh. Ia bergerak sedikit ke samping dan mengubah panjang langkah.
-
-Qian mengikuti perubahan itu dengan satu langkah pendek. Pada percobaan pertama, ia bergerak terlalu jauh dan membuka sisi tubuhnya.
-
-“Jangan meniru jarak langkah saya,” kata Han. “Sesuaikan dengan perubahan yang benar-benar terjadi.”
-
-Qian mengulanginya. Kali ini ia menunggu sampai kaki Han mendarat sebelum mengubah pijakan. Ia tidak kehilangan keseimbangan, meskipun terlambat sedikit ketika Han mengubah arah.
-
-Han menghentikan latihan setelah beberapa percobaan. “Cukup. Kamu boleh mengingat apa yang dilihat hari ini, tetapi jangan menganggapnya sebagai kemampuan menggunakan tombak atau tongkat.”
-
-“Saya belum tahu cara menggunakannya.”
-
-“Dan mengamati latihan dasar bukan berarti kamu memahami semua cara seorang ahli menggunakan senjata itu.”
-
-Qian mengangguk. Ia tahu bahwa gerakan yang dilihatnya hanya bagian kecil dari pelajaran. Bahkan untuk pedang yang telah ia pelajari, ia masih kesulitan menjaga garis bilah ketika tubuh bergerak.
-
-***
-
-Di ruang perawatan, Du Heng memeriksa pangkal ibu jari Qian. Tidak ada pembengkakan baru dan tidak ada nyeri setelah latihan pijakan. Namun, kekakuan masih terasa ketika ibu jari ditekuk ke arah telapak.
-
-“Latihan tanpa senjata boleh dilanjutkan seperti hari ini,” kata Du Heng. “Untuk pedang, tetap satu rangkaian pendek. Belum ada izin untuk latihan berpasangan atau menerima benturan.”
-
-“Saya mengerti.”
-
-Du Heng mengganti salep dan memeriksa balutan. “Kamu boleh belajar banyak hal dengan mata, tetapi tanganmu tetap harus pulih dengan waktunya sendiri.”
-
-Qian meninggalkan ruang perawatan setelah menerima petunjuk berikutnya.
-
-Hari itu ia melihat bagaimana tombak menjaga jarak, bagaimana tongkat panjang dibatasi ruang, dan bagaimana pedang harus mencari jalan masuk tanpa menganggap setiap penarikan senjata sebagai kesempatan. Ia belum mengetahui cara menggunakan senjata-senjata itu. Bahkan kesimpulannya tentang satu gerakan saja terbukti keliru.
-
-Namun, ia mulai memahami bahwa menghadapi lawan bukan sekadar membaca gerakan pertama. Ia harus memperhatikan ruang yang tersedia, jangkauan senjata, dan kemungkinan lawan mengubah keputusan.
-
-Untuk saat ini, pengetahuan itu hanya menjadi bahan pengamatan. Belum menjadi kemampuan yang dapat ia andalkan dalam pertarungan.
-
-## Bab 54 — Celah yang Tidak Menunggu
-
-Keesokan paginya, Han Zhenyu tidak membawa Qian ke halaman pedang. Ia mengajaknya ke lapangan kecil di belakang gudang perlengkapan, tempat beberapa petak latihan dipisahkan oleh garis kapur. Di sana terdapat tiang pendek, dua sasaran jerami, dan beberapa bilah kayu tipis yang ditancapkan sebagai penanda batas.
-
-Qian berhenti di tepi lapangan.
-
-“Latihan apa ini?”
-
-“Menentukan jalan yang masih terbuka ketika keadaan berubah.” Han menunjuk tiga petak yang saling berhubungan. “Kamu tidak akan menggunakan senjata. Du Heng belum mengizinkan latihan berpasangan, jadi tidak ada sentuhan atau benturan. Kita hanya menguji keputusan dan pijakan.”
-
-Han meminta Qian berdiri di petak pertama. Sebuah sasaran jerami diletakkan di petak ketiga. Di antara keduanya terdapat jalur sempit yang dibatasi garis kapur.
-
-“Anggap sasaran itu harus kamu capai. Saya akan mengubah jalur yang tersedia. Kamu tidak perlu bergerak cepat. Jangan melewati garis dan jangan memaksakan langkah ketika ruangnya tertutup.”
-
-Qian mengamati lapangan. Jalur paling langsung tampak terbuka, tetapi Han berdiri di dekat sisi kirinya. Sisi kanan dibatasi tiang dan garis kapur.
-
-“Mulai.”
-
-Qian melangkah maju. Han menggeser satu bilah kayu tipis hingga menutup jalur lurus. Qian segera mengubah arah ke kanan, tetapi langkahnya terlalu lebar. Ujung kakinya melewati garis kapur.
+Qian berusaha mempertahankan jarak. Namun, setiap kali ia bergerak, Pei sudah menyesuaikan posisi sebelum Qian sempat mengambil langkah kedua. Ujung pedang Pei berhenti dekat bahu Qian.
 
 “Berhenti,” kata Han.
 
-Qian menunduk melihat kakinya.
+Rangkaian pertama selesai.
 
-“Kamu melihat jalur depan tertutup, lalu memilih jalur yang tampak kosong. Kamu tidak memeriksa lebar ruang yang tersisa.”
+“Dia tidak memaksa masuk,” kata Qian setelah mundur. “Dia membiarkan saya mengubah posisi, lalu mengambil sudut yang membuat saya harus bergerak lagi.”
 
-“Saya terlalu cepat memilih.”
+“Benar,” jawab Han. “Apa yang tidak kamu perhitungkan?”
 
-“Ulangi. Kali ini jangan mengejar sasaran.”
+Qian melihat bekas pijakannya. “Saya hanya berusaha keluar dari garis bilah. Saya tidak memperhatikan ruang yang akan saya tempati setelah bergeser.”
 
-Qian kembali ke titik awal. Ia memperhatikan jarak antara tiang dan garis kapur. Ketika Han menutup jalur depan, Qian menggeser kaki ke samping dengan langkah lebih pendek. Ia menjaga tubuh tetap menghadap sasaran, lalu bergerak melewati celah tanpa menginjak garis.
+Pei menurunkan pedang. “Saya tidak perlu mengejar langkahmu. Jika kamu terus bergerak ke ruang yang saya tinggalkan, saya dapat mengubah jarak sebelum kamu selesai.”
 
-Namun, sebelum mencapai petak ketiga, Han memindahkan bilah kayu kedua. Jalur yang baru saja dipilih Qian kembali tertutup.
+Han memberi aba-aba untuk rangkaian kedua.
 
-Qian berhenti. Ia tidak memaksakan langkah berikutnya.
+Kali ini Qian tidak segera bergeser ketika Pei maju. Ia menunggu sampai jarak benar-benar menyempit. Pei mengubah irama: satu langkah pendek, jeda, lalu gerak maju yang lebih panjang.
 
-“Sekarang?” tanya Han.
+Qian membaca langkah pertama dan mengira jeda berikutnya akan sama seperti sebelumnya. Ia mulai memindahkan berat tubuh ke belakang.
 
-Qian memeriksa sisi lain. Ruang di dekat tiang terlalu sempit untuk dilewati tanpa memutar tubuh. Ia mundur setengah langkah, mengubah sudut berdiri, lalu mengambil jalur di belakang penanda pertama.
+Pei justru masuk ketika Qian sedang memindahkan pijakan. Pedangnya bergerak melintasi garis tengah dan berhenti beberapa jari dari dada Qian.
 
-Ia berhasil mencapai sasaran, tetapi gerakannya lambat.
+Qian mencoba mengubah arah bilah, tetapi tangan kanannya terasa tertarik. Ia tidak memaksakan tangkisan. Ia mundur satu langkah, kehilangan ruang, dan keluar dari batas petak latihan.
 
-Han tidak memujinya. Ia hanya memindahkan kembali bilah kayu dan meminta Qian mengulanginya.
+“Berhenti.”
 
-***
+Du Heng yang berdiri dekat Han segera memeriksa tangan Qian. “Ada nyeri?”
 
-Pada percobaan berikutnya, Han mengubah susunan penanda tanpa memberi tahu Qian. Jalur lurus terbuka lebih lebar, sedangkan sisi kanan kini tertutup oleh dua bilah kayu.
+“Sedikit tertarik, tidak menusuk.”
 
-Qian sempat bergerak ke arah jalur yang biasa ia gunakan. Ia segera menyadari perubahan itu dan menghentikan langkah sebelum kakinya melewati batas.
+“Cukup. Jangan lanjutkan jika gerak berikutnya membutuhkan tekanan.”
 
-“Jangan mengandalkan jalan yang berhasil sebelumnya,” kata Han.
+Han memandang Pei. “Rangkaian kedua selesai. Tidak ada alasan menguji tangan lebih jauh.”
 
-Qian mengatur napas. Ia melihat sasaran, garis pembatas, dan posisi Han. Kali ini ia bergerak ke kiri dengan langkah pendek, kemudian mengubah sudut tubuh ketika jalur menyempit. Ia tidak langsung meneruskan langkah. Ia menunggu sampai Han menggeser bilah kayu berikutnya.
+Pei menurunkan pedang. “Saya setuju.”
 
-Ketika celah terbuka, Qian melangkah melewatinya.
+Qian berdiri di luar petak. Ia tidak menyukai penghentian itu, tetapi rasa tertarik di pangkal ibu jari memang muncul. Ia tidak akan mengubah batas tabib hanya untuk menyelesaikan tiga rangkaian yang telah ditentukan.
 
-Han memindahkan bilah terakhir tepat sebelum Qian mencapai sasaran. Qian berhenti lagi. Ia sudah berada dekat petak ketiga, tetapi tidak memiliki ruang untuk melanjutkan langkah tanpa menyentuh batas.
+Han bertanya, “Apa yang membuatmu terlambat?”
 
-“Kalau ini pertarungan, apa yang kamu lakukan?” tanya Han.
+“Saya menganggap jeda sebelumnya akan terulang. Saya memindahkan berat tubuh sebelum Pei memulai langkah berikutnya.”
 
-Qian melihat posisi Han. “Saya mencari sisi lain.”
-
-“Jika sisi lain juga tertutup?”
-
-Qian terdiam. Ia memandang jalur yang baru dilewatinya. Untuk kembali, ia harus melewati ruang yang sama, tetapi Han dapat menutupnya.
-
-“Saya harus membuat lawan mengubah posisinya.”
-
-“Bagaimana?”
-
-Qian tidak segera menjawab. Ia tahu bahwa mengubah posisi lawan tidak selalu berarti menyerang. Namun, ia belum memiliki cara yang dapat diandalkan untuk memaksanya.
-
-Han menggeser satu penanda ke dekat kaki Qian. “Kamu terlalu sibuk mencari jalan menuju sasaran. Dalam pertarungan, lawan tidak akan membiarkanmu memilih jalur dengan tenang. Kadang-kadang kamu harus membuatnya bereaksi sebelum celah muncul.”
-
-“Dengan serangan?”
-
-“Bisa. Bisa juga dengan ancaman gerak, perubahan jarak, atau menempatkan tubuh di sudut yang tidak ia inginkan. Tetapi jangan menyebut semua itu sebagai satu jawaban. Kamu harus tahu apa yang sedang dihadapi.”
-
-Qian mengingat latihan tombak dan tongkat kemarin. Jangkauan senjata dapat menutup jalur sebelum lawan mendekat. Ruang sempit dapat membatasi gerak senjata panjang, tetapi lawan tidak harus mengikuti arah yang diinginkan.
-
-Ia melihat kembali tiga petak itu.
-
-“Kalau saya hanya menghindar, saya akan terus memberi ruang kepada lawan.”
-
-Han mengangguk. “Itu salah satu masalahnya. Menghindar dapat menyelamatkanmu dari serangan, tetapi tidak selalu mengubah keadaan.”
-
-***
-
-Han kemudian memindahkan sasaran jerami ke sisi lapangan. Ia meminta Qian berdiri di tengah, sementara dirinya bergerak mengitari penanda.
-
-“Sekarang perhatikan perubahan jarak. Jangan bergerak sebelum ada alasan.”
-
-Han mendekat dari depan, berhenti, lalu bergeser ke kiri. Qian menunggu sampai kaki Han menapak sebelum mengubah posisi. Ia mengambil langkah menyamping dan menjaga jarak.
-
-Han tiba-tiba mundur, kemudian masuk kembali melalui sudut yang berbeda. Qian masih menghadap ke arah semula. Ia terlambat memutar kaki dan harus mengambil dua langkah kecil untuk mengembalikan keseimbangan.
-
-“Jangan hanya mengikuti bahu,” kata Han. “Perhatikan kaki dan arah pinggang. Tetapi jangan menganggap keduanya selalu memberi tahu apa yang akan dilakukan.”
-
-Qian mengatur posisi lagi.
-
-Pada percobaan berikutnya, Han mendekat dari sisi kanan. Qian menggeser kaki ke luar, menjaga jarak, lalu memutar tubuh secukupnya agar tidak membelakangi Han. Ia tidak mengejar ketika Han mundur.
-
-Han kembali masuk. Kali ini Qian menunggu perubahan pijakan, lalu bergeser ke sudut yang lebih aman. Ketika Han berhenti, Qian melihat ruang di sisi tubuhnya terbuka sesaat.
-
-Ia mengangkat tangan kiri, menunjuk ruang itu, lalu berhenti.
-
-Han menurunkan tangannya. “Mengapa kamu berhenti?”
-
-“Saya belum tahu apakah celah itu benar-benar terbuka. Saya hanya melihat posisi tubuh Bapak berubah.”
-
-“Benar. Kamu tidak boleh menganggap setiap ruang kosong sebagai kesempatan menyerang. Lawan mungkin sedang menyiapkan gerakan berikutnya.”
-
-Qian menurunkan tangan. Ia tidak merasa telah berhasil. Ia hanya tidak mengulangi kesalahan dengan memaksakan keputusan dari satu petunjuk.
-
-Han mengubah arah pendekatannya. Kali ini ia bergerak lebih lambat, tetapi mengubah panjang langkah tanpa banyak menggerakkan bahu. Qian mengira jarak telah cukup dekat untuk bergeser. Ia bergerak terlalu dini, sehingga ketika Han melanjutkan langkah, sisi tubuh Qian terbuka.
-
-“Kesalahanmu?”
-
-“Saya bergerak sebelum jaraknya benar-benar berubah.”
-
-“Dan apa yang kamu abaikan?”
-
-“Langkah Bapak belum selesai.”
-
-Han mengangguk. “Kamu mulai mengenali kesalahan yang sama dalam keadaan berbeda. Itu belum berarti kamu selalu dapat menghindarinya.”
-
-***
-
-Latihan dihentikan sejenak. Han mengambil sepotong kayu kecil dan meletakkannya di atas sasaran jerami.
-
-“Bayangkan kamu sudah berhasil mengubah sudut dan lawan kehilangan garis serangnya. Apa yang seharusnya terjadi berikutnya?”
-
-“Serangan balasan.”
-
-“Dengan apa?”
-
-Qian melihat tangan kanannya. Ia tidak menjawab.
-
-“Belum perlu memaksakan gerakan,” kata Han. “Kamu belum diizinkan menggunakan pedang dalam latihan seperti ini. Kita hanya membicarakan urutannya.”
-
-Qian memperhatikan posisi penanda. Ia membayangkan satu rangkaian: bergerak ke samping untuk keluar dari garis serang, mengubah sudut agar tidak terus berada di depan lawan, lalu menyerang ketika celah benar-benar terbuka.
-
-Tiga bagian itu terdengar sederhana. Namun, setiap bagian bergantung pada keputusan lawan. Jika langkah pertama terlalu lebar, keseimbangannya hilang. Jika sudut kedua salah, ia justru masuk ke jalur serangan lain. Jika ia melakukan serangan balasan sebelum celah terbuka, lawan dapat menghentikannya.
-
-“Saya bisa mencoba mengingat urutannya,” kata Qian.
-
-“Jangan menghafal urutan seolah-olah lawan akan menunggu giliranmu. Itu hanya kerangka untuk menguji keputusan. Kadang-kadang kamu tidak perlu melakukan bagian pertama. Kadang-kadang kamu harus berhenti setelah mengubah sudut. Tidak semua keadaan memberi kesempatan untuk menyerang.”
-
-Qian mengangguk.
-
-Han menyuruhnya mengulangi latihan petak sekali lagi. Kali ini Qian tidak mencoba mencapai sasaran secepat mungkin. Ia menggeser kaki ketika jalur tertutup, mengubah sudut saat ruang menyempit, lalu berhenti ketika Han memindahkan penanda terakhir.
-
-Ia tidak mencapai sasaran.
-
-“Kenapa berhenti?” tanya Han.
-
-“Jalur berikutnya tertutup. Kalau saya memaksa masuk, pijakan saya akan melewati batas.”
-
-“Bagus. Mengetahui kapan tidak menyerang juga bagian dari keputusan.”
-
-Qian memandang sasaran yang belum tercapai. Ia tidak puas, tetapi memahami alasan latihan dihentikan.
-
-***
-
-Sebelum kembali ke aula, Han meminta Qian menjelaskan apa yang ia pelajari.
-
-“Langkah pertama untuk keluar dari garis serang. Lalu mengubah sudut agar tidak tetap berada di depan lawan. Setelah itu menyerang jika ada celah.”
-
-“Apakah itu selalu harus dilakukan berurutan?”
-
-“Tidak. Kalau langkah pertama sudah membuat lawan kehilangan keseimbangan, kamu mungkin tidak perlu mengubah sudut lagi. Kalau tidak ada celah, kamu tidak boleh memaksakan serangan.”
-
-Han menatapnya dengan tenang. “Kamu baru memiliki gagasan. Jangan memberinya nama, jangan menganggapnya jurus, dan jangan membawanya ke pertarungan sebelum bisa diuji dengan benar.”
-
-Qian mengingat susunan itu. Ia belum memiliki gerakan pedang yang dapat menjalankannya. Tangan kanannya masih belum mampu menahan tekanan berulang, sedangkan tubuhnya belum cukup terlatih untuk berpindah arah tanpa kehilangan keseimbangan.
-
-Namun, untuk pertama kalinya, ia mulai menyusun pengamatan menjadi satu kemungkinan cara bertindak. Bukan tiruan dari gerakan orang lain, melainkan urutan keputusan yang masih harus diuji.
-
-***
-
-Du Heng memeriksa tangan Qian pada sore hari. Pangkal ibu jari masih kaku, tetapi latihan pijakan tidak menimbulkan pembengkakan atau rasa sakit baru.
-
-“Apakah kamu menggunakan tangan kanan sebagai tumpuan?” tanyanya.
+“Apakah kamu melihat tanda yang memastikan jeda itu akan sama?”
 
 “Tidak.”
 
-“Apakah kamu menerima benturan?”
+Pei menambahkan, “Saya mengubah irama, bukan mempercepat tenaga. Ketika kamu mulai mundur, jarak yang ingin kamu jaga sudah berubah.”
 
-“Tidak. Han hanya mengubah jalur dan jarak. Saya bergerak sendiri.”
+Qian memandang garis petak. Pada uji dengan Xu, ia kalah karena dasar dan kecepatan Xu lebih matang, serta ia gagal membaca perubahan pijakan. Kali ini ia kalah karena Pei menguasai jarak dan mengubah irama sebelum Qian menyelesaikan keputusannya. Dua kekalahan itu tidak sama.
 
-Du Heng memeriksa telapak dan pergelangan sekali lagi. “Kalau begitu, lanjutkan latihan tanpa senjata sesuai batas yang sudah diberikan. Jangan menambahkan latihan pedang.”
+Shen Lanyue memandang Qian. “Kamu mengamati dengan baik, tetapi keputusanmu masih tertinggal dari perubahan yang terjadi. Itu bukan kekurangan yang dapat diselesaikan hanya dengan melihat lebih banyak.”
 
-Qian menerima petunjuk itu.
+“Saya mengerti.”
 
-Saat meninggalkan ruang perawatan, ia masih memikirkan tiga bagian yang dibicarakan Han. Ia tidak tahu kapan gagasan itu akan dapat digunakan. Ia juga tidak tahu apakah susunan tersebut akan bertahan ketika berhadapan dengan lawan sungguhan.
+“Belum tentu. Kamu perlu mengalami perbedaan antara melihat jarak dan berada di dalam jarak itu.”
 
-Untuk saat ini, ia hanya memiliki kerangka yang belum matang: keluar dari garis serang, mengubah sudut, lalu membalas ketika kesempatan benar-benar ada.
+Pei memberi hormat kepada Qian. “Terima kasih sudah mencoba. Saya tidak menganggap latihan ini sebagai kemenangan besar. Tanganmu masih membatasi gerakan.”
 
-Dan bahkan kerangka itu belum tentu berhasil.
+Qian membalas hormat. “Tetapi saya tetap kalah dalam dua rangkaian.”
+
+“Benar,” kata Pei. “Dan saya tidak perlu berpura-pura sebaliknya.”
+
+Pei tidak mengejek atau memberi nasihat panjang. Ia mengembalikan pedang kayu ke tempatnya dan bergabung dengan rombongan Yunjin.
+
+Du Heng memeriksa tangan Qian. Tidak ada pembengkakan, tetapi ia memerintahkan penghentian latihan senjata selama beberapa hari. Qian menerima keputusan itu.
+
+Ketika mereka berjalan meninggalkan halaman, Tang menyusul dari belakang.
+
+“Setidaknya kamu tidak jatuh,” katanya.
+
+“Tidak. Aku keluar dari petak.”
+
+Tang mengangkat bahu. “Itu tetap lebih baik daripada memperburuk tanganmu.”
+
+Qian memandangnya. “Kamu melihat bagian kedua?”
+
+“Saya melihat Pei mengubah langkah setelah jeda. Kamu sudah mulai mundur sebelum dia masuk.”
+
+Qian mengangguk. Tang tidak memberi penilaian lebih jauh. Ia memiliki pengamatannya sendiri dan tidak berusaha menghibur Qian.
+
+Hari itu tidak memberinya teknik baru. Ia hanya mengetahui bahwa perubahan jarak dapat memaksanya mengambil keputusan sebelum ia siap, dan lawan yang menguasai irama dapat membuat satu gerakan yang benar menjadi terlambat.
+
+***
+
+## Bab 51 — Isyarat yang Terlambat
+
+Beberapa hari setelah uji tanding, Du Heng mengizinkan Qian kembali melakukan latihan pijakan dan satu rangkaian pedang ringan. Telapak kanan belum pulih sepenuhnya. Ia masih tidak boleh menerima benturan atau melakukan latihan berulang dalam waktu lama.
+
+Pertukaran Yunjin belum berakhir. Pada hari penutupan, kedua perguruan mengadakan simulasi kelompok untuk menguji penjagaan ruang dan komunikasi. Ini bukan turnamen. Setiap kelompok harus menjaga sebuah penanda kain di tengah petak latihan, sementara kelompok lawan berusaha menyentuhnya dengan pedang kayu.
+
+Han menempatkan Qian dalam kelompok Lingjian sebagai pengamat gerak dan pemberi isyarat. Ia tidak ditugaskan menjadi penyerang utama. Tang ikut sebagai anggota yang sudah diizinkan bergerak ringan. Dua murid lain melengkapi kelompok mereka.
+
+“Jangan menyusun rencana sendiri tanpa memberi tahu anggota lain,” kata Han. “Kalian harus menjaga penanda sebagai kelompok. Jika melihat perubahan, sampaikan cukup awal agar rekan dapat menyesuaikan diri.”
+
+Qian mengangguk.
+
+Kelompok Yunjin dipimpin Pei. Mereka berdiri di sisi berlawanan. Pei tidak memberi perhatian khusus kepada Qian. Ia berbicara dengan rekan-rekannya, membagi posisi, lalu memberi tanda bahwa mereka siap.
+
+Simulasi dimulai.
+
+Dua murid Yunjin bergerak ke sisi kiri, sementara Pei tetap berada di tengah. Qian melihat pergeseran itu dan memberi isyarat kepada Tang untuk menjaga ruang di sebelah kiri. Tang bergerak sesuai aba-aba, sedangkan murid lain menutup jalur tengah.
+
+Serangan pertama berhasil ditahan. Salah seorang murid Yunjin menyentuhkan pedang kayu ke lengan penjaga, tetapi tidak mencapai penanda. Kelompok Lingjian mengubah posisi dan menjaga jarak.
+
+Qian memperhatikan Pei. Pemuda itu belum bergerak jauh dari tengah. Kakinya beberapa kali bergeser, tetapi ia tidak segera masuk. Qian mengira Pei sedang menunggu sisi kiri terbuka.
+
+Ia memberi isyarat kepada rekan di belakang untuk memperkuat sisi kiri.
+
+Namun, Pei bergerak ke kanan.
+
+Perubahan itu terjadi ketika dua murid Yunjin di sisi kiri menarik langkah. Kelompok Lingjian mengira serangan akan dilanjutkan dari sisi yang sama. Qian melihat Pei berpindah, tetapi terlambat menyampaikan isyarat.
+
+“Kan—”
+
+Kata itu belum selesai ketika salah seorang rekan Qian sudah bergerak menutup ruang kiri. Pei masuk melalui sisi kanan bersama murid lain. Ujung pedang kayu menyentuh lengan penjaga sebelum kelompok Lingjian sempat mengubah formasi.
+
+“Berhenti,” kata pengajar pengawas.
+
+Penanda kain tetap berada di tempatnya, tetapi kelompok Lingjian kehilangan satu posisi penjagaan. Simulasi dilanjutkan dari keadaan baru, bukan diulang dari awal.
+
+Qian segera mengubah posisi. Kali ini ia tidak hanya memperhatikan Pei, tetapi juga dua murid yang bergerak bersamanya. Ia melihat salah satu dari mereka menahan langkah ketika rekannya maju. Ia memberi isyarat lebih cepat kepada Tang untuk menjaga jalur tengah.
+
+Tang menyesuaikan posisi. Kelompok Lingjian berhasil mencegah serangan berikutnya mencapai penanda, meskipun salah seorang anggota harus mundur karena kehilangan keseimbangan.
+
+Ketika aba-aba akhir berbunyi, kedua kelompok berhenti. Hasilnya tidak bersih bagi siapa pun. Yunjin berhasil menyentuh satu penjaga, tetapi tidak mencapai penanda. Lingjian mempertahankan penanda, tetapi kehilangan susunan awal dan harus mengubah formasi dua kali.
+
+Han meminta setiap kelompok menjelaskan keputusan mereka.
+
+Qian menyampaikan bahwa ia melihat pergeseran Pei, tetapi terlambat memberi isyarat karena terlalu lama memastikan apakah gerakan itu benar-benar menuju sisi kanan.
+
+“Apakah kamu menunggu bukti yang tidak diperlukan?” tanya Han.
+
+“Saya ingin memastikan arah geraknya sebelum memberi perintah.”
+
+“Namun, kamu bukan pemimpin kelompok. Tugasmu memberi tanda yang cukup berguna agar pemimpin dapat memutuskan. Kamu menunggu sampai perubahan itu menjadi serangan.”
+
+Qian menerima koreksi itu.
+
+Tang menambahkan, “Saya bergerak ke kiri karena isyarat awal. Ketika Pei berpindah, saya tidak melihatnya sampai serangan hampir tiba.”
+
+“Apakah isyarat Qian salah?” tanya Han.
+
+“Tidak sepenuhnya. Sisi kiri memang perlu dijaga. Tetapi saya tidak mendapat tanda bahwa ancaman berpindah.”
+
+Han mengangguk. “Itulah sebabnya komunikasi tidak cukup hanya benar. Waktunya juga menentukan.”
+
+Pei mendengarkan dari sisi kelompok Yunjin. Ia tidak menyela. Setelah para pengajar selesai berbicara, ia memberi hormat kepada Han dan Shen Lanyue.
+
+“Terima kasih atas pertukarannya,” kata Shen. “Masing-masing pihak mendapat bahan untuk memperbaiki latihan. Jangan menganggap hasil simulasi sebagai ukuran mutlak kemampuan perguruan.”
+
+Han membalas hormat. “Kami akan menyampaikan hasilnya kepada Balai Pengajaran.”
+
+Rombongan Yunjin bersiap meninggalkan Lingjian setelah urusan penutupan selesai. Pei melewati Qian ketika hendak menuju gerbang samping.
+
+“Semoga tanganmu pulih,” katanya.
+
+“Terima kasih. Semoga perjalanan kalian lancar.”
+
+Pei mengangguk dan melanjutkan langkah. Tidak ada janji untuk bertemu kembali atau permusuhan yang ditinggalkan.
+
+***
+
+Sore itu, Han memanggil Qian ke ruang pengajar. Gu Shouyuan tidak hadir. Di atas meja terdapat catatan singkat tentang latihan, uji tanding Pei, dan simulasi kelompok.
+
+“Kamu sudah mendapat dua pengalaman berbeda,” kata Han. “Xu mengalahkanmu melalui dasar dan kecepatan yang lebih matang. Pei mengalahkanmu dengan mengendalikan jarak serta mengubah irama. Dalam simulasi, kamu melihat perubahan, tetapi terlambat memberi tanda.”
+
+Qian berdiri di depan meja. “Benar, Guru.”
+
+“Apakah kamu merasa pengamatanmu tidak berguna?”
+
+“Tidak. Pengamatan membantu saya melihat perubahan, tetapi saya belum selalu tahu mana yang harus segera disampaikan dan mana yang perlu dipastikan lebih dahulu.”
+
+Han mengangguk. “Itu jawaban yang lebih baik daripada mengatakan kamu hanya perlu melihat lebih teliti.”
+
+Ia menutup catatan. “Kamu boleh mengikuti tugas luar terbatas jika pemimpin kelompok menyetujui dan kondisi tanganmu sesuai pemeriksaan tabib. Kamu belum layak menjadi petarung utama atau mengambil keputusan kelompok. Jangan salah memahami izin ini sebagai pengakuan bahwa kemampuanmu sudah matang.”
+
+“Saya mengerti.”
+
+“Untuk latihan, lanjutkan dasar resmi Lingjian. Jangan menambah rangkaian gerak sendiri sebagai pengganti pelajaran. Gagasan yang kamu susun boleh dicatat dan diuji dalam latihan yang diizinkan, tetapi belum menjadi teknik.”
+
+Qian mengangguk. Ia tidak menyebut susunan tiga tahap itu sebagai jurus. Ia tahu gerakan tersebut masih dapat gagal jika lawan tidak memberi respons yang ia perkirakan.
+
+Han membiarkannya pergi.
+
+Di luar ruang pengajar, Tang sedang menunggu petugas Balai Tugas. Ia membawa surat dari keluarganya dan berniat menanyakan kapan jalur Qingshui dapat dibuka kembali.
+
+“Kamu mendapat tugas lagi?” tanya Tang.
+
+“Belum. Han hanya mengatakan saya boleh mengikuti tugas terbatas setelah kondisi tangan diperiksa dan pemimpin kelompok menyetujui.”
+
+Tang mengangguk. “Aku juga akan mencari tugas jika bahuku sudah pulih. Keluargaku masih membutuhkan kabar jalur.”
+
+Mereka tidak membuat janji untuk selalu berangkat bersama. Kepentingan Tang tetap miliknya sendiri, begitu pula keputusan Qian.
+
+Qian berjalan menuju halaman timur. Beberapa murid sedang mengulang Tiga Belas Tebasan Dasar. Ia berdiri sebentar di tepi, lalu masuk ke kelompok latihan yang telah ditentukan Han.
+
+Ia belum menjadi pendekar yang mampu mengandalkan pedang dalam setiap keadaan. Telapak kanannya masih membatasi genggaman dan benturan. Tenaga dalamnya baru mengikuti pola dasar dengan hasil yang belum seragam. Susunan gerak yang ia pikirkan belum menjadi jurus, dan dua kekalahan telah menunjukkan bahwa pengamatan tidak menjamin kemenangan.
+
+Namun, kini ia memiliki sesuatu yang tidak dimilikinya pada awal Era 2: hak belajar, dasar resmi yang mulai terbentuk, pengalaman lapangan, serta pemahaman bahwa setiap keputusan membawa akibat bagi orang lain.
+
+Ia belum ingin menjadi pendekar terkuat. Ia hanya ingin memiliki cukup kemampuan agar hidupnya tidak selalu ditentukan oleh orang yang lebih kuat.
+
+Untuk saat ini, itu sudah menjadi alasan untuk terus belajar.
+
