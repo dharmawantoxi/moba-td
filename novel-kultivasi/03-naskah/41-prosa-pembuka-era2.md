@@ -7939,3 +7939,111 @@ Qian berjalan perlahan meninggalkan halaman. Ia tidak memperoleh kemenangan atau
 Namun, ia mulai memahami satu hal yang tidak tampak dalam demonstrasi: jarak bukan sekadar ruang di antara dua orang. Jarak berubah bersama keputusan, jeda, dan pijakan. Mengingat gerakan lawan tidak cukup jika ia menganggap lawan akan terus bergerak dengan cara yang sama.
 
 Untuk sementara, itulah batas pemahaman yang dapat ia bawa pulang.
+
+## Bab 50 — Genggaman yang Belum Utuh
+
+Tiga hari berlalu sebelum Du Heng memanggil Qian untuk pemeriksaan berikutnya. Selama waktu itu, Qian hanya berjalan dan melakukan gerakan ringan sesuai izin. Ia tidak mengulang latihan bersama Pei, meskipun beberapa kali melihat rombongan Yunjin berlatih di halaman lain.
+
+Pagi itu, Du Heng memeriksa pinggangnya lebih dahulu. Qian diminta membungkuk sedikit, memutar badan dalam batas nyaman, lalu melangkah ke samping. Tarikan yang sebelumnya muncul sudah jauh berkurang.
+
+“Pinggangmu membaik,” kata Du Heng. “Kamu boleh kembali melakukan latihan pijakan biasa, tetapi jangan melakukan gerakan mendadak atau memaksakan putaran penuh.”
+
+Qian mengangguk.
+
+Pemeriksaan beralih ke tangan kanan. Du Heng membuka balutan dan memeriksa pangkal ibu jari. Ia meminta Qian menggerakkan setiap jari, menyentuhkan ibu jari ke ujung telunjuk, lalu menggenggam kain yang digulung.
+
+Qian dapat menggenggamnya lebih baik daripada sebelumnya. Namun, ketika Du Heng meminta tekanan sedikit ditambah, rasa nyeri muncul lagi di pangkal ibu jari.
+
+“Lepaskan.”
+
+Qian menurut.
+
+“Sudah ada kemajuan, tetapi belum cukup untuk menahan benturan atau menggenggam kuat,” kata Du Heng. “Kamu boleh memegang benda ringan sebentar. Jika nyeri muncul, segera lepaskan. Jangan menguji kekuatan tanganmu berulang kali.”
+
+“Apakah saya boleh memegang pedang latihan?”
+
+“Boleh untuk waktu singkat, tanpa mengayunkannya dengan tenaga dan tanpa menangkis. Saya tidak mengizinkan latihan penuh. Jika tanganmu sakit ketika memegangnya, hentikan.”
+
+Qian menerima batas itu. Ia tidak meminta izin tambahan.
+
+Du Heng membalut kembali pangkal ibu jari dengan lapisan yang lebih tipis. “Periksa lagi setelah beberapa hari. Jangan menganggap rasa sakit yang berkurang berarti tanganmu telah pulih.”
+
+***
+
+Han Zhenyu membaca catatan pemeriksaan sebelum membawa Qian ke sisi aula yang tidak digunakan. Ia memilih pedang latihan paling ringan yang tersedia, lalu memeriksa gagangnya untuk memastikan tidak ada bagian yang kasar atau retak.
+
+“Pegang tanpa mengencangkan jari,” kata Han. “Kita hanya akan melihat apakah tanganmu mampu mempertahankan posisi. Tidak ada ayunan penuh.”
+
+Qian menerima pedang itu dengan tangan kanan. Ia menempatkan ibu jari dan jari-jari pada gagang, tetapi tidak menutup genggaman sepenuhnya. Berat pedang terasa ringan, meskipun pangkal ibu jarinya tetap menegang.
+
+Han memperhatikan posisi tangannya. “Jangan mengubah cara menggenggam untuk menutupi rasa sakit. Jika posisi itu tidak dapat dipertahankan, kita berhenti.”
+
+Qian berdiri dengan kaki terbuka selebar bahu. Han mengatur jarak kedua kakinya, lalu meminta ia mengangkat pedang perlahan ke garis tengah.
+
+Pada gerakan pertama, ujung pedang bergeser ke bawah. Qian berusaha memperbaikinya dengan menekan gagang lebih kuat. Rasa nyeri segera muncul.
+
+“Berhenti.”
+
+Qian menurunkan pedang. Ia meletakkannya di atas meja rendah, bukan menyerahkannya dengan gerakan tergesa-gesa.
+
+Han memeriksa tangannya tanpa menekan bagian yang sakit. “Apa yang terjadi?”
+
+“Genggaman saya melemah ketika ujung pedang mulai turun. Saya mencoba menahannya dengan ibu jari.”
+
+“Dan itu menimbulkan nyeri.”
+
+“Benar.”
+
+“Jangan mengulang gerakan yang sama dengan genggaman lebih kuat. Itu bukan perbaikan.”
+
+Han mengambil pedang dan memperlihatkan posisi awal. Ia tidak melakukan ayunan. Ia hanya menunjukkan bagaimana garis bilah dapat dipertahankan melalui susunan lengan, siku, dan bahu tanpa mengandalkan tekanan berlebihan pada ibu jari.
+
+“Ketika tanganmu belum mampu bekerja penuh, bagian tubuh lain dapat membantu menjaga posisi,” katanya. “Tetapi itu bukan alasan untuk membebani bagian yang sedang cedera. Hari ini kita hanya mengamati posisi. Kamu tidak perlu memaksakan gerakan.”
+
+Qian memperhatikan susunan lengan Han. Ia dapat melihat bahwa siku tidak terkunci dan bahu tidak terangkat. Namun, ketika mencoba mengangkat pedang kembali, ujung bilah tetap bergetar sedikit.
+
+Ia menurunkannya sebelum rasa sakit bertambah.
+
+Han mengangguk. “Cukup. Kamu sudah tahu batas hari ini.”
+
+Qian menatap pedang di atas meja. Ia merasa kesal karena gerakan sederhana itu masih sulit dilakukan. Namun, ia tidak menganggap kesulitan tersebut sebagai alasan untuk memaksa tangan.
+
+“Apakah saya boleh mencoba lagi besok?” tanyanya.
+
+“Tidak. Ikuti jadwal pemeriksaan. Latihan tangan tidak dilakukan setiap kali kamu merasa ingin mencoba.”
+
+Qian mengangguk. Ia mengembalikan pedang ke tempatnya.
+
+***
+
+Dari sisi halaman, Pei Zhaolin sempat melihat latihan singkat itu ketika selesai berlatih bersama rombongannya. Ia tidak mendekat sampai Han memberi isyarat bahwa sesi telah berakhir.
+
+“Apakah tangannya sudah lebih baik?” tanya Pei.
+
+“Sedikit,” jawab Han. “Belum cukup untuk latihan berpasangan.”
+
+Pei memandang Qian, tetapi tidak bertanya tentang hasil gerakannya. “Kalau begitu, saya akan menunggu sampai ada izin.”
+
+“Kamu tidak perlu menunggu di sini,” kata Han. “Pertukaran Yunjin akan segera berakhir. Jika jadwal kalian mengharuskan pulang lebih dahulu, tidak perlu mengubahnya karena latihan ini.”
+
+“Saya memahami. Saya hanya ingin melanjutkan jika waktunya memungkinkan.”
+
+Qian membalas hormat kepada Pei. “Saya belum dapat memastikan kapan tangan ini siap.”
+
+“Tidak masalah,” kata Pei. “Latihan yang dilakukan sebelum waktunya tidak akan memberi gambaran yang tepat.”
+
+Pei kembali kepada rombongannya. Tidak ada tantangan atau janji yang dibuat di antara mereka.
+
+Han menyuruh Qian menemui Du Heng untuk melaporkan rasa nyeri yang muncul saat memegang pedang. Setelah mendengar penjelasannya, tabib itu menegaskan bahwa latihan tangan harus tetap singkat dan tidak boleh diulang hari itu.
+
+“Jangan mengejar kemajuan dalam satu pagi,” kata Du Heng. “Tubuh tidak pulih karena kamu tidak sabar.”
+
+Qian menerima balutan baru dan meninggalkan ruang perawatan.
+
+Ia telah kembali memegang pedang, tetapi belum dapat menggunakannya dengan bebas. Genggaman yang lemah membuat ujung bilah sulit dijaga tetap stabil. Jika ia mencoba memperbaikinya dengan menambah tekanan, rasa sakit kembali muncul.
+
+Ia mulai memahami bahwa menguasai gerakan bukan hanya soal mengetahui arah bilah atau membaca pijakan lawan. Tubuhnya sendiri harus mampu menjalankan keputusan itu.
+
+Untuk saat ini, ia belum siap menghadapi Pei dengan pedang.
+
+Qian tidak menyukai kenyataan tersebut, tetapi ia tidak akan mengubahnya menjadi alasan untuk mencederai tangannya sendiri.
