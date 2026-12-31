@@ -937,3 +937,18 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian tidak mengikuti latihan kelompok atau latihan berpasangan. Pei tidak menantang atau berlatih dengannya; rombongan Yunjin bersiap menyelesaikan kunjungan.
 - [ ] Tidak ada teknik pribadi baru, jurus bernama baru, qi tempur, kemajuan kultivasi, atau duel.
 - [ ] Luka telapak kanan tetap menjadi batas fisik dan setiap peningkatan aktivitas memerlukan izin tabib.
+
+## 56. Pemeriksaan tambahan prosa Era 2 — Bab 52
+
+- [ ] Rombongan Yunjin meninggalkan Lingjian setelah menyelesaikan kunjungan terjadwal; Pei dan Qian hanya bertukar salam, tanpa janji duel atau rivalitas yang dipaksakan.
+- [ ] Qian kembali mengikuti kegiatan murid luar yang tidak membebani tangan: pelajaran teori, pengamatan gerak, dan latihan pijakan sesuai izin.
+- [ ] Qian tidak mengikuti latihan berpasangan atau latihan kelompok yang berisiko benturan sebelum mendapat izin tabib.
+- [ ] Latihan pijakan Han terbatas pada langkah biasa dan perubahan arah terkendali; tidak ada lompatan, putaran mendadak, tumpuan tangan kanan, atau gerakan berbahaya bagi pinggang.
+- [ ] Qian membuat kesalahan terukur saat mengubah arah dan memperbaikinya secara terbatas; tidak muncul kemampuan baru secara mendadak.
+- [ ] Latihan pedang tetap dibatasi satu rangkaian pendek sebagaimana izin Du Heng pada Bab 51; tidak ada tambahan jumlah latihan.
+- [ ] Du Heng memeriksa kondisi setelah latihan dan tidak memberi izin lebih luas. Telapak kanan tetap belum pulih sepenuhnya.
+- [ ] Tang Mu memiliki urusan sendiri terkait kiriman keluarga dan pencatatan barang; ia bukan pengikut atau sahabat yang selalu mengikuti Qian.
+- [ ] Interaksi Tang dan Qian wajar, tidak mengubah Tang menjadi anggota tim tetap atau menghapus kepentingan dagangnya.
+- [ ] Luo Peng tetap karakter yang sudah muncul dalam latihan kelompok sebelumnya; jangan memberinya kedudukan atau hubungan baru yang belum ditetapkan.
+- [ ] Tidak ada jurus pribadi baru, teknik eksklusif yang ditiru, qi tempur, kemajuan kultivasi, duel, atau promosi.
+- [ ] Tidak dibuat berkas audit baru; pemeriksaan dicatat di dokumen konsistensi yang sudah ada.
