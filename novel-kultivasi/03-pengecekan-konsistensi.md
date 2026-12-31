@@ -804,3 +804,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Song Jue belum ditemukan dan laporan bersegel belum diketahui keberadaannya.
 - [ ] Tidak ada teknik bernama baru, qi tempur, kemajuan kultivasi, atau kemenangan pribadi Qian.
 - [ ] Audit pembacaan internal Bab 42 tercatat di `75-audit-pembacaan-prosa-era2-bab42.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 48. Pemeriksaan tambahan prosa Era 2 — Bab 43
+
+- [ ] Bab 43 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Setelah serangan pertama dihindari pada Bab 42, kelompok menghadapi penyergapan kedua dari beberapa sisi Pos Batu Lonceng; ancaman ini tidak dapat diselesaikan hanya dengan mengamati tanda awal.
+- [ ] Fang Jichuan tetap memimpin dan memerintahkan kelompok menjaga jarak; Qian tidak mengambil alih komando.
+- [ ] Kelompok menemukan darah yang belum kering dan potongan tali/kulit yang mungkin berasal dari kantong surat, tetapi belum memastikan kepemilikannya.
+- [ ] Serangan datang dari pintu dan sisi bangunan; posisi kelompok terpecah dan komunikasi terganggu.
+- [ ] Qian memperingatkan Tang Mu terhadap satu serangan, tetapi tidak mengalahkan lawan. Ia terlambat membaca perubahan pijakan penyerang lain dan mengalami luka ringan serta benturan.
+- [ ] Telapak kanan Qian tetap dibatasi; ia tidak menggenggam senjata, menangkis, atau menopang tubuh dengan telapak tersebut.
+- [ ] Tang terluka pada lengan dan Zhao Ning mengalami cedera lutut yang menghambat pijakan; Fang juga menerima benturan pada lengan.
+- [ ] Song Jue terlihat dalam keadaan terikat di halaman belakang; ciri visualnya konsisten: tubuh kurus, rambut disanggul rendah dengan tali biru, bekas sayatan pendek di dagu, dan pakaian kurir kelabu.
+- [ ] Kelompok tidak membebaskan Song Jue atau mengambil laporan bersegel; beberapa penyerang masih menjaga jalur dan kelompok tidak memiliki kemampuan untuk menembus pertahanan.
+- [ ] Fang memerintahkan mundur karena kondisi anggota dan risiko dikepung; Qian tidak mengejar Song Jue sendirian.
+- [ ] Bab berakhir dengan kurir dan laporan masih tertinggal; penyelamatan dan akibat kehilangan laporan harus mengikuti rancangan adegan berikutnya.
+- [ ] Tidak ada teknik bernama baru, qi tempur, kemajuan kultivasi, atau kemenangan pribadi Qian.
+- [ ] Audit pembacaan internal Bab 43 tercatat di `76-audit-pembacaan-prosa-era2-bab43.md`; penilaian model bukan pengganti uji pembaca manusia.
