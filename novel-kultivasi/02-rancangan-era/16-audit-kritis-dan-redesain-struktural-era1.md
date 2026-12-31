@@ -1,6 +1,8 @@
 # Audit Kritis dan Redesain Struktural Era 1 — Langit Kedua
 
-> **Status: audit historis atas prototipe lima bab; bukan penilaian versi prosa terbaru.** Temuan pemadatan dramatik dalam dokumen ini menjadi alasan penulisan ulang. Prototipe tersebut telah digantikan oleh tujuh bab kerja dalam `18-prosa-revisi-era1.md`; penilaian terbaru terdapat pada audit 32–34. Putusan 7,4/10 tidak lagi dipakai. Era 2 tetap tertutup.
+> **ARSIP RANCANGAN LAMA — BUKAN ACUAN AKTIF.** Seluruh prosa telah dihapus dan roadmap global sedang direkonstruksi. Dokumen ini dipertahankan hanya sebagai bahan ide dan catatan sebab-akibat. Jangan mengikuti perintah penulisan prosa, status era, jumlah unit, atau keputusan plot di dalamnya tanpa mengujinya terhadap roadmap utama yang baru.
+
+> **Status: audit historis atas prototipe lima bab; bukan penilaian versi prosa terbaru.** Temuan pemadatan dramatik dalam dokumen ini menjadi alasan penulisan ulang. Prototipe tersebut telah digantikan oleh prosa lama yang telah dihapus; penilaian terbaru terdapat pada audit 32–34. Putusan 7,4/10 tidak lagi dipakai. Roadmap global, bukan urutan dokumen lama, menentukan kapan tahap berikutnya dikembangkan.
 
 ## 1. Putusan utama
 
