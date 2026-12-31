@@ -372,6 +372,122 @@ Untuk pertama kalinya, ia melihat dengan jelas perbedaan antara memahami gerakan
 
 ***
 
+## Bab 11 — Aliran yang Tidak Seragam
+
+Dua hari setelah uji dengan Xu Cheng, tabib mengizinkan Qian kembali memegang pedang kayu untuk gerakan lambat. Genggaman kuat dan benturan tetap dilarang. Pangkal ibu jarinya tidak lagi panas, tetapi tekanan dari samping masih menimbulkan nyeri tumpul.
+
+Han tidak langsung membawanya kembali ke latihan berpasangan.
+
+Pagi itu, ia mengumpulkan beberapa murid di ruang samping halaman timur. Di atas meja terdapat lembaran tipis berisi pola pernapasan dan jalur sirkulasi tenaga dalam dasar Lingjian.
+
+“Ilmu pedang tidak hanya mengandalkan otot,” kata Han. “Namun, jangan mengira tenaga dalam dapat menggantikan pijakan dan ketepatan. Kalian akan mempelajari metode dasar yang diizinkan bagi murid luar. Ikuti urutannya. Jangan mengubah jalur karena merasa menemukan cara yang lebih cepat.”
+
+Han duduk bersila dan memperagakan cara menenangkan napas. Ia menarik udara perlahan, menahannya sesaat, lalu mengembuskannya sambil mengarahkan perhatian ke bagian bawah perut. Setelah beberapa putaran, ia menjelaskan jalur sirkulasi dasar yang harus diikuti murid.
+
+“Jangan memaksa tenaga bergerak. Kumpulkan dahulu, lalu ikuti jalur yang diajarkan. Jika napas tidak teratur, hentikan dan mulai lagi.”
+
+Qian mengikuti petunjuk itu.
+
+Pada putaran awal, ia hanya merasakan napas dan ketegangan otot. Setelah beberapa kali mengulang, muncul kehangatan samar di bawah pusar. Ia berusaha mengikuti jalur yang dijelaskan Han, tetapi rasa hangat itu tidak bergerak dengan lancar. Pada satu bagian, aliran terasa tertahan. Ketika ia mencoba mendorongnya, napasnya justru menjadi pendek.
+
+“Berhenti,” kata Han.
+
+Qian membuka mata.
+
+“Apa yang kamu rasakan?”
+
+“Awalnya ada rasa hangat. Ketika saya mengikuti jalur, sebagian terasa tertahan. Saya mencoba mendorongnya, tetapi napas saya berubah.”
+
+“Jangan mendorong. Kembali ke napas biasa.”
+
+Qian mengikuti perintah.
+
+Han memeriksa denyut di pergelangan tangannya sebentar. Ia tidak menunjukkan keterkejutan. “Kendali tenaga dalammu belum matang. Jangan memaksakan sirkulasi. Besok kita ulangi dengan putaran lebih pendek.”
+
+“Apakah alirannya seharusnya terasa sama di setiap bagian?”
+
+“Tidak semua murid merasakan hal yang sama. Tetapi selama kamu belum mampu menjaga napas dan mengikuti pola dasar, kamu tidak punya alasan untuk mengubah metode.”
+
+Qian menunduk. “Saya tidak akan mengubahnya.”
+
+Han mengakhiri sesi tanpa memberi penjelasan lain. Qian tidak memperoleh peningkatan kekuatan. Ia bahkan belum dapat memastikan apakah kehangatan tadi benar-benar mengikuti jalur yang diajarkan atau hanya muncul karena ia terlalu memusatkan perhatian.
+
+Pada sesi berikutnya, Han menggabungkan latihan pijakan dengan pengenalan jarak senjata bertangkai panjang. Seorang murid membawa tongkat kayu sepanjang lengan lebih dari dua kali. Tongkat itu bukan senjata khusus atau teknik rahasia, melainkan alat latihan untuk memperlihatkan bagaimana jangkauan mengubah ruang gerak.
+
+Han meminta murid tersebut menjaga ujung tongkat mengarah ke dada lawan. Qian berdiri di luar jangkauan, memperhatikan cara pemegang tongkat menggeser kaki ketika lawannya mendekat.
+
+“Jika kamu masuk dari depan tanpa mengubah garis, apa yang terjadi?” tanya Han.
+
+“Ujung tongkat dapat menyentuh lebih dahulu,” jawab Qian.
+
+“Lalu jika lawan menarik tongkat?”
+
+Qian memperhatikan demonstrasi berikutnya. Pemegang tongkat menarik senjatanya, mengubah posisi tangan, lalu menyapu rendah. Lawannya harus mundur dan mengubah pijakan.
+
+“Jaraknya berubah sebelum saya mencapai bagian tengah,” kata Qian.
+
+“Benar. Jangan menganggap senjata panjang hanya memiliki keunggulan ketika ujungnya mengarah kepadamu. Perhatikan ruang yang dibutuhkan untuk menarik, memutar, dan mengembalikannya.”
+
+Han meminta Qian mencoba gerakan tanpa senjata. Ia harus keluar dari garis serang, mengubah sudut, lalu berhenti sebelum memasuki jangkauan tongkat. Pada percobaan pertama, Qian bergerak menyamping terlalu jauh. Ia kehilangan posisi dan tidak memiliki jalan untuk mendekat.
+
+Pada percobaan kedua, ia menunggu tongkat bergerak. Ia melangkah keluar dari garis, lalu maju satu langkah ketika ujung senjata melewati sisi tubuhnya. Namun, pemegang tongkat tidak menarik senjata seperti sebelumnya. Ia justru memutar gagang dan mengarahkan ujung belakang ke rusuk Qian.
+
+Qian berhenti sebelum terkena.
+
+“Kesalahan apa?” tanya Han.
+
+“Saya menganggap ia akan menarik tongkat setelah serangan pertama. Padahal ia dapat mengubah arah tanpa menarik seluruh senjata.”
+
+“Jadi?”
+
+“Saya hanya membaca satu kemungkinan.”
+
+Han mengangguk. “Dan lawan tidak berkewajiban memilih kemungkinan yang kamu harapkan.”
+
+Qian mengulang gerakan dengan kecepatan lebih rendah. Kali ini ia tidak langsung maju setelah keluar dari garis serang. Ia menjaga jarak sampai tongkat benar-benar kehilangan arah ke tubuhnya. Ketika pemegang tongkat mengubah posisi, Qian bergeser lagi dan berhenti di luar jangkauan.
+
+Tidak ada serangan balasan. Han tidak memintanya menyerang.
+
+“Cukup,” kata pengajar itu. “Kamu belum perlu membuktikan bahwa kamu bisa masuk. Kamu perlu memahami kapan jalan masuk itu benar-benar ada.”
+
+Qian mengembalikan posisi kaki. Ia mulai melihat bahwa beberapa gerakan yang ia amati dapat disusun menjadi keputusan berurutan: keluar dari garis serang, mengubah sudut, lalu membalas hanya jika celah benar-benar terbuka. Namun, urutan itu belum menjadi jurus. Ia belum mengujinya dengan lawan yang bergerak bebas, dan dua percobaan tadi sudah menunjukkan betapa mudahnya ia salah membaca maksud lawan.
+
+Ia mencatatnya di papan kecil dengan tangan kiri. Tidak ada nama untuk susunan itu.
+
+Sore harinya, tabib memeriksa telapak kanan Qian. Tidak ada pembengkakan baru. Kekakuan tetap ada, terutama ketika ibu jari ditekuk ke arah telapak.
+
+“Latihan tanpa benturan boleh diteruskan,” kata tabib. “Jangan menambah genggaman atau menguji kekuatan sendiri.”
+
+“Saya juga berlatih mengikuti metode tenaga dalam.”
+
+“Apakah kamu memaksakan aliran?”
+
+“Tidak. Pengajar meminta saya berhenti ketika napas berubah.”
+
+Tabib mengangguk. “Teruskan sesuai arahan pengajar. Jika rasa hangat berubah menjadi nyeri atau membuat napasmu sesak, hentikan dan laporkan. Jangan mencoba mengatasi sesuatu yang belum kamu pahami.”
+
+Qian menerima balutan tipis yang baru. Ia tidak menanyakan kapan tangan itu pulih sepenuhnya.
+
+Saat keluar dari ruang perawatan, seorang murid pelayan menghampirinya.
+
+“Chen Qian?”
+
+Qian berhenti.
+
+“Pengajar Han meminta kamu datang ke Balai Pengajaran besok pagi. Ada urusan yang ingin dibicarakan Tetua Gu.”
+
+Qian menatapnya. “Apakah saya harus membawa sesuatu?”
+
+“Tidak ada pesan lain.”
+
+Murid itu pergi.
+
+Qian berjalan kembali ke asrama. Ia memikirkan uji dengan Xu, aliran hangat yang belum dapat ia kendalikan, dan gerakan tongkat yang berubah arah ketika ia mengira lawan akan menariknya. Semua itu belum memberinya kemampuan untuk menang. Bahkan susunan gerak yang mulai ia pikirkan masih dapat gagal sebelum mencapai tahap terakhir.
+
+Ia tidak tahu apa yang akan ditanyakan Gu. Ia hanya tahu bahwa ia belum memiliki alasan untuk menganggap dirinya siap.
+
+***
+ 
 ## Bab 41 — Tugas di Luar Gerbang
 
 Qian baru saja keluar dari ruang perawatan ketika seorang murid pelayan menghampirinya.
@@ -412,7 +528,7 @@ Gu membuka catatan tipis di atas meja. “Han menyampaikan bahwa kamu dapat meng
 
 “Saya mencoba memperhatikan pijakan dan perpindahan berat tubuh. Namun, saya belum selalu dapat menghubungkannya dengan gerakan berikutnya.”
 
-Gu menutup catatan. “Apa yang kamu lihat dari latihan pedang panjang kemarin?”
+Gu menutup catatan. “Apa yang kamu lihat dari latihan senjata bertangkai panjang kemarin?”
 
 Qian menjelaskan urutan kaki belakang, putaran pinggang, dan kembalinya bilah ke garis tengah. Ia berhenti ketika sampai pada bagian yang tidak dapat dipastikannya.
 
