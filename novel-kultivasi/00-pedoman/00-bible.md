@@ -236,7 +236,7 @@ Musuh langsung Qian pada masa awal adalah orang-orang yang menyalahgunakan kedud
 
 **Ma Zhen** adalah pengawas budak yang menjadi tekanan antagonistik lokal pada Era 1. Ia menyalahgunakan kendali atas jatah, catatan kerja, dan giliran pekerja. Kekuatannya berasal dari jabatan, bukan tingkat bela diri tinggi. Rupa serta perilakunya mengikuti panduan tokoh. Ia bukan musuh utama seluruh novel.
 
-Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan berintegritas dan menolak pengalihan tanggung jawab Balai Pengajaran kepada budak, tetapi ia tidak menjadi penyelamat Qian dan tidak memperjuangkan pembebasan pribadinya.
+Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, orang netral atau acuh, serta individu yang tulus membantu. Gu Shouyuan berintegritas dan menolak pengalihan tanggung jawab Balai Pengajaran kepada budak, tetapi ia tidak menjadi penyelamat Qian, tidak menebusnya, dan tidak memperjuangkan pembebasan pribadinya. Pada akhir Era 1, Qian tetap budak dan dialokasikan ke Daftar Budak Tugas Berisiko.
 
 ### Gu Shouyuan
 
