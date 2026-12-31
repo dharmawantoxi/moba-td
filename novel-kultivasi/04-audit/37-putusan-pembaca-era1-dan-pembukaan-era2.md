@@ -170,3 +170,40 @@ Era 2 kini **lulus sementara pada tingkat struktur dan ritme draf**. Urutan baru
 - **Kesiapan melanjutkan bab berikutnya:** ditahan sampai audit bahasa dan pembacaan ulang tanpa outline selesai.
 
 Penilaian ini adalah pembacaan internal model, bukan uji pembaca manusia. Draf belum disebut masterpiece atau kanon final.
+
+## 9. Audit bahasa dan pembacaan ulang mandiri Era 2 — Bab 8–14
+
+**Status: lulus sementara untuk penyuntingan bahasa dan keterbacaan internal.** Bab 8–14 dibaca berurutan dari prosa, tanpa memakai peta adegan untuk mengisi bagian yang tidak tertulis. Setelah pembacaan, naskah diperiksa kembali terhadap aturan bahasa dan kesinambungan Bible.
+
+### Koreksi yang diterapkan
+
+- Memperjelas bahwa empat anggota kelompok pulang dalam keadaan terluka: Qian, Tang Mu, Zhao Ning, dan Fang Jichuan. Penyebutan jumlah korban luka yang sebelumnya tertulis tiga telah diperbaiki menjadi empat.
+- Merapikan beberapa ungkapan perbandingan/figuratif yang tidak sesuai aturan prosa harfiah Bible, termasuk deskripsi ikatan rambut, bunyi dari pos, gerakan tongkat, dan uraian dampak laporan yang hilang.
+- Mengganti satu dialog Xu kepada Qian dari “saya” menjadi “aku” agar sesuai hubungan dua murid yang sederajat dan nada merendahkan Xu. Penggunaan “saya” tetap dipertahankan ketika Qian, Tang, atau tokoh lain berbicara kepada pengajar, tetua, tabib, atau petugas.
+- Menghapus pemisah adegan ganda yang tidak memiliki fungsi dan merapikan jarak kosong di sekitar pergantian bab.
+- Memastikan tidak ada “kau”, slang yang dilarang, atau bentuk percakapan tidak baku yang terdeteksi dalam pemindaian naskah.
+
+### Hasil pembacaan tanpa peta adegan
+
+- Tujuan Qian pada setiap bagian dapat dipahami dari tindakan dan dialog: belajar, menguji batas kemampuan, mengikuti tugas sebagai pencatat, mengamati ancaman, menerima kegagalan misi, dan menilai kembali pengamatannya.
+- Koreografi serangan di Pos Batu Lonceng dapat diikuti: posisi anggota kelompok, serangan dari beberapa sisi, luka yang dialami, kegagalan mencapai Song Jue, dan jalur mundur Fang terbaca jelas.
+- Rangkaian waktu Bab 11–12 tetap dapat diikuti: kelompok mundur dan melapor, regu lanjutan menemukan Song, Song kembali ke Lingjian, lalu Balai Tugas memeriksa keterangan tambahan.
+- Kekecewaan Song Jue tidak dihapus oleh penyelamatan regu lanjutan. Qian mengakui bahwa ia melihat Song dan tetap mundur; tidak ada pengampunan instan.
+- Pertukaran Yunjin memiliki fungsi yang berbeda dari misi lapangan. Demonstrasi memberi prinsip jarak, Pei menguji prinsip itu setelah izin tabib, dan simulasi kelompok menguji komunikasi.
+- Kekalahan Pei terbaca terutama sebagai akibat penguasaan jarak dan perubahan irama. Cedera tangan membatasi Qian dan menghentikan uji, tetapi bukan satu-satunya alasan ia kalah.
+- Akhir bab tidak memberi Qian kemenangan, reputasi, teknik matang, atau ambisi yang belum dibangun. Kelayakan tugas luar tetap terbatas.
+
+### Catatan yang sengaja tidak dipaksakan
+
+- Bab 8 dan 9 berada sedikit di bawah sasaran 2.000 kata. Keduanya tidak diperpanjang dengan adegan pengisi karena fungsi dramatiknya sudah tercapai.
+- Bab 11 sedikit di atas 3.000 kata. Panjang ini dipertahankan sementara karena koreografi serangan dan keputusan mundur membutuhkan ruang; angka bukan alasan untuk menghapus kejelasan aksi.
+- Pembacaan ini adalah evaluasi internal model, bukan uji pembaca manusia. Karena itu, statusnya tetap **lulus sementara**, bukan klaim masterpiece atau kanon final.
+
+### Putusan tahap
+
+- **Struktur dan ritme:** lulus sementara.
+- **Bahasa dan keterbacaan:** lulus sementara setelah koreksi terarah.
+- **Kesinambungan utama:** lulus sementara; jumlah anggota terluka telah dikoreksi.
+- **Pembacaan tanpa peta adegan:** lulus sementara.
+- **Uji pembaca manusia dan pengesahan kanon:** belum dilakukan.
+- **Bab berikutnya:** belum ditulis. Jangan lanjut sebelum keputusan pengguna atas hasil audit ini dan kebutuhan revisi lanjutan.
