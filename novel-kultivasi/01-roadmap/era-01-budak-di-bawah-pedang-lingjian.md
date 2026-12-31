@@ -9,7 +9,7 @@ Era 1 adalah kisah survival yang berubah menjadi perebutan kebebasan. Pusat emos
 
 **Ketika satu-satunya jalan untuk menyelamatkan diri dapat merusak hidup orang yang pernah membantunya, apa yang akan dipilih Chen Qian?**
 
-Rancangan ini mempertahankan insiden rak perlengkapan sebagai pemicu utama karena satu kejadian tersebut dapat menghubungkan kehidupan budak, pengamatan Qian, penyalahgunaan kuasa Ma, hubungan Qian–Deng, aset Balai Pengajaran, dan jalur masuk Gu. Namun, insiden itu tidak boleh berubah menjadi perkara administrasi panjang. Pemeriksaan hanya alat untuk menghasilkan pilihan, tekanan, dan konsekuensi.
+Pemicu utama direvisi menjadi insiden demonstrasi tebasan di Balai Pengajaran: Qian dan para budak lain dipaksa mengoperasikan sasaran bergerak dalam zona berbahaya demi demonstrasi bela diri. Insiden ini menghubungkan eksploitasi budak, bakat pengamatan Qian, kelalaian Ma, hubungan Qian–Deng, dan tanggung jawab Balai Pengajaran. Konflik tidak berpusat pada kerusakan alat, melainkan pada keputusan Qian ketika ia melihat bahaya yang sengaja dianggap sepele oleh orang-orang berkuasa.
 
 Era ini tidak menceritakan reformasi Lingjian. Qian memperoleh kebebasan individual melalui perkara konkret dan kepentingan sekte, sementara sistem perbudakan tetap berjalan.
 
@@ -33,7 +33,6 @@ Era ini menjadi landasan untuk pendidikan bela diri resmi pada era berikutnya. I
 - Ia mengenal Lingjian dari posisi paling bawah: pembagian kerja, jatah, hukuman, pengawasan, dan ketergantungan pada orang yang memiliki kuasa atas pekerja.
 - Ia ingin bebas, tetapi belum mempunyai uang, kemampuan bela diri, tempat berlindung, atau perlindungan yang membuat pelarian realistis. Ia memahami bahwa keluar dari gerbang tanpa bekal dan status akan membuatnya mudah ditangkap kembali atau mati di luar.
 - Ia tidak memiliki hak mengikuti pendidikan bela diri resmi. Dasar yang ia dapat dari Deng terbatas pada pernapasan, kuda-kuda, keseimbangan, penguatan tubuh, dan kesadaran awal terhadap tenaga.
-- Luka telapak tangan kanan sudah ada sebelum insiden utama. Penyebab pastinya tidak dikunci dalam rancangan ini. Luka itu harus mengganggu genggaman, menahan beban, atau menerima benturan pada saat yang relevan; jangan menjadikan insiden rak sebagai penyebab luka tersebut secara otomatis.
 - Ia belum menguasai qi secara sengaja, teknik pedang, jurus bernama, ataupun struktur Meridian Tiga Arus.
 
 ### Keadaan akhir
@@ -72,7 +71,7 @@ Bagian ini adalah arsitektur konflik, bukan urutan bab.
 
 ### A. Kehidupan yang membuat kebebasan terasa perlu
 
-Pembukaan memperlihatkan Qian sedang menjalani pekerjaan yang menuntut ketelitian dan tenaga, sementara luka telapak kanannya membuat sebagian tugas lebih sulit. Ia tahu bagaimana menghindari perhatian pengawas, menghitung jatah, membaca suasana, dan menilai kapan sebuah perintah berbahaya.
+Pembukaan memperlihatkan Qian menjalani pekerjaan yang menuntut ketelitian dan tenaga. Ia tahu bagaimana menghindari perhatian pengawas, menghitung jatah, membaca suasana, dan menilai kapan sebuah perintah berbahaya.
 
 Ma muncul melalui penyalahgunaan kuasa yang konkret—misalnya menahan sebagian jatah atau mengubah penugasan untuk menutup kekurangan hasil kerja. Jangan menjadikannya penjahat yang melakukan kekejaman tanpa motif; ia melindungi kedudukannya dan mengambil keuntungan dari kuasa lokalnya.
 
@@ -86,19 +85,21 @@ Deng mengajarkan dasar tubuh dan napas sesuai pengalaman terbatasnya. Ia tidak m
 
 Deng sedang berusaha memperoleh kesempatan pindah ke bagian perbaikan perlengkapan karena lutut kanannya rusak dan keterampilan tangannya lebih berguna di sana. Tujuan itu sudah ia perjuangkan sendiri sebelum konflik utama. Qian mengetahui hal ini, tetapi tidak sepenuhnya memahami risiko yang harus ditanggung Deng.
 
-### C. Insiden rak perlengkapan — pemicu utama yang direkomendasikan
+### C. Insiden demonstrasi tebasan — pemicu utama
 
-Rak atau rangka pengangkut perlengkapan latihan milik Balai Pengajaran harus dipindahkan atau ditangani oleh kelompok pekerja. Salah satu penyangga telah retak dan pernah diperbaiki sementara. Deng menyadari kondisinya dan memperingatkan Ma. Ma memerintahkan pekerjaan tetap dilanjutkan karena penundaan akan mengganggu target atau membuka kekurangan yang ingin ia tutupi.
+Balai Pengajaran mengadakan demonstrasi teknik pedang di hadapan murid dan pengajar. Untuk memperlihatkan ketepatan tebasan terhadap sasaran bergerak, beberapa budak diperintahkan mengoperasikan rangka sasaran dengan tali dan pemberat. Mereka harus bergerak di sisi lintasan sasaran, dekat zona jatuh dan pantulan tenaga. Tidak ada perlindungan memadai bagi para pekerja; keselamatan mereka dianggap urusan sekunder selama demonstrasi berjalan.
 
-Saat rak digerakkan, salah satu alas tersangkut pada permukaan lantai yang tidak rata. Beban bergeser, penyangga gagal, dan rak roboh. Seorang pekerja mengalami cedera serius. Qian berada pada posisi yang membuatnya harus menahan tali atau beban; luka telapak kanannya mengganggu cengkeraman dan ia gagal menahan pergeseran. **Luka Qian bukan penyebab rak roboh.** Penyebab utamanya adalah kondisi penyangga dan keputusan melanjutkan pemindahan setelah peringatan.
+Deng telah melaporkan bahwa tali penarik mulai berjumbai dan roda pemandu pada salah satu sisi sesekali macet. Ia juga meminta agar jalur gerak diperiksa sebelum demonstrasi. Ma mengabaikannya dan memerintahkan pekerjaan diteruskan. Penundaan akan mengganggu jadwal Balai Pengajaran serta membuka kelalaiannya dalam pemeliharaan perlengkapan.
 
-Qian melihat urutan perpindahan beban, posisi alas, dan bagian yang lebih dahulu gagal. Ia tidak memahami semua mekanisme seperti ahli, tetapi mengetahui bahwa tuduhan Ma yang menyalahkan pekerja tidak cocok dengan apa yang ia lihat.
+Saat demonstrasi berlangsung, Qian memperhatikan sesuatu yang luput dari para penonton: pijakan pendekar yang memperagakan tebasan, perubahan bahu dan pinggangnya, serta ketegangan tali menunjukkan bahwa lintasan tebasan dan ayunan sasaran akan bertemu pada sudut yang berbeda dari perkiraan pengendali. Qian tidak mengetahui nama atau prinsip qi teknik itu. Ia hanya membaca gerak yang tampak dan menyimpulkan bahwa pekerja di sisi kiri berada dalam bahaya. Ia memperingatkan mereka, tetapi aba-aba demonstrasi sudah diberikan dan suaranya diabaikan.
 
-Bukti yang dapat diperiksa tidak bergantung pada satu saksi: penyangga yang retak dan bekas perbaikan, posisi alas, bekas gesekan, ikatan tali, kondisi lantai, catatan penugasan yang memang ada, penjaga perlengkapan, serta keterangan pekerja lain. Jangan membuat bukti muncul secara ajaib; semuanya harus berasal dari benda dan orang yang memang berada di lokasi.
+Tebasan dilepaskan. Hantaman tenaga memutus tali yang telah aus; roda pemandu macet dan rangka sasaran berayun keluar dari lintasan, menghantam area pekerja. Qian melanggar aba-aba, melepaskan kendali tali, dan menarik seorang pekerja menjauh. Seorang pekerja lain tetap terkena rangka dan mengalami cedera berat. Qian tidak mengalahkan pendekar, menahan tebasan, atau melakukan keajaiban bela diri. Ia hanya bertindak berdasarkan pengamatan sesaat, dan tindakannya pun tidak mampu menyelamatkan semua orang.
+
+Setelah kekacauan, Ma menyalahkan para budak karena dianggap salah mengatur tali dan sasaran. Qian tahu bahwa kerusakan tali dan roda pemandu telah dilaporkan sebelum demonstrasi. Ia juga mengetahui bahwa menyebut Deng sebagai orang yang pernah memperingatkan Ma dapat menyeret Deng ke dalam perkara. Bukti fisik yang dapat diperiksa meliputi serat tali yang aus, roda pemandu yang macet, bekas gesekan pada lintasan, posisi rangka setelah ayunan, catatan pemeliharaan atau permintaan perbaikan jika memang tercatat, serta keterangan operator lain. Tidak semua bukti harus utuh atau langsung menentukan; pemeriksaan harus menghadapi ketakutan dan kepentingan saksi.
 
 ### D. Pilihan Qian dan keretakan dengan Deng
 
-Ketika Ma mengarahkan kesalahan kepada pekerja yang berada di tali, Qian membantah dan menyebut bahwa Deng telah melihat kerusakan penyangga sebelum pemindahan. Qian menyampaikan fakta yang benar, bukan memalsukan kesaksian. Namun, ia menyebut nama Deng tanpa meminta izin.
+Ketika Ma mengarahkan kesalahan kepada pekerja yang berada di tali, Qian membantah dan menyebut bahwa Deng telah melaporkan kondisi tali serta roda pemandu sebelum demonstrasi. Qian menyampaikan fakta yang benar, bukan memalsukan kesaksian. Namun, ia menyebut nama Deng tanpa meminta izin.
 
 Qian berusaha mencegah dirinya dijadikan kambing hitam. Ia sadar penyebutan itu dapat membawa Deng ke dalam perkara, tetapi tetap memilihnya karena keselamatan dan kebebasan dirinya berada di depan. Ini bukan rencana licik untuk mengorbankan Deng, melainkan keputusan defensif yang tetap memiliki konsekuensi moral.
 
@@ -108,7 +109,7 @@ Ma menggunakan kuasa lokal yang memang dimilikinya untuk menekan Deng—misalnya
 
 ### E. Tekanan kedua dan jalur masuk Balai Pengajaran
 
-Setelah insiden, Qian masih harus bekerja di lingkungan perlengkapan Balai Pengajaran. Dalam ketegangan yang tersisa, seorang murid luar merendahkan atau mendorong pekerja karena pekerjaan terganggu. Qian bereaksi untuk melindungi diri, bukan menantang duel. Ia membaca perubahan pijakan atau arah tangan lawan, menghindari sebagian serangan, tetapi gagal mengeksekusi balasan dengan baik karena tubuhnya belum terlatih dan telapak kanannya sakit.
+Setelah insiden, Qian masih harus bekerja di lingkungan Balai Pengajaran. Dalam ketegangan yang tersisa, seorang murid luar merendahkan atau mendorong pekerja karena demonstrasi terganggu. Qian bereaksi untuk melindungi diri, bukan menantang duel. Ia membaca perubahan pijakan atau arah tangan lawan dan menghindari sebagian serangan, tetapi gagal mengeksekusi balasan dengan baik karena tubuhnya belum terlatih.
 
 Han Zhenyu menghentikan benturan itu. Adegan ini singkat, bukan duel terpisah. Han tidak mengangkat Qian sebagai murid khusus; ia melaporkan insiden melalui jalur Balai Pengajaran karena terjadi di area tugasnya dan berkaitan dengan pekerja serta perlengkapan pengajaran.
 
@@ -200,11 +201,9 @@ Ia tidak dapat:
 - Tidak ada pengenalan Meridian Tiga Arus, Sirkulasi Tiga Arus, atau sistem pascadantian.
 - Pedang tetap menjadi senjata utama yang akan dipelajari setelah diterima sebagai murid luar; pada akhir Era 1 ia belum menjadi pendekar pedang.
 
-### Luka telapak kanan
+### Kondisi fisik dan cedera
 
-Luka yang telah ada sebelum insiden rak memengaruhi genggaman tali, menahan benturan, dan kemampuan melakukan gerakan tertentu. Insiden dapat memperburuk rasa sakit atau membuat keterbatasannya tampak, tetapi tidak harus menjadi penyebab awal luka.
-
-Perawatan fantasi tetap mungkin melalui tabib, pemeriksaan nadi/meridian, tenaga dalam, jarum, ramuan atau pil spiritual, dan bahan yang sesuai. Era 1 tidak wajib menyembuhkan luka. Jika ada perawatan, hasilnya hanya sesuai proses dan sumber daya yang tersedia; jangan menjadikan luka cacat permanen demi realisme, dan jangan menghilangkannya demi memudahkan adegan.
+Qian tidak memulai cerita dengan luka permanen pada telapak tangan atau cacat fisik yang wajib membatasi perkembangan bela dirinya. Ia tetap dapat mengalami cedera selama Era 1 apabila timbul secara wajar dari konflik, tetapi cedera tersebut bukan atribut tetap yang dipaksakan ke dalam konsep karakter. Jika cedera terjadi, dampak dan pemulihannya mengikuti kebutuhan dramatik serta kaidah pengobatan fantasi dunia ini. Jangan menciptakan cedera hanya untuk memberi Qian kelemahan tambahan.
 
 ## 8. Klimaks, harga, dan jembatan
 
@@ -219,17 +218,16 @@ Klimaks bukan kemenangan duel atau pengakuan bakat. Klimaks adalah saat Qian har
 - Pekerja lain tetap menjadi budak; Qian tidak mampu menyelamatkan mereka semua.
 - Qian bebas, tetapi belum memiliki kemampuan untuk hidup mandiri di Jianghu.
 - Ia masuk ke jalur murid luar yang menawarkan perlindungan dan pendidikan sekaligus menuntut kepatuhan serta disiplin.
-- Luka telapak kanan tetap relevan sesuai kondisinya.
 
 ### Jembatan ke Era 2
 
-Era 2 tidak boleh dimulai dengan Qian langsung menjadi petarung. Ia kini memiliki hak belajar, tetapi berhadapan dengan kurikulum resmi, murid yang sejak kecil memperoleh pendidikan, dan keterbatasan tubuhnya sendiri. Ia harus menerima bahwa pengamatan yang selama ini membantunya bertahan belum cukup untuk bertarung.
+Era 2 tidak boleh dimulai dengan Qian langsung menjadi petarung. Ia kini memiliki hak belajar, tetapi berhadapan dengan kurikulum resmi dan murid yang sejak kecil memperoleh pendidikan. Ia harus menerima bahwa pengamatan yang selama ini membantunya bertahan belum cukup untuk bertarung.
 
 Kebenciannya kepada Lingjian juga belum selesai. Ia menerima manfaat dari sekte tanpa menganggap dirinya telah menjadi bagian darinya.
 
 ## 9. Risiko yang harus dijaga saat revisi
 
-- Insiden rak dapat terasa seperti perkara teknis. Jaga agar fokusnya tetap pada pilihan Qian, nasib pekerja, dan retaknya hubungan dengan Deng.
+- Jangan membuat insiden demonstrasi berubah menjadi kecelakaan alat biasa. Pusat dramanya adalah budak yang dipaksa mengoperasikan sasaran di zona berbahaya, pengamatan Qian, peringatannya yang diabaikan, dan pilihannya melanggar aba-aba.
 - Jangan membuat semua bukti terlalu sempurna atau semua saksi sepakat. Ada ketakutan, kepentingan, dan batas pengetahuan.
 - Jangan mengubah Deng menjadi orang yang mengorbankan diri demi Qian.
 - Jangan membuat Qian sengaja memalsukan kesaksian atau menyusun jebakan untuk Deng; ia menyebut fakta demi membela diri dan harus menanggung akibatnya.
@@ -243,7 +241,7 @@ Kebenciannya kepada Lingjian juga belum selesai. Ia menerima manfaat dari sekte 
 
 ## 10. Hal yang masih terbuka untuk keputusan pengguna
 
-1. Apakah insiden rak perlengkapan cukup kuat sebagai pemicu utama, atau perlu diganti dengan insiden lain yang lebih personal dan sinematik?
+1. Apakah insiden demonstrasi tebasan dengan budak sebagai operator sasaran bergerak cukup kuat dan berkesan sebagai pemicu utama?
 2. Apakah konsekuensi Ma berupa pencopotan kendali lokal sudah terasa cukup, atau perlu bentuk lain yang tetap sesuai batas jabatannya?
 3. Apakah keretakan Qian–Deng pada akhir era sudah seimbang, atau terlalu keras untuk hubungan yang baru tumbuh?
 4. Apakah alasan institusional pembebasan Qian sudah meyakinkan, atau perlu mekanisme yang lebih konkret?
@@ -257,7 +255,7 @@ Era 1 baru dianggap disetujui setelah pengguna menerima:
 - pilihan Qian dan harga yang ditanggung Deng;
 - batas kewenangan Ma, Gu, dan Han;
 - jalur pembebasan dan penerimaan murid luar;
-- perkembangan bela diri, kultivasi, serta kondisi luka;
+- perkembangan bela diri dan kultivasi, serta aturan cedera yang timbul selama alur;
 - klimaks, konsekuensi, dan jembatan ke Era 2.
 
 **Tahap kerja berikutnya:** revisi rancangan era ini berdasarkan tanggapan pengguna. Jangan menentukan jumlah bab atau membuat garis besar per bab sampai seluruh era dari awal hingga akhir selesai dirancang dan disetujui.
