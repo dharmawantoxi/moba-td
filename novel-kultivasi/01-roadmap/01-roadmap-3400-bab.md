@@ -1,6 +1,6 @@
 # Roadmap Utama: LANGIT KEDUA
 
-> **Status: rekonstruksi global — draf kerja, belum disetujui sebagai kanon final.** Dokumen ini menggantikan urutan dan rentang bab pada roadmap lama. Semua gagasan plot terdahulu yang tidak dicantumkan di sini menjadi bahan arsip, bukan kewajiban cerita. Tidak ada target jumlah bab, jumlah era, usia transisi, atau nomor bab untuk peristiwa besar.
+> **Status: kerangka perjalanan global dan prinsip penulisannya dipertahankan sebagai arah utama yang telah disepakati.** Dokumen ini menyatukan struktur besar lama dengan keputusan terbaru. Poros perjalanan A–H menjaga urutan sebab-akibat dan janji dramatik; nama serta pengelompokan era historis dipetakan pada Bagian 3D. Jumlah era, panjang, dan nomor bab tetap fleksibel. Detail plot lama yang bertentangan dengan keputusan terbaru atau belum memperoleh persetujuan ditandai bersyarat, bukan otomatis menjadi kanon.
 
 ## Mandat roadmap
 
@@ -326,6 +326,48 @@ Akhir harus menyelesaikan perjalanan karakter, konflik utama, janji misteri, dan
 Setiap tahap A–H harus lebih dahulu dibahas sebagai rancangan dramatik. Setelah pengguna menyetujui arsitektur global dan identitas penulisan tiap tahap, barulah tahap itu dipecah menjadi era yang diperlukan. Setiap era kemudian dirancang lengkap sebelum ringkasan babnya disusun.
 
 Tidak boleh melompat langsung dari arsitektur global ke prosa. Tidak boleh menulis ringkasan bab untuk menutupi kelemahan rancangan era. Tidak boleh memulai prosa sebelum seluruh roadmap global, seluruh peta era, dan seluruh ringkasan bab dari awal hingga akhir selesai diaudit serta disetujui pengguna.
+
+---
+
+
+## 3D. Rekonsiliasi struktur era historis dengan kerangka global dan cara penulisan
+
+Bagian ini menjaga hasil rancangan panjang yang pernah disepakati tanpa menghidupkan kembali nomor bab, draf prosa, atau keputusan plot yang kemudian dibuka kembali. Nama-nama era lama tetap menjadi **peta struktur historis yang perlu dipertahankan atau disempurnakan**, sedangkan A–H pada Bagian 3 dan 3C menjelaskan poros perjalanan serta identitas dramatiknya. Satu poros dapat mencakup lebih dari satu era atau beberapa bagian dapat digabung bila fungsi ceritanya memang satu.
+
+| Struktur historis | Hubungan dengan poros global | Putusan rekonsiliasi |
+|---|---|---|
+| **Era 1 — Budak di Bawah Pedang Lingjian** | A: bertahan hidup dan merebut kebebasan | **Pertahankan sebagai pembukaan utama.** Qian adalah budak yang dibeli Lingjian saat kecil dan tidak mengingat keluarga. Konflik Deng–Ma–Gu dan pembebasan Qian tetap menjadi fondasi, tetapi susunan adegan harus dibangun ulang dari sebab-akibat terbaru. Qian bebas dan diterima sebagai murid luar; kebebasan itu tidak membebaskan budak lain. Tidak ada prosa lama yang dipakai kembali. |
+| **Era 2 — Jalan Pedang dan Darah** | B: pendidikan murid luar; jembatan awal menuju C | **Pertahankan fungsi perkembangannya, bukan draf prosa atau nomor bab lama.** Pendidikan sah Lingjian, kekalahan awal, luka telapak kanan, gejala ketidakcocokan metode, prototipe gerak pribadi, dan tugas lapangan pertama tetap kandidat kuat. Misi Pos Batu Lonceng/Song Jue dan pertukaran Yunjin/Pei Zhaolin dapat dipakai jika tiap bagian menguji persoalan berbeda dan tidak memperpanjang latihan dasar. Draf prosa lama Bab 8–14 tidak berlaku sebagai naskah atau ringkasan final. |
+| **Era 3 — Menjelajahi Jianghu** | C: kebebasan dan pengalaman dunia luar | **Pertahankan sebagai calon perjalanan Jianghu awal.** Konflik Qinghe, Perguruan Batu Sela, pengalihan muatan, manual warisan yang dicuri, dan broker He Shun memiliki mesin konflik berbeda dari konflik Lingjian. Namun, konflik ini harus dibangun ulang agar Qian terlibat karena kepentingan konkret, bukan kebetulan atau kewajiban menjadi pahlawan. Manual warisan Batu Sela tidak boleh tercampur dengan Manual Inti Lingjian. Teknik eksklusif tetap memerlukan jalur perolehan yang sah atau pencurian/pembocoran yang dijelaskan. |
+| **Era 4 — Memperluas Nama dan Pengalaman** | C menuju D: konflik wilayah dan kemungkinan benturan kembali | **Pertahankan sebagai calon arc terpisah, bukan pengulangan Era 3.** Sengketa jalur Changfeng—hak penjagaan, pungutan, akses, dan keamanan—berbeda dari pencurian muatan/manual di Qinghe. Keunikan itu harus dijaga. Rancangan pengawalan, Biro Jiyun, Canghe, Panji Retak, dan Qiao Liansheng tetap kandidat, tetapi pola pengawalan tidak boleh menjadi mesin konflik berulang. Alasan Qian kembali ke Lingjian atau ikut seleksi harus muncul dari kewajiban dan kepentingan yang sudah ditanam. |
+| **Era 5 — Turnamen Tujuh Sekte** | D: salah satu kemungkinan benturan regional | **Bersyarat; bukan poros wajib.** Turnamen hanya dipertahankan jika taruhan di luar hasil duel mengubah akses, hubungan, keselamatan, atau kekuasaan. Qian tidak wajib menang, tidak wajib mengalahkan Shen Qingyuan, dan tidak otomatis menjadi terkenal. Jika rangkaian pertandingan hanya menjadi parade duel, ganti dengan bentuk konflik yang lebih kuat. |
+| **Era 6 — Pemenang di Dalam Sekte** | D: konsekuensi setelah benturan regional | **Bersyarat dan judulnya belum mengikat.** Bagian ini tidak boleh ada hanya karena Era 5 pernah dirancang. Jika Qian kembali ke Lingjian, harus ada persoalan yang memaksa atau menguntungkannya secara masuk akal. Hak akses Manual Inti, perubahan hubungan, dan tekanan internal dapat dipakai, tetapi tidak wajib. Adegan belajar manual harus mengubah pemahaman atau keputusan Qian, bukan menjadi pengulangan latihan. |
+| **Era 7 — Pedang Eksekusi** | E: keretakan besar | **Konsep keretakan dipertahankan; mekanisme lama belum disahkan.** Luo Tian tetap calon antagonis, tetapi motif, akses, sekutu, kesempatan, dan harga kejahatannya harus dibangun. Pencurian Manual Inti, pembunuhan Wei Jingshan, fitnah, Pedang Eksekusi, hukuman, dan kejatuhan Lingjian bukan paket kejadian wajib. Jangan membuat satu benda, satu catatan, atau satu orang cukup untuk menopang konspirasi besar. Penghancuran dantian tidak otomatis terjadi pada tahap ini. |
+| **Era 8 — Pengembaraan Setelah Kehancuran Dantian** | F: Jianghu tanpa perlindungan lama | **Fungsi pengembaraan pascakeretakan dipertahankan; syarat dantian masih terbuka.** Jika dantian hancur permanen, Sirkulasi Tanpa Pusat menjadi jalur kandidat dengan kelemahan nyata. Jika dantian tidak dihancurkan, poros F tetap harus mengubah hidup Qian melalui kehilangan, buronan, pemutusan hubungan, atau konsekuensi besar lain—tanpa memaksakan sistem kultivasi pengganti. Sumpah Batu Hitam/Yanshui dan pertemuan Xie San/Devan tetap kandidat, bukan kejadian otomatis. |
+| **Cakrawala Lanjutan — Perkembangan Dunia Fana** | G: penyelesaian wuxia | **Pertahankan sebagai bagian global yang wajib mendapat penyelesaian dramatik.** Dunia fana tidak boleh menjadi prolog yang buru-buru ditinggalkan. Perkembangan regional, politik, aliran bela diri, misteri batas dunia, dan klimaks wuxia harus matang sebelum pusat cerita bergeser ke xianxia. Tidak ada nomor bab atau tingkat kultivasi yang menjadi tenggat. |
+| **Cakrawala Dunia Atas — Saptaloka** | H: perjalanan xianxia dan akhir | **Pertahankan sebagai cakrawala kosmologi dan arah penyelesaian.** Tujuh Langit adalah struktur dunia, bukan kewajiban membuat tujuh arc dengan pola identik. Nama, hukum, konflik, fungsi, dan urutan pengungkapan harus mengikuti rancangan dunia yang matang. Misteri Devan, segel, dan judul *Langit Kedua* tetap benang jangka panjang; detail akhirnya belum boleh dipaksakan sebelum bukti dan build-up memadai. |
+
+### Putusan lintas era
+
+**Yang tetap menjadi fondasi:** Qian sebagai budak sejak kecil; kebencian yang lahir dari perlakuan Lingjian; kebebasan sebagai tujuan awal; antihero yang pragmatis; bakat memahami prinsip melalui pengamatan tanpa menyalin instan; Meridian Tiga Arus; luka telapak kanan sebagai batas fisik; pedang sebagai senjata utama; Jianghu yang luas; perkembangan ambisi melalui pengalaman; dunia fana yang memperoleh klimaks wuxia; dan Saptaloka sebagai cakrawala xianxia.
+
+**Yang harus dibangun ulang sebelum ringkasan bab:** pembukaan Era 1 dari sebab teknis insiden hingga pembebasan; rangkaian Era 2 agar pendidikan tidak monoton; keterlibatan Qian dan hubungan antarkonflik Qinghe serta Changfeng; serta jalur sebab-akibat dari pengalaman Jianghu menuju benturan regional dan keretakan besar.
+
+**Yang tidak boleh dianggap keputusan final:** kemenangan turnamen, hadiah Manual Inti, rangkaian pengkhianatan Luo Tian, pembunuhan tetua, fitnah terhadap Qian, penghancuran dantian, pertemuan Xie San pada waktu tertentu, Sirkulasi Tanpa Pusat sebagai kepastian, serta urutan dan bentuk konflik pascakeretakan.
+
+### Standar audit untuk setiap era hasil rekonsiliasi
+
+Setiap era yang akan diaktifkan wajib melewati pertanyaan berikut sebelum diringkas menjadi bab:
+1. Apakah era ini memiliki tujuan dan pertanyaan dramatik sendiri?
+2. Apakah cara pembukaannya berbeda dari era sebelumnya?
+3. Apakah mesin konflik, kepentingan pihak, dan taktiknya cukup khas sehingga tidak terasa sebagai pengulangan?
+4. Apakah setiap pertarungan menguji prinsip, kemampuan, atau keputusan yang berbeda?
+5. Apakah perkembangan Qian berasal dari sumber pengetahuan, pengamatan, latihan, percobaan, kegagalan, dan konsekuensi yang terlihat?
+6. Apakah tokoh pendukung memiliki tujuan sendiri dan tidak hanya berfungsi sebagai alat perkembangan Qian?
+7. Apakah klimaks menyelesaikan konflik era dan meninggalkan harga yang memengaruhi perjalanan selanjutnya?
+8. Apakah jembatan ke era berikutnya lahir dari akibat yang telah dibangun, bukan kebetulan atau pemanggilan plot?
+
+Jangan menyusun ringkasan bab untuk seluruh rangkaian hanya berdasarkan tabel ini. Langkah berikutnya adalah membahas dan mematangkan rancangan era secara berurutan, dimulai dari pembukaan dan Era 1, lalu bergerak maju setelah fungsi dan cara penulisan tiap era disepakati.
 
 ---
 
