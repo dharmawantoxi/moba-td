@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan novel. **Tahap aktif: merancang seluruh era dari awal hingga akhir, satu per satu, sebelum menyusun garis besar bab. Prosa belum boleh ditulis.**
+Pusat kerja perencanaan novel. **Tahap aktif: menyusun garis besar bab untuk era yang telah disetujui, sambil merancang era berikutnya satu per satu. Prosa belum boleh ditulis.**
 
 ## Dokumen utama
 
@@ -21,9 +21,9 @@ Pusat kerja perencanaan novel. **Tahap aktif: merancang seluruh era dari awal hi
 
 - Seluruh prosa lama telah dihapus dari `03-naskah/`.
 - Roadmap tunggal lama telah digantikan oleh indeks dan dokumen era terpisah.
-- [Era 1 — Budak di Bawah Pedang Lingjian](01-roadmap/era-01-budak-di-bawah-pedang-lingjian.md) telah memiliki usulan rancangan awal, tetapi belum disetujui.
+- [Era 1 — Budak di Bawah Pedang Lingjian](01-roadmap/era-01-budak-di-bawah-pedang-lingjian.md) telah disetujui pada tingkat rancangan era; garis besar 15 bab masih dalam pembahasan dan revisi.
 - Era-era berikutnya belum dirancang dalam dokumen tersendiri. Daftar dan jumlah era tetap terbuka; kandidat historis tidak otomatis menjadi struktur final.
-- Belum ada garis besar bab yang ditetapkan. Garis besar bab baru disusun setelah seluruh rancangan era disetujui.
+- Garis besar bab hanya disusun untuk era yang telah disetujui. Era 1 sedang dibahas; era berikutnya belum dirancang.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
 - Tidak ada penulisan prosa sampai seluruh rancangan era dan garis besar bab selesai dievaluasi serta disetujui.
 
