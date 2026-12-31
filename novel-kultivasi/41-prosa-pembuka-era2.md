@@ -6304,3 +6304,166 @@ Qian mulai memahami bahwa mengamati gerakan lawan bukan satu-satunya hal yang ha
 Ia belum tahu bagaimana menimbang semua itu dengan cepat.
 
 Hari ini, ia memilih mencegah Tang jatuh dan membiarkan sasaran terbuka. Ia tidak menyesali pilihan itu, tetapi ia juga tidak akan berpura-pura bahwa tidak ada harga yang harus dibayar.
+
+
+## Bab 40 — Yang Tidak Terlihat
+
+Pagi berikutnya, Qian tidak dipanggil ke halaman latihan bersama kelompoknya. Seorang murid menyampaikan bahwa Han Zhenyu ingin menemuinya di balai latihan senjata. Qian datang dengan tangan kanan masih terbalut. Ia tidak membawa pedang kayu.
+
+Han berdiri di sisi ruangan bersama tiga murid lain. Di tengah balai, dua orang sedang berlatih dengan pedang kayu. Gerakan mereka tidak cepat, tetapi jarak di antara keduanya berubah terus. Salah seorang menekan maju dengan serangan pendek. Lawannya mundur, menggeser bilah, lalu berusaha mengambil sisi luar.
+
+“Berdiri di sini,” kata Han.
+
+Qian menempati tempat yang ditunjuk.
+
+“Amati tiga pasangan. Jangan memberi aba-aba dan jangan mencoba mengajari mereka. Setelah setiap giliran, jelaskan apa yang menurutmu terjadi.”
+
+Qian memperhatikan pasangan pertama. Penyerang maju dua kali dengan langkah pendek. Pada gerakan ketiga, bahunya berputar lebih lebar. Qian mengira ia akan melancarkan tebasan mendatar, tetapi pedang kayu justru bergerak turun menuju sisi pinggang lawan. Lawan menutup dengan bilah dan mundur.
+
+“Kenapa dia mengubah arah?” tanya Han.
+
+“Serangan mendatar terlalu mudah dibaca setelah dua gerakan sebelumnya. Ia mengubah lintasan untuk mencari sisi bawah.”
+
+“Bisa jadi. Apa lagi?”
+
+Qian mengamati kembali posisi kaki mereka. “Lawan sudah memindahkan berat ke kaki belakang sebelum serangan ketiga. Mungkin ia menunggu serangan mendatar dan bersiap mundur.”
+
+Han mengangguk kecil. “Kamu melihat dua kemungkinan. Tetapi kamu belum tahu apakah penyerang sengaja memancing gerakan itu atau sekadar mengubah serangan karena jalurnya tertutup.”
+
+Pasangan pertama berganti peran. Pada giliran berikutnya, Qian melihat penyerang kedua bergerak maju setelah lawannya mengangkat pedang. Ia menyimpulkan bahwa penyerang hendak menekan bilah dari atas. Namun, sebelum senjata bertemu, penyerang itu mengubah langkah dan masuk dari sisi yang terbuka. Lawannya terlambat memutar pinggang.
+
+“Jelaskan,” kata Han.
+
+“Dia menggunakan gerakan awal untuk membuat lawannya mengangkat pertahanan. Setelah itu dia masuk dari sisi luar.”
+
+“Apakah itu satu-satunya penjelasan?”
+
+Qian diam.
+
+Han menunjuk kaki penyerang. “Lihat pijakan terakhirnya. Ia tidak benar-benar menyiapkan tekanan dari atas. Bahunya memang naik, tetapi berat tubuhnya tidak mengikuti. Kamu membaca bilah dan bahu, tetapi mengabaikan kaki.”
+
+Qian mengingat kembali gerakan itu. Ia memang melihat bahu, lalu langsung memperkirakan arah serangan. Kaki penyerang baru ia perhatikan setelah gerakan selesai.
+
+Pasangan kedua mulai berlatih. Kali ini salah seorang menggunakan pedang lebih panjang. Lawannya membawa pedang kayu yang lebih pendek. Mereka bergerak mengitari ruang kecil, dan pemegang pedang panjang menjaga ujung senjatanya tetap berada di antara mereka.
+
+Qian memperhatikan beberapa saat.
+
+“Yang pendek akan mencoba masuk setelah lawannya mengubah arah ujung pedang,” katanya.
+
+Han tidak menjawab.
+
+Pemegang pedang panjang melangkah menyamping. Lawannya menunggu, lalu masuk ketika ujung pedang bergerak ke luar. Namun, pemegang pedang panjang menarik senjatanya kembali dan menghentikan gerakan lawan dengan posisi bilah melintang. Tidak ada benturan keras. Keduanya berhenti ketika jarak terlalu dekat.
+
+Qian mengerutkan kening.
+
+“Dia menunggu perubahan arah, tetapi lawannya sengaja menyisakan ruang untuk menarik kembali senjata.”
+
+“Bagaimana kamu tahu itu disengaja?”
+
+“Saya tidak tahu. Saya hanya melihat bahwa ia tidak kehilangan keseimbangan ketika menarik pedang.”
+
+“Benar. Itu pengamatan. Kesimpulanmu masih dugaan.”
+
+Han meminta pasangan kedua mengulang gerakan dengan kecepatan lebih lambat. Kali ini Qian melihat bahwa pemegang pedang panjang tidak menarik senjata hanya dengan lengan. Kaki belakangnya berputar lebih dahulu, pinggang menyusul, lalu bilah kembali ke garis tengah. Qian mengikuti urutan gerak itu dengan pandangan. Ia dapat melihat bagaimana tubuh membantu senjata berubah arah, tetapi ia belum mampu memastikan seberapa besar tenaga yang digunakan atau bagaimana gerakan itu akan berubah jika lawan menyerang lebih keras.
+
+“Apakah kamu bisa melakukannya?” tanya Han.
+
+“Belum.”
+
+“Bagus. Jangan menjawab bisa hanya karena kamu dapat menjelaskan gerakannya.”
+
+Pasangan ketiga masuk ke tengah. Keduanya menggunakan pedang kayu dengan panjang yang hampir sama. Mereka bertukar tiga serangan dan tiga tangkisan sebelum salah seorang mengubah ritme. Ia memperlambat langkah, membiarkan lawan maju, lalu bergerak menyilang ketika lawannya menambah tekanan.
+
+Qian melihat perubahan itu, tetapi tidak segera memahami maksudnya. Ia menunggu sampai lawan kehilangan pijakan, lalu baru menyadari bahwa gerakan menyilang tadi telah mengubah garis serang.
+
+“Dia sengaja memperlambat gerak untuk membuat lawannya maju,” kata Qian.
+
+“Mungkin. Apa yang membuatmu berpikir begitu?”
+
+“Dia tidak mundur sejauh sebelumnya. Ia membiarkan lawan mendekat.”
+
+“Dan kalau dia hanya terlambat mengambil posisi?”
+
+Qian menatap pasangan itu. “Kalau begitu, hasil yang sama bisa terjadi tanpa direncanakan.”
+
+“Ya.”
+
+Han meminta kedua murid berhenti. Ia menyuruh mereka mengulang bagian terakhir, tetapi kali ini penyerang tidak boleh memperlambat langkah dengan sengaja. Gerakan menyilang tetap terjadi, namun hasilnya berbeda. Lawan tidak maju terlalu jauh dan masih dapat mengembalikan pijakan.
+
+Qian memahami bahwa ia telah menganggap sebuah hasil sebagai bukti niat. Ia melihat gerakan, melihat akibatnya, lalu mengisi bagian yang tidak ia ketahui dengan dugaan.
+
+Han menunggu sampai pasangan ketiga meninggalkan ruang tengah.
+
+“Apa yang kamu pelajari dari tiga pasangan itu?”
+
+Qian menjawab setelah berpikir. “Saya dapat melihat perubahan gerak dan memperkirakan beberapa kemungkinan. Tetapi saya sering menganggap satu kemungkinan sebagai maksud sebenarnya. Saya juga masih terlambat memperhatikan bagian tubuh yang tidak sedang menjadi pusat gerakan.”
+
+“Bagaimana dengan gerakan pedang panjang tadi?”
+
+“Saya bisa menjelaskan urutannya setelah melihat ulang. Tetapi saya belum tahu apakah saya mampu melakukannya, apalagi menggunakannya ketika lawan menekan.”
+
+Han mengangguk.
+
+“Pengamatan dapat memberimu bahan untuk belajar. Itu bukan pengganti pengalaman. Kamu perlu mengetahui apa yang dilihat, apa yang hanya kamu duga, dan apa yang sama sekali belum kamu pahami.”
+
+Qian memandang pasangan yang sedang berlatih di sisi lain balai.
+
+“Kalau saya melihat gerakan yang sama berkali-kali, apakah saya bisa mempelajarinya?”
+
+“Bisa jadi kamu memahami prinsipnya. Tetapi tubuhmu mungkin belum mampu melakukannya. Jarak, kekuatan, keseimbangan, waktu, dan tenaga dalam harus mendukung. Bahkan orang yang memahami satu gerakan belum tentu dapat menggunakannya ketika keadaan berubah.”
+
+Han mengambil pedang kayu dari rak, lalu meletakkannya kembali tanpa menyerahkannya kepada Qian.
+
+“Dan ada hal lain. Tidak semua gerakan yang kamu lihat boleh kamu gunakan. Teknik perguruan atau keluarga tertentu memiliki asal-usul dan aturan pewarisan. Memahami gerakannya tidak memberimu hak atas teknik itu.”
+
+“Saya mengerti.”
+
+“Jangan terlalu cepat mengatakan mengerti. Kamu baru mendengar penjelasannya.”
+
+Qian menundukkan kepala sedikit.
+
+Han kemudian bertanya, “Dari latihan kemarin, apa yang akan kamu ubah jika mengulang keadaan ketika Tang kehilangan pijakan?”
+
+“Saya akan melihat apakah ia benar-benar kehilangan kemampuan menjaga keseimbangan sebelum meninggalkan jalur. Saya juga akan meminta tanda lebih awal.”
+
+“Bagaimana jika tidak ada waktu?”
+
+“Saya tetap harus memilih. Tetapi saya tidak boleh menganggap setiap gerakan rekan sebagai keadaan darurat.”
+
+“Dan jika kamu memilih menjaga jalur, lalu rekanmu jatuh?”
+
+Qian terdiam lebih lama.
+
+“Saya harus menerima bahwa pilihan saya memiliki akibat. Saya tidak bisa menganggap keputusan itu benar hanya karena sasaran berhasil dijaga.”
+
+Han memandangnya beberapa saat. “Itu jawaban yang lebih berguna daripada mengatakan kamu akan selalu memilih dengan tepat.”
+
+Ia mengambil catatan kecil dari meja. Di dalamnya terdapat beberapa baris penilaian tentang latihan Qian selama beberapa hari terakhir.
+
+“Kamu punya perhatian yang baik terhadap perubahan gerak. Kamu juga cukup cepat mengingat urutan yang pernah dilihat. Namun, kamu masih mudah mengisi bagian yang tidak diketahui dengan dugaan. Ketika keadaan berubah, tubuhmu belum selalu mengikuti keputusanmu. Dan tangan kananmu membatasi latihan yang bisa kamu lakukan.”
+
+Qian menerima penilaian itu tanpa membantah.
+
+“Apakah saya boleh mulai mempelajari teknik pedang yang lebih sulit?”
+
+“Belum. Kamu masih perlu memperkuat dasar yang dapat kamu lakukan dengan benar. Bukan mengulang gerakan tanpa tujuan, tetapi memperbaiki jarak, pijakan, kendali bilah, dan kemampuan menjaga keseimbangan ketika lawan mengubah tekanan. Setelah tabib mengizinkan, aku akan menentukan latihan senjata yang sesuai dengan keadaan tanganmu.”
+
+Qian melirik balutan di telapak kanannya.
+
+“Berapa lama sampai pulih?”
+
+“Itu pertanyaan untuk tabib. Aku tidak akan menjanjikan waktu.”
+
+Han menutup catatannya.
+
+“Untuk sementara, kamu tidak perlu meniru gerakan siapa pun. Catat apa yang benar-benar kamu lihat. Jika kamu membuat dugaan, tandai sebagai dugaan. Jika kamu tidak tahu, jangan mengarang jawaban.”
+
+Qian mengangguk.
+
+Ia meninggalkan balai latihan senjata tanpa membawa teknik baru. Tidak ada jurus yang diwariskan kepadanya, tidak ada gerakan yang tiba-tiba menjadi miliknya. Namun, ia memperoleh ukuran yang lebih jelas tentang kemampuan dan kekurangannya sendiri.
+
+Selama ini, ia mengira semakin banyak gerakan yang dapat ia ingat, semakin banyak pula yang dapat ia pelajari. Sekarang ia mulai memahami bahwa ingatan hanyalah permulaan. Ia harus menguji pemahamannya, mengakui kesalahan, dan mengetahui batas antara melihat dengan benar dan menafsirkan terlalu jauh.
+
+Di luar balai, suara pedang kayu beradu terdengar lagi. Qian tidak berhenti untuk menonton. Ia berjalan menuju ruang perawatan, menjaga tangan kanannya tetap dekat tubuh.
+
+Untuk pertama kalinya sejak mulai belajar di bawah pengawasan Han, ia tidak merasa perlu segera mencoba sesuatu yang baru.
