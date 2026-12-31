@@ -37,6 +37,12 @@
 - Ma Zhen adalah pengawas budak lokal yang kejam dengan kewenangan terbatas, bukan antagonis mahakuasa.
 - Deng Shun adalah pekerja tua dengan pengalaman bela diri terbatas, bukan guru tersembunyi yang dapat memberi jalan pintas.
 - Pembebasan Qian tidak otomatis membebaskan budak lain.
+- Qian menyebut Deng karena berusaha membantah tuduhan terhadap dirinya; ia tidak memalsukan kesaksian atau sengaja merancang pengorbanan Deng.
+- Deng terseret tanpa persetujuannya dan boleh mempertahankan kemarahan serta kepentingannya sendiri; kerusakan peluang kerjanya harus melalui kuasa lokal Ma yang masuk akal, bukan larangan administratif ajaib.
+- Insiden yang membawa perkara kepada Gu harus memiliki bukti fisik, catatan penugasan yang memang tersedia, dan keterangan lebih dari satu orang; ucapan Qian saja tidak cukup.
+- Gu dapat meminta pemeriksaan dan merekomendasikan keputusan, tetapi tidak dapat menghukum Ma secara final, membebaskan Qian sendiri, atau mereformasi sistem perbudakan.
+- Pembebasan Qian harus menjadi keputusan individual berdasarkan perkara konkret dan kepentingan sekte; penerimaan sebagai murid luar berlangsung melalui penilaian terpisah setelah ia bebas.
+- Alasan Qian menerima status murid luar adalah kebutuhan nyata akan tempat tinggal, perlindungan, dan akses belajar; keputusan itu tidak berarti ia memaafkan atau setia kepada Lingjian.
 
 ## 4. Aturan bela diri dan kultivasi
 
