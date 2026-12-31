@@ -1,5 +1,8 @@
 # Putusan Pembaca atas Era 1 dan Pembukaan Evaluasi Era 2
 
+
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa telah dihapus dan roadmap sedang direkonstruksi dari awal hingga akhir. Dokumen ini merekam rancangan serta audit dari proses lama; nomor bab, urutan adegan, status kelulusan, dan keputusan plot di dalamnya tidak mengikat. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap global baru.
+
 > **Putusan: LULUS sebagai fondasi cerita dan pembuka novel.** Penilaian ini adalah pembacaan internal model sebagai pembaca, bukan hasil uji pembaca manusia. Persetujuan ini membuka pekerjaan Era 2, tetapi tidak membuat naskah kebal revisi.
 
 ## 1. Cara membaca dan standar putusan
