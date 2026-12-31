@@ -1,6 +1,8 @@
 # Peta Urutan Adegan Terperinci Era 1 — Dari Budak Menjadi Murid Luar
 
-> **Status: rancangan kerja baru, belum kanon.** Dokumen ini menerjemahkan audit struktural Era 1 menjadi urutan dramatik yang bisa langsung dipakai untuk menulis ulang. Ini bukan pembagian bab dan tidak menetapkan jumlah bab, panjang era, atau jumlah kata. Urutan dapat disesuaikan bila pembacaan prosa menunjukkan ritme yang lebih kuat. Era 2 tetap tertutup.
+> **ARSIP RANCANGAN LAMA — BUKAN ACUAN AKTIF.** Seluruh prosa telah dihapus dan roadmap global sedang direkonstruksi. Dokumen ini dipertahankan hanya sebagai bahan ide dan catatan sebab-akibat. Jangan mengikuti perintah penulisan prosa, status era, jumlah unit, atau keputusan plot di dalamnya tanpa mengujinya terhadap roadmap utama yang baru.
+
+> **Status: rancangan kerja baru, belum kanon.** Dokumen ini menerjemahkan audit struktural Era 1 menjadi urutan dramatik yang bisa langsung dipakai untuk menulis ulang. Ini bukan pembagian bab dan tidak menetapkan jumlah bab, panjang era, atau jumlah kata. Urutan dapat disesuaikan bila pembacaan prosa menunjukkan ritme yang lebih kuat. Roadmap global, bukan urutan dokumen lama, menentukan kapan tahap berikutnya dikembangkan.
 
 ## 1. Prinsip desain
 
@@ -343,12 +345,12 @@ Penulisan ulang dimulai hanya setelah semua pertanyaan berikut terjawab dalam ra
 - [ ] Apakah Deng tetap budak/pekerja setelah Qian bebas?
 - [ ] Apakah akhir memberi perubahan hidup sekaligus masalah yang belum selesai?
 
-**Putusan kerja:** urutan 30 unit ini adalah fondasi penulisan ulang Era 1. Ia belum membuktikan kualitas prosa. Tahap berikutnya adalah menulis ulang adegan-adegan ini dalam prosa yang hidup, menguji setiap bab sebagai pengalaman pembaca, dan melakukan revisi berulang. Jangan memulai Era 2 sebelum seluruh Era 1 selesai dan disetujui pengguna.
+**Putusan kerja:** urutan 30 unit ini adalah fondasi penulisan ulang Era 1. Ia belum membuktikan kualitas prosa. Tahap berikutnya adalah menguji kembali struktur ini terhadap arsitektur global dan menyusun ringkasan bab setelah semua era dirancang. Jangan menulis prosa era mana pun sebelum roadmap seluruh cerita dan ringkasan bab seluruh era selesai serta disetujui pengguna.
 
 
 ## 10. Status penulisan ulang
 
-Draf prosa baru berada di `18-prosa-revisi-era1.md` dan kini membentuk tujuh bab kerja. Sepuluh unit awal digabung menjadi lima bab; unit kesaksian dan pertimbangan status menjadi Bab 6; keputusan Dewan dan penilaian penerimaan murid digabung menjadi Bab 7. Lima koreksi wajib dari audit kesatuan telah diterapkan. Draf tetap belum kanon.
+Seluruh prosa telah dihapus atas keputusan pengguna. Urutan unit dramatik di dokumen ini tidak menjadi pembagian bab atau instruksi untuk menulis prosa. Gunakan hanya bagian yang terbukti berguna setelah dibandingkan dengan roadmap global.
 
 | Bab kerja | Isi | Audit unit |
 |---|---|---|
