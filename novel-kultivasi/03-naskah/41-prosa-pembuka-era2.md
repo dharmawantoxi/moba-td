@@ -7505,3 +7505,161 @@ Hari itu tidak memberinya teknik baru, kemenangan, atau tugas berikutnya. Ia han
 Ia belum tahu bagaimana mencegah hal semacam itu terjadi lagi.
 
 Untuk sekarang, ia harus pulih sebelum dapat memilih tugas berikutnya.
+
+## Bab 47 — Rombongan dari Yunjin
+
+Empat hari berlalu sebelum Du Heng mengizinkan Qian meninggalkan ruang perawatan untuk waktu yang lebih lama.
+
+Luka di pinggangnya mulai menutup. Rasa nyeri masih muncul ketika ia memutar badan atau melangkah terlalu lebar, tetapi ia tidak lagi harus menahan napas setiap kali berdiri. Du Heng tetap melarang latihan pedang, benturan, dan gerakan yang memaksa tubuh menahan beban secara mendadak.
+
+“Berjalan biasa boleh,” kata tabib itu setelah memeriksa nadinya. “Jangan menganggap itu berarti tubuhmu sudah siap menerima latihan.”
+
+Qian mengangguk.
+
+Du Heng kemudian memeriksa telapak tangan kanannya. Kekakuan di pangkal ibu jari belum hilang. Qian masih dapat menggerakkan jari, tetapi tekanan kuat membuat rasa sakit menjalar ke pergelangan.
+
+“Cedera ini tidak sama dengan luka di pinggangmu,” kata Du Heng. “Jangan mencampuradukkan pulihnya satu luka dengan pulihnya luka lain.”
+
+“Saya mengerti.”
+
+“Jika rasa sakit bertambah, hentikan kegiatan. Jangan menunggu sampai tanganmu tidak dapat digerakkan.”
+
+Qian menarik tangannya kembali. Ia tidak menyukai batasan itu, tetapi tidak punya alasan untuk mengabaikan pemeriksaan.
+
+Setelah keluar dari ruang perawatan, ia berjalan menuju halaman dalam. Beberapa murid membawa bangku tambahan ke sisi aula latihan. Kain penutup berwarna biru tua dipasang pada tiang-tiang dekat gerbang samping. Dua petugas sedang memeriksa daftar perlengkapan, sementara seorang pengajar memberi instruksi agar jalur menuju aula utama tidak terhalang.
+
+Qian mengenali lambang pada kain itu dari catatan pengumuman yang ditempel di Balai Pengajaran.
+
+Rombongan Sekte Yunjin akan tiba hari itu.
+
+Ia tidak mengetahui banyak tentang Yunjin. Yang pernah didengarnya hanya bahwa sekte tersebut mengembangkan ilmu pedang dengan prinsip yang berbeda dari Lingjian. Kunjungan mereka telah dijadwalkan sebelum tugas Pos Batu Lonceng, dan pertukaran itu bukan tanggapan terhadap kegagalan misi kelompoknya.
+
+Di dekat tangga aula, Tang Mu sedang berbicara dengan seorang murid yang membawa dua gulung kain. Lengan Tang sudah tidak dibalut penuh, tetapi gerak bahunya masih terbatas.
+
+“Kamu sudah boleh berjalan?” tanya Qian.
+
+“Sejak kemarin. Tabib melarangku mengangkat barang berat.” Tang melirik tangan kanan Qian. “Kamu juga belum boleh berlatih?”
+
+“Belum.”
+
+“Kalau begitu, kita sama-sama hanya boleh melihat.”
+
+“Untuk sementara.”
+
+Tang menyerahkan gulungan kain kepada murid pembawa barang sebelum kembali menghadap Qian.
+
+“Keluargaku membalas surat,” katanya. “Pengiriman ke Pasar Qingshui ditunda. Mereka memilih menunggu kabar patroli daripada mengambil jalan selatan.”
+
+“Berapa lama?”
+
+“Mereka tidak tahu. Setidaknya sampai pemeriksaan jalur selesai.” Tang berhenti sejenak. “Ayahku juga menulis bahwa dua pedagang lain mengalami masalah serupa. Satu kehilangan sebagian muatan, yang lain membayar penjaga tambahan.”
+
+Qian mengingat laporan bersegel yang belum ditemukan. “Apakah mereka sudah memberi keterangan kepada Balai Tugas?”
+
+“Belum semua. Beberapa pedagang berada di luar wilayah Lingjian. Balai Tugas harus mengirim orang untuk menemui mereka.”
+
+Tang tidak menyembunyikan ketidakpuasannya. Namun, ia juga tidak menyalahkan Qian atau kelompok mereka. Jalur itu memang belum aman, dan keluarganya harus memilih antara menanggung biaya tambahan atau mengambil risiko.
+
+“Setidaknya kamu tidak perlu kembali ke sana sekarang,” kata Qian.
+
+“Benar. Aku tidak akan meminta tugas luar sebelum lengan ini pulih.” Tang memandang halaman yang sedang disiapkan. “Kunjungan Yunjin lebih menarik daripada duduk di ruang perawatan.”
+
+Qian mengikuti arah pandangnya.
+
+***
+
+Rombongan Yunjin tiba menjelang tengah hari.
+
+Mereka memasuki halaman melalui gerbang utama dengan susunan yang tertib. Jumlahnya tidak banyak: seorang pengajar senior, dua murid dewasa, dan empat murid yang masih muda. Mereka membawa perlengkapan perjalanan sendiri. Tidak ada pengawal bersenjata dalam jumlah besar atau tanda bahwa kunjungan itu merupakan urusan diplomatik yang genting.
+
+Pengajar senior mereka, seorang perempuan berusia sekitar lima puluh tahun dengan rambut hitam yang mulai memutih di pelipis, mengenakan jubah biru kelam berkerah putih. Sebuah pedang bersarung sederhana tergantung di pinggang kirinya. Ia disambut oleh Han Zhenyu dan dua pengajar Lingjian di depan aula.
+
+Di antara murid Yunjin, seorang pemuda menarik perhatian Qian karena cara ia membawa pedang. Usianya kira-kira tujuh belas tahun. Tubuhnya ramping, bahunya tidak lebar, dan rambutnya diikat rapi dengan pita biru gelap. Jubah luarnya berwarna biru keabu-abuan dengan sulaman garis awan tipis di bagian lengan. Sarung pedangnya lebih panjang daripada milik sebagian murid lain, tetapi tidak dihiasi batu atau logam mencolok.
+
+Pemuda itu berjalan tanpa tergesa-gesa. Ketika salah satu murid Yunjin berhenti untuk membetulkan tali perlengkapan, ia ikut berhenti dan menunggu. Ia tidak mencari perhatian para murid Lingjian yang berkumpul di halaman.
+
+Qian tidak mengetahui namanya.
+
+“Pei Zhaolin,” kata Tang pelan, membaca nama pada daftar peserta yang dibawa petugas Lingjian. “Murid tamu Yunjin yang ikut pertukaran.”
+
+“Dari mana kamu tahu?”
+
+“Aku melihat daftar itu ketika membantu memindahkan bangku.” Tang menunjuk lembar pengumuman di dekat aula. “Namanya tercantum di sana.”
+
+Qian kembali memperhatikan pemuda itu. Pei sedang berbicara dengan salah seorang murid Yunjin. Ia menggerakkan tangan kiri ketika menjelaskan sesuatu, sementara tangan kanannya tetap dekat dengan sarung pedang. Tidak ada gerakan yang cukup untuk menunjukkan bagaimana ia bertarung.
+
+“Apakah dia murid unggulan?” tanya Qian.
+
+“Tidak tertulis.” Tang menggeleng. “Kita tidak perlu menebak dari cara seseorang berjalan.”
+
+Qian menoleh kepadanya. Tang mengembalikan ucapannya sendiri dengan nada datar.
+
+“Benar,” kata Qian.
+
+Mereka tidak mendekat. Para pengajar membawa rombongan ke aula tamu, sementara murid-murid Yunjin diarahkan ke tempat tinggal yang telah disiapkan.
+
+Han Zhenyu kemudian keluar dari aula dan memanggil beberapa murid Lingjian yang dijadwalkan mengikuti pertukaran. Qian bukan salah satu nama yang disebut.
+
+Ia tidak merasa tersinggung. Tang juga tidak dipanggil karena masih dalam pemulihan. Mereka hanya berdiri di sisi halaman, menyaksikan persiapan tanpa ikut campur.
+
+Seorang murid Lingjian yang lebih tua datang membawa papan jadwal. Ia berhenti di depan Han dan menyerahkan daftar peserta.
+
+“Demonstrasi pembuka dilakukan besok pagi,” kata Han setelah membaca daftar. “Pengajar kedua pihak akan memperlihatkan dasar penguasaan garis, jarak, dan perubahan irama. Setelah itu, murid yang ditunjuk akan mengikuti latihan pengamatan dan simulasi terbatas.”
+
+“Apakah semua murid boleh menonton?” tanya salah seorang peserta.
+
+“Bagian demonstrasi terbuka untuk murid yang tidak sedang bertugas. Uji tanding dan latihan kelompok hanya diikuti peserta yang ditunjuk.”
+
+Han menggulung daftar tersebut. “Jangan menganggap kunjungan ini sebagai kesempatan untuk memamerkan diri. Kita bertukar pengetahuan yang memang boleh diperlihatkan. Teknik internal tetap menjadi urusan perguruan masing-masing.”
+
+Beberapa murid mengangguk.
+
+Qian mendengar instruksi itu dari tempatnya berdiri. Ia memahami bahwa tidak semua gerakan yang diperlihatkan dapat ditiru atau dipelajari begitu saja. Bahkan jika ia mampu mengingat urutannya, ia tetap tidak memiliki hak untuk menggunakan teknik yang menjadi milik perguruan lain tanpa izin.
+
+Han melihat Qian dan Tang di tepi halaman.
+
+“Kalian berdua sudah diizinkan berjalan?”
+
+“Ya, Guru,” jawab Tang.
+
+“Jangan terlalu lama berdiri. Kalian boleh menonton demonstrasi besok jika kondisi tetap baik, tetapi tidak ikut latihan.”
+
+Qian membungkuk. “Saya mengerti.”
+
+Han mengangguk sebelum kembali mengurus para peserta.
+
+***
+
+Menjelang sore, halaman mulai sepi. Perlengkapan untuk demonstrasi telah dipindahkan ke aula. Rombongan Yunjin tidak terlihat lagi di halaman utama.
+
+Qian dan Tang berjalan perlahan menuju bangku di bawah pohon dekat lorong. Mereka duduk dengan jarak yang cukup agar lengan Tang tidak terdesak.
+
+“Kamu ingin melihat demonstrasi besok?” tanya Tang.
+
+“Ya.”
+
+“Karena ingin mempelajari pedang Yunjin?”
+
+“Karena ingin melihat perbedaan cara mereka mengatur jarak.”
+
+Tang mengangguk. “Aku ingin melihat bagaimana mereka menggunakan jangkauan. Pedagang yang membawa barang tidak selalu dapat memilih jalan lapang. Kadang-kadang mereka harus bergerak di antara gerobak atau bangunan.”
+
+“Itu bukan hal yang sama dengan pertarungan.”
+
+“Aku tahu. Tetapi memahami ruang tetap berguna.”
+
+Qian tidak membantah. Tang memiliki alasan sendiri untuk memperhatikan hal-hal yang berhubungan dengan jalan dan pergerakan orang.
+
+Dari aula tamu terdengar suara seseorang memanggil nama Pei Zhaolin. Pemuda itu muncul sebentar di ambang pintu, menjawab panggilan tersebut, lalu masuk kembali. Ia tidak melihat ke arah Qian.
+
+Tidak ada alasan bagi mereka untuk saling mengenal.
+
+Qian menyandarkan punggung dengan hati-hati. Luka pinggangnya masih terasa ketika ia mengubah posisi. Telapak tangan kanannya tetap kaku, dan ia belum dapat menggenggam pedang dengan kuat.
+
+Besok ia hanya akan menjadi penonton.
+
+Namun, untuk pertama kalinya sejak tugas lapangan, ia memiliki kesempatan melihat cara perguruan lain menyusun prinsip pedang tanpa harus menghadapi bahaya di tengah jalan. Ia tidak tahu apakah pengamatan itu akan memberinya pemahaman baru. Ia juga tidak menganggap melihat satu demonstrasi berarti mampu menggunakan gerakan yang sama.
+
+Ia akan memperhatikan terlebih dahulu.
+
+Selebihnya, tubuh dan kemampuannya tetap harus membuktikan apa yang benar-benar dapat ia lakukan.
