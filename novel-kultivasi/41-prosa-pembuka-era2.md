@@ -6805,3 +6805,181 @@ Fang mengangkat pedangnya sedikit. “Jangan masuk sampai aku memberi tanda.”
 Qian menahan napas, menjaga posisi di balik batu.
 
 Mereka belum melihat siapa pun. Tetapi kini mereka tahu bahwa pos itu tidak kosong.
+
+
+
+## Bab 43 — Orang di Balik Dinding
+
+Bunyi kayu yang bergeser terdengar sekali lagi.
+
+Fang tidak langsung mendekati pintu. Ia mengangkat tangan kiri, memberi tanda agar Tang dan Zhao Ning menjaga jarak. Qian tetap di balik batu, sedikit di belakang mereka. Dari tempat itu, ia hanya dapat melihat ambang pintu dan sebagian dinding samping.
+
+“Siapa di dalam?” panggil Fang.
+
+Tidak ada jawaban.
+
+Fang menggeser kaki ke sisi kanan. Ujung pedangnya tetap mengarah ke pintu, tetapi tubuhnya tidak berdiri tepat di hadapan bukaan. Ia memberi isyarat kepada Zhao Ning untuk mengawasi sudut belakang bangunan.
+
+Qian melihat tanah di dekat ambang. Garis-garis gelap yang sebelumnya tampak seperti bekas seretan ternyata bercampur dengan noda merah kecokelatan. Salah satunya masih basah di bagian tengah. Di dekat tiang, sebuah tali pendek tergeletak. Salah satu ujungnya terurai, sedangkan ujung lain masih terikat pada potongan kulit.
+
+“Fang,” kata Qian lirih. “Ada darah di dekat pintu. Belum kering.”
+
+Fang melirik sebentar. “Jangan mendekat.”
+
+Qian menunjuk potongan kulit itu. “Talinya mungkin dari kantong surat.”
+
+“Mungkin,” jawab Fang. “Kita belum tahu milik siapa.”
+
+Tang memperhatikan noda di tanah. Wajahnya menegang. “Kalau kurir itu dibawa masuk—”
+
+“Jangan membuat kesimpulan sebelum kita melihatnya,” potong Fang. “Tetap di tempat.”
+
+Ia maju dua langkah, lalu berhenti di sisi dinding. Dengan posisi itu, ia dapat melihat sebagian ruang dalam tanpa berdiri di tengah pintu.
+
+“Keluar dengan tangan terlihat,” katanya. “Kami dari Sekte Lingjian.”
+
+Sesuatu bergerak di dalam.
+
+Fang memutar tubuh tepat ketika sebuah tongkat pendek menyambar dari balik pintu. Benturannya menghantam sisi pedang, membuat bilah Fang terdorong ke luar. Seorang lelaki berjaket cokelat melompat dari ruang dalam, mengayunkan golok ke arah bahu Fang.
+
+Fang mundur setengah langkah. Golok itu lewat dekat lehernya. Ia membalas dengan tebasan pendek, tetapi penyerang menarik tubuh ke belakang dan menghilang kembali ke balik pintu.
+
+“Belakang!” seru Zhao Ning.
+
+Seseorang muncul dari sisi dinding yang retak. Ia tidak membawa golok, melainkan tongkat kayu tebal. Pukulannya diarahkan ke kepala Tang.
+
+Tang sempat mengangkat lengan untuk melindungi wajah. Tongkat menghantam pelindung lengannya dan membuatnya terhuyung ke samping. Zhao Ning bergerak menutup jarak, tetapi penyerang kedua memutar tongkat mendatar dan memaksanya menahan serangan dengan pedang.
+
+Dalam sekejap, kelompok mereka terpecah. Fang berhadapan dengan orang di pintu. Zhao Ning menahan penyerang dari sisi dinding. Tang kehilangan pijakan, sementara Qian berada beberapa langkah di belakangnya.
+
+“Jangan masuk!” perintah Fang.
+
+Qian tidak maju ke ruang dalam. Ia melihat seorang lelaki ketiga muncul dari balik tiang isyarat, membawa pisau lebar. Lelaki itu bergerak ke arah Tang yang masih berusaha menegakkan tubuh.
+
+Qian melihat bahu lelaki itu turun sebelum kakinya mendorong tanah. Ia tahu serangan akan datang, tetapi jarak di antara mereka terlalu dekat untuk menunggu sampai bilah bergerak penuh.
+
+“Mu, kiri!”
+
+Tang memutar tubuh. Pisau itu melintas di depan dadanya, menyayat kain bagian luar. Tang berhasil menghindar dari tebasan pertama, tetapi kakinya menginjak batu lepas. Tubuhnya miring.
+
+Qian bergerak untuk menariknya, lalu menghentikan tangan kanan yang hampir terulur. Ia tidak dapat menggenggam atau menahan beban dengan telapak itu. Ia menubruk bahu Tang menggunakan sisi lengan kiri dan mendorongnya ke balik batu rendah.
+
+Gerakan itu membuat keduanya jatuh berlutut. Pisau penyerang menghantam batu, menimbulkan bunyi keras. Pecahan kecil mengenai pipi Qian.
+
+Tang mengangkat kepala. “Kamu terluka?”
+
+“Belum tahu. Bangun.”
+
+Qian berusaha berdiri lebih dahulu, tetapi penyerang sudah menarik pisau dari batu. Lelaki itu melangkah masuk, menebas dari arah bawah. Qian mundur menyamping. Ujung bilah merobek kain di sisi pinggangnya dan menggores kulit, cukup dangkal untuk tidak menghentikan gerak, tetapi cukup menyakitkan untuk membuat napasnya tersendat.
+
+Ia tidak membalas dengan tangan. Ia menggeser kaki ke belakang batu, memaksa penyerang mengubah sudut. Lelaki itu mengikuti, mengangkat pisau untuk serangan kedua.
+
+Qian melihat berat tubuh lawan berpindah ke kaki depan. Ia mencoba bergerak ke sisi luar, tetapi pijakannya terlambat. Bahunya terkena dorongan keras dari lengan penyerang. Tubuhnya terbentur sisi batu. Rasa nyeri menjalar di punggung.
+
+Ia jatuh ke satu lutut. Telapak kanan terangkat dekat dada, tidak menyentuh tanah. Ketika penyerang mengayunkan pisau lagi, Qian menundukkan kepala dan bergeser ke belakang batu. Bilah itu menghantam permukaan batu, bukan tubuhnya.
+
+Tang sudah berdiri. Ia mengambil batu sebesar kepalan tangan dari tanah dengan tangan kiri dan melemparkannya ke arah wajah penyerang. Lemparannya tidak tepat mengenai kepala, tetapi memaksa lelaki itu menoleh dan mundur setengah langkah.
+
+“Qian, mundur!” seru Tang.
+
+Qian bangkit dengan susah payah. Ia tidak mencoba mendekat lagi.
+
+Di sisi lain, Zhao Ning berhasil menahan tongkat lawan dengan bilah pedangnya, tetapi penyerang memutar tongkat dan menghantam sisi lututnya. Zhao Ning kehilangan keseimbangan. Ia jatuh dengan satu kaki terlipat, lalu mengayunkan pedang untuk menjaga lawan tetap jauh.
+
+Fang masih bertarung di depan pintu. Lelaki berjaket cokelat menyerang dengan golok dan tongkat pendek secara bergantian. Fang menangkis satu serangan, tetapi tongkat menyusup dari bawah dan menghantam sisi lengannya. Pedang Fang hampir terlepas. Ia mundur, menahan rasa sakit, lalu menebas ke arah kaki lawan. Penyerang melompat ke belakang dan masuk kembali ke bangunan.
+
+“Jumlah mereka lebih dari dua!” teriak Tang.
+
+“Jangan kejar!” jawab Fang.
+
+Dari belakang pos terdengar langkah cepat. Satu bayangan bergerak di antara semak menuju sisi lereng. Qian sempat melihat kain kelabu pada tubuh orang itu dan tali biru di rambutnya. Pemuda itu terikat pada tiang pendek di halaman belakang. Mulutnya tertutup kain.
+
+“Kurir!” seru Qian.
+
+Pemuda itu menoleh. Bekas sayatan pendek terlihat di dagunya. Kantong surat yang seharusnya tergantung di dada tidak ada.
+
+Qian bergerak satu langkah ke arahnya.
+
+Seseorang muncul dari balik sudut bangunan dan melemparkan batu. Batu itu menghantam tanah tepat di depan kaki Qian. Ia berhenti. Lelaki tersebut membawa golok dan berdiri di antara kelompok Lingjian dengan halaman belakang.
+
+“Jangan bergerak!” teriak Fang. “Mereka ingin memisahkan kita.”
+
+Fang mencoba mendekati Tang, tetapi lelaki berjaket cokelat kembali keluar dari pintu. Ia mengayunkan golok ke arah Fang, memaksanya bertahan. Zhao Ning berusaha bangkit, namun lututnya tidak mampu menopang tubuh dengan baik. Tongkat lawan menghantam pedangnya sekali lagi.
+
+Tang memegang lengan kirinya. Darah merembes dari sobekan kain di bagian atas lengan. Ia masih dapat berdiri, tetapi gerakannya tidak lagi leluasa.
+
+Qian menatap Song Jue yang terikat. Jaraknya tidak terlalu jauh. Namun, lelaki bergolok menjaga jalur di antara mereka, sementara satu penyerang lain bergerak di belakang dinding. Ia tidak tahu berapa banyak orang yang masih tersembunyi.
+
+Ia melihat Song Jue berusaha menggerakkan bahu. Tali di pergelangan pemuda itu tampak tebal. Jika Qian mendekat tanpa mengalahkan penjaga, ia akan masuk ke jangkauan golok. Ia tidak memiliki pedang, tangan kanannya tidak dapat menggenggam kuat, dan tubuhnya baru saja terbentur batu.
+
+Fang menangkis serangan berikutnya. “Mundur ke batu! Sekarang!”
+
+Qian menahan dorongan untuk bergerak ke arah Song Jue. Ia mengambil posisi di sisi Tang, tetapi penyerang yang membawa pisau kembali maju. Tang mengangkat lengan kirinya yang terluka untuk melindungi tubuh. Qian melihat celah di sisi lawan dan sempat mengira ia dapat melewatinya.
+
+Lalu lelaki itu mengubah pijakan.
+
+Gerak bahunya hanya tipis, tetapi kaki belakangnya tidak mengikuti arah tebasan. Serangan yang tampak mengarah kepada Tang justru berbelok ke ruang yang akan dilewati Qian.
+
+Qian terlambat membaca perubahan itu. Ia mundur, tetapi ujung pisau tetap menyentuh sisi bajunya dan menggores kulit di bawah tulang rusuk. Ia menahan suara, lalu menjauh tanpa mencoba membalas.
+
+Tang menendang batu ke arah kaki penyerang. Batu itu mengenai tulang kering dan membuat lelaki tersebut kehilangan keseimbangan sesaat. Tang tidak mengejar. Ia menggunakan kesempatan itu untuk mundur ke balik batu.
+
+Fang melihat Zhao Ning kesulitan berdiri. Ia segera mengambil keputusan.
+
+“Zhao, tinggalkan jalur depan. Tang, bantu dia. Qian, jaga sisi kiri. Kita keluar lewat celah batu.”
+
+“Tapi Song Jue—” kata Qian.
+
+“Tidak ada ruang untuk membebaskannya sekarang.”
+
+Qian melihat pemuda yang terikat itu sekali lagi. Song Jue menatap mereka. Matanya terbuka lebar, dan kain penutup mulutnya bergerak ketika ia berusaha bersuara.
+
+Fang menahan serangan dari pintu, lalu memukul pergelangan lawan dengan pangkal gagang pedang. Golok penyerang terayun menjauh. Fang tidak mengejar. Ia mundur menuju kelompok sambil menjaga bilah di depan tubuh.
+
+Zhao Ning mencoba berdiri. Lututnya menekuk lagi. Tang menyelipkan bahu di bawah lengan Zhao dan membantu mengangkatnya. Qian bergerak ke sisi kiri, mengawasi penyerang yang membawa pisau. Ia tidak dapat menahan serangan, hanya memberi jarak dan memperingatkan ketika lawan mengubah arah.
+
+“Sekarang!” perintah Fang.
+
+Mereka mundur bersama. Fang berada paling belakang, menahan dua serangan pendek tanpa berusaha membalas. Ketika salah satu penyerang mencoba mengejar, Fang menebas tanah di depan kakinya. Kerikil terhambur dan membuat lawan menahan langkah.
+
+Kelompok Lingjian berhasil mencapai celah di antara dua bongkah batu. Fang memerintahkan Tang membawa Zhao lebih dahulu. Qian mengikuti, lalu Fang mundur terakhir. Sebuah batu melintas dari belakang dan menghantam permukaan bongkah di samping kepala Fang. Ia menunduk, melewati celah, dan menyusul yang lain.
+
+Mereka terus bergerak sampai pos tidak lagi terlihat dari jalur sempit itu.
+
+Tang menurunkan Zhao Ning di balik batu yang lebih besar. Darah pada lengan Tang semakin terlihat. Zhao menahan lututnya dengan kedua tangan. Wajahnya pucat dan napasnya pendek.
+
+Fang memeriksa mereka satu per satu. Lengan kirinya sendiri mulai membengkak akibat hantaman tongkat. Ia memandang Qian.
+
+“Di mana kamu terkena?”
+
+“Pinggang dan punggung. Tidak dalam.”
+
+“Jangan menilai sendiri. Setelah kita menjauh, periksa.”
+
+Qian mengangguk. Ia masih melihat ke arah pos.
+
+“Song Jue masih di sana,” katanya.
+
+“Aku melihatnya.”
+
+“Kita bisa mencoba masuk dari sisi lain.”
+
+“Tidak. Mereka sudah mengetahui posisi kita. Zhao tidak bisa berjalan cepat, Tang terluka, dan aku tidak dapat menahan dua orang sekaligus. Kalau kita kembali, mereka dapat memotong jalur keluar.”
+
+Qian mengepalkan tangan kiri. Tangan kanan tetap terangkat dekat dada. Ia tahu Fang tidak sedang mencari alasan untuk meninggalkan kurir itu. Namun, keputusan tersebut tidak membuat pemandangan Song Jue yang terikat menjadi lebih mudah diterima.
+
+“Laporan bersegel juga belum ditemukan,” katanya.
+
+“Benar. Kita pulang dan melaporkan jalur yang mereka gunakan. Balai Tugas dapat mengirim regu yang lebih kuat.”
+
+Fang mengamati lereng sekali lagi. “Jangan berdiri di tempat terbuka. Kita bergerak sebelum mereka mengirim orang untuk mengejar.”
+
+Tang membantu Zhao berdiri. Qian mengambil posisi di sisi yang tidak memerlukan tangan kanan untuk menopang rekannya. Mereka mulai meninggalkan punggung bukit dengan langkah lambat.
+
+Di belakang, Pos Batu Lonceng kembali tertutup semak dan batu.
+
+Qian sempat menoleh sekali. Ia telah melihat gerakan yang menyelamatkan mereka dari serangan pertama. Namun, ketika serangan datang dari sisi yang berbeda, pengamatan itu tidak cukup. Ia terlambat membaca perubahan pijakan, tidak mampu menahan benturan, dan tidak dapat mencapai kurir yang mereka cari.
+
+Mereka membawa pulang tiga orang yang terluka dan pengetahuan tentang tempat para perampas bersembunyi. Song Jue tetap tertinggal. Laporan bersegel masih berada di tangan orang-orang yang menyerang mereka.
+
+Kali ini, mereka tidak pulang dengan tugas yang selesai.
