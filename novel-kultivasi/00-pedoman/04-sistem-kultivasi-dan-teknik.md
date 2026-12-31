@@ -89,9 +89,9 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 ### 4.1 Syarat rancangan
 
 - Penghancuran dantian permanen adalah kemungkinan plot yang belum dikunci. Jika dipertahankan, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu serta sebabnya ditentukan oleh roadmap final, bukan nomor bab.
-- Dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
-- Cadangan qi yang tersimpan hilang atau tercerai. Sirkulasi Tiga Arus yang lama kehilangan pusat pengolahan dan tidak dapat diteruskan begitu saja.
-- Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Ia tidak menyimpan qi dalam simpul, organ pengganti, atau dantian mini.
+- Jika peristiwa ini dipilih, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
+- Dalam skenario tersebut, cadangan qi yang tersimpan hilang atau tercerai. Sirkulasi Tiga Arus yang lama kehilangan pusat pengolahan dan tidak dapat diteruskan begitu saja.
+- Hanya jika skenario ini dipilih, **Sirkulasi Tanpa Pusat** menjadi kandidat metode baru. Ia tidak menyimpan qi dalam simpul, organ pengganti, atau dantian mini.
 - Tidak ada jumlah simpul, jenjang kematangan, atau nomor bab pencapaian yang wajib.
 
 ### 4.2 Prinsip Sirkulasi Tanpa Pusat
