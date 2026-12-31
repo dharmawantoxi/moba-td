@@ -924,3 +924,16 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada jurus bernama, teknik Yunjin yang ditiru, qi tempur, kemajuan kultivasi, atau kemenangan.
 - [ ] Luka telapak kanan tetap menjadi batas fisik berkelanjutan; kemajuan kecil tidak berarti pulih sepenuhnya.
 - [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke dokumen yang sudah ada.
+
+## 55. Pemeriksaan tambahan prosa Era 2 — Bab 51
+
+- [ ] Pemeriksaan berlangsung empat hari setelah Bab 50; pemulihan tidak instan dan tetap bertahap.
+- [ ] Du Heng menggunakan salep ramuan dan penyaluran tenaga dalam melalui titik nadi untuk membantu pemulihan. Perawatan sesuai dunia martial arts fantasy, bukan sekadar pembalutan modern.
+- [ ] Pangkal ibu jari menunjukkan kemajuan, tetapi tetap kaku dan belum kuat menahan tekanan berulang.
+- [ ] Izin tabib hanya mencakup satu rangkaian gerak dasar dengan pedang ringan, lambat, tanpa benturan, tangkisan, atau pengulangan sampai lelah.
+- [ ] Han mengawasi latihan dan menggunakan gerak pengantar Tiga Belas Tebasan Dasar; Qian tidak menguasai seluruh rangkaian.
+- [ ] Kemajuan Qian terbatas pada koordinasi pijakan, perpindahan berat tubuh, posisi siku/bahu, dan kestabilan garis bilah. Tidak ada kekuatan atau kecepatan luar biasa.
+- [ ] Qian masih memiliki kekakuan dan getaran bilah; latihan dihentikan sebelum rasa sakit muncul dan tidak ditambah karena keberhasilan kecil.
+- [ ] Qian tidak mengikuti latihan kelompok atau latihan berpasangan. Pei tidak menantang atau berlatih dengannya; rombongan Yunjin bersiap menyelesaikan kunjungan.
+- [ ] Tidak ada teknik pribadi baru, jurus bernama baru, qi tempur, kemajuan kultivasi, atau duel.
+- [ ] Luka telapak kanan tetap menjadi batas fisik dan setiap peningkatan aktivitas memerlukan izin tabib.
