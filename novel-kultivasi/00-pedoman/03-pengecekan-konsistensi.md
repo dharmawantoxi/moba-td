@@ -876,3 +876,21 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada jurus baru, peningkatan kultivasi, qi tempur, promosi, atau pengakuan khusus bagi Qian.
 - [ ] Bab berakhir dengan persiapan demonstrasi berikutnya, bukan duel prematur. Bab selanjutnya harus memperlihatkan prinsip Yunjin melalui demonstrasi yang sah dan terbatas.
 - [ ] Tidak dibuat berkas audit per bab baru; catatan konsistensi ditambahkan ke dokumen pedoman yang sudah ada.
+
+## 52. Pemeriksaan tambahan prosa Era 2 — Bab 48
+
+- [ ] Bab 48 berada di `41-prosa-pembuka-era2.md`; tetap draf kerja, belum kanon final.
+- [ ] Demonstrasi Yunjin telah dijadwalkan dan terbuka untuk pengamatan murid; tidak ada pembocoran teknik rahasia atau penggunaan jurus eksklusif tanpa izin.
+- [ ] Pengajar senior Yunjin diperkenalkan sebagai Shen Lanyue; jangan menambahkan kedudukan, sejarah, atau kemampuan di luar yang diperlihatkan tanpa dasar rancangan.
+- [ ] Demonstrasi memperlihatkan prinsip yang dapat diamati: Lingjian menjaga garis serang dan pijakan; Yunjin mengubah sudut dan memaksa lawan menyesuaikan arah. Keduanya memiliki kelebihan dan celah.
+- [ ] Perbedaan gaya tidak disederhanakan menjadi satu perguruan lebih unggul. Kesalahan pijakan membuat gerak Yunjin gagal; Lingjian juga harus membaca perubahan arah.
+- [ ] Qian mengamati satu prinsip dengan tepat, tetapi salah membaca tanda serangan pada demonstrasi kedua karena terlalu fokus pada bahu dan mengabaikan kaki belakang.
+- [ ] Qian mengakui bagian yang tidak dipahaminya; pengamatan menghasilkan hipotesis, bukan kepastian atau kemampuan meniru.
+- [ ] Han dan Shen menegaskan bahwa lawan juga mengamati dan dapat mengubah keputusan; tidak ada pengetahuan mutlak dari satu rangkaian gerak.
+- [ ] Pei Zhaolin melihat langsung jawaban Qian dan mengajukan latihan terbatas untuk waktu setelah Qian mendapat izin. Ia tidak datang dengan rumor atau permusuhan.
+- [ ] Han tidak menyetujui latihan segera karena kondisi Qian. Pei menerima batas tersebut dan tidak memaksa.
+- [ ] Qian dan Tang hanya menonton. Luka pinggang Qian dan cedera telapak kanan tetap membatasi; Tang juga belum mengikuti latihan karena bahunya belum pulih.
+- [ ] Tidak ada duel, kemenangan, jurus bernama, qi tempur, kemajuan kultivasi, atau kemampuan baru.
+- [ ] Pertukaran memperlihatkan keluasan prinsip bela diri antarsekte, tetapi tetap dalam skala regional dan hubungan yang wajar.
+- [ ] Bab selanjutnya harus menunggu izin tabib dan keputusan pengajar sebelum latihan Pei–Qian; jangan melompati pemulihan atau mengubah permintaan Pei menjadi duel mendadak.
+- [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke pedoman yang sudah ada.
