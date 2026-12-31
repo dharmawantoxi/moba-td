@@ -7361,3 +7361,147 @@ Qian berjalan kembali ke bangku dengan langkah pelan. Ia tidak dapat mengembalik
 Untuk saat ini, ia hanya dapat menerima bahwa orang yang diselamatkan oleh orang lain tidak selalu merasa berutang budi kepada penyelamatnya.
 
 Dan orang yang memilih mundur tetap harus hidup dengan orang yang tertinggal.
+
+## Bab 46 — Harga Sebuah Keterangan
+
+Pagi berikutnya, Qian sudah dapat berjalan tanpa harus berhenti setiap beberapa langkah. Nyeri di pinggangnya belum hilang, tetapi tidak lagi menusuk seperti kemarin. Du Heng tetap melarangnya berlatih, mengangkat beban, atau melakukan gerakan yang memutar tubuh dengan cepat.
+
+Qian menerima larangan itu tanpa berdebat. Ia tahu tabib tidak akan mengubah keputusan hanya karena ia merasa mampu berdiri.
+
+Di bangku dekat jendela, Tang Mu sedang membaca selembar kertas yang dibawa seorang petugas Balai Tugas. Lengan atasnya masih dibalut. Ia memegang kertas itu dengan tangan kiri, sementara tangan kanannya diletakkan di pangkuan.
+
+“Apa isinya?” tanya Qian.
+
+Tang melipat kertas tersebut. “Peringatan untuk pedagang yang biasa melewati Jalur Sela Barat. Mereka diminta menunda pengiriman sampai patroli tambahan selesai memeriksa jalur.”
+
+“Termasuk keluargamu?”
+
+“Termasuk keluargaku.” Tang menatap kertas itu. “Ayahku mengirim dua orang membawa kain dan perkakas ke Pasar Qingshui pekan ini. Mereka harus menunggu atau mengambil jalan memutar.”
+
+“Jalan memutar lebih jauh?”
+
+“Lebih mahal. Mereka perlu membayar penginapan tambahan dan menyewa penjaga jika melewati jalur selatan.” Tang menyimpan kertas itu di balik jubah. “Bukan kerugian besar bagi pedagang besar. Bagi usaha kecil, beberapa hari tertunda bisa menghabiskan keuntungan.”
+
+Qian tidak segera menjawab. Ia baru mengetahui bahwa laporan yang hilang bukan sekadar urusan Balai Tugas. Nama para pedagang di dalamnya seharusnya membantu sekte menentukan siapa yang perlu dilindungi dan jalur mana yang harus diperiksa. Tanpa laporan itu, orang-orang yang tidak ikut dalam pertarungan tetap harus menanggung ketidakpastian.
+
+“Apakah keluargamu tahu kamu terluka?” tanyanya.
+
+“Sudah dikirim kabar. Mereka tidak akan menyuruhku pulang sebelum tabib mengizinkan.” Tang menggeser posisi duduk. Wajahnya menegang ketika bahu bergerak. “Mereka lebih khawatir aku kehilangan hak mengambil tugas luar daripada kehilangan satu pengiriman.”
+
+Qian memandangnya.
+
+Tang mengangkat bahu kirinya. “Upah tugas membantu usaha keluarga. Aku tidak ikut hanya untuk melihat-lihat jalur.”
+
+“Aku tahu.”
+
+“Tidak. Sebelumnya kamu hanya tahu aku punya kepentingan di sana. Sekarang kamu tahu akibatnya.”
+
+Tang tidak mengucapkannya dengan nada menuduh. Ia hanya menjelaskan sesuatu yang selama ini belum pernah ia ceritakan. Qian mengingat bahwa pada perjalanan pertama mereka, Tang lebih sering memperhatikan keadaan jalan dan muatan daripada mencari tanda bahaya untuk dirinya sendiri.
+
+Sebelum Qian sempat menjawab, seorang petugas Balai Tugas muncul di pintu.
+
+“Chen Qian dan Tang Mu. Kepala regu meminta kalian datang setelah tabib mengizinkan berjalan.”
+
+Du Heng, yang baru keluar dari ruang sebelah, mendengar panggilan itu.
+
+“Mereka boleh berjalan ke Balai Tugas dan kembali. Tidak boleh berdiri lama, apalagi mengikuti latihan. Jika salah satu mengeluh nyeri bertambah, pemeriksaan dihentikan.”
+
+Petugas itu mengangguk. “Saya akan menyampaikan batasnya.”
+
+***
+
+Ruang penerimaan Balai Tugas tidak ramai. Fang Jichuan telah berada di sana bersama Zhou Shilang. Sebuah peta Jalur Sela Barat terbentang di atas meja. Beberapa tanda kayu diletakkan di sekitar Pos Batu Lonceng dan alur sungai kering.
+
+Zhou Shilang mempersilakan Qian dan Tang duduk.
+
+“Kalian tidak dipanggil untuk mengulang seluruh laporan,” katanya. “Kami ingin memastikan beberapa keterangan yang dapat memengaruhi patroli berikutnya.”
+
+Fang berdiri di sisi meja. Lengan kirinya masih dibalut, tetapi ia sudah dapat menggerakkan jari.
+
+Zhou menunjuk tanda di peta. “Regu saya menemukan jejak yang kalian sebutkan. Namun, jalur dari pos menuju tungku arang bercabang dua sebelum mencapai alur sungai. Mengapa kelompok kalian tidak mengikuti salah satunya?”
+
+“Karena kami melihat jejak itu setelah diserang,” jawab Fang. “Tang dan Zhao terluka. Saya memilih membawa mereka keluar sebelum jalur mundur tertutup.”
+
+Zhou mengangguk. Ia tidak mempertanyakan keputusan itu. “Saya tidak sedang mencari kesalahan karena kalian tidak mengejar. Saya perlu mengetahui apa yang sempat dilihat.”
+
+Ia menoleh kepada Qian. “Kamu yang pertama melaporkan jejak roda kecil?”
+
+“Ya.”
+
+“Apakah kamu melihat roda itu melewati percabangan menuju tungku?”
+
+“Tidak. Saya hanya melihat jejaknya meninggalkan jalan utama dan masuk ke alur sungai kering. Bagian setelah itu tidak saya lihat.”
+
+“Apakah kamu mengenali jenis gerobaknya?”
+
+“Tidak. Ukuran jejaknya kecil, tetapi saya tidak dapat memastikan jenis atau pemilik kendaraan.”
+
+Zhou menandai bagian peta dengan sepotong arang. “Baik. Jangan menambahkan dugaan yang tidak kamu lihat. Keterangan yang tepat lebih berguna daripada jawaban yang terdengar lengkap.”
+
+Ia lalu meminta Tang menjelaskan keadaan jalur sebelum mereka mendekati pos. Tang menyebutkan bagian jalan yang rusak, lokasi tempat mereka meninggalkan gerobak, dan arah rombongan saat serangan pertama terjadi. Ia tidak mengaku melihat para perampas membawa barang dari jalur dagang. Ia hanya dapat memastikan bahwa beberapa karung dan peti ditemukan oleh regu lanjutan di sekitar tungku.
+
+Zhou mencatat keterangannya.
+
+“Patroli akan memeriksa dua percabangan itu. Untuk sementara, pedagang diminta tidak melewati jalur tersebut tanpa pengawalan. Barang yang ditemukan akan diperiksa dan diumumkan kepada para pemilik melalui kantor pasar.”
+
+“Apakah laporan bersegel masih mungkin ditemukan?” tanya Tang.
+
+“Mungkin, tetapi kami belum memiliki petunjuk baru. Song Jue belum cukup kuat untuk diperiksa panjang. Kami tidak akan memaksanya memberi keterangan sebelum tabib mengizinkan.”
+
+Zhou menggulung peta sebagian. “Ada satu hal lagi. Balai Tugas mencatat bahwa kelompok kalian membawa pulang tiga orang terluka dan gagal membawa kurir serta laporan. Regu lanjutan menemukan Song Jue karena petunjuk yang kalian berikan. Kedua hal itu akan dicatat bersama, bukan saling menghapus.”
+
+Fang mengangguk. “Saya memahami.”
+
+“Keputusan mundur berada pada pemimpin kelompok. Saya tidak akan mengubah catatan itu menjadi pelanggaran hanya karena hasil misi tidak lengkap. Namun, penugasan berikutnya akan mempertimbangkan kondisi dan pengalaman kalian.”
+
+Zhou menatap Qian dan Tang bergantian.
+
+“Untuk sementara, kalian tidak akan dikirim ke tugas lapangan sampai pulih. Setelah itu, penilaian dilakukan lagi. Ini bukan hukuman. Balai Tugas tidak akan mengirim orang yang belum mampu berjalan stabil ke jalur berbahaya.”
+
+Qian menerima keputusan itu. Ia tidak mengharapkan pujian, tetapi juga tidak ingin dianggap tidak berguna hanya karena terluka.
+
+“Apakah ada tugas yang dapat kami lakukan di dalam sekte setelah pulih?” tanya Tang.
+
+“Ada pekerjaan pencatatan dan pemeriksaan perlengkapan. Namun, pembagian tugas ditentukan setelah laporan kesehatan kalian diterima.”
+
+Tang mengangguk. Ia tidak meminta pengecualian.
+
+Zhou menutup catatan. “Kalian boleh kembali. Jika ada ingatan baru tentang pos atau para penyerang, sampaikan kepada Fang. Jangan mendatangi jalur itu sendiri.”
+
+Mereka meninggalkan ruang penerimaan bersama Fang. Di lorong, Fang berhenti untuk mengatur posisi lengannya yang masih terasa kaku.
+
+“Keterangan kalian cukup,” katanya. “Jangan mencoba mencari jejak tambahan untuk membuktikan bahwa kita seharusnya bisa menyelamatkan Song Jue.”
+
+Tang menatapnya. “Apakah menurutmu kita bisa melakukan sesuatu yang berbeda?”
+
+“Selalu ada kemungkinan lain jika dilihat setelah kejadian. Tetapi saat itu, Zhao tidak dapat menapak, lenganmu terluka, dan dua jalur masih dijaga. Saya tidak akan berpura-pura ada pilihan tanpa risiko.”
+
+Fang melanjutkan langkahnya.
+
+Qian berjalan perlahan di samping Tang. Ia teringat ucapan Song Jue bahwa ia sempat melihatnya bergerak, lalu pergi. Kini ia juga mendengar bahwa para pedagang harus menunda pengiriman karena laporan yang hilang. Penjelasan Fang tidak mengubah kedua akibat itu.
+
+“Setidaknya regu Zhou menemukan jalurnya,” kata Tang.
+
+“Ya.”
+
+“Dan keterangan kita akan membantu patroli.”
+
+“Jika jejaknya masih dapat diikuti.”
+
+Tang meliriknya. “Kamu selalu menambahkan batas pada setiap jawaban.”
+
+“Karena aku tidak tahu apakah jejak itu masih ada besok.”
+
+Tang menghela napas pendek. “Itu bukan jawaban yang menyenangkan.”
+
+“Memang bukan.”
+
+Mereka berhenti di persimpangan lorong. Tang harus kembali ke ruang perawatan, sedangkan Qian perlu menemui Du Heng untuk pemeriksaan singkat. Sebelum berpisah, Tang berkata bahwa ia akan mengirim kabar kepada keluarganya tentang penundaan pengiriman.
+
+Qian mengangguk lalu berjalan ke arah ruang tabib.
+
+Hari itu tidak memberinya teknik baru, kemenangan, atau tugas berikutnya. Ia hanya mengetahui bahwa sebuah keputusan di jalan dapat menjangkau orang-orang yang tidak pernah dilihatnya, dan bahwa laporan yang hilang dapat membuat kerugian kecil menyebar lebih jauh daripada luka yang tampak.
+
+Ia belum tahu bagaimana mencegah hal semacam itu terjadi lagi.
+
+Untuk sekarang, ia harus pulih sebelum dapat memilih tugas berikutnya.
