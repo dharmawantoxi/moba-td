@@ -771,3 +771,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Tidak ada kemajuan kultivasi, qi tempur, atau sirkulasi qi melalui pedang.
 - [ ] Ambisi menjadi yang terkuat belum muncul.
 - [ ] Audit pembacaan internal Bab 40 tercatat di `73-audit-pembacaan-prosa-era2-bab40.md`; nilai model bukan pengganti uji pembaca manusia.
+
+
+## 46. Pemeriksaan tambahan prosa Era 2 — Bab 41
+
+- [ ] Bab 41 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon.
+- [ ] Gu Shouyuan menilai Qian berdasarkan laporan Han Zhenyu; ia tidak memberi teknik rahasia, promosi, atau kewenangan khusus.
+- [ ] Qian diizinkan mengikuti tugas terbatas sebagai pembantu pengamatan dan pencatatan, bukan pemimpin atau petarung utama.
+- [ ] Fang Jichuan memimpin kelompok; Tang Mu dan Zhao Ning memiliki peran sendiri dan tidak menjadi pengikut pasif Qian.
+- [ ] Tugas mereka adalah memeriksa Pos Batu Lonceng dan mencari Song Jue beserta laporan bersegel tentang pungutan liar dan perampasan muatan di Jalur Sela Barat.
+- [ ] Kepentingan Tang terkait jalur dagang keluarganya tidak menggantikan komando Fang.
+- [ ] Qian tidak membawa pedang atau menggunakan telapak kanan untuk menggenggam kuat, menahan benturan, atau menopang tubuh.
+- [ ] Jejak roda kecil yang keluar dari jalan utama menuju alur sungai kering hanya dicatat sebagai petunjuk; waktu, pemilik, dan tujuannya belum diketahui.
+- [ ] Fang memerintahkan kelompok tidak mengikuti jejak tanpa penilaian dan tidak naik langsung ke lereng terbuka.
+- [ ] Bab berakhir ketika kelompok mulai mendekati Pos Batu Lonceng; belum ada penyelesaian misi atau pertarungan.
+- [ ] Tidak ada teknik bernama baru, penyalinan teknik eksklusif, qi tempur, atau kemajuan kultivasi.
+- [ ] Audit pembacaan internal Bab 41 tercatat di `74-audit-pembacaan-prosa-era2-bab41.md`; nilai model bukan pengganti uji pembaca manusia.
