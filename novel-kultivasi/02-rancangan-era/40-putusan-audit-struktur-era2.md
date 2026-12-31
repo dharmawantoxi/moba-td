@@ -61,7 +61,7 @@ Saat prosa tersedia, lakukan pembacaan tanpa melihat outline terlebih dahulu unt
 
 Putusan struktur pada bagian 1–5 **tidak boleh dibaca sebagai kelulusan naskah**. Setelah Bab 8–54 dibaca, ditemukan bahwa beberapa peristiwa yang dirancang belum muncul atau tertunda terlalu lama:
 
-- Kekalahan terawasi Qian dari Xu Cheng belum terjadi dalam prosa aktif. Ini tetap wajib ditulis sebelum misi Song Jue.
+- Kekalahan terawasi Qian dari Xu Cheng belum terjadi dalam prosa lama yang telah dihapus. Ini tetap wajib ditulis sebelum misi Song Jue.
 - Misi peti ketiga/Pos Timbang/Pos Penghubung Beili berkembang menjadi investigasi mandiri yang tidak terdapat dalam struktur pengganti dan tidak memiliki hubungan kausal kuat dengan Song Jue. Rangkaian itu dikeluarkan dari urutan revisi.
 - Banyak latihan di awal dan setelah misi mengulang fungsi pengamatan, pijakan, jarak, napas, dan keterbatasan tangan. Adegan dipilih dan digabung berdasarkan perubahan yang dibawanya.
 - Uji tanding Pei Zhaolin belum terjadi. Demonstrasi Yunjin dan latihan jarak tanpa kontak tidak memenuhi rancangan uji tanding. Pei baru menguji Qian setelah izin tabib memungkinkan.
@@ -81,6 +81,6 @@ Bagian 6 mencatat masalah naskah lama Bab 8–54 dan kini menjadi catatan histor
 - Kunjungan Yunjin dan uji Pei telah ditulis. Pei mengalahkan Qian melalui penguasaan jarak dan perubahan irama setelah tabib memberi izin latihan terbatas.
 - Simulasi kelompok berakhir tanpa kemenangan bersih karena Qian terlambat memberi isyarat.
 - Akhir Era 2 hanya memberi kelayakan tugas luar terbatas. Qian belum terkenal, belum matang, dan belum bercita-cita menjadi pendekar terkuat.
-- Naskah aktif kini berurutan Bab 8–14. Subplot peti ketiga/Pos Timbang/Pos Beili tidak lagi berada dalam alur aktif.
+- Naskah yang dahulu dinilai kini telah dihapus. Subplot peti ketiga/Pos Timbang/Pos Beili tidak lagi berada dalam alur aktif.
 
 **Putusan sementara diperbarui:** Era 2 lulus sementara pada struktur, ritme, bahasa terarah, kesinambungan utama, dan pembacaan ulang internal. Evaluasi model bukan uji pembaca manusia. Jangan menambah bab berikutnya sebelum draf ini dinilai dan diputuskan.
