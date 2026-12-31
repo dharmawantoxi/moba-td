@@ -233,12 +233,12 @@ Urutan ini memakai fungsi adegan, bukan nomor bab:
 - Cedera telapak kanan, metode qi Lingjian, larangan menyalin teknik eksklusif, rupa tokoh, kata ganti, dan tingkat kemampuan sesuai Bible.
 - Nomor bab baru ditetapkan setelah pemadatan selesai. Jangan memaksakan target jumlah bab atau mempertahankan nomor lama.
 
-**Keputusan yang telah diterapkan:** bahan prosa lama telah disusun ulang menjadi draf aktif Bab 8–14 dalam `41-prosa-pembuka-era2.md`. Penomoran baru mengikuti hasil pemadatan; tidak ada target jumlah bab. Bab 55 tetap ditahan sampai audit kesinambungan, bahasa, dan pembacaan ulang draf baru selesai.
+**Keputusan yang telah diterapkan:** bahan prosa lama telah disusun ulang menjadi draf aktif Bab 8–14 dalam `41-prosa-pembuka-era2.md`. Penomoran baru mengikuti hasil pemadatan; tidak ada target jumlah bab. Bab berikutnya tetap ditahan sampai draf Bab 8–14 dinilai dan diputuskan; audit kesinambungan utama, bahasa terarah, dan pembacaan ulang internal telah dilakukan.
 
 
 ## G. Hasil penerapan redesain pada prosa aktif
 
-**Status: redesain prosa utama sudah diterapkan; naskah masih menunggu audit akhir.** Urutan kerja aktif kini terdiri dari tujuh bab, bukan mempertahankan nomor lama:
+**Status: redesain prosa utama diterapkan; audit kesinambungan utama, bahasa terarah, dan pembacaan ulang internal telah dilakukan. Uji pembaca manusia belum dilakukan.** Urutan kerja aktif kini terdiri dari tujuh bab, bukan mempertahankan nomor lama:
 
 1. **Bab 8 — Hak untuk Belajar:** kebiasaan Qian setelah bebas, Tang Mu, pengajaran Han, dan batas telapak kanan.
 2. **Bab 9 — Kekalahan dan Batas Tubuh:** latihan berpasangan yang gagal, konflik praktis dengan Xu Cheng, kekalahan terawasi, pengajaran metode qi Lingjian, gejala aliran tidak seragam, latihan jangkauan, dan prototipe tiga tahap tanpa nama.
@@ -262,4 +262,4 @@ Urutan ini memakai fungsi adegan, bukan nomor bab:
 - Song tidak dipaksa memaafkan Qian. Ia menyatakan kekecewaan dan ketidakpastian untuk mempercayai penolong berikutnya.
 - Simulasi kelompok bukan kemenangan bersih. Qian terlambat memberi isyarat dan satu anggota kelompok terkena sentuhan latihan.
 - Qian belum terkenal, belum masuk daftar turnamen, belum memiliki jurus matang, dan belum mengembangkan ambisi menjadi pendekar terkuat.
-- Draf baru belum otomatis lulus penyuntingan bahasa atau audit pembaca. Lakukan pembacaan ulang tanpa mengandalkan peta untuk mengisi informasi yang tidak hadir dalam prosa.
+- Draf baru belum menjadi kanon final. Penilaian bahasa dan pembacaan ulang internal telah dicatat pada audit 37; jangan menyamakan evaluasi model dengan uji pembaca manusia.
