@@ -998,7 +998,7 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 
 ## 58. Pemeriksaan draf revisi Era 2 Bab 8–14
 
-**Status: struktur dan urutan utama telah diterapkan; audit akhir masih terbuka.** Bagian 57 adalah catatan rencana sebelum penerapan dan tidak lagi menjadi daftar pekerjaan aktif. Gunakan bagian ini untuk pemeriksaan draf terbaru.
+**Status: struktur dan urutan utama telah diterapkan; audit akhir masih terbuka.** Bagian 50–56 berisi pemeriksaan naskah lama dengan nomor Bab 8–54 dan hanya dipertahankan sebagai arsip riwayat; bagian 57 adalah catatan rencana sebelum penerapan. Semua daftar lama tersebut bukan acuan pemeriksaan aktif. Gunakan bagian 58 untuk draf baru Bab 8–14.
 
 - [x] Bab 8 memperlihatkan kebiasaan Qian setelah bebas, memperkenalkan Tang secara wajar, dan mengawali pengajaran resmi Han tanpa pengulangan administrasi.
 - [x] Bab 9 menggabungkan batas tabib, kegagalan latihan berpasangan, konflik praktis dengan Xu, kekalahan terawasi, metode qi dasar, gejala aliran tidak seragam, latihan jangkauan, dan prototipe tiga tahap tanpa nama.
