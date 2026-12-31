@@ -822,3 +822,20 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Bab berakhir dengan kurir dan laporan masih tertinggal; penyelamatan dan akibat kehilangan laporan harus mengikuti rancangan adegan berikutnya.
 - [ ] Tidak ada teknik bernama baru, qi tempur, kemajuan kultivasi, atau kemenangan pribadi Qian.
 - [ ] Audit pembacaan internal Bab 43 tercatat di `76-audit-pembacaan-prosa-era2-bab43.md`; penilaian model bukan pengganti uji pembaca manusia.
+
+
+## 49. Pemeriksaan tambahan prosa Era 2 — Bab 44–45
+
+- [ ] Bab 44–45 tetap merupakan draf kerja; belum otomatis menjadi kanon final.
+- [ ] Luka Qian, Tang Mu, Zhao Ning, dan Fang Jichuan ditangani tabib dengan pemeriksaan nadi, ramuan, balutan, dan pembatasan pemulihan yang sesuai; tidak ada penyembuhan instan.
+- [ ] Telapak kanan Qian tetap terbatas. Luka baru di pinggang dan benturan punggung tidak menghapus cedera lama atau memberi alasan untuk kembali berlatih.
+- [ ] Fang menyampaikan laporan sebagai pemimpin kelompok dan bertanggung jawab atas keputusan mundur; Qian hanya memberi keterangan berdasarkan hal yang ia lihat.
+- [ ] Regu lanjutan dipimpin Zhou Shilang dan bergerak berdasarkan laporan Fang serta petunjuk jejak yang dicatat kelompok pertama; Qian yang terluka tidak ikut operasi penyelamatan.
+- [ ] Regu lanjutan menemukan Song Jue di tungku arang kosong di sisi lain alur sungai kering. Penyelamatan dilakukan oleh regu tersebut, bukan oleh Qian.
+- [ ] Song Jue masih hidup, terluka, dan mampu memberi keterangan terbatas. Ia mengingat Qian sempat melihat dan bergerak ke arahnya, tetapi tetap kecewa karena Qian mundur.
+- [ ] Qian tidak memaksa Song Jue memaafkan atau memahami keputusan mundur. Ia mengakui bahwa ia memang pergi, tanpa mengubahnya menjadi pembenaran atau janji kosong.
+- [ ] Para perampas utama melarikan diri bersama laporan bersegel. Sebagian barang curian tertinggal; tidak ada penangkapan besar atau pengungkapan organisasi rahasia.
+- [ ] Kehilangan laporan menunda pemeriksaan karena nama pedagang dan lokasi serangan harus diperiksa ulang; patroli jalur ditambah sementara.
+- [ ] Hasil penyelamatan tidak mengubah misi pertama menjadi keberhasilan penuh. Qian membantu melalui pengamatan awal, tetapi kelompoknya gagal menyelamatkan kurir dan mempertahankan laporan.
+- [ ] Tidak ada teknik bernama baru, kemajuan kultivasi, qi tempur, atau peningkatan status Qian akibat peristiwa ini.
+- [ ] Tidak ada audit per bab baru yang dibuat; penilaian kualitas tetap dapat dilakukan tanpa menambah berkas audit terpisah.
