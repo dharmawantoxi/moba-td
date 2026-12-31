@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan novel. **Tahap aktif: menyempurnakan arsitektur global, kemudian menyusun ringkasan bab untuk seluruh perjalanan. Prosa belum boleh ditulis.**
+Pusat kerja perencanaan novel. **Tahap aktif: mematangkan rancangan dan cara penulisan setiap era berdasarkan kerangka global, kemudian menyusun ringkasan bab seluruh perjalanan. Prosa belum boleh ditulis.**
 
 ## Dokumen utama
 
