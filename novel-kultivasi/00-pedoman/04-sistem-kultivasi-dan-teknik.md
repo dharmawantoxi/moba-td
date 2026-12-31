@@ -88,7 +88,7 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 
 ### 4.1 Ketetapan
 
-- Dantian Chen Qian dihancurkan permanen pada Bab 322.
+- Penghancuran dantian permanen adalah kemungkinan plot yang belum dikunci. Jika dipertahankan, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu serta sebabnya ditentukan oleh roadmap final, bukan nomor bab.
 - Dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
 - Cadangan qi yang tersimpan hilang atau tercerai. Sirkulasi Tiga Arus yang lama kehilangan pusat pengolahan dan tidak dapat diteruskan begitu saja.
 - Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Ia tidak menyimpan qi dalam simpul, organ pengganti, atau dantian mini.
@@ -224,8 +224,8 @@ Kehancuran dantian mengubah tubuh, metode kultivasi, teknik, dan kehidupan Qian.
 
 1. **Era 1–2:** Qian membangun dasar tubuh, mempelajari metode resmi, dan mengembangkan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
 2. **Era 3–4:** pengalaman Jianghu memperluas pemahamannya; ia mengadaptasi prinsip dan mengembangkan teknik pribadi. Petunjuk struktur meridian muncul bertahap.
-3. **Era 5, Bab 181–220:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan menarik perhatian Luo Tian.
-4. **Era 6, Bab 221–260:** Luo membangun kecemburuan dan kesempatan. **Era 7, Bab 261–330:** pencurian Manual Inti, pembunuhan Wei Jingshan, fitnah, penghancuran dantian pada Bab 322, pelarian, dan pertemuan Xie San pada Bab 330.
+3. Turnamen, jika dipertahankan, harus mengubah kedudukan dan akses Qian serta menimbulkan konsekuensi yang melampaui hasil duel.
+4. Konflik Luo Tian, Manual Inti, kejatuhan Lingjian, kemungkinan penghancuran dantian, pelarian, dan pertemuan Xie San masih berupa bahan plot yang harus diuji terhadap roadmap global. Tidak ada nomor bab atau urutan final.
 5. **Era 8 dan seterusnya:** Qian bertahan sebagai buronan dan menghadapi konflik Jianghu yang memiliki agenda mandiri. Sirkulasi Tanpa Pusat dikembangkan sebagai jalur kedua melalui sumber pengetahuan terbatas, eksperimen, kegagalan, dan kebutuhan pertarungan. Tidak ada jumlah bab atau pencapaian kemampuan yang diwajibkan.
 
 ## 9. Aturan Penulisan dan Pemeriksaan
