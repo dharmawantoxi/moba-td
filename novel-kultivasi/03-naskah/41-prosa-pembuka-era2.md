@@ -1,6 +1,6 @@
 # Prosa Era 2 — Jalan Pedang dan Darah
 
-> **Status: draf revisi aktif Era 2, belum kanon final.** Pembukaan telah dipadatkan; kekalahan Xu Cheng, metode qi dasar, prototipe tanpa nama, misi Song Jue, uji tanding Pei Zhaolin, simulasi kelompok, dan penutup Era 2 kini tersusun dalam urutan kerja Bab 8–20. Subplot peti ketiga/Pos Timbang/Pos Beili telah dikeluarkan. Naskah tetap memerlukan audit kesinambungan, koreksi bahasa, dan pembacaan ulang setelah revisi. Ketentuan utama berada di Bible dan bagian F `39-peta-urutan-adegan-era2.md`.
+> **Status: draf revisi aktif Era 2, belum kanon final.** Pembukaan telah dipadatkan; kekalahan Xu Cheng, metode qi dasar, prototipe tanpa nama, misi Song Jue, uji tanding Pei Zhaolin, simulasi kelompok, dan penutup Era 2 kini tersusun dalam urutan kerja Bab 8–14. Subplot peti ketiga/Pos Timbang/Pos Beili telah dikeluarkan. Naskah tetap memerlukan audit kesinambungan, koreksi bahasa, dan pembacaan ulang setelah revisi. Ketentuan utama berada di Bible dan bagian F `39-peta-urutan-adegan-era2.md`.
 
 ## Bab 8 — Hak untuk Belajar
 
