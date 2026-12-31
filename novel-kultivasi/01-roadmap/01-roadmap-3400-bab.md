@@ -55,7 +55,7 @@ Dengan demikian, eskalasi tidak hanya berarti lawan semakin kuat. Yang meningkat
 
 ## 3. Arsitektur perjalanan — urutan sebab-akibat yang harus diuji
 
-Bagian ini adalah arsitektur makro, bukan daftar era final. Gerak-gerak di bawah dapat digabung, dipecah, dipindahkan, atau dihapus setelah ringkasan bab diuji. Urutannya menggambarkan kebutuhan sebab-akibat, bukan jadwal atau jumlah bab.
+Bagian ini adalah arsitektur global perjalanan Langit Kedua yang telah disepakati sebagai arah utama cerita. Delapan bagian A–H di bawah adalah poros perjalanan dan perubahan dramatik, bukan kewajiban menetapkan tepat delapan era bernomor. Saat peta era dirinci, satu poros dapat menjadi satu era, beberapa era, atau beberapa bagian dalam satu era sesuai kebutuhan. Urutan sebab-akibat dan janji dramatiknya dijaga; jumlah era, panjang, serta nomor bab tidak dikunci. Perubahan terhadap arsitektur global ini memerlukan pembahasan dan persetujuan pengguna, bukan perubahan sepihak saat mengaudit bab.
 
 ### A. Lingjian: bertahan hidup, memilih risiko, merebut kebebasan
 
@@ -214,6 +214,120 @@ Rantai berikut menjadi tes wajib saat menyusun era dan ringkasan bab:
 11. **Ending** menyelesaikan konflik dan janji yang telah ditanam, bukan hanya menghentikan perjalanan setelah lawan terakhir kalah.
 
 Jika satu mata rantai tidak dapat dijelaskan, jangan menutupinya dengan peristiwa kejutan atau tokoh baru yang kebetulan datang.
+
+
+## 3C. Identitas dramatik dan cara penulisan setiap tahap perjalanan
+
+Bagian ini mengunci **cara setiap poros perjalanan harus terasa ketika dibaca**, bukan menetapkan jumlah bab atau formula adegan yang kaku. Setiap tahap wajib memiliki mesin dramatik, ritme, jenis tekanan, dan pengalaman bela diri yang berbeda. Jangan menulis semua tahap dengan pola: masalah muncul → Qian berlatih → duel → menang → pindah tempat.
+
+### Pedoman bersama untuk semua tahap
+
+Sebelum sebuah tahap dipecah menjadi era dan ringkasan bab, rancangan harus menjawab:
+- **Fungsi perjalanan:** perubahan apa yang terjadi pada hidup, tujuan, hubungan, kemampuan, atau pemahaman Qian?
+- **Pertanyaan dramatik:** pertanyaan manusiawi atau konflik nilai apa yang membuat pembaca ingin mengikuti tahap ini?
+- **Mesin cerita:** apa yang terus mendorong kejadian—perjuangan bertahan hidup, pendidikan bela diri, kontrak, perjalanan, perebutan kepentingan, pengejaran, misteri, perang, atau bentuk lain?
+- **Pembukaan:** keadaan konkret apa yang langsung memperlihatkan masalah, tujuan, dan tekanan tanpa kuliah sejarah?
+- **Perkembangan:** bagaimana situasi berubah beberapa kali karena pilihan tokoh dan tindakan lawan? Jangan mengisi bagian tengah dengan pengulangan.
+- **Variasi adegan:** seimbangkan pertarungan, perjalanan, interaksi, penyelidikan, strategi, pemulihan fantasi, dan konsekuensi. Setiap adegan harus mengubah keadaan atau pemahaman.
+- **Perkembangan bela diri:** kemampuan baru harus muncul dari sumber, pengamatan, latihan terarah, percobaan, kegagalan, dan penerapan. Tidak ada penguasaan instan atau jurus matang tanpa proses.
+- **Klimaks:** benturan utama harus menyelesaikan atau mengubah konflik tahap tersebut melalui pilihan dan kemampuan yang sudah dibangun.
+- **Harga dan sisa masalah:** kemenangan tidak menghapus luka, kerugian, hubungan yang rusak, kewajiban, atau akibat keputusan.
+- **Jembatan:** penutup menimbulkan alasan yang wajar bagi perjalanan berikutnya; bukan sekadar cliffhanger buatan.
+- **Identitas pembaca:** tuliskan secara jelas sensasi yang hendak ditinggalkan tahap ini—misalnya tertekan, penasaran, teruji, terancam, kehilangan, atau takjub.
+
+Rancangan tidak boleh menetapkan semua bab memiliki bahaya besar, pertarungan, kehilangan, dan cliffhanger yang sama. Ketegangan memiliki gelombang. Bab tenang boleh ada jika memperdalam hubungan, dunia, strategi, atau pemulihan dan menyiapkan perubahan yang berarti. Hindari aturan mekanis yang membuat cerita terasa seperti daftar tugas.
+
+### A. Lingjian — bertahan hidup, memilih risiko, merebut kebebasan
+
+**Cara penulisan:** survival martial fantasy yang intim, keras, dan menekan. Pembaca pertama-tama merasakan ketimpangan kuasa melalui tubuh, jatah, pekerjaan, hukuman, akses, dan pilihan Qian yang sangat terbatas. Dunia sekte diperkenalkan melalui tempat dan tindakan, bukan paparan struktur organisasi panjang.
+
+Konflik bergerak sebagai rantai sebab-akibat yang rapat. Insiden kerja, tindakan Ma, pilihan Qian menyebut Deng, dampak terhadap Deng, bukti yang tersedia, keterlibatan Gu, dan keputusan pembebasan harus terasa sebagai konsekuensi tindakan orang-orang yang memiliki kepentingan. Pemeriksaan dibuat singkat dan berorientasi keputusan; jangan berubah menjadi drama formulir atau sidang administratif.
+
+Bela diri hadir sebagai kemungkinan yang terlihat dan menggoda, bukan hadiah instan. Qian belum menjadi pendekar. Pengamatan awalnya dapat membantunya memahami gerak sederhana, tetapi kondisi tubuh, luka telapak kanan, kurangnya pengetahuan, dan ketimpangan pengalaman tetap membatasi. Penutup memberi kebebasan individual dan jalan masuk ke pendidikan bela diri, bukan kemenangan atas seluruh sistem perbudakan Lingjian.
+
+**Rasa yang dituju:** sesak, waspada, marah, dan lega yang belum utuh.
+
+### B. Lingjian sebagai murid luar — belajar dari lembaga yang dibenci
+
+**Cara penulisan:** martial coming-of-age yang berisi ujian nyata, bukan montase latihan dasar. Adegan belajar hanya dipertahankan bila mempersiapkan ujian, memperlihatkan prinsip bela diri baru, mengubah hubungan, membuka ketidakcocokan metode kultivasi, atau menghasilkan kegagalan yang berdampak.
+
+Kehidupan murid luar harus punya kepentingan sosial dan bela diri yang konkret: akses pengajaran, sumber daya, penilaian, tugas, hubungan dengan senior, serta batas kewajiban. Qian dapat keluar dari lingkungan sekte melalui alasan yang wajar, tetapi tetap menanggung akibat bila melanggar kewajiban atau kehilangan perlindungan.
+
+Pertarungan harus menguji kelemahan yang berbeda. Kekalahan bukan sekadar alat mempermalukan Qian; ia harus menunjukkan apa yang belum ia kuasai dan mengubah cara ia mengambil keputusan. Bakat pengamatan bekerja sebagai proses membangun hipotesis yang dapat salah. Luka telapak kanan tetap menjadi batas fisik yang berkembang melalui perawatan fantasi dan konsekuensi, bukan diabaikan atau diulang sebagai penghambat tanpa kemajuan.
+
+**Rasa yang dituju:** ingin belajar, frustrasi, persaingan yang punya alasan, dan rasa bahwa dunia bela diri jauh lebih luas daripada kemampuan Qian.
+
+### C. Jianghu — kebebasan yang ternyata memiliki harga
+
+**Cara penulisan:** petualangan bela diri episodik yang tetap memiliki benang sebab-akibat panjang. Setiap konflik lokal mempunyai kepentingan dan aturan sendiri; Jianghu tidak boleh terasa sebagai cabang Lingjian atau panggung yang hanya menunggu Qian. Kelompok, perguruan, pedagang, pengawal, pengembara, dan pihak berkuasa bergerak dengan tujuan masing-masing.
+
+Variasikan mesin konflik. Satu perjalanan dapat berawal dari kontrak, yang lain dari pencarian orang, transaksi, utang, perebutan jalur, perlindungan sementara, atau pilihan Qian memanfaatkan perselisihan. Jangan mengulang pengawalan barang, pencurian manual, atau duel antarsekte hanya dengan mengganti nama tempat.
+
+Qian tidak menjadi penegak keadilan. Ia terlibat karena kepentingan, kebutuhan, hubungan, rasa ingin tahu, atau keputusan strategis. Ia dapat salah menilai, mundur, mengkhianati kesepakatan, atau gagal menyelamatkan seseorang; setiap pilihan meninggalkan akibat. Pertarungan memperlihatkan keragaman senjata dan prinsip aliran secara alami, bukan parade katalog.
+
+Ambisi menjadi sangat kuat tumbuh bertahap dari pengalaman menghadapi orang yang lebih kuat dan akibat ketidakberdayaan. Jangan menanamkan cita-cita menjadi yang terkuat sejak pembukaan.
+
+**Rasa yang dituju:** dunia terbuka, penuh kemungkinan, berbahaya, dan tidak berpusat pada tokoh utama.
+
+### D. Benturan kembali dengan Lingjian atau kekuatan regional
+
+**Cara penulisan:** drama kepentingan dan strategi yang skalanya lebih besar daripada konflik lokal, tetapi tetap berakar pada hubungan dan pengalaman sebelumnya. Qian kembali atau berhadapan dengan Lingjian karena pilihan, kebutuhan, ancaman, atau ikatan yang masuk akal—bukan karena cerita harus mengembalikannya ke sekte.
+
+Gunakan kontras antara Qian yang telah berubah dan lembaga yang pernah membentuk sekaligus menindasnya. Tokoh lama tidak boleh berhenti berkembang selama Qian pergi. Kepulangan dapat mempertemukan kepentingan lama dengan konsekuensi baru, tetapi jangan memaksa semua konflik Jianghu terhubung ke Lingjian.
+
+Turnamen, seleksi, hadiah manual, dan perebutan kedudukan hanyalah perangkat opsional. Jika dipakai, setiap pertandingan atau tahapan harus memiliki fungsi taktis dan konsekuensi berbeda. Jika tidak menambah taruhan atau mengubah hubungan, padatkan atau buang. Kemenangan tidak otomatis membuat Qian terkenal atau menjadi pusat perhatian semua pihak.
+
+**Rasa yang dituju:** pengakuan yang tidak nyaman, ketegangan strategis, dan benturan antara masa lalu dengan pilihan baru.
+
+### E. Keretakan besar — kehilangan yang mengubah jalan
+
+**Cara penulisan:** tragedi, pengkhianatan, pengepungan, konflik institusional, atau bentuk keretakan lain yang dibangun melalui petunjuk dan keputusan terdahulu. Jangan mendadak menaikkan skala kekejaman hanya untuk memaksa Qian memulai perjalanan baru.
+
+Bangun ketegangan melalui perubahan kepercayaan, akses, dan keselamatan. Pembaca harus dapat menelusuri siapa menginginkan apa, kemampuan apa yang dimiliki, bantuan apa yang diperoleh, dan risiko apa yang diambil. Antagonis mempunyai motivasi dan batas; kecemburuan saja tidak cukup menjadi fondasi konspirasi besar.
+
+Jika Qian kehilangan dantian atau mengalami kerusakan permanen lain, peristiwa itu harus memiliki persiapan, sebab, dan konsekuensi panjang. Jangan menjadikannya tombol reset agar sistem kultivasi baru dapat diperkenalkan. Jika penghancuran dantian tidak menjadi pilihan terbaik bagi cerita, arsitektur harus mengizinkan bentuk keretakan lain.
+
+**Rasa yang dituju:** rasa aman runtuh, kepercayaan pecah, dan pilihan Qian menyempit dengan harga yang nyata.
+
+### F. Jianghu tanpa perlindungan lama
+
+**Cara penulisan:** survival journey dan pembangunan ulang identitas. Qian menghadapi dunia tanpa akses, nama, perlindungan, atau kemampuan yang sebelumnya dapat ia andalkan. Perjalanan bukan rangkaian kota dengan konflik lokal yang berulang; setiap lokasi harus mengubah sumber daya, hubungan, pengetahuan, atau risiko.
+
+Jika Qian menjadi buronan, pengejaran dan narasi tentang dirinya harus memengaruhi transaksi, tempat berlindung, dan kepercayaan orang. Ia tidak selalu harus bertarung; kadang menyembunyikan identitas, membuat kesepakatan, menghindari konflik, atau menerima kerugian lebih masuk akal. Namun, ketika bertarung, koreografi dan dampak fisik tetap kuat.
+
+Metode bela diri atau kultivasi baru—termasuk kemungkinan jalan tanpa dantian—harus berkembang lewat percobaan yang gagal, sumber pengetahuan terbatas, perawatan tabib, dan adaptasi terhadap tubuh. Tidak ada penyelamat yang langsung menyelesaikan masalah Qian. Xie San/Devan masuk hanya ketika hubungan antara konflik fana dan misteri yang dibawanya telah matang; ia bukan mesin pemberi jawaban.
+
+**Rasa yang dituju:** terasing, tidak aman, cerdik, dan perlahan menemukan kemungkinan jalan sendiri.
+
+### G. Penyelesaian dunia fana — puncak janji wuxia
+
+**Cara penulisan:** epic wuxia dengan skala konflik, pertarungan, dan konsekuensi yang telah diperoleh melalui perjalanan panjang. Dunia fana harus memiliki penyelesaian yang memuaskan sebelum cerita mengalihkan pusat gravitasinya ke xianxia. Jangan membuat dunia fana terasa hanya sebagai prolog panjang.
+
+Konflik perlu mempertemukan beberapa kepentingan dan aliran bela diri tanpa membuat semua pihak menjadi bawahan satu organisasi rahasia. Kekuatan Qian terlihat melalui kualitas keputusan, teknik, penguasaan qi, adaptasi, hubungan, dan harga yang sanggup ia tanggung. Lawan tetap memiliki keunggulan yang masuk akal; kemenangan tidak boleh dijamin oleh status protagonis.
+
+Petunjuk dunia atas boleh ditanam sejak jauh sebelumnya, tetapi tetap menjadi lapisan misteri sampai konflik fana selesai pada tingkat yang layak. Transisi genre ditentukan oleh kematangan cerita, bukan angka bab, usia, atau target produksi.
+
+**Rasa yang dituju:** keluasan dunia, kematangan seorang pendekar, klimaks emosional, dan rasa tuntas yang membuka cakrawala baru.
+
+### H. Saptaloka — cakrawala xianxia dan penyelesaian akhir
+
+**Cara penulisan:** xianxia yang memperluas hukum dunia, kosmologi, skala kekuatan, dan pertanyaan filosofis tanpa menghapus identitas wuxia Qian. Setiap lapisan dunia harus memiliki budaya, hukum, konflik, dan tantangan yang berbeda; tujuh langit bukan tujuh salinan dengan musuh yang semakin kuat.
+
+Qian kembali menjadi pendatang yang harus belajar. Pengalaman fana memberinya dasar, bukan kekebalan. Teknik pedang, pembacaan gerak, prinsip tenaga, dan pilihan moralnya tetap menjadi ciri bertarung yang berkembang di tengah hukum baru.
+
+Ungkap Saptaloka, segel, Devan, dan hubungan judul Langit Kedua secara bertahap. Informasi kosmologis harus muncul melalui pengalaman, bukti, konflik, dan sumber yang dapat diuji—bukan paparan panjang dari satu tokoh. Setiap perkembangan kekuatan harus mengubah cara Qian menghadapi masalah, bukan hanya menaikkan angka daya hancur.
+
+Akhir harus menyelesaikan perjalanan karakter, konflik utama, janji misteri, dan konsekuensi pilihan Qian. Ia tidak wajib menjadi penguasa tertinggi atau menang tanpa kehilangan. Bentuk akhir ditentukan oleh jawaban cerita terhadap kebebasan, kekuasaan, dan harga untuk menentukan jalan sendiri.
+
+**Rasa yang dituju:** takjub, asing, berbahaya, semakin luas, lalu tuntas secara emosional dan tematis.
+
+### Gerbang persetujuan sebelum peta era dan ringkasan bab
+
+Setiap tahap A–H harus lebih dahulu dibahas sebagai rancangan dramatik. Setelah pengguna menyetujui arsitektur global dan identitas penulisan tiap tahap, barulah tahap itu dipecah menjadi era yang diperlukan. Setiap era kemudian dirancang lengkap sebelum ringkasan babnya disusun.
+
+Tidak boleh melompat langsung dari arsitektur global ke prosa. Tidak boleh menulis ringkasan bab untuk menutupi kelemahan rancangan era. Tidak boleh memulai prosa sebelum seluruh roadmap global, seluruh peta era, dan seluruh ringkasan bab dari awal hingga akhir selesai diaudit serta disetujui pengguna.
+
+---
 
 ## 4. Benang karakter lintas perjalanan
 
