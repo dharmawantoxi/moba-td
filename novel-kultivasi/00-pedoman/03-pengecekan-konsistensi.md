@@ -22,7 +22,9 @@
 - Qian adalah antihero pragmatis, bukan pahlawan suci atau penjahat tanpa prinsip.
 - Ia memiliki bakat memahami sebagian prinsip bela diri dengan mengamati, tetapi tidak menyalin teknik, tidak mengetahui rahasia secara instan, dan dapat salah membaca gerakan.
 - Struktur Meridian Tiga Arus terpisah dari bakat pengamatan. Keduanya tidak memberi kekuatan atau penguasaan otomatis.
-- Luka telapak tangan kanan Qian tetap menjadi batas fisik yang berdampak nyata.
+- Luka telapak tangan kanan Qian tetap menjadi batas fisik yang berdampak nyata pada tahap ketika luka itu belum pulih.
+- Luka tersebut bukan cacat permanen yang wajib bertahan tanpa perubahan. Perawatan tabib dan metode fantasi bela diri dapat memperbaiki atau mengubah kondisinya; hasil, harga, risiko, dan sisa keterbatasan ditentukan oleh rancangan cerita.
+- Jangan memakai realisme medis modern untuk menutup kemungkinan pemulihan fantastis, tetapi jangan pula menyembuhkan luka secara gratis atau hanya demi memudahkan adegan.
 - Pedang adalah senjata utama; identitas bertarung tumbuh melalui perubahan ritme, distribusi tenaga, lintasan, dan serangan berlapis.
 
 ## 3. Lingjian dan tokoh awal
