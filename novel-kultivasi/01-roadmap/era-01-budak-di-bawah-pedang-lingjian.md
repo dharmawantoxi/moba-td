@@ -11,7 +11,7 @@ Era 1 adalah kisah survival yang berubah menjadi perebutan kebebasan. Pusat emos
 
 Pemicu utama direvisi menjadi insiden demonstrasi tebasan di Balai Pengajaran: Qian dan para budak lain dipaksa mengoperasikan sasaran bergerak dalam zona berbahaya demi demonstrasi bela diri. Insiden ini menghubungkan eksploitasi budak, bakat pengamatan Qian, kelalaian Ma, hubungan Qian–Deng, dan tanggung jawab Balai Pengajaran. Konflik tidak berpusat pada kerusakan alat, melainkan pada keputusan Qian ketika ia melihat bahaya yang sengaja dianggap sepele oleh orang-orang berkuasa.
 
-Era ini tidak menceritakan reformasi Lingjian. Qian memperoleh kebebasan individual melalui perkara konkret dan kepentingan sekte, sementara sistem perbudakan tetap berjalan.
+Era ini tidak menceritakan reformasi Lingjian dan tidak membebaskan Qian. Ia memperoleh akses ke jalur tugas berisiko yang dapat membuka kesempatan penilaian sebagai calon murid pada masa berikutnya, sementara status budaknya dan sistem perbudakan tetap berjalan.
 
 ## 2. Fungsi dalam perjalanan panjang
 
@@ -21,9 +21,9 @@ Era pembuka harus mencapai lima hal:
 2. Menanamkan kebencian Qian kepada Lingjian melalui perlakuan yang dialaminya, bukan tragedi keluarga atau dendam warisan.
 3. Memperlihatkan bakat pengamatan sebagai cara Qian membaca dunia, sekaligus menunjukkan jurang antara memahami gerakan dan mampu melakukannya.
 4. Menguji sifat antihero Qian melalui pilihan yang melindungi dirinya tetapi menimbulkan harga bagi Deng.
-5. Mengubah kedudukan Qian secara nyata: dari budak tanpa hak menjadi orang bebas yang diterima sebagai murid luar, tanpa membuatnya langsung kuat, loyal, atau merasa memiliki Lingjian.
+5. Mengubah kedudukan Qian secara nyata tanpa membebaskannya: dari budak pekerja biasa menjadi budak yang dialokasikan untuk tugas berisiko, sehingga ia memperoleh akses terbatas ke lingkungan tugas bela diri dan peluang penilaian di masa depan.
 
-Era ini menjadi landasan untuk pendidikan bela diri resmi pada era berikutnya. Ia tidak perlu menyelesaikan misteri Meridian Tiga Arus atau memperkenalkan teknik pribadi matang.
+Era ini menjadi landasan bagi pengalaman tugas lapangan dan kemungkinan pendidikan bela diri resmi pada era berikutnya. Ia tidak perlu menyelesaikan misteri Meridian Tiga Arus atau memperkenalkan teknik pribadi matang.
 
 ## 3. Keadaan awal dan keadaan akhir
 
@@ -263,7 +263,7 @@ Era 1 baru dianggap disetujui setelah pengguna menerima:
 - pemicu konflik serta sebab-akibatnya;
 - pilihan Qian dan harga yang ditanggung Deng;
 - batas kewenangan Ma, Gu, dan Han;
-- jalur pembebasan dan penerimaan murid luar;
+- mekanisme penugasan budak berisiko dan kemungkinan jalur Uji Calon Murid;
 - perkembangan bela diri dan kultivasi, serta aturan cedera yang timbul selama alur;
 - klimaks, konsekuensi, dan jembatan ke Era 2.
 
@@ -378,6 +378,6 @@ Setelah pembebasannya tercatat, Qian mengajukan diri melalui jalur penerimaan mu
 - Bab 12 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
 - Bab 13 memperlihatkan Gu menolak pengalihan seluruh tanggung jawab kepada budak, sementara pemeriksaan Ma berlangsung melalui jalur internal.
 - Bab 14 mengusulkan penebusan individual yang dibayar Gu melalui Balai Urusan Dalam; mekanisme ini masih perlu persetujuan pengguna dan pemeriksaan konsistensi dengan aturan dunia.
-- Bab 15 memisahkan pembebasan dari penerimaan murid luar melalui penilaian awal yang berlaku umum.
+- Bab 15 menempatkan Qian sebagai budak dalam kelompok tugas; ia belum mengikuti Uji Calon Murid dan belum memperoleh status atau hak murid.
 
 **Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
