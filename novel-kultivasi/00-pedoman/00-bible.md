@@ -444,7 +444,7 @@ Pada Bab 180, lima wakil Lingjian tiba di lokasi turnamen. Shen Qingyuan hanya d
 
 ### Catatan Historis Era 8 — Outline Lama Tidak Mengikat
 
-Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Penghancuran dantian belum diputuskan. Jika dipilih, sistem pascadantian harus dirancang ulang dan tidak otomatis mengikuti dokumen historis `09-sirkulasi-dan-konflik-jianghu.md`.
+Seluruh rincian lama tentang pembentukan simpul, Getar Nadi sebagai konflik utama, Lian Luo Bab 490, Lembah Nadi Biru, Serat Nadi Biru, Simpul Cabang, dan Fen Zhi Bab 530 telah ditarik dari jalur cerita aktif. Unsur lama hanya boleh digunakan kembali jika mendukung konflik baru. Penghancuran dantian belum diputuskan. Jika dipilih, sistem pascadantian harus dirancang ulang berdasarkan kebutuhan roadmap dan batas yang tercantum pada Bagian 4 dokumen Sistem Kultivasi dan Teknik.
 
 ## 18. Calon Konflik Jianghu Pascakeretakan — Sumpah Batu Hitam
 
