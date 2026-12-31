@@ -19,7 +19,7 @@ Jangan menempatkan semua percobaan kultivasi di antara pertarungan hanya untuk m
 
 ## B. Keadaan Qian saat memasuki Era 8
 
-- Dantian hancur permanen; tidak ada pemulihan, dantian kedua, atau tempat penyimpanan qi pengganti.
+- Rancangan lama mengandaikan dantian hancur permanen. Keputusan itu belum dikunci; larangan pemulihan atau dantian kedua hanya berlaku jika penghancuran dantian kelak dipilih dalam roadmap final.
 - Ia tidak memiliki cadangan qi tempur yang dapat dipanggil. Teknik yang sebelumnya bergantung pada dantian tidak dapat digunakan sebagaimana dahulu.
 - Ia masih memiliki pengalaman pedang, pemahaman gerak, dan kemampuan membaca sebagian pola serangan, tetapi kondisi tubuhnya membatasi pelaksanaan.
 - Luka dari pelarian dan hukuman belum pulih. Rasa sakit, kelelahan, kehilangan darah, dan kurang tidur memengaruhi gerak serta keputusan.
