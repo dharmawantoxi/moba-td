@@ -4,11 +4,13 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: roadmap global, pembagian era, dan ringkasan bab.
+- Tahap aktif: merancang seluruh era satu per satu dalam dokumen terpisah; garis besar bab belum boleh disusun sebelum seluruh rancangan era disetujui.
 - Folder `03-naskah/` sengaja kosong. Jangan menulis prosa sebelum roadmap lengkap disetujui.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar dan transisi genre.
-- Bible adalah sumber fondasi; roadmap yang disetujui menjadi sumber arah plot.
+- Bible adalah sumber fondasi; indeks roadmap hanya navigasi, sedangkan setiap dokumen era yang telah disetujui menjadi sumber arah plot untuk era tersebut.
 - Rancangan era dan audit lama hanya bahan historis. Jangan menganggapnya kanon hanya karena pernah ditulis.
+- Setiap era harus memiliki dokumen `.md` sendiri di `01-roadmap/`; jangan menumpuk seluruh era dalam satu file roadmap utama.
+- Rancang dan setujui seluruh era terlebih dahulu. Baru setelah itu tentukan jumlah bab tiap era dan susun garis besar bab di dokumen era masing-masing.
 - Jika keputusan lama bertentangan dengan kualitas atau arah baru, evaluasi dan revisi sumber terkait. Jangan mempertahankan plot karena sunk cost.
 - Penilaian internal model bukan pengganti uji pembaca manusia.
 
@@ -99,9 +101,9 @@ Jangan membuat bab hanya untuk memenuhi jumlah. Bab boleh digabung, dipecah, dip
 ## 8. Gerbang sebelum prosa
 
 Prosa baru boleh dimulai setelah:
-- seluruh perjalanan dari pembukaan hingga ending telah dirancang;
-- setiap era telah memiliki fungsi, konflik, perubahan karakter, klimaks, dan konsekuensi;
-- ringkasan bab seluruh era telah disusun dan diperiksa;
+- seluruh perjalanan dari pembukaan hingga ending telah dirancang dalam dokumen era yang terpisah;
+- setiap era telah memiliki fungsi, konflik, perubahan karakter, klimaks, konsekuensi, dan telah disetujui pengguna;
+- setelah persetujuan seluruh rancangan era, garis besar bab seluruh era telah disusun di dokumen masing-masing dan diperiksa;
 - misteri dan foreshadowing memiliki rencana pengungkapan;
 - perkembangan bela diri dan kultivasi konsisten;
 - akhir cerita menjawab janji utama novel;
