@@ -1,6 +1,6 @@
 # Audit dan Redesain Struktural Era 2 — Jalan Pedang dan Darah
 
-> **Status: struktur kerja lulus audit internal dan layak masuk tahap prosa.** Era 1 telah lulus pembacaan internal model sebagai pembaca. Rincian misi dan jalur informasi telah diperjelas melalui audit lanjutan di bagian 7 dan peta adegan 39. Tidak ada jumlah bab atau rentang nomor bab yang dikunci; kelulusan struktur tidak menjamin mutu prosa.
+> **Status diperbarui: struktur dasar tetap berguna, tetapi prosa Era 2 Bab 8–54 BELUM LULUS audit ritme.** Empat rangkaian dramatik dalam dokumen ini tetap menjadi fondasi, namun prosa aktif terlalu melebar pada latihan berulang dan investigasi peti/pos yang tidak terhubung kuat dengan misi Song Jue. Peta perlakuan terhadap bahan prosa dan urutan revisi terbaru berada di bagian F dokumen `39-peta-urutan-adegan-era2.md`. Tidak ada jumlah bab atau rentang bab yang dikunci; kelulusan struktur tidak menjamin mutu prosa.
 
 ## 1. Titik awal yang benar
 
