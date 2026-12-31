@@ -1,6 +1,6 @@
 # Putusan Audit Pembaca atas Struktur Era 2 — Jalan Pedang dan Darah
 
-> **Status diperbarui: redesain prosa Era 2 telah diterapkan menjadi draf Bab 8–14 dan lulus sementara pada struktur/ritme internal.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi. Naskah baru belum lulus audit bahasa dan kesinambungan akhir.
+> **Status diperbarui: redesain prosa Era 2 telah diterapkan menjadi draf Bab 8–14 dan lulus sementara pada struktur/ritme internal.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi. Naskah baru telah melewati audit kesinambungan utama, penyuntingan bahasa terarah, dan pembacaan ulang internal; uji pembaca manusia belum dilakukan dan status draf tetap sementara.
 
 ## 1. Putusan
 
@@ -80,4 +80,4 @@ Bagian 6 mencatat masalah naskah lama Bab 8–54 dan kini menjadi catatan histor
 - Akhir Era 2 hanya memberi kelayakan tugas luar terbatas. Qian belum terkenal, belum matang, dan belum bercita-cita menjadi pendekar terkuat.
 - Naskah aktif kini berurutan Bab 8–14. Subplot peti ketiga/Pos Timbang/Pos Beili tidak lagi berada dalam alur aktif.
 
-**Putusan sementara:** Era 2 lulus pada struktur dan ritme draf. Belum ada kelulusan akhir untuk bahasa, kesinambungan detail, atau pengalaman pembaca. Lanjutkan dengan audit baris demi baris dan pembacaan ulang tanpa outline; jangan menambah bab setelah Era 2 sebelum pemeriksaan itu selesai.
+**Putusan sementara diperbarui:** Era 2 lulus sementara pada struktur, ritme, bahasa terarah, kesinambungan utama, dan pembacaan ulang internal. Evaluasi model bukan uji pembaca manusia. Jangan menambah bab berikutnya sebelum draf ini dinilai dan diputuskan.
