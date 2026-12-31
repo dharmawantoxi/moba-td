@@ -1,44 +1,42 @@
 # Langit Kedua
 
-Pusat kerja perencanaan novel. **Tahap aktif: mematangkan rancangan dan cara penulisan setiap era berdasarkan kerangka global, kemudian menyusun ringkasan bab seluruh perjalanan. Prosa belum boleh ditulis.**
+Pusat kerja perencanaan novel. **Tahap aktif: merancang seluruh era dari awal hingga akhir, satu per satu, sebelum menyusun garis besar bab. Prosa belum boleh ditulis.**
 
 ## Dokumen utama
 
 1. **[Bible](00-pedoman/00-bible.md)** — fondasi karakter, dunia, gaya, dan aturan konsistensi.
-2. **[Roadmap utama](01-roadmap/01-roadmap-3400-bab.md)** — kerangka perjalanan global, identitas penulisan tiap tahap, dan rekonsiliasi rancangan era historis. Angka pada nama file adalah nama lama, bukan target panjang.
-3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — pagar konsistensi yang berlaku untuk roadmap dan ringkasan bab.
+2. **[Indeks rancangan era](01-roadmap/00-indeks-roadmap.md)** — navigasi, urutan kerja, dan status persetujuan setiap era.
+3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — pagar konsistensi yang berlaku untuk rancangan era dan garis besar bab.
 4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam, meridian, dan batas kultivasi.
 5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — perkembangan bela diri Qian tanpa jadwal bab atau teknik wajib.
-6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual; profil tokoh pendukung dari plot lama tetap kandidat sampai dipilih.
+6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual dan batas karakter; tokoh pendukung tetap harus dipilih berdasarkan kebutuhan cerita.
 
 ## Struktur folder
 
 - `00-pedoman/` — Bible, karakter, sistem, dan aturan.
-- `01-roadmap/` — arsitektur global dan kelak ringkasan bab yang disetujui.
+- `01-roadmap/` — indeks dan dokumen terpisah untuk setiap era. Setelah semua era disetujui, garis besar bab ditempatkan di dokumen era masing-masing.
 - `03-naskah/` — sengaja kosong selama tahap perencanaan.
-
-Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Detail yang masih berguna dari rancangan lama telah dipindahkan atau diringkas ke Bible, roadmap, sistem kultivasi, dan peta teknik. Dokumen historis yang tidak lagi menjadi acuan aktif telah dikeluarkan dari folder kerja.
 
 ## Status kerja
 
-- Seluruh file prosa telah dihapus dari `03-naskah/`.
-- Kerangka perjalanan global dan prinsip penulisan tiap tahap telah dipertahankan; rekonsiliasi nama era historis dan status plot lama dicatat di Bagian 3D roadmap. Proposal desain Era 1 telah diperdalam (insiden rak, pilihan Qian, posisi Deng dan Ma, jalur Han–Gu, serta pembebasan dan penerimaan murid luar), tetapi belum disetujui sebagai kanon. Rincian Era 1 tetap dibahas dan direvisi sebelum desain Era 2, ringkasan bab, atau prosa.
-- Turnamen Tujuh Sekte, hadiah Manual Inti, konspirasi Luo Tian, penghancuran dantian, serta waktu pertemuan Xie San/Devan belum dikunci.
-- Sumpah Batu Hitam adalah calon arc pascakeretakan, bukan otomatis konflik Jianghu pertama.
-- Belum ada ringkasan bab yang ditetapkan sebagai rencana final.
+- Seluruh prosa lama telah dihapus dari `03-naskah/`.
+- Roadmap tunggal lama telah digantikan oleh indeks dan dokumen era terpisah.
+- [Era 1 — Budak di Bawah Pedang Lingjian](01-roadmap/era-01-budak-di-bawah-pedang-lingjian.md) telah memiliki usulan rancangan awal, tetapi belum disetujui.
+- Era-era berikutnya belum dirancang dalam dokumen tersendiri. Daftar dan jumlah era tetap terbuka; kandidat historis tidak otomatis menjadi struktur final.
+- Belum ada garis besar bab yang ditetapkan. Garis besar bab baru disusun setelah seluruh rancangan era disetujui.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
-- Tidak ada penulisan prosa sampai roadmap seluruh cerita dan ringkasan babnya selesai dievaluasi serta disetujui.
+- Tidak ada penulisan prosa sampai seluruh rancangan era dan garis besar bab selesai dievaluasi serta disetujui.
 
 ## Urutan kerja wajib
 
-1. Audit dan selaraskan fondasi.
-2. Sempurnakan sebab-akibat global dari pembukaan hingga ending.
-3. Tetapkan era berdasarkan perubahan dramatik yang benar-benar diperlukan.
-4. Susun ringkasan bab untuk seluruh era.
-5. Audit kesinambungan lintas era dan perbaiki bagian lemah.
-6. Dapatkan persetujuan roadmap lengkap.
+1. Baca pedoman yang relevan sebelum merancang setiap era.
+2. Rancang seluruh era satu per satu dalam file `.md` masing-masing.
+3. Evaluasi kesinambungan, perbedaan identitas dramatik, perkembangan karakter, bela diri, dan hubungan sebab-akibat ant era.
+4. Dapatkan persetujuan pengguna atas seluruh rancangan era.
+5. Tentukan jumlah bab yang dibutuhkan untuk setiap era dan susun garis besar per bab di file era masing-masing.
+6. Audit garis besar bab lintas era dan dapatkan persetujuan lengkap.
 7. Baru mulai menulis prosa.
 
 ## Aturan prioritas
 
-Bible menyimpan fondasi dan aturan. Roadmap yang telah disetujui menentukan arah cerita. Peta teknik menjabarkan kemampuan yang benar-benar telah dibangun. Profil tokoh pendukung dan calon konflik hanya digunakan jika dipilih dalam roadmap. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
+Bible menyimpan fondasi dan aturan. Indeks roadmap hanya menunjukkan navigasi dan status. Dokumen era yang telah disetujui menentukan arah plot era tersebut. Peta teknik menjabarkan kemampuan yang benar-benar telah dibangun. Profil tokoh pendukung dan calon konflik hanya digunakan jika dipilih dalam rancangan era. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
