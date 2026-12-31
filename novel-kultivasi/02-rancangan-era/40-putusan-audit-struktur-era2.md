@@ -1,5 +1,8 @@
 # Putusan Audit Pembaca atas Struktur Era 2 — Jalan Pedang dan Darah
 
+
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa telah dihapus dan roadmap sedang direkonstruksi dari awal hingga akhir. Dokumen ini merekam rancangan serta audit dari proses lama; nomor bab, urutan adegan, status kelulusan, dan keputusan plot di dalamnya tidak mengikat. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap global baru.
+
 > **Status diperbarui: draf Era 2 Bab 8–14 lulus sementara pada struktur, ritme, bahasa terarah, kesinambungan utama, dan pembacaan ulang internal. Uji pembaca manusia belum dilakukan.** Putusan awal di bawah tetap berguna sebagai dasar rancangan; bagian 6 adalah audit terhadap naskah lama, sedangkan bagian 7 mencatat keadaan draf revisi.
 
 ## 1. Putusan
