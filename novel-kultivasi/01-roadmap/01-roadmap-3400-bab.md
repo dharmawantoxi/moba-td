@@ -166,9 +166,10 @@ Klimaks bukan duel Qian melawan Ma. Qian belum menjadi petarung. Puncak konflik 
 - Jika Qian tidak diterima, ia tetap bebas. Kebebasannya tidak boleh bergantung pada keberhasilan masuk sekte.
 - Qian menerima status murid luar karena itu pilihan paling berguna untuk memperoleh tempat tinggal, perlindungan, akses belajar, dan kesempatan membangun kemampuan. Ia tidak memaafkan Lingjian dan tidak mendadak setia kepada sekte.
 
-**Hasil bagi pihak lain:**
-- Ma harus menghadapi pemeriksaan atau pembatasan kewenangan yang sesuai dengan temuan, tetapi tidak harus langsung kehilangan seluruh kedudukan atau menerima hukuman sempurna. Hasil akhirnya masih perlu dipilih agar sebanding dengan bukti.
-- Deng tetap pekerja Lingjian. Perpindahannya ke bagian perbaikan belum otomatis disetujui; kerusakan lutut dan peluang kerjanya tetap menjadi masalah yang harus ia hadapi sendiri.
+**Hasil bagi pihak lain — rekomendasi desain, belum kanon final:**
+- Ma terbukti mengabaikan peringatan atas perlengkapan yang tidak aman dan kemudian memakai kewenangan lokalnya untuk mengalihkan kesalahan serta menekan saksi. Rekomendasi paling seimbang adalah mencabut kewenangannya untuk mengawasi pemindahan perlengkapan dan pembagian kerja budak, lalu memindahkannya ke tugas yang lebih rendah atau tanpa kuasa langsung atas para pekerja. Ia tidak perlu langsung diusir dari Lingjian atau dihukum secara dramatis; akibatnya cukup nyata, sebanding dengan bukti, dan tetap menunjukkan bahwa sistem sekte tidak otomatis menjadi adil.
+- Deng tidak langsung memperoleh posisi tetap di bagian perbaikan sebagai hadiah karena membantu Qian. Setelah beberapa waktu, ia mendapat kesempatan percobaan di sana karena keterampilan mengikat dan memperbaiki perlengkapan yang memang ia miliki. Ia harus membuktikan kemampuannya sendiri dan kondisi lututnya tetap membatasi pekerjaan berat. Kesempatan itu datang terlambat dan tidak menghapus kerugian yang ia alami.
+- Qian tidak menjadi perantara yang menyelesaikan nasib Deng. Ia boleh menawarkan bantuan kecil atau meminta maaf, tetapi Deng berhak menolak, menerima bantuan tanpa memaafkan, atau menjaga jarak. Kepercayaan mereka belum pulih pada akhir era.
 - Pekerja yang cedera mendapat perawatan yang tersedia di dunia Lingjian. Jika tabib dilibatkan, gunakan pemeriksaan nadi, penyaluran tenaga, atau ramuan yang sesuai; jangan mengubah adegan menjadi pengobatan modern.
 
 #### 9. Keadaan akhir Era 1 dan jembatan ke Era 2
@@ -179,8 +180,8 @@ Pada akhir era:
 - Ia memiliki dasar pernapasan, kuda-kuda, dan keseimbangan dari pertukaran praktis dengan Deng, tetapi belum menguasai ilmu pedang Lingjian, belum mengalirkan qi dengan sengaja, belum memiliki jurus pribadi bernama, dan belum mengetahui Meridian Tiga Arus.
 - Bakat pengamatannya baru tampak sebagai ketelitian membaca gerak dan perpindahan beban. Ia belum dapat menyalin atau mengeksekusi teknik bela diri.
 - Qian memperoleh kebebasan dan akses belajar, bukan kekuatan, kekayaan, kedudukan istimewa, atau jaminan keselamatan. Ia tetap curiga kepada Lingjian.
-- Deng tidak otomatis memaafkan Qian, memperoleh pekerjaan yang diinginkan, atau dibebaskan. Ia boleh menjaga jarak sambil tetap mengurus kepentingannya sendiri.
-- Ma tidak berubah menjadi musuh besar yang mengejar Qian ke seluruh Jianghu. Akibat baginya tetap berada dalam skala kewenangan lokal.
+- Deng tidak otomatis memaafkan Qian atau dibebaskan. Rekomendasi akhir adalah ia memperoleh masa percobaan di bagian perbaikan setelah menunjukkan keterampilannya sendiri; kesempatan itu tidak menghapus kerusakan lutut, keterlambatan, atau retaknya kepercayaan kepada Qian. Hasil ini tetap proposal sampai Era 1 disetujui.
+- Ma tidak berubah menjadi musuh besar yang mengejar Qian ke seluruh Jianghu. Rekomendasi akhir adalah ia kehilangan kewenangan langsung atas pembagian kerja dan pemindahan perlengkapan, tetapi tidak langsung dikeluarkan dari sekte. Hasil ini tetap proposal sampai Era 1 disetujui.
 - Sistem perbudakan Lingjian tetap ada. Pembebasan Qian adalah kemenangan individual yang terbatas, bukan penyelesaian ketidakadilan.
 
 Jembatan ke Era 2 berasal dari hak Qian mengikuti pendidikan resmi dan kebutuhan praktis untuk belajar hidup sebagai murid luar di lingkungan yang masih menyimpan prasangka terhadap bekas budak. Ia masuk ke dunia bela diri sebagai pemula, bukan sebagai pendekar yang sudah siap bertarung.
@@ -197,6 +198,33 @@ Jembatan ke Era 2 berasal dari hak Qian mengikuti pendidikan resmi dan kebutuhan
 - Jangan menyusun ringkasan bab atau prosa sebelum rancangan Era 1 dibahas dan disetujui.
 
 **Gerbang persetujuan Era 1:** uji apakah rak berlandasan kayu, penyangga yang pernah diperkuat, ambang batu, dan perpindahan beban membentuk kecelakaan yang mudah dibayangkan; pastikan kegagalan genggaman Qian terjadi setelah rak mulai miring; pastikan Qian sadar ia menggunakan nama Deng demi melindungi diri; pastikan Deng bersaksi atas kehendak dan kepentingannya sendiri, bukan sebagai pembela otomatis; pastikan bukti fisik, catatan tugas, dan keterangan saksi saling melengkapi tanpa prosedur forensik modern; pastikan Gu hanya memeriksa, merekomendasikan, dan membawa temuan kepada otoritas yang tepat; pastikan alasan pembebasan individual cukup kuat tanpa berubah menjadi reformasi atau hadiah bakat; pastikan Qian tetap bebas sekalipun gagal dalam penilaian murid luar; serta pastikan akhir era membuka pendidikan bela diri tanpa membuat Qian terlalu kuat.
+
+#### Evaluasi menyeluruh Era 1 — rekomendasi sebelum persetujuan
+
+**Putusan sementara:** fondasi Era 1 sudah memiliki sebab-akibat yang cukup kuat untuk diteruskan ke tahap pembahasan akhir, tetapi belum layak dikunci sebagai kanon. Insiden rak, pilihan egois Qian, dan keterlibatan Gu saling terhubung; hasil bagi Ma dan Deng kini memiliki arah yang lebih konkret tanpa memberi penyelesaian yang terlalu bersih.
+
+**Hal yang sudah bekerja:**
+- Konflik berasal dari kehidupan budak dan penyalahgunaan kuasa yang dekat dengan tubuh Qian, bukan dari konspirasi besar atau dendam keluarga.
+- Insiden rak memiliki rantai sebab fisik yang dapat dibayangkan. Luka Qian memperburuk akibat setelah rak mulai jatuh, bukan menjadi penyebab utama kecelakaan.
+- Pilihan Qian untuk menyebut Deng menunjukkan sifat antihero sejak awal melalui tindakan yang dapat dipahami sekaligus memiliki harga.
+- Deng memiliki tujuan, kemampuan, dan kepentingan sendiri. Kesaksiannya didorong oleh keengganan membiarkan Ma memutarbalikkan fakta, bukan kesetiaan buta kepada Qian.
+- Gu memiliki jalur informasi dan kewenangan terbatas. Pembebasan dan penerimaan murid luar tidak dicampur menjadi satu hadiah.
+- Akhir era memberi Qian kebebasan dan pintu masuk ke pendidikan bela diri, bukan kemenangan tempur atau lonjakan kekuatan.
+
+**Risiko yang masih perlu dijaga saat pengembangan:**
+- Jangan biarkan pemeriksaan insiden memakan terlalu banyak ruang. Bukti dan keterangan harus disampaikan melalui beberapa adegan yang bergerak, bukan rangkaian wawancara atau sidang.
+- Bentrokan Qian dengan murid luar setelah kecelakaan hanya boleh menjadi gesekan singkat yang memperlihatkan ketimpangan status dan kemampuan. Jangan mengubahnya menjadi duel tambahan yang menggeser pusat konflik dari kecelakaan dan pilihan Qian.
+- Jangan mengulang penindasan Ma dalam banyak variasi. Setiap tindakannya harus mengubah risiko, jatah, pekerjaan, atau hubungan tokoh.
+- Bakat pengamatan Qian cukup terlihat dari cara ia menyusun urutan kejadian dan membaca perpindahan beban. Gu tidak boleh langsung menyimpulkan bahwa Qian akan menjadi pendekar luar biasa.
+- Pembebasan individual harus terasa sebagai keputusan konkret pihak berwenang untuk menyelesaikan perkara dan menghentikan penyalahgunaan kuasa dalam kasus ini. Jangan membuatnya seolah-olah sistem perbudakan Lingjian runtuh atau seluruh sekte tiba-tiba mengakui kesalahannya.
+- Luka telapak kanan tetap berdampak selama kondisinya belum pulih, tetapi jalur perawatan fantasi pada era berikutnya tetap terbuka. Jangan menjadikan cedera sebagai penghalang permanen bagi seluruh perkembangan Qian.
+
+**Rekomendasi penyelesaian dua nasib pendukung:**
+- Ma kehilangan kewenangan langsung atas pembagian kerja budak dan pemindahan perlengkapan, lalu ditempatkan pada tugas yang lebih rendah atau tanpa kuasa langsung. Ini konsekuensi nyata, tetapi tidak mengubahnya menjadi antagonis besar atau membuat sistem Lingjian tampak adil.
+- Deng memperoleh masa percobaan di bagian perbaikan karena keterampilannya sendiri setelah beberapa waktu, bukan sebagai hadiah dari Qian atau imbalan atas kesaksian. Ia tetap menanggung kerusakan lutut dan tidak harus memulihkan kepercayaannya kepada Qian.
+- Kedua hasil tersebut adalah rekomendasi kerja, bukan kanon final sebelum pengguna menyetujui rancangan Era 1.
+
+**Putusan alur:** jangan menambah subplot baru ke Era 1. Prioritasnya adalah memadatkan pelaksanaan, menjaga ketegangan, dan memastikan tiap adegan mengubah posisi Qian, Deng, atau Ma. Setelah rancangan ini disetujui, barulah Era 2 dirancang; ringkasan bab tetap menunggu sampai seluruh era selesai dirancang dan disetujui.
  
 ### B. Murid luar: kesempatan belajar yang tetap mengikat secara sosial
 
