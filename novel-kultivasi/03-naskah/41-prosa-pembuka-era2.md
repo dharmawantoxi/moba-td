@@ -2,7 +2,7 @@
 
 > **Status: draf lama dalam penyusunan ulang, belum kanon dan belum menjadi urutan aktif final.** Audit Bab 8–54 menemukan pengulangan latihan serta subplot investigasi peti/pos yang harus dipadatkan atau dikeluarkan. Gunakan bagian F pada `39-peta-urutan-adegan-era2.md` sebagai arahan revisi. Nomor bab lama hanya penanda bahan; penomoran baru ditetapkan setelah pemadatan. Jangan menulis Bab 55 sebelum rangkaian Era 2 disusun ulang, termasuk kekalahan Xu Cheng dan uji tanding Pei Zhaolin.
 
-## Bab 8 — Hak untuk Berdiri di Barisan
+## Bab 8 — Hak untuk Belajar
 
 Qian terbangun sebelum lonceng pagi.
 
@@ -107,8 +107,6 @@ Ia belum memperoleh satu jurus pun. Bahkan pedang latihan belum boleh disentuhny
 Namun, ia kini memiliki tempat di barisan dan hak untuk mengikuti pelajaran yang dahulu hanya dapat ia lihat dari luar halaman. Hak itu tidak membuatnya setara dengan murid lain. Ia harus membuktikan bahwa tubuhnya mampu mengikuti apa yang dipahami pikirannya.
 
 ***
-
-## Bab 9 — Gerak yang Terlalu Cepat
 
 Pemeriksaan telapak kanan dilakukan sebelum pelajaran berikutnya.
 
@@ -252,7 +250,9 @@ Xu memberi hormat singkat. “Saya mengerti.”
 
 ***
 
-## Bab 10 — Kekalahan yang Terukur
+
+
+## Bab 9 — Kekalahan dan Batas Tubuh
 
 Uji gerak dilakukan di halaman kecil dengan dua pengajar sebagai pengawas. Murid-murid lain diminta menjaga jarak. Han berdiri di sisi utara, sedangkan seorang pengajar senior bernama Sun Ke mengawasi dari sisi berlawanan.
 
@@ -372,8 +372,6 @@ Untuk pertama kalinya, ia melihat dengan jelas perbedaan antara memahami gerakan
 
 ***
 
-## Bab 11 — Aliran yang Tidak Seragam
-
 Dua hari setelah uji dengan Xu Cheng, tabib mengizinkan Qian kembali memegang pedang kayu untuk gerakan lambat. Genggaman kuat dan benturan tetap dilarang. Pangkal ibu jarinya tidak lagi panas, tetapi tekanan dari samping masih menimbulkan nyeri tumpul.
 
 Han tidak langsung membawanya kembali ke latihan berpasangan.
@@ -488,6 +486,8 @@ Ia tidak tahu apa yang akan ditanyakan Gu. Ia hanya tahu bahwa ia belum memiliki
 
 ***
  
+
+
 ## Bab 41 — Tugas di Luar Gerbang
 
 Qian baru saja keluar dari ruang perawatan ketika seorang murid pelayan menghampirinya.
