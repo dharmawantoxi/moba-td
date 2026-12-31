@@ -373,10 +373,11 @@ Setelah pembebasannya tercatat, Qian mengajukan diri melalui jalur penerimaan mu
 - Bab 1–2 menetapkan kondisi hidup dan alasan Qian belum dapat kabur.
 - Bab 3–4 membangun hubungan Deng dan bakat pengamatan tanpa memberi Qian kemampuan bela diri yang belum diperoleh.
 - Bab 5–7 menanam sebab, peringatan, pilihan Qian, dan akibat insiden demonstrasi.
-- Bab 8–9 membangun perkara melalui kesaksian dan bukti yang tidak sempurna.
-- Bab 10 memberi jalur laporan tambahan serta memperlihatkan batas kemampuan fisik Qian.
-- Bab 11–12 memperkenalkan Gu melalui kewenangan yang tepat dan menguji pengamatan Qian.
-- Bab 13 memastikan pilihan Qian memiliki harga personal.
-- Bab 14–15 memisahkan pembebasan dari penerimaan murid luar serta menutup era tanpa menyelesaikan sistem perbudakan.
+- Bab 8–10 menunjukkan Qian membela diri secara verbal, lalu menghadapi akibat sebagai budak; tidak ada duel atau kemampuan bela diri mendadak.
+- Bab 11 memperdalam keretakan Qian–Deng melalui kerugian konkret yang dialami Deng.
+- Bab 12 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
+- Bab 13 memperlihatkan Gu menolak pengalihan seluruh tanggung jawab kepada budak, sementara pemeriksaan Ma berlangsung melalui jalur internal.
+- Bab 14 mengusulkan penebusan individual yang dibayar Gu melalui Balai Urusan Dalam; mekanisme ini masih perlu persetujuan pengguna dan pemeriksaan konsistensi dengan aturan dunia.
+- Bab 15 memisahkan pembebasan dari penerimaan murid luar melalui penilaian awal yang berlaku umum.
 
 **Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
