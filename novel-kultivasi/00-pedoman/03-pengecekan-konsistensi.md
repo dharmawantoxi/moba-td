@@ -857,3 +857,22 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Telapak kanan Qian tetap menjadi batas fisik berkelanjutan; tidak ada pemulihan mendadak, kemajuan kultivasi, qi tempur, atau teknik pribadi baru.
 - [ ] Dialog mengikuti aturan kata ganti dan tingkat hormat dalam Bible; kepada petugas senior digunakan bentuk hormat yang sesuai, sedangkan percakapan akrab Qian–Tang tetap wajar.
 - [ ] Tidak dibuat berkas audit per bab baru; pemeriksaan konsistensi ditambahkan ke dokumen pedoman yang sudah ada.
+
+## 51. Pemeriksaan tambahan prosa Era 2 — Bab 47
+
+- [ ] Bab 47 berada di `41-prosa-pembuka-era2.md` dan tetap berstatus draf kerja, belum kanon final.
+- [ ] Waktu bergerak beberapa hari setelah Bab 46; pemulihan Qian berlangsung bertahap, bukan pulih mendadak.
+- [ ] Du Heng mengizinkan Qian berjalan lebih lama, tetapi belum mengizinkan latihan pedang, benturan, atau gerakan yang membebani pinggang.
+- [ ] Cedera telapak kanan Qian tetap terpisah dari luka pinggang dan masih membatasi tekanan/genggaman kuat.
+- [ ] Tang Mu mulai pulih tetapi bahunya masih terbatas; kepentingan dagang keluarganya berkembang melalui kabar penundaan pengiriman, bukan mendadak menjadi konflik besar.
+- [ ] Kunjungan Yunjin telah dijadwalkan sebelumnya dan bukan akibat langsung dari kegagalan misi Pos Batu Lonceng.
+- [ ] Yunjin diperlakukan sebagai perguruan regional yang memiliki hubungan pertukaran terbatas dengan Lingjian, bukan musuh atau ancaman.
+- [ ] Pei Zhaolin diperkenalkan sesuai acuan Bible: murid tamu Yunjin berusia sekitar 17 tahun; penampilannya ramping, rambut diikat rapi, jubah biru keabu-abuan, dan pedang bersarung sederhana. Jangan menambah reputasi atau kemampuan yang belum diperlihatkan.
+- [ ] Qian mengetahui nama Pei dari daftar peserta yang dibaca Tang, bukan melalui pengetahuan tanpa sumber.
+- [ ] Pei belum mengenal Qian dan tidak datang khusus untuk menantangnya. Tidak ada rivalitas atau ketertarikan khusus yang dipaksakan.
+- [ ] Jadwal pertukaran disampaikan oleh Han: demonstrasi terbuka lebih dahulu, lalu latihan pengamatan dan simulasi terbatas untuk peserta terpilih.
+- [ ] Teknik internal tetap menjadi milik perguruan; demonstrasi tidak memberi Qian hak meniru atau menggunakan jurus eksklusif Yunjin.
+- [ ] Qian dan Tang hanya diizinkan menonton jika kondisi kesehatan tetap baik; mereka belum boleh mengikuti latihan atau uji tanding.
+- [ ] Tidak ada jurus baru, peningkatan kultivasi, qi tempur, promosi, atau pengakuan khusus bagi Qian.
+- [ ] Bab berakhir dengan persiapan demonstrasi berikutnya, bukan duel prematur. Bab selanjutnya harus memperlihatkan prinsip Yunjin melalui demonstrasi yang sah dan terbatas.
+- [ ] Tidak dibuat berkas audit per bab baru; catatan konsistensi ditambahkan ke dokumen pedoman yang sudah ada.
