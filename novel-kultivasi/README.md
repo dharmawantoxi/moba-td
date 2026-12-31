@@ -9,16 +9,16 @@ Pusat kerja perencanaan novel. **Tahap aktif: menyempurnakan arsitektur global, 
 3. **[Pengecekan konsistensi](00-pedoman/03-pengecekan-konsistensi.md)** — pagar konsistensi yang berlaku untuk roadmap dan ringkasan bab.
 4. **[Sistem kultivasi dan teknik](00-pedoman/04-sistem-kultivasi-dan-teknik.md)** — mekanisme tenaga dalam, meridian, dan batas kultivasi.
 5. **[Peta perkembangan teknik](00-pedoman/05-peta-perkembangan-teknik.md)** — perkembangan bela diri Qian tanpa jadwal bab atau teknik wajib.
-6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual; profil tokoh dari plot lama tetap kandidat sampai dipilih.
+6. **[Rupa tokoh](00-pedoman/02-rupa-tokoh.md)** — ciri visual; profil tokoh pendukung dari plot lama tetap kandidat sampai dipilih.
 7. **[Sirkulasi dan konflik Jianghu](00-pedoman/09-sirkulasi-dan-konflik-jianghu.md)** — bahan historis pascadantian dan calon konflik Yanshui; belum menjadi alur aktif.
 
 ## Struktur folder
 
 - `00-pedoman/` — Bible, karakter, sistem, dan aturan.
 - `01-roadmap/` — arsitektur global dan kelak ringkasan bab yang disetujui.
-- `02-rancangan-era/` — rancangan lama yang diarsipkan sebagai bahan, bukan acuan aktif.
 - `03-naskah/` — sengaja kosong selama tahap perencanaan.
-- `04-audit/` — audit historis atas prosa lama; tidak mengesahkan atau menentukan roadmap baru.
+
+Dokumen rancangan era dan audit prosa lama yang berulang telah dibersihkan. Detail yang masih berguna dipertahankan di Bible, roadmap, peta teknik, atau dokumen calon konflik; keputusan lama yang tidak dipilih tidak lagi memenuhi folder kerja.
 
 ## Status kerja
 
@@ -42,4 +42,4 @@ Pusat kerja perencanaan novel. **Tahap aktif: menyempurnakan arsitektur global, 
 
 ## Aturan prioritas
 
-Bible menyimpan fondasi dan aturan. Roadmap yang telah disetujui menentukan arah cerita. Peta teknik menjabarkan kemampuan yang benar-benar telah dibangun. Rancangan era, profil tokoh pendukung lama, dan audit prosa adalah bahan historis kecuali dipilih kembali. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
+Bible menyimpan fondasi dan aturan. Roadmap yang telah disetujui menentukan arah cerita. Peta teknik menjabarkan kemampuan yang benar-benar telah dibangun. Profil tokoh pendukung dan calon konflik hanya digunakan jika dipilih dalam roadmap. Jika dokumen bertentangan, jangan menggabungkan fakta yang saling bertentangan secara paksa; evaluasi keputusan dan perbarui sumber utama.
