@@ -74,7 +74,7 @@ Rasa utama era ini: tekanan yang terus meningkat, pilihan pragmatis yang menimbu
 #### 2. Pembukaan dan kehidupan sehari-hari
 
 - Buka dengan tugas konkret yang langsung memperlihatkan ketimpangan kuasa, bukan prolog sejarah. Rekomendasi pembuka: pembagian kerja dan jatah pada hari ketika perlengkapan latihan harus dipindahkan sebelum kegiatan Balai Pengajaran dimulai.
-- Qian sudah memiliki luka telapak tangan kanan. Luka itu memengaruhi cara ia menggenggam, mengangkat, dan menahan beban; penyebab awal luka tidak perlu diputuskan dalam rancangan ini. Jangan menyembuhkannya demi memudahkan adegan.
+- Qian sudah memiliki luka telapak tangan kanan. Pada Era 1, luka itu memengaruhi cara ia menggenggam, mengangkat, dan menahan beban; penyebab awal luka tidak perlu diputuskan dalam rancangan ini. Jangan menyembuhkannya hanya demi memudahkan adegan. Namun, jangan pula mengunci luka sebagai cacat permanen: setelah Era 1, tabib dan metode pengobatan fantasi dapat memperbaiki atau mengubah kondisinya melalui proses, harga, dan risiko yang sesuai.
 - Tunjukkan bahwa status budak berarti Qian tidak bebas menolak tugas, tidak memiliki akses pendidikan bela diri resmi, dan tidak dapat meninggalkan Lingjian dengan aman karena tidak punya uang, perlindungan, atau tempat berlindung. Jangan menambahkan segel gaib, rantai mistis, atau kontrak ajaib.
 - Tekanan harian cukup diperlihatkan lewat beberapa detail yang punya akibat—jatah dipotong, tugas diubah, ancaman hukuman, atau akses kerja ditahan. Jangan mengulang adegan penindasan yang tidak mengubah keadaan.
 - Pengetahuan Qian tentang dunia tetap terbatas pada lingkungan kerja dan hal yang sempat ia amati. Ia belum memahami struktur Jianghu.
@@ -169,7 +169,7 @@ Jembatan ke Era 2 lahir dari akses baru Qian ke pengajaran resmi dan dari kebutu
 - Jangan menjadikan Deng guru rahasia atau membuatnya otomatis memaafkan Qian.
 - Jangan mengubah Era 1 menjadi sidang administrasi, kisah reformasi, atau rangkaian latihan dasar.
 - Jangan membuat Qian meniru jurus, menguasai pedang, mengalirkan qi dengan sengaja, atau mengenali Meridian Tiga Arus pada era ini.
-- Jangan menyembuhkan luka telapak kanan atau menjadikannya hambatan yang selalu mengalahkan semua perkembangan.
+- Jangan menyembuhkan luka telapak kanan secara instan atau tanpa sebab, proses, dan konsekuensi; jangan pula menjadikannya cacat permanen yang mengalahkan semua perkembangan. Pemulihan fantasi tetap mungkin dan harus mengikuti kebutuhan cerita.
 - Jangan menyusun ringkasan bab atau prosa sebelum rancangan Era 1 dibahas dan disetujui.
 
 **Gerbang persetujuan Era 1:** mekanisme insiden harus terasa masuk akal secara fisik; pilihan Qian menyebut Deng harus dapat dipahami sebagai tindakan pragmatis yang punya harga; kerugian Deng harus nyata; bukti tidak boleh bergantung pada satu saksi; Gu harus dibatasi kewenangannya; pembebasan dan penerimaan murid luar harus terpisah; serta akhir era harus membuka pendidikan bela diri tanpa membuat Qian terlalu kuat.
