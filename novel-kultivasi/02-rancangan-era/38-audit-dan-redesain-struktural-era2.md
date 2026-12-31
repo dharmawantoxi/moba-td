@@ -157,3 +157,25 @@ Pembacaan lanjutan terhadap peta adegan menemukan bahwa bentuk empat rangkaian s
 Struktur Era 2 kini memiliki rantai sebab-akibat yang lebih dapat diuji: hak belajar membuka kesempatan latihan; keterbatasan tubuh dan kekalahan memaksa Qian mengubah cara membaca gerak; kemampuan yang mulai tumbuh diuji dalam misi yang memiliki taruhan lokal; lalu pertukaran Yunjin memperlihatkan bahwa prinsip pedang berbeda tidak dapat diatasi hanya dengan mengamati bentuk luar.
 
 **Putusan: layak masuk tahap penulisan prosa setelah peta 39 dan acuan tokoh diperbarui.** Ini adalah kelulusan struktur kerja, bukan jaminan mutu prosa atau klaim telah menjadi masterpiece. Saat prosa ditulis, tempo, koreografi, dialog, dan daya tarik setiap adegan tetap harus dinilai ulang; unit yang terasa repetitif harus digabung atau dihapus.
+
+
+## 8. Putusan setelah audit prosa Bab 8–54
+
+Audit keseluruhan menemukan perbedaan besar antara struktur yang disetujui dan prosa yang berkembang. Struktur empat rangkaian (memasuki barisan, kekalahan/batas tubuh, tugas lapangan, pertukaran Yunjin) tetap tepat sebagai tulang punggung. Masalahnya adalah prosa menambahkan terlalu banyak unit latihan dan satu investigasi administratif panjang sebelum mencapai misi utama.
+
+### Keputusan yang mengikat revisi
+
+1. **Kekalahan Xu Cheng belum ditulis.** Bible dan peta adegan menghendaki kekalahan terawasi yang tegas. Kemunculan Xu dalam latihan atau percakapan tidak dihitung sebagai pengganti. Adegan ini wajib ditulis sebelum misi Song Jue, dengan alasan praktis yang sesuai watak Qian.
+2. **Investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili dikeluarkan sebagai subplot mandiri.** Tidak ada hubungan sebab-akibat cukup kuat dengan misi Song Jue. Jangan menambahkan konspirasi atau organisasi rahasia untuk membenarkan keberadaannya. Hanya informasi yang benar-benar dibutuhkan untuk memahami jalur perdagangan boleh dipindahkan secara ringkas.
+3. **Latihan dasar digabung.** Materi napas, pijakan, jarak, senjata bertangkai panjang, dan pengamatan harus membentuk beberapa perubahan kemampuan yang jelas. Satu prinsip tidak boleh mendapat beberapa bab hanya karena alat latihannya berbeda.
+4. **Misi Song Jue dipertahankan.** Ini adalah pengalaman lapangan pertama yang memberi Qian keberhasilan terbatas sekaligus kegagalan yang nyata. Keputusan mundur, luka rekan, penyelamatan oleh regu lanjutan, laporan hilang, dan kekecewaan Song tidak boleh dihapus demi membuat Qian tampak hebat.
+5. **Yunjin/Pei dipertahankan, tetapi uji tanding belum terjadi.** Demonstrasi dan latihan jarak tanpa kontak bukan pengganti uji tanding Pei yang dirancang. Pertarungan harus menunggu izin tabib yang masuk akal, lalu menghasilkan kekalahan yang berbeda dari Xu.
+6. **Bab 47–54 dipadatkan.** Pemulihan harus terasa bertahap dan memiliki perubahan izin yang jelas, tetapi tidak boleh berulang hanya untuk mengingatkan pembaca bahwa telapak kanan masih cedera.
+7. **Penomoran bab baru ditetapkan setelah revisi prosa.** Tidak ada target jumlah bab. Bab yang digabung, dihapus, atau ditulis ulang tidak perlu mempertahankan nomor lama.
+
+### Status produksi
+
+- Naskah Bab 8–54 saat ini adalah bahan draf, bukan versi final.
+- Peta 39 bagian F adalah arahan penyuntingan aktif.
+- Bab 55 ditahan sampai revisi rangkaian Era 2 selesai, uji Xu dan Pei memiliki posisi yang benar, dan kesinambungan Bible/roadmap diperbarui.
+- Pembacaan ini merupakan audit internal model, bukan uji pembaca manusia.
