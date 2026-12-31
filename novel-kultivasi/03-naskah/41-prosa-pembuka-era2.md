@@ -7152,3 +7152,212 @@ Qian melihat jalan yang kini kosong. Ia telah membawa pulang keterangan, bukan S
 Untuk pertama kalinya sejak tugas lapangan dimulai, ia memahami bahwa kegagalan tidak selalu selesai ketika seseorang kembali ke tempat aman. Ada orang lain yang tetap menanggung akibatnya.
 
 Dan kali ini, ia tidak dapat memperbaikinya hanya dengan mengamati lebih lama.
+
+
+## Bab 45 — Orang yang Tertinggal
+
+Menjelang tengah hari, Qian masih berada di ruang perawatan. Balutan di pinggangnya belum boleh dilepas, dan memar di punggung membuatnya sulit duduk terlalu lama. Du Heng telah mengizinkannya berjalan sebentar di sekitar bangunan, tetapi melarangnya kembali ke halaman latihan atau mengikuti tugas luar.
+
+Qian tidak menyukai larangan itu. Namun, setiap kali ia mencoba berdiri terlalu cepat, rasa nyeri di sisi tubuhnya mengingatkan bahwa keinginannya tidak mengubah keadaan.
+
+Tang Mu juga belum kembali berlatih. Lengan atasnya terbalut, dan gerakan bahunya masih terbatas. Zhao Ning harus beristirahat lebih lama karena lututnya belum mampu menopang tubuh tanpa rasa sakit. Fang Jichuan sudah dapat berjalan, tetapi lengan kirinya masih dibalut.
+
+Tidak ada seorang pun dari kelompok mereka yang dapat ikut dalam pencarian lanjutan.
+
+Qian sedang mengganti posisi duduk ketika suara langkah cepat terdengar dari lorong. Seorang murid luar berhenti di ambang pintu.
+
+“Regu Zhou kembali.”
+
+Tang yang duduk di bangku seberang segera mengangkat kepala. “Mereka menemukan kurir itu?”
+
+“Kurirnya ditemukan. Rombongan sedang menuju Balai Tugas.”
+
+Qian berdiri terlalu cepat. Nyeri dari pinggang menjalar ke punggung dan memaksanya memegang sisi bangku dengan tangan kiri.
+
+Tang menatapnya. “Jangan memaksakan diri.”
+
+“Aku hanya ingin tahu keadaannya.”
+
+“Kita akan tahu setelah mereka melapor.”
+
+Qian kembali duduk. Beberapa saat kemudian, Fang datang dari lorong. Ia telah mendengar kabar yang sama dan membawa salinan laporan sementara dari Balai Tugas.
+
+“Regu Zhou menemukan Song Jue,” katanya. “Mereka membawanya kembali dengan selamat.”
+
+Tang mengembuskan napas panjang. “Di mana mereka menemukannya?”
+
+“Di tungku arang kosong di sisi lain alur sungai kering. Mereka mengikuti jejak yang kita laporkan dari pos, lalu menemukan bekas roda dan tapak kaki yang mengarah ke sana.”
+
+“Para perampas?”
+
+“Sebagian besar sudah pergi sebelum regu tiba. Mereka meninggalkan beberapa barang curian dan perlengkapan di sekitar tungku. Laporan bersegel tidak ditemukan.”
+
+Qian menunduk. Jadi, Song Jue selamat, tetapi orang-orang yang membawanya pergi masih berhasil melarikan diri bersama laporan itu.
+
+“Bagaimana mereka tahu Song Jue berada di sana?” tanya Tang.
+
+Fang membuka salinan laporan. “Regu Zhou memeriksa pos lebih dahulu. Mereka menemukan bekas ikatan pada tiang dan jejak yang berlanjut ke alur sungai. Keterangan kita membuat mereka tidak membuang waktu mencari ke arah yang salah. Jejaknya masih cukup jelas karena tanah di bagian itu lembap.”
+
+“Apakah Song Jue bisa berjalan?”
+
+“Tidak ketika ditemukan. Pergelangan tangannya terluka akibat ikatan, dan ia mengalami beberapa luka pukul. Tabib lapangan membawanya dengan tandu.”
+
+Fang berhenti sejenak sebelum melanjutkan.
+
+“Zhou Shilang mengatakan para perampas mungkin mendengar suara rombongan mendekat. Mereka meninggalkan tungku sebelum regu mencapai tempat itu. Tidak ada pertarungan besar. Dua penjaga belakang terlihat dari kejauhan, tetapi mereka melarikan diri ketika regu menyebar.”
+
+“Jadi mereka tidak tertangkap,” kata Qian.
+
+“Belum.”
+
+Fang menutup salinan laporan. “Kita tidak boleh menganggap pencarian ini selesai hanya karena Song Jue ditemukan. Balai Tugas masih harus memeriksa barang curian dan mencari tahu ke mana laporan itu dibawa.”
+
+Qian memandang balutan di pinggangnya. Ia ingin bertanya apakah dirinya dapat membantu pemeriksaan, tetapi Du Heng sudah menjelaskan batas geraknya. Selain itu, ia tidak memiliki informasi baru tentang para perampas.
+
+“Apakah Song Jue dibawa ke sini?” tanyanya.
+
+“Ya. Ia perlu diperiksa dan memberikan keterangan setelah cukup kuat.”
+
+Qian mengangguk.
+
+***
+
+Sore harinya, rombongan Zhou tiba di Lingjian. Qian mendengar suara roda tandu melewati halaman ruang perawatan. Ia bangkit dari bangku, kali ini perlahan, lalu berdiri di dekat pintu.
+
+Zhou Shilang berjalan di sisi tandu. Ia seorang pria berusia sekitar empat puluh tahun, bertubuh padat dengan leher pendek dan rambut yang mulai menipis di bagian depan. Kumis tipis membingkai mulutnya. Mantel perjalanan berwarna kelabu gelapnya berdebu sampai ke lutut, sedangkan sarung pedang di pinggangnya tergores pada bagian tengah. Ia berjalan cepat, tetapi sesekali menoleh untuk memastikan pembawa tandu tidak tergesa-gesa.
+
+“Jangan menurunkan tandu sebelum tabib siap,” katanya kepada dua penjaga yang membawanya. “Pergelangan tangannya masih bengkak.”
+
+Du Heng keluar dari ruang perawatan. Ia memeriksa Song Jue sebelum memberi isyarat agar tandu dibawa masuk.
+
+Song Jue tampak lebih kurus daripada ketika Qian melihatnya di Pos Batu Lonceng. Pakaian kurir kelabunya telah diganti dengan jubah luar yang bersih, tetapi wajahnya pucat. Rambutnya masih diikat rendah dengan tali biru. Bekas sayatan pendek di dagunya terlihat jelas. Kedua pergelangan tangannya dibalut, dan salah satu sisi wajahnya membiru.
+
+Ketika tandu melewati Qian, mata Song Jue bergerak ke arahnya.
+
+Ia mengenali Qian.
+
+Qian tidak langsung berbicara. Ia memberi ruang agar tabib membawa Song Jue masuk. Namun, pemuda itu mengangkat tangan sedikit, menghentikan gerakan tandu.
+
+“Dia,” kata Song Jue dengan suara serak.
+
+Zhou mengikuti arah pandangnya. “Kamu mengenal murid ini?”
+
+Song Jue tidak menjawab pertanyaan itu. Matanya tetap tertuju kepada Qian.
+
+“Kalian datang mencariku,” katanya.
+
+Qian mengangguk. “Ya.”
+
+“Kau melihatku di pos.”
+
+“Ya.”
+
+“Lalu pergi.”
+
+Qian tidak mengalihkan pandangan. “Benar.”
+
+Zhou menatap keduanya, tetapi tidak menyela. Du Heng memberi isyarat kepada pembawa tandu untuk menunggu sebentar.
+
+Song Jue menarik napas. Wajahnya menegang ketika gerakan itu menarik luka di rusuknya.
+
+“Aku melihatmu bergerak ke arahku,” katanya. “Aku kira kau akan melepaskan ikatanku.”
+
+Qian terdiam sejenak. “Aku tidak berhasil mencapai tempatmu.”
+
+“Itu bukan jawaban.”
+
+“Tidak.” Qian menahan rasa nyeri di pinggang sebelum melanjutkan. “Aku mundur bersama kelompokku.”
+
+Song Jue memandangnya cukup lama. “Aku tahu kalian terluka. Orang-orang yang menjagaku membicarakannya setelah kalian pergi. Mereka mengatakan salah satu dari kalian tidak bisa berdiri dengan baik.”
+
+Qian tidak menjawab.
+
+“Aku juga tahu kau bukan pemimpin kelompok itu,” lanjut Song Jue. “Tetapi kau sempat melihatku. Kau sempat bergerak.”
+
+“Aku melihatmu.”
+
+“Lalu kau pergi.”
+
+“Ya.”
+
+Tidak ada pembelaan yang dapat mengubah kejadian itu. Qian tidak akan mengatakan bahwa Song Jue seharusnya memahami keputusan yang diambil dalam keadaan terdesak. Ia juga tidak akan menjanjikan sesuatu yang tidak dapat ia pastikan.
+
+Song Jue memejamkan mata sesaat. “Aku tidak tahu apakah aku akan bisa mempercayai orang yang datang menolongku lagi.”
+
+Du Heng melangkah mendekat. “Cukup. Kau perlu beristirahat sebelum luka itu bertambah buruk.”
+
+Song Jue tidak membantah. Tandu kembali bergerak melewati pintu ruang perawatan. Sebelum masuk, ia sempat memandang Qian sekali lagi, tetapi tidak mengatakan apa-apa.
+
+Qian tetap berdiri di lorong.
+
+Tang, yang datang perlahan dari bangku dekat jendela, berhenti di sampingnya. “Dia masih hidup.”
+
+“Ya.”
+
+“Itu lebih baik daripada tidak ditemukan.”
+
+“Ya.”
+
+Tang mengamati wajah Qian. “Kau tidak perlu meminta maaf karena mengikuti perintah Fang.”
+
+“Aku tidak sedang meminta maaf.”
+
+“Lalu?”
+
+Qian memandang pintu yang baru saja dilewati tandu. “Aku hanya tidak ingin berpura-pura bahwa dia harus mengerti alasan kami.”
+
+Tang terdiam. Lengan atasnya masih dibalut, dan ia menahan gerak bahu ketika bersandar ke dinding.
+
+“Kalau aku berada di tempatnya, mungkin aku juga akan marah,” katanya akhirnya.
+
+Qian tidak menjawab. Ia tahu Tang berutang keselamatan kepada keputusan mundur itu, tetapi Song Jue tidak memiliki alasan untuk merasa berutang kepada mereka.
+
+***
+
+Menjelang malam, Zhou Shilang menyampaikan laporan lanjutan kepada Balai Tugas. Fang hadir sebagai pemimpin kelompok pertama. Qian tidak ikut karena Du Heng memerintahkannya tetap beristirahat. Namun, Fang kemudian menceritakan hasil pembahasan itu kepada mereka.
+
+Regu Zhou menemukan tungku arang kosong sekitar satu lintasan pendek dari sisi lain alur sungai. Jejak roda kecil yang sebelumnya dilihat Qian mengarah ke jalur itu, tetapi tidak sampai ke tungku. Bagian terakhir harus ditelusuri dari bekas tapak kaki dan ranting yang patah.
+
+Song Jue ditemukan terikat pada tiang penyangga tungku. Para perampas meninggalkan beberapa barang curian yang terlalu berat untuk dibawa ketika mereka melarikan diri. Ada dua karung kain, perkakas rumah tangga, dan peti kecil tanpa tanda pemilik. Barang-barang itu akan diperiksa untuk mencari hubungan dengan laporan pungutan liar di Jalur Sela Barat.
+
+“Apakah mereka menemukan tanda bahwa laporan bersegel dibawa ke sana?” tanya Tang.
+
+“Tidak,” jawab Fang. “Tidak ada kantong surat atau lembar laporan. Song Jue mengatakan ia masih membawa kantong itu ketika ditangkap di pos, tetapi salah seorang penyerang mengambilnya sebelum ia dipindahkan.”
+
+“Apakah ia melihat siapa yang mengambilnya?”
+
+“Belum dapat dipastikan. Ia masih lemah dan ingatannya tentang kejadian setelah ditangkap tidak utuh.”
+
+Fang meletakkan salinan laporan di meja.
+
+“Balai Tugas akan mengirim peringatan kepada para pedagang yang namanya tercatat dalam salinan awal. Karena laporan utama hilang, beberapa keterangan harus diperiksa ulang. Patroli di jalur itu juga akan ditambah sementara.”
+
+“Berarti para perampas mendapat waktu untuk pergi,” kata Qian.
+
+“Ya. Mereka kehilangan sebagian barang curian, tetapi berhasil membawa laporan dan menghindari penangkapan.”
+
+Fang tidak menyebutnya kemenangan. Regu lanjutan berhasil menyelamatkan seorang kurir dan menemukan sebagian barang curian. Namun, tujuan awal tugas tetap belum tercapai sepenuhnya.
+
+“Apakah kita akan dikirim kembali?” tanya Tang.
+
+“Tidak dalam waktu dekat. Zhao masih harus memulihkan lututnya. Kamu dan Qian juga belum boleh bertugas. Aku sendiri harus menjalani pemeriksaan ulang.”
+
+Qian memandang salinan laporan yang tergeletak di meja. Ia teringat jejak roda yang dilihatnya di jalan, gerakan semak yang membuat Fang mengubah jalur, dan perubahan pijakan yang gagal ia baca ketika bertarung. Pengamatan mereka membantu regu lanjutan menemukan Song Jue. Namun, mereka tidak mendapatkan kembali laporan yang dibawa kurir itu.
+
+Ia mulai memahami bahwa satu keberhasilan tidak selalu menutup kegagalan lain.
+
+“Apakah ada keterangan tambahan yang dibutuhkan dariku?” tanyanya.
+
+“Belum. Jika diperlukan, Balai Tugas akan memanggilmu setelah tabib mengizinkan.”
+
+Fang mengambil salinan laporan. “Untuk sekarang, pulihkan tubuhmu. Jangan membuat luka baru hanya karena tidak puas dengan hasil tugas kemarin.”
+
+Qian tidak membantah.
+
+Di luar, suara langkah para murid yang melintasi halaman mulai berkurang. Dari ruang perawatan terdengar suara Du Heng memberi instruksi kepada seorang pembantu tabib. Song Jue masih berada di dalam, jauh dari para perampas, tetapi belum tentu merasa aman.
+
+Qian berjalan kembali ke bangku dengan langkah pelan. Ia tidak dapat mengembalikan laporan yang hilang. Ia juga tidak dapat meminta Song Jue menganggap keputusan mundur sebagai sesuatu yang patut dimaafkan.
+
+Untuk saat ini, ia hanya dapat menerima bahwa orang yang diselamatkan oleh orang lain tidak selalu merasa berutang budi kepada penyelamatnya.
+
+Dan orang yang memilih mundur tetap harus hidup dengan orang yang tertinggal.
