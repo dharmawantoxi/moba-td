@@ -894,3 +894,19 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Pertukaran memperlihatkan keluasan prinsip bela diri antarsekte, tetapi tetap dalam skala regional dan hubungan yang wajar.
 - [ ] Bab selanjutnya harus menunggu izin tabib dan keputusan pengajar sebelum latihan Pei–Qian; jangan melompati pemulihan atau mengubah permintaan Pei menjadi duel mendadak.
 - [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke pedoman yang sudah ada.
+
+## 53. Pemeriksaan tambahan prosa Era 2 — Bab 49
+
+- [ ] Bab 49 melanjutkan permintaan latihan Pei secara bertahap; tidak langsung berubah menjadi duel.
+- [ ] Du Heng memeriksa pinggang dan telapak kanan Qian secara terpisah. Pinggang membaik, tetapi masih memiliki batas gerak; pangkal ibu jari tetap kaku dan nyeri saat tekanan meningkat.
+- [ ] Izin tabib hanya mencakup berjalan lebih lama dan gerakan pijakan ringan tanpa senjata. Tidak ada genggaman pedang, tangkisan, pukulan, benturan, atau tumpuan pada telapak kanan.
+- [ ] Han menerima batas tabib dan mengawasi latihan; Qian tidak menambah latihan sendiri.
+- [ ] Pei Zhaolin menerima batas cedera dan tidak memaksa Qian bertarung. Pedang tetap tersarung dan tidak digunakan.
+- [ ] Latihan hanya menguji perubahan jarak melalui langkah biasa dan lambat, tanpa kontak, serangan, atau gerakan mendadak.
+- [ ] Qian melakukan satu kesalahan terukur: menganggap jeda Pei sebagai pola tetap, lalu terlalu cepat mengubah pijakan ketika Pei mengubah jeda.
+- [ ] Kesalahan Qian tidak menyebabkan cedera baru atau kemenangan bagi siapa pun; latihan dihentikan ketika pinggang terasa tertarik.
+- [ ] Qian memahami bahwa pengamatan dan ingatan urutan gerak tidak menjamin lawan mengulang keputusan yang sama.
+- [ ] Belum ada uji pedang Pei–Qian. Latihan lanjutan menunggu pemeriksaan tabib dan izin baru.
+- [ ] Tidak ada teknik bernama, qi tempur, kemajuan kultivasi, atau kemampuan meniru jurus Yunjin.
+- [ ] Pei tetap murid tamu Yunjin dan tantangan eksternal, bukan musuh abadi atau sekutu otomatis.
+- [ ] Tidak dibuat berkas audit baru; catatan konsistensi ditambahkan ke dokumen yang sudah ada.
