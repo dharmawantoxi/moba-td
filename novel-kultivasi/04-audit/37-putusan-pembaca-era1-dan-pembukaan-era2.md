@@ -138,7 +138,7 @@ Audit ini adalah pembacaan internal model, bukan pengujian pembaca manusia. Semu
 
 ### Putusan pembaca internal
 
-<badge color="success">Lulus sementara — struktur dan ritme</badge>
+**Lulus sementara — struktur dan ritme.**
 
 Era 2 kini **lulus sementara pada tingkat struktur dan ritme draf**. Urutan baru lebih langsung dan memiliki kenaikan dramatik yang jelas: hak belajar → kesalahan latihan → kekalahan Xu → pengalaman qi dan pengamatan → tugas lapangan yang gagal sebagian → akibat bagi Song → uji Pei → simulasi kelompok yang tidak bersih.
 
