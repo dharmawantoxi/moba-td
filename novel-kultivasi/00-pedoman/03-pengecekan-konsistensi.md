@@ -4,7 +4,7 @@ Dokumen ini membantu memeriksa kesinambungan, bukan melindungi keputusan lama da
 
 ## 1. Status Kanon dan Naskah
 
-- Draf prosa Era 1 memuat tujuh bab kerja dan tetap terbuka untuk pemadatan terarah. Audit ritme Era 1 menyarankan pengurangan pengulangan pemeriksaan/kesaksian pada Bab 2–6 tanpa menghapus pilihan moral Deng atau konsekuensi tindakan Qian. Prosa Era 2 Bab 8–54 **belum lulus audit ritme**: latihan berulang dan investigasi peti/pos yang tidak terhubung dengan misi Song Jue harus dipadatkan atau dikeluarkan. Peta revisi aktif ada di `39-peta-urutan-adegan-era2.md` bagian F; putusan menyeluruh ada di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`. Bible dan roadmap telah diselaraskan. Jangan melanjutkan Bab 55 sebelum penyusunan ulang prosa Era 2 selesai.
+- Draf prosa Era 1 memuat tujuh bab kerja dan tetap terbuka untuk pemadatan terarah. Audit ritme Era 1 menyarankan pengurangan pengulangan pemeriksaan/kesaksian pada Bab 2–6 tanpa menghapus pilihan moral Deng atau konsekuensi tindakan Qian. Prosa Era 2 telah disusun ulang menjadi draf aktif Bab 8–14. Kekalahan Xu, metode qi dasar, prototipe tanpa nama, misi Song Jue, uji Pei, dan simulasi kelompok kini hadir; investigasi peti/pos mandiri serta latihan berulang telah dikeluarkan atau digabung. Statusnya **belum final** dan masih menunggu audit kesinambungan serta bahasa. Peta revisi dan hasil penerapan ada di `39-peta-urutan-adegan-era2.md` bagian F–G; putusan audit ada di `37-putusan-pembaca-era1-dan-pembukaan-era2.md`. Jangan melanjutkan ke bab berikutnya sebelum audit akhir selesai.
 - Naskah Bab 1 lama yang menggambarkan Qian sebagai anak tambang yatim, orang tuanya meninggal dalam runtuhan, utang 180 keping perunggu, dan perekrutan sebagai murid luar bersyarat **tidak sesuai dengan kanon baru**. Naskah itu harus ditulis ulang sebelum dianggap kanon.
 - Naskah prosa Era 1 telah membentuk tujuh bab kerja, tetapi belum dinyatakan lolos audit dan belum menjadi kanon. Struktur 35 bab lama telah ditarik dari jalur aktif; gunakan peta adegan `17-peta-urutan-adegan-terperinci-era1.md` dan audit terbaru `32-audit-kesatuan-final-era1-tujuh-bab.md`.
 - Jangan mengambil fakta dari rancangan lama yang bertentangan dengan premis baru.
@@ -994,3 +994,31 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Qian belum bercita-cita menjadi pendekar terkuat, belum terkenal, dan tidak masuk daftar awal Turnamen Tujuh Sekte pada akhir Era 2.
 - [ ] Kata ganti orang kedua konsisten memakai “kamu”; “saya/aku” mengikuti hubungan tokoh.
 - [ ] Tidak ada berkas audit per bab baru. Perubahan dicatat di dokumen konsistensi dan peta adegan yang sudah ada.
+
+
+## 58. Pemeriksaan draf revisi Era 2 Bab 8–14
+
+**Status: struktur dan urutan utama telah diterapkan; audit akhir masih terbuka.** Bagian 57 adalah catatan rencana sebelum penerapan dan tidak lagi menjadi daftar pekerjaan aktif. Gunakan bagian ini untuk pemeriksaan draf terbaru.
+
+- [x] Bab 8 memperlihatkan kebiasaan Qian setelah bebas, memperkenalkan Tang secara wajar, dan mengawali pengajaran resmi Han tanpa pengulangan administrasi.
+- [x] Bab 9 menggabungkan batas tabib, kegagalan latihan berpasangan, konflik praktis dengan Xu, kekalahan terawasi, metode qi dasar, gejala aliran tidak seragam, latihan jangkauan, dan prototipe tiga tahap tanpa nama.
+- [x] Bab 10 memberi Gu jalur informasi yang jelas untuk menilai Qian dan mengizinkan tugas terbatas; Fang tetap memegang komando.
+- [x] Bab 11–12 mempertahankan misi Song Jue, petunjuk yang terlihat, serangan, luka Tang dan Zhao, keputusan mundur, laporan kelompok, penyelamatan oleh regu lanjutan, dan hilangnya laporan bersegel.
+- [x] Song Jue mengungkapkan kekecewaan secara langsung; Qian tidak memaksakan pembenaran atau meminta pengampunan.
+- [x] Bab 13 memperkenalkan Yunjin melalui pertukaran terjadwal; Pei menyaksikan sendiri pengamatan Qian dan meminta uji setelah izin tabib.
+- [x] Bab 14 menempatkan uji Pei setelah pemeriksaan tabib, memperlihatkan kekalahan melalui jarak/perubahan irama, lalu simulasi kelompok dengan isyarat Qian yang terlambat.
+- [x] Akhir Era 2 hanya memberi kelayakan tugas luar terbatas; Qian belum terkenal, belum matang, belum punya teknik khas bernama, dan belum bercita-cita menjadi pendekar terkuat.
+- [x] Tidak ada penggunaan teknik eksklusif yang diperoleh hanya dengan melihat. Metode qi dipelajari melalui jalur resmi.
+- [x] Telapak kanan tetap menjadi batas fisik; luka pinggang dan pemulihan mengikuti pemeriksaan tabib serta tidak pulih seketika.
+- [x] Kata ganti “kau” tidak ditemukan dalam naskah revisi; “kamu” serta “aku/saya” tetap perlu diperiksa dalam penyuntingan bahasa akhir.
+- [ ] Lakukan audit kalimat, tanda baca, dialog, repetisi frasa, dan konsistensi istilah pada seluruh Bab 8–14.
+- [ ] Lakukan pembacaan ulang tanpa melihat peta adegan untuk menguji apakah tujuan, koreografi, perubahan kemampuan, dan akibat dapat dipahami hanya dari prosa.
+- [ ] Jangan menetapkan draf sebagai kanon final sebelum dua pemeriksaan di atas selesai.
+
+### Catatan khusus
+
+- Bab 8–9 sedikit di bawah pedoman 2.000 kata. Jangan menambah pengisi; hanya perluas jika ada adegan yang benar-benar membutuhkan ruang.
+- Bab 11 sedikit melampaui 3.000 kata. Periksa kemungkinan memangkas pengulangan tanpa menghilangkan koreografi dan keputusan mundur.
+- Bab 12 memuat pemulihan, laporan, penyelamatan Song, dan pertemuan langsung mereka. Pastikan urutan waktunya tetap jelas saat penyuntingan.
+- Uji Pei dibatasi oleh izin tabib dan dihentikan ketika tangan Qian mulai tertarik. Kemenangan Pei harus tetap terbaca sebagai keunggulan jarak/irama, bukan semata-mata cedera Qian.
+- Simulasi kelompok bukan kemenangan bersih. Keterlambatan isyarat harus tetap tampak sebagai kesalahan yang memiliki akibat.
