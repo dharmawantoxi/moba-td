@@ -1,7 +1,9 @@
 # Audit Pembacaan Internal — Bab 43
 
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa yang dinilai dalam dokumen ini telah dihapus. Roadmap global sedang direkonstruksi; semua nomor bab, status kelulusan, urutan adegan, dan keputusan plot di sini hanya catatan proses lama. Jangan gunakan sebagai instruksi penulisan atau sebagai penetapan kanon baru.
+
 ## Bab yang diperiksa
-**Bab 43 — “Orang di Balik Dinding”** dalam `41-prosa-pembuka-era2.md`.
+Bab 43 — “Orang di Balik Dinding” dalam naskah Era 2 lama yang telah dihapus.
 
 ## Fungsi bab
 Bab ini mengubah ancaman yang baru terlihat di Bab 42 menjadi bentrokan nyata. Serangan kedua datang dari beberapa sisi, sehingga keberhasilan Qian membaca gerakan semak sebelumnya tidak menjadi kemampuan untuk mengantisipasi semua ancaman. Kelompok melihat Song Jue, tetapi tidak dapat membebaskannya dan harus mundur setelah beberapa anggota terluka.
