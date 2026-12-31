@@ -37,12 +37,10 @@ Era ini menjadi landasan bagi pengalaman tugas lapangan dan kemungkinan pendidik
 
 ### Keadaan akhir
 
-- Qian memperoleh pembebasan resmi melalui keputusan otoritas Lingjian yang berwenang.
-- Setelah bebas, ia menjalani penilaian terpisah dan diterima sebagai murid luar tingkat awal.
-- Ia mendapat tempat tinggal, perlindungan, akses pendidikan, dan kesempatan mempelajari ilmu pedang serta metode kultivasi resmi. Semua itu merupakan akses awal, bukan penguasaan.
-- Ia tidak memaafkan Lingjian. Ia menerima status murid luar karena manfaat nyata dan kesempatan menentukan masa depannya sendiri.
-- Hubungannya dengan Deng tidak pulih secara otomatis. Deng tetap memiliki kepentingan, harga diri, dan alasan untuk menjaga jarak.
-- Perbudakan Lingjian tidak berakhir. Qian tidak menjadi pembebas para budak lain dan tidak memicu reformasi institusi.
+- Qian tetap berstatus budak Lingjian. Ia tidak memperoleh kebebasan, upah, atau hak murid.
+- Ia dialokasikan ke Daftar Budak Tugas Berisiko dan ditempatkan pada pekerjaan yang biasanya dihindari murid luar maupun murid dalam.
+- Ia memperoleh paparan lebih dekat terhadap medan, senjata, teknik, dan keputusan murid sekte, tetapi bukan pendidikan bela diri resmi atau akses bebas ke manual.
+- Ia tidak memaafkan Lingjian. Ia menerima penugasan karena menolak bukan pilihan yang aman dan karena tugas itu mungkin memberinya peluang mengubah kedudukannya kelak.
 
 ## 4. Identitas dramatik dan rasa pembaca
 
@@ -123,23 +121,23 @@ Deng tetap menyampaikan bahwa ia pernah memperingatkan Ma, tetapi tidak menjadik
 
 Gu menyampaikan keberatannya terhadap cara Balai Pengajaran menggunakan tenaga budak dan meminta agar tanggung jawab atas insiden tidak dibebankan sepihak kepada para pekerja. Ia tidak memimpin sidang, tidak mengumpulkan petunjuk seperti penyelidik, dan tidak menjatuhkan hukuman kepada Ma. Urusan penilaian Ma diserahkan kepada jalur internal yang memang berwenang. Konsekuensi bagi Ma harus terbatas pada kewenangan yang terbukti disalahgunakan; ia tidak otomatis diusir atau menjadi musuh besar.
 
-### G. Penebusan status Qian
+### G. Daftar Budak Tugas Berisiko
 
-Pembebasan Qian tidak didasarkan pada bakat, rasa kasihan sesaat, atau anggapan bahwa satu kecelakaan cukup untuk menghapus perbudakan di Lingjian. Mekanisme yang diusulkan adalah **penebusan status secara individual**: catatan Balai Urusan Dalam menetapkan nilai penebusan seorang budak, dan pihak yang memiliki sumber daya dapat membayar nilai tersebut agar status kepemilikan dilepaskan secara resmi. Mekanisme ini tidak menghapus sistem perbudakan; ia hanya menyediakan jalur legal yang jarang digunakan.
+Lingjian memiliki penempatan administratif bernama **Daftar Budak Tugas Berisiko**. Daftar ini dikelola Balai Urusan Dalam berdasarkan permintaan balai, kelompok tugas, atau pejabat yang membutuhkan tenaga budak. Ma dapat mengusulkan atau menyerahkan pekerja dari bawah pengawasannya, tetapi tidak menguasai seluruh daftar dan tidak dapat menentukan penugasan lintas balai seorang diri. Penanggung jawab tugas tetap berasal dari murid atau anggota sekte yang ditunjuk; budak menjalankan perintah dan tidak memiliki kedudukan setara anggota kelompok.
 
-Gu memilih menebus Qian karena ia menganggap Balai Pengajaran turut bertanggung jawab atas bahaya yang menimpa para pekerja, dan Qian mengambil risiko untuk menarik seorang pekerja keluar dari lintasan rangka. Gu tidak melihatnya sebagai calon jenius. Ia melihat seorang anak yang dipaksa menanggung akibat dari kelalaian orang dewasa dan tidak memiliki jalan untuk keluar. Keputusan itu adalah tanggung jawab moral pribadi Gu, bukan kebijakan baru Lingjian.
+Tugas dapat berupa pengangkutan perlengkapan melewati jalur berbahaya, pengintaian awal, pemeriksaan jalur atau perangkap, pengumpulan bahan di wilayah yang belum aman, pengalihan perhatian binatang buas atau musuh, serta pekerjaan lain yang terlalu berisiko, rendah, atau merepotkan bagi murid luar maupun murid dalam. Budak dapat dijadikan umpan atau pengalih perhatian ketika pemimpin tugas menilai risiko terhadap murid lebih besar daripada kerugian tenaga budak. Tidak semua tugas secara resmi disebut pengorbanan, tetapi keselamatan budak sering menjadi prioritas rendah.
 
-Gu membayar nilai penebusan dari sumber daya pribadinya melalui pencatatan resmi Balai Urusan Dalam. Pembayaran tersebut mengakhiri status budak Qian; tidak ada utang yang dibebankan kepada Qian, tidak ada kewajiban kerja pribadi kepada Gu, dan tidak ada kontrak pengabdian pengganti. Lingjian menerima pembayaran karena transaksi itu sesuai mekanisme yang berlaku dan tidak mengancam sistem perbudakan secara keseluruhan. Qian menjadi orang bebas, sementara budak lain tetap berada dalam status mereka.
+Budak tetap berstatus budak selama penugasan. Mereka tidak otomatis menerima upah, hak murid, perlindungan, atau bagian hasil. Jatah dan perlengkapan minimum ditentukan agar tugas dapat dijalankan; perawatan setelah cedera bergantung pada aturan penugasan, kepentingan pemilik tenaga kerja, dan keputusan pemimpin tugas. Mereka tidak boleh tiba-tiba memperoleh akses ke manual rahasia atau teknik eksklusif. Mereka dapat melihat latihan dan pertarungan dari dekat karena berada di lapangan, tetapi pengamatan tetap tidak sama dengan pemahaman atau kemampuan mengeksekusi.
 
-Penebusan ini tetap memerlukan persetujuan administratif dan pencatatan oleh Balai Urusan Dalam. Gu dapat mengajukan serta membiayainya, tetapi tidak dapat mengubah catatan sendiri atau memerintahkan pembebasan sepihak. Jika mekanisme penebusan individual belum dapat diterima sebagai aturan dunia, bagian ini harus direvisi sebelum garis besar bab disahkan.
+Budak yang menunjukkan kecakapan, ketahanan, atau kegunaan khusus dalam beberapa tugas dapat direkomendasikan untuk **Uji Calon Murid**. Rekomendasi harus datang dari penanggung jawab tugas atau balai yang memiliki dasar pengamatan langsung, bukan dari pujian tanpa bukti. Uji tersebut menilai kemampuan mengikuti instruksi, kondisi tubuh, dasar bela diri, dan kecocokan untuk pendidikan. Mengikuti uji tidak mengubah status budak. Bahkan jika penilaian berhasil, penerimaan sebagai murid resmi menunggu penyelesaian status kepemilikan melalui proses administratif dan persetujuan otoritas sekte.
 
-### H. Penerimaan sebagai murid luar
+### H. Perubahan kedudukan Qian pada akhir Era 1
 
-Pembebasan dan penerimaan sebagai murid luar tetap dua keputusan terpisah. Setelah bebas, Qian mengajukan diri melalui jalur penerimaan tingkat awal. Ia mengikuti penilaian dasar yang berlaku bagi calon murid: kondisi tubuh, kemampuan mengikuti instruksi, ketahanan, dan kesediaan menjalani pendidikan. Ia tidak diuji oleh Gu secara khusus dan tidak memperoleh kelulusan karena satu demonstrasi.
+Setelah perkara demonstrasi ditangani, Qian tidak dibebaskan dan tidak dijadikan murid oleh Gu. Gu hanya memastikan bahwa Balai Pengajaran tidak melempar seluruh tanggung jawab kepada para budak dan bahwa keterangan Qian tidak diabaikan begitu saja. Perkara tersebut tidak memberi Gu alasan untuk membeli kebebasan Qian.
 
-Pengalaman kerja membuat tubuh Qian terbiasa dengan beban dan kelelahan, tetapi ia belum memiliki ilmu pedang, kendali qi, atau teknik resmi. Ia diterima pada tingkat paling awal karena memenuhi persyaratan dasar, bukan karena dianggap luar biasa. Gu hanya memastikan Qian memperoleh kesempatan mengikuti proses yang sah.
+Qian kemudian dialokasikan ke Daftar Budak Tugas Berisiko melalui kebutuhan tenaga dari pihak yang menjalankan tugas lapangan atau balai yang memerlukan pekerja tambahan. Alasan pemilihannya bukan karena Gu melihatnya sebagai jenius, melainkan gabungan hal praktis: tubuhnya terbiasa bekerja, ia mampu memperhatikan perubahan medan, dan catatan insiden menunjukkan ia dapat bereaksi cepat ketika bahaya muncul. Penempatan itu tetap merupakan keputusan yang menguntungkan Lingjian; Qian tidak diberi pilihan bebas dan tidak dijanjikan akan menjadi murid.
 
-Qian menerima status murid luar karena status itu memberinya tempat tinggal, perlindungan, dan akses belajar. Ia tidak memaafkan Lingjian dan tidak menganggap pembebasan sebagai alasan untuk setia kepada sekte.
+Pada tugas pertamanya, Qian menyadari bahwa para budak ditempatkan di bagian paling depan dan harus memeriksa jalur sebelum murid sekte melintas. Ia melihat kesempatan untuk mengamati dunia bela diri dari jarak lebih dekat, tetapi juga memahami bahwa ia kini dapat dikorbankan dengan lebih mudah. Ia menerima penugasan karena menolak bukan pilihan yang aman. Era berakhir dengan Qian masih budak, tetapi berada di ambang lingkungan yang lebih dekat dengan Jianghu dan bahaya yang sesungguhnya.
 
 ## 6. Tokoh dan perubahan posisi mereka
 
@@ -208,7 +206,7 @@ Ia tidak dapat:
 - Qian belum mengikuti pendidikan resmi dan belum memiliki hak menggunakan teknik Lingjian.
 - Ia belum mengendalikan qi secara sengaja dan belum memasuki tahap kultivasi resmi.
 - Tidak ada pengenalan Meridian Tiga Arus, Sirkulasi Tiga Arus, atau sistem pascadantian.
-- Pedang tetap menjadi senjata utama yang akan dipelajari setelah diterima sebagai murid luar; pada akhir Era 1 ia belum menjadi pendekar pedang.
+- Pedang tetap menjadi senjata utama yang kelak dipelajari melalui jalur yang sah; pada akhir Era 1 ia belum menjadi murid atau pendekar pedang.
 
 ### Kondisi fisik dan cedera
 
@@ -250,11 +248,12 @@ Kebenciannya kepada Lingjian juga belum selesai. Ia menerima manfaat dari sekte 
 
 ## 10. Hal yang masih terbuka untuk keputusan pengguna
 
-1. Apakah insiden demonstrasi tebasan dengan budak sebagai operator sasaran bergerak cukup kuat dan berkesan sebagai pemicu utama?
+1. Apakah insiden demonstrasi tebasan dengan budak sebagai operator sasaran cukup kuat dan berkesan sebagai pemicu utama?
 2. Apakah konsekuensi Ma berupa pencopotan kendali lokal sudah terasa cukup, atau perlu bentuk lain yang tetap sesuai batas jabatannya?
 3. Apakah keretakan Qian–Deng pada akhir era sudah seimbang, atau terlalu keras untuk hubungan yang baru tumbuh?
-4. Apakah alasan institusional pembebasan Qian sudah meyakinkan, atau perlu mekanisme yang lebih konkret?
-5. Apakah benturan singkat dengan murid luar dan keterlibatan Han menambah nilai, atau justru membuat rangkaian terlalu padat?
+4. Apakah mekanisme Daftar Budak Tugas Berisiko dan Uji Calon Murid sudah masuk akal sebagai bagian struktur Lingjian?
+5. Apakah penempatan Qian ke kelompok tugas pada akhir Era 1 terasa sebagai perkembangan yang kuat, bukan sekadar memindahkan penderitaan?
+6. Apakah benturan singkat dengan murid luar dan keterlibatan Han menambah nilai, atau justru membuat rangkaian terlalu padat?
 
 ## 11. Gerbang persetujuan Era 1
 
@@ -356,17 +355,17 @@ Ma tetap berusaha membebankan kesalahan kepada para budak dan menekan Deng melal
 
 **Fungsi:** memperlihatkan konflik antara tanggung jawab institusi dan penyalahgunaan kuasa lokal tanpa berubah menjadi plot detektif.
 
-### Bab 14 — Harga Sebuah Kebebasan
+### Bab 14 — Daftar untuk Orang yang Bisa Dikorbankan
 
-Gu mengetahui bahwa Qian tidak memiliki jalan realistis untuk keluar dari status budak hanya melalui perkara demonstrasi. Ia memilih menggunakan mekanisme penebusan individual yang berlaku di Lingjian: nilai penebusan ditetapkan melalui catatan Balai Urusan Dalam, lalu dibayar oleh pihak yang bersedia menebus. Gu mengajukan penebusan dan membayar nilai yang ditetapkan dari sumber daya pribadinya. Balai Urusan Dalam memproses pencatatan dan mengakhiri status budak Qian secara resmi. Pembayaran itu tidak menjadi utang Qian dan tidak mengikatnya sebagai pelayan pribadi Gu. Gu mengambil keputusan karena merasa bertanggung jawab atas penggunaan tenaga budak dalam kegiatan Balai Pengajaran dan karena Qian telah berusaha menyelamatkan pekerja lain; bukan karena menganggap Qian jenius. Lingjian tetap mempertahankan sistem perbudakan dan budak lain tidak dibebaskan.
+Setelah perkara demonstrasi tidak mengubah status budak, kebutuhan tenaga untuk tugas berisiko membuka jalur baru bagi Qian. Balai Urusan Dalam menerima permintaan tenaga dari kelompok tugas yang akan menjalankan pekerjaan di luar area aman. Ma mengusulkan Qian karena ingin memindahkan pekerja yang dianggap merepotkan dari pengawasannya, sementara pihak peminta membutuhkan orang yang terbiasa bekerja berat dan mampu memperhatikan keadaan sekitar. Catatan Qian tentang insiden demonstrasi membuatnya terlihat tanggap, tetapi bukan pendekar atau calon jenius. Namanya dimasukkan ke Daftar Budak Tugas Berisiko. Ia tidak menerima upah atau hak murid, dan tidak dapat menolak penempatan tanpa menghadapi konsekuensi.
 
-**Fungsi:** memberi dasar konkret bagi pembebasan individual, memisahkan keputusan moral Gu dari kebijakan sekte, dan menjaga agar Qian benar-benar bebas tanpa utang pengganti.
+**Fungsi:** memperkenalkan mekanisme institusional yang mengeksploitasi budak sekaligus mengubah jenis bahaya yang dihadapi Qian.
 
-### Bab 15 — Kesempatan Menjadi Murid
+### Bab 15 — Barisan Paling Depan
 
-Setelah pembebasannya tercatat, Qian mengajukan diri melalui jalur penerimaan murid tingkat awal. Ia mengikuti penilaian dasar yang berlaku bagi calon murid, bukan ujian khusus yang dibuat Gu untuknya. Pengalaman kerja membuat tubuhnya terbiasa dengan beban dan kelelahan, tetapi ia belum menguasai pedang atau qi. Ia memenuhi persyaratan awal dan diterima sebagai murid luar tingkat paling dasar. Gu hanya memastikan Qian memperoleh kesempatan mengikuti proses yang sah. Qian menerima status itu karena membutuhkan tempat tinggal, perlindungan, dan akses belajar; ia tidak menganggapnya sebagai alasan untuk memaafkan Lingjian. Deng masih menjaga jarak, dan para budak lain tetap bekerja di bawah sistem yang sama.
+Qian bergabung dengan kelompok tugas sebagai budak, bukan murid. Ia menerima perlengkapan minimum dan instruksi singkat dari murid yang memimpin tugas. Para murid membicarakan rute serta sasaran utama, sementara para budak diberi peran memeriksa jalur, membawa perlengkapan, dan bergerak lebih dahulu ketika ada tanda bahaya. Qian melihat perbedaan perlakuan: murid memiliki hak menolak atau meminta penjelasan tertentu, sedangkan budak hanya diberi perintah. Ia menyadari bahwa tugas ini dapat memberinya kesempatan mengamati teknik dan dunia luar Lingjian, tetapi juga menjadikannya umpan pertama jika keadaan memburuk. Ia tetap tidak menguasai bela diri dan tidak memperoleh jaminan promosi.
 
-**Fungsi:** menyelesaikan perubahan status Qian melalui dua keputusan terpisah dan membuka Era 2 tanpa memberi Qian kemampuan bela diri yang belum diperoleh.
+**Fungsi:** menutup Era 1 dengan perubahan posisi yang nyata tetapi pahit: Qian tetap budak, kini dipakai untuk tugas yang lebih berbahaya dan berada lebih dekat dengan dunia bela diri.
 
 ### Pemeriksaan kesinambungan antarbab
 
@@ -377,7 +376,7 @@ Setelah pembebasannya tercatat, Qian mengajukan diri melalui jalur penerimaan mu
 - Bab 11 memperdalam keretakan Qian–Deng melalui kerugian konkret yang dialami Deng.
 - Bab 12 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
 - Bab 13 memperlihatkan Gu menolak pengalihan seluruh tanggung jawab kepada budak, sementara pemeriksaan Ma berlangsung melalui jalur internal.
-- Bab 14 mengusulkan penebusan individual yang dibayar Gu melalui Balai Urusan Dalam; mekanisme ini masih perlu persetujuan pengguna dan pemeriksaan konsistensi dengan aturan dunia.
+- Bab 14 memperkenalkan Daftar Budak Tugas Berisiko sebagai kebutuhan administratif Lingjian, bukan hadiah atau pembebasan.
 - Bab 15 menempatkan Qian sebagai budak dalam kelompok tugas; ia belum mengikuti Uji Calon Murid dan belum memperoleh status atau hak murid.
 
 **Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
