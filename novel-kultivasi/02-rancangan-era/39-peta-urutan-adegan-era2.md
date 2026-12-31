@@ -1,5 +1,8 @@
 # Peta Urutan Adegan Terperinci — Era 2: Jalan Pedang dan Darah
 
+
+> **ARSIP HISTORIS — BUKAN ACUAN AKTIF.** Prosa telah dihapus dan roadmap sedang direkonstruksi dari awal hingga akhir. Dokumen ini merekam rancangan serta audit dari proses lama; nomor bab, urutan adegan, status kelulusan, dan keputusan plot di dalamnya tidak mengikat. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap global baru.
+
 > **Status: peta kerja terperinci, belum dikunci.** Urutan ini disusun setelah Era 1 lulus pembacaan internal. Unit di bawah adalah adegan atau rangkaian adegan, bukan target bab. Bab boleh menggabungkan beberapa unit atau memecah satu unit bila ritme membutuhkannya.
 
 ## A. Memasuki barisan
