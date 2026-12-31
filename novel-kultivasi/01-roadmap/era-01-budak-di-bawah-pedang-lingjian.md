@@ -1,7 +1,7 @@
 # Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: RANCANGAN REVISI — MENUNGGU PERSETUJUAN PENGGUNA.**
-> Dokumen ini hanya merancang arsitektur Era 1. Belum ada jumlah bab, urutan bab, atau ringkasan per bab. Semua itu baru dibuat setelah seluruh era dari awal hingga akhir selesai dirancang dan disetujui.
+> **Status: RANCANGAN ERA DISETUJUI PENGGUNA; GARIS BESAR BAB DALAM PEMBAHASAN.**
+> Dokumen ini memuat rancangan Era 1 yang telah disetujui dan garis besar bab yang sedang dibahas. Garis besar bab belum menjadi dasar penulisan prosa sampai disetujui pengguna dan seluruh gerbang produksi terpenuhi.
 
 ## 1. Keputusan desain utama
 
@@ -258,14 +258,12 @@ Era 1 baru dianggap disetujui setelah pengguna menerima:
 - perkembangan bela diri dan kultivasi, serta aturan cedera yang timbul selama alur;
 - klimaks, konsekuensi, dan jembatan ke Era 2.
 
-**Tahap kerja berikutnya:** revisi rancangan era ini berdasarkan tanggapan pengguna. Jangan menentukan jumlah bab atau membuat garis besar per bab sampai seluruh era dari awal hingga akhir selesai dirancang dan disetujui.
+**Tahap kerja berikutnya:** bahas dan revisi garis besar 15 bab di atas sampai disetujui pengguna. Setelah garis besar Era 1 disetujui, rancangan Era 2 dapat dimulai; garis besar Era 2 baru boleh dibuat setelah Era 2 disetujui.
 
 
 ---
 
 ## 12. Garis Besar Bab Era 1 — Draf Pembahasan
-
-<text></text>
 
 **Status:** rancangan era telah disetujui; garis besar bab berikut masih menunggu pembahasan dan persetujuan pengguna.
 
