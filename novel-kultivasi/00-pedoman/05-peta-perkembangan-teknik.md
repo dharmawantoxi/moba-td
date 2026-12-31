@@ -58,7 +58,7 @@ Yang dapat berkembang:
 - koordinasi kaki, pinggang, bahu, tangan, serta bilah;
 - kendali napas dan pengenalan metode qi Lingjian;
 - pemahaman bahwa prinsip yang dibaca tidak otomatis dapat dilakukan;
-- penyesuaian teknik akibat luka telapak kanan.
+- penyesuaian teknik sesuai kondisi tubuh dan cedera yang benar-benar dialami.
 
 Batas:
 - Qian masih murid baru;
@@ -165,7 +165,7 @@ Sebelum pertarungan ditulis atau diringkas, pastikan:
 - senjata serta jangkauannya konsisten;
 - Qian hanya menggunakan kemampuan yang telah ia peroleh;
 - pengamatan Qian memiliki batas dan kemungkinan salah;
-- luka telapak kanan memengaruhi pilihan gerak bila relevan;
+- cedera yang sedang dialami memengaruhi pilihan gerak sesuai kondisi aktualnya;
 - penggunaan qi sesuai metode dan kemampuan yang telah dibangun;
 - teknik bernama memiliki sumber dan status kepemilikan yang sah;
 - kemenangan atau kekalahan memiliki sebab yang dapat ditelusuri;
@@ -179,5 +179,5 @@ Sebelum pertarungan ditulis atau diringkas, pastikan:
 - Jangan mengulang prinsip teknik yang sama hanya dengan nama dan efek lebih besar.
 - Jangan menjadikan teknik sebagai pengganti karakter, taktik, atau konflik.
 - Jangan menyamakan tingkat kultivasi dengan hasil duel otomatis.
-- Jangan mengabaikan luka telapak kanan atau menyembuhkannya tanpa konsekuensi yang jelas.
+- Jangan mengabaikan cedera yang benar-benar dialami Qian atau menyembuhkannya tanpa konsekuensi yang jelas.
 - Jangan memakai jenjang, simpul, atau nomor bab dari rancangan lama sebagai jadwal perkembangan.
