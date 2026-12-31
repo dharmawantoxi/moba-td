@@ -179,3 +179,58 @@ Sebelum menulis, pastikan:
 - rangkaian tiga tahap tetap prototipe tanpa nama;
 - Pei mengetahui kemampuan pengamatan Qian melalui demonstrasi yang ia saksikan, bukan rumor tanpa sumber; Yunjin bukan musuh dan Pei bukan rival abadi;
 - akhir Era 2 tidak mengulang seleksi turnamen yang telah ditempatkan pada era berikutnya.
+
+
+## F. Redesain berdasarkan audit prosa Bab 8–54
+
+**Status: urutan revisi disetujui sebagai dasar penyuntingan; prosa lama belum otomatis menjadi versi final.** Bagian A–E di atas tetap menjadi acuan fungsi dramatik, tetapi peta ini sekarang juga menetapkan bagaimana materi prosa aktif diperlakukan. Nomor bab lama hanya penanda lokasi bahan, bukan nomor bab baru.
+
+### 1. Prinsip penyusunan ulang
+
+- Jangan mempertahankan satu bab hanya karena sudah ditulis. Fungsi, konflik, perubahan karakter, dan akibat menjadi ukuran.
+- Gabungkan adegan yang mengajarkan prinsip sama. Jangan mengulang penjelasan observasi, pijakan, jarak, napas, atau keterbatasan tangan kecuali konteks baru mengubah keputusan atau akibatnya.
+- Konflik Xu Cheng harus terjadi sebelum tugas Song Jue. Naskah aktif belum memiliki kekalahan terawasi yang tegas dari Xu; adegan ini wajib ditulis, bukan dianggap sudah terjadi hanya karena Xu pernah muncul.
+- Hilangkan jalur investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili sebagai misi mandiri. Jalur ini tidak memiliki hubungan kausal yang cukup dengan misi Song Jue dan menghabiskan terlalu banyak ruang. Jangan memaksakan hubungan rahasia baru hanya untuk menyelamatkan bahan lama.
+- Misi Song Jue tetap menjadi tugas lapangan pertama dan pusat uji kemampuan. Rangkaian sebab-akibat, komando Fang, kontribusi terbatas Qian, keputusan mundur, penyelamatan oleh regu lanjutan, laporan yang hilang, serta kekecewaan Song tetap dipertahankan.
+- Pertukaran Yunjin tetap berlangsung setelah misi. Namun, bab pemulihan dan latihan harus dipadatkan; setelah tabib mengizinkan, Pei harus benar-benar menguji Qian dalam uji tanding terbatas. Demonstrasi dan latihan jarak tanpa kontak bukan pengganti duel yang dirancang.
+- Jangan memberi tanggal sembuh atau memaksa tangan Qian pulih hanya agar duel terjadi. Jika belum layak, jadwalkan uji tanding pada waktu yang masuk akal dan gunakan adegan lain yang tetap menggerakkan cerita.
+
+### 2. Peta perlakuan terhadap bahan prosa aktif
+
+| Lokasi prosa lama | Bahan/fungsi | Keputusan penyusunan ulang |
+|---|---|---|
+| Bab 8, 10 | Pagi pertama, kebiasaan bekas budak, kehidupan murid luar, Tang Mu | **Pertahankan dan gabungkan.** Pembukaan harus segera memperlihatkan perubahan status melalui tindakan dan relasi, bukan administrasi ulang. |
+| Bab 9, 12 | Pemeriksaan tangan, izin latihan, jarak dan gerak awal | **Pertahankan secara ringkas.** Cedera menjadi batas yang memengaruhi cara belajar; jangan mengulang pemeriksaan dengan hasil sama. |
+| Bab 11, 17, 18, 19 | Pengamatan, evaluasi gerak, catatan, latihan dasar | **Pilih adegan terkuat dan gabungkan.** Sisakan satu keberhasilan observasi, satu kesalahan yang jelas, dan satu konsekuensi praktis. Penjelasan berulang dipotong. |
+| Bab 13 | Kesempatan tugas kecil, bayaran, kepentingan mandiri Qian | **Pertahankan bila terhubung langsung** dengan motivasi menerima tugas lapangan atau kebutuhan sumber daya. Jangan jadikan subplot yang tak berujung. |
+| Bab 14–16 | Napas, sirkulasi qi, latihan, giliran | **Padatkan menjadi satu rangkaian pengajaran.** Pertahankan metode resmi Lingjian dan respons qi yang tidak seragam; belum ada diagnosis Meridian Tiga Arus. |
+| Bab 16–19 dan 35–40 | Perselisihan halaman, pengamatan, pijakan, latihan senjata, evaluasi | **Susun ulang menjadi satu rangkaian perkembangan.** Jangan memecah setiap variasi latihan menjadi bab. Masukkan kekalahan nyata dari Xu Cheng sebelum misi; kekalahan itu belum ada dalam prosa aktif dan harus ditulis sebagai adegan baru. Latihan senjata panjang hanya menjadi uji jarak, bukan kemenangan tambahan. |
+| Bab 20–34 | Peti ketiga, Pos Timbang, Pos Beili, buku kunci, wawancara kantor, papan penanda, insiden pasar | **Hapus sebagai rangkaian investigasi mandiri.** Informasi yang benar-benar diperlukan untuk memahami misi Song Jue boleh dipindahkan sebagai satu laporan singkat atau latar, tetapi nama petugas, wawancara, dan rincian administrasi yang tidak memengaruhi misi tidak dibawa. Insiden pungutan liar di pasar tidak dipertahankan kecuali dapat dilebur tanpa menambah tokoh/konflik baru; fungsi utamanya sudah tercakup dalam laporan pedagang pada misi Song. |
+| Bab 41–43 | Penugasan, petunjuk Pos Batu Lonceng, penyergapan, Song Jue, keputusan mundur | **Pertahankan sebagai tulang punggung misi.** Rapikan informasi agar Qian tidak mengetahui motif/identitas sebelum ada bukti. Komando tetap pada Fang. |
+| Bab 44–46 | Perawatan, pencarian lanjutan, penyelamatan Song, laporan dan akibat | **Pertahankan dan rapatkan.** Pastikan jalur jejak dari laporan Fang/Qian ke regu lanjutan jelas; Song hidup tetapi kecewa; laporan tetap hilang; tidak ada pujian atau hukuman yang menyederhanakan akibat. |
+| Bab 47–48 | Kunjungan Yunjin dan demonstrasi dua prinsip pedang | **Pertahankan.** Ini memperluas dunia dan memberi dasar sah bagi Pei untuk memperhatikan pengamatan Qian. Pei tidak datang karena rumor atau permusuhan. |
+| Bab 49–52 | Pemeriksaan cedera, izin latihan terbatas, pemulihan dan kegiatan murid | **Padatkan menjadi rangkaian pemulihan yang memiliki progres terukur.** Tidak perlu empat bab untuk mengulang batas tangan. Perubahan izin tabib harus spesifik dan tidak menghapus risiko. |
+| Bab 53–54 | Jangkauan senjata, kerangka perubahan sudut, latihan keputusan | **Pilih satu fungsi terbaik dan gabungkan ke uji bela diri.** Qian boleh memahami prinsip, tetapi tidak boleh menguasai senjata lain atau menyebut prototipe sebagai jurus matang. Jangan mengulang penjelasan tiga tahap yang sudah disampaikan. |
+
+### 3. Urutan dramatik baru setelah pemadatan
+
+Urutan ini memakai fungsi adegan, bukan nomor bab:
+
+1. **Masuk ke kehidupan murid luar:** kebiasaan lama Qian, aturan praktis, hubungan awal dengan Tang, pengajaran Han, serta batas telapak kanan. Selesaikan dalam rangkaian singkat yang langsung mengantar ke konflik latihan.
+2. **Batas kemampuan dan konflik Xu:** Qian menunjukkan pengamatan yang berguna tetapi gagal mengendalikan eksekusi. Perselisihan yang memiliki taruhan praktis membawa pada uji tanding terawasi. Xu mengalahkan Qian secara tegas. Tidak ada kemenangan tersembunyi.
+3. **Perkembangan yang dibayar:** Qian mempelajari metode qi Lingjian melalui jalur resmi, mengalami aliran yang tidak seragam tanpa diagnosis, lalu menguji jarak dan perubahan sudut. Latihan terbaik dari bahan lama digabung; prototipe tiga tahap tetap tanpa nama dan belum stabil. Gu mengevaluasi dan mengizinkan tugas terbatas.
+4. **Misi Song Jue:** penugasan, pembacaan petunjuk, serangan, luka dan keputusan mundur, penyelamatan oleh regu lanjutan, laporan yang hilang, serta akibat bagi hubungan Qian–Song dan Qian–Tang. Ini menjadi konflik lapangan utama Era 2.
+5. **Yunjin dan Pei:** kunjungan dan demonstrasi memperlihatkan perbedaan prinsip; pemulihan Qian berlangsung secukupnya; setelah izin tabib memungkinkan, Pei menguji Qian dalam uji tanding terbatas dan mengalahkannya melalui jangkauan/perubahan irama. Simulasi kelompok hanya dipertahankan jika memberi konsekuensi berbeda dan tidak mengulang misi Song.
+6. **Penutup Era 2:** Qian cukup mampu mengikuti tugas terbatas, tetapi belum matang, belum terkenal, belum memiliki teknik khas matang, dan belum bercita-cita menjadi pendekar terkuat. Era 3 dapat membuka kontrak pengawalan Qinghe dengan alasan bayaran, sumber daya, dan pengalaman.
+
+### 4. Syarat kelulusan sebelum Bab berikutnya
+
+- Kekalahan dari Xu Cheng sudah hadir sebagai adegan utuh dengan sebab, koreografi, hasil, dan konsekuensi.
+- Tidak ada lagi investigasi peti ketiga/Pos Beili yang berdiri sendiri.
+- Bab-bab latihan yang tersisa memiliki fungsi berbeda dan menghasilkan perubahan yang diuji dalam konflik.
+- Misi Song Jue tetap logis dan tidak diubah menjadi kemenangan Qian.
+- Uji Pei benar-benar terjadi setelah izin tabib memungkinkan; tidak diganti dengan percakapan atau demonstrasi.
+- Cedera telapak kanan, metode qi Lingjian, larangan menyalin teknik eksklusif, rupa tokoh, kata ganti, dan tingkat kemampuan sesuai Bible.
+- Nomor bab baru ditetapkan setelah pemadatan selesai. Jangan memaksakan target jumlah bab atau mempertahankan nomor lama.
+
+**Keputusan:** naskah aktif Bab 8–54 diperlakukan sebagai bahan draf. Urutan baru di atas menjadi dasar revisi; Bab 55 ditahan sampai rangkaian Era 2 yang sudah ditulis selesai disusun ulang dan diperiksa kesinambungannya.
