@@ -952,3 +952,15 @@ Gunakan [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-tekn
 - [ ] Luo Peng tetap karakter yang sudah muncul dalam latihan kelompok sebelumnya; jangan memberinya kedudukan atau hubungan baru yang belum ditetapkan.
 - [ ] Tidak ada jurus pribadi baru, teknik eksklusif yang ditiru, qi tempur, kemajuan kultivasi, duel, atau promosi.
 - [ ] Tidak dibuat berkas audit baru; pemeriksaan dicatat di dokumen konsistensi yang sudah ada.
+
+## 57. Pemeriksaan tambahan prosa Era 2 — Bab 53
+
+- [ ] Qian mengamati latihan dasar pedang, tombak, dan tongkat dari luar garis latihan; ia tidak ikut menggunakan senjata karena izin tabib belum berubah.
+- [ ] Pengamatan menyoroti jangkauan tombak, waktu penarikan dan perubahan arah, serta keterbatasan tongkat panjang di ruang sempit. Tidak ada klaim bahwa satu jenis senjata selalu unggul.
+- [ ] Qian keliru menyimpulkan bahwa penarikan tombak otomatis membuka kesempatan masuk; ia melihat pemegang tombak masih dapat mengubah arah dan mengoreksi kesimpulannya.
+- [ ] Qian tidak meniru atau menguasai teknik tombak/tongkat, tidak mengetahui nama jurus eksklusif, dan tidak memperoleh kemampuan menggunakan senjata lain.
+- [ ] Han mengajarkan pengamatan ruang, jangkauan, pijakan, dan keputusan pemegang senjata; tidak memberi jalan pintas atau teknik rahasia.
+- [ ] Latihan Qian sendiri tetap tanpa senjata, berupa perubahan pijakan sederhana dan terbatas. Tidak ada lompatan, benturan, atau tumpuan telapak kanan.
+- [ ] Du Heng memeriksa tangan setelah latihan; tidak ada pembengkakan atau nyeri baru, tetapi kekakuan tetap ada. Izin pedang tetap satu rangkaian pendek, tanpa latihan berpasangan atau menerima benturan.
+- [ ] Tidak ada jurus pribadi baru, teknik bernama, qi tempur, kemajuan kultivasi, kemenangan, atau duel.
+- [ ] Kemampuan observasi Qian tetap memiliki batas: ia dapat mengingat gerak, tetapi kesimpulannya bisa salah dan ia belum mampu mengeksekusi gerakan senjata lain.
