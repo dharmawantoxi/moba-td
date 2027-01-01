@@ -256,7 +256,7 @@ Shen Qingyuan adalah tokoh pendekar muda dari klan pedang dalam rancangan turnam
 
 ## 10. Status Roadmap
 
-Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam indeks roadmap. Rancangan lama yang telah dibatalkan atau digantikan tidak disimpan sebagai panduan aktif di Bible. Untuk kesinambungan cerita, gunakan dokumen Era 1 dan Era 2 yang telah disetujui serta pedoman inti dalam dokumen ini.
+Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam indeks roadmap. Rancangan lama yang telah dibatalkan atau digantikan tidak disimpan sebagai panduan aktif di Bible. Untuk kesinambungan cerita, gunakan dokumen Era 1, Era 2, dan Era 3 yang telah disetujui serta pedoman inti dalam dokumen ini.
 
 ## 11. Xie San / Devan
 
