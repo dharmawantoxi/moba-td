@@ -18,6 +18,8 @@ Tubuhnya ramping dan padat karena bertahun-tahun melakukan pekerjaan fisik. Ia b
 
 Ia jarang berbicara tanpa alasan. Saat berhadapan dengan orang lain, ia memperhatikan tangan, pijakan, jarak, dan jalan keluar. Sikap ini berasal dari pengalaman hidup sebagai budak yang harus membaca suasana untuk menghindari hukuman. Ia pragmatis, sulit percaya, dan tidak merasa wajib menolong semua orang. Namun, ia bukan sosok tanpa perasaan.
 
+Luka pada telapak tangan kanannya merupakan batas fisik berkelanjutan yang harus dijaga dalam kesinambungan cerita. Jangan menggambarkannya seolah tidak pernah terluka atau menggunakan tangan kanan tanpa mempertimbangkan dampak luka tersebut. Rincian kondisi dan dampaknya mengikuti perkembangan yang telah ditetapkan dalam cerita; jangan menciptakan penyembuhan total tanpa persetujuan pengguna.
+
 Pada awal cerita ia mengenakan pakaian kerja sederhana yang disediakan untuk budak: kain kasar, warna kusam, dan alas kaki sederhana. Tidak ada dua keping kayu bertuliskan nama orang tua atau benda lain yang mengisyaratkan ingatan keluarga.
 
 ### Chen Qian setelah masuk Daftar Budak Tugas Berisiko
