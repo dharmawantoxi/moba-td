@@ -54,7 +54,7 @@ Kapasitas penyimpanan, kendali, efisiensi, kualitas qi, pengalaman bertarung, te
 
 ---
 
-## 3. Metode Kultivasi Qian Sebelum Dantian Hancur
+## 3. Metode Kultivasi Qian Saat Ini
 
 ### 3.1 Qingfeng Xinfa (清锋心法) — Metode Hati Bilah Jernih
 
@@ -233,7 +233,7 @@ Urutan berikut diselaraskan dengan roadmap yang sudah disetujui. Perkembangan se
 3. **Era 3:** Qian mengembangkan kemampuan menilai strategi, posisi, pola gerak, dan respons melalui pengamatan serta pengalaman. Ia belum menerima pendidikan resmi, belum menguasai teknik pedang, dan belum memiliki kendali qi yang disengaja.
 4. **Era 4:** Qian lulus Uji Calon Murid dan diterima sebagai murid luar setelah status budaknya diselesaikan secara resmi. Ia baru memperoleh akses awal ke metode latihan Lingjian; belum menguasainya. Kesulitan awal mengikuti metode tersebut menjadi petunjuk, bukan pengungkapan struktur meridiannya.
 5. **Era 5:** pendidikan bela diri resmi Qian mulai berjalan. Ia mempelajari dasar ilmu pedang dan metode kultivasi Lingjian. Ketidakcocokan metode standar dengan tubuhnya berkembang sebagai konflik utama, tetapi Qian belum memahami penyebabnya, belum bebas mengubah metode, dan belum menguasai Sirkulasi Tiga Arus.
-6. **Setelah Era 5:** perkembangan Meridian Tiga Arus, teknik pribadi, kemungkinan turnamen, konflik Luo Tian dan Manual Inti, kejatuhan Lingjian, serta kemungkinan kehancuran dantian hanya mengikuti keputusan roadmap yang kelak disetujui. Semua itu bukan urutan atau hasil yang telah dipastikan.
+6. **Setelah Era 5:** perkembangan Meridian Tiga Arus, teknik pribadi, konflik Jianghu yang lebih luas, serta perubahan besar dalam kedudukan Qian hanya mengikuti keputusan roadmap yang kelak disetujui. Tidak ada peristiwa, konflik, atau hasil tertentu yang diasumsikan sebelum dirancang dan disetujui.
 7. **Sirkulasi Tanpa Pusat:** hanya relevan jika roadmap kelak menetapkan dantian Qian hancur permanen. Jangan menjadwalkan metode ini, pelarian, atau pertemuan Xie San berdasarkan nomor era/bab yang belum disetujui.
 
 ## 9. Aturan Penulisan dan Pemeriksaan
