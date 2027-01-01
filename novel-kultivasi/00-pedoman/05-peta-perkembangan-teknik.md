@@ -69,7 +69,7 @@ Batas:
 
 Setelah memperoleh pengalaman lapangan yang cukup, Qian mulai menggabungkan prinsip yang ia pahami ke dalam pola geraknya sendiri.
 
-**Tiga Langkah Pemutus Irama** adalah percobaan pribadi awal, bukan teknik pamungkas. Tiga tahapnya bukan tiga serangan yang selalu dilakukan berurutan:
+**Tiga Langkah Pemutus Irama** adalah konsep kandidat untuk percobaan pribadi awal, bukan teknik pamungkas dan belum menjadi kemampuan Qian pada Era 1–5. Kemunculan serta proses pembentukannya harus ditetapkan dalam roadmap era mendatang. Tiga tahapnya bukan tiga serangan yang selalu dilakukan berurutan:
 1. menguji garis serang, jarak, atau respons lawan;
 2. mengubah sudut, pijakan, atau tempo berdasarkan respons tersebut;
 3. menyerang hanya jika celah yang dibutuhkan benar-benar terbuka.
@@ -128,7 +128,7 @@ Daftar ini bukan urutan wajib. Setiap teknik harus lolos pemeriksaan sumber, fun
 
 | Nama konsep | Prinsip/fungsi yang harus dibuktikan | Status |
 |---|---|---|
-| Tiga Langkah Pemutus Irama | Membaca respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka | Prototipe pribadi awal; belum sempurna |
+| Tiga Langkah Pemutus Irama | Membaca respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka | Konsep kandidat; belum muncul atau dikuasai pada Era 1–5 |
 | Langkah Patah Irama | Perubahan langkah untuk mengacaukan perkiraan tempo atau pijakan lawan | Konsep; perlu dibedakan dari gerak dasar |
 | Pertahanan Alih Arus | Mengalihkan tekanan melalui sudut, pijakan, dan arah benturan | Konsep; bukan kemampuan menyerap semua serangan |
 | Pedang Arus Bersilang | Mengubah lintasan dan garis serang sehingga dua ancaman saling menutup | Konsep teknik lanjutan |
