@@ -64,16 +64,6 @@ Jubah birunya adalah biru paling tua dan paling bersih di sekte, tanpa sulaman p
 
 ---
 
-## 5. Shen Qingyuan — Kandidat Arsip Turnamen
-
-**Pendekar muda klan pedang yang keindahannya adalah bentuk kekuatannya.**
-
-Shen Qingyuan datang dari klan pedang yang memiliki hubungan resmi dengan Sekte Yunjin dan mewakili delegasi Yunjin dalam Turnamen Tujuh Sekte. Ia membawa segala yang dibawa nama klan itu: postur tegak sempurna, langkah yang tidak pernah terburu, dan pedang yang ia bawa seolah dilahirkan untuk tangannya. Usianya sekitar dua puluh tahun di masa Turnamen Tujuh Sekte. Wajahnya jernih dan terang — alis lurus, mata lembut tetapi tajam, kulit bersih karena hidupnya adalah latihan dan kehormatan klan, bukan debu tambang. Rambutnya diikat rapi ke belakang dengan pita kain berwarna pucat; setiap kali ia bergerak, ujung pita itu berkibar dengan rapi, tidak pernah kusut.
-
-Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih daripada lawan-lawannya. Pedangnya adalah pedang klan yang lurus dan berkilau, digenggam dengan dua tangan pada salam pembuka lalu satu tangan saat bertarung. Yang paling membekas dari Shen Qingyuan bukanlah kemampuannya semata, melainkan ketenangannya: ia kalah dari Chen Qian dengan wajah yang berusaha tetap terhormat, dan justru kehormatan yang berusaha ia jaga itulah yang membuat kekalahannya terasa dingin dan jauh. Ia adalah bayangan dari kehidupan yang bisa saja dijalani seorang pendekar muda bila dunia adil — rapi, diakui, dan bersih. Hasil pertandingannya, hubungan dengan Qian, dan nasib akhirnya belum ditetapkan; profil ini hanya dipertahankan sebagai bahan arsip jika Turnamen Tujuh Sekte kelak dipilih.
-
----
-
 ## Tokoh Era 1 yang Baru Ditetapkan
 
 ### Gu Shouyuan
@@ -238,61 +228,6 @@ Perguruan Batu Sela adalah perguruan bela diri kecil di wilayah Qinghe. Pergurua
 ### Manual Warisan Batu Sela
 
 Manual ini memuat teknik telapak dan kuda-kuda eksklusif Perguruan Batu Sela. Duan He pernah mempelajari sebagian teknik secara sah ketika menjadi murid senior, tetapi kemudian mencuri naskah fisik dan menjualnya kepada He Shun. Orang luar tidak otomatis berhak mempelajari atau menggunakan teknik tersebut. Qian hanya melihat gerakan yang tampak dan ilustrasi yang dilelang; ia tidak memperoleh manual atau menyalin tekniknya.
-
-
-## Arsip Kandidat Peserta Turnamen Tujuh Sekte
-
-> Profil berikut berasal dari rancangan turnamen lama. Nama, rupa, afiliasi, dan peran mereka tidak menjamin turnamen akan dipakai atau tokoh-tokoh ini akan muncul. Pilih hanya jika turnamen lolos uji fungsi dalam roadmap.
-
-### Lin Qiaoyin — Paviliun Rantai Luoying
-
-Lin Qiaoyin berusia sekitar 19 tahun, bertubuh ramping dengan bahu lentur, rambut hitam dikepang satu dan diikat kain kelabu. Ada bekas luka tipis di bawah rahang kirinya. Ia berbicara seperlunya dan selalu memeriksa ruang di sekelilingnya sebelum mengangkat senjata. Senjatanya rantai berbobot yang digunakan untuk menjaga jarak, mengubah arah serangan, dan mengganggu pijakan. Ia bukan pengguna kekuatan besar; keunggulannya adalah penguasaan ruang dan kesabaran. Ia mengalahkan lawan dengan memaksa mereka masuk ke jarak yang ia kendalikan. Qian mengalahkannya pada babak pendahuluan dengan memanfaatkan jeda ketika rantai kembali, bukan dengan menangkap rantai atau mempelajari teknik rahasianya.
-
-### Zhao Tuo — Balai Tongkat Beishan
-
-Zhao Tuo berusia sekitar 18 tahun, bertubuh lebar dan berotot, rambut dipotong pendek, dengan buku-buku jari kanan yang menebal akibat latihan. Ia keras dalam bertanding, tetapi mematuhi aturan gelanggang. Tongkat panjangnya digunakan untuk mengunci garis tengah, menekan lawan mundur, dan menguasai batas gelanggang. Ia bukan ahli tenaga dalam tingkat tinggi; kekuatan utamanya adalah pijakan dan jangkauan. Qian mengalahkannya dengan perubahan arah dan pemanfaatan batas arena, tetapi bahu Qian terkena hantaman tongkat.
-
-### Wei Shuang — Gerbang Hanyue
-
-Wei Shuang berusia sekitar 19 tahun, bertubuh sedang dan padat, dengan bekas luka bakar di lengan kanan. Ia membawa dua bilah pendek dan memiliki kebiasaan mengubah irama dari serangan cepat ke jeda mendadak. Sikapnya tenang di luar gelanggang, tetapi sangat teliti ketika bertanding. Ia mengubah pola setelah menyadari Qian membaca ritmenya. Qian menang dengan membatalkan rangkaian serangan yang telah terbaca dan mencari sudut baru; ia tidak menyalin teknik dua bilah Wei.
-
-### Zhou Yiran — Perguruan Batu Sela
-
-Zhou Yiran berusia sekitar 18 tahun, bertubuh pendek dan kokoh, rambutnya diikat pendek, dengan bekas luka lama pada bahu kanan. Ia merupakan murid yang tetap berada di bawah pengajaran pihak Tetua Zhou Kuan setelah perpecahan Batu Sela. Ia mempelajari dasar telapak dan pijakan secara sah dari perguruannya. Gaya bertarungnya mengutamakan kestabilan, tekanan jarak dekat, dan serangan telapak yang diperkuat tenaga dalam. Ia tidak mengungkap seluruh nama atau rangkaian teknik warisan kepada orang luar. Qian menang dengan membaca perubahan pijakan dan mengubah sudut tubuh, bukan dengan meniru teknik Batu Sela.
-
-### Guo Yanchuan — Perguruan Tombak Canghe
-
-Guo Yanchuan berusia sekitar 20 tahun, tinggi dan kurus berotot, kulitnya gelap terbakar matahari, dengan kapalan tebal di telapak kiri. Ia sabar, jarang membuang tenaga, dan tidak terpancing mengejar lawan yang mundur. Tombaknya digunakan untuk menguasai jarak, menutup jalur masuk, dan memaksa lawan menunjukkan arah gerak lebih awal. Ia memahami teknik resmi Canghe yang dipelajari sebagai anggota sah. Qian menang dengan mengubah panjang langkah dan waktu masuk; ia tidak menguasai teknik tombak atau mengetahui rahasia perguruan hanya dari pertandingan.
-
-### Catatan delegasi
-
-Turnamen regional diikuti tujuh delegasi: Sekte Lingjian, Sekte Yunjin, Perguruan Tombak Canghe, Perguruan Batu Sela, Balai Tongkat Beishan, Paviliun Rantai Luoying, dan Gerbang Hanyue. Nama, rupa, usia, watak, kemampuan, serta sumber pengetahuan tokoh di atas menjadi acuan sebelum naskah turnamen ditulis. Peserta lain boleh tetap menjadi tokoh latar selama tidak diberi peran penting atau pengetahuan yang belum ditetapkan.
-
-
-## Tetua Wei Jingshan — Penjaga Manual Inti
-
-Wei Jingshan berusia sekitar 63 tahun, bertubuh kurus dan tegak, dengan alis putih tebal, rambut kelabu yang disanggul rendah, serta bekas luka kecil di pangkal ibu jari kiri. Ia mengenakan jubah abu-abu tua tanpa hiasan mencolok dan membawa papan catatan kayu untuk memeriksa izin serta daftar pengunjung. Gerakannya hemat, suaranya datar, dan ia tidak mudah terpengaruh kedudukan keluarga atau popularitas murid. Sebagai penjaga Manual Inti, ia bertanggung jawab memastikan izin, waktu, bagian naskah, pendamping, dan pengembalian dicatat. Ia bukan pendekar terkuat Lingjian dan tidak memiliki kewenangan mengubah keputusan Pemimpin Sekte atau Dewan Tetua. Dalam salah satu konsep kandidat Era 7, ia tewas ketika memergoki pencurian Manual Inti oleh Luo Tian. Peristiwa, pelaku, dan kematiannya belum menjadi kanon; jika konsep ini dipilih, kematiannya harus memiliki sebab dan konsekuensi yang jelas.
-
-
----
-
-## Kandidat Tokoh untuk Rancangan Pengkhianatan Lingjian (Era 7; belum disetujui)
-
-### Zhao Wenliang — Wakil Pencatat Balai Urusan Dalam
-
-**Lelaki kurus dengan hidung tajam, jari telunjuk bernoda tinta, dan kebiasaan merapikan tepi dokumen sebelum menjawab.**
-
-Zhao Wenliang berusia sekitar 46 tahun. Ia bekerja sebagai wakil pencatat Balai Urusan Dalam dan mengurus salinan daftar akses, laporan inventaris, serta dokumen pemeriksaan aset. Ia tidak memiliki kunci ruang Manual Inti, tidak berwenang memberi izin membaca, dan tidak dapat mengubah catatan utama yang dibuat Wei Jingshan. Ia pernah menutupi penyimpangan inventaris kecil untuk menjaga kedudukannya. Dalam konsep kandidat Era 7, Luo mengetahui hal itu dan memaksanya membantu mengatur laporan pemeriksaan serta mengubah salinan daftar akses. Zhao berharap mendapat perlindungan dan kenaikan jabatan. Ia bukan pendekar dan tidak terlibat langsung dalam pembunuhan Wei; jika rangkaian peristiwa ini dipilih, ia tetap membantu menutupi jejak setelah pembunuhan karena takut keterlibatannya terbongkar.
-
-### Peng Lu — Kepala Regu Patroli Koridor
-
-**Lelaki bertubuh padat dengan lutut kiri kaku, rambut pendek, dan bekas luka tipis di sisi leher.**
-
-Peng Lu berusia sekitar 38 tahun. Ia memimpin satu regu patroli koridor di area dalam Lingjian. Ia mengatur pergantian regu dan pelaporan gangguan, tetapi tidak memegang kunci ruang Manual Inti serta tidak berwenang mengubah izin akses. Ia pernah menerima uang dari pedagang untuk melonggarkan pemeriksaan barang. Dalam konsep kandidat Era 7, Luo memperoleh bukti penyimpangan tersebut dan menekan Peng agar mengalihkan patroli pada malam pemeriksaan. Peng awalnya mengira ia hanya membantu kunjungan tanpa izin dan tidak mengetahui bahwa Luo akan membunuh Wei. Jika rangkaian ini dipilih, setelah pembunuhan terjadi ia berbohong dalam laporan dan menjadi saksi palsu untuk melindungi dirinya sendiri.
-
-### Catatan kesinambungan tokoh
-
-Dalam konsep kandidat ini, Zhao Wenliang dan Peng Lu tidak menguasai seluruh sistem keamanan. Peran mereka terbatas dan berbeda: Zhao memanipulasi dokumen salinan, Peng Lu mengalihkan patroli serta memberikan kesaksian palsu. Keduanya tidak memiliki akses mandiri ke ruang naskah. Luo menjadi pelaku utama pencurian dan pembunuhan dalam versi kandidat ini; Wei Jingshan mengetahui pelanggaran Luo dan dibunuh ketika hendak memanggil penjaga. Seluruh rangkaian ini belum disetujui sebagai kanon.
 
 
 ## Bai Shulan — Tabib Keliling Era 8
