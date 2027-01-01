@@ -56,12 +56,16 @@ Kapasitas penyimpanan, kendali, efisiensi, kualitas qi, pengalaman bertarung, te
 
 ## 3. Metode Kultivasi Qian Sebelum Dantian Hancur
 
-### 3.1 Fondasi Lingjian
+### 3.1 Qingfeng Xinfa (清锋心法) — Metode Hati Bilah Jernih
 
-- Qian mula-mula mempelajari metode kultivasi Lingjian melalui jalur resmi setelah diterima sebagai murid luar.
-- Ia menggunakan metode tersebut karena itulah pengetahuan sah yang tersedia baginya.
-- Struktur Meridian Tiga Arus tidak sepenuhnya cocok dengan pola sirkulasi standar. Gejala ketidakcocokan muncul bertahap dan tidak langsung menjelaskan penyebabnya.
-- Pada tahap ini Qian tidak bebas mengubah metode sesuka hati; ia belum memahami struktur tubuhnya sendiri.
+Qingfeng Xinfa adalah metode kultivasi standar Sekte Lingjian yang diajarkan melalui jalur resmi kepada murid yang memenuhi syarat.
+
+- Prinsip utamanya adalah mengatur napas, menjaga kestabilan sirkulasi qi, dan menyalurkan tenaga secara terukur agar mendukung ketepatan, kecepatan, serta kendali dalam ilmu pedang Lingjian.
+- Metode ini merupakan fondasi pengolahan tenaga dalam, bukan jurus pedang, bukan teknik serangan tersendiri, dan bukan jalan pintas untuk menaikkan tingkat kultivasi.
+- Qian mula-mula mempelajarinya melalui jalur resmi setelah diterima sebagai murid luar karena itulah pengetahuan sah yang tersedia baginya.
+- Struktur Meridian Tiga Arus tidak sepenuhnya cocok dengan pola sirkulasi Qingfeng Xinfa. Gejala ketidakcocokan muncul bertahap dan tidak langsung menjelaskan penyebabnya.
+- Pada tahap awal Qian tidak bebas mengubah metode sesuka hati; ia belum memahami struktur tubuhnya sendiri.
+- Pengajar Lingjian mengajarkan metode sebagaimana diwariskan dan dipakai sekte. Mereka tidak otomatis mengetahui bahwa tubuh Qian memiliki ketidakcocokan khusus.
 
 ### 3.2 Sirkulasi Adaptif
 
