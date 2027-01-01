@@ -81,7 +81,6 @@ Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte uta
 - **Tambang Besi Beishan** — tambang bijih besi milik Sekte Lingjian. Latar geografis milik Sekte Lingjian; tidak terkait dengan masa kecil Qian dalam kanon baru kecuali kelak ditetapkan melalui rancangan tersendiri.
 - **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
 - **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
-- **Turnamen Tujuh Sekte** — rancangan ajang pedang regional antar-sekte di Zhongyuan. Keberadaan, fungsi, waktu, hasil, dan dampaknya terhadap Qian belum diputuskan; kemenangan Qian tidak diasumsikan.
 
 ## 4A. Sekte Lingjian
 
@@ -242,17 +241,9 @@ Lingjian tidak seluruhnya jahat. Ada orang yang korup dan kejam, murid arogan, o
 
 Tetua senior Balai Pengajaran dan anggota Dewan Tetua. Ia berintegritas, tegas, tenang, dan memiliki pengaruh yang cukup untuk menguji serta mengajukan penerimaan murid luar. Ia bukan pemimpin sekte dan tidak dapat memerintah seluruh Lingjian. Ia tidak langsung mengenali atau menguji bakat Qian. Ia pertama kali terlibat karena tanggung jawab Balai Pengajaran atas insiden yang melukai pekerja budak.
 
-**Manual Inti, turnamen, dan konflik internal Lingjian — pilihan plot terbuka**
-
-Manual Inti, hadiah akses, penjagaan naskah, dan penyalahgunaan catatan akses berasal dari rancangan plot lama. Semuanya dapat dipakai kembali hanya jika memiliki fungsi dramatik yang lebih kuat daripada alternatifnya. Jika Manual Inti dipertahankan, isi, kepemilikan, aturan akses, pencatatan, dan akibat penyalahgunaannya harus jelas. Sistem penjagaan yang ketat tidak boleh ditembus oleh satu orang atau satu dokumen tanpa rangkaian bantuan dan bukti yang dapat diuji.
-
 ### Luo Tian
 
 Luo Tian adalah putra Pemimpin Sekte Lingjian dalam rancangan karakter saat ini. Kedudukannya dapat memberi akses, harapan, tekanan keluarga, dan konflik kepentingan, tetapi tidak otomatis menjadikannya antagonis utama. Jika ia dipertahankan sebagai lawan besar Qian, motivasinya harus melampaui kecemburuan: ia memerlukan pandangan tentang warisan, hak, kedudukan, dan kekuasaan; pilihan yang ia buat harus memiliki kesempatan, batas, sekutu, risiko, dan akibat. Ia tidak boleh mengawasi Qian sejak awal tanpa alasan atau melakukan pengkhianatan besar hanya karena Qian mendapat hadiah.
-
-### Shen Qingyuan
-
-Shen Qingyuan adalah tokoh pendekar muda dari klan pedang dalam rancangan turnamen lama. Peran, hubungan dengan Qian, hasil pertemuan, dan nasibnya belum ditetapkan. Jangan menulis kemenangan final Qian atau menjadikannya rival abadi sebelum fungsi tokoh tersebut lolos uji roadmap.
 
 ## 10. Status Roadmap
 
