@@ -17,7 +17,7 @@ Qian tidak ikut untuk menyelesaikan konflik. Tujuan pribadinya adalah mengumpulk
 
 ### Wilayah Tiga Lintasan
 
-Wilayah penghubung kota dagang dan perguruan persilatan, dengan jalan pegunungan, jalur sungai, kota persinggahan, serta pos pengawalan. Nilai wilayah ini terletak pada jaringan pengawalan dan informasi yang menghubungkan banyak kelompok Jianghu.
+Wilayah penghubung kota dagang dan perguruan persilatan, berpusat di Kota Qiaoling dan terhubung oleh Lintasan Sungai, Lintasan Pegunungan, serta Lintasan Lembah. Pos Celah Batu Ganda mengawasi salah satu jalur pegunungan penting. Nilai wilayah ini terletak pada jaringan pengawalan dan informasi yang menghubungkan banyak kelompok Jianghu.
 
 ### Empat kekuatan
 
@@ -30,7 +30,7 @@ Tidak ada kelompok yang sepenuhnya baik atau jahat. Aliansi dapat berubah sesuai
 
 ### Pemicu
 
-Pemimpin Panji Kelabu menghilang setelah sebuah perjalanan pengawalan berakhir dengan kegagalan. Tidak jelas apakah ia tewas, ditangkap, melarikan diri, atau sengaja menghilang. Tiga kepala cabang mengemukakan versi perintah terakhir yang berbeda dan menolak tunduk satu sama lain.
+Pemimpin Panji Kelabu menghilang setelah sebuah perjalanan pengawalan berakhir dengan kegagalan. Tidak jelas apakah ia tewas, ditangkap, melarikan diri, atau sengaja menghilang. Duan Shiguang, Cao Bingshan, dan Lu Wenzhao mengemukakan versi perintah terakhir yang berbeda dan menolak tunduk satu sama lain.
 
 Perpecahan mengacaukan kontrak, pengawalan, dan kendali pos. Pengiriman senjata Lingjian terkena dampaknya. Balai Gerbang Besi memanfaatkan kekosongan itu untuk memperluas pengaruh.
 
@@ -111,7 +111,7 @@ Kecurigaan meningkat dan kelompok pesaing berusaha menghentikan pertemuan anggot
 
 #### Bab 69 — Gerbang Besi Menutup Jalan
 
-Balai Gerbang Besi mengambil alih sebuah pos pegunungan dan menawarkan perlindungan kepada pedagang dengan syarat pengawal yang lewat menerima aturan serta pungutan mereka. Kepala cabang Panji Kelabu menolak. Bentrokan terjadi; Gerbang Besi menggunakan senjata berat dan tekanan langsung, sementara Panji Kelabu mengandalkan gerakan berpindah dan kerja sama. Lingjian mulai mempertimbangkan perubahan jalur pengiriman. Qian melihat bahwa penguasaan pos menentukan siapa yang boleh lewat dan kelompok mana yang mendapat pekerjaan.
+Balai Gerbang Besi mengambil alih Pos Celah Batu Ganda dan menawarkan perlindungan kepada pedagang dengan syarat pengawal yang lewat menerima aturan serta pungutan mereka. Kepala cabang Panji Kelabu menolak. Bentrokan terjadi; Gerbang Besi menggunakan senjata berat dan tekanan langsung, sementara Panji Kelabu mengandalkan gerakan berpindah dan kerja sama. Lingjian mulai mempertimbangkan perubahan jalur pengiriman. Qian melihat bahwa penguasaan pos menentukan siapa yang boleh lewat dan kelompok mana yang mendapat pekerjaan.
 
 **Fungsi:** memperluas konflik menjadi perebutan kekuasaan regional.
 
@@ -123,7 +123,7 @@ Seorang kepala cabang Panji Kelabu mendekati Qian melalui perantara dan menawark
 
 #### Bab 71 — Pos yang Diperebutkan
 
-Balai Gerbang Besi menyerang pos lain yang dipertahankan Panji Kelabu. Petarung Gerbang Besi maju dengan senjata berat, sementara pengawal Panji Kelabu memecah susunan dan menyerang sisi terbuka. Qian bersama anggota Lingjian menjaga jalur pengiriman dan ikut mempertahankan jalan keluar. Ia terdesak oleh penyerang yang lebih kuat dan memilih mundur bersama rombongan saat pertahanan runtuh. Beberapa anggota Panji Kelabu tertinggal dan ditangkap.
+Balai Gerbang Besi menyerang pos pengawalan lain yang dipertahankan Panji Kelabu di sekitar jalur perdagangan. Petarung Gerbang Besi maju dengan senjata berat, sementara pengawal Panji Kelabu memecah susunan dan menyerang sisi terbuka. Qian bersama anggota Lingjian menjaga jalur pengiriman dan ikut mempertahankan jalan keluar. Ia terdesak oleh penyerang yang lebih kuat dan memilih mundur bersama rombongan saat pertahanan runtuh. Beberapa anggota Panji Kelabu tertinggal dan ditangkap.
 
 **Fungsi:** menguji batas bela diri Qian dan memperlihatkan harga keputusan mundur.
 
@@ -141,7 +141,7 @@ Qian melihat kepentingan Persekutuan Dagang Lonceng Perunggu, satu kepala cabang
 
 #### Bab 74 — Harga dari Sebuah Kesepakatan
 
-Salah satu pihak menemukan bahwa informasi yang diterimanya juga diketahui pesaing. Ia menghubungkan perantara dan waktu penyampaian kabar, lalu kehilangan kepercayaan kepada Qian. Perantara menarik tawaran keuntungan dan menuntut sebagian uang kembali. Seorang petarung Gerbang Besi juga mencari pembocor rencana jalur alternatif dan mencurigai Qian. Qian dicegat, terpaksa bertarung untuk membuka jalan keluar, dan berhasil lolos dengan cedera yang mengganggu geraknya. Ia kehilangan sebagian keuntungan dan memperoleh musuh yang lebih kuat.
+Salah satu pihak menemukan bahwa informasi yang diterimanya juga diketahui pesaing. Ia menghubungkan perantara dan waktu penyampaian kabar, lalu kehilangan kepercayaan kepada Qian. Perantara menarik tawaran keuntungan dan menuntut sebagian uang kembali. Zhai Kuang, petarung lapangan Gerbang Besi, juga mencari pembocor rencana jalur alternatif dan mencurigai Qian. Qian dicegat Zhai Kuang, terpaksa bertarung untuk membuka jalan keluar, dan berhasil melukai lengan lawannya secara ringan sebelum lolos dengan cedera yang mengganggu geraknya. Qian tidak mengalahkan Zhai Kuang. Ia kehilangan sebagian keuntungan dan memperoleh musuh yang lebih kuat.
 
 **Fungsi:** membuat kesalahan perhitungan Qian memiliki harga berupa uang, keselamatan, dan kepercayaan.
 
@@ -161,7 +161,7 @@ Pengiriman senjata Lingjian bergerak melewati wilayah tanpa satu jaringan pengaw
 
 #### Bab 77 — Jalan yang Terpecah
 
-Panji Kelabu resmi terpecah menjadi kelompok independen. Gerbang Besi memperluas pengaruh di beberapa pos, tetapi gagal menguasai seluruh jaringan. Persekutuan Dagang Lonceng Perunggu mempertahankan kebebasan dengan membagi hubungan dagang. Nasib pemimpin Panji Kelabu tetap tidak diketahui; tidak ada bukti yang memastikan apakah ia hidup, ditahan, atau sengaja menghilang. Qian menerima sebagian keuntungan yang dijanjikan, tetapi kerugian dan kesepakatan yang gagal membuat hasil akhirnya sedang. Ia memiliki modal pribadi dan satu hubungan dagang yang mungkin berguna. Seorang petarung Gerbang Besi mengetahui keterlibatannya dan mengingat namanya. Qian kembali ke Lingjian sebagai murid luar tanpa gelar atau ketenaran, membawa pengalaman pertarungan kelompok dan pemahaman bahwa informasi dapat mengubah pilihan orang tetapi tidak menjamin keselamatan pemiliknya.
+Panji Kelabu resmi terpecah menjadi kelompok independen. Gerbang Besi memperluas pengaruh di beberapa pos, tetapi gagal menguasai seluruh jaringan. Persekutuan Dagang Lonceng Perunggu mempertahankan kebebasan dengan membagi hubungan dagang. Nasib pemimpin Panji Kelabu tetap tidak diketahui; tidak ada bukti yang memastikan apakah ia hidup, ditahan, atau sengaja menghilang. Qian menerima sebagian keuntungan yang dijanjikan, tetapi kerugian dan kesepakatan yang gagal membuat hasil akhirnya sedang. Ia memiliki modal pribadi dan satu hubungan dagang yang mungkin berguna. Zhai Kuang mengetahui keterlibatannya dan mengingat wajah serta namanya. Qian kembali ke Lingjian sebagai murid luar tanpa gelar atau ketenaran, membawa pengalaman pertarungan kelompok dan pemahaman bahwa informasi dapat mengubah pilihan orang tetapi tidak menjamin keselamatan pemiliknya.
 
 **Fungsi:** menutup konflik dengan perubahan kekuasaan, keuntungan terbatas, hubungan baru, dan musuh untuk perjalanan berikutnya.
 
@@ -183,14 +183,43 @@ Batas yang wajib dijaga:
 6. Musuh dari Gerbang Besi tidak boleh menjadi pengejar tanpa batas atau lawan setara secara mendadak.
 7. Qian tetap antihero yang bertindak berdasarkan tujuan dan perhitungan, bukan kejam tanpa alasan.
 
-## 8. Hal yang masih terbuka
+## 8. Fondasi tokoh dan wilayah yang telah dikunci
+
+### Tiga kepala cabang Panji Kelabu
+
+Ketiga kepala cabang memiliki pandangan berbeda tentang cara mempertahankan jaringan setelah pemimpin Panji Kelabu menghilang. Mereka bukan tokoh yang berebut kekuasaan semata; keputusan mereka didorong oleh kepentingan dan penilaian berbeda atas keadaan perkumpulan.
+
+1. **Duan Shiguang — kepala cabang independen.** Berusia sekitar 46 tahun, bertubuh sedang dengan bahu lebar dan rambut mulai beruban di pelipis. Ia tenang, keras kepala, dan sulit percaya kepada pihak luar. Ia ingin mempertahankan kemandirian cabangnya dan menolak tunduk kepada Balai Gerbang Besi, tetapi tidak berambisi menjadi pemimpin seluruh Panji Kelabu. Ia bersedia bekerja sama selama kendali cabangnya tidak dirampas.
+2. **Cao Bingshan — kepala cabang yang bersedia bekerja sama dengan Gerbang Besi.** Berusia sekitar 51 tahun, bertubuh besar dan kokoh, berleher tebal dengan janggut pendek. Ia praktis dan penuh perhitungan. Ia menilai Panji Kelabu terlalu lemah untuk bertahan sendiri, sehingga menerima perlindungan Gerbang Besi demi mempertahankan anggota dan pekerjaan. Ia memandang kerja sama itu sebagai transaksi, bukan kesetiaan mutlak.
+3. **Lu Wenzhao — kepala cabang penjaga hubungan dagang.** Berusia sekitar 43 tahun, bertubuh ramping dengan wajah panjang dan rambut tersisir rapi. Ia pandai berbicara dan membaca kepentingan orang. Ia mengutamakan kontrak dagang serta penyebaran pekerjaan kepada kelompok pengawal lain, dan menghindari konflik terbuka. Ia bukan pihak netral tanpa kepentingan; ia akan menjauh dari pihak yang dianggap terlalu berisiko.
+
+Hubungan mereka:
+- Duan menganggap Cao menggadaikan kebebasan Panji Kelabu.
+- Cao menganggap Duan mempertaruhkan keselamatan anggota demi harga diri.
+- Lu menganggap keduanya mengabaikan kelangsungan hidup anggota karena terlalu terpaku pada pendirian masing-masing.
+
+Tidak satu pun dari mereka sepenuhnya benar atau sepenuhnya salah. Perbedaan kepentingan ini membuat perpecahan tidak dapat diselesaikan hanya dengan menemukan pemimpin baru.
+
+### Petarung Balai Gerbang Besi
+
+**Zhai Kuang** adalah petarung lapangan Balai Gerbang Besi berusia sekitar 38 tahun. Tubuhnya kekar, wajahnya kasar, dan terdapat bekas luka melintang di pipi kiri. Ia bukan pemimpin balai atau pendekar terkuatnya. Tugasnya mengamankan operasi perebutan pos dan mencari pihak yang membocorkan informasi. Ia disiplin, tidak banyak bicara, dan menganggap kegagalan tugas sebagai persoalan reputasi.
+
+Dalam Bab 74, Zhai Kuang mencurigai Qian sebagai salah satu sumber kebocoran berdasarkan hubungan waktu dan peredaran informasi. Saat mencegat Qian, ia terlibat pertarungan yang memaksa Qian membuka jalan keluar. Qian berhasil melukai lengan Zhai secara ringan dan melarikan diri, tetapi tidak mengalahkannya. Zhai mengingat wajah Qian dan menganggapnya pengganggu yang mempermalukannya dalam tugas. Kecurigaan itu menjadi alasan personal untuk mengawasi atau mencari Qian bila kesempatan dan kepentingan tugas memungkinkan, bukan alasan untuk mengejar Qian tanpa batas.
+
+### Kota dan jalur Wilayah Tiga Lintasan
+
+1. **Kota Qiaoling** adalah kota perdagangan di pertemuan jalur sungai dan jalan pegunungan. Kota ini memiliki penginapan besar, pasar senjata, gudang dagang, dan tempat persinggahan rombongan. Kota Qiaoling menjadi pusat kegiatan Persekutuan Dagang Lonceng Perunggu di wilayah tersebut.
+2. **Pos Celah Batu Ganda** adalah pos pertahanan di jalur pegunungan yang menghubungkan Kota Qiaoling dengan wilayah perdagangan di sebelah barat. Dua jalur sempitnya dipisahkan tonjolan batu besar. Penguasaan pos memungkinkan suatu kelompok mengawasi pergerakan rombongan dan membatasi akses pengawalan.
+3. **Jalan Tiga Lintasan** mencakup tiga jalur utama: Lintasan Sungai untuk perdagangan barang dan perahu; Lintasan Pegunungan untuk pengiriman senjata dan barang bernilai tinggi; serta Lintasan Lembah sebagai jalur alternatif yang lebih panjang dan berbahaya. Penguasaan satu jalur tidak otomatis memberi kendali atas dua jalur lainnya.
+
+Nama dan fungsi ini menjadi acuan geografis Era 6. Pos lain yang muncul dalam bab dapat diberi nama saat penulisan prosa selama tidak bertentangan dengan peta wilayah tersebut.
+
+## 9. Hal yang masih terbuka
 
 Detail berikut belum dikunci dan dapat dikembangkan saat penulisan:
-- Nama ketiga kepala cabang Panji Kelabu.
-- Identitas perantara Persekutuan Dagang Lonceng Perunggu.
-- Identitas petarung Balai Gerbang Besi yang menjadi musuh Qian.
-- Nama kota dan pos di Wilayah Tiga Lintasan.
+- Identitas dan nama perantara Persekutuan Dagang Lonceng Perunggu.
 - Rincian senjata dan susunan kelompok dalam setiap bentrokan.
 - Besaran keuntungan Qian dan bentuk pembayarannya.
+- Nominal kerugian, pengembalian uang, serta pembagian hasil transaksi.
 
-**Gerbang persetujuan:** rancangan Era 6 dan seluruh garis besar Bab 64–77 telah disetujui pengguna. Prosa belum dimulai; tahap berikutnya mengikuti roadmap keseluruhan dan audit lintas era.
+**Gerbang persetujuan:** rancangan Era 6, seluruh garis besar Bab 64–77, serta fondasi tiga kepala cabang Panji Kelabu, petarung Zhai Kuang, dan geografi utama Wilayah Tiga Lintasan telah disetujui pengguna. Prosa belum dimulai; tahap berikutnya mengikuti roadmap keseluruhan dan audit lintas era.
