@@ -252,7 +252,7 @@ Urutan berikut diselaraskan dengan roadmap yang sudah disetujui. Perkembangan se
 
 ## 10. Peta Perkembangan Teknik per Era
 
-Urutan kemunculan, sumber pengetahuan, prototipe, kegagalan, revisi, syarat kultivasi, dan bentuk matang setiap teknik diatur dalam [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md). Dokumen itu menjadi acuan saat menentukan kapan teknik diperkenalkan dan kapan boleh digunakan. Rancangan Era 4 dan detail teknik Turnamen Era 5 tetap mengikuti status outline masing-masing; jangan menganggap nomor bab teknik sebagai kanon sebelum outline terkait disetujui.
+Urutan kemunculan, sumber pengetahuan, prototipe, kegagalan, revisi, syarat kultivasi, dan bentuk matang setiap teknik diatur dalam [Peta Perkembangan Teknik Chen Qian per Era](./05-peta-perkembangan-teknik.md). Dokumen itu menjadi acuan saat menentukan kapan teknik diperkenalkan dan kapan boleh digunakan. Urutan kemunculan, sumber pengetahuan, prototipe, kegagalan, revisi, syarat kultivasi, dan bentuk matang setiap teknik harus mengikuti roadmap era yang telah disetujui; jangan menganggap nomor bab teknik sebagai kanon sebelum outline terkait disetujui.
 
 
 ### 4.7 Gerbang Uji Adegan
