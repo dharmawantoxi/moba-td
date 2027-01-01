@@ -23,8 +23,9 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 | 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan era dan garis besar Bab 30–41 final dan disetujui |
 | 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan era dan garis besar Bab 42–53 final dan disetujui |
 | 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan era dan garis besar Bab 54–63 disetujui |
+| 6 | Harga Sebuah Kepercayaan | [Era 6](./era-06-harga-sebuah-kepercayaan.md) | Rancangan era dan garis besar Bab 64–77 disetujui |
 
-Era 5 telah disetujui dan memiliki dokumen roadmap tersendiri. Jumlah era setelah Era 5 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+Era 5 dan Era 6 telah disetujui dan masing-masing memiliki dokumen roadmap tersendiri. Jumlah era setelah Era 6 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
 
 ## Standar isi setiap dokumen era
 
