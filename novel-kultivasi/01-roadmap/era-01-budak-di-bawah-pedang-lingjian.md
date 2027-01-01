@@ -208,10 +208,6 @@ Ia tidak dapat:
 - Tidak ada pengenalan Meridian Tiga Arus, Sirkulasi Tiga Arus, atau sistem pascadantian.
 - Pedang tetap menjadi senjata utama yang kelak dipelajari melalui jalur yang sah; pada akhir Era 1 ia belum menjadi murid atau pendekar pedang.
 
-### Kondisi fisik dan cedera
-
-Qian tidak memulai cerita dengan luka permanen pada telapak tangan atau cacat fisik yang wajib membatasi perkembangan bela dirinya. Ia tetap dapat mengalami cedera selama Era 1 apabila timbul secara wajar dari konflik, tetapi cedera tersebut bukan atribut tetap yang dipaksakan ke dalam konsep karakter. Jika cedera terjadi, dampak dan pemulihannya mengikuti kebutuhan dramatik serta kaidah pengobatan fantasi dunia ini. Jangan menciptakan cedera hanya untuk memberi Qian kelemahan tambahan.
-
 ## 8. Klimaks, harga, dan jembatan
 
 ### Klimaks
@@ -382,4 +378,4 @@ Bab berakhir ketika kelompok mulai bergerak memasuki wilayah tugas dan Qian meny
 - Bab 14 memperlihatkan permintaan tenaga berisiko muncul ketika pemeriksaan masih berjalan, lalu Ma mengusulkan Qian dan Balai Urusan Dalam memproses penempatannya.
 - Bab 15 membawa Qian bersama kelompok tugas hingga penugasan mulai bergerak; ia tetap budak, belum mengikuti Uji Calon Murid, dan belum memperoleh status atau hak murid.
 
-**Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Tidak ada luka permanen telapak tangan yang diwajibkan. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
+**Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
