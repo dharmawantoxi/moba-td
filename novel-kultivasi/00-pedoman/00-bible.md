@@ -306,7 +306,6 @@ Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam in
 - Dunia harus terasa luas dan ajaib: sekte besar, pendekar legendaris, wilayah berbahaya, harta langka, teknik terlarang, dan misteri dunia menjadi bagian penting perjalanan.
 - Chen Qian tidak boleh dibatasi pada kemampuan manusia biasa demi kesan realistis. Potensinya dapat berkembang luar biasa, tetapi tetap memiliki tahapan, harga, risiko, dan kesinambungan.
 - Konsekuensi fisik dan kehilangan tetap penting, tetapi tidak boleh menjadi alasan untuk mengerdilkan fantasi. Luka membatasi tindakan sesuai kondisi aktualnya; luka bukan larangan permanen untuk menghadirkan pertarungan dan keajaiban.
-- Qian tidak memiliki luka permanen pada telapak tangan kanan sebagai batas fisik bawaan atau atribut karakter yang wajib dipertahankan. Cedera yang dialaminya harus muncul dari peristiwa konkret dan kebutuhan dramatik, bukan dipaksakan demi memberi kelemahan tambahan. Cedera tetap memiliki konsekuensi sesuai kondisi aktualnya, sementara pemulihan mengikuti kaidah pengobatan fantasi dunia ini; jangan biarkan realisme mengerdilkan fantasi.
 - Setiap bab harus mempertahankan rasa takjub khas martial arts fantasy. Jangan mengganti inti cerita dengan administrasi, rutinitas, atau realisme sehari-hari.
 
 
