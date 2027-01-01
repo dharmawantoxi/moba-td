@@ -178,7 +178,7 @@ Gao boleh menggunakan teknik tombak Canghe yang dahulu ia pelajari secara sah. S
 
 Qiao memakai jubah pedagang berwarna biru kelabu yang tampak sederhana, tetapi selalu membawa buku catatan kecil berisi jadwal patroli, nama penjaga pos, peta jalur alternatif, dan harga pungutan. Ia berbicara sopan, menghindari pertarungan langsung, dan lebih suka membuat dua pihak saling membutuhkan daripada memihak salah satu. Ia menjadi perantara informasi penjagaan dan rute di wilayah Changfeng.
 
-Qiao menjual jadwal patroli dan rute pemeriksaan kepada pihak yang membayar, lalu mengambil keuntungan dari perselisihan Canghe dengan Panji Retak. Ia tidak menciptakan perpecahan kedua pihak dan tidak mengendalikan mereka; ia memperbesar konflik demi keuntungan. Setelah bukti catatannya diserahkan kepada pejabat wilayah, ia ditahan. Ia bukan anggota organisasi rahasia besar dan tidak mengetahui urusan Luo Tian, Lingjian, atau Turnamen Tujuh Sekte.
+Qiao menjual jadwal patroli dan rute pemeriksaan kepada pihak yang membayar, lalu mengambil keuntungan dari perselisihan Canghe dengan Panji Retak. Ia tidak menciptakan perpecahan kedua pihak dan tidak mengendalikan mereka; ia memperbesar konflik demi keuntungan. Setelah bukti catatannya diserahkan kepada pejabat wilayah, ia ditahan. Ia bukan anggota organisasi rahasia besar dan tidak mengetahui urusan Luo Tian, Lingjian.
 
 ### Perguruan Tombak Canghe
 
