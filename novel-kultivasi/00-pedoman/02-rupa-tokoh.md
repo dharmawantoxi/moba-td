@@ -230,7 +230,7 @@ Perguruan Batu Sela adalah perguruan bela diri kecil di wilayah Qinghe. Pergurua
 Manual ini memuat teknik telapak dan kuda-kuda eksklusif Perguruan Batu Sela. Duan He pernah mempelajari sebagian teknik secara sah ketika menjadi murid senior, tetapi kemudian mencuri naskah fisik dan menjualnya kepada He Shun. Orang luar tidak otomatis berhak mempelajari atau menggunakan teknik tersebut. Qian hanya melihat gerakan yang tampak dan ilustrasi yang dilelang; ia tidak memperoleh manual atau menyalin tekniknya.
 
 
-## Bai Shulan — Tabib Keliling Era 8
+## Bai Shulan — Tabib Keliling
 
 **Perempuan berusia sekitar lima puluh tahun, bertubuh pendek dan kuat, rambut kelabu disanggul rendah, serta bekas luka bakar di lengan kiri.**
 
