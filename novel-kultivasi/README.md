@@ -19,13 +19,13 @@ Pusat kerja perencanaan novel. **Tahap aktif: menyusun garis besar bab untuk era
 
 ## Status kerja
 
-- Seluruh prosa lama telah dihapus dari `03-naskah/`.
+- Seluruh prosa lama telah dihapus dari `03-naskah/`; folder tersebut tetap kosong selama tahap perencanaan.
 - Roadmap tunggal lama telah digantikan oleh indeks dan dokumen era terpisah.
-- [Era 1 — Budak di Bawah Pedang Lingjian](01-roadmap/era-01-budak-di-bawah-pedang-lingjian.md) telah disetujui pada tingkat rancangan era; garis besar 15 bab masih dalam pembahasan dan revisi.
-- Era-era berikutnya belum dirancang dalam dokumen tersendiri. Daftar dan jumlah era tetap terbuka; kandidat historis tidak otomatis menjadi struktur final.
-- Garis besar bab hanya disusun untuk era yang telah disetujui. Era 1 sedang dibahas; era berikutnya belum dirancang.
+- Rancangan era dan garis besar bab Era 1–6 telah disetujui dan tercatat dalam indeks roadmap.
+- Tahap aktif berikutnya adalah merancang arsitektur Era 7. Belum ada dokumen Era 7 yang disetujui atau garis besar bab Era 7 yang boleh disusun.
+- Kandidat plot dan profil tokoh untuk era mendatang tetap bahan pertimbangan, bukan kanon otomatis. Jumlah era dan panjang setiap era tetap terbuka.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
-- Tidak ada penulisan prosa sampai seluruh rancangan era dan garis besar bab selesai dievaluasi serta disetujui.
+- Prosa belum boleh ditulis sampai seluruh rancangan era dan garis besar bab selesai dievaluasi serta disetujui.
 
 ## Urutan kerja wajib
 
