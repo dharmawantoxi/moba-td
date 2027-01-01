@@ -129,7 +129,7 @@ Qian dapat gagal, mundur akibat cedera, atau tidak memperoleh kemampuan baru sel
 
 ### 4.5 Sumber Pengetahuan
 
-- Pengalaman metode Lingjian dan Sirkulasi Tiga Arus sebelum dantian hancur.
+- Pengalaman metode Lingjian dan, jika kelak telah berkembang, Sirkulasi Tiga Arus.
 - Petunjuk napas xianxia terdegradasi dari Xie San/Devan; bukan manual lengkap.
 - Pemeriksaan tabib dan ahli meridian; mereka dapat mengamati kondisi tubuh, bukan otomatis memahami struktur langka Qian.
 - Catatan atau bagan meridian yang tidak lengkap.
