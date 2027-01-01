@@ -256,7 +256,7 @@ Shen Qingyuan adalah tokoh pendekar muda dari klan pedang dalam rancangan turnam
 
 ## 10. Status Roadmap
 
-Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam indeks roadmap. Rancangan lama yang telah dibatalkan atau digantikan tidak disimpan sebagai panduan aktif di Bible. Untuk kesinambungan cerita, gunakan dokumen Era 1, Era 2, dan Era 3 yang telah disetujui serta pedoman inti dalam dokumen ini.
+Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam indeks roadmap. Saat ini rancangan era dan garis besar bab Era 1–6 telah disetujui; tahap berikutnya adalah merancang arsitektur Era 7. Rancangan lama yang telah dibatalkan atau digantikan tidak otomatis menjadi panduan aktif. Untuk kesinambungan cerita, gunakan dokumen Era 1–6 yang telah disetujui serta pedoman inti dalam dokumen ini. Kandidat plot dan profil tokoh untuk era mendatang tetap harus diuji dan disetujui melalui proses roadmap.
 
 ## 11. Xie San / Devan
 
@@ -306,7 +306,7 @@ Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam in
 - Dunia harus terasa luas dan ajaib: sekte besar, pendekar legendaris, wilayah berbahaya, harta langka, teknik terlarang, dan misteri dunia menjadi bagian penting perjalanan.
 - Chen Qian tidak boleh dibatasi pada kemampuan manusia biasa demi kesan realistis. Potensinya dapat berkembang luar biasa, tetapi tetap memiliki tahapan, harga, risiko, dan kesinambungan.
 - Konsekuensi fisik dan kehilangan tetap penting, tetapi tidak boleh menjadi alasan untuk mengerdilkan fantasi. Luka membatasi tindakan sesuai kondisi aktualnya; luka bukan larangan permanen untuk menghadirkan pertarungan dan keajaiban.
-- Qian tidak memiliki luka permanen pada telapak tangan kanan sebagai batas fisik bawaan atau atribut karakter yang wajib dipertahankan. Cedera yang dialaminya harus muncul dari peristiwa konkret dan kebutuhan dramatik, bukan dipaksakan demi memberi kelemahan tambahan. Cedera tetap memiliki konsekuensi sesuai kondisi aktualnya, sementara pemulihan mengikuti kaidah pengobatan fantasi dunia ini; jangan biarkan realisme mengerdilkan fantasi.
+- Qian memiliki luka pada telapak tangan kanan yang harus tetap dipertahankan sebagai batas fisiknya. Jangan menghapus, mengabaikan, atau menyembuhkannya sepenuhnya tanpa persetujuan pengguna. Dampaknya terhadap genggaman, penggunaan senjata, daya tahan, atau gerakan harus tampak sesuai kondisi luka yang telah ditetapkan. Pemulihan mengikuti kaidah tabib dan pengobatan fantasi dunia ini; jangan biarkan realisme mengerdilkan fantasi.
 - Setiap bab harus mempertahankan rasa takjub khas martial arts fantasy. Jangan mengganti inti cerita dengan administrasi, rutinitas, atau realisme sehari-hari.
 
 
