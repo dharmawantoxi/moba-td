@@ -1,7 +1,7 @@
 # Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Status: RANCANGAN ERA DISETUJUI PENGGUNA; GARIS BESAR BAB DALAM PEMBAHASAN.**
-> Dokumen ini memuat rancangan Era 1 yang telah disetujui dan garis besar bab yang sedang dibahas. Garis besar bab belum menjadi dasar penulisan prosa sampai disetujui pengguna dan seluruh gerbang produksi terpenuhi.
+> **Status: FINAL — RANCANGAN ERA DAN GARIS BESAR BAB 1–15 TELAH DISETUJUI PENGGUNA.**
+> Dokumen ini menjadi acuan aktif Era 1. Rancangan dan garis besar bab tidak boleh diubah tanpa permintaan atau persetujuan baru dari pengguna. Persetujuan Era 1 tidak berarti prosa boleh dimulai sebelum seluruh roadmap dan garis besar bab novel selesai serta disetujui.
 
 ## 1. Keputusan desain utama
 
@@ -246,36 +246,23 @@ Kesempatan mengikuti Uji Calon Murid hanya boleh muncul setelah beberapa penugas
 - Jangan mengulang penderitaan yang sama tanpa perubahan taruhan.
 - Jangan mengubah Era 1 menjadi reformasi perbudakan atau konflik besar seluruh sekte.
 
-## 10. Hal yang masih terbuka untuk keputusan pengguna
+## 10. Status Keputusan Era 1
 
-1. Apakah insiden demonstrasi tebasan dengan budak sebagai operator sasaran cukup kuat dan berkesan sebagai pemicu utama?
-2. Apakah konsekuensi Ma berupa pencopotan kendali lokal sudah terasa cukup, atau perlu bentuk lain yang tetap sesuai batas jabatannya?
-3. Apakah keretakan Qian–Deng pada akhir era sudah seimbang, atau terlalu keras untuk hubungan yang baru tumbuh?
-4. Apakah mekanisme Daftar Budak Tugas Berisiko dan Uji Calon Murid sudah masuk akal sebagai bagian struktur Lingjian?
-5. Apakah penempatan Qian ke kelompok tugas pada akhir Era 1 terasa sebagai perkembangan yang kuat, bukan sekadar memindahkan penderitaan?
-6. Apakah benturan singkat dengan murid luar dan keterlibatan Han menambah nilai, atau justru membuat rangkaian terlalu padat?
+Seluruh pertanyaan desain yang sebelumnya dicatat sebagai bahan pembahasan telah diselesaikan melalui revisi dan persetujuan pengguna. Tidak ada keputusan cerita Era 1 yang masih menunggu persetujuan.
 
-## 11. Gerbang persetujuan Era 1
+Enam pokok yang dahulu tercatat sebagai pertanyaan—pemicu demonstrasi, konsekuensi bagi Ma, keretakan Qian–Deng, mekanisme Daftar Budak Tugas Berisiko dan Uji Calon Murid, penempatan Qian dalam kelompok tugas, serta fungsi benturan dengan murid luar dan keterlibatan Han—telah ditetapkan dalam rancangan dan garis besar final. Daftar lama tersebut tidak lagi menjadi daftar pekerjaan terbuka.
 
-Era 1 baru dianggap disetujui setelah pengguna menerima:
-- identitas survival dan pertanyaan dramatiknya;
-- pemicu konflik serta sebab-akibatnya;
-- pilihan Qian dan harga yang ditanggung Deng;
-- batas kewenangan Ma, Gu, dan Han;
-- mekanisme penugasan budak berisiko dan kemungkinan jalur Uji Calon Murid;
-- perkembangan bela diri dan kultivasi, serta aturan cedera yang timbul selama alur;
-- klimaks, konsekuensi, dan jembatan ke Era 2.
+## 11. Persetujuan dan Batas Perubahan
 
-**Tahap kerja berikutnya:** bahas dan revisi garis besar 15 bab di atas sampai disetujui pengguna. Setelah garis besar Era 1 disetujui, rancangan Era 2 dapat dimulai; garis besar Era 2 baru boleh dibuat setelah Era 2 disetujui.
+Rancangan Era 1 serta seluruh garis besar Bab 1–15 telah disetujui pengguna dan berstatus final. Bagian ini merupakan catatan status, bukan gerbang persetujuan yang masih menunggu.
 
+Perubahan terhadap keputusan atau garis besar Era 1 hanya dilakukan jika pengguna secara eksplisit meminta revisi atau menyetujui usulan perubahan. Audit kesinambungan pada era berikutnya tidak memberi izin untuk mengubah Era 1 secara sepihak.
 
----
+## 12. Garis Besar Bab Era 1 — Final dan Disetujui
 
-## 12. Garis Besar Bab Era 1 — Draf Pembahasan
+**Status:** seluruh garis besar Bab 1–15 telah disetujui pengguna.
 
-**Status:** rancangan era telah disetujui; garis besar bab berikut masih menunggu pembahasan dan persetujuan pengguna.
-
-Jumlah sementara: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, pemeriksaan tanggung jawab, keretakan hubungan, dan perpindahan Qian ke Daftar Budak Tugas Berisiko memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
+Jumlah bab final: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, pemeriksaan tanggung jawab, keretakan hubungan, dan perpindahan Qian ke Daftar Budak Tugas Berisiko memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
 
 ### Bab 1 — Harga Sebuah Hari
 
