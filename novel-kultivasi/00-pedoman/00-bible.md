@@ -216,7 +216,7 @@ Aliran Inti menjaga kesinambungan, Aliran Cabang mengarahkan sebagian aliran ke 
 
 Rancangan lama Jaringan Simpul Tiga Arus, 18 simpul, dan enam jenjang telah ditarik dari jalur aktif. Nama Kai Xuan, Lian Luo, Fen Zhi, Jiao Mai, Zhou Luo, dan Sanliu Tongtian tidak lagi menjadi jenjang wajib. Perkembangan Qian dicatat melalui kemampuan yang benar-benar ia buktikan, bukan nomor bab atau tangga level.
 
-Xie San/Devan memberi petunjuk napas xianxia terdegradasi, bukan manual lengkap dan bukan pemulih dantian. Tabib atau ahli meridian dapat membantu pemeriksaan dan perawatan, tetapi tidak otomatis mengenali struktur langka Qian. Pengetahuan harus berasal dari pengalaman, sumber yang jelas, percobaan, kegagalan, dan pengujian. Rincian bersyarat mengenai Sirkulasi Tanpa Pusat hanya berlaku jika penghancuran dantian permanen dipilih; prinsip dan batasnya tercantum pada Bagian 4 dokumen Sistem Kultivasi dan Teknik. Calon konflik Yanshui belum menjadi alur aktif dan harus dirancang ulang jika kelak dipilih.
+Xie San/Devan memberi petunjuk napas xianxia terdegradasi, bukan manual lengkap dan bukan pemulih dantian. Tabib atau ahli meridian dapat membantu pemeriksaan dan perawatan, tetapi tidak otomatis mengenali struktur langka Qian. Pengetahuan harus berasal dari pengalaman, sumber yang jelas, percobaan, kegagalan, dan pengujian. Rincian bersyarat mengenai Sirkulasi Tanpa Pusat hanya berlaku jika penghancuran dantian permanen dipilih; prinsip dan batasnya tercantum pada Bagian 4 dokumen Sistem Kultivasi dan Teknik.
 
 ## 8D. Identitas Bela Diri Chen Qian
 
@@ -319,16 +319,3 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 - Penyembuhan tidak harus instan. Luka berat dapat membutuhkan beberapa tahap, bahan langka, atau tenaga dalam tabib. Namun jangan menjadikan cedera sebagai alasan berulang untuk meniadakan latihan, pertarungan, dan perkembangan fantasi.
 - Cedera Chen Qian harus ditangani dengan metode yang masuk akal di dalam dunia ini. Jangan menggambarkan perawatan utamanya sebagai sekadar mencuci luka, membalut kain, lalu menunggu seperti pengobatan modern biasa.
 - Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
-
-
-## 18. Calon Konflik Jianghu Pascakeretakan — Sumpah Batu Hitam
-
-> Rancangan ini adalah kandidat arc untuk tahap setelah keretakan besar, bukan konflik Jianghu pertama yang wajib terjadi. Gunakan hanya jika posisi Qian, kebutuhan identitas/perlindungan, serta hubungan para pihak cocok dengan roadmap final.
-
-Rancangan konflik utama pertama Era 8 berpusat pada gencatan senjata Klan Wen dan Perguruan Tombak Beiting di Kota Yanshui. Balai Sumpah Tiga Sungai mengawasi pertukaran tawanan. Kedua pihak menyembunyikan bagian tanggung jawab atas serangan yang memulai pertikaian; tidak ada pihak yang sepenuhnya bersih.
-
-Qian memasuki Yanshui untuk membeli identitas sementara dan tanda lintas dari Jia Mo. Jia Mo menempatkan Qian dan Gu Yan di rumah aman yang sama, lalu menjual lokasinya kepada pihak berbeda. Keduanya melarikan diri melalui saluran air dan membuat kesepakatan sementara demi keselamatan masing-masing. Gu Yan sendiri menyembunyikan kesalahan dan tidak memiliki seluruh kebenaran. Wen Shuqing dari Klan Wen ingin menghentikan pertikaian tanpa menghancurkan keluarganya. He Zhen dari Beiting menuntut pengakuan Klan Wen sambil menyembunyikan kesalahan pihaknya. Zhu Ke dari Balai Sumpah lebih mengutamakan kelangsungan gencatan senjata daripada mengungkap seluruh kebenaran. Jia Mo menjual informasi kepada lebih dari satu pihak.
-
-Arah akhir kerja: Qian menolak menjadi kambing hitam dan memanfaatkan kekacauan untuk keluar. Ia membunuh seorang penjaga yang menghalangi jalannya; Gu Yan melarikan diri melalui jalur lain. Qian gagal memperoleh identitas resmi dan tanda lintas, tetap menjadi buronan, dan kini menghadapi tuduhan pembunuhan yang memiliki dasar sebagian. Gencatan senjata menjadi rapuh atau runtuh.
-
-Konflik ini tidak wajib menghasilkan peningkatan kultivasi. Qian boleh menyelesaikannya tanpa berhasil mengalirkan qi. Rincian agenda dan tahapan dramatik konflik Yanshui belum menjadi acuan aktif dan harus dirancang ulang jika kelak dipilih. Profil tokoh yang telah tercatat di 02-rupa-tokoh.md tetap perlu diuji terhadap roadmap sebelum digunakan.
