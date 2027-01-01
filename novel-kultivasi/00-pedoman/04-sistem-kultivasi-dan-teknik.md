@@ -220,13 +220,17 @@ Jika dantian hancur permanen, perubahan itu akan memengaruhi tubuh, metode kulti
 
 ---
 
-## 8. Urutan Perkembangan Cerita
+## 8. Tahap Perkembangan yang Telah Ditetapkan
 
-1. **Era 1–2:** Qian membangun dasar tubuh, mempelajari metode resmi, dan mengembangkan pemahaman gerak. Struktur Meridian Tiga Arus belum dikenali.
-2. **Era 3–4:** pengalaman Jianghu memperluas pemahamannya; ia mengadaptasi prinsip dan mengembangkan teknik pribadi. Petunjuk struktur meridian muncul bertahap.
-3. Turnamen, jika dipertahankan, harus mengubah kedudukan dan akses Qian serta menimbulkan konsekuensi yang melampaui hasil duel.
-4. Konflik Luo Tian, Manual Inti, kejatuhan Lingjian, kemungkinan penghancuran dantian, pelarian, dan pertemuan Xie San masih berupa bahan plot yang harus diuji terhadap roadmap global. Tidak ada nomor bab atau urutan final.
-5. **Era 8 dan seterusnya:** Qian bertahan sebagai buronan dan menghadapi konflik Jianghu yang memiliki agenda mandiri. Sirkulasi Tanpa Pusat dikembangkan sebagai jalur kedua melalui sumber pengetahuan terbatas, eksperimen, kegagalan, dan kebutuhan pertarungan. Tidak ada jumlah bab atau pencapaian kemampuan yang diwajibkan.
+Urutan berikut diselaraskan dengan roadmap yang sudah disetujui. Perkembangan setelah Era 5 tetap terbuka dan tidak boleh diperlakukan sebagai jadwal tetap.
+
+1. **Era 1:** Qian hanya memperoleh dasar tubuh dan pernapasan terbatas dari Deng Shun. Ia belum mengikuti pendidikan bela diri resmi, belum mempelajari metode kultivasi Lingjian, belum mengendalikan qi secara sengaja, dan belum mengenali Meridian Tiga Arus.
+2. **Era 2:** Qian tetap budak dan belum memperoleh pendidikan bela diri, teknik baru, atau metode kultivasi. Pengalaman di luar Lingjian memperluas pemahamannya tentang Jianghu dan harga kebebasan.
+3. **Era 3:** Qian mengembangkan kemampuan menilai strategi, posisi, pola gerak, dan respons melalui pengamatan serta pengalaman. Ia belum menerima pendidikan resmi, belum menguasai teknik pedang, dan belum memiliki kendali qi yang disengaja.
+4. **Era 4:** Qian lulus Uji Calon Murid dan diterima sebagai murid luar setelah status budaknya diselesaikan secara resmi. Ia baru memperoleh akses awal ke metode latihan Lingjian; belum menguasainya. Kesulitan awal mengikuti metode tersebut menjadi petunjuk, bukan pengungkapan struktur meridiannya.
+5. **Era 5:** pendidikan bela diri resmi Qian mulai berjalan. Ia mempelajari dasar ilmu pedang dan metode kultivasi Lingjian. Ketidakcocokan metode standar dengan tubuhnya berkembang sebagai konflik utama, tetapi Qian belum memahami penyebabnya, belum bebas mengubah metode, dan belum menguasai Sirkulasi Tiga Arus.
+6. **Setelah Era 5:** perkembangan Meridian Tiga Arus, teknik pribadi, kemungkinan turnamen, konflik Luo Tian dan Manual Inti, kejatuhan Lingjian, serta kemungkinan kehancuran dantian hanya mengikuti keputusan roadmap yang kelak disetujui. Semua itu bukan urutan atau hasil yang telah dipastikan.
+7. **Sirkulasi Tanpa Pusat:** hanya relevan jika roadmap kelak menetapkan dantian Qian hancur permanen. Jangan menjadwalkan metode ini, pelarian, atau pertemuan Xie San berdasarkan nomor era/bab yang belum disetujui.
 
 ## 9. Aturan Penulisan dan Pemeriksaan
 
