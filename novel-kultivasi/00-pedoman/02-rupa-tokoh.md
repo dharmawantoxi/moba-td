@@ -273,28 +273,28 @@ Turnamen regional diikuti tujuh delegasi: Sekte Lingjian, Sekte Yunjin, Pergurua
 
 ## Tetua Wei Jingshan — Penjaga Manual Inti
 
-Wei Jingshan berusia sekitar 63 tahun, bertubuh kurus dan tegak, dengan alis putih tebal, rambut kelabu yang disanggul rendah, serta bekas luka kecil di pangkal ibu jari kiri. Ia mengenakan jubah abu-abu tua tanpa hiasan mencolok dan membawa papan catatan kayu untuk memeriksa izin serta daftar pengunjung. Gerakannya hemat, suaranya datar, dan ia tidak mudah terpengaruh kedudukan keluarga atau popularitas murid. Sebagai penjaga Manual Inti, ia bertanggung jawab memastikan izin, waktu, bagian naskah, pendamping, dan pengembalian dicatat. Ia bukan pendekar terkuat Lingjian dan tidak memiliki kewenangan mengubah keputusan Pemimpin Sekte atau Dewan Tetua. Ia tewas ketika memergoki pencurian Manual Inti oleh Luo Tian pada Era 7; kematiannya harus memiliki sebab dan konsekuensi yang jelas.
+Wei Jingshan berusia sekitar 63 tahun, bertubuh kurus dan tegak, dengan alis putih tebal, rambut kelabu yang disanggul rendah, serta bekas luka kecil di pangkal ibu jari kiri. Ia mengenakan jubah abu-abu tua tanpa hiasan mencolok dan membawa papan catatan kayu untuk memeriksa izin serta daftar pengunjung. Gerakannya hemat, suaranya datar, dan ia tidak mudah terpengaruh kedudukan keluarga atau popularitas murid. Sebagai penjaga Manual Inti, ia bertanggung jawab memastikan izin, waktu, bagian naskah, pendamping, dan pengembalian dicatat. Ia bukan pendekar terkuat Lingjian dan tidak memiliki kewenangan mengubah keputusan Pemimpin Sekte atau Dewan Tetua. Dalam salah satu konsep kandidat Era 7, ia tewas ketika memergoki pencurian Manual Inti oleh Luo Tian. Peristiwa, pelaku, dan kematiannya belum menjadi kanon; jika konsep ini dipilih, kematiannya harus memiliki sebab dan konsekuensi yang jelas.
 
 
 ---
 
-## Tokoh Baru Pengkhianatan Lingjian (Era 7)
+## Kandidat Tokoh untuk Rancangan Pengkhianatan Lingjian (Era 7; belum disetujui)
 
 ### Zhao Wenliang — Wakil Pencatat Balai Urusan Dalam
 
 **Lelaki kurus dengan hidung tajam, jari telunjuk bernoda tinta, dan kebiasaan merapikan tepi dokumen sebelum menjawab.**
 
-Zhao Wenliang berusia sekitar 46 tahun. Ia bekerja sebagai wakil pencatat Balai Urusan Dalam dan mengurus salinan daftar akses, laporan inventaris, serta dokumen pemeriksaan aset. Ia tidak memiliki kunci ruang Manual Inti, tidak berwenang memberi izin membaca, dan tidak dapat mengubah catatan utama yang dibuat Wei Jingshan. Ia pernah menutupi penyimpangan inventaris kecil untuk menjaga kedudukannya. Luo mengetahui hal itu dan memaksanya membantu mengatur laporan pemeriksaan serta mengubah salinan daftar akses. Zhao berharap mendapat perlindungan dan kenaikan jabatan. Ia bukan pendekar dan tidak terlibat langsung dalam pembunuhan Wei; setelah pembunuhan terjadi, ia tetap membantu menutupi jejak karena takut keterlibatannya terbongkar.
+Zhao Wenliang berusia sekitar 46 tahun. Ia bekerja sebagai wakil pencatat Balai Urusan Dalam dan mengurus salinan daftar akses, laporan inventaris, serta dokumen pemeriksaan aset. Ia tidak memiliki kunci ruang Manual Inti, tidak berwenang memberi izin membaca, dan tidak dapat mengubah catatan utama yang dibuat Wei Jingshan. Ia pernah menutupi penyimpangan inventaris kecil untuk menjaga kedudukannya. Dalam konsep kandidat Era 7, Luo mengetahui hal itu dan memaksanya membantu mengatur laporan pemeriksaan serta mengubah salinan daftar akses. Zhao berharap mendapat perlindungan dan kenaikan jabatan. Ia bukan pendekar dan tidak terlibat langsung dalam pembunuhan Wei; jika rangkaian peristiwa ini dipilih, ia tetap membantu menutupi jejak setelah pembunuhan karena takut keterlibatannya terbongkar.
 
 ### Peng Lu — Kepala Regu Patroli Koridor
 
 **Lelaki bertubuh padat dengan lutut kiri kaku, rambut pendek, dan bekas luka tipis di sisi leher.**
 
-Peng Lu berusia sekitar 38 tahun. Ia memimpin satu regu patroli koridor di area dalam Lingjian. Ia mengatur pergantian regu dan pelaporan gangguan, tetapi tidak memegang kunci ruang Manual Inti serta tidak berwenang mengubah izin akses. Ia pernah menerima uang dari pedagang untuk melonggarkan pemeriksaan barang. Luo memperoleh bukti penyimpangan tersebut dan menekan Peng agar mengalihkan patroli pada malam pemeriksaan. Peng awalnya mengira ia hanya membantu kunjungan tanpa izin dan tidak mengetahui bahwa Luo akan membunuh Wei. Setelah pembunuhan terjadi, ia berbohong dalam laporan dan menjadi saksi palsu untuk melindungi dirinya sendiri.
+Peng Lu berusia sekitar 38 tahun. Ia memimpin satu regu patroli koridor di area dalam Lingjian. Ia mengatur pergantian regu dan pelaporan gangguan, tetapi tidak memegang kunci ruang Manual Inti serta tidak berwenang mengubah izin akses. Ia pernah menerima uang dari pedagang untuk melonggarkan pemeriksaan barang. Dalam konsep kandidat Era 7, Luo memperoleh bukti penyimpangan tersebut dan menekan Peng agar mengalihkan patroli pada malam pemeriksaan. Peng awalnya mengira ia hanya membantu kunjungan tanpa izin dan tidak mengetahui bahwa Luo akan membunuh Wei. Jika rangkaian ini dipilih, setelah pembunuhan terjadi ia berbohong dalam laporan dan menjadi saksi palsu untuk melindungi dirinya sendiri.
 
 ### Catatan kesinambungan tokoh
 
-Zhao Wenliang dan Peng Lu tidak menguasai seluruh sistem keamanan. Peran mereka terbatas dan berbeda: Zhao memanipulasi dokumen salinan, Peng Lu mengalihkan patroli serta memberikan kesaksian palsu. Keduanya tidak memiliki akses mandiri ke ruang naskah. Luo tetap menjadi pelaku utama pencurian dan pembunuhan. Wei Jingshan mengetahui pelanggaran Luo dan dibunuh ketika hendak memanggil penjaga.
+Dalam konsep kandidat ini, Zhao Wenliang dan Peng Lu tidak menguasai seluruh sistem keamanan. Peran mereka terbatas dan berbeda: Zhao memanipulasi dokumen salinan, Peng Lu mengalihkan patroli serta memberikan kesaksian palsu. Keduanya tidak memiliki akses mandiri ke ruang naskah. Luo menjadi pelaku utama pencurian dan pembunuhan dalam versi kandidat ini; Wei Jingshan mengetahui pelanggaran Luo dan dibunuh ketika hendak memanggil penjaga. Seluruh rangkaian ini belum disetujui sebagai kanon.
 
 
 ## Bai Shulan — Tabib Keliling Era 8
