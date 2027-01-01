@@ -21,8 +21,9 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 | 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan era dan garis besar Bab 1–15 final dan disetujui |
 | 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan era dan garis besar Bab 16–29 disetujui |
 | 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan era dan garis besar Bab 30–41 final dan disetujui |
+| 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan era dan garis besar Bab 42–53 final dan disetujui |
 
-Nama dan jumlah era setelah Era 3 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+Nama dan jumlah era setelah Era 4 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
 
 ## Standar isi setiap dokumen era
 
