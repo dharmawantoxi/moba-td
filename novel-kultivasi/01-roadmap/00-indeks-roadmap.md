@@ -1,6 +1,6 @@
 # Indeks Rancangan Era — LANGIT KEDUA
 
-Dokumen ini hanya menjadi peta navigasi dan pencatat status. **Setiap era memiliki dokumen `.md` sendiri** yang memuat rancangan era dan, pada tahap berikutnya, garis besar bab-babnya. Dokumen ini bukan tempat menumpuk seluruh isi roadmap.
+Dokumen ini hanya menjadi peta navigasi dan pencatat status. **Setiap era memiliki dokumen `.md` sendiri** yang memuat rancangan era dan garis besar bab-babnya. Dokumen ini bukan tempat menumpuk seluruh isi roadmap.
 
 ## Urutan kerja wajib
 
@@ -18,10 +18,10 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 
 | Urutan kerja | Rancangan era | Dokumen | Status |
 |---|---|---|---|
-| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan era disetujui; ringkasan per bab sedang dibahas |
-| 2 | Era berikutnya | Akan dibuat sebagai dokumen tersendiri setelah rancangan era ini dibahas | Belum dirancang |
+| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan era dan garis besar Bab 1–15 final dan disetujui |
+| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan era dan garis besar Bab 16–29 disetujui |
 
-Daftar ini akan diperbarui ketika rancangan era berikutnya dibuat. Nama dan jumlah era setelah Era 1 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+Nama dan jumlah era setelah Era 2 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
 
 ## Standar isi setiap dokumen era
 
@@ -34,6 +34,6 @@ Daftar ini akan diperbarui ketika rancangan era berikutnya dibuat. Nama dan juml
 - Fungsi pertarungan dan konsekuensi fisik maupun nonfisik.
 - Klimaks, harga yang dibayar, penyelesaian konflik, dan jembatan sebab-akibat ke era berikutnya.
 - Hal yang masih terbuka, risiko pengulangan, serta hasil audit terhadap pedoman.
-- Setelah seluruh era disetujui: jumlah bab yang diperlukan dan garis besar tiap bab.
+- Setelah suatu era disetujui: jumlah bab yang diperlukan dan garis besar tiap bab.
 
 **Batas tahap saat ini:** ringkasan bab hanya boleh dibuat untuk era yang sudah disetujui; jangan membuat ringkasan untuk era yang belum disetujui dan jangan menulis prosa.
