@@ -28,6 +28,12 @@ Konflik utama adalah ketidakcocokan metode kultivasi Lingjian dengan tubuh Qian.
 - **Xu Cheng:** murid luar dengan dasar pedang lebih baik dan sumber daya keluarga yang lebih memadai. Ia menjadi pembanding kemampuan dan pandangan, bukan pengganggu yang terus-menerus menyabotase Qian.
 - **Tang Mu:** kenalan sekaligus rekan latihan yang praktis. Hubungan mereka dibangun melalui pertukaran bantuan yang terbatas dan kepentingan masing-masing; Tang bukan pendukung tanpa syarat atau pengganti guru.
 
+### Arah hubungan jangka panjang yang dikunci
+
+- **Tang Mu** menjadi kenalan berulang Qian di lingkungan Lingjian. Ia dapat memberi bantuan praktis atau berbagi informasi sehari-hari ketika kepentingan dan risikonya masuk akal. Ia tetap memiliki keluarga, kebutuhan, ketakutan, dan keputusan sendiri; ia bukan pengikut, anggota kelompok tetap, atau orang yang selalu ikut dalam perjalanan Qian. Kedekatan mereka tumbuh melalui tindakan dan kepercayaan terbatas.
+- **Xu Cheng** menjadi rival berulang yang mengukur perkembangan Qian sekaligus mewakili pandangan berbeda tentang kemampuan, kedudukan, dan kelayakan seorang murid. Ia bukan penjahat utama atau musuh permanen. Persaingan dapat mereda atau berubah menjadi kerja sama terbatas ketika kepentingan mereka bertemu, tetapi tidak otomatis menghapus kesombongan, harga diri, atau perbedaan pandangan Xu.
+- **Han Zhenyu** tetap berfungsi sebagai pengajar resmi yang menuntut dasar dan disiplin. Penetapan nama metode kultivasi tidak mengubahnya menjadi guru rahasia atau orang yang memahami kondisi khusus tubuh Qian.
+
 ## Garis besar bab
 
 ### Bab 54 — Ruang yang Tidak Sama
@@ -37,7 +43,7 @@ Qian memulai kehidupan sebagai murid luar dan memperoleh akses pada fasilitas se
 Han Zhenyu memulai pengajaran pedang dengan menekankan pijakan, perpindahan berat, kerja pinggang dan bahu, serta lintasan bilah. Qian harus mengoreksi kebiasaan gerak yang terbentuk dari pengalaman sebelumnya. Pengamatan membantunya mengenali beberapa kesalahan, tetapi tubuhnya belum terbiasa menjalankan koreksi secara konsisten. Bab ini membangun dasar formal, bukan ujian atau kemenangan.
 
 ### Bab 56 — Pola Napas Lingjian
-Qian diperkenalkan pada metode kultivasi standar Lingjian. Ia dapat mengikuti penjelasan dan urutan dasarnya, tetapi ketika mencoba menjalankan sirkulasi, aliran tenaga terasa berat dan tidak teratur. Ia belum mengetahui sebabnya dan tidak memiliki dasar untuk mendiagnosis keadaan tersebut. Ketidakcocokan muncul sebagai pengalaman yang membingungkan, bukan sebagai pengungkapan rahasia.
+Qian diperkenalkan pada metode kultivasi standar Lingjian, **Qingfeng Xinfa (清锋心法), Metode Hati Bilah Jernih**. Metode ini mengajarkan pengaturan napas, kestabilan sirkulasi, dan penyaluran qi yang terukur untuk mendukung ketepatan ilmu pedang Lingjian. Qian dapat mengikuti penjelasan dan urutan dasarnya, tetapi ketika mencoba menjalankan sirkulasi, aliran tenaga terasa berat dan tidak teratur. Ia belum mengetahui sebabnya dan tidak memiliki dasar untuk mendiagnosis keadaan tersebut. Ketidakcocokan muncul sebagai pengalaman yang membingungkan, bukan sebagai pengungkapan rahasia.
 
 ### Bab 57 — Pertukaran di Halaman Latihan
 Dalam latihan sehari-hari, Qian dan Tang Mu saling memberi bantuan praktis. Tang menjelaskan sebagian kebiasaan dan aturan tidak tertulis di antara murid luar, sedangkan Qian membantu Tang menyadari kesalahan pada pijakan. Pertukaran ini memperlihatkan hubungan yang tumbuh dari kepentingan dan manfaat timbal balik, bukan persahabatan tanpa batas.
@@ -80,4 +86,4 @@ Han membatasi latihan sirkulasi Qian sampai ia mampu menyelesaikan dasar metode 
 - Han Zhenyu tidak boleh berubah menjadi penyelamat yang mengetahui rahasia Qian.
 - Hindari mengulang pola perundungan, ujian masuk, atau rangkaian latihan dasar tanpa fungsi dramatik baru.
 - Pertarungan harus tetap mudah divisualisasikan dan memiliki konsekuensi yang terasa.
-- Detail nama resmi metode kultivasi Lingjian, tingkat kultivasi Qian, peran jangka panjang Tang Mu dan Xu Cheng, serta sumber pertama yang kelak membantu Qian memahami ketidakcocokan tetap terbuka untuk era berikutnya.
+- Nama resmi metode kultivasi Lingjian telah dikunci sebagai Qingfeng Xinfa (清锋心法). Arah hubungan jangka panjang Tang Mu dan Xu Cheng juga telah dikunci sebagaimana dijelaskan pada bagian tokoh. Tingkat kultivasi Qian, sumber pertama yang kelak membantu Qian memahami ketidakcocokan, serta waktu dan cara petunjuk Meridian Tiga Arus berkembang tetap terbuka untuk era berikutnya.
