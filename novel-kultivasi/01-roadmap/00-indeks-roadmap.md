@@ -25,7 +25,7 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 | 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan era dan garis besar Bab 54–63 disetujui |
 | 6 | Harga Sebuah Kepercayaan | [Era 6](./era-06-harga-sebuah-kepercayaan.md) | Rancangan era dan garis besar Bab 64–77 disetujui |
 
-Era 5 dan Era 6 telah disetujui dan masing-masing memiliki dokumen roadmap tersendiri. Jumlah era setelah Era 6 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+Era 5 dan Era 6 telah disetujui dan masing-masing memiliki dokumen roadmap tersendiri. Fondasi tokoh dan geografi utama Era 6 juga telah dikunci dalam dokumen Era 6; detail perantara dagang, koreografi senjata/formasi, dan nominal transaksi tetap terbuka untuk tahap prosa. Jumlah era setelah Era 6 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
 
 ## Standar isi setiap dokumen era
 
