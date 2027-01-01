@@ -24,7 +24,7 @@
 - Qian adalah antihero pragmatis, bukan pahlawan suci atau penjahat tanpa prinsip.
 - Ia memiliki bakat memahami sebagian prinsip bela diri dengan mengamati, tetapi tidak menyalin teknik, tidak mengetahui rahasia secara instan, dan dapat salah membaca gerakan.
 - Struktur Meridian Tiga Arus terpisah dari bakat pengamatan. Keduanya tidak memberi kekuatan atau penguasaan otomatis.
-- Qian tidak memiliki luka permanen telapak tangan kanan sebagai batas karakter yang wajib dipertahankan.
+- Luka pada telapak tangan kanan Qian adalah batas fisik berkelanjutan yang wajib dipertahankan. Dampaknya harus diperhitungkan dalam genggaman, penggunaan senjata, daya tahan, dan gerakan yang relevan; jangan menghapus atau menyembuhkannya sepenuhnya tanpa persetujuan pengguna.
 - Cedera Qian harus berasal dari peristiwa konkret dan kebutuhan dramatik. Dampak serta pemulihannya mengikuti kondisi aktual dan kaidah pengobatan fantasi dunia ini.
 - Jangan menciptakan cacat permanen hanya untuk memberi protagonis kelemahan tambahan, dan jangan memakai realisme medis modern untuk menutup kemungkinan pemulihan fantastis.
 - Pedang adalah senjata utama; identitas bertarung tumbuh melalui perubahan ritme, distribusi tenaga, lintasan, dan serangan berlapis.
