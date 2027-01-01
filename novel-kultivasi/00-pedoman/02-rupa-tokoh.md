@@ -44,13 +44,13 @@ Pakaian luarnya adalah jubah biru tua yang dulunya jelas bukan pakaian pengemis 
 
 ## 3. Luo Tian
 
-**Pemuda yang terlalu bersih untuk tambang, terlalu tampan untuk disukai, dan terlalu yakin bahwa segalanya sudah menjadi miliknya.**
+**Pemuda yang terlalu bersih untuk disukai, terlalu tampan, dan terlalu yakin bahwa segalanya sudah menjadi miliknya.**
 
 Luo Tian adalah putra pemimpin Sekte Lingjian, dan penampilannya meneriakkan hal itu bahkan sebelum ia berbicara. Usianya baru awal dua puluhan, tetapi tidak ada sisa kekakuan masa muda padanya: rambut hitamnya yang disanggul rapi ditusuk mahkota giok pucat, keningnya lebar dan mulus, alisnya tebal dan selalu sedikit terangkat dengan cara yang membuat setiap orang terlihat seperti sedang meminta izin kepadanya. Wajahnya tampan dengan cara yang membuat orang iri lebih mudah daripada kagum — dagu tegas, rahang bersih tanpa setetes pun jenggot, kulit yang tidak pernah mengenal debu besi karena tangannya hanya memegang pedang latihan yang terawat.
 
 Jubahnya biru tua Sekte Lingjian dengan sulaman perak di kerah dan mansetnya; tidak ada tambalan, tidak ada noda, tidak ada lipatan yang salah. Di pinggangnya tergantung pedang dengan gagang berukir giok — pedang yang lebih mirip perhiasan pusaka daripada senjata kerja. Yang membuat Luo Tian benar-benar tidak menyenangkan bukanlah ketampanannya, melainkan senyumnya: senyum sopan yang tipis dan terkontrol, muncul bahkan ketika ia menghina, seolah ia tidak pernah perlu meninggikan suara karena dunia sudah setuju untuk selalu berpihak kepadanya.
 
-Gerakannya lambat dan pasti. Ia tidak pernah bergegas, tidak pernah menunduk untuk mengambil barang, tidak pernah terlihat terkejut. Putra pemimpin sekte itu membawa dirinya seperti orang yang berjalan di aula kosong milik keluarganya sendiri — dan ketika seorang anak tambang seperti Chen Qian tiba-tiba memenangkan turnamen di depan matanya, senyum sopan itulah yang pertama kali retak.
+Gerakannya lambat dan pasti. Ia tidak pernah bergegas, tidak pernah menunduk untuk mengambil barang, tidak pernah terlihat terkejut. Putra pemimpin sekte itu membawa dirinya seperti orang yang berjalan di aula kosong milik keluarganya sendiri. Hubungan, konflik, dan peristiwa yang kelak mempertemukannya dengan Qian belum ditetapkan dalam roadmap yang disetujui.
 
 ---
 
@@ -64,13 +64,13 @@ Jubah birunya adalah biru paling tua dan paling bersih di sekte, tanpa sulaman p
 
 ---
 
-## 5. Shen Qingyuan
+## 5. Shen Qingyuan — Kandidat Arsip Turnamen
 
-**Pendekar muda klan pedang yang keindahannya adalah bentuk kekuatannya — dan yang kalah dari anak tambang di final turnamen.**
+**Pendekar muda klan pedang yang keindahannya adalah bentuk kekuatannya.**
 
 Shen Qingyuan datang dari klan pedang yang memiliki hubungan resmi dengan Sekte Yunjin dan mewakili delegasi Yunjin dalam Turnamen Tujuh Sekte. Ia membawa segala yang dibawa nama klan itu: postur tegak sempurna, langkah yang tidak pernah terburu, dan pedang yang ia bawa seolah dilahirkan untuk tangannya. Usianya sekitar dua puluh tahun di masa Turnamen Tujuh Sekte. Wajahnya jernih dan terang — alis lurus, mata lembut tetapi tajam, kulit bersih karena hidupnya adalah latihan dan kehormatan klan, bukan debu tambang. Rambutnya diikat rapi ke belakang dengan pita kain berwarna pucat; setiap kali ia bergerak, ujung pita itu berkibar dengan rapi, tidak pernah kusut.
 
-Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih daripada lawan-lawannya. Pedangnya adalah pedang klan yang lurus dan berkilau, digenggam dengan dua tangan pada salam pembuka lalu satu tangan saat bertarung. Yang paling membekas dari Shen Qingyuan bukanlah kemampuannya semata, melainkan ketenangannya: ia kalah dari Chen Qian dengan wajah yang berusaha tetap terhormat, dan justru kehormatan yang berusaha ia jaga itulah yang membuat kekalahannya terasa dingin dan jauh. Ia adalah bayangan dari kehidupan yang bisa saja dijalani seorang pendekar muda bila dunia adil — rapi, diakui, dan bersih. Nasibnya kelak mati dalam pengkhianatan/perang sekte adalah antitesis dari kerapian itu.
+Jubah latihnya berwarna putih kebiruan atau biru muda, selalu lebih bersih daripada lawan-lawannya. Pedangnya adalah pedang klan yang lurus dan berkilau, digenggam dengan dua tangan pada salam pembuka lalu satu tangan saat bertarung. Yang paling membekas dari Shen Qingyuan bukanlah kemampuannya semata, melainkan ketenangannya: ia kalah dari Chen Qian dengan wajah yang berusaha tetap terhormat, dan justru kehormatan yang berusaha ia jaga itulah yang membuat kekalahannya terasa dingin dan jauh. Ia adalah bayangan dari kehidupan yang bisa saja dijalani seorang pendekar muda bila dunia adil — rapi, diakui, dan bersih. Hasil pertandingannya, hubungan dengan Qian, dan nasib akhirnya belum ditetapkan; profil ini hanya dipertahankan sebagai bahan arsip jika Turnamen Tujuh Sekte kelak dipilih.
 
 ---
 
@@ -96,7 +96,7 @@ Ma Zhen mengawasi pembagian jatah, catatan hasil kerja, serta giliran para budak
 
 ---
 
-## Tokoh Era 1–2 — Kanon
+## Tokoh Pendukung Lingjian — Profil Kerja
 
 ### Han Zhenyu — Pengajar Balai Pengajaran
 
@@ -112,7 +112,7 @@ Han Zhenyu pertama kali muncul pada Era 1 ketika menghentikan bentrokan antara Q
 
 Xu Cheng berasal dari keluarga yang memiliki hubungan lama dengan beberapa pengurus dan murid senior Lingjian. Ia mengenakan jubah murid luar yang selalu bersih dan pedang latihan dengan gagang berlapis kulit merah tua. Ia menjaga penampilannya dan terbiasa mendapat tempat latihan yang baik. Xu Cheng memiliki dasar pedang yang lebih matang daripada Qian, gerak kaki cepat, dan serangan langsung yang kuat. Ia arogan, mudah tersinggung ketika kemampuannya dipertanyakan, serta memandang rendah orang yang dianggap tidak pantas menerima kedudukan murid.
 
-Xu Cheng meremehkan Qian karena mengetahui bahwa Qian baru dibebaskan dari status budak. Ia bukan penjahat yang selalu menyusun jebakan; kesombongan dan persaingannya harus tampak melalui tindakan, pilihan saat bertarung, dan reaksinya terhadap hasil. Ia menjadi lawan penting pada duel awal Era 2. Jangan membuatnya terus-menerus menghina Qian tanpa perubahan atau menjadikannya musuh utama seluruh sekte.
+Xu Cheng meremehkan Qian karena mengetahui bahwa Qian baru dibebaskan dari status budak. Ia bukan penjahat yang selalu menyusun jebakan; kesombongan dan persaingannya harus tampak melalui tindakan, pilihan saat bertarung, dan reaksinya terhadap hasil. Status kemunculan dan bentuk persaingannya dengan Qian belum ditetapkan dalam roadmap yang disetujui. Jangan mengikatnya pada duel Era 2 atau menjadikannya musuh utama seluruh sekte; gunakan hanya jika fungsi dramatiknya sesuai dengan era mendatang.
 
 ### Tang Mu — Kenalan Murid Luar
 
