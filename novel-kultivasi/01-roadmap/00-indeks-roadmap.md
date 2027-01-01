@@ -22,9 +22,9 @@ Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditamba
 | 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan era dan garis besar Bab 16–29 disetujui |
 | 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan era dan garis besar Bab 30–41 final dan disetujui |
 | 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan era dan garis besar Bab 42–53 final dan disetujui |
-| 5 | Arus yang Tak Sejalan | Belum dibuat | Arah konflik utama disetujui; rancangan lengkap, jumlah bab, dan garis besar bab belum disusun |
+| 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan era dan garis besar Bab 54–63 disetujui |
 
-Era 5 telah memiliki arah konflik utama yang disetujui, tetapi belum memiliki dokumen roadmap final. Jumlah era setelah Era 5 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+Era 5 telah disetujui dan memiliki dokumen roadmap tersendiri. Jumlah era setelah Era 5 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
 
 ## Standar isi setiap dokumen era
 
