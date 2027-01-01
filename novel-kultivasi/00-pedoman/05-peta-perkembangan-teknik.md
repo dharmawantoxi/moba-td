@@ -49,22 +49,21 @@ Batas:
 - tidak memiliki teknik pribadi matang;
 - dasar tubuh dan napas dari Deng Shun tetap sederhana dan sesuai pengalaman Deng.
 
-### Tahap B — Pendidikan Lingjian dan kegagalan pelaksanaan
+### Tahap B — Perebutan akses terhadap pendidikan bela diri
 
-Setelah dibebaskan dan diterima sebagai murid luar, Qian memperoleh pengajaran sah.
+Qian masih budak Lingjian pada awal tahap ini. Ia belum memiliki hak mengikuti pendidikan resmi dan harus mencari jalan yang masuk akal untuk memperoleh akses, tanpa menghapus status budaknya secara otomatis.
 
 Yang dapat berkembang:
-- dasar pedang Lingjian dan kurikulum murid luar;
-- koordinasi kaki, pinggang, bahu, tangan, serta bilah;
-- kendali napas dan pengenalan metode qi Lingjian;
-- pemahaman bahwa prinsip yang dibaca tidak otomatis dapat dilakukan;
-- penyesuaian teknik sesuai kondisi tubuh dan cedera yang benar-benar dialami.
+- pemahaman lebih tajam tentang prinsip gerak yang dapat diamati;
+- pengujian dugaan melalui situasi nyata, dengan kemungkinan salah dan gagal;
+- pengenalan terhadap perbedaan antara mengamati, memahami, dan mampu mengeksekusi;
+- pengetahuan tentang jalur, kepentingan, serta hambatan untuk memperoleh pengajaran bela diri.
 
 Batas:
-- Qian masih murid baru;
-- ia tidak boleh mengubah metode kultivasi resmi sesuka hati;
-- respons qi yang tidak seragam hanya menjadi gejala, belum diagnosis Meridian Tiga Arus;
-- kekalahan dari lawan yang lebih berpengalaman harus menunjukkan variabel yang gagal ia baca.
+- belum menguasai ilmu pedang resmi Lingjian;
+- belum memiliki kendali qi yang disengaja atau metode kultivasi resmi;
+- tidak boleh menggunakan teknik eksklusif yang hanya pernah dilihat;
+- akses ke pendidikan, bila diperoleh, harus dibangun melalui keputusan, bukti, dan konsekuensi yang ditetapkan roadmap.
 
 ### Tahap C — Prototipe pribadi dan pengalaman Jianghu
 
