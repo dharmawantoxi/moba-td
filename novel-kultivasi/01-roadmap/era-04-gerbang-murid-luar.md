@@ -129,9 +129,14 @@ Klimaks Era 4 adalah perubahan status Qian yang sah setelah ia memenuhi standar 
 8. Bab 48 harus menjadi demonstrasi pertarungan lintas senjata yang memperlihatkan penguasaan jarak dan ruang, bukan uraian teori senjata semata.
 9. Setiap bab harus memberi pengalaman atau perubahan keadaan yang berbeda; variasi lokasi atau tokoh saja tidak cukup.
 
-## 11. Hal yang Belum Diputuskan
+## 11. Hal yang Masih Terbuka
 
-- Rincian metode latihan resmi Lingjian dan kesulitan yang dialami Qian akan dikembangkan pada era berikutnya.
-- Penyebab ketidakcocokan awal Qian dengan metode Lingjian belum diungkap pada Era 4.
-- Meridian Tiga Arus belum dibuka atau dikuasai dalam era ini.
-- Kehidupan, persaingan, dan perkembangan bela diri Qian sebagai murid luar menjadi bahan rancangan era berikutnya.
+Rincian metode latihan resmi Lingjian dan kehidupan Qian sebagai murid luar telah dikembangkan dalam Era 5. Metode resmi yang digunakan adalah **Qingfeng Xinfa (清锋心法), Metode Hati Bilah Jernih**. Karena itu, kedua pokok tersebut tidak lagi menjadi pekerjaan terbuka Era 4.
+
+Tiga pertanyaan berikut sengaja tetap terbuka dan tidak boleh dijawab terlalu dini hanya untuk menutup daftar:
+
+1. **Penyebab ketidakcocokan Qian dengan Qingfeng Xinfa.** Gejala kesulitan telah ditanam pada akhir Bab 53 dan dikembangkan pada Era 5, tetapi penyebab mendasarnya belum ditetapkan.
+2. **Sumber pertama yang membantu Qian memahami ketidakcocokan tersebut.** Belum diputuskan siapa atau apa yang pertama kali memberi petunjuk yang dapat dipercaya. Jangan otomatis menjadikan Han Zhenyu sebagai guru rahasia atau orang yang langsung memahami keadaan tubuh Qian.
+3. **Waktu dan cara petunjuk Meridian Tiga Arus diperkenalkan.** Meridian Tiga Arus belum dibuka atau dikuasai pada Era 4 maupun Era 5–6. Petunjuknya harus muncul ketika sebab-akibat dan perkembangan cerita telah cukup matang, bukan sebagai jawaban instan atas kesulitan Qian.
+
+Ketiga hal ini merupakan misteri dan keputusan untuk era mendatang, bukan kekurangan yang harus diselesaikan dengan mengubah garis besar Era 4.
