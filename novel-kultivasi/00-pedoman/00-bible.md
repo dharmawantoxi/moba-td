@@ -187,7 +187,7 @@ Aturan ini berlaku untuk seluruh tokoh sejak Bab 1 sampai akhir novel. Tidak seo
 - Pengamatan hanya memberi akses pada hal yang dapat ditangkap oleh indera dan pengalaman tokoh. Melihat gerakan tidak otomatis mengungkap nama jurus, pemilik, perguruan asal, sejarah, tingkat warisan, metode kultivasi, jalur qi tersembunyi, atau rahasia internalnya.
 - Mendengar nama jurus hanya membuat tokoh mengetahui nama yang disebutkan. Asal-usul, afiliasi, status rahasia, dan prinsip lengkapnya memerlukan sumber informasi tersendiri.
 - Kesimpulan tokoh harus sebanding dengan bukti dan pengetahuannya. Tokoh boleh salah menilai, tertipu, atau hanya memahami sebagian. Narasi tidak boleh mengubah dugaan tokoh menjadi fakta tanpa pembuktian.
-- Chen Qian memulai cerita sebagai budak yang tidak memahami Jianghu. Pada Era 1, pengetahuannya terbatas pada pengalaman di Lingjian dan hal yang diam-diam ia amati. Pada Era 2, ia mengenal ilmu Lingjian melalui pengajaran resmi dan pengalaman penugasan luar. Pengetahuan tentang perguruan dan aturan Jianghu berkembang bertahap melalui perjalanan, orang yang ditemui, informasi, bacaan, serta kesalahan pada era-era berikutnya.
+- Chen Qian memulai cerita sebagai budak yang tidak memahami Jianghu. Pada Era 1, pengetahuannya terbatas pada pengalaman di Lingjian dan hal yang diam-diam ia amati. Pada Era 2, ia mengenal kelompok dan kepentingan Jianghu di luar Lingjian melalui perjalanan ke Kota Shuanghe, tetapi belum menerima pendidikan bela diri resmi. Pengetahuannya berkembang bertahap melalui pengalaman, orang yang ditemui, informasi, bacaan, serta kesalahan pada era-era berikutnya.
 - Bakat Qian adalah membaca prinsip gerak dan hal yang benar-benar dapat diamati, bukan mengetahui segala hal. Ia tidak dapat membaca nama, sejarah, afiliasi, atau rahasia teknik dari gerakan semata.
 - Jika karakter luar mengetahui kemampuan khusus Qian, naskah wajib menunjukkan jalur informasinya: menyaksikan langsung, mendengar laporan dari saksi yang jelas, membaca catatan, atau memperoleh penjelasan. Jangan menggunakan alasan samar seperti "ia mengetahui kemampuan Qian" tanpa sebab yang diperlihatkan.
 
@@ -254,51 +254,9 @@ Luo Tian adalah putra Pemimpin Sekte Lingjian dalam rancangan karakter saat ini.
 
 Shen Qingyuan adalah tokoh pendekar muda dari klan pedang dalam rancangan turnamen lama. Peran, hubungan dengan Qian, hasil pertemuan, dan nasibnya belum ditetapkan. Jangan menulis kemenangan final Qian atau menjadikannya rival abadi sebelum fungsi tokoh tersebut lolos uji roadmap.
 
-## 10. Catatan Alur Lama (Historis, Bukan Roadmap Aktif)
+## 10. Status Roadmap
 
-Bagian ini mempertahankan keputusan dan rancangan terdahulu sebagai arsip konteks. Urutan, nomor bab, peristiwa, hasil pertarungan, dan status tokoh di bawah tidak mengikat roadmap baru. Jika bertentangan dengan dokumen rancangan era yang baru, gunakan roadmap baru setelah disetujui; sebelum persetujuan, perlakukan keduanya sebagai bahan yang perlu diuji.
-
-1. **Rancangan Era 1 historis yang telah dibatalkan:** Versi lama pernah merencanakan Qian diuji Gu Shouyuan, dibebaskan, lalu diterima sebagai murid luar. Rangkaian tersebut tidak berlaku dan tidak boleh dipakai sebagai kesinambungan cerita. Arah terbaru menempatkan Qian tetap sebagai budak pada akhir Era 1, dialokasikan ke Daftar Budak Tugas Berisiko; Gu tidak menebus atau membebaskannya. Lihat dokumen Era 1 terbaru untuk rancangan kerja yang berlaku.
-2. **Era 2 (rancangan tertutup):** Bagian ini belum boleh dikembangkan atau ditulis sebelum pengguna menyetujui Era 1. Setelah menjadi murid luar, Qian direncanakan menjalani pendidikan resmi, mempelajari dasar pedang Lingjian dan metode pengendalian qi yang ternyata tidak sepenuhnya cocok dengan respons tubuhnya. Ia mengalami kekalahan duel pertamanya, mengembangkan rangkaian tiga langkah yang belum matang, lalu mengikuti misi pengawalan berbahaya dan tantangan antarsekte. Ia masuk daftar awal calon peserta Turnamen Tujuh Sekte, tetapi belum menjadi wakil resmi Lingjian. Ketidakcocokan metode hanya berupa gejala yang belum dipahami Qian. Urutan dan rentang bab mengikuti kematangan alur.
-3. **Era 3, rentang lama yang dicabut:** Menjelajahi Jianghu. Qian memperluas pengalaman di luar Lingjian, terlibat dalam konflik pengiriman barang dan perdagangan gelap manual, menghadapi beragam aliran bela diri, serta mulai membentuk teknik pribadi. Pemeriksaan tabib dan catatan tua memberi petunjuk samar tentang respons qi yang tidak biasa, tetapi belum mengidentifikasi Jaringan Meridian Tiga Arus.
-4. **Era 4, rentang lama yang dicabut:** Konflik Changfeng berpusat pada hak penjagaan, pungutan jalan, patok batas, dan perbaikan jalur; bukan pencurian muatan atau manual seperti Era 3. Qian mengembangkan prototipe teknik, kembali ke Lingjian, lolos seleksi lima wakil, dan berangkat menuju turnamen.
-5. **Era 5, rentang lama yang dicabut:** Turnamen Tujuh Sekte. Qian mengalahkan Shen Qingyuan di final dan memperoleh hak akses sah serta diawasi ke Manual Inti Lingjian. Luo Tian baru mulai memperhatikan Qian setelah kemenangan tersebut.
-6. **Era 6, rentang lama yang dicabut:** Qian kembali ke Lingjian, menggunakan hak akses Manual Inti, dan menghadapi perubahan hubungan serta tekanan di dalam sekte. Luo Tian mengembangkan kecemburuan dan mulai mencari jalan memperoleh pengakuan serta akses; belum ada pencurian atau pembunuhan.
-7. **Era 7, rentang lama yang dicabut:** Rancangan lama menempatkan pencurian Manual Inti, pembunuhan Tetua Penjaga Manual, fitnah terhadap Qian, penghancuran dantian, pelarian dengan Pedang Eksekusi, dan pertemuan Xie San/Devan dalam satu rangkaian. Seluruh peristiwa dan urutannya belum disahkan roadmap baru.
-8. **Rancangan era pascakejatuhan:** pengembaraan Qian setelah kemungkinan kehilangan dantian. Outline lama telah ditarik dari jalur aktif; rancangan pascadantian tetap bahan historis dan harus diuji ulang.
-9. **Fase xianxia:** Perjalanan melalui tujuh Langit, misteri Devan dan susunan Saptaloka, hingga ending tertutup di Langit Ketujuh.
-
-Catatan historis Era 1 di Bible bukan rancangan adegan yang mengikat. Rancangan kerja Era 1 yang sedang dibahas berada di dokumen rancangan Era 1 tersendiri; ia belum menjadi kanon final sampai disetujui. Prosa pembuka telah dihapus.
-
-
-### Catatan Historis Era 8 — Tidak Mengikat Roadmap Baru
-
-Outline terperinci Era 8 versi lama yang menetapkan pembentukan simpul dan jenjang pada nomor bab tertentu **tidak lagi berlaku sebagai ketetapan aktif**. Rangkaian lama dipindahkan ke status arsip rancangan dan tidak boleh digunakan untuk memaksa cerita baru. Rancangan lama menganggap dantian Qian hancur dan ia bertemu Xie San setelah pelarian. Kedua keputusan itu belum dikunci; seluruh detailnya harus diuji terhadap rancangan era yang baru.
-
-### Catatan Historis Struktur Era 2 — Tidak Mengikat
-
-- Qian memulai Era 2 pada usia 14 tahun sebagai murid luar yang baru dibebaskan. Ia memiliki dasar tubuh, pernapasan, dan kesadaran awal qi, tetapi belum menguasai ilmu pedang resmi.
-- Ia belajar dasar ilmu pedang Lingjian dan pengendalian tenaga dalam melalui pengajaran sah. Bakat pengamatannya membantu membaca prinsip, pola, jarak, dan irama, tetapi bukan peniruan sempurna secara instan dan tidak menggantikan kekuatan, koordinasi, pengalaman, atau ketahanan tubuh.
-- Sebelum tugas lapangan pertama, Qian harus mengalami kekalahan terawasi yang tegas dari Xu Cheng. Alasannya harus lahir dari kepentingan praktis Qian dan konflik latihan yang masuk akal, bukan duel kehormatan atau aturan duel yang dibuat-buat. Tidak ada nomor bab tetap.
-- Metode kultivasi Lingjian menunjukkan respons yang tidak seragam pada tubuh Qian. Pengajar menganggap kendalinya belum matang; belum seorang pun mengenali Jaringan Meridian Tiga Arus. Qian tidak boleh mengubah metode resmi sesuka hati.
-- Qian mulai menyusun prototipe rangkaian perubahan garis serang, sudut/tempo, dan serangan balasan. Ini bukan jurus matang, bukan teknik rahasia, belum memiliki nama pada Era 2, dan dapat gagal ketika lawan tidak memberi respons yang ia harapkan.
-- Tugas lapangan pertama Era 2 adalah pemeriksaan Pos Batu Lonceng dan pencarian Song Jue, kurir yang membawa laporan bersegel tentang pungutan liar serta perampasan muatan. Fang Jichuan memimpin kelompok; Tang Mu ikut karena kepentingan dagang keluarganya pada jalur itu. Qian adalah anggota tingkat rendah, bukan pemimpin.
-- Pengamatan Qian membantu kelompok menghindari serangan pertama, tetapi serangan berikutnya melukai Tang dan Zhao Ning. Kelompok mundur atas keputusan Fang; Qian memilih membantu rekan yang terluka daripada mengejar Song Jue. Ini keputusan taktis yang masuk akal tetapi tetap meninggalkan kurir dan laporan.
-- Regu lanjutan dari pos penjagaan terdekat menyelamatkan Song Jue dengan mengikuti jejak yang dilaporkan Fang dan Qian. Para perampas utama lolos membawa laporan. Song hidup tetapi kecewa kepada Qian; ia dapat memahami alasan mundur tanpa harus memaafkan atau memusuhinya.
-- Tidak ada subplot investigasi peti ketiga/Pos Timbang/Pos Penghubung Beili yang berdiri sendiri dalam susunan Era 2 revisi. Informasi jalur yang diperlukan boleh muncul singkat sebagai konteks, tetapi tidak boleh menambah rangkaian administrasi panjang atau konspirasi baru.
-- Kunjungan Sekte Yunjin adalah pertukaran terbatas yang wajar, bukan permusuhan turun-temurun. Pei Zhaolin melihat sendiri pengamatan Qian dalam demonstrasi, lalu menguji Qian setelah izin tabib memungkinkan. Pei mengalahkan Qian melalui penguasaan jarak dan perubahan irama; kekalahan ini berbeda dari kekalahan Xu.
-- Pada akhir Era 2, Qian memiliki dasar resmi pedang Lingjian, kendali qi awal, pengalaman lapangan yang berakhir dengan kegagalan sebagian, dan prototipe rangkaian gerak yang belum matang. Ia belum menjadi nama besar Jianghu, belum masuk daftar awal Turnamen Tujuh Sekte, belum memiliki teknik khas matang, dan belum bercita-cita menjadi pendekar terkuat.
-- Era 2 berakhir dengan kesiapan terbatas untuk mengambil tugas luar, bukan promosi besar atau pengakuan berlebihan. Jalur pertama Qian ke Jianghu harus dipilih ulang melalui roadmap. Hindari misi pengawalan berulang dan jangan menganggap kontrak Qinghe sebagai pembuka wajib.
-- Tidak ada jumlah bab atau nomor bab tetap. Urutan peristiwa ditentukan oleh sebab-akibat, kematangan kemampuan, konsekuensi, dan pengalaman pembaca.
-
-### Tokoh Pendukung Era 2 yang Dikunci
-
-- **Han Zhenyu:** pengajar Balai Pengajaran, sekitar 45 tahun, tegas dan teliti. Ia mengajar dasar pedang Lingjian dan menilai Qian berdasarkan hasil latihan. Ia bukan musuh Qian atau guru rahasia.
-- **Xu Cheng:** rival murid luar berusia 16 tahun, berasal dari keluarga yang memiliki hubungan dengan lingkungan sekte. Ia arogan dan meremehkan latar belakang Qian. Ia memiliki dasar pedang lebih matang, tetapi bukan antagonis utama seluruh sekte.
-- **Tang Mu:** kenalan murid luar berusia 15 tahun dari keluarga pedagang kecil. Ia memperlakukan Qian dengan wajar, tetapi bukan sahabat atau anggota tim tetap. Ia memiliki kepentingan dan rasa takut sendiri.
-- **Pei Zhaolin:** murid tamu Sekte Yunjin berusia 17 tahun. Gaya pedangnya berbeda dari Lingjian dan menjadi tantangan eksternal pertama bagi Qian. Ia bukan musuh abadi atau sekutu tetap.
-- **Sekte Yunjin:** perguruan pedang regional yang memiliki hubungan kunjungan dan pertukaran terbatas dengan Lingjian. Sejarah, pemimpin, dan wilayahnya belum dikunci.
-- Rupa, usia, ciri fisik, dan watak di atas menjadi acuan konsistensi. Perkembangan hubungan dan keputusan mereka tetap harus ditunjukkan dalam adegan, bukan dianggap sudah dekat sejak awal.
+Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam indeks roadmap. Rancangan lama yang telah dibatalkan atau digantikan tidak disimpan sebagai panduan aktif di Bible. Untuk kesinambungan cerita, gunakan dokumen Era 1 dan Era 2 yang telah disetujui serta pedoman inti dalam dokumen ini.
 
 ## 11. Xie San / Devan
 
@@ -362,24 +320,6 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 - Penyembuhan tidak harus instan. Luka berat dapat membutuhkan beberapa tahap, bahan langka, atau tenaga dalam tabib. Namun jangan menjadikan cedera sebagai alasan berulang untuk meniadakan latihan, pertarungan, dan perkembangan fantasi.
 - Cedera Chen Qian harus ditangani dengan metode yang masuk akal di dalam dunia ini. Jangan menggambarkan perawatan utamanya sebagai sekadar mencuci luka, membalut kain, lalu menunggu seperti pengobatan modern biasa.
 - Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
-
-
-## Catatan Historis Struktur Era 2 — Tidak Mengikat
-
-> Bagian ini dan catatan struktur Era 3–4 di bawah merekam rancangan lama. Nomor bab, urutan, kontrak, hasil duel, dan hubungan sebab-akibatnya tidak berlaku otomatis. Gunakan hanya sebagai bahan yang dipilih kembali setelah diuji terhadap roadmap utama.
-
-Era 2 tidak boleh mengasumsikan Qian telah bebas atau menjadi murid luar sebelum mekanisme dan perkembangan tersebut dibangun serta disetujui dalam roadmap. Nomor bab dan panjang era tidak ditetapkan sebelum kebutuhan alur serta build-up diperiksa. Seluruh draf prosa Era 2 telah dihapus. Rancangan Era 2 terdahulu adalah bahan historis dan harus diuji ulang dalam roadmap global.
-
-Qian mempelajari ilmu pedang dasar Lingjian dan metode kultivasi resmi secara bertahap. Materi Tiga Belas Tebasan Dasar adalah pelajaran pengantar murid luar, bukan teknik rahasia. Han Zhenyu mengajar dengan tegas tanpa memberi jalan pintas. Qian tidak membawa luka permanen telapak tangan kanan sebagai batas karakter. Cedera selama perjalanan hanya berlaku jika ditimbulkan oleh peristiwa cerita dan tidak otomatis menjadi cacat jangka panjang.
-
-Qian kalah secara tegas dari Xu Cheng sebelum tugas lapangan pertama. Ia kemudian mengalami ketidakcocokan halus saat mengikuti metode sirkulasi qi Lingjian; gejala itu dianggap sebagai kendali qi yang belum matang dan belum mengungkap Jaringan Meridian Tiga Arus. Qian tidak boleh mengubah metode kultivasi secara sepihak. Rangkaian tiga tahap tetap prototipe tanpa nama, belum stabil, dan tidak boleh disamakan dengan Tiga Langkah Pemutus Irama yang baru dinamai setelah pengembangan lebih lanjut pada Era 3.
-
-Tugas lapangan pertama adalah pemeriksaan Pos Batu Lonceng di Jalur Sela Barat dan pencarian Song Jue, kurir yang membawa laporan bersegel tentang pungutan liar serta perampasan muatan. Fang Jichuan memimpin; Qian, Tang Mu, dan Zhao Ning menjadi anggota kelompok. Pengamatan Qian membantu kelompok menghindari serangan pertama, tetapi Tang dan Zhao Ning terluka. Kelompok mundur atas keputusan Fang; Qian membantu membawa rekan keluar dan tidak menyelamatkan Song sendiri. Regu lanjutan menemukan Song melalui petunjuk kelompok, sedangkan laporan bersegel tetap hilang dan para perampas utama lolos. Song menyatakan kekecewaan kepada Qian; ia tidak dipaksa memaafkan atau memusuhi Qian.
-
-Pertukaran bela diri dengan Sekte Yunjin adalah kunjungan regional yang wajar, bukan permusuhan turun-temurun. Pei Zhaolin melihat sendiri pengamatan Qian dalam demonstrasi yang dijadwalkan. Setelah tabib mengizinkan latihan terbatas, Pei mengungguli Qian melalui penguasaan jarak dan perubahan irama. Simulasi kelompok tidak menghasilkan kemenangan bersih karena Qian terlambat memberi isyarat.
-
-Pada akhir Era 2, Qian memiliki dasar resmi pedang Lingjian, kendali qi awal, pengalaman lapangan yang berakhir dengan kegagalan sebagian, dan prototipe rangkaian gerak yang belum matang. Ia belum menjadi nama besar Jianghu, belum masuk daftar awal Turnamen Tujuh Sekte, belum memiliki teknik khas matang, dan belum bercita-cita menjadi pendekar terkuat. Ia hanya layak mengikuti tugas luar terbatas di bawah pengawasan. Era 3 dapat dibuka melalui kontrak pengawalan menuju Qinghe yang memiliki fungsi berbeda dari misi pencarian Song Jue.
-
 
 
 ## Catatan Historis Struktur Era 3 — Nomor Bab Dicabut
