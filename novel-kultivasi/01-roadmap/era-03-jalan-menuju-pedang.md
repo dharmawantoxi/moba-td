@@ -124,9 +124,13 @@ Era berikutnya dapat berangkat dari persiapan dan pelaksanaan Uji Calon Murid. K
 8. Jangan menganggap rekomendasi sebagai kelulusan ujian, pembebasan, atau pengangkatan menjadi murid.
 9. Setiap bab harus memberi perkembangan atau perubahan keadaan yang berbeda; variasi lokasi atau tokoh saja tidak cukup untuk membuat fungsi dramatik baru.
 
-## 11. Hal yang Belum Diputuskan
+## 11. Penyelesaian Keputusan Lanjutan
 
-- Bentuk, tahapan, dan aturan Uji Calon Murid akan dirancang pada era berikutnya.
-- Pihak yang secara resmi mengajukan rekomendasi harus ditetapkan secara konsisten dengan struktur kewenangan Lingjian.
-- Kelulusan ujian tidak boleh otomatis membebaskan Qian; status kepemilikan dan akses pendidikan tetap memerlukan penyelesaian yang masuk akal.
-- Kegiatan bersama perguruan lain pada era ini menjadi latar kepentingan latihan, bukan alasan untuk menggeser fokus dari perjuangan Qian memperoleh akses pendidikan.
+Empat pokok yang sebelumnya dicatat sebagai belum diputuskan telah diselesaikan dalam garis besar Era 3 dan Era 4:
+
+1. **Bentuk, tahapan, dan aturan Uji Calon Murid:** dikembangkan dalam rangkaian ujian Era 4, terutama Bab 42–50. Ujian menilai kemampuan melalui beberapa bentuk pengujian dan pertarungan terbatas; bukan satu duel yang menentukan segalanya.
+2. **Pihak yang mengajukan rekomendasi:** Bab 41 menetapkan bahwa pejabat Lingjian yang memiliki kewenangan mengajukan Qian setelah bukti dari beberapa kejadian dipertimbangkan. Rekomendasi bukan kelulusan atau perubahan status.
+3. **Penyelesaian status budak dan akses pendidikan:** Bab 51–52 Era 4 menetapkan pemeriksaan administratif dan keputusan otoritas Lingjian. Qian baru dihapus dari daftar budak setelah keputusan resmi, lalu dimasukkan ke daftar murid luar. Kelulusan ujian saja tidak otomatis mengubah statusnya.
+4. **Kegiatan bersama perguruan lain:** tetap menjadi latar kepentingan latihan dan bukan pusat konflik Era 3. Batas fokus ini telah dijaga dalam garis besar final.
+
+Tidak ada keputusan Era 3 yang masih menunggu penetapan. Rujukan pelaksanaan keputusan di atas berada pada garis besar Era 3 dan Era 4; bagian ini tidak mengubah atau menambahkan peristiwa baru.
