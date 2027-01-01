@@ -64,7 +64,7 @@ Judul *Langit Kedua* adalah pertanyaan yang digantung sampai akhir: jika ada Lan
 - Kemenangan selalu berbayar: luka, kehilangan, keretakan meridian/dantian, nama baik, atau orang yang ditinggalkan.
 - Novel ini tragedi berdarah. Luka robek, darah, tulang patah, cacat permanen, dan kematian ditunjukkan langsung bila relevan. Gore bukan hiasan; setiap luka mengubah kemampuan tokoh.
 - Tidak ada pertolongan yang murah. Makanan, obat, simpati, dan perlindungan selalu mempunyai harga, utang, atau akibat politik.
-- Intrik adalah mesin cerita. Catatan sekte, utang tambang, laporan pengawas, saksi palsu, dan pujian resmi dipakai untuk mengendalikan hidup orang.
+- Intrik adalah mesin cerita. Utang, catatan sekte, laporan pengawas, saksi palsu, dan pujian resmi dapat dipakai untuk mengendalikan hidup orang; bentuknya harus lahir dari konflik yang benar-benar dipilih dalam roadmap.
 - Romance bersifat tragis: muncul saat Qian dewasa, sering berakhir dengan kematian, pengorbanan, atau pengkhianatan, dan menjadi bahan bakar revenge serta erosi moral Qian. Tidak ada romance anak-anak.
 - Membunuh adalah peristiwa berat, bukan efek suara. Chen Qian membunuh sebagai anti-hero bentukan keadaan, bukan sebagai pendekar suci dan bukan sebagai penjahat kartun.
 - Tidak ada kekuatan gratis dan tidak ada guru kuat yang memberi kultivasi cuma-cuma. Xie San/Devan rusak mental, datang-pergi, dan ajarannya hanya membuka jalan; Qian yang berjalan.
