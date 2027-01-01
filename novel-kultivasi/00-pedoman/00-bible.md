@@ -207,7 +207,7 @@ Setiap jurus bernama harus memiliki status dan asal-usul yang jelas. Secara defa
 
 Chen Qian memiliki dua bakat berbeda: **Jaringan Meridian Tiga Arus (三流异脉, Sanliu Yimai)** yang sangat langka dan diyakini telah punah, serta bakat memahami prinsip bela diri melalui pengamatan. Struktur meridian bukan tiga dantian, bukan jumlah meridian tambahan, dan tidak otomatis meningkatkan kapasitas atau tingkat kultivasi. Aliran Inti, Aliran Cabang, dan Aliran Silang adalah karakteristik hubungan serta pola sirkulasi qi.
 
-Sebelum dantian hancur, Qian menggunakan metode Lingjian dan kemudian mengembangkan **Sirkulasi Tiga Arus (三流循环, Sanliu Xunhuan)** melalui pengalaman serta percobaan sendiri.
+Qian saat ini menggunakan metode kultivasi Lingjian. **Sirkulasi Tiga Arus (三流循环, Sanliu Xunhuan)** merupakan kemungkinan pengembangan yang harus dibuktikan melalui pengalaman dan percobaan; Qian belum menguasainya pada akhir Era 6. Arah perkembangan ini tidak bergantung pada keputusan apakah dantiannya kelak tetap utuh atau hancur.
 
 Jika keputusan penghancuran dantian dipertahankan dalam roadmap final, kehancurannya bersifat permanen; dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu, penyebab, serta konsekuensi peristiwa ini belum dikunci dan harus ditentukan oleh kebutuhan dramatik. Sistem pascadantian yang sedang dikembangkan adalah **Sirkulasi Tanpa Pusat**. Qian menyerap qi dalam jumlah kecil, menyelaraskannya melalui sirkulasi berulang, lalu mempertahankannya sebagai aliran yang terus bergerak. Ia tidak menyimpan qi dalam dantian mini atau kumpulan simpul. Napas mengatur ritme; gerak tubuh membantu dorongan aliran; keduanya bukan sumber qi atau pusat penyimpanan pengganti.
 
@@ -288,7 +288,7 @@ Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam in
 
 **Langit Kedua adalah novel martial arts fantasy, bukan realisme historis atau kisah bela diri realistis.** Realisme hanya alat untuk menjaga sebab-akibat dan konsistensi, bukan batas bagi imajinasi. Dunia harus menghadirkan keajaiban khas genre: tenaga dalam yang nyata dan berkembang, jurus dengan efek luar biasa, teknik rahasia, gerakan melampaui kemampuan manusia biasa, ahli bela diri legendaris, pusaka, wilayah berbahaya, serta fenomena supernatural yang sesuai tingkat dunia. Pertarungan boleh spektakuler dan berskala besar; kekuatan Chen Qian boleh melampaui batas manusia seiring perkembangan kultivasinya. Jangan mengecilkan efek jurus, kemampuan, atau dunia hanya demi kesan realistis. Tetap jaga aturan internal, tahapan kekuatan, harga penggunaan kemampuan, dan konsekuensi agar fantasi terasa meyakinkan di dalam dunianya sendiri. **Fantasi adalah daya tarik utama; konsistensi mendukung fantasi, bukan membunuhnya.**
 
-## 16. Penegasan Martial Arts Fantasy
+## 16A. Penegasan Martial Arts Fantasy
 
 *Langit Kedua* adalah novel **martial arts fantasy**, bukan kisah realis tentang pekerja biasa yang kebetulan belajar pedang. Realisme hanya menjaga sebab-akibat dan konsistensi dunia; realisme tidak boleh membatasi daya imajinasi cerita.
 
