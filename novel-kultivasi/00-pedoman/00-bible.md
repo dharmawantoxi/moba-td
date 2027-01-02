@@ -145,6 +145,8 @@ Istilah Tiongkok campur penjelasan Indonesia. Sembilan lapis adalah kerangka kul
 | 8 | Yin Jin | Tenaga tersembunyi — tenaga dipadatkan & dikendalikan |
 | 9 | Dian Feng | Puncak — wuxia tertinggi manusia fana |
 
+**Aturan penyebutan ranah:** Setiap kali nama ranah kultivasi umum disebut dalam narasi, dialog, pikiran tokoh, ringkasan, atau dokumen pendukung, sertakan nomor tingkatnya. Gunakan format konsisten **Tingkat 1, Lian Ti** sampai **Tingkat 9, Dian Feng**. Jangan menyebut nama ranah saja, termasuk dalam penyebutan ulang setelah pengenalan pertama. Aturan ini berlaku untuk seluruh naskah, bukan hanya adegan penjelasan sistem kultivasi.
+
 Qinggong (langkah ringan), neigong (tenaga dalam), dan dantian adalah kosakata genre. Dantian Qian kelak dihancurkan secara permanen, jauh setelah ia meninggalkan Lingjian. Peristiwa itu tidak terjadi selama Era 1–7; sebab, pelaksanaan, dan konsekuensinya harus dibangun dalam roadmap lanjutan.
 
 ## 7. Sistem Xianxia — Tahap Sanskrit Buatan
