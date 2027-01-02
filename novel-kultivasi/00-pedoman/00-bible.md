@@ -25,7 +25,7 @@ Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Lan
 |---|---|
 | Judul | *Langit Kedua* |
 | Skala | Tidak ditentukan; mengikuti kebutuhan alur dan build-up |
-| Panjang bab | 2000–3000 kata per bab |
+| Panjang bab | Tidak ada batas jumlah kata tetap; panjang mengikuti kebutuhan dramatik dan kelengkapan bab. |
 | Genre | Tragedi martial arts fantasy, revenge, antihero, cultivation, intrik, dan romance tragis saat Qian dewasa |
 | Nada | Gelap, keras, dan berdarah; kekerasan memiliki sebab-akibat dan konsekuensi |
 | Transisi genre | Wuxia menuju xianxia Saptaloka dimulai pada Bab 1500 atau sesudahnya; build-up cerita tetap harus matang |
@@ -265,7 +265,7 @@ Roadmap aktif hanya terdiri atas era yang telah disetujui dan tercantum dalam in
 
 ## 12. Format Penulisan
 
-- 2000–3000 kata per bab.
+- Tidak ada batas minimum atau maksimum jumlah kata per bab. Panjang bab mengikuti kebutuhan dramatik, ruang adegan, perkembangan karakter, dan kelengkapan sebab-akibat. Jangan memotong bab hanya untuk mengejar batas kata, dan jangan memanjangkannya dengan pengulangan atau pengisi.
 - Bahasa Indonesia resmi (baku) yang tetap mengalir dan natural: seluruh prosa dan dialog memakai kata baku tanpa slang atau singkatan lisan seperti "nggak", "cuma", "bakal", dan "buat". **Kata ganti orang pertama mengikuti hubungan dan sikap tokoh, bukan satu bentuk untuk semua keadaan:** gunakan "saya" saat berbicara kepada orang yang dihormati, senior, atasan, atau dalam situasi resmi; gunakan "aku" kepada teman dekat atau orang yang sederajat ketika hubungan mereka terasa akrab. Bentuk terikat "-ku" (misalnya "kubawa" atau "kupilih") boleh digunakan sebagai bentuk orang pertama yang alami. Kata ganti orang kedua memakai "kamu"; hindari "kau". Sebutan Pak/Tuan tetap digunakan untuk orang yang dihormati. Pilihan kata ganti harus konsisten dalam satu hubungan dan berubah hanya jika hubungan atau suasana percakapan memang berubah. Bahasa resmi di sini bukan bahasa kaku tahun 1970-an: kalimat tetap utuh dan beragam panjangnya, tanpa telegram, tanpa kata arkais, dan tanpa kiasan. Kalimat pendek hanya untuk perintah, teriakan, dan catatan tertulis.
 - Nama tokoh tidak diulang pada setiap kalimat. Kata ganti seperti "ia" dan "dia" boleh dipakai jika orangnya sudah jelas dari kalimat sebelumnya.
 - Cerita bergerak lewat tindakan dan dialog. Rincian tempat harus konkret: suara, bau, cahaya, pakaian, dan benda yang terlihat.
