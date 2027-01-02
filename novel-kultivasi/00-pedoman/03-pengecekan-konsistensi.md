@@ -4,8 +4,8 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: merancang era satu per satu dalam dokumen terpisah; setelah suatu era disetujui, garis besar bab untuk era tersebut boleh langsung disusun meskipun era berikutnya belum dirancang.
-- Folder `03-naskah/` sengaja kosong. Jangan menulis prosa sebelum roadmap lengkap disetujui.
+- Tahap aktif: audit konsistensi kanon dan roadmap Era 1–7, yang seluruh rancangan era dan garis besar babnya telah disetujui (Bab 1–67), lalu melanjutkan perencanaan era berikutnya.
+- Folder `03-naskah/` sengaja kosong. Jangan menulis prosa sebelum seluruh perjalanan cerita dari pembukaan hingga ending dan garis besar babnya selesai dirancang, diaudit, serta disetujui.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar dan transisi genre.
 - Bible adalah sumber fondasi; indeks roadmap hanya navigasi, sedangkan setiap dokumen era yang telah disetujui menjadi sumber arah plot untuk era tersebut.
 - Rancangan era dan audit lama hanya bahan historis. Jangan menganggapnya kanon hanya karena pernah ditulis.
@@ -26,6 +26,8 @@
 - Struktur Meridian Tiga Arus terpisah dari bakat pengamatan. Keduanya tidak memberi kekuatan atau penguasaan otomatis.
 - Cedera Qian harus berasal dari peristiwa konkret dan kebutuhan dramatik. Dampak serta pemulihannya mengikuti kondisi aktual dan kaidah pengobatan fantasi dunia ini.
 - Jangan menciptakan cacat permanen hanya untuk memberi protagonis kelemahan tambahan, dan jangan memakai realisme medis modern untuk menutup kemungkinan pemulihan fantastis.
+- Dantian Qian telah ditetapkan hancur permanen jauh setelah ia meninggalkan Lingjian; peristiwa ini tidak terjadi dalam Era 1–7.
+- Qian bertemu Xie San untuk pertama kali pada Era 7, Bab 66–67, saat masih menjadi murid luar Lingjian. Pertemuan kedua baru berlangsung jauh kemudian setelah Qian meninggalkan Lingjian dan dantiannya hancur.
 - Pedang adalah senjata utama; identitas bertarung tumbuh melalui perubahan ritme, distribusi tenaga, lintasan, dan serangan berlapis.
 
 ## 3. Lingjian dan tokoh awal
