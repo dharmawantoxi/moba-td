@@ -4,7 +4,7 @@ Pagi itu, Qian dan Deng Shun diminta mengantar dua peti perlengkapan ke halaman 
 
 Deng berjalan lebih lambat dari biasanya. Lutut kanannya masih kaku setelah mengangkat keranjang besi sehari sebelumnya. Qian mengambil sisi peti yang lebih berat tanpa diminta. Mereka tidak membicarakan kesepakatan kemarin; selama pekerjaan berjalan, bantuan itu sudah menjadi bagian dari pertukaran mereka.
 
-Halaman samping Balai Pengajaran lebih luas daripada halaman penyimpanan. Tanahnya dipadatkan dan disapu bersih. Di satu sisi berdiri deretan rak senjata latihan, sementara di sisi lain terdapat sasaran kayu dengan lapisan kulit tebal. Beberapa murid luar berlatih berpasangan. Seragam biru mereka tampak bersih, berbeda dari pakaian kusam yang dikenakan Qian dan Deng.
+Halaman samping Balai Pengajaran lebih luas daripada halaman penyimpanan. Tanahnya dipadatkan dan disapu bersih. Di satu sisi berdiri deretan rak senjata latihan: pedang kayu, tombak pendek, tongkat, dan beberapa bilah tumpul untuk latihan berpasangan. Di sisi lain terdapat sasaran kayu dengan lapisan kulit tebal. Beberapa murid luar berlatih berpasangan. Seragam biru mereka tampak bersih, berbeda dari pakaian kusam yang dikenakan Qian dan Deng.
 
 Qian sudah beberapa kali melihat murid luar dari kejauhan. Mereka bukan pekerja, bukan pelayan, dan bukan pula orang yang bebas menentukan semua urusannya sendiri. Namun, ia belum pernah melihat dengan dekat bagaimana hari-hari mereka diatur.
 
@@ -20,7 +20,7 @@ Deng menunjuk tempat yang dimaksud. Mereka menurunkan peti, lalu membuka penutup
 
 Murid tersebut mencatat sesuatu pada papan kecil. “Tunggu sampai selesai diperiksa. Jangan menyentuh senjata di rak.”
 
-Qian mengangguk. Ia melihat beberapa murid luar berhenti berlatih untuk mengambil air. Di dekat serambi, papan panjang memuat nama-nama, tanda kehadiran, dan pembagian tugas. Seorang murid mencocokkan namanya dengan daftar sebelum membawa dua ember ke sisi halaman.
+Qian mengangguk. Ia melihat beberapa murid luar berhenti berlatih untuk mengambil air. Di dekat serambi, papan panjang memuat nama-nama, tanda kehadiran, dan pembagian tugas. Seorang murid mencocokkan namanya dengan daftar sebelum membawa dua ember ke sisi halaman. Di bawah papan itu tergantung gulungan pengumuman dengan cap Balai Urusan Dalam.
 
 “Setiap hari mereka juga bekerja?” tanya Qian pelan.
 
@@ -32,7 +32,13 @@ Deng mengikuti arah pandangnya. “Murid sekte bukan berarti hanya berlatih.”
 
 Deng mengatakannya tanpa nada iri. Ia sudah terlalu lama hidup di kawasan kerja untuk menganggap seragam biru sebagai sesuatu yang bisa diperoleh hanya dengan menginginkannya.
 
-Sebelum Qian sempat bertanya lebih jauh, suara langkah teratur terdengar dari bangunan utama. Seorang murid senior keluar bersama dua murid lain. Jubah birunya memiliki sulaman garis perak di lengan, tanda kedudukan yang tidak dimiliki murid luar biasa. Pedang panjang tergantung di pinggangnya. Ia tidak membawa senjata latihan.
+“Siapa yang menentukan pekerjaan mereka?”
+
+“Balai Urusan Dalam mengatur banyak urusan sehari-hari dan pembagian tempat. Balai Tugas mengumumkan penugasan yang membutuhkan orang. Balai Pengajaran mengurus pelajaran dan penilaian bela diri. Kalau ada pelanggaran, Balai Disiplin yang menangani.” Deng mengencangkan ikatan peti yang terbuka. “Di atas para tetua balai ada Dewan Tetua. Pemimpin Sekte memegang keputusan tertinggi. Tapi jangan kira setiap orang di dalam Lingjian bisa memerintah semua orang.”
+
+Qian menyimpan nama-nama itu. Ia pernah mendengar beberapa sebutan dari para pengawas, tetapi baru sekarang mulai memahami bahwa setiap balai memiliki urusan dan batas kewenangannya sendiri.
+
+Sebelum ia sempat bertanya lebih jauh, suara langkah teratur terdengar dari bangunan utama. Seorang murid senior keluar bersama dua murid lain. Jubah birunya memiliki sulaman garis perak di lengan, tanda kedudukan yang tidak dimiliki murid luar biasa. Pedang panjang tergantung di pinggangnya. Ia tidak membawa senjata latihan.
 
 Para murid yang sedang berlatih segera berhenti. Beberapa memberi hormat.
 
@@ -40,15 +46,37 @@ Para murid yang sedang berlatih segera berhenti. Beberapa memberi hormat.
 
 Lelaki itu mengangguk singkat. Ia berjalan ke tengah halaman, lalu berdiri di depan sasaran kayu yang lebih tebal daripada sasaran latihan biasa. Seorang murid membawa pedang lain dan menyerahkannya dengan kedua tangan.
 
-“Perhatikan baik-baik,” kata murid senior itu. “Jangan mengejar kerasnya tebasan. Perhatikan kapan tenaga dilepaskan.”
+“Perhatikan baik-baik,” kata murid senior itu. “Hari ini kita mengulang Tebasan Belah Serat. Jangan mengejar kerasnya tebasan. Perhatikan kapan tenaga dilepaskan dan bagaimana bilah menyentuh sasaran.”
 
 Qian masih berjongkok di samping peti. Ia mengangkat kepala.
+
+Salah seorang murid luar mengangkat tangan. “Saudara Senior, apakah bentuk ini termasuk Enam Bentuk Pedang Lingfeng?”
+
+“Benar. Ini bentuk keempat. Kalian boleh mempelajari keenam bentuk dasar setelah menguasai pijakan dan menerima izin pengajar. Jangan melompat ke bentuk berikutnya hanya karena ingin cepat terlihat hebat.”
+
+Murid senior mengangkat pedang. “Enam Bentuk Pedang Lingfeng adalah dasar ilmu pedang yang dibuka bagi murid luar. Bentuknya tidak rumit, tetapi setiap gerak memiliki tujuan. Ada bentuk untuk menyambut serangan, memotong garis masuk, menutup sisi tubuh, memecah pertahanan, mengubah arah bilah, dan mengakhiri rangkaian. Kalian tidak akan memahami gunanya jika hanya menghafal urutan.”
+
+Ia mengembalikan pedang sebentar kepada pembawanya, lalu menunjuk murid lain yang berdiri di tepi halaman.
+
+“Dan jangan lupakan Langkah Menapak Kabut. Itu bukan jurus untuk menghilang. Ia mengajarkan cara mengubah pijakan tanpa membuang keseimbangan. Murid yang hanya menghafal bentuk pedang akan mudah kehilangan posisi ketika lawannya tidak berdiri diam.”
+
+Seorang murid bertanya, “Apakah semua teknik Lingjian dibuka untuk murid luar?”
+
+“Tidak. Kalian mendapat dasar yang memang diperuntukkan bagi murid luar. Metode dan teknik tertentu membutuhkan sumbangan kontribusi, rekomendasi pengajar, atau izin balai. Ilmu pedang tingkat lanjut dan beberapa metode khusus hanya diajarkan kepada murid dalam atau orang yang mendapat izin langsung. Manual bukan barang yang boleh disalin sesuka hati.”
+
+Murid senior melanjutkan, “Lingjian dikenal sebagai sekte pedang, tetapi bukan berarti semua orang di sini hanya belajar mengayunkan pedang. Ada latihan tombak untuk menjaga barisan dan menghadapi lawan berkuda, tongkat untuk pertahanan serta pengendalian jarak, juga teknik telapak untuk keadaan ketika senjata tidak dapat digunakan. Namun, ilmu-ilmu itu bukan pengganti jalan utama sekte. Dasar pedang tetap menjadi ukuran penting bagi murid yang ingin berkembang di Lingjian.”
+
+Qian memperhatikan rak senjata. Ia sebelumnya mengira pedang adalah satu-satunya senjata yang dianggap pantas di tempat ini. Ternyata sekte itu memiliki lebih banyak cara bertarung, meskipun semuanya berada di bawah aturan dan kepentingan yang sama.
 
 Murid senior mengambil posisi. Kaki kirinya maju setengah langkah, sementara kaki kanan berada sedikit menyamping. Ujung pedang mengarah ke bawah. Tidak ada gerakan besar. Bahunya tampak santai, tetapi tangan yang menggenggam gagang pedang tidak bergeser sedikit pun.
 
 Ia menarik napas.
 
-Tebasan itu datang begitu cepat hingga mata Qian hanya menangkap kilatan bilah. Suara benturannya pendek, hampir tertelan desir angin. Pedang menyentuh sasaran sesaat lalu berhenti di sisi tubuh murid senior.
+“Tebasan Belah Serat,” katanya.
+
+Bilah bergerak.
+
+Tebasan itu datang begitu cepat hingga mata Qian hanya menangkap kilatan. Suara benturannya pendek, hampir tertelan desir angin. Pedang menyentuh sasaran sesaat lalu berhenti di sisi tubuh murid senior.
 
 Sesaat kemudian, bagian dalam sasaran kayu berderak.
 
@@ -64,35 +92,45 @@ Ada jeda kecil antara tarikan napas dan gerak bilah. Terlalu singkat untuk diseb
 
 “Lihat bagian sasaran yang pecah,” kata murid senior. “Tenaga tidak berhenti pada permukaan.”
 
-Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menembus bagian dalamnya.”
+Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menghantarkan tenaga sampai ke bagian dalam.”
 
-“Bukan menembus dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tenaga dalam mengikuti bilah. Jika hanya mengandalkan otot, sasaran ini akan terpental atau terbelah dari luar.”
+“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tebasan ini memakai bentuk pedang yang benar, lalu tenaga dalam dialirkan mengikuti bilah pada saat sentuhan. Jika pijakan dan arah tenaga keliru, qi hanya akan terbuang atau membuat bilah terpental.”
 
-Seorang murid yang lebih muda mengangkat tangan. “Apakah itu karena Saudara Senior sudah mencapai Tingkat 7, Hua Jin?”
+“Apakah itu pelepasan tenaga dalam?” tanya seorang murid yang lebih muda.
+
+“Sebagian. Tetapi jangan campuradukkan semua kemampuan qi.” Murid senior mengetukkan ujung pedang ke tanah. “Seorang praktisi yang baru membangkitkan qi pada Tingkat 1, Lian Ti, sudah dapat mengalirkannya untuk memperkuat tubuh atau senjata. Dalam keadaan tertentu, ia bahkan dapat melepaskan denyut pendek dari telapak atau bilah pada jarak sangat dekat. Itu belum berarti ia mampu mengirim serangan jauh.”
+
+Ia mengangkat dua jari.
+
+“Pada Tingkat 2, Tong Jin, penyaluran melalui otot dan tendon lebih stabil. Semburan pendek dapat diarahkan dan diulang dalam rangkaian gerak. Tingkat 3, Duan Gu, memberi daya pemusatan dan daya tembus yang lebih baik. Tingkat 4, Xue Yong, memungkinkan sirkulasi seluruh tubuh dipertahankan sehingga penguatan dan serangan qi dapat dilakukan beruntun.”
+
+“Lalu Tingkat 5?” tanya murid lain.
+
+“Nei Xi. Cadangan qi lebih matang dan serangan jarak menengah mulai dapat dipertahankan. Tingkat 6, Tong Mai, adalah kendali meridian yang lebih presisi. Praktisi dapat membagi atau mengalihkan aliran dengan cara yang tidak mudah dilakukan orang di bawahnya.”
+
+Murid muda yang tadi bertanya kembali mengangkat tangan. “Kalau begitu, apakah Saudara Senior sudah mencapai Tingkat 7, Hua Jin?”
 
 Murid senior itu meliriknya. “Kau bahkan belum menjaga napasmu tetap teratur selama sepuluh rangkaian. Jangan sibuk menebak tingkat orang lain.”
 
 Beberapa murid tertawa kecil. Murid muda itu menunduk, tetapi tidak tampak tersinggung.
 
-“Kalau begitu, bagaimana membedakan tingkat seorang praktisi?” tanya murid lain.
+“Jadi apa yang berbeda pada Tingkat 7?” tanya seorang murid yang lebih tua.
 
-“Jangan menilai hanya dari satu tebasan. Ada sembilan tingkat dalam jalur bela diri manusia fana.” Murid senior mengangkat pedang dan meletakkan ujungnya ke tanah. “Tingkat 1, Lian Ti, melatih fondasi tubuh. Tingkat 2, Tong Jin, membuat kekuatan tersalur melalui tendon. Tingkat 3, Duan Gu, menempa tulang. Tingkat 4, Xue Yong, memperkuat aliran darah dan daya tahan. Keempatnya masih termasuk penempaan tubuh.”
+“Manifestasi.” Murid senior mengangkat pedang dan mengarahkannya ke sasaran yang telah retak. “Pada tingkat itu, qi dapat dibentuk menjadi wujud bela diri yang lebih nyata—bilah tenaga, telapak, lapisan tekanan, atau bentuk lain sesuai metode penggunanya. Bukan sekadar denyut atau semburan yang lepas dari tubuh. Tingkat 8, Yin Jin, memadatkan dan mengendalikan manifestasi itu dengan lebih baik. Tingkat 9, Dian Feng, adalah puncak yang dikenal dalam jalur bela diri manusia fana.”
 
-Ia mengangkat satu jari. “Tingkat 5, Nei Xi, adalah saat tenaga dalam mulai terbentuk dan dantian menjadi pusat pengolahannya. Tingkat 6, Tong Mai, berarti meridian telah terbuka sehingga qi dapat digunakan dalam jurus. Tingkat 7, Hua Jin, memungkinkan tenaga dalam dilepaskan keluar tubuh. Tingkat 8, Yin Jin, memadatkan dan mengendalikan tenaga dengan lebih halus. Tingkat 9, Dian Feng, adalah puncak jalur manusia fana.”
+Ia menurunkan pedang.
 
-Ia berhenti sejenak, membiarkan para murid mencerna urutan itu.
+“Jangan mengira seseorang yang dapat melepaskan qi sederhana sudah mencapai Hua Jin. Dan jangan mengira orang yang mencapai satu tingkat otomatis mampu menggunakan semua teknik pada tingkat itu. Metode, kendali, pengalaman, dan kecocokan tetap menentukan.”
 
-“Jangan mengira setiap orang yang mencapai satu lapis akan memiliki kemampuan sama. Metode, kendali, pengalaman, dan teknik tetap menentukan. Orang yang baru memasuki Tingkat 6, Tong Mai bisa saja kalah dari praktisi Tingkat 5, Nei Xi yang lebih berpengalaman.”
-
-Qian menyimpan urutannya dalam ingatan. Tingkat 1, Lian Ti. Tingkat 2, Tong Jin. Tingkat 3, Duan Gu. Tingkat 4, Xue Yong. Tingkat 5, Nei Xi. Tingkat 6, Tong Mai. Tingkat 7, Hua Jin. Tingkat 8, Yin Jin. Tingkat 9, Dian Feng. Nomor dan nama itu lebih mudah diingat daripada deretan istilah tanpa urutan. Setiap tingkat memiliki perbedaan yang dapat mengubah cara seseorang bergerak dan bertarung.
+Qian menyimpan urutannya dalam ingatan. Tingkat 1, Lian Ti. Tingkat 2, Tong Jin. Tingkat 3, Duan Gu. Tingkat 4, Xue Yong. Tingkat 5, Nei Xi. Tingkat 6, Tong Mai. Tingkat 7, Hua Jin. Tingkat 8, Yin Jin. Tingkat 9, Dian Feng. Nama dan urutannya lebih mudah diingat setelah ia mendengar apa yang berubah pada setiap tingkat.
 
 Murid senior kemudian menunjuk kelompok di halaman.
 
-“Sebagian besar murid luar baru masih membangun fondasi pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Mereka yang sudah lama berlatih biasanya berusaha mencapai Tingkat 3, Duan Gu dan Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi bagi murid luar. Jangan mengira semua orang di halaman ini sudah memiliki tenaga dalam.”
+“Sebagian besar murid luar baru masih membangun fondasi pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Mereka yang sudah lama berlatih biasanya berusaha mencapai Tingkat 3, Duan Gu dan Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi bagi murid luar. Tingkat 6, Tong Mai tidak lazim di antara mereka. Jangan mengira semua orang di halaman ini sudah memiliki tenaga dalam yang matang.”
 
 “Kalau begitu, murid dalam semuanya sudah mencapai Tingkat 5, Nei Xi?” tanya murid muda tadi.
 
-“Tidak semuanya. Kedudukan murid bukan sekadar angka tingkat kultivasi. Murid dalam dipilih karena dasar, kemampuan, prestasi, dan kepercayaan sekte. Banyak yang berada di Tingkat 5, Nei Xi atau Tingkat 6, Tong Mai. Ada yang lebih tinggi, ada pula yang baru memasuki tahap itu. Murid inti dipilih dari mereka yang menonjol, bukan diberikan kepada siapa pun yang sekadar mencapai satu lapis.”
+“Tidak semuanya. Kedudukan murid bukan sekadar angka tingkat kultivasi. Murid dalam dipilih karena dasar, kemampuan, prestasi, dan kepercayaan sekte. Banyak yang berada di Tingkat 3 sampai 5. Murid dalam senior atau yang sangat menonjol dapat mencapai Tingkat 6. Murid inti dipilih dari mereka yang benar-benar menonjol, bukan diberikan kepada siapa pun yang sekadar mencapai satu lapis.”
 
 “Lalu mengapa ada murid luar yang lebih kuat daripada murid dalam?”
 
@@ -102,31 +140,37 @@ Qian menoleh sekilas kepada Deng. Lelaki tua itu mendengarkan sambil merapikan t
 
 “Kalau menjadi murid luar, apa yang didapat?” tanya seorang murid.
 
-“Tempat tinggal di kawasan murid, jatah dasar, halaman latihan, pengajaran dasar, serta izin mempelajari metode dan teknik yang dibuka untuk tingkat kalian. Kalian juga mendapat kesempatan menukar kontribusi tugas dengan perlengkapan atau sumber daya yang tersedia.”
+“Tempat tinggal di kawasan murid, jatah dasar, halaman latihan, pengajaran dasar, serta izin mempelajari metode dan teknik yang dibuka untuk tingkat kalian. Kalian dapat memulai dari Qingfeng Xinfa untuk mengatur napas dan sirkulasi qi, lalu mempelajari Enam Bentuk Pedang Lingfeng dan Langkah Menapak Kabut setelah memenuhi syarat pengajar. Kalian juga dapat mengumpulkan kontribusi melalui tugas untuk mengajukan akses pada perlengkapan, bahan latihan, atau pelajaran tambahan yang tidak diberikan kepada semua orang.”
+
+“Apakah kontribusi itu bisa membeli semua manual?”
+
+“Tidak. Ada manual yang memang bukan untuk murid luar. Ada pula teknik yang hanya boleh dipelajari setelah pengajar menilai dasar kalian. Kontribusi membuka kesempatan, bukan menghapus batas kedudukan.”
 
 “Dan tugas?” tanya murid lain.
 
-“Kewajiban tetap ada. Kalian mendapat giliran menjaga fasilitas, membantu pekerjaan balai, mengawal barang, atau mengikuti penugasan sesuai kemampuan. Tugas yang lebih penting bisa memberi kontribusi lebih besar, tetapi risikonya juga meningkat. Jangan menganggap seragam ini membuat kalian boleh menghindari semua perintah.”
+“Kewajiban tetap ada. Kalian mendapat giliran menjaga fasilitas, membantu pekerjaan balai, mengawal barang, atau mengikuti penugasan sesuai kemampuan. Tugas yang lebih penting bisa memberi kontribusi lebih besar, tetapi risikonya juga meningkat. Balai Tugas mengumumkan kebutuhan, Balai Urusan Dalam mengurus pembagian dan catatan, sedangkan pemimpin kelompok bertanggung jawab atas pelaksanaan di lapangan. Jangan menganggap seragam ini membuat kalian boleh menghindari semua perintah.”
 
 “Apakah kita boleh keluar dari markas kapan saja?”
 
 “Tidak ketika sedang memegang tugas atau kewajiban. Perjalanan keluar harus memiliki izin atau penugasan yang sah. Manual tingkat lanjut, ruang latihan khusus, dan sumber daya langka juga tidak terbuka untuk semua murid luar. Hak kalian lebih besar daripada pekerja, tetapi tetap ada batas.”
 
-Murid senior mengembalikan pedang kepada pembawanya. “Murid dalam memperoleh pengajaran lebih dekat dan akses lebih tinggi. Tuntutan mereka juga lebih besar. Jangan mengejar kedudukan hanya karena melihat orang lain mendapat perlakuan istimewa. Jika kalian belum sanggup memenuhi kewajibannya, kedudukan itu hanya akan menjadi beban.”
+Murid senior mengembalikan pedang kepada pembawanya. “Murid dalam memperoleh pengajaran lebih dekat dan akses lebih tinggi. Mereka dapat mempelajari metode yang tidak dibuka untuk murid luar dan menerima bimbingan langsung dari pengajar tertentu. Tuntutan mereka juga lebih besar. Jangan mengejar kedudukan hanya karena melihat orang lain mendapat perlakuan istimewa. Jika kalian belum sanggup memenuhi kewajibannya, kedudukan itu hanya akan menjadi beban.”
 
 Qian memahami mengapa para murid itu memberi hormat kepada lelaki tersebut. Bukan hanya karena sulaman perak di lengannya, melainkan karena ia memiliki kemampuan, hak, dan tanggung jawab yang berada di atas mereka.
 
 Ia memandang seragam biru para murid luar. Mereka mendapat makanan, tempat tinggal, dan kesempatan belajar. Mereka juga harus berlatih, menjalankan tugas, serta mematuhi aturan. Bagi Qian, semua itu terdengar seperti kehidupan yang jauh lebih lapang daripada barak budak, meskipun bukan kebebasan sepenuhnya.
 
+Namun, ada satu hal yang terus mengganggu pikirannya. Semua nama teknik dan metode itu memiliki pintu masuk. Ada yang dibuka untuk murid luar, ada yang menuntut kontribusi, ada yang hanya diberikan kepada murid dalam. Bagi orang yang tidak memiliki status murid, bahkan teknik dasar yang dianggap biasa oleh mereka tetap berada di balik pintu.
+
 “Letakkan peti kedua di dekat rak,” kata murid pengawas perlengkapan.
 
 Qian dan Deng kembali bekerja. Ketika mereka selesai membuka penutup peti, murid pengawas menghitung pasak dan bantalan, lalu memberi tanda pada daftar.
 
-Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang gerakan yang baru saja diperagakan. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek.
+Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang Tebasan Belah Serat. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek.
 
 Gerakannya belum rapi. Pada percobaan ketiga, ujung pedang turun terlalu cepat dan bahunya terangkat.
 
-“Berhenti,” kata seorang pengajar yang berdiri di serambi. “Kau menggerakkan lengan lebih dulu. Ulangi dari pijakan.”
+“Berhenti,” kata seorang pengajar yang berdiri di serambi. “Kau menggerakkan lengan lebih dulu. Ulangi dari pijakan. Kalau dasar Langkah Menapak Kabut saja belum benar, kau akan kehilangan keseimbangan ketika mencoba menggabungkannya dengan pedang.”
 
 Murid itu menarik napas dan mengulanginya.
 
@@ -138,7 +182,7 @@ Qian menoleh. “Aku hanya melihat.”
 
 “Melihat boleh. Tapi jangan sampai kita menunggu perintah baru karena pekerjaan belum selesai.”
 
-Mereka mengangkat peti kosong dan membawanya keluar dari halaman. Di lorong batu, suara latihan kembali terdengar. Qian masih mengingat tebasan murid senior dan penjelasan tentang sembilan lapis kultivasi.
+Mereka mengangkat peti kosong dan membawanya keluar dari halaman. Di lorong batu, suara latihan kembali terdengar. Qian masih mengingat tebasan murid senior, nama-nama teknik yang disebutkan, dan penjelasan tentang sembilan tingkat kultivasi.
 
 Di dekat gudang, mereka diminta memindahkan beberapa potong kayu penyangga ke rak belakang. Deng mengambil dua potong yang lebih pendek. Qian mengangkat sepotong yang lebih panjang dan membawanya ke rak.
 
@@ -182,7 +226,7 @@ Qian menatap tangan Deng yang sedang mengatur kayu. Jari-jari lelaki tua itu ber
 
 “Dengan belajar dari orang yang tahu, bukan dengan mencuri bentuk gerak yang terlihat.” Deng berhenti sejenak. “Aku bisa menunjukkan cara berdiri agar tidak mudah jatuh. Aku tidak bisa mengajarimu menyalurkan tenaga dalam. Itu bukan ilmu yang kupunya.”
 
-Qian mengangguk. Ia tidak meminta Deng mencoba menjelaskan tebasan tadi.
+Qian mengangguk. Ia tidak meminta Deng mencoba menjelaskan Tebasan Belah Serat atau Langkah Menapak Kabut. Nama-nama itu hanya menambah hal yang belum dapat disentuhnya.
 
 Mereka menyelesaikan pekerjaan dan mengembalikan alat ke tempatnya. Ketika pembantu gudang memeriksa daftar, ia menegur mereka karena satu potong kayu diletakkan tidak sesuai ukuran. Deng menjawab bahwa ia akan memindahkannya. Qian mengambil kayu itu dan menaruhnya di rak yang benar.
 
@@ -191,6 +235,8 @@ Menjelang sore, mereka kembali melewati halaman samping Balai Pengajaran untuk m
 Qian berhenti sesaat.
 
 Retakan pada kayu tampak lebih jelas dari dekat. Bagian luarnya terbelah mengikuti arah tebasan, tetapi serat di bagian dalam pecah dalam pola yang tidak sepenuhnya sama. Ia mencoba membayangkan lintasan pedang, lalu mengingat posisi kaki, jeda napas, dan gerak pinggang murid senior.
+
+Ia kini mengetahui nama tebasan itu, tetapi nama tidak menjelaskan bagaimana tenaga dalam mengalir di sepanjang bilah. Ia juga tahu bahwa bentuk tersebut termasuk salah satu ilmu pedang yang dapat dipelajari murid luar setelah memenuhi syarat. Pengetahuan itu tidak membuatnya lebih dekat untuk menguasainya.
 
 “Qian.”
 
@@ -208,7 +254,7 @@ Ia tidak tahu berapa lama murid itu telah berlatih, atau berapa banyak kesalahan
 
 Qian kembali berjalan.
 
-Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama yang didengarnya. Tingkat 1, Lian Ti hingga Tingkat 9, Dian Feng. Di antara nama-nama itu ada jarak yang tidak dapat ditempuh hanya dengan menonton satu demonstrasi.
+Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama tingkat kultivasi yang didengarnya, dari Lian Ti hingga Dian Feng. Ia juga mengingat tiga nama dari ilmu bela diri Lingjian: Enam Bentuk Pedang Lingfeng, Langkah Menapak Kabut, dan Tebasan Belah Serat. Nama-nama itu bukan sekadar sebutan untuk gerakan. Masing-masing memiliki aturan, kegunaan, dan syarat untuk dipelajari.
 
 Ia juga mengingat penjelasan tentang murid luar. Mereka memiliki tempat tinggal, makanan, pengajaran, dan akses pada ilmu yang tidak boleh disentuh budak. Sebagai gantinya, mereka menjalankan tugas dan tunduk pada aturan sekte. Mereka bukan orang bebas, tetapi setidaknya mereka memiliki jalan untuk memperkuat diri.
 
@@ -216,6 +262,6 @@ Qian menatap telapak tangannya yang kapalan.
 
 Jalan itu belum terbuka baginya. Ia bahkan belum diizinkan memasuki halaman latihan sebagai murid. Namun, sekarang ia tahu apa yang berada di balik seragam biru itu—bukan sekadar kedudukan yang lebih baik, melainkan hak untuk belajar, sumber daya untuk berkembang, dan kesempatan untuk menjadi seseorang yang tidak mudah diperlakukan seperti barang.
 
-Ia merebahkan tubuh. Di benaknya, sasaran kayu itu masih berdiri sesaat setelah tebasan, sebelum retakan dari dalam membuatnya pecah.
+Ia merebahkan tubuh. Di benaknya, sasaran kayu itu masih berdiri sesaat setelah Tebasan Belah Serat dilepaskan, sebelum retakan dari dalam membuatnya pecah.
 
-Ia belum memahami bagaimana tenaga dalam mengikuti bilah. Namun, untuk pertama kalinya, ia dapat membayangkan jarak yang harus ditempuh seseorang dari tubuh yang hanya kuat karena bekerja menuju tubuh seorang pendekar.
+Ia belum memahami bagaimana tenaga dalam mengikuti bilah. Tetapi untuk pertama kalinya, ia dapat membayangkan bahwa jalan seorang pendekar bukan hanya soal kekuatan tubuh atau satu gerakan yang mengagumkan. Di dalam Lingjian, bahkan ilmu dasar memiliki susunan, tingkatan, dan pintu yang harus dibuka satu demi satu.
