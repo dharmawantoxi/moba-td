@@ -1,5 +1,7 @@
 # Bab 5 — Tali yang Berjumbai
 
+**Status: FINAL — DISETUJUI PENGGUNA.**
+
 Pagi berikutnya, Qian dibangunkan sebelum bunyi kentongan pertama selesai. Para pekerja diminta berkumpul di halaman penyimpanan. Udara masih dingin dan tanah di dekat saluran air basah oleh embun. Beberapa orang membawa keranjang, sementara yang lain menunggu pembagian alat.
 
 Ma Zhen berdiri di depan meja catatan. Ia memeriksa daftar, lalu menyebut beberapa nama.
