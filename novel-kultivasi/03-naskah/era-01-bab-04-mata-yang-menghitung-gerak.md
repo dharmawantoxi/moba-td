@@ -46,7 +46,7 @@ Para murid yang sedang berlatih segera berhenti. Beberapa memberi hormat.
 
 Lelaki itu mengangguk singkat. Ia berjalan ke tengah halaman, lalu berdiri di depan sasaran kayu yang lebih tebal daripada sasaran latihan biasa. Seorang murid membawa pedang lain dan menyerahkannya dengan kedua tangan.
 
-“Perhatikan baik-baik,” kata murid senior itu. “Hari ini kita mengulang Tebasan Belah Serat. Jangan mengejar kerasnya tebasan. Perhatikan kapan tenaga dilepaskan dan bagaimana bilah menyentuh sasaran.”
+“Perhatikan baik-baik,” kata murid senior itu. “Hari ini kita mengulang Tebasan Pemecah Inti. Jangan mengejar kerasnya tebasan. Perhatikan kapan tenaga dilepaskan dan bagaimana bilah menyentuh sasaran.”
 
 Qian masih berjongkok di samping peti. Ia mengangkat kepala.
 
@@ -72,7 +72,7 @@ Murid senior mengambil posisi. Kaki kirinya maju setengah langkah, sementara kak
 
 Ia menarik napas.
 
-“Tebasan Belah Serat,” katanya.
+“Tebasan Pemecah Inti,” katanya.
 
 Bilah bergerak.
 
@@ -166,7 +166,7 @@ Namun, ada satu hal yang terus mengganggu pikirannya. Semua nama teknik dan meto
 
 Qian dan Deng kembali bekerja. Ketika mereka selesai membuka penutup peti, murid pengawas menghitung pasak dan bantalan, lalu memberi tanda pada daftar.
 
-Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang Tebasan Belah Serat. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek.
+Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang Tebasan Pemecah Inti. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek.
 
 Gerakannya belum rapi. Pada percobaan ketiga, ujung pedang turun terlalu cepat dan bahunya terangkat.
 
@@ -226,7 +226,7 @@ Qian menatap tangan Deng yang sedang mengatur kayu. Jari-jari lelaki tua itu ber
 
 “Dengan belajar dari orang yang tahu, bukan dengan mencuri bentuk gerak yang terlihat.” Deng berhenti sejenak. “Aku bisa menunjukkan cara berdiri agar tidak mudah jatuh. Aku tidak bisa mengajarimu menyalurkan tenaga dalam. Itu bukan ilmu yang kupunya.”
 
-Qian mengangguk. Ia tidak meminta Deng mencoba menjelaskan Tebasan Belah Serat atau Langkah Menapak Kabut. Nama-nama itu hanya menambah hal yang belum dapat disentuhnya.
+Qian mengangguk. Ia tidak meminta Deng mencoba menjelaskan Tebasan Pemecah Inti atau Langkah Menapak Kabut. Nama-nama itu hanya menambah hal yang belum dapat disentuhnya.
 
 Mereka menyelesaikan pekerjaan dan mengembalikan alat ke tempatnya. Ketika pembantu gudang memeriksa daftar, ia menegur mereka karena satu potong kayu diletakkan tidak sesuai ukuran. Deng menjawab bahwa ia akan memindahkannya. Qian mengambil kayu itu dan menaruhnya di rak yang benar.
 
@@ -254,7 +254,7 @@ Ia tidak tahu berapa lama murid itu telah berlatih, atau berapa banyak kesalahan
 
 Qian kembali berjalan.
 
-Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama tingkat kultivasi yang didengarnya, dari Lian Ti hingga Dian Feng. Ia juga mengingat tiga nama dari ilmu bela diri Lingjian: Enam Bentuk Pedang Lingfeng, Langkah Menapak Kabut, dan Tebasan Belah Serat. Nama-nama itu bukan sekadar sebutan untuk gerakan. Masing-masing memiliki aturan, kegunaan, dan syarat untuk dipelajari.
+Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama tingkat kultivasi yang didengarnya, dari Lian Ti hingga Dian Feng. Ia juga mengingat tiga nama dari ilmu bela diri Lingjian: Enam Bentuk Pedang Lingfeng, Langkah Menapak Kabut, dan Tebasan Pemecah Inti. Nama-nama itu bukan sekadar sebutan untuk gerakan. Masing-masing memiliki aturan, kegunaan, dan syarat untuk dipelajari.
 
 Ia juga mengingat penjelasan tentang murid luar. Mereka memiliki tempat tinggal, makanan, pengajaran, dan akses pada ilmu yang tidak boleh disentuh budak. Sebagai gantinya, mereka menjalankan tugas dan tunduk pada aturan sekte. Mereka bukan orang bebas, tetapi setidaknya mereka memiliki jalan untuk memperkuat diri.
 
@@ -262,6 +262,6 @@ Qian menatap telapak tangannya yang kapalan.
 
 Jalan itu belum terbuka baginya. Ia bahkan belum diizinkan memasuki halaman latihan sebagai murid. Namun, sekarang ia tahu apa yang berada di balik seragam biru itu—bukan sekadar kedudukan yang lebih baik, melainkan hak untuk belajar, sumber daya untuk berkembang, dan kesempatan untuk menjadi seseorang yang tidak mudah diperlakukan seperti barang.
 
-Ia merebahkan tubuh. Di benaknya, sasaran kayu itu masih berdiri sesaat setelah Tebasan Belah Serat dilepaskan, sebelum retakan dari dalam membuatnya pecah.
+Ia merebahkan tubuh. Di benaknya, sasaran kayu itu masih berdiri sesaat setelah Tebasan Pemecah Inti dilepaskan, sebelum retakan dari dalam membuatnya pecah.
 
 Ia belum memahami bagaimana tenaga dalam mengikuti bilah. Tetapi untuk pertama kalinya, ia dapat membayangkan bahwa jalan seorang pendekar bukan hanya soal kekuatan tubuh atau satu gerakan yang mengagumkan. Di dalam Lingjian, bahkan ilmu dasar memiliki susunan, tingkatan, dan pintu yang harus dibuka satu demi satu.
