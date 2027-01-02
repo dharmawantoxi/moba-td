@@ -1,7 +1,7 @@
 # Era 2 — Harga Sebuah Kebebasan
 
 **Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
-**Tahap: Bab 12–13 selesai dan disetujui pengguna; Bab 14 menjadi bab aktif dan drafnya menunggu evaluasi.**
+**Tahap: Bab 12–14 selesai dan disetujui pengguna; Bab 15 menjadi bab berikutnya.**
 
 ## Identitas era
 
