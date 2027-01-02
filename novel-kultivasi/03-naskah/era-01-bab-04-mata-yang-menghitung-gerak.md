@@ -38,13 +38,13 @@ Deng mengatakannya tanpa nada iri. Ia sudah terlalu lama hidup di kawasan kerja 
 
 Qian menyimpan nama-nama itu. Ia pernah mendengar beberapa sebutan dari para pengawas, tetapi baru sekarang mulai memahami bahwa setiap balai memiliki urusan dan batas kewenangannya sendiri.
 
-Sebelum ia sempat bertanya lebih jauh, suara langkah teratur terdengar dari bangunan utama. Seorang murid senior keluar bersama dua murid lain. Jubah birunya memiliki sulaman garis perak di lengan, tanda kedudukan yang tidak dimiliki murid luar biasa. Pedang panjang tergantung di pinggangnya. Ia tidak membawa senjata latihan.
+Sebelum ia sempat bertanya lebih jauh, suara langkah teratur terdengar dari bangunan utama. Seorang pemuda berjalan keluar bersama dua murid lain. Usianya sekitar dua puluh tiga tahun, tubuhnya tegap dengan kulit kecokelatan. Rambut hitamnya diikat ke belakang menggunakan tali hitam, sementara bekas luka lama membelah pipi kirinya. Jubah biru murid luarnya memiliki sulaman garis perak di lengan, tanda kedudukan senior di antara murid luar. Pedang panjang bersarung polos tergantung di pinggangnya. Namanya Fang Jichuan.
 
 Para murid yang sedang berlatih segera berhenti. Beberapa memberi hormat.
 
-“Saudara Senior.”
+“Saudara Senior Fang.”
 
-Lelaki itu mengangguk singkat. Ia berjalan ke tengah halaman, lalu berdiri di depan sasaran kayu yang lebih tebal daripada sasaran latihan biasa. Seorang murid membawa pedang lain dan menyerahkannya dengan kedua tangan.
+Fang mengangguk singkat. Ia berjalan ke tengah halaman, lalu berdiri di depan sasaran kayu yang lebih tebal daripada sasaran latihan biasa. Seorang murid membawa pedang lain dan menyerahkannya dengan kedua tangan.
 
 “Perhatikan baik-baik,” kata murid senior itu. “Hari ini kita mengulang Tebasan Pemecah Inti. Jangan mengejar kerasnya tebasan. Perhatikan kapan tenaga dilepaskan dan bagaimana bilah menyentuh sasaran.”
 
@@ -182,7 +182,7 @@ Qian menoleh. “Aku hanya melihat.”
 
 “Melihat boleh. Tapi jangan sampai kita menunggu perintah baru karena pekerjaan belum selesai.”
 
-Mereka mengangkat peti kosong dan membawanya keluar dari halaman. Di lorong batu, suara latihan kembali terdengar. Qian masih mengingat tebasan murid senior, nama-nama teknik yang disebutkan, dan penjelasan tentang sembilan tingkat kultivasi.
+Mereka mengangkat peti kosong dan membawanya keluar dari halaman. Di lorong batu, suara latihan kembali terdengar. Qian masih mengingat tebasan Fang Jichuan, nama-nama teknik yang disebutkan, dan penjelasan tentang sembilan tingkat kultivasi.
 
 Di dekat gudang, mereka diminta memindahkan beberapa potong kayu penyangga ke rak belakang. Deng mengambil dua potong yang lebih pendek. Qian mengangkat sepotong yang lebih panjang dan membawanya ke rak.
 
