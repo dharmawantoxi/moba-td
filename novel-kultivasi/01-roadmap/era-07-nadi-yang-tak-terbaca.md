@@ -16,7 +16,7 @@ Pertemuan dengan Xie San tidak menjadi penyelamatan atau pengangkatan murid. Seb
 - Qian masih murid luar Sekte Lingjian.
 - Ketidakteraturan aliran qi yang berkaitan dengan Qingfeng Xinfa belum dipahami.
 - Ia belum mengetahui penyebab mendasar kondisi tersebut dan belum menguasai Meridian Tiga Arus.
-- Ia mencari tabib yang memahami nadi, meridian, dan tenaga dalam, bukan pengobatan modern.
+- Ia mengajukan dan memperoleh izin singkat dari Lingjian untuk mencari tabib di luar sekte karena ketidakteraturan qi yang berulang; ia tetap murid luar dan wajib kembali sesuai batas izin.
 
 ### Keadaan akhir
 - Qian mengetahui bahwa Qingfeng Xinfa tidak cocok dengan kondisi qi-nya, tetapi penyebab mendasar tetap belum terjawab.
