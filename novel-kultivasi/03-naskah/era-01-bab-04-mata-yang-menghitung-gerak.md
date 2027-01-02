@@ -76,13 +76,15 @@ Beberapa murid tertawa kecil. Murid muda itu menunduk, tetapi tidak tampak tersi
 
 “Kalau begitu, bagaimana membedakan tingkat seorang praktisi?” tanya murid lain.
 
-“Jangan menilai hanya dari satu tebasan. Lian Ti melatih fondasi tubuh. Tong Jin membuat kekuatan tersalur melalui tendon. Duan Gu menempa tulang, lalu Xue Yong memperkuat aliran darah dan daya tahan. Itu semua masih penempaan tubuh.” Murid senior mengangkat pedang dan meletakkan ujungnya ke tanah. “Pada Nei Xi, tenaga dalam mulai terbentuk dan dantian menjadi pusat pengolahannya. Tong Mai berarti meridian telah terbuka sehingga qi dapat digunakan dalam jurus. Hua Jin memungkinkan tenaga dalam dilepaskan keluar tubuh. Di atasnya, Yin Jin memadatkan dan mengendalikan tenaga dengan lebih halus. Dian Feng adalah puncak jalur manusia fana.”
+“Jangan menilai hanya dari satu tebasan. Ada sembilan tingkat dalam jalur bela diri manusia fana.” Murid senior mengangkat pedang dan meletakkan ujungnya ke tanah. “Tingkat pertama, Lian Ti, melatih fondasi tubuh. Tingkat kedua, Tong Jin, membuat kekuatan tersalur melalui tendon. Tingkat ketiga, Duan Gu, menempa tulang. Tingkat keempat, Xue Yong, memperkuat aliran darah dan daya tahan. Keempatnya masih termasuk penempaan tubuh.”
+
+Ia mengangkat satu jari. “Tingkat kelima, Nei Xi, adalah saat tenaga dalam mulai terbentuk dan dantian menjadi pusat pengolahannya. Tingkat keenam, Tong Mai, berarti meridian telah terbuka sehingga qi dapat digunakan dalam jurus. Tingkat ketujuh, Hua Jin, memungkinkan tenaga dalam dilepaskan keluar tubuh. Tingkat kedelapan, Yin Jin, memadatkan dan mengendalikan tenaga dengan lebih halus. Tingkat kesembilan, Dian Feng, adalah puncak jalur manusia fana.”
 
 Ia berhenti sejenak, membiarkan para murid mencerna urutan itu.
 
 “Jangan mengira setiap orang yang mencapai satu lapis akan memiliki kemampuan sama. Metode, kendali, pengalaman, dan teknik tetap menentukan. Orang yang baru memasuki Tong Mai bisa saja kalah dari praktisi Nei Xi yang lebih berpengalaman.”
 
-Qian menyimpan nama-nama itu dalam ingatan. Lian Ti. Tong Jin. Duan Gu. Xue Yong. Nei Xi. Tong Mai. Hua Jin. Yin Jin. Dian Feng. Istilah-istilah itu terdengar seperti susunan tangga yang panjang, tetapi setiap tingkat memiliki perbedaan yang dapat mengubah cara seseorang bergerak dan bertarung.
+Qian menyimpan urutannya dalam ingatan. Tingkat pertama, Lian Ti. Tingkat kedua, Tong Jin. Tingkat ketiga, Duan Gu. Tingkat keempat, Xue Yong. Tingkat kelima, Nei Xi. Tingkat keenam, Tong Mai. Tingkat ketujuh, Hua Jin. Tingkat kedelapan, Yin Jin. Tingkat kesembilan, Dian Feng. Nomor dan nama itu lebih mudah diingat daripada deretan istilah tanpa urutan. Setiap tingkat memiliki perbedaan yang dapat mengubah cara seseorang bergerak dan bertarung.
 
 Murid senior kemudian menunjuk kelompok di halaman.
 
