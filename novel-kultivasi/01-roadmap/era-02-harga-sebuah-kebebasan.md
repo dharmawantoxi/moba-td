@@ -1,7 +1,7 @@
 # Era 2 — Harga Sebuah Kebebasan
 
 **Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
-**Tahap: Bab 12 dan Bab 13 sedang direvisi terarah untuk memperjelas misi jalur barat; kedua naskah menunggu evaluasi pengguna.**
+**Tahap: Bab 12–13 selesai dan disetujui pengguna; Bab 14 menjadi bab aktif dan drafnya menunggu evaluasi.**
 
 ## Identitas era
 
