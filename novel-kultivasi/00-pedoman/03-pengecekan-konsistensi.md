@@ -4,7 +4,7 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: Era 1 (Bab 1–12) telah selesai ditulis dan disetujui pengguna. Tahap berikutnya adalah persiapan prosa Era 2 (Bab 13–24), dengan Bab 13 diperpanjang untuk menuntaskan misi jalur barat yang dimulai pada akhir Bab 12 sebelum beralih ke penugasan rombongan Shuanghe.
+- Tahap aktif: Era 1 (Bab 1–12) telah selesai ditulis dan disetujui pengguna. Draf Bab 13 Era 2 telah disusun untuk menuntaskan misi jalur barat sebelum beralih ke penugasan rombongan Shuanghe; draf menunggu evaluasi pengguna.
 - Prosa boleh dimulai untuk era yang rancangan dan seluruh garis besar babnya telah disetujui. Tidak perlu menunggu seluruh perjalanan cerita sampai ending selesai dirancang.
 - Setelah setiap draf bab selesai, periksa kesinambungan dengan Bible, rupa tokoh, sistem kultivasi dan teknik, roadmap era aktif, serta semua bab sebelumnya. Ajukan kepada pengguna untuk evaluasi; jangan lanjut ke bab berikutnya sebelum pengguna menyetujui draf saat ini.
 - Setelah seluruh bab dalam satu era disetujui, tandai era tersebut selesai, pertahankan prosa sebagai kanon, dan lakukan audit transisi terhadap pembukaan era berikutnya sebelum memulai prosa baru.
