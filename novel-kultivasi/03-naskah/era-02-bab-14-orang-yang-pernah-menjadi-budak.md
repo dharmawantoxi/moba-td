@@ -2,9 +2,11 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Pagi di penginapan dimulai sebelum para pedagang membuka seluruh kios di jalan utama. Para pelayan mengangkut air dari sumur belakang, sementara anggota Kelompok Pengawal Heiyun bergantian menjaga halaman. Rombongan Lingjian menempati bangunan utama. Orang-orang Heiyun menggunakan bangunan samping yang dipisahkan lorong beratap dan sebuah halaman kecil.
+Malam setelah rombongan tiba, tidak ada pertemuan resmi antara Lingjian dan Heiyun. Kedua kelompok tetap berada di bagian penginapan masing-masing. Penjagaan diperketat di lorong yang menghubungkan bangunan utama dengan halaman samping, sementara para murid Lingjian dan anggota Heiyun hanya berhubungan ketika harus mengatur tempat atau perlengkapan.
 
-Qian menerima tugas membawa teko, cangkir, dan nampan kayu ke ruang pertemuan sementara. Ia tidak diberi tahu siapa yang akan hadir. Pengawas barang hanya memerintahkan agar minuman diletakkan di meja luar dan seluruh perlengkapan dibawa kembali setelah selesai.
+Pagi berikutnya, sebelum para pedagang membuka seluruh kios di jalan utama, para pelayan mulai mengangkut air dari sumur belakang. Anggota Kelompok Pengawal Heiyun bergantian menjaga halaman. Rombongan Lingjian menempati bangunan utama, sedangkan orang-orang Heiyun menggunakan bangunan samping yang dipisahkan lorong beratap dan sebuah halaman kecil.
+
+Qian menerima tugas membawa teko, cangkir, dan nampan kayu ke ruang pertemuan sementara. Pengawas barang menjelaskan bahwa kedua pihak sedang menyiapkan tempat untuk pembicaraan awal, tetapi para wakil belum berkumpul. Minuman harus diletakkan di meja luar; setelah itu ia harus membawa kembali seluruh perlengkapan yang tidak digunakan.
 
 Bahu kanannya masih terasa nyeri ketika ia mengangkat nampan. Benturan di Tanjakan Batu Sela belum sepenuhnya pulih. Ia memilih membawa teko dengan tangan kiri dan menahan sisi nampan menggunakan lengan kanan. Bebannya tidak berat, tetapi air panas di dalam teko membuatnya harus menjaga langkah.
 
@@ -22,7 +24,7 @@ Ia baru melangkah ke sisi meja ketika seorang murid Lingjian keluar dari ruang p
 
 “Dia membawa perlengkapan untuk rombongan kami. Biarkan dia masuk.”
 
-Pembawa tombak tidak bergeser. “Ruang ini sedang digunakan pihak kami. Orang yang tidak berkepentingan menunggu di luar.”
+Pembawa tombak tidak bergeser. “Ruang ini sedang disiapkan untuk pembicaraan kedua kelompok. Orang yang tidak berkepentingan menunggu di luar.”
 
 “Dia pelayan yang menjalankan perintah Lingjian.”
 
@@ -44,9 +46,9 @@ Salah satu cangkir jatuh. Air panas tumpah ke punggung tangan kiri Qian dan meng
 
 Qian menggigit bagian dalam pipinya. Ia tidak menjawab. Kulit punggung tangannya memerah. Ia meletakkan teko di meja, lalu mengambil cangkir yang jatuh. Pecahannya menyayat ujung jari telunjuk.
 
-Fang memandang penjaga itu. “Kalian meminta orang menunggu, tetapi senjata kalian sendiri mengenai barang yang dibawa pelayan. Pastikan jalan masuk tetap lapang. Tidak perlu mengulanginya.”
+Fang memandang penjaga itu. “Kalian meminta orang menunggu, tetapi senjata kalian sendiri mengenai barang yang dibawa pelayan. Pastikan jalan masuk tetap lapang. Kedua pihak belum duduk berunding. Jangan biarkan persoalan kecil di lorong menjadi alasan untuk memperkeruh pembicaraan.”
 
-Penjaga itu menurunkan tombak. Ia tidak meminta maaf, tetapi juga tidak menghalangi Qian lagi.
+Penjaga itu menurunkan tombak. Ia tidak meminta maaf, tetapi juga tidak menghalangi Qian lagi. Dari balik pintu terdengar suara beberapa orang memindahkan bangku dan membicarakan susunan tempat duduk. Persiapan pertemuan terus berjalan, meskipun kedua pihak belum menyampaikan tuntutan mereka secara resmi.
 
 “Bawa tanganmu ke tempat air,” kata Fang kepada Qian. “Setelah itu laporkan kepada pengawas barang.”
 
@@ -166,7 +168,9 @@ Pengawas memeriksanya sekilas. “Gunakan tangan kanan. Bawa peti yang ringan. J
 
 Qian menerima perintah itu tanpa membantah. Ia tidak memperoleh waktu istirahat tambahan. Cangkir yang pecah akan dicatat sebagai kerusakan perlengkapan, sedangkan luka di tangannya menjadi urusan yang harus ia tanggung sendiri.
 
-Menjelang siang, rombongan Lingjian dan Heiyun mulai menyiapkan pertemuan awal. Fang Jichuan meminta para muridnya tidak membawa pertikaian ke luar halaman penginapan. Pemimpin Heiyun juga mengatur anggota yang boleh hadir. Shen tetap berada pada tugas penjagaan dan tidak ikut masuk ke ruang pertemuan.
+Menjelang siang, persiapan pertemuan semakin jelas. Dari bangunan utama, Qian mendengar Fang Jichuan mengingatkan para murid agar tidak membawa pertikaian ke luar halaman penginapan. Di halaman samping, seorang anggota Heiyun memeriksa daftar orang yang akan mendampingi pemimpin mereka. Nama-nama dipanggil satu per satu; beberapa orang diminta menunggu di luar. Shen tetap berada pada tugas penjagaan dan tidak ikut masuk ke ruang pertemuan.
+
+Dua kelompok itu belum mencapai kesepakatan, bahkan pembicaraan resmi belum dimulai. Namun, setiap pintu yang dijaga dan setiap orang yang dibatasi kehadirannya memperlihatkan bahwa perkara tanda pedang bukan urusan kecil bagi mereka.
 
 Qian membawa peti ringan ke ruang penyimpanan. Ketika ia menurunkannya, keping tanda budak di pinggangnya terlepas dari lipatan kain dan jatuh ke lantai. Ia segera mengambilnya. Cap pedang Lingjian masih terlihat pada permukaannya.
 
