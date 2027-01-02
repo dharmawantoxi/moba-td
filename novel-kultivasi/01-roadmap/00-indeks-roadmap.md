@@ -4,7 +4,7 @@ Dokumen ini menjadi peta navigasi dan pencatat status roadmap. Setiap era memili
 
 ## Acuan struktur bab aktif
 
-**[Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md)** adalah acuan utama untuk pembagian bab dan penomoran terbaru yang telah disetujui pengguna.
+Pembagian dan penomoran bab terbaru telah diterapkan langsung pada dokumen Era 1–7. Setiap dokumen era kini menjadi acuan operasional untuk garis besar babnya; indeks ini merangkum rentang penomoran aktif.
 
 Penomoran aktif setelah revisi:
 - Era 1: Bab 1–12
@@ -15,7 +15,7 @@ Penomoran aktif setelah revisi:
 - Era 6: Bab 51–62
 - Era 7: Bab 63–67
 
-Dokumen Era 1–6 di bawah tetap menjadi sumber detail cerita, keputusan kanon, sebab-akibat, dan batas perkembangan tokoh. Nomor bab lama di dalam dokumen tersebut harus dibaca menggunakan tabel pemetaan dalam dokumen Struktur Revisi sampai penyelarasan penuh selesai. Jika ada perbedaan nomor, dokumen Struktur Revisi yang berlaku untuk penomoran dan pembagian bab; isi cerita tidak berubah kecuali penggabungan yang tercantum di sana.
+Dokumen Era 1–7 di bawah memuat detail cerita, keputusan kanon, sebab-akibat, batas perkembangan tokoh, serta pembagian bab aktif. Penggabungan bab mempertahankan materi dan perkembangan penting dari rancangan sebelumnya.
 
 ## Urutan kerja
 
@@ -52,4 +52,4 @@ Dokumen Era 1–6 di bawah tetap menjadi sumber detail cerita, keputusan kanon, 
 
 ## Tahap berikutnya
 
-Struktur pembagian dan penomoran Era 1–7 telah disetujui dan dicatat dalam dokumen Struktur Revisi. Tahap selanjutnya adalah menyelaraskan dokumen Era 1–6 dengan pembagian baru, memeriksa semua rujukan silang dan pedoman agar tidak ada sisa nomor lama atau pertentangan status. Prosa belum dimulai.
+Pembagian dan penomoran Era 1–7 telah diselaraskan pada dokumen masing-masing. Tahap berikutnya adalah audit lintas era terhadap Bible, rupa tokoh, sistem kultivasi, dan kesinambungan sebelum penulisan prosa. Prosa belum dimulai.
