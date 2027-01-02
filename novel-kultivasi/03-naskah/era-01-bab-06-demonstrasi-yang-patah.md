@@ -1,6 +1,6 @@
 # Bab 6 — Demonstrasi yang Patah
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 
 Pagi itu, halaman samping Balai Pengajaran telah dipenuhi murid dan pengajar. Barisan bangku kayu disusun menghadap sasaran latihan. Beberapa murid luar berdiri di dekat serambi, sedangkan para pengajar menempati bagian depan. Di tengah halaman, rangka sasaran bergerak telah dipasang pada jalur pemandunya.
 
@@ -8,7 +8,7 @@ Qian datang bersama para pekerja sebelum kentongan kedua. Ia menerima tali penge
 
 Deng Shun berada di luar barisan operator. Ia ditugaskan mengumpulkan perkakas dan memastikan tidak ada barang tertinggal di dekat halaman. Lutut kanannya membuatnya tidak ditempatkan untuk menarik tali. Namun, sebelum Qian mengambil posisi, Deng sempat memandang bagian tali dekat simpul.
 
-“Jangan melilitkan tali ke pergelangan tangan,” katanya pelan. “Kalau rangka bergerak tidak terkendali, lepaskan.”
+“Jangan melilitkan tali ke pergelangan tangan,” katanya pelan. “Kalau rangka bergerak tidak terkendali, lepaskan.” Deng menatap simpul di dekat tangan Qian, lalu mengangkat pandangan untuk memastikan pesannya diterima.
 
 Qian mengangguk.
 
@@ -16,7 +16,7 @@ Deng tidak mengulang peringatannya. Ia berjalan ke sisi gudang dan meletakkan ko
 
 Pengawas perlengkapan memeriksa posisi para pekerja. Ia menunjuk tanda kapur di tanah.
 
-“Kalian tetap di belakang garis ini saat sasaran bergerak. Tarik ketika aba-aba diberikan. Jangan mengubah arah sendiri.”
+“Kalian tetap di belakang garis ini saat sasaran bergerak. Tarik ketika aba-aba diberikan. Jangan mengubah arah sendiri.” Pengawas menunjuk garis kapur satu per satu, memastikan setiap pekerja berdiri pada tanda masing-masing.
 
 Qian melihat garis itu. Jaraknya hanya beberapa langkah dari jalur rangka. Di sisi kiri, tiang penyangga berdiri dekat tempatnya memegang tali. Bila dudukan bergerak keluar jalur, ruang untuk menghindar sangat sempit.
 
@@ -28,9 +28,9 @@ Para pekerja menarik tali sedikit demi sedikit. Dudukan sasaran bergerak maju. R
 
 Qian menoleh kepada pengawas.
 
-“Rodanya masih macet.”
+“Rodanya masih macet.” Qian menoleh tajam ke arah pengawas.
 
-“Tarik sesuai aba-aba,” jawab pengawas. “Jangan mengubah posisi.”
+“Tarik sesuai aba-aba,” jawab pengawas tanpa memeriksa roda. “Jangan mengubah posisi.”
 
 Qian mengendurkan tali. Ia tidak menarik lebih jauh sampai aba-aba berikutnya.
 
@@ -58,7 +58,7 @@ Qian melihat simpul di dekat tangannya tertarik miring. Serat yang berjumbai men
 
 “Jaga tarikan!” seru pengawas.
 
-Para pekerja menahan tali. Roda kembali bergerak setelah tersentak. Sasaran melanjutkan lintasan, tetapi kecepatannya berubah.
+Para pekerja menahan tali. Salah seorang menggertakkan gigi ketika tali menegang mendadak. Roda kembali bergerak setelah tersentak. Sasaran melanjutkan lintasan, tetapi kecepatannya berubah.
 
 Fang tidak segera menebas. Ia menunggu sampai sasaran mendekati bagian tengah jalur. Kaki depannya bergeser sedikit. Pinggangnya berputar, bahunya mengikuti, dan ujung pedang bergerak menuju garis sasaran.
 
@@ -66,7 +66,7 @@ Qian melihat dua hal pada saat yang sama. Tali di tangannya telah menegang sebel
 
 Lintasannya mulai miring.
 
-“Berhenti!” seru Qian.
+“Berhenti!” seru Qian. Ia memalingkan wajah ke arah pengawas, berusaha memastikan peringatannya terdengar.
 
 Suara pengawas dan pengajar menutupi seruannya. Seorang pekerja di sebelahnya menoleh, tetapi aba-aba berikutnya sudah terdengar.
 
@@ -74,7 +74,7 @@ Suara pengawas dan pengajar menutupi seruannya. Seorang pekerja di sebelahnya me
 
 Qian melihat Fang memindahkan berat tubuh ke kaki depan. Bahunya berputar lebih jauh. Bilah pedang mengikuti lintasan tebasan yang telah ia siapkan. Pada saat yang sama, tali di tangan Qian tertarik mendadak. Simpul yang berjumbai bergeser beberapa jari dari pengait.
 
-“Lepaskan tali!” Qian berteriak. “Mundur dari sisi kiri!”
+“Lepaskan tali!” Qian berteriak. “Mundur dari sisi kiri!” Ia menarik tali menjauh dari tubuhnya sendiri.
 
 Pekerja di sebelahnya masih memegang tali. Ia menoleh ke arah pengawas, menunggu perintah. Pengawas mengangkat tangan untuk memberi aba-aba berikutnya.
 
@@ -102,21 +102,21 @@ Rangka terus bergerak beberapa jengkal sebelum tiang penyangga jatuh sepenuhnya.
 
 Qian bangkit dengan napas tertahan. Punggungnya terasa panas akibat serpihan kayu, tetapi ia masih dapat menggerakkan kedua tangan. Ia melihat pekerja yang tadi ditariknya. Lelaki itu terbaring miring, memegangi lengan yang terbentur tanah. Ia mengerang, tetapi masih sadar.
 
-“Jangan berdiri dulu,” kata Qian.
+“Jangan berdiri dulu,” kata Qian. Ia menahan bahu pekerja itu ketika lelaki tersebut berusaha bangkit.
 
 Ia beralih kepada pekerja yang tertimpa palang. Darah merembes dari sisi pakaian lelaki itu. Pahanya terjepit di bawah kayu. Setiap kali ia mencoba bergerak, napasnya terputus dan tubuhnya menegang.
 
-“Angkat bagian ini!” teriak seorang pekerja.
+“Angkat bagian ini!” teriak seorang pekerja. Wajahnya pucat ketika melihat kaki korban terjepit.
 
 Dua orang mendekat, tetapi palang terlalu berat untuk diangkat dengan satu gerakan. Qian ikut memegang sisi kayu. Mereka mengangkatnya sedikit demi sedikit. Pekerja yang terjepit menjerit ketika tekanan pada pahanya berubah. Setelah celah cukup lebar, seorang pekerja lain menarik tubuhnya menjauh.
 
 Darah membasahi kain di sekitar luka. Paha lelaki itu membengkak dengan bentuk yang tidak wajar. Ia menggigit bibir, tetapi suara sakit tetap keluar dari tenggorokannya.
 
-“Jangan pindahkan lagi!” seru seseorang. “Panggil tabib!”
+“Jangan pindahkan lagi!” seru seseorang. Ia mengangkat kedua tangan, menahan pekerja lain yang hendak menggeser palang. “Panggil tabib!”
 
 Seorang murid berlari menuju bangunan utama. Pengajar yang tadi memberi aba-aba menghentikan murid lain agar tidak mendekati rangka. Fang Jichuan berdiri beberapa langkah dari sasaran yang hancur. Pedangnya masih berada di tangan. Ia menatap pecahan kayu, kemudian melihat tiang penyangga yang jatuh.
 
-Pengawas perlengkapan bergegas mendekati para pekerja.
+Pengawas perlengkapan bergegas mendekati para pekerja. Matanya menyapu tali yang putus sebelum berhenti pada Qian.
 
 “Siapa yang memegang tali kiri?”
 
@@ -126,15 +126,15 @@ Qian menoleh kepadanya. “Saya.”
 
 “Rangka keluar dari jalur. Roda pemandu macet dan tali putus.”
 
-“Kamu meninggalkan posisi?”
+“Kamu meninggalkan posisi?” Pengawas menatapnya dengan rahang mengeras.
 
-“Kalau saya tetap memegangnya, rangka itu akan menghantam kami.”
+“Kalau saya tetap memegangnya, rangka itu akan menghantam kami.” Qian menjawab di sela napas yang belum teratur.
 
 Pengawas tidak menjawab. Ia melihat tali yang putus di tanah. Bagian dekat simpul terurai menjadi serat-serat pendek. Ujung yang terputus tidak rata. Roda pemandu di sisi kanan masih tertahan pada porosnya, dengan dudukan miring menekan jalur besi.
 
-Deng tiba dari sisi gudang. Ia berjalan cepat sejauh yang dimungkinkan lutut kanannya. Ketika melihat rangka yang jatuh dan tali di tanah, ia berhenti sesaat. Pandangannya beralih kepada Qian, kemudian kepada pekerja yang sedang ditolong.
+Deng tiba dari sisi gudang. Ia berjalan cepat sejauh yang dimungkinkan lutut kanannya. Wajahnya menegang ketika melihat korban di tanah. Ketika melihat rangka yang jatuh dan tali di tanah, ia berhenti sesaat. Pandangannya beralih kepada Qian, kemudian kepada pekerja yang sedang ditolong.
 
-“Jangan sentuh roda itu,” katanya kepada seorang pekerja yang hendak mengangkat dudukan. “Pastikan tidak ada bagian lain yang masih menahan beban.”
+“Jangan sentuh roda itu,” katanya kepada seorang pekerja yang hendak mengangkat dudukan. Suaranya tegas, lebih keras daripada biasanya. “Pastikan tidak ada bagian lain yang masih menahan beban.”
 
 Pengawas menoleh. “Kamu sudah selesai dengan perkakas. Bawa orang-orang menjauh.”
 
@@ -154,13 +154,13 @@ Namun, tidak satu pun peringatan itu menghentikan aba-aba.
 
 Tabib akhirnya tiba bersama dua pembantu yang membawa usungan dan peti peralatan. Ia memeriksa pekerja yang tertimpa palang terlebih dahulu. Tangannya meraba sisi paha yang membengkak, kemudian memeriksa denyut nadi dan napas lelaki itu. Ia meminta orang-orang menahan tubuh korban agar tidak bergerak ketika bagian kayu yang tersisa disingkirkan.
 
-“Jangan tarik kakinya,” perintah tabib. “Tulangnya mungkin sudah bergeser. Siapkan usungan.”
+“Jangan tarik kakinya,” perintah tabib. Ia menahan tangan seorang pembantu yang hampir menyentuh tungkai korban. “Tulangnya mungkin sudah bergeser. Siapkan usungan.”
 
 Para pembantu bekerja sesuai perintah. Korban diangkat dengan hati-hati setelah palang disingkirkan. Darah pada pakaian lelaki itu terus melebar. Ia mengerang ketika tubuhnya dipindahkan ke usungan, lalu kehilangan kesadaran sebelum mereka mencapai serambi.
 
 Tabib menyuruh pembantunya membawa korban ke ruang perawatan. Pekerja yang lain diperiksa setelahnya. Qian diminta menunjukkan bagian punggung yang terkena serpihan kayu, tetapi luka itu hanya goresan dangkal. Ia masih dapat berdiri dan menggerakkan tubuh.
 
-“Jangan kembali mengangkat barang sebelum luka dibersihkan,” kata tabib.
+“Jangan kembali mengangkat barang sebelum luka dibersihkan,” kata tabib sambil memeriksa goresan di punggung Qian. Nada suaranya tidak keras, tetapi tidak memberi ruang untuk membantah.
 
 Qian mengangguk. Ia tidak tahu apakah perintah itu akan berlaku setelah para pengawas kembali membagi pekerjaan.
 
