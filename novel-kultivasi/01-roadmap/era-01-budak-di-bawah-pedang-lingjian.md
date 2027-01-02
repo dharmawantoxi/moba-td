@@ -1,8 +1,5 @@
 # Era 1 — Budak di Bawah Pedang Lingjian
 
-> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
-
-
 > **Status: FINAL — RANCANGAN ERA DAN GARIS BESAR BAB 1–15 TELAH DISETUJUI PENGGUNA.**
 > Dokumen ini menjadi acuan aktif Era 1. Rancangan dan garis besar bab tidak boleh diubah tanpa permintaan atau persetujuan baru dari pengguna. Persetujuan Era 1 tidak berarti prosa boleh dimulai sebelum seluruh roadmap dan garis besar bab novel selesai serta disetujui.
 
@@ -259,7 +256,7 @@ Perubahan terhadap keputusan atau garis besar Era 1 hanya dilakukan jika penggun
 
 ## 12. Garis Besar Bab Era 1 — Final dan Disetujui
 
-**Status:** seluruh garis besar Bab 1–15 telah disetujui pengguna.
+**Status:** seluruh garis besar Bab 1–12 telah diselaraskan dengan struktur revisi yang disetujui pengguna.
 
 Jumlah bab final: **15 bab**. Jumlah ini dipilih agar kehidupan Qian sebagai budak, hubungan praktis dengan Deng, insiden demonstrasi, pemeriksaan tanggung jawab, keretakan hubungan, dan perpindahan Qian ke Daftar Budak Tugas Berisiko memiliki ruang yang cukup tanpa mengulang penderitaan atau memperpanjang urusan administratif.
 
@@ -289,53 +286,57 @@ Saat berada dekat area Balai Pengajaran, Qian menyaksikan seorang murid senior m
 
 ### Bab 5 — Tali yang Berjumbai
 
+**Materi dari bab lama 5 — Tali yang Berjumbai**
+
 Deng ditugaskan membantu persiapan perlengkapan untuk demonstrasi teknik pedang di Balai Pengajaran. Ia menemukan tali penarik yang mulai berjumbai dan roda pemandu yang sesekali macet. Karena Ma mengawasi pembagian tenaga budak, Deng melaporkan kerusakan itu kepadanya dan meminta agar pekerjaan dihentikan sementara sampai pihak perlengkapan memeriksanya. Ma bukan penanggung jawab teknis, tetapi ia dapat menghentikan atau meneruskan tenaga kerja yang berada di bawah pengawasannya. Ia menolak menghentikan persiapan dan meneruskan laporan itu sebagai keausan ringan, bukan kerusakan yang mendesak. Qian mengetahui peringatan Deng, tetapi tidak memiliki kewenangan untuk mengubah keputusan tersebut.
 
 **Fungsi:** menanam sebab fisik insiden dan memperlihatkan pilihan Ma yang kelak membawa akibat.
 
-### Bab 6 — Di Sisi Lintasan Tebasan
+**Materi dari bab lama 6 — Di Sisi Lintasan Tebasan**
 
 Para budak diperintahkan mengoperasikan rangka sasaran bergerak untuk demonstrasi pedang. Qian dan pekerja lain ditempatkan dekat lintasan serta area ayunan rangka tanpa perlindungan memadai. Qian mengamati pendekar yang akan memperagakan tebasan: pijakan, perubahan bahu dan pinggang, serta ketegangan tali membuatnya menyadari bahwa lintasan sasaran akan menyimpang dari perkiraan. Ia memperingatkan pekerja di sisi yang terancam, tetapi aba-aba sudah berjalan dan peringatannya diabaikan.
 
 **Fungsi:** membangun ketegangan sebelum kecelakaan dan menunjukkan pengamatan Qian bekerja pada hal yang dapat dilihat.
 
-### Bab 7 — Demonstrasi yang Patah
+### Bab 6 — Demonstrasi yang Patah
 
 Tebasan dilepaskan. Tenaga dalam yang dihantarkan melalui pedang menghantam sasaran dengan daya jauh lebih besar daripada ayunan biasa. Tali penarik yang telah aus putus saat menerima hentakan rangka, sementara roda pemandu yang macet membuat rangka sasaran berayun keluar lintasan menuju area pekerja. Qian melanggar aba-aba, melepaskan kendali tali, lalu menarik seorang pekerja menjauh. Pekerja lain tetap terkena rangka dan mengalami cedera berat. Qian tidak menghentikan tebasan atau mengalahkan pendekar; ia hanya membaca arah bahaya dan bertindak dalam jeda yang sangat singkat. Kekacauan membuat demonstrasi terhenti dan perlengkapan rusak.
 
 **Fungsi:** menjadi pemicu utama Era 1, menghasilkan korban, kerusakan aset, dan bukti fisik yang dapat diperiksa.
 
-### Bab 8 — Kambing Hitam
+### Bab 7 — Kambing Hitam
+
+**Materi dari bab lama 8 — Kambing Hitam**
 
 Ma segera menyalahkan para budak yang mengoperasikan rangka. Ia berusaha membingkai kejadian sebagai kelalaian pekerja agar tanggung jawab atas penolakan perbaikan tidak kembali kepadanya. Qian membantah dan menyebut bahwa Deng sebelumnya telah melaporkan tali serta roda pemandu. Qian menyampaikan fakta untuk melindungi dirinya dari tuduhan, tetapi mengambil keputusan itu tanpa meminta izin Deng. Deng tersinggung karena namanya diseret ke perkara yang dapat merusak peluang kerjanya.
 
 **Fungsi:** memperlihatkan sifat pragmatis Qian dan menciptakan harga hubungan yang tidak dapat dibatalkan begitu saja.
 
-### Bab 9 — Setelah Rangka Itu Jatuh
+**Materi dari bab lama 9 — Setelah Rangka Itu Jatuh**
 
 Setelah demonstrasi dihentikan, para pekerja diperintahkan membersihkan area dan memindahkan perlengkapan yang rusak. Pekerja yang terluka dibawa kepada tabib Lingjian. Tabib memeriksa tulang, napas, dan denyut nadinya untuk menentukan luka dalam serta bagian tubuh yang harus ditangani; pertolongan itu tidak menghapus beratnya cedera atau menjamin pemulihan cepat. Para budak lain tetap diperintahkan bekerja. Qian tidak mendapat pujian karena menyelamatkan seseorang; ia justru dianggap melanggar aba-aba karena meninggalkan tali. Ma memerintahkannya menyelesaikan pekerjaan dan memperingatkan bahwa hukuman akan menyusul. Qian melihat bahwa keselamatan seorang budak bukan prioritas setelah bahaya berlalu.
 
 **Fungsi:** menunjukkan akibat langsung kecelakaan dan menegaskan bahwa tindakan Qian tidak mengubah statusnya.
 
-### Bab 10 — Hukuman Seorang Budak
+### Bab 8 — Hukuman Seorang Budak
 
 Ma menjatuhkan hukuman kepada Qian karena meninggalkan pos saat demonstrasi. Qian dipukul dengan tongkat rotan pada punggung dan pahanya, lalu diperintahkan menyelesaikan pekerjaan dengan tubuh yang mulai kaku dan nyeri. Ia tidak melawan secara fisik karena belum memiliki kemampuan bela diri dan tahu perlawanan terbuka hanya akan memperburuk keadaan. Ia berusaha melindungi bagian tubuh yang paling rentan dan menahan diri agar tidak memberi Ma alasan untuk memperberat hukuman. Meski demikian, rasa sakit membuat geraknya melambat selama beberapa hari. Pekerja lain bereaksi berbeda: ada yang menganggap Qian menyelamatkan nyawa, ada yang menyalahkannya karena tindakannya membuat pengawasan terhadap mereka semakin ketat.
 
 **Fungsi:** memperlihatkan ketimpangan kuasa dan batas nyata kemampuan Qian sebagai budak yang belum belajar bela diri.
 
-### Bab 11 — Deng Menanggung Akibatnya
+### Bab 9 — Deng Menanggung Akibatnya
 
 Deng kehilangan peluang untuk dipindahkan ke bagian perbaikan perlengkapan karena Ma menahan rekomendasi dan memberinya penugasan yang lebih berat. Deng tidak menyalahkan Qian atas seluruh masalah, tetapi menegaskan bahwa Qian telah menyeret namanya tanpa meminta izin. Qian mencoba bicara dengannya, namun Deng menolak menyelesaikan persoalan itu dengan percakapan singkat. Keduanya kembali bekerja dengan jarak dan ketidakpercayaan yang belum pulih.
 
 **Fungsi:** membuat harga keputusan Qian terasa melalui hubungan dan kepentingan Deng, bukan melalui laporan atau sidang.
 
-### Bab 12 — Tetua Balai Pengajaran
+### Bab 10 — Tetua Balai Pengajaran
 
 Gu Shouyuan datang ke lokasi setelah menerima laporan bahwa demonstrasi Balai Pengajaran menyebabkan pekerja terluka dan perlengkapan rusak. Ia datang sebagai tetua yang bertanggung jawab atas balai, bukan untuk mencari bakat. Ia melihat kondisi pekerja, area demonstrasi, dan perlengkapan yang gagal, lalu meminta penanggung jawab menjelaskan mengapa pekerja ditempatkan sedekat itu dengan lintasan berbahaya. Qian bukan pusat kunjungan Gu; ia hanya salah satu budak yang terlibat. Gu tidak menguji, mengangkat, atau menjanjikan apa pun kepadanya.
 
 **Fungsi:** memperkenalkan Gu melalui tanggung jawab institusional tanpa membuatnya menjadi detektif atau pengenal jenius.
 
-### Bab 13 — Tanggung Jawab yang Dilempar
+### Bab 11 — Tanggung Jawab yang Dilempar
 
 Ma tetap berusaha membebankan kesalahan demonstrasi kepada para budak. Gu menolak pengalihan tanggung jawab tersebut dan meminta Balai Pengajaran meneruskan perkara melalui jalur pemeriksaan internal. Ia meminta keterangan dari pihak-pihak yang terlibat, termasuk Qian, tetapi tidak menjadikan Qian penyelidik atau saksi utama yang menentukan hasil perkara.
 
@@ -345,7 +346,9 @@ Di sisi lain, Deng belum memperoleh kembali kesempatan pindah kerja. Hubungannya
 
 **Fungsi:** memperlihatkan proses pemeriksaan berlangsung secara bertahap, mempertahankan akibat insiden, dan menunjukkan bahwa kehidupan Qian tetap berjalan meskipun perkara belum selesai.
 
-### Bab 14 — Daftar untuk Orang yang Bisa Dikorbankan
+### Bab 12 — Barisan Paling Depan
+
+**Materi dari bab lama 14 — Daftar untuk Orang yang Bisa Dikorbankan**
 
 Ketika pemeriksaan masih berjalan, Balai Urusan Dalam menerima permintaan tenaga dari sebuah kelompok tugas yang membutuhkan pekerja untuk penugasan berisiko di luar area aman Lingjian. Kelompok tersebut membutuhkan orang untuk membawa perlengkapan, memeriksa jalur, dan menjalankan pekerjaan awal yang tidak ingin dibebankan kepada murid.
 
@@ -357,7 +360,7 @@ Setelah penempatan disetujui, Qian diberi tahu bahwa namanya masuk ke Daftar Bud
 
 **Fungsi:** memperlihatkan bagaimana kebutuhan kelompok tugas, kepentingan Ma, dan administrasi Lingjian bertemu hingga menghasilkan penempatan Qian. Perpindahan ini bukan hadiah dan bukan akibat otomatis dari keputusan Gu.
 
-### Bab 15 — Barisan Paling Depan
+**Materi dari bab lama 15 — Barisan Paling Depan**
 
 Qian dikumpulkan bersama budak lain yang dialokasikan untuk kelompok tugas. Mereka menerima perlengkapan minimum dan penjelasan singkat mengenai pekerjaan yang harus dilakukan. Murid yang memimpin kelompok menjelaskan rute, sasaran, dan pembagian tugas kepada sesama murid, sedangkan para budak hanya diberi instruksi yang perlu mereka jalankan.
 
@@ -382,3 +385,4 @@ Bab berakhir ketika kelompok mulai bergerak memasuki wilayah tugas dan Qian meny
 - Bab 15 membawa Qian bersama kelompok tugas hingga penugasan mulai bergerak; ia tetap budak, belum mengikuti Uji Calon Murid, dan belum memperoleh status atau hak murid.
 
 **Batas perkembangan Era 1:** Qian belum menguasai teknik pedang, jurus bernama, qi secara sengaja, metode kultivasi resmi, atau Meridian Tiga Arus. Cedera hanya terjadi bila muncul dari peristiwa konkret dan ditangani sesuai kaidah pengobatan fantasi.
+
