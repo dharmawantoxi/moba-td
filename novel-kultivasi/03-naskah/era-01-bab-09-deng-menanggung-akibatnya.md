@@ -2,7 +2,17 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Bunyi kayu beradu dengan batu terdengar dari halaman penyimpanan bawah.
+Kentongan pertama berbunyi ketika Qian baru selesai mengikat bajunya.
+
+Punggung dan pahanya masih nyeri. Ia tidur dengan posisi miring sepanjang malam, dan bahkan gerakan sederhana untuk berdiri membuat otot-ototnya menegang. Tidak ada tabib yang datang memeriksa keadaannya lagi. Setelah memastikan ia masih sanggup berjalan, penjaga hanya menyuruhnya kembali ke tempat kerja seperti biasa.
+
+Pagi itu, para pekerja dikumpulkan di halaman pembagian tugas. Qian berdiri di barisan belakang agar tidak perlu berdesakan. Ia melihat Deng Shun berada di kelompok angkut, bukan di dekat rak perlengkapan tempat lelaki tua itu biasanya memeriksa alat.
+
+Deng menerima keping tugas tanpa protes. Di papan penempatan, namanya tercatat untuk mengangkut muatan dari gudang bawah ke halaman atas. Rekomendasinya untuk pindah ke bagian perbaikan tidak diteruskan. Seorang pekerja yang berdiri di dekatnya berbisik bahwa Ma Zhen menahan pengajuan itu setelah perkara demonstrasi, dan pengawas kini menempatkan Deng pada pekerjaan yang lebih berat.
+
+Qian sempat memandang Deng, tetapi lelaki tua itu tidak mencari matanya. Barisan segera dibubarkan. Qian mendapat tugas memilah pengait besi dan menghitung perlengkapan yang akan dikirim ke gudang. Ia tidak memiliki alasan untuk meninggalkan posnya, sementara tubuhnya sendiri belum pulih dari hukuman.
+
+Menjelang pertengahan pagi, bunyi kayu beradu dengan batu terdengar dari halaman penyimpanan bawah.
 
 Qian sedang memilah pengait besi ketika suara itu disusul makian pendek. Ia menoleh. Di jalan miring yang menghubungkan gudang bawah dengan halaman utama, sebuah gerobak pengangkut berhenti menyerong. Roda belakangnya terperosok ke celah batu, sementara muatan balok besi di atasnya bergeser ke sisi kiri.
 
