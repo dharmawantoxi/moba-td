@@ -1,16 +1,16 @@
 # Bab 5 — Tali yang Berjumbai
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 
 Pagi berikutnya, Qian dibangunkan sebelum bunyi kentongan pertama selesai. Para pekerja diminta berkumpul di halaman penyimpanan. Udara masih dingin dan tanah di dekat saluran air basah oleh embun. Beberapa orang membawa keranjang, sementara yang lain menunggu pembagian alat.
 
 Ma Zhen berdiri di depan meja catatan. Ia memeriksa daftar, lalu menyebut beberapa nama.
 
-“Deng Shun. Qian. Kalian membantu persiapan perlengkapan Balai Pengajaran hari ini. Ada rangka sasaran bergerak yang harus diperiksa dan dipasang. Jangan meninggalkan tempat kerja sebelum mendapat perintah.”
+“Deng Shun. Qian. Kalian membantu persiapan perlengkapan Balai Pengajaran hari ini. Ada rangka sasaran bergerak yang harus diperiksa dan dipasang. Jangan meninggalkan tempat kerja sebelum mendapat perintah.” Ujung kuasnya berhenti pada nama mereka, memastikan keduanya memperhatikan.
 
 Deng menjawab singkat. “Baik.”
 
-Ma menandai daftar dengan kuas. “Pekerjaan itu harus selesai sebelum demonstrasi. Balai Pengajaran sudah menentukan jadwal. Jangan membuat mereka menunggu.”
+Ma menandai daftar dengan kuas. “Pekerjaan itu harus selesai sebelum demonstrasi. Balai Pengajaran sudah menentukan jadwal. Jangan membuat mereka menunggu.” Ma mengetuk daftar dengan kuas, lalu mengalihkan perhatian ke nama berikutnya.
 
 Qian mengambil gulungan kain kerja dan sepasang sarung tangan kasar dari keranjang. Deng membawa kotak perkakas kecil yang diberikan penjaga gudang. Mereka berjalan menuju halaman samping Balai Pengajaran melalui lorong di antara gudang dan bangunan tempat latihan.
 
@@ -30,11 +30,11 @@ Deng menghentikan tarikan.
 
 Qian menahan tali pada jarak satu lengan dari simpul. Deng meraba bagian yang berjumbai dengan ibu jari dan telunjuk. Ia memeriksa sisi lain, lalu mengendurkan tali agar kerusakannya terlihat.
 
-“Bagian dalamnya juga mulai terurai,” kata Deng.
+“Bagian dalamnya juga mulai terurai,” kata Deng. Ia menarik serat yang longgar dengan dua jari.
 
-Qian melihat serat yang menipis. “Apakah masih dapat dipakai?”
+Qian mendekat untuk melihat. “Apakah masih dapat dipakai?”
 
-“Untuk menarik beban ringan mungkin masih bergerak. Untuk rangka ini, tidak seharusnya dipakai sebelum diperiksa.”
+“Untuk menarik beban ringan mungkin masih bergerak. Untuk rangka ini, tidak seharusnya dipakai sebelum diperiksa.” Deng menggeleng pelan dan meletakkan tali itu agar bagian yang rusak terlihat.
 
 Deng meminta Qian melepaskan tali dari pengait. Setelah tali diletakkan di tanah, ia mengambil roda pemandu di sisi rangka. Roda itu berputar pada poros besi yang terpasang di antara dua penyangga. Deng mendorongnya dengan tangan. Roda bergerak, berhenti, kemudian bergerak lagi setelah ia memberi tekanan dari sisi lain.
 
@@ -42,7 +42,7 @@ Ia mengulang pemeriksaan. Kali ini roda berhenti lebih lama. Deng memutar poros 
 
 “Macet lagi,” katanya.
 
-Pengawas perlengkapan mendekat. “Apa masalahnya?”
+Pengawas perlengkapan mendekat dengan kening berkerut. “Apa masalahnya?”
 
 “Tali penarik sudah berjumbai di dekat simpul. Roda pemandu juga sesekali macet. Keduanya perlu diperiksa sebelum rangka digunakan.”
 
@@ -60,13 +60,13 @@ Qian memperhatikan roda pemandu. Ketika pengawas mendorongnya, roda berputar beb
 
 Mereka menemukan Ma di ruang pencatatan dekat halaman kerja. Ia sedang memeriksa pembagian pekerja untuk beberapa bangunan. Di atas meja terdapat papan daftar, kuas, tinta, dan beberapa lembar laporan yang sudah diberi cap.
 
-Deng berdiri di depan meja. “Tuan Ma, rangka sasaran bergerak di halaman samping belum aman digunakan. Tali penariknya berjumbai di dekat simpul. Roda pemandunya juga beberapa kali macet ketika diputar. Saya meminta pekerjaan pada rangka itu dihentikan sementara sampai bagian perlengkapan memeriksanya.”
+Deng berdiri di depan meja. “Tuan Ma, rangka sasaran bergerak di halaman samping belum aman digunakan. Tali penariknya berjumbai di dekat simpul. Roda pemandunya juga beberapa kali macet ketika diputar. Saya meminta pekerjaan pada rangka itu dihentikan sementara sampai bagian perlengkapan memeriksanya.” Deng berdiri tegak meski lutut kanannya sedikit menekuk. Ia menahan pandangan pada Ma, tidak meninggikan suara.
 
 Ma tidak langsung mengangkat kepala. Ia menyelesaikan satu tanda pada daftar, lalu meletakkan kuas.
 
-“Apakah talinya sudah putus?”
+“Apakah talinya sudah putus?” Ma mengangkat alis.
 
-“Belum.”
+“Belum.” Deng menjawab tanpa mengubah sikap.
 
 “Apakah roda itu lepas dari poros?”
 
@@ -76,19 +76,19 @@ Ma melihat Deng. “Kamu sudah mencoba mengencangkan talinya?”
 
 “Kerusakannya berada pada serat tali. Mengencangkan simpul tidak akan memperbaiki serat yang terurai. Roda juga perlu diperiksa oleh pekerja perlengkapan.”
 
-“Kalau belum putus dan roda masih terpasang, mengapa pekerjaan harus dihentikan?”
+“Kalau belum putus dan roda masih terpasang, mengapa pekerjaan harus dihentikan?” Ma menyandarkan punggung, seolah jawaban Deng sudah ia anggap berlebihan.
 
 “Karena rangka itu akan menerima tarikan dan hentakan saat digunakan. Saya tidak dapat memastikan tali akan bertahan. Roda yang macet juga dapat mengubah gerak dudukan.”
 
 Ma menyandarkan punggung. “Kamu diminta membantu persiapan, bukan menentukan jadwal Balai Pengajaran. Mereka sudah menetapkan waktu demonstrasi. Kalau semua pekerjaan dihentikan setiap kali ditemukan keausan, persiapan tidak akan selesai.”
 
-“Saya tidak meminta seluruh persiapan dihentikan. Hanya rangka yang talinya rusak dan rodanya macet.”
+“Saya tidak meminta seluruh persiapan dihentikan. Hanya rangka yang talinya rusak dan rodanya macet.” Deng menahan kedua tangan di sisi tubuh agar tidak menunjuk-nunjuk.
 
 Ma mengambil lembar laporan kosong. “Berapa lama menurutmu pemeriksaan itu akan berlangsung?”
 
 “Saya tidak tahu. Bagian perlengkapan yang harus menilai dan mengganti bagian yang rusak.”
 
-“Jadi kamu tidak tahu berapa lama, tetapi meminta tenaga lain menunggu.”
+“Jadi kamu tidak tahu berapa lama, tetapi meminta tenaga lain menunggu.” Ma menatap Deng tanpa berkedip.
 
 Deng tidak segera menjawab. “Saya meminta rangka itu tidak digunakan sebelum diperiksa.”
 
@@ -98,11 +98,11 @@ Deng memandang tulisan di atas kertas. Dari tempatnya berdiri, Qian dapat membac
 
 “Tuan Ma,” kata Deng, “saya perlu memastikan laporan itu mencatat bahwa roda pemandu macet saat diperiksa.”
 
-Ma mengetuk ujung kuas pada tempat tinta. “Saya sudah mencatatnya sebagai keausan ringan yang perlu diperhatikan. Tidak perlu mengulang hal yang sama.”
+Ma mengetuk ujung kuas pada tempat tinta. “Saya sudah mencatatnya sebagai keausan ringan yang perlu diperhatikan. Tidak perlu mengulang hal yang sama.” Ma mengetuk ujung kuas pada tempat tinta; suaranya tetap tenang, tetapi gerakannya memutus pembicaraan.
 
-“Roda itu berhenti ketika diberi dorongan.”
+“Roda itu berhenti ketika diberi dorongan.” Deng menatap Ma, menunggu tanggapannya.
 
-“Dan bergerak lagi setelah didorong. Saya sudah mendengar penjelasanmu.”
+“Dan bergerak lagi setelah didorong. Saya sudah mendengar penjelasanmu.” Ma mengangkat wajah, tak memberi ruang bagi keberatan berikutnya.
 
 Deng menahan napas sejenak. “Jika rangka digunakan dalam keadaan itu, orang yang mengoperasikannya berada dekat jalur gerak.”
 
@@ -114,15 +114,15 @@ Di sepanjang lorong, suara palu terdengar dari bangunan perbaikan. Deng berjalan
 
 “Laporan itu tidak mencatat semuanya,” kata Qian setelah mereka cukup jauh dari ruang pencatatan.
 
-“Ma mendengar apa yang saya katakan.”
+“Ma mendengar apa yang saya katakan.” Deng tetap menatap lorong di depan.
 
-“Namun, ia menulis keausan ringan.”
+“Namun, ia menulis keausan ringan.” Qian melirik gulungan tali di tangannya.
 
 “Dia yang mengatur tenaga kerja. Dia dapat meneruskan laporan dengan cara yang dianggapnya cukup.”
 
 “Apakah bagian perlengkapan akan memeriksanya?”
 
-“Jika laporan itu membuat mereka datang, mungkin. Jika tidak, kita tidak dapat memaksa mereka.”
+“Jika laporan itu membuat mereka datang, mungkin. Jika tidak, kita tidak dapat memaksa mereka.” Deng menjawab tanpa menoleh. Bahunya turun sedikit, tetapi langkahnya tidak melambat.
 
 Mereka tiba di halaman. Pengawas perlengkapan telah memindahkan beberapa pasak ke sisi lain rangka. Ia menunjuk palang yang belum terpasang.
 
@@ -150,11 +150,11 @@ Qian berdiri di dekat roda pemandu ketika seorang pekerja menarik tali untuk men
 
 “Roda itu masih tersendat,” kata Qian.
 
-Pekerja tersebut menoleh. “Saya tahu. Tadi juga begitu.”
+Pekerja tersebut menoleh dengan wajah letih. “Saya tahu. Tadi juga begitu.”
 
 “Apakah sudah dilaporkan?”
 
-“Deng sudah melaporkannya. Ma memerintahkan persiapan diteruskan.”
+“Deng sudah melaporkannya. Ma memerintahkan persiapan diteruskan.” Pekerja itu menarik tali sekali lagi, meski matanya sempat melirik bagian serat yang rusak.
 
 Pekerja itu mengencangkan tali pada tangannya dan kembali ke sisi rangka. Qian tidak mengatakan apa-apa lagi. Ia tidak memiliki wewenang untuk menghentikan pekerjaan, dan perintah Ma sudah disampaikan kepada semua pekerja yang berada di halaman.
 
