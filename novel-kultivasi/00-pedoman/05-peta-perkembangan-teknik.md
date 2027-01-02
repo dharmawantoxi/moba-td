@@ -107,20 +107,19 @@ Perkembangannya harus melalui:
 
 Qian mula-mula memakai metode Lingjian karena itulah metode sah yang ia pelajari. Ia tidak boleh langsung menciptakan sistem kultivasi sendiri hanya karena merasakan ketidakcocokan. Adaptasi metode harus memiliki proses, harga, dan pengujian.
 
-### Tahap F — Kemungkinan perubahan jalan kultivasi
+### Tahap F — Perubahan jalan kultivasi setelah dantian hancur
 
-Penghancuran dantian **belum menjadi keputusan final**. Karena itu, teknik pascadantian dan Sirkulasi Tanpa Pusat tidak boleh dijadwalkan sebagai perkembangan yang pasti.
+Penghancuran dantian Qian telah ditetapkan terjadi secara permanen jauh setelah ia meninggalkan Lingjian. Peristiwa ini tidak terjadi selama Era 1–7. Sebab, pelaksanaan, dan konsekuensinya harus dibangun dalam roadmap lanjutan; jangan memajukannya hanya demi mempercepat perubahan sistem kultivasi.
 
-Jika dantian akhirnya dihancurkan:
-- kehancurannya permanen;
+Setelah dantian dihancurkan:
 - tidak ada dantian kedua atau organ penyimpanan pengganti;
-- Sirkulasi Tanpa Pusat harus dibangun melalui pengetahuan, percobaan, dan kegagalan;
+- Sirkulasi Tanpa Pusat tetap merupakan rancangan metode pascadantian yang harus dibangun melalui pengetahuan, percobaan, kegagalan, dan pengujian;
 - aliran qi pada awalnya kecil, sulit dipertahankan, dan mudah terputus;
 - cedera, gangguan napas, racun, dan perubahan ritme dapat menghentikan aliran;
 - teknik lama tidak otomatis berfungsi; Qian harus menguji dan menyesuaikannya;
 - sistem ini bukan lebih kuat dari kultivasi biasa dan tidak boleh menjadi jalan pintas.
 
-Jika dantian tidak dihancurkan, perkembangan Meridian Tiga Arus dan metode pribadi Qian tetap harus dibangun tanpa memaksakan sistem pascadantian. Pilihan akhir ditentukan oleh roadmap dan kebutuhan karakter.
+Perkembangan Meridian Tiga Arus, teknik pribadi, dan metode kultivasi sebelum kehancuran dantian tetap harus dibangun melalui pengalaman. Sirkulasi Tanpa Pusat bukan kemampuan otomatis setelah dantian hancur.
 
 ## 4. Daftar konsep teknik
 
