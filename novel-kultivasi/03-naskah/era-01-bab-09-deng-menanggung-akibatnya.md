@@ -2,208 +2,216 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Deng Shun tidak datang ke tempat pembagian alat ketika kentongan pagi berbunyi.
+Bunyi kayu beradu dengan batu terdengar dari halaman penyimpanan bawah.
 
-Biasanya ia sudah berada di dekat rak sebelum para pekerja lain berkumpul. Ia akan memeriksa tali pengikat, memilah alat yang masih layak, lalu mengomel jika ada orang mengembalikan palu dengan gagang retak. Pagi itu, tempatnya kosong. Hanya ada keranjang berisi tali usang dan beberapa pasak kayu yang belum dipisahkan.
+Qian sedang memilah pengait besi ketika suara itu disusul makian pendek. Ia menoleh. Di jalan miring yang menghubungkan gudang bawah dengan halaman utama, sebuah gerobak pengangkut berhenti menyerong. Roda belakangnya terperosok ke celah batu, sementara muatan balok besi di atasnya bergeser ke sisi kiri.
 
-Qian melihat kekosongan itu saat mengambil pengait besi. Punggung dan pahanya masih sakit akibat hukuman kemarin. Ia mengulurkan tangan dengan hati-hati, menghindari gerakan yang membuat kulit di punggungnya tertarik.
+Beberapa pekerja menahan gerobak dari belakang. Yang lain berusaha menarik tali penarik dari depan. Tidak seorang pun berani melepaskan pegangan. Jika gerobak meluncur, muatan itu akan menghantam kaki mereka.
 
-“Deng ada di mana?” tanyanya kepada pekerja yang menjaga rak.
+Deng Shun berada di sisi roda.
 
-Lelaki itu tidak langsung menjawab. Ia memeriksa tanda pada papan pembagian, lalu menunjuk ke halaman belakang.
+Tongkat pendeknya tergeletak di tanah. Kedua tangannya menekan sisi gerobak, sementara kaki kirinya menahan pijakan. Lutut kanannya tampak menekuk lebih dalam daripada biasanya.
 
-“Dipindahkan ke kelompok angkut.”
+“Jangan tarik dari depan!” serunya. “Kalian justru membuat sisi kiri makin turun.”
 
-“Sejak kapan?”
+Seorang pekerja di belakang membalas, “Kalau tidak ditarik, gerobak ini tidak akan bergerak!”
 
-“Sejak daftar pagi ditempel.”
+“Kalau ditarik sekarang, besinya akan jatuh.”
 
-Qian mengikuti arah telunjuknya. Di papan, nama Deng tercatat di antara para pekerja yang harus membawa balok dan peti dari gudang bawah ke tempat penyimpanan atas. Tugas itu biasanya diberikan kepada pekerja yang masih kuat berjalan dan mampu mengangkat beban berulang kali. Deng bisa menggunakan kedua tangannya dengan baik, tetapi lutut kanannya tidak pernah pulih sempurna.
+Pengawas angkut berdiri beberapa langkah dari mereka. “Aku tidak peduli bagaimana caranya. Muatan harus sampai sebelum tengah hari.”
 
-Qian membaca nama itu sekali lagi.
+Deng mengangkat wajah. “Kalau begitu, suruh orang mengambil ganjal.”
 
-“Bukankah dia mengajukan pindah ke bagian perbaikan?”
+“Ganjal ada di gudang atas.”
 
-Penjaga rak menoleh kepadanya. “Pengajuan itu belum disetujui.”
+“Kalau begitu, ambil.”
 
-“Kenapa?”
+Pengawas itu mengumpat. Ia menunjuk seorang pekerja muda untuk berlari mengambil kayu penahan, lalu memerintahkan yang lain tetap memegang gerobak. Tidak ada yang bergerak sampai ia selesai bicara.
 
-“Namanya ditahan.”
+Qian kembali menunduk pada pengait besi di tangannya. Pengawas kelompoknya telah memperingatkan bahwa jumlah perlengkapan harus cocok sebelum tengah hari. Jika ia meninggalkan tempat, pekerjaan itu akan dibebankan kepadanya. Punggungnya juga belum pulih sepenuhnya dari hukuman. Ia tidak punya alasan untuk menambah masalah baru.
 
-“Siapa yang menahan?”
+Namun, dari sudut matanya, ia melihat Deng mengubah tumpuan. Lelaki tua itu berusaha menggeser kaki kanan agar tidak menahan seluruh berat gerobak. Gerakan itu membuat sisi muatan bergoyang.
 
-Lelaki itu merapatkan bibir, lalu kembali menyusun alat. “Jangan membuatku ikut menjawab pertanyaan yang tidak perlu.”
+“Jangan pindahkan kakimu!” seru salah seorang pekerja.
 
-Qian mengambil pengait besi dan pergi.
+“Aku tahu.”
 
-Kelompok angkut berkumpul di halaman bawah. Deng berdiri di ujung barisan, satu tangan memegang tongkat pendek yang biasa digunakannya untuk menopang lutut ketika berjalan jauh. Di hadapannya, seorang pengawas membagikan tanda tugas. Ia tidak menjelaskan alasan perubahan penempatan. Setiap orang hanya menerima keping kayu bertuliskan nomor kelompok.
+Deng mengatupkan rahang. Ia menahan gerobak sampai pekerja yang berlari kembali membawa dua potong kayu tebal. Mereka menyelipkan kayu pertama di belakang roda, tetapi ukurannya terlalu pendek. Kayu itu tertekan dan melesat keluar. Salah satu pekerja terhuyung, nyaris tertimpa sisi gerobak.
 
-Ketika giliran Deng tiba, pengawas menyerahkan dua keping.
+“Berhenti!” Deng membentak.
 
-“Gudang bawah dan gudang atas. Dua perjalanan sebelum kentongan kedua.”
+Kali ini semua orang menurut.
 
-Deng melihat keping itu. “Biasanya satu perjalanan untuk pekerja dengan lutut seperti ini.”
+Ia menunjuk dua balok besi paling atas. “Ikat ulang muatan itu sebelum mencoba menggerakkan gerobak. Bebannya sudah bergeser. Kalau kalian memaksa roda keluar dari celah, balok di sisi kiri akan jatuh.”
 
-“Daftar sudah ditetapkan.”
+Pengawas angkut memandang tumpukan itu, lalu mengalihkan mata kepada Deng. “Kau yang bertanggung jawab kalau pekerjaan ini terlambat.”
 
-“Kalau begitu, berikan satu perjalanan lebih sedikit kepada orang yang kakinya masih kuat.”
+“Kalau muatannya jatuh, pekerjaanmu akan lebih lama.”
 
-Pengawas menatapnya datar. “Kamu sedang menawar tugas?”
+Pengawas itu maju selangkah, tetapi seorang pekerja lain menyela. “Kita ikat ulang saja. Tali cadangan ada di gudang kecil.”
 
-“Tidak. Aku memberitahumu apa yang bisa dan tidak bisa kulakukan.”
+Pengawas menatapnya sejenak. Kemudian ia memberi isyarat agar tali diambil.
 
-“Kalau tidak sanggup, namamu akan dicatat menolak perintah.”
+Qian memperhatikan cara Deng membagi pekerjaan. Ia tidak berusaha mengangkat muatan atau mengandalkan lututnya untuk menahan gerobak lebih lama. Ia menyuruh dua orang mengikat sisi atas, seorang pekerja menjaga roda, dan yang lain menyiapkan kayu penahan. Setiap perintah pendek, disesuaikan dengan posisi orang yang menerimanya. Tak ada gerakan yang sia-sia.
 
-Deng tidak membalas. Ia menyimpan keping kayu di ikat pinggang dan berjalan menuju gudang bawah.
+Ketika tali baru tiba, mereka mengikat balok-balok itu satu per satu. Pekerjaan berjalan lambat. Deng beberapa kali harus berhenti untuk mengatur napas dan mengendurkan kaki kanannya. Pengawas angkut mengawasinya dengan wajah masam, tetapi tidak lagi menyuruh mereka menarik gerobak.
 
-Qian berdiri beberapa langkah di belakang barisan lain. Ia hendak mendekat, tetapi pengawas memanggil kelompoknya sendiri. Hari itu ia mendapat tugas memindahkan peti kosong dan mengembalikan pasak-pasak dari tempat demonstrasi. Punggungnya belum pulih, namun tak seorang pun menanyakan apakah ia sanggup.
+Qian menyelesaikan hitungan pengait terakhir. Ia meletakkan alat tulis, mengangkat keranjang, lalu membawanya ke rak. Dari sana ia bisa melihat jalan miring itu tanpa harus meninggalkan tugas.
 
-Sepanjang pagi, ia melihat Deng naik turun undakan batu sambil membawa beban. Pada perjalanan pertama, lelaki tua itu mengangkat peti dengan bantuan seorang pekerja lain. Pada perjalanan kedua, ia memilih mengikat dua balok kecil pada sebatang pikulan agar beratnya terbagi. Cara itu membuat langkahnya lebih lambat, tetapi mengurangi tekanan pada lutut yang sakit.
+Gerobak akhirnya siap digerakkan. Mereka menempatkan kayu penahan di belakang roda, kemudian menggunakan batang panjang sebagai pengungkit untuk mengangkat sisi yang terperosok. Dua pekerja mendorong dari belakang. Seorang lagi menarik tali dari depan.
 
-Seorang pekerja muda mengeluh karena harus menunggu.
+“Sedikit saja,” kata Deng. “Jangan serentak. Tunggu aba-abaku.”
 
-“Kalau terus begini, kita terlambat.”
+Roda bergerak beberapa jari.
 
-Deng menurunkan pikulan. Napasnya terdengar berat. “Kalau kau ingin cepat, angkat bagian depan.”
+“Berhenti.”
 
-“Aku bukan pembantumu.”
+Mereka berhenti.
 
-“Kalau begitu, jangan mengeluh karena aku tidak punya tiga kaki.”
+Deng memeriksa celah batu. Ia meminta kayu penahan dipindahkan, lalu menyuruh mereka mengulanginya. Gerobak naik perlahan sampai roda belakang melewati bagian yang terperosok. Muatan tidak jatuh. Beberapa pekerja mengembuskan napas lega.
 
-Pekerja muda itu mendengus, tetapi akhirnya mengangkat salah satu ujung balok.
+Deng hendak mengambil tongkatnya, tetapi saat membungkuk, lutut kanannya kehilangan tumpuan. Tubuhnya turun mendadak. Tangannya menangkap sisi gerobak sebelum ia jatuh.
 
-Qian melihat semuanya dari sisi halaman. Ia tidak bisa meninggalkan tugasnya untuk membantu. Pengawasnya sudah dua kali memperhatikan gerakannya sejak pagi, dan satu kesalahan kecil bisa menjadi catatan baru setelah hukuman kemarin.
+Seorang pekerja muda mendekat. “Pak Tua, kau masih bisa berjalan?”
 
-Saat istirahat singkat, Qian menemukan Deng duduk di bawah atap gudang. Tongkat pendeknya terletak di samping kaki. Ia sedang mengusap lutut kanan melalui kain celana.
+Deng tidak menjawab langsung. Ia menunggu sampai rasa nyeri mereda, kemudian meraih tongkatnya. “Bisa. Jangan berdiri menghalangi jalan.”
 
-“Deng.”
+Pekerja itu mundur. Pengawas angkut memeriksa ikatan muatan, lalu menunjuk jalan ke halaman atas.
 
-Deng tidak mengangkat kepala.
+“Bawa sekarang. Kalian sudah membuang terlalu banyak waktu.”
 
-Qian berhenti di hadapannya. “Aku baru tahu namamu dipindahkan.”
+Deng mencoba melangkah. Kaki kanannya bergerak kaku. Ia menahan tongkat di sisi tubuh dan mengikuti gerobak dari belakang, tidak lagi ikut mendorong.
 
-“Sekarang kau sudah tahu.”
+Qian melihatnya melewati ujung gudang. Jarak mereka hanya beberapa langkah. Ia bisa saja menghampiri dan mengambil sebagian beban, tetapi ia tidak tahu apakah Deng menginginkan bantuannya. Setelah kejadian di halaman demonstrasi, ia tidak berhak menganggap bahwa niat baik memberinya izin untuk menentukan apa yang harus dilakukan orang lain.
 
-“Pengajuanmu ke bagian perbaikan ditahan Ma?”
+“Qian!”
 
-Deng mengusap lututnya sekali lagi sebelum menjawab. “Pengawas menyampaikan bahwa rekomendasiku tidak diteruskan. Alasannya, aku dianggap tidak cukup dapat diandalkan setelah laporan demonstrasi.”
+Pengawasnya memanggil dari rak.
 
-Qian mengepalkan tangan. Punggungnya berdenyut ketika bahunya menegang, memaksanya mengendurkan jari.
+Qian segera berbalik. “Ya?”
 
-“Padahal kau hanya melaporkan kondisi tali dan roda.”
+“Hitungan pengait sudah selesai?”
 
-“Aku tahu apa yang kulaporkan.”
+“Sudah.”
 
-“Kalau aku tidak menyebut namamu—”
+“Kalau begitu, bawa keranjang kosong ke gudang bawah. Jangan berdiri melihat pekerjaan orang.”
 
-“Jangan.”
+Qian mengangkat keranjang. Ia berjalan melewati jalan samping, berlawanan arah dengan gerobak. Ketika sampai di gudang bawah, ia menemukan beberapa pengait yang belum dipisahkan. Ia meletakkan keranjang dan mulai menyusunnya berdasarkan ukuran.
 
-Satu kata itu membuat Qian terdiam.
+Tak lama kemudian, gerobak tiba di halaman atas. Para pekerja menurunkan muatan dengan bantuan balok kayu. Deng berdiri agak jauh, satu tangan bertumpu pada tongkat. Keringat membasahi pelipisnya. Ia tidak duduk, meskipun bangku kosong tersedia di dekat dinding.
 
-Deng akhirnya mengangkat wajah. Tidak ada kemarahan besar di sana. Justru ketenangannya membuat jarak di antara mereka terasa lebih jelas.
+Pengawas angkut menghampirinya. “Kau tidak ikut menurunkan?”
 
-“Kau menyebut namaku di hadapan Ma tanpa bertanya kepadaku,” katanya. “Kau benar bahwa aku pernah memperingatkannya. Kau juga benar bahwa aku tidak menarik kembali peringatanku. Tetapi keputusan untuk membawa namaku ke dalam urusan itu bukan milikmu.”
+“Kalau aku berdiri di sana, mereka akan kesulitan bergerak.”
 
-“Aku tidak bermaksud membuatmu kehilangan kesempatan pindah.”
+“Kau masih bisa mengangkat.”
 
-“Apakah niatmu mengubah daftar tugas?”
+“Bisa bukan berarti harus.”
 
-Qian tidak menjawab.
+Pengawas itu menunjuk tumpukan balok. “Setelah ini ada muatan kedua.”
 
-Deng menggeser posisi duduk. Lutut kanannya tampak kaku ketika ia meluruskan kaki sedikit. “Aku sudah lama meminta dipindahkan. Bagian perbaikan tidak membutuhkan orang yang bisa berlari. Mereka membutuhkan tangan yang masih teliti dan kepala yang tahu kapan alat harus dibuang. Aku mengira kali ini pengawas akan meneruskan rekomendasiku.”
+Deng menatapnya. “Aku sudah menyelesaikan perjalanan yang diberikan.”
 
-“Ma menahannya karena laporan itu?”
+“Daftar tugasmu belum selesai.”
 
-“Begitulah yang disampaikan kepadaku.”
+“Berikan bagian yang bisa kukerjakan tanpa mengangkat beban berat.”
 
-“Aku bisa menjelaskan bahwa kau tidak—”
+“Tidak ada pilihan tugas di sini.”
 
-“Kepada siapa?” Deng memotong. “Kepada Ma? Kau sudah menjelaskan kemarin. Dia memilih apa yang ingin ditulis. Kepada pengawas? Mereka membaca daftar yang sama. Atau kepada orang yang mengatur penempatan? Kau bahkan tidak punya hak masuk ke ruang pencatatan.”
+“Kalau begitu, catat bahwa aku sudah menyelesaikan bagian yang sanggup kulakukan.”
 
-Qian menahan kata-kata berikutnya.
+Pengawas itu menatapnya dengan tidak senang. Ia mengeluarkan papan catatan kecil dan menulis sesuatu. Deng tidak berusaha melihat apa yang ditulis. Ia hanya mengambil tongkatnya, lalu berjalan menuju sisi halaman yang teduh.
 
-Deng mengambil tongkatnya dan berdiri dengan bertumpu pada sisi bangku. Gerakannya lambat. “Kau ingin mengatakan bahwa kau tidak punya pilihan?”
+Qian sedang membawa keranjang kosong ketika melihat Deng duduk di atas balok rendah. Lelaki tua itu membuka ikatan kain di sekitar lututnya. Tidak ada darah atau luka terbuka, tetapi sendi itu tampak membengkak di bawah kulit. Deng menekan bagian di sekitar tempurung lutut dengan ujung jari, lalu berhenti ketika rasa sakit membuat dahinya berkerut.
 
-“Aku memilih melepaskan tali.”
+Qian memperlambat langkah.
 
-“Dan aku memilih mengatakan apa yang kulihat. Itu pilihanku. Tetapi kau memilih memakai namaku tanpa meminta izin.”
+Deng menyadari kehadirannya. Ia menutup kembali kain itu.
 
-“Aku mengerti.”
+“Ada yang perlu kau bawa?” tanyanya.
 
-“Belum tentu.”
+“Keranjang ini.”
 
-Deng mengambil keping tugasnya. “Aku tidak meminta kau berbohong tentang apa yang terjadi. Aku hanya tidak mau kau menganggap kejujuranmu memberimu hak untuk menentukan risiko yang harus kutanggung.”
+“Kalau begitu, bawa ke tempatnya.”
 
-Qian menunduk sedikit. Ia ingin membantah bahwa ia tidak pernah menganggap demikian. Namun, penyangkalan itu tidak akan mengubah apa pun. Deng sudah kehilangan kesempatan yang selama ini dikejarnya, dan nama Qian ikut berada dalam rangkaian kejadian yang membuat rekomendasi itu ditahan.
+Qian meletakkan keranjang di dekat dinding. “Lututmu memburuk.”
 
-“Aku akan mencari cara memperbaikinya,” kata Qian.
+“Sudah lama begini.”
 
-“Jangan janjikan sesuatu yang tidak bisa kau lakukan.”
+“Perjalanan tadi terlalu berat.”
 
-Deng berjalan melewatinya. Langkah pertamanya agak pincang, lalu ia menyesuaikan tumpuan pada tongkat. Ia kembali ke kelompok angkut tanpa menoleh.
+Deng mengangkat bahu sedikit. “Itu bukan hal baru bagiku.”
 
-Qian tetap berdiri di bawah atap sampai suara pengawas memanggilnya dari halaman.
+Qian tidak tahu harus berkata apa. Ia bisa menawarkan bantuan, tetapi tawaran itu mungkin hanya akan terdengar seperti usaha menghapus sesuatu yang sudah terjadi. Ia juga tidak ingin berpura-pura bahwa dirinya dapat mengubah penugasan Deng.
 
-“Peti-peti itu belum selesai!”
+Deng mengikat kain di lututnya dengan lebih longgar. “Di gudang bawah, ada dua peti kecil yang harus dipindahkan. Isinya pasak dan pengait. Kalau dibiarkan di lantai, orang akan tersandung.”
 
-Ia kembali bekerja.
+Qian menunggu.
 
-Menjelang kentongan kedua, kelompok angkut datang membawa muatan berikutnya. Deng berjalan paling belakang. Keringat membasahi kerah bajunya. Ketika ia menurunkan pikulan, lutut kanannya hampir tertekuk. Ia segera menahan tubuh pada dinding gudang sebelum jatuh.
+“Peti itu harus dibawa ke rak dekat pintu. Jangan angkat sekaligus. Geser satu per satu dengan papan pendek di bawahnya. Papan ada di sisi timur.”
 
-Pekerja muda yang tadi membantunya meletakkan balok dengan kasar.
+Qian memandangnya. “Kau ingin aku mengerjakannya?”
 
-“Kalau kau tidak sanggup, katakan dari awal.”
+“Aku sedang memberitahumu pekerjaan yang belum selesai.”
 
-Deng mengusap telapak tangannya pada celana. “Aku sudah mengatakannya.”
+“Baik.”
 
-“Kalau begitu, jangan membuat kami menunggu.”
+“Jangan mengangkat dari sisi yang retak. Dasarnya bisa lepas.”
 
-“Aku tidak meminta kalian menunggu.”
+Qian mengangguk, lalu berjalan kembali ke gudang bawah. Ia menemukan papan pendek di tempat yang disebutkan Deng. Kedua peti itu memang tidak terlalu besar, tetapi salah satu sudut dasarnya sudah retak. Ia menyelipkan papan di bawah peti pertama, mengangkat sedikit salah satu sisinya, lalu menggesernya perlahan ke arah rak.
 
-Pengawas datang sebelum pertengkaran itu membesar. Ia memeriksa muatan, lalu mencatat jumlah perjalanan. Ketika melihat Deng masih berdiri dengan satu tangan menempel pada dinding, ia hanya menunjuk tumpukan berikutnya.
+Pekerjaan itu memakan waktu lebih lama daripada mengangkatnya langsung. Namun, dasar peti tidak terlepas dan isinya tidak tumpah. Ia mengulangi cara yang sama pada peti kedua.
 
-“Masih ada dua peti.”
+Saat selesai, Deng sudah berdiri di dekat pintu. Tongkatnya menopang sisi kanan tubuh. Ia memeriksa posisi kedua peti, lalu mendorong salah satunya dengan ujung sepatu untuk memastikan tidak menghalangi jalan.
 
-“Berikan salah satunya kepada kelompok lain,” kata Deng.
+“Yang itu terlalu dekat dengan jalur lewat,” katanya.
 
-“Namamu tercatat untuk dua peti.”
+Qian menggesernya beberapa jengkal.
 
-“Lututku tidak akan kuat.”
+“Sekarang cukup.”
 
-“Kalau tugas tidak selesai, aku catat sebagai penolakan.”
+Tidak ada pujian. Deng juga tidak mengucapkan terima kasih. Ia hanya memeriksa rak dan berjalan kembali ke halaman atas ketika pengawas memanggil kelompok angkut.
 
-Deng menatap tumpukan peti. Sesaat ia tidak bergerak. Kemudian ia mengambil tali pengikat dan meminta dua pekerja lain membantu menggeser peti ke pikulan. Tidak ada yang menawarkan bantuan sebelum ia meminta secara langsung.
+Qian memperhatikan cara Deng menuruni undakan. Langkah lelaki tua itu pendek dan hati-hati. Ia tidak lagi berusaha menyembunyikan bahwa lututnya sakit, tetapi juga tidak meminta siapa pun menggendongnya atau mengambil alih seluruh pekerjaannya.
 
-Qian melihatnya dari pintu gudang. Ia sedang mengangkat peti kosong yang jauh lebih ringan. Punggungnya sendiri masih terasa seperti ditarik, tetapi rasa sakit itu tidak membuatnya lupa pada cara Deng menahan lututnya.
+Sebelum pergi, Deng berhenti di ambang pintu.
 
-Ia melangkah setengah langkah ke depan.
+“Papan yang kau pakai, kembalikan ke tempat semula.”
 
-“Qian!” panggil pengawasnya. “Peti itu ke rak sebelah, bukan ke sana.”
+“Baik.”
 
-Qian berhenti. Ia mengubah arah dan meneruskan tugas.
+“Jangan ditinggalkan di lantai.”
 
-Sore harinya, daftar penempatan baru ditempel di papan. Nama Deng tetap berada dalam kelompok angkut. Tidak ada catatan tentang kapan rekomendasinya akan dipertimbangkan kembali. Di bawah daftar itu, pengawas menambahkan pemberitahuan bahwa permohonan pindah bagian dari pekerja yang sedang diperiksa karena pelanggaran tugas akan ditunda sampai ada keputusan baru.
+Qian mengangkat papan itu dan meletakkannya di sisi timur gudang. Ketika ia kembali, Deng sudah tidak terlihat.
 
-Deng membaca pemberitahuan tersebut tanpa mengubah ekspresi. Ia melipat keping kayu tugasnya, lalu memasukkannya ke dalam ikat pinggang.
+Menjelang sore, gerobak kedua tidak jadi diberangkatkan. Pengawas angkut memilih menunggu pekerja tambahan daripada mengambil risiko mengulang kejadian pagi. Keputusan itu membuat beberapa orang harus tinggal lebih lama untuk menyelesaikan pemindahan muatan. Deng termasuk di antara mereka, meskipun ia tidak lagi diminta mendorong gerobak. Ia ditugaskan menghitung balok dan memeriksa ikatan sebelum barang disimpan.
 
-Qian berdiri tidak jauh darinya.
+Pekerjaan itu tetap membuatnya berdiri cukup lama. Beberapa kali ia mengubah tumpuan, sesekali bersandar pada tiang. Ketika seorang pekerja muda hendak mengambil alih hitungan, Deng menyerahkan papan catatan setelah memastikan angka terakhir telah ditulis.
 
-“Aku tidak akan mengulanginya,” kata Qian.
+Qian melihatnya dari seberang halaman. Mereka tidak berbicara lagi hari itu.
 
-Deng menatap papan, bukan dirinya. “Jangan mengulanginya kepada orang lain.”
+Ketika kentongan pulang berbunyi, para pekerja mulai meninggalkan gudang. Deng mengambil tongkat dan berjalan lebih lambat daripada yang lain. Qian berada beberapa langkah di belakangnya, tetapi tidak mencoba menyusul.
 
-“Aku bicara tentang namamu.”
+Di barak, Deng duduk di tempat tidurnya dan membuka kembali ikatan kain pada lutut. Qian meletakkan jatah makan di dekat tikarnya. Untuk beberapa saat, hanya terdengar suara mangkuk dan langkah pekerja yang baru masuk.
 
-“Aku mendengarnya.”
+“Peti-peti itu sudah di tempat yang benar,” kata Deng tanpa menoleh.
 
-Deng berbalik dan berjalan menuju barak. Qian tidak mengikutinya.
+“Sudah.”
 
-Malam itu, jarak di antara tikar mereka tidak berubah. Namun, untuk pertama kalinya sejak Qian mengenalnya, Deng tidak menegur ketika ia salah melipat tali atau mengingatkan cara menghemat tenaga saat membawa beban. Tidak ada percakapan singkat sebelum tidur. Deng berbaring menghadap dinding, sementara Qian duduk dengan punggung bersandar pada tiang.
+“Papan juga?”
 
-Qian tidak tahu berapa lama lutut Deng dapat bertahan jika penugasan itu terus berlangsung. Ia juga tidak tahu apakah rekomendasi pindah bagian masih mungkin dibuka kembali. Yang ia tahu, nama Deng telah menjadi bagian dari laporan yang ia gunakan untuk membela diri.
+“Sudah kukembalikan.”
 
-Kebenaran tentang tali dan roda tidak berubah. Namun, bagi Deng, akibatnya bukan sekadar catatan di papan.
+Deng mengangguk kecil. Ia tidak menambahkan apa pun.
 
-Qian memandangi kedua tangannya dalam remang barak. Besok, ia masih akan bekerja di tempat yang sama. Deng juga. Tetapi sesuatu yang sebelumnya membuat mereka bersedia saling bertukar pengetahuan kini tidak lagi tersedia semudah kemarin.
+Qian duduk dan mulai makan. Ia tidak meminta Deng menganggap bantuan kecil itu sebagai permintaan maaf. Pekerjaan tadi bukan pengganti kesempatan yang hilang, bukan pula alasan agar Deng kembali mempercayainya. Besok, lelaki tua itu masih harus menjalani penugasan yang sama. Rekomendasi ke bagian perbaikan belum dibuka kembali, dan Qian tidak memiliki kuasa untuk mengubahnya.
 
-Dan Qian tidak punya cara untuk memaksa Deng mempercayainya lagi.
+Namun, hari itu Deng memilih sendiri pekerjaan yang hendak diserahkan kepadanya. Qian mengerjakannya tanpa mengubah keputusan itu menjadi urusan mereka berdua.
+
+Mereka tetap makan dalam diam.
+
+Di luar barak, suara pengawas masih terdengar memeriksa jumlah pekerja yang kembali. Lingjian tidak mengurangi beban Deng hanya karena lututnya sakit. Ma tidak perlu hadir untuk memastikan penugasan itu berjalan. Perintah yang telah dicatat cukup untuk membuat orang-orang seperti Deng terus mengangkat, mendorong, dan menahan beban sampai tubuh mereka tidak sanggup lagi.
+
+Qian memandang mangkuknya. Ia tidak dapat mengembalikan kesempatan yang telah ditahan dari Deng. Ia bahkan belum tahu apakah besok lelaki tua itu akan meminta bantuannya lagi.
+
+Untuk malam itu, hanya ada satu hal yang dapat ia lakukan: tidak menganggap bahwa satu pekerjaan yang selesai berarti persoalan di antara mereka juga selesai.
