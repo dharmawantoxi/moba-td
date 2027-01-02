@@ -1,5 +1,8 @@
 # Era 1 — Budak di Bawah Pedang Lingjian
 
+> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
+
+
 > **Status: FINAL — RANCANGAN ERA DAN GARIS BESAR BAB 1–15 TELAH DISETUJUI PENGGUNA.**
 > Dokumen ini menjadi acuan aktif Era 1. Rancangan dan garis besar bab tidak boleh diubah tanpa permintaan atau persetujuan baru dari pengguna. Persetujuan Era 1 tidak berarti prosa boleh dimulai sebelum seluruh roadmap dan garis besar bab novel selesai serta disetujui.
 
