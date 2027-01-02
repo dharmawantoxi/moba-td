@@ -29,7 +29,7 @@ Pertemuan dengan Xie San tidak menjadi penyelamatan atau pengangkatan murid. Seb
 
 ### Bab 63 — Mencari Tabib di Luar Lingjian
 
-Qian mencari tabib di luar Lingjian yang memahami nadi, meridian, dan tenaga dalam. Perjalanan serta pencarian tempat pemeriksaan menjadi satu rangkaian dramatik. Tujuannya adalah memahami ketidakteraturan qi yang muncul setelah mempelajari Qingfeng Xinfa, bukan mencari obat biasa atau jalan pintas untuk menjadi lebih kuat.
+Setelah kembali dari tugas Era 6 dan menjalani perawatan atas cedera Bab 59, kondisi gerak Qian telah cukup pulih untuk bepergian. Namun, ketidakteraturan qi yang muncul setelah mempelajari Qingfeng Xinfa tetap berulang dan belum terjawab. Qian mengajukan izin singkat kepada pihak Lingjian untuk memeriksakan keadaan tersebut kepada tabib di luar sekte dengan biaya dan tanggung jawabnya sendiri. Sebagai murid luar, ia tetap terikat aturan; perjalanan ini bukan pelarian atau penugasan rahasia, melainkan izin terbatas yang dapat diberikan dan dicatat oleh pihak sekte. Ia mencari tabib yang memahami nadi, meridian, dan tenaga dalam. Perjalanan serta pencarian tempat pemeriksaan menjadi satu rangkaian dramatik. Tujuannya adalah memahami ketidakteraturan qi, bukan mencari obat biasa atau jalan pintas untuk menjadi lebih kuat.
 
 ### Bab 64 — Nadi yang Tak Terbaca
 
@@ -58,7 +58,7 @@ Tiga kubu besar Jianghu—aliran yang menyebut diri mereka aliran kebenaran, ali
 - Kitab tidak langsung memberi Qian kekuatan dan tidak menyelesaikan masalah qi-nya.
 - Ketiga kubu besar belum mengetahui keberadaan kitab pada awal era.
 - Qian tetap murid luar Lingjian selama peristiwa Era 7.
-- Cedera dan pemulihan Qian harus mengikuti kejadian konkret serta kaidah pengobatan fantasi dunia cerita; jangan memasukkan detail cedera dari rancangan yang telah dibatalkan.
+- Cedera Bab 59 telah diperiksa dan dirawat setelah Qian kembali ke Lingjian pada akhir Era 6. Pada awal Era 7, kondisinya cukup pulih untuk perjalanan yang diizinkan; jangan menghapus riwayat cedera atau menambahkan jenis luka, cacat permanen, maupun detail dari rancangan yang telah dibatalkan. Jika prosa menunjukkan sisa keluhan, tangani sesuai kejadian konkret dan kaidah pengobatan fantasi.
 - Jangan mengulang penjelasan bahwa kemampuan mengamati tidak otomatis membuat Qian mampu mengalahkan lawan. Tunjukkan batasnya melalui kejadian dan konsekuensi alami.
 
 ## Fungsi Era 7 dalam perjalanan panjang
