@@ -200,7 +200,7 @@ Fang tidak membalas. Ia berdiri, diikuti dua murid yang mendampinginya. Pemimpin
 
 Shen mengambil tanda logam itu dan menyimpannya kembali di balik jubah. Ketika melewati meja, ia tidak memandang Qian. Ia mengikuti anggota Heiyun menuju halaman samping, sementara Fang memberi perintah kepada murid-muridnya untuk menyiapkan laporan kepada Lingjian.
 
-Pertemuan telah selesai, tetapi sengketa tidak bergerak mendekati penyelesaian.
+Pertemuan itu berakhir tanpa kesepakatan.
 
 ***
 
