@@ -1,8 +1,8 @@
 # Bab 13 — Kota yang Tidak Mengenal Lingjian
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: REVISI — MENUNGGU EVALUASI PENGGUNA.**
 
-Kerikil di bawah kaki Qian kembali bergeser.
+Kerikil di bawah kaki Qian kembali bergeser. Di balik tikungan itu terbentang bagian paling sempit dari Tanjakan Batu Sela, jalur angkut yang menghubungkan Gudang Pengumpulan Barat dengan Lingjian. Tiga hari lagi, kereta-kereta pembawa bahan penempaan dijadwalkan melewati jalan tersebut. Kelompok mereka dikirim untuk memastikan apakah jalur itu sanggup menahan muatan, bukan sekadar untuk melihat keadaan lereng.
 
 Ia menghentikan langkah. Peti alat yang dibawanya diturunkan perlahan ke tanah, sementara budak berbekas luka di dagu berdiri beberapa langkah di depan. Tikungan itu menghalangi pandangan mereka terhadap rombongan di belakang. Dari balik tonjolan batu terdengar bunyi gesekan berat, disusul suara ranting patah.
 
@@ -70,37 +70,37 @@ Qian mengumpulkan pasak yang terlihat. Beberapa tertancap di tanah, sebagian lai
 
 Budak yang terluka mengerang ketika kain penekan diganti. Qian melihat tangan lelaki itu mencengkeram tanah. Ia tidak tahu apakah kaki tersebut masih dapat dipakai untuk berjalan. Dua murid mengangkatnya ke tempat yang lebih datar, lalu menyiapkan tandu sederhana dari dua batang kayu dan kain pembungkus.
 
-Pemimpin kelompok mendekati lereng. Ia memeriksa lubang gelap di balik semak tempat babi hutan tadi muncul. Tanah di sekitarnya tergerus, dan beberapa akar pohon menggantung tanpa penyangga. Jejak di tanah lembap yang sebelumnya dilihat Qian ternyata bercampur dengan bekas kuku hewan itu. Kerikil yang bergerak bukan tanda pijakan manusia, melainkan bagian lereng yang telah kehilangan penahan.
+Pemimpin kelompok mendekati lereng dari sisi dalam. Ia memeriksa lubang gelap di balik semak tempat babi hutan tadi muncul. Tanah di sekitarnya tergerus, dan beberapa akar pohon menggantung tanpa penyangga. Jejak di tanah lembap yang sebelumnya dilihat Qian bercampur dengan bekas kuku hewan itu. Kerikil yang bergerak bukan tanda pijakan manusia, melainkan bagian lereng yang telah kehilangan penahan. Di bawahnya, jalur menyempit tepat pada bagian yang harus dilalui kereta bermuatan. Bahkan tanpa serudukan hewan tadi, tanah itu tidak cukup kuat untuk menahan roda dan beban.
 
-“Jalur ini tidak aman untuk dilewati rombongan,” kata salah seorang murid.
+“Kereta tidak boleh melewati bagian ini,” kata salah seorang murid. “Kalau roda mengambil sisi luar, tanahnya akan ambles. Kalau terlalu dekat ke lereng, beban tambahan dapat meruntuhkan bagian atas.”
 
-Pemimpin kelompok mengangguk. “Bukan hanya karena hewan itu. Bagian atas sudah berongga. Jika beban besar melewati sisi ini, tanah dapat runtuh lagi.”
+Pemimpin kelompok mengangguk. “Kita tidak membawa penyangga untuk membangun ulang Tanjakan Batu Sela. Pasak dan tali yang dibawa hanya cukup untuk menuntun kereta pada jalur yang masih kokoh. Di sini, memasangnya justru akan memberi kesan bahwa jalan aman.”
 
-“Apakah kita membersihkannya?”
+“Kalau begitu, kita periksa cabang utara. Perintahnya menyebut jalur pengganti.”
 
-“Tidak dengan tenaga yang kita bawa. Kita akan memeriksa cabang utara. Jika jalurnya dapat dilalui, kita tandai bagian ini agar rombongan berikutnya tidak masuk.”
+“Benar. Kita harus memastikan apakah kereta dapat lewat di sana. Jika tidak, laporan kita harus menyatakan bahwa pengiriman dari Gudang Pengumpulan Barat tidak boleh memakai jalur ini.”
 
 Ia membagi tugas. Dua murid menjaga tempat para budak berkumpul. Yang lain memeriksa lereng dari jarak aman. Qian diperintahkan mengumpulkan perlengkapan yang masih utuh dan memindahkannya ke sisi dalam jalan. Ia bekerja tanpa mendekati bangkai babi hutan.
 
 Setelah keadaan cukup terkendali, kelompok bergerak menuju cabang utara. Budak yang terluka dibawa di tengah barisan. Kali ini para murid berjalan lebih dahulu dan memeriksa pijakan sebelum memberi tanda kepada pembawa barang untuk menyusul.
 
-Cabang utara lebih sempit, tetapi tanahnya padat. Jalur itu menanjak melewati dua pohon tua, kemudian berbelok menuju punggung bukit. Pemimpin kelompok menguji beberapa bagian dengan ujung pedang dan memeriksa batu yang menonjol. Tidak ditemukan rongga besar atau bekas longsoran baru.
+Cabang utara lebih sempit, tetapi tanahnya padat. Jalur itu menanjak melewati dua pohon tua, kemudian berbelok menuju punggung bukit. Pemimpin kelompok menguji beberapa bagian dengan ujung pedang dan memeriksa batu yang menonjol. Tidak ditemukan rongga besar atau bekas longsoran baru. Namun, setelah tikungan kedua, jalur itu menyempit di antara akar pohon dan dinding batu. Dua orang dapat berjalan beriringan hanya dengan memiringkan tubuh; kereta bermuatan tidak mungkin berbelok di sana.
 
 Mereka membutuhkan waktu lebih lama untuk melewati cabang itu. Di beberapa tempat, akar pohon melintang di jalan dan semak menutupi pijakan. Para budak menyingkirkan ranting serta memindahkan batu kecil sesuai perintah. Tidak ada yang diminta menggali lereng atau mengangkat bongkahan besar.
 
-Menjelang sore, kelompok mencapai titik pandang di atas jalur barat. Dari sana, mereka dapat melihat jalan utama yang tertutup sebagian oleh timbunan batu. Pemimpin kelompok memeriksa arah jalan, lalu memerintahkan seorang murid mencatat posisi cabang utara pada peta.
+Menjelang sore, kelompok mencapai titik pandang di atas jalur barat. Dari sana, mereka dapat melihat Tanjakan Batu Sela yang tertutup sebagian oleh timbunan batu. Pemimpin kelompok memeriksa arah jalan utama dan cabang utara, lalu memerintahkan seorang murid mencatat keduanya pada peta. Tidak ada rute yang dapat dilalui kereta bermuatan: jalan utama kehilangan penyangga, sedangkan cabang utara terlalu sempit dan curam untuk dilalui roda.
 
-“Jalur utama harus ditutup sementara,” katanya. “Cabang ini dapat dipakai untuk kelompok kecil, tetapi pembawa muatan besar harus mengurangi beban dan menjaga jarak. Kita laporkan agar pekerjaan perkuatan dilakukan sebelum rombongan berikutnya lewat.”
+“Catat keputusan ini dengan jelas,” katanya. “Jalur utama ditutup untuk kereta. Cabang utara hanya dapat dipakai pejalan kaki dan kelompok kecil tanpa muatan berat. Tidak ada jalur pengganti bagi kereta bahan penempaan. Kita kembali dan menyerahkan laporan agar pengiriman dari Gudang Pengumpulan Barat ditunda atau dialihkan ke rute lain. Jangan ada rombongan yang dikirim melewati sini hanya karena ingin mengejar jadwal.”
 
-Ia kemudian memerintahkan pemasangan tanda di dua titik. Sebuah kain penanda diikat pada batang pohon dekat cabang utara, sedangkan beberapa pasak ditancapkan di sisi jalur utama untuk menunjukkan bahwa jalan itu tidak boleh dilalui.
+Ia kemudian memerintahkan pemasangan tanda di dua titik. Sebuah kain penanda diikat pada batang pohon dekat cabang utara untuk menunjukkan bahwa jalur itu hanya dapat dilalui pejalan kaki. Beberapa pasak ditancapkan di sisi jalur utama dan dihubungkan dengan tali sebagai larangan sementara bagi kereta. Tanda itu bukan perbaikan jalan, melainkan peringatan agar pengangkut tidak mengira jalur tersebut masih dapat digunakan.
 
-Pemeriksaan selesai ketika semua titik penting telah dicatat. Mereka tidak membuka kembali jalur yang runtuh, tetapi menemukan jalan pengganti dan memastikan bagian yang berbahaya dapat dihindari. Pemimpin kelompok menutup peta dan memerintahkan rombongan kembali ke Lingjian.
+Pemeriksaan selesai setelah kondisi kedua jalur, batas penggunaannya, dan titik penutupan tercatat. Mereka gagal menemukan jalan pengganti bagi kereta, tetapi berhasil menetapkan keputusan yang dibutuhkan Balai Penempaan: pengiriman bahan melalui Tanjakan Batu Sela harus dihentikan sampai jalur utama diperkuat atau rute lain disiapkan. Pemimpin kelompok menutup peta dan memerintahkan rombongan kembali ke Lingjian.
 
 Perjalanan pulang berlangsung lebih lambat. Budak yang terluka harus dibawa bergantian. Dua orang memikul tandu, sementara yang lain membawa perlengkapan tersisa. Qian berjalan dengan bahu kanan kaku. Setiap kali ia mengangkat lengan, rasa nyeri menjalar sampai ke leher. Ia tidak meminta beban tambahan dipindahkan. Peti yang pecah telah mengurangi jumlah perlengkapan yang harus dibawanya, tetapi ia tetap diminta membantu mengangkut barang yang tersisa.
 
-Mereka tiba di gerbang luar Lingjian ketika cahaya matahari mulai merendah. Petugas gerbang memeriksa tanda kelompok dan menghitung orang yang kembali. Pemimpin kelompok melaporkan bahwa jalur utama tidak aman, cabang utara dapat digunakan dengan pembatasan, dan satu budak mengalami luka berat akibat serudukan babi hutan.
+Mereka tiba di gerbang luar Lingjian ketika cahaya matahari mulai merendah. Petugas gerbang memeriksa tanda kelompok dan menghitung orang yang kembali. Pemimpin kelompok menyerahkan laporan awal: Tanjakan Batu Sela tidak layak dilalui kereta bermuatan; cabang utara hanya dapat dipakai pejalan kaki dan kelompok kecil; satu budak mengalami luka berat akibat serudukan babi hutan. Ia meminta agar laporan itu diteruskan kepada Balai Penempaan sebelum jadwal pengiriman bahan ditetapkan.
 
-“Laporan tertulis diserahkan ke Balai Tugas,” kata petugas gerbang. “Para pekerja yang terluka dibawa ke tabib.”
+“Laporan tertulis diserahkan ke Balai Tugas. Salinannya akan dikirim ke Balai Penempaan,” kata petugas gerbang. “Para pekerja yang terluka dibawa ke tabib.”
 
 Dua penjaga membantu mengangkat tandu. Budak yang terluka dibawa ke ruang perawatan bersama perlengkapan obat. Qian dan para budak lain diminta menunggu sampai jumlah mereka dicocokkan dengan daftar penugasan.
 
@@ -110,7 +110,7 @@ Seorang tabib memeriksa luka Qian sekilas setelah melihat goresan pada siku dan 
 
 Qian mengangguk. Tabib menyerahkan sebuah pot kecil kepada penjaga yang mencatat perawatan. Tidak ada pertanyaan lain. Setelah namanya dicatat, Qian diperbolehkan kembali ke tempat budak.
 
-Keesokan harinya, ia masih merasakan nyeri ketika mengangkat barang. Ia diberi pekerjaan memilah tali dan membersihkan perlengkapan yang kembali dari jalur barat. Tidak ada upah tambahan atau pengurangan kewajiban. Nama para budak yang kembali dicatat sebagai tenaga yang telah menyelesaikan satu penugasan, lalu dikembalikan ke daftar penempatan.
+Keesokan harinya, ia masih merasakan nyeri ketika mengangkat barang. Ia diberi pekerjaan memilah tali dan membersihkan perlengkapan yang kembali dari jalur barat. Dari percakapan para petugas, Qian mengetahui laporan kelompok telah diterima: pengiriman bahan penempaan tidak akan melewati Tanjakan Batu Sela sampai jalur itu diperkuat atau rute lain ditemukan. Tidak ada upah tambahan atau pengurangan kewajiban bagi para budak. Nama mereka dicatat sebagai tenaga yang telah menyelesaikan satu penugasan, lalu dikembalikan ke daftar penempatan.
 
 Budak yang pahanya terluka masih berada di ruang perawatan. Qian mendengar tabib berusaha mempertahankan kakinya agar tidak kehilangan banyak darah dan mencegah luka memburuk. Ia tidak mengetahui apakah lelaki itu akan kembali bekerja. Tidak ada orang yang menjelaskan hasil perawatannya kepada para budak lain.
 
