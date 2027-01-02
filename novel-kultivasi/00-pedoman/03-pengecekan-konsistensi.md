@@ -4,7 +4,7 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: Bab 1–11 Era 1 tetap kanon. Bab 12 sedang direvisi atas permintaan pengguna untuk menetapkan tujuan operasional misi jalur barat; Bab 13 juga direvisi agar menyelesaikan misi tersebut sebelum penugasan rombongan Shuanghe. Kedua naskah menunggu evaluasi pengguna.
+- Tahap aktif: Bab 1–13 telah disetujui pengguna dan menjadi kanon. Bab 14 Era 2 sedang disusun sebagai draf untuk dievaluasi sebelum penulisan bab berikutnya.
 - Prosa boleh dimulai untuk era yang rancangan dan seluruh garis besar babnya telah disetujui. Tidak perlu menunggu seluruh perjalanan cerita sampai ending selesai dirancang.
 - Setelah setiap draf bab selesai, periksa kesinambungan dengan Bible, rupa tokoh, sistem kultivasi dan teknik, roadmap era aktif, serta semua bab sebelumnya. Ajukan kepada pengguna untuk evaluasi; jangan lanjut ke bab berikutnya sebelum pengguna menyetujui draf saat ini.
 - Setelah seluruh bab dalam satu era disetujui, tandai era tersebut selesai, pertahankan prosa sebagai kanon, dan lakukan audit transisi terhadap pembukaan era berikutnya sebelum memulai prosa baru.
