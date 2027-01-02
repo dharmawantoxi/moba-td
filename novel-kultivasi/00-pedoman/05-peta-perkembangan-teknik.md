@@ -17,6 +17,7 @@ Qian tidak memiliki aliran bela diri resmi sejak awal. Identitasnya baru dapat d
 
 ## 2. Batas kemampuan dan aturan perkembangan
 
+- **Kemampuan umum bukan kemampuan Qian.** Praktisi dunia fana dapat membangkitkan qi dan melepaskannya secara sederhana sejak Tingkat 1, Lian Ti. Namun, Qian tidak otomatis mampu melakukannya. Sebelum memperoleh pengajaran dan metode kultivasi yang sesuai, ia tidak memiliki kendali qi yang disengaja.
 - **Melihat bukan memahami.** Pengamatan memberi informasi tentang hal yang tampak: pijakan, jarak, keseimbangan, arah, irama, urutan gerak, napas, dan efek tenaga.
 - **Memahami bukan menguasai.** Qian dapat menyusun dugaan yang benar tetapi tubuhnya belum tentu mampu melaksanakan gerakan itu.
 - **Menguasai bukan selalu menang.** Lawan dapat mengubah jarak, ritme, medan, senjata, atau taktik sehingga teknik Qian gagal.
@@ -24,12 +25,13 @@ Qian tidak memiliki aliran bela diri resmi sejak awal. Identitasnya baru dapat d
 - **Tidak ada jurus instan.** Teknik pribadi memerlukan percobaan, kegagalan, revisi, dan pengujian terhadap lawan yang berbeda.
 - **Cedera membatasi sesuai kondisi aktualnya.** Cedera yang dialami Qian harus memengaruhi genggaman, daya tahan, pilihan senjata, atau gerakan bila relevan dengan kondisi cedera tersebut. Pemulihan mengikuti metode tabib dan pengobatan fantasi yang sesuai, dengan sebab, proses, serta harga atau risiko yang dibutuhkan cerita.
 - **Qi bukan pengganti teknik.** Tenaga dalam memperluas kemampuan, tetapi kendali, cadangan, sirkulasi, tubuh, dan pengalaman tetap membatasi.
+- **Pelepasan qi sederhana tidak sama dengan teknik jarak jauh.** Denyut atau semburan pendek pada tingkat awal tidak otomatis memberi kemampuan menembakkan serangan jarak menengah, membentuk manifestasi, atau mengendalikan qi setelah dilepaskan.
 - **Tidak semua variasi perlu nama.** Gerakan spontan, penyesuaian taktis, dan latihan tidak otomatis menjadi jurus baru.
 - **Kemenangan harus punya alasan.** Hasil pertarungan mempertimbangkan tingkat kemampuan, pengalaman, senjata, kondisi tubuh, medan, informasi, tujuan, serta dukungan pihak lain.
 
 ## 3. Tahap perkembangan tanpa nomor bab
 
-Tahap berikut menunjukkan kebutuhan dramatik dan kemampuan yang harus dibuktikan. Urutannya dapat berubah jika roadmap final membutuhkan perkembangan berbeda.
+Tahap berikut menunjukkan kebutuhan dramatik dan kemampuan yang harus dibuktikan. Urutannya dapat berubah jika roadmap final membutuhkan perkembangan berbeda. Tahap kultivasi umum yang disebut di bawah adalah **gerbang kemampuan**, bukan penetapan tingkat Qian pada nomor bab tertentu.
 
 ### Tahap A — Pengamatan sebelum pendidikan resmi
 
@@ -65,9 +67,16 @@ Batas:
 - tidak boleh menggunakan teknik eksklusif yang hanya pernah dilihat;
 - akses ke pendidikan, bila diperoleh, harus dibangun melalui keputusan, bukti, dan konsekuensi yang ditetapkan roadmap.
 
-### Tahap C — Prototipe pribadi dan pengalaman Jianghu
+### Tahap C — Pendidikan resmi, fondasi qi, dan prototipe pribadi
 
-Setelah memperoleh pengalaman lapangan yang cukup, Qian mulai menggabungkan prinsip yang ia pahami ke dalam pola geraknya sendiri.
+Setelah diterima sebagai murid luar dan memperoleh akses sah, Qian mulai mempelajari metode kultivasi serta ilmu pedang Lingjian. Penguasaan qi-nya mengikuti proses yang telah ditetapkan dalam roadmap dan tidak boleh dipercepat hanya karena sistem umum memungkinkan pelepasan qi sejak Tingkat 1.
+
+Kemampuan yang mungkin berkembang setelah syaratnya dipenuhi:
+- memahami sirkulasi qi melalui metode yang diajarkan;
+- memperkuat tubuh atau bilah dengan qi;
+- mempelajari pelepasan qi sederhana yang sesuai tingkat dan pengajaran;
+- menguji prinsip gerak yang sebelumnya hanya ia amati;
+- mulai membedakan gerak yang dapat ia lakukan tanpa qi dari teknik yang memerlukan kendali qi.
 
 **Tiga Langkah Pemutus Irama** adalah konsep kandidat untuk percobaan pribadi awal, bukan teknik pamungkas dan belum menjadi kemampuan Qian pada akhir Era 7. Kemunculan serta proses pembentukannya harus ditetapkan dalam roadmap era mendatang. Tiga tahapnya bukan tiga serangan yang selalu dilakukan berurutan:
 1. menguji garis serang, jarak, atau respons lawan;
@@ -82,14 +91,15 @@ Kelemahan:
 
 Qian baru boleh memberi nama teknik ketika ia memahami tujuan dan prinsipnya cukup baik, telah mengujinya berulang kali, dan dapat menjelaskan batas penggunaannya. Nama tidak boleh mendahului kemampuan.
 
-### Tahap D — Penyatuan identitas pedang
+### Tahap D — Penyatuan identitas pedang dan penggunaan qi yang matang
 
 Pada perkembangan lebih lanjut, Qian dapat mengembangkan prinsip yang lebih matang:
 - mengubah irama tanpa mengorbankan keseimbangan;
 - memindahkan tekanan dari satu garis serang ke garis lain;
 - mengubah lintasan bilah sambil mempertahankan kendali;
 - membuat serangan berikutnya bergantung pada reaksi lawan;
-- menyatukan gerak kaki, sirkulasi qi, dan lintasan pedang.
+- menyatukan gerak kaki, sirkulasi qi, dan lintasan pedang;
+- menggunakan pelepasan qi sesuai kemampuan tingkatnya, bukan sekadar menambah ledakan pada setiap tebasan.
 
 Nama **Pedang Arus Bersilang** dan **Tebasan Berlapis** dapat dipertimbangkan sebagai teknik lanjutan, tetapi belum menjadi kemampuan yang otomatis dikuasai. Masing-masing harus memiliki fungsi yang berbeda dan tidak boleh sekadar menjadi versi lebih kuat dari Tiga Langkah Pemutus Irama.
 
@@ -121,21 +131,23 @@ Setelah dantian dihancurkan:
 
 Perkembangan Meridian Tiga Arus, teknik pribadi, dan metode kultivasi sebelum kehancuran dantian tetap harus dibangun melalui pengalaman. Sirkulasi Tanpa Pusat bukan kemampuan otomatis setelah dantian hancur.
 
-## 4. Daftar konsep teknik
+## 4. Daftar konsep teknik dan gerbang kemampuan
 
-Daftar ini bukan urutan wajib. Setiap teknik harus lolos pemeriksaan sumber, fungsi, syarat, kelemahan, dan konsekuensi sebelum ditetapkan.
+Daftar ini bukan urutan wajib dan bukan daftar kemampuan yang telah dikuasai Qian. Tingkat yang tercantum menunjukkan kemampuan umum minimum yang dibutuhkan untuk menjalankan bentuk teknik sebagaimana dideskripsikan. Pengguna tetap harus memperoleh teknik melalui sumber yang masuk akal, dan penguasaan dapat menuntut tingkat lebih tinggi.
 
-| Nama konsep | Prinsip/fungsi yang harus dibuktikan | Status |
-|---|---|---|
-| Tiga Langkah Pemutus Irama | Membaca respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka | Konsep kandidat; belum muncul atau dikuasai pada Era 1–7 |
-| Langkah Patah Irama | Perubahan langkah untuk mengacaukan perkiraan tempo atau pijakan lawan | Konsep; perlu dibedakan dari gerak dasar |
-| Pertahanan Alih Arus | Mengalihkan tekanan melalui sudut, pijakan, dan arah benturan | Konsep; bukan kemampuan menyerap semua serangan |
-| Pedang Arus Bersilang | Mengubah lintasan dan garis serang sehingga dua ancaman saling menutup | Konsep teknik lanjutan |
-| Langkah Pindah Arus | Memindahkan distribusi beban/tenaga saat mengubah posisi | Konsep; syarat tubuh dan qi harus jelas |
-| Tebasan Berlapis | Serangan bertahap yang memaksa respons berbeda dari lawan | Konsep teknik lanjutan |
-| Hantaman Arus | Pelepasan tenaga melalui hubungan tubuh, pijakan, dan bilah | Konsep; tidak boleh menjadi serangan qi jarak jauh tanpa dasar |
-| Tebasan Pelepas Arus | Melepaskan tekanan setelah aliran dan posisi mencapai kondisi tertentu | Konsep; harus memiliki harga dan kondisi gagal |
-| Lintasan Tanpa Jejak | Perubahan garis serang yang sulit dibaca melalui persiapan gerak | Konsep tingkat lanjut; bukan menghilang atau teleportasi |
+| Nama konsep | Gerbang kemampuan umum | Prinsip/fungsi dan batas | Status |
+|---|---|---|---|
+| Tiga Langkah Pemutus Irama | Tidak mensyaratkan pelepasan qi; bentuk yang menggabungkan qi bergantung pada kemampuan aktual Qian | Membaca respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka. Tidak menjamin lawan bereaksi sesuai dugaan. | Konsep kandidat; belum muncul atau dikuasai pada Era 1–7 |
+| Langkah Patah Irama | Dasar gerak dan kendali tubuh; qi hanya memperkuat bila sudah dikuasai | Perubahan langkah untuk mengacaukan perkiraan tempo atau pijakan lawan. Bukan teleportasi atau kecepatan gaib tanpa batas. | Konsep; perlu dibedakan dari gerak dasar |
+| Pertahanan Alih Arus | Dasar bela diri matang; pengalihan qi memerlukan kendali qi yang sesuai | Mengalihkan sebagian tekanan melalui sudut, pijakan, dan arah benturan. Tidak menyerap atau meniadakan semua serangan. | Konsep; bukan kemampuan menyerap semua serangan |
+| Pedang Arus Bersilang | Gerbang kendali qi presisi, umumnya setara kemampuan Tingkat 6, Tong Mai untuk bentuk penuh | Mengubah lintasan dan distribusi tenaga sehingga dua ancaman saling menutup atau satu garis serang berubah menjadi garis lain. Menuntut koordinasi tinggi dan dapat gagal jika aliran terganggu. | Konsep teknik lanjutan |
+| Langkah Pindah Arus | Gerak dan sirkulasi berkesinambungan; bentuk yang memakai qi secara aktif membutuhkan kemampuan setara Tingkat 4, Xue Yong atau lebih | Memindahkan distribusi beban/tenaga saat mengubah posisi untuk dorongan dan perubahan arah. Menguras qi bila diulang dan bergantung pada pijakan. | Konsep; syarat tubuh dan qi harus jelas |
+| Tebasan Berlapis | Bentuk fisik dapat muncul lebih awal; bentuk qi berlapis memerlukan kendali setidaknya setara Tingkat 4–5 | Serangan bertahap yang memaksa respons berbeda dari lawan. Tiap lapis harus punya fungsi, bukan sekadar ledakan susulan yang lebih besar. | Konsep teknik lanjutan |
+| Hantaman Arus | Pelepasan qi dasar dapat muncul sejak Tingkat 1; bentuk terarah yang dapat diulang lebih sesuai dengan Tingkat 2–3 | Dorongan qi melalui telapak atau senjata untuk merusak keseimbangan, memukul, atau membuka pertahanan. Bentuk awal sangat dekat dan cepat melemah pada jarak. | Konsep; tidak boleh disamakan dengan serangan jarak menengah |
+| Tebasan Pelepas Arus | Kemampuan pelepasan jarak menengah, umumnya setara Tingkat 5, Nei Xi atau lebih | Melepaskan tekanan qi melalui bilah setelah aliran dan posisi mencapai kondisi tertentu. Menghabiskan cadangan, memiliki lintasan yang dapat dibaca, dan dapat dipatahkan. | Konsep; harus memiliki harga dan kondisi gagal |
+| Lintasan Tanpa Jejak | Gerak tingkat lanjut dan kendali tubuh/qi tinggi; bentuk penuh umumnya memerlukan kemampuan setara Tingkat 6–7 | Perubahan lintasan, momentum, dan pijakan yang sangat sulit dibaca. Bukan menghilang, teleportasi, terbang bebas, atau menghapus jejak secara gaib. | Konsep tingkat lanjut |
+
+Pelepasan sederhana Tingkat 1–2 adalah kemampuan umum, bukan otomatis teknik bernama milik Qian. Teknik bernama baru ada setelah Qian memperoleh sumber, memahami fungsi, menguji cara kerja, dan membangun bentuk yang dapat ia ulangi.
 
 Nama **Penjagaan Simpul**, **Jaring Tiga Arus**, dan seluruh teknik yang bergantung pada sistem 18 simpul lama tidak lagi menjadi bagian dari jalur aktif. Jangan menghidupkannya kembali tanpa desain baru yang lolos audit.
 
@@ -148,7 +160,8 @@ Sebelum teknik menjadi bagian tetap dari cerita, catat:
 | Sumber | Dari pengajaran sah, prinsip umum, pengalaman, manual, atau eksperimen mana teknik berasal? |
 | Fungsi | Masalah taktis apa yang diselesaikan? |
 | Prinsip | Bagaimana pijakan, tubuh, bilah, jarak, ritme, dan qi bekerja? |
-| Syarat | Kemampuan tubuh, kendali qi, senjata, ruang, dan kondisi apa yang diperlukan? |
+| Gerbang tingkat | Kemampuan umum minimum apa yang diperlukan? Apakah teknik memakai qi, pelepasan eksternal, kendali meridian, atau manifestasi? |
+| Syarat pribadi | Apakah Qian telah memperoleh pengajaran, pengalaman, kondisi tubuh, dan kendali yang dibutuhkan? |
 | Kelemahan | Lawan seperti apa atau keadaan apa yang dapat mematahkannya? |
 | Harga | Apa yang dikorbankan: tenaga, napas, posisi, waktu, rasa sakit, atau peluang? |
 | Kegagalan pertama | Kapan dan mengapa teknik tidak bekerja? |
@@ -164,7 +177,8 @@ Sebelum pertarungan ditulis atau diringkas, pastikan:
 - Qian hanya menggunakan kemampuan yang telah ia peroleh;
 - pengamatan Qian memiliki batas dan kemungkinan salah;
 - cedera yang sedang dialami memengaruhi pilihan gerak sesuai kondisi aktualnya;
-- penggunaan qi sesuai metode dan kemampuan yang telah dibangun;
+- penggunaan qi sesuai tingkat umum, metode, dan kemampuan pribadi yang telah dibangun;
+- pelepasan qi sederhana tidak ditulis seolah setara dengan teknik jarak menengah atau manifestasi tingkat tinggi;
 - teknik bernama memiliki sumber dan status kepemilikan yang sah;
 - kemenangan atau kekalahan memiliki sebab yang dapat ditelusuri;
 - akibat pertarungan memengaruhi kondisi, hubungan, reputasi, atau keputusan berikutnya.
