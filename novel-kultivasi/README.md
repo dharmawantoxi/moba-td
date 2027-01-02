@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Era 1 (Bab 1–12) telah selesai dan disetujui; draf Bab 13 Era 2 telah ditulis dan sedang menunggu evaluasi pengguna.**
+Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 12 dan Bab 13 sedang menjalani revisi terarah untuk memperjelas misi jalur barat; kedua naskah menunggu evaluasi pengguna.**
 
 ## Dokumen utama
 
@@ -21,8 +21,8 @@ Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Era 1 (Bab 1–12) t
 
 - Seluruh prosa lama telah dihapus; tidak ada naskah lama yang menjadi kanon otomatis.
 - Rancangan era dan garis besar bab Era 1–7 telah disetujui dan tercatat dalam indeks roadmap, dengan rentang Bab 1–67.
-- Era 1 telah dituntaskan: prosa Bab 1–12 selesai dan seluruhnya disetujui pengguna. Era 1 ditutup pada Bab 12 — **Barisan Paling Depan**; isi dan urutan bab yang telah disetujui tidak diubah tanpa permintaan baru.
-- Era 2 telah memasuki tahap prosa: Bab 13 — **Kota yang Tidak Mengenal Lingjian** tersedia sebagai draf, termasuk penyelesaian misi jalur barat, penempatan rombongan Shuanghe, dan kedatangan di kota. Draf menunggu evaluasi pengguna.
+- Bab 1–11 Era 1 tetap final dan disetujui. Bab 12 — **Barisan Paling Depan** sedang direvisi atas permintaan pengguna karena tujuan penugasan jalur barat sebelumnya belum cukup jelas; versi revisi menunggu evaluasi.
+- Era 2 telah memasuki tahap prosa: Bab 13 — **Kota yang Tidak Mengenal Lingjian** sedang direvisi agar menyelesaikan misi jalur barat dengan hasil operasional yang jelas sebelum penempatan rombongan Shuanghe dan kedatangan di kota. Versi revisi menunggu evaluasi pengguna.
 - Perencanaan era setelah Era 7 tetap terbuka dan berjalan paralel; hal itu tidak menghalangi penulisan era yang telah siap.
 - Draf setiap bab harus diperiksa dan disetujui secara terpisah. Persetujuan roadmap bukan persetujuan otomatis atas prosa.
 - Tidak ada target jumlah bab keseluruhan, jumlah era, atau jadwal tetap untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
