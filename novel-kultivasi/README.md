@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: memulai prosa Era 1 dari Bab 1, sambil melanjutkan perencanaan era berikutnya secara bertahap.**
+Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Era 1 (Bab 1–12) telah selesai ditulis dan disetujui; persiapan prosa Era 2 (Bab 13–24) menjadi tahap berikutnya.**
 
 ## Dokumen utama
 
@@ -21,7 +21,7 @@ Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: memulai prosa Era 1 
 
 - Seluruh prosa lama telah dihapus; tidak ada naskah lama yang menjadi kanon otomatis.
 - Rancangan era dan garis besar bab Era 1–7 telah disetujui dan tercatat dalam indeks roadmap, dengan rentang Bab 1–67.
-- Era 1 memenuhi gerbang penulisan: rancangan era dan garis besar Bab 1–12 telah disetujui. Penulisan dimulai dari Bab 1 — **Harga Sebuah Hari**.
+- Era 1 telah dituntaskan: prosa Bab 1–12 selesai dan seluruhnya disetujui pengguna. Era 1 ditutup pada Bab 12 — **Barisan Paling Depan**; isi dan urutan bab yang telah disetujui tidak diubah tanpa permintaan baru.
 - Perencanaan era setelah Era 7 tetap terbuka dan berjalan paralel; hal itu tidak menghalangi penulisan era yang telah siap.
 - Draf setiap bab harus diperiksa dan disetujui secara terpisah. Persetujuan roadmap bukan persetujuan otomatis atas prosa.
 - Tidak ada target jumlah bab keseluruhan, jumlah era, atau jadwal tetap untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
@@ -33,7 +33,8 @@ Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: memulai prosa Era 1 
 3. Setelah era disetujui, tentukan jumlah bab yang dibutuhkan dan susun seluruh garis besar babnya.
 4. Setelah garis besar bab era itu disetujui dan kesinambungannya diperiksa, prosa era tersebut boleh dimulai.
 5. Tulis satu bab utuh pada satu waktu; audit dan evaluasi draf bersama pengguna sebelum melanjutkan.
-6. Lanjutkan perencanaan era berikutnya secara paralel. Audit kesinambungan ketika menutup era dan sebelum berpindah ke era berikutnya.
+6. Setelah seluruh prosa satu era disetujui, tutup status era tersebut, audit kesinambungan lintas era, lalu siapkan era berikutnya yang telah disetujui untuk memasuki tahap prosa.
+7. Lanjutkan perencanaan era mendatang secara paralel tanpa mengubah kanon era yang telah disetujui.
 
 ## Aturan prioritas
 
