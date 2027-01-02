@@ -131,8 +131,8 @@ Klimaks Era 4 adalah perubahan status Qian yang sah setelah ia memenuhi standar 
 4. Jangan mengisi era dengan latihan dasar tanpa perkembangan dramatik.
 5. Jangan membuat Qian tiba-tiba mampu menandingi murid resmi atau menguasai teknik rahasia hanya dengan melihat.
 6. Jangan menganggap rekomendasi sebagai kelulusan ujian, pembebasan, atau pengangkatan menjadi murid.
-7. Bedakan fungsi Bab 45 dan 46: Bab 45 menguji pembacaan medan dan adaptasi terhadap lingkungan; Bab 46 menguji pemahaman serta pelaksanaan gerakan pedang.
-8. Bab 48 harus menjadi demonstrasi pertarungan lintas senjata yang memperlihatkan penguasaan jarak dan ruang, bukan uraian teori senjata semata.
+7. Bedakan fungsi Bab 35 dan 36: Bab 45 menguji pembacaan medan dan adaptasi terhadap lingkungan; Bab 46 menguji pemahaman serta pelaksanaan gerakan pedang.
+8. Bab 37 harus menjadi demonstrasi pertarungan lintas senjata yang memperlihatkan penguasaan jarak dan ruang, bukan uraian teori senjata semata.
 9. Setiap bab harus memberi pengalaman atau perubahan keadaan yang berbeda; variasi lokasi atau tokoh saja tidak cukup.
 
 ## 11. Hal yang Masih Terbuka
@@ -141,7 +141,7 @@ Rincian metode latihan resmi Lingjian dan kehidupan Qian sebagai murid luar tela
 
 Tiga pertanyaan berikut sengaja tetap terbuka dan tidak boleh dijawab terlalu dini hanya untuk menutup daftar:
 
-1. **Penyebab ketidakcocokan Qian dengan Qingfeng Xinfa.** Gejala kesulitan telah ditanam pada akhir Bab 53 dan dikembangkan pada Era 5, tetapi penyebab mendasarnya belum ditetapkan.
+1. **Penyebab ketidakcocokan Qian dengan Qingfeng Xinfa.** Gejala kesulitan telah ditanam pada akhir Bab 41 dan dikembangkan pada Era 5, tetapi penyebab mendasarnya belum ditetapkan.
 2. **Sumber pertama yang membantu Qian memahami ketidakcocokan tersebut.** Belum diputuskan siapa atau apa yang pertama kali memberi petunjuk yang dapat dipercaya. Jangan otomatis menjadikan Han Zhenyu sebagai guru rahasia atau orang yang langsung memahami keadaan tubuh Qian.
 3. **Waktu dan cara petunjuk Meridian Tiga Arus diperkenalkan.** Meridian Tiga Arus belum dibuka atau dikuasai pada Era 4 maupun Era 5–6. Petunjuknya harus muncul ketika sebab-akibat dan perkembangan cerita telah cukup matang, bukan sebagai jawaban instan atas kesulitan Qian.
 
