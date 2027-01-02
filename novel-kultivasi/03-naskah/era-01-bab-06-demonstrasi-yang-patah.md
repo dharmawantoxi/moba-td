@@ -1,6 +1,6 @@
 # Bab 6 — Demonstrasi yang Patah
 
-**Status: DRAF — BELUM DISETUJUI.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Pagi itu, halaman samping Balai Pengajaran telah dipenuhi murid dan pengajar. Barisan bangku kayu disusun menghadap sasaran latihan. Beberapa murid luar berdiri di dekat serambi, sedangkan para pengajar menempati bagian depan. Di tengah halaman, rangka sasaran bergerak telah dipasang pada jalur pemandunya.
 
