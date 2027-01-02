@@ -2,69 +2,65 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Menjelang siang, Qian selesai memindahkan peti-peti ringan dari halaman utama ke ruang penyimpanan. Jari telunjuk kirinya masih terbalut kain. Luka akibat pecahan cangkir tidak dalam, tetapi setiap kali ia menggenggam terlalu kuat, kulit di sekitar sayatan terasa tertarik. Bahu kanannya juga belum pulih sepenuhnya sejak penugasan di Tanjakan Batu Sela.
+Menjelang siang, Qian selesai memindahkan peti-peti ringan dari halaman utama ke ruang penyimpanan. Jari telunjuk kirinya masih terbalut kain. Luka akibat pecahan cangkir tidak dalam, tetapi kulit di sekitarnya terasa tertarik setiap kali ia menggenggam terlalu kuat. Bahu kanannya juga belum pulih sepenuhnya sejak penugasan di Tanjakan Batu Sela.
 
-Pengawas barang tidak memberinya waktu untuk beristirahat. Setelah mencocokkan jumlah peti, lelaki itu menyuruh Qian membersihkan meja dan bangku yang akan dipakai dalam pembicaraan kedua kelompok.
+Pengawas barang menyuruhnya membersihkan meja dan bangku yang akan dipakai dalam pembicaraan kedua kelompok. Di atas meja panjang telah disediakan tempat tinta, lembar kertas, dan sebuah alas kain untuk meletakkan benda yang hendak diperiksa.
 
-“Jangan tinggalkan debu di permukaan. Para wakil akan duduk di sana.”
+“Jangan sampai ada noda atau debu,” kata pengawas. “Para wakil akan duduk di sana.”
 
-Qian mengambil kain lap. “Apakah pembicaraan dimulai hari ini?”
+Qian mengelap permukaan meja. “Apakah pembicaraan dimulai hari ini?”
 
-“Besok pagi. Hari ini mereka hanya menyelesaikan persiapan.”
+“Besok pagi. Hari ini mereka menyelesaikan persiapan.”
 
-Pengawas menunjuk sebuah meja panjang di ruang utama. Di atasnya terdapat dua tempat tinta, beberapa lembar kertas, dan sebuah wadah kecil untuk menyimpan benda yang akan diperiksa. Qian mengangkat wadah itu, membersihkan bagian bawahnya, lalu meletakkannya kembali.
+Pengawas menunjuk wadah kayu kecil di tengah meja. “Benda yang dipersoalkan akan diletakkan di situ. Setelah diperiksa, jangan ada yang menyentuhnya tanpa izin.”
 
-“Benda apa yang akan diperiksa?” tanyanya.
+Qian mengangguk dan melanjutkan pekerjaan. Ia tidak bertanya lagi.
 
-Pengawas menatapnya sejenak. “Urusan orang yang membawa kalian kemari. Tidak perlu kamu ketahui.”
+Di halaman samping, anggota Heiyun sedang memeriksa perlengkapan perjalanan. Dua orang menghitung tali dan pasak, seorang pengurus membawa buku kontrak serta catatan pembayaran, sedangkan kepala rombongan membagi jadwal penjagaan. Sebuah kereta milik pedagang yang menginap di tempat sama menunggu diperiksa sebelum melanjutkan perjalanan. Para pengawal Heiyun mengurusnya sambil tetap menyiapkan pertemuan.
 
-Qian menunduk dan melanjutkan pekerjaan.
-
-Dari halaman samping terdengar suara orang mengatur penjagaan. Anggota Heiyun memindahkan sebuah bangku panjang menjauhi pintu, sedangkan dua murid Lingjian berdiri di dekat serambi. Tidak ada yang saling menyapa. Sejak pagi, jarak di antara kedua kelompok itu dijaga oleh orang-orang bersenjata yang bergantian menempati lorong.
-
-Ketika Qian membawa kain kotor ke belakang, ia melihat Shen Kuo sedang berbicara dengan seorang lelaki yang lebih tua. Lelaki itu mengenakan jubah perjalanan berwarna gelap dengan ikat pinggang lebar. Rambutnya disisir ke belakang dan sebagian telah memutih di pelipis. Dua anggota Heiyun berdiri beberapa langkah di belakangnya. Mereka tidak menghalangi jalan, tetapi perhatian mereka tertuju pada percakapan tersebut.
-
-Shen mendengarkan dengan kepala sedikit tertunduk. Sesekali ia menjawab singkat. Tidak ada sikap seorang bawahan yang ketakutan, tetapi ia juga tidak berbicara seolah kedudukannya setara dengan orang yang memimpin kelompok.
-
-Lelaki itu akhirnya mengangguk dan masuk ke bangunan samping. Shen berbalik untuk kembali ke pos penjagaan. Pandangannya sempat bertemu dengan Qian, tetapi ia tidak memanggilnya.
-
-Qian membawa kain kotor ke sumur.
-
-Ia tidak tahu apakah lelaki tadi pemimpin Heiyun. Namun, setelah melihat cara anggota kelompok memberi jalan dan menunggu perintahnya, ia tidak sulit menebak kedudukannya.
+Qian melihat seorang pedagang menyerahkan lembar kontrak kepada pengurus itu. Mereka membicarakan jumlah peti, jalur yang akan dilewati, dan tempat pergantian kuda. Pengurus mencatat pembayaran muka, lalu meminta kepala rombongan menentukan jumlah pengawal yang diperlukan. Pekerjaan itu berlangsung di halaman yang sama dengan perselisihan Lingjian. Heiyun tidak hanya mengumpulkan orang bersenjata; kelompok itu hidup dari kontrak pengawalan dan kepercayaan pihak yang membayar mereka.
 
 ***
 
-Keesokan paginya, ruang pertemuan telah disiapkan sebelum matahari naik tinggi. Dua meja kecil diletakkan di sisi berlawanan, dipisahkan meja panjang yang akan digunakan untuk meletakkan benda dan dokumen. Para penjaga berdiri di dekat pintu, sementara anggota kedua kelompok yang tidak berkepentingan diminta menunggu di luar.
+Keesokan paginya, ruang pertemuan telah disiapkan sebelum matahari naik tinggi. Dua meja kecil diletakkan di sisi berlawanan, dipisahkan meja panjang untuk meletakkan tanda dan dokumen. Para penjaga berdiri di dekat pintu. Anggota kedua kelompok yang tidak berkepentingan diminta menunggu di luar.
 
 Qian mendapat tugas mengantar teko dan cangkir. Pengawas barang mengingatkannya agar tidak mendekati meja utama setelah minuman diletakkan.
 
-“Letakkan di sisi belakang. Jangan berdiri di antara para wakil.”
+“Letakkan di sisi belakang. Setelah itu tunggu di dekat pintu sampai peti kecil dibawa keluar.”
 
 Qian mengangguk.
 
-Saat ia masuk, Fang Jichuan telah berada di sana bersama tiga murid Lingjian. Jubah birunya tersusun rapi, garis perak pada lengan menunjukkan kedudukannya sebagai murid luar senior. Pedang lurus bersarung polos tergantung di pinggangnya. Ia sedang memeriksa susunan tempat duduk ketika seorang anggota Heiyun masuk dari pintu seberang.
+Fang Jichuan telah berada di dalam bersama tiga murid Lingjian. Jubah birunya tersusun rapi, garis perak pada lengan menunjukkan kedudukannya sebagai murid luar senior. Pedang lurus bersarung polos tergantung di pinggangnya. Ia memeriksa susunan tempat duduk ketika seorang anggota Heiyun masuk dari pintu seberang.
 
 “Tempat untuk pemimpin kami di sisi ini,” kata anggota itu.
 
-Fang melihat kursi yang ditunjuk. “Kami telah menyusun tempat duduk agar kedua pihak dapat berbicara berhadapan.”
+Fang melihat kursi yang ditunjuk. “Kedua pihak akan duduk berhadapan. Tidak ada pihak yang menjadi tuan rumah dalam pertemuan ini.”
 
-“Pemimpin kami tidak datang untuk duduk di bawah lambang sekte kalian.”
+“Susunan kursinya dibuat oleh orang Lingjian.”
 
-“Tidak ada lambang yang dipasang di ruangan ini.”
+“Kalau jaraknya menjadi persoalan, kita dapat mengubahnya.”
 
-“Namun, susunan kursinya tetap dibuat oleh pihak kalian.”
+Anggota Heiyun itu menunjuk kursi paling dekat dengan meja tengah. “Pemimpin kami tidak datang untuk duduk lebih jauh dari wakil sekte kalian.”
 
-Fang tidak segera menjawab. Ia mengamati jarak antara kedua meja, kemudian menggeser satu kursi ke samping.
+Fang mengamati jarak antara kedua meja. Ia menggeser satu kursi ke samping, kemudian memindahkan kursi di seberangnya dengan jarak yang sama.
 
-“Sekarang kedua pihak memiliki jarak yang sama dari meja tengah.”
+“Sekarang kedua pihak memiliki jarak yang setara dari meja tengah.”
 
-Anggota Heiyun itu memeriksa susunan baru sebelum mengangguk. Tidak ada ucapan terima kasih. Ia kembali ke pintu untuk melaporkan perubahan tersebut.
+Anggota Heiyun memeriksa susunan itu sebelum mengangguk. Ia kembali ke pintu untuk melaporkan perubahan tersebut.
 
-Qian meletakkan teko dan cangkir di meja belakang. Ketika ia hendak keluar, pengawas barang memberi isyarat agar ia menunggu di dekat pintu. Sebuah peti kecil yang harus dibawa kembali masih berada di bawah meja. Qian berjongkok untuk mengambilnya, sehingga ia tetap berada di pinggir ruangan ketika para wakil mulai berdatangan.
+Qian meletakkan teko dan cangkir di meja belakang. Saat hendak keluar, pengawas barang memberi isyarat agar ia menunggu di dekat pintu. Peti kecil yang harus dibawa kembali masih berada di bawah meja. Qian berjongkok untuk mengambilnya, sehingga ia tetap berada di pinggir ruangan ketika para wakil mulai berdatangan.
 
-Fang berdiri di sisi Lingjian. Di belakangnya ada dua murid yang lebih muda. Tidak lama kemudian, lelaki yang dilihat Qian sehari sebelumnya masuk bersama beberapa anggota Heiyun. Tubuhnya tegap dan bahunya lebar. Ia berjalan tanpa tergesa, lalu duduk di kursi yang telah disediakan. Para anggota Heiyun mengambil tempat di belakangnya.
+Fang berdiri di sisi Lingjian. Di belakangnya ada dua murid yang lebih muda. Tidak lama kemudian, lelaki yang dilihat Qian sehari sebelumnya masuk bersama beberapa anggota Heiyun.
 
-Shen Kuo masuk paling akhir di antara mereka. Ia tidak duduk di sisi pemimpin, melainkan berdiri beberapa langkah di belakang dengan tangan dekat pinggang. Pakaian kelabu gelap dan lambang awan hitam di dadanya sama seperti sebelumnya. Bekas luka tipis di bawah telinga kanannya terlihat ketika ia menoleh ke arah meja tengah.
+Tubuh lelaki itu tegap dengan bahu lebar. Rambutnya disisir ke belakang dan sebagian telah memutih di pelipis. Wajahnya lebar, dengan garis rahang kuat dan bekas luka pendek dekat alis kiri. Jubah perjalanan gelap yang dikenakannya sederhana, tetapi ikat pinggangnya lebar dan terawat. Ia tidak tergesa memilih tempat duduk. Sebelum duduk, ia memeriksa kedua sisi ruangan dan memastikan para penjaga berada di tempat yang telah disepakati.
+
+Para anggota Heiyun menunggu sampai ia memberi isyarat. Tidak ada yang berbicara mendahului pemimpin mereka.
+
+“Tempat sudah disiapkan,” kata anggota yang tadi mengatur kursi.
+
+Lelaki itu mengangguk. “Pastikan orang yang tidak berkepentingan tidak masuk. Kita datang untuk menyelesaikan perkara, bukan membuat keributan di penginapan.”
+
+Ia duduk. Para anggota Heiyun mengambil tempat di belakangnya. Shen Kuo masuk di antara mereka, tetapi tidak duduk di sisi pemimpin. Ia berdiri beberapa langkah di belakang dengan tangan dekat pinggang. Pakaian kelabu gelap dan lambang awan hitam pada dadanya sama dengan yang dikenakannya sehari sebelumnya. Bekas luka tipis di bawah telinga kanannya terlihat ketika ia menoleh ke meja tengah.
 
 Pemimpin Heiyun membuka pembicaraan.
 
@@ -74,7 +70,7 @@ Pemimpin Heiyun membuka pembicaraan.
 
 “Kalau begitu, sebutkan persoalannya dengan jelas.”
 
-Fang meletakkan kedua tangan di atas meja. “Shen Kuo membawa tanda pedang yang berasal dari Lingjian. Tanda itu merupakan milik sekte. Kami meminta agar benda tersebut dikembalikan.”
+Fang meletakkan kedua tangan di atas meja. “Shen Kuo membawa tanda kewenangan yang berasal dari Lingjian. Kami meminta agar tanda itu diperiksa dan dikembalikan apabila terbukti diserahkan tanpa wewenang.”
 
 Pemimpin Heiyun tidak langsung menjawab. Ia menoleh kepada Shen.
 
@@ -82,129 +78,139 @@ Pemimpin Heiyun tidak langsung menjawab. Ia menoleh kepada Shen.
 
 “Benar,” kata Shen.
 
-“Apakah kamu menyangkal bahwa tanda tersebut milik sekte?”
+“Apakah kamu menyangkal bahwa lambang dan tanda itu dikeluarkan oleh sekte?”
 
-Shen maju satu langkah. “Saya tidak menyangkal asalnya. Namun, tanda itu diberikan kepada saya oleh seorang murid Lingjian sebagai pengakuan atas pekerjaan yang telah saya selesaikan.”
+“Saya tidak menyangkal asalnya. Namun, tanda itu diberikan kepada saya oleh seorang murid Lingjian setelah pekerjaan yang saya lakukan selesai.”
 
-Salah seorang murid di belakang Fang bergerak gelisah. “Tidak ada murid yang berhak memberikan milik sekte kepada seorang budak.”
+Salah seorang murid di belakang Fang bergerak gelisah. “Tidak ada murid yang berhak memberikan tanda kewenangan sekte kepada seorang budak.”
 
-Shen memandangnya. “Saya tidak pernah mengatakan bahwa saya menerima benda itu dari seorang tetua atau melalui keputusan resmi sekte.”
+Shen memandangnya. “Saya tidak mengatakan bahwa saya menerimanya dari seorang tetua atau melalui keputusan resmi sekte. Saya menyebutkan siapa yang menyerahkannya.”
 
 “Kalau begitu, kamu mengakui pemberian itu tidak sah.”
 
-“Saya mengatakan bagaimana benda itu sampai ke tangan saya. Penilaian tentang kewenangan orang yang memberikannya adalah perkara lain.”
+“Saya mengatakan bagaimana tanda itu sampai ke tangan saya. Penilaian tentang kewenangan orang yang memberikannya adalah perkara lain.”
 
-Pemuda Lingjian itu hendak membalas, tetapi Fang mengangkat tangan untuk menghentikannya.
+Fang mengangkat tangan, menghentikan murid yang hendak membalas.
 
-“Shen Kuo,” kata Fang, “siapa murid yang memberikan tanda tersebut?”
+“Shen Kuo, jelaskan pekerjaan yang kamu maksud. Apa yang kamu lakukan hingga menerima tanda itu?”
 
-“Saya sudah menyebutkan bahwa ia seorang murid Lingjian. Saya bersedia menjelaskan keadaan pemberiannya, tetapi saya tidak akan mengubah keterangan hanya agar perkara ini segera selesai.”
+Shen menarik napas pendek. “Saat masih tercatat sebagai budak Lingjian, saya pernah diperintahkan membantu rombongan pengangkut yang membawa bahan dan persediaan melewati jalur luar sekte. Rombongan itu terhenti setelah diserang perampas jalan. Pengawal yang memimpin kereta terluka, beberapa muatan tercerai, dan jalan kembali tertutup.”
 
-“Nama orang itu diperlukan untuk memeriksa keteranganmu.”
+Ia berhenti sebentar, memastikan kedua pihak mendengarkan.
 
-“Nama itu tidak mengubah apa yang terjadi.”
+“Saya mengenal jalur kecil di sisi lereng karena pernah mengangkut barang melalui sana. Saya membawa dua orang yang masih mampu berjalan untuk mencapai pos luar, lalu kembali bersama pengawal yang datang dari pos itu. Kami membawa orang yang terluka keluar dan mengumpulkan muatan yang masih dapat diselamatkan. Pekerjaan itu selesai. Murid yang bertugas mengawasi pos menyerahkan tanda ini kepada saya setelah rombongan berhasil dibawa ke tempat aman.”
 
-“Justru karena kamu menyebut pemberian itu sebagai pengakuan, kami perlu mengetahui siapa yang memberikannya.”
+“Berapa lama setelah kejadian itu?” tanya Fang.
 
-Pemimpin Heiyun mengetukkan satu jari ke permukaan meja. Suaranya tidak keras, tetapi cukup untuk membuat kedua pihak berhenti.
+“Pada hari yang sama.”
 
-“Jangan mengubah pembicaraan menjadi saling mendesak. Kita belum memeriksa bendanya.”
+“Apakah ada saksi?”
 
-Ia mengulurkan tangan. Shen mengeluarkan sebuah tanda logam dari balik jubahnya. Benda itu tidak besar, kira-kira sebesar dua ruas jari, dengan lambang pedang terukir pada permukaannya. Bagian tepinya telah aus. Sebuah lubang kecil di ujungnya menunjukkan bahwa tanda itu pernah digantungkan pada tali atau ikat pinggang.
+“Ada pengawal rombongan dan pekerja yang ikut mengumpulkan muatan. Saya tidak tahu apakah mereka masih berada di wilayah itu.”
 
-Shen meletakkannya di atas meja.
+“Apakah murid yang menyerahkannya menyebutkan hak apa yang melekat pada tanda tersebut?”
 
-Qian melihat lambang yang sama seperti cap pada keping kayu di pinggangnya. Namun, tanda logam itu berbeda dari tanda budak yang dimilikinya. Ukurannya lebih kecil, bahannya lebih berat, dan permukaannya memuat guratan yang tidak terdapat pada keping pencatatan budak.
+Shen mengangguk. “Ia mengatakan tanda itu dapat dipakai untuk melintas pada jalur tertentu di bawah pengawasan Lingjian. Jika saya atau rombongan yang saya dampingi berada dalam keadaan darurat di pos yang mengakui tanda itu, kami dapat meminta perlindungan sementara dan bantuan dasar. Ia juga mengatakan tanda itu bukan perintah kepada murid atau balai sekte.”
 
-Fang tidak segera menyentuhnya. Ia memandang lambang pedang itu dari seberang meja.
+Fang menatap tanda yang belum dikeluarkan Shen. “Itu keteranganmu. Kami perlu memeriksa apakah murid yang bertugas di pos memiliki wewenang memberikan hak tersebut, terutama kepada seseorang yang masih tercatat sebagai budak.”
 
-“Benda itu memang memakai lambang Lingjian.”
+Pemimpin Heiyun menyela dengan suara tenang. “Sebelum memperdebatkan kewenangan, jelaskan dahulu apa yang sebenarnya diberikan oleh tanda itu. Jangan biarkan orang di ruangan ini menyangka benda tersebut sekadar hiasan atau lambang kehormatan.”
 
-“Karena itu berasal dari Lingjian,” kata Shen.
+Ia memandang Shen. “Tunjukkan.”
 
-“Lambang sekte bukan bukti bahwa pemegangnya memiliki hak atas benda tersebut.”
+Shen mengeluarkan sebuah tanda logam dari balik jubahnya. Benda itu tidak besar, kira-kira sebesar dua ruas jari, dengan lambang pedang terukir pada permukaannya. Bagian tepinya telah aus. Sebuah lubang kecil di ujungnya menunjukkan bahwa tanda itu pernah digantungkan pada tali atau ikat pinggang. Pada bagian belakang terdapat dua guratan pendek yang terletak di dekat lubang pengait.
 
-“Dan asalnya dari sekte bukan bukti bahwa benda itu harus dikembalikan tanpa mempertimbangkan bagaimana ia diberikan.”
+Shen meletakkannya di atas alas kain.
 
-Fang mengulurkan tangan setelah mendapat anggukan dari pemimpin Heiyun. Ia mengangkat tanda itu, membaliknya, lalu memeriksa bagian belakang. Tidak ada tulisan nama atau cap pribadi. Hanya terdapat dua guratan pendek di dekat lubang pengait, nyaris tertutup bekas aus.
+Qian mengenali lambang pedang yang sama seperti cap pada keping kayu di pinggangnya. Namun, tanda logam itu berbeda dari tanda budak yang dimilikinya. Ukurannya lebih kecil, bahannya lebih berat, dan dua guratan pada bagian belakang tidak terdapat pada keping pencatatan budak.
 
-“Ini bukan tanda pribadi,” katanya. “Lambang dan bentuknya menunjukkan bahwa benda ini dibuat untuk keperluan sekte.”
+Fang memeriksanya tanpa langsung menyentuh. “Benda ini memang memakai lambang Lingjian.”
 
-“Bentuknya menunjukkan siapa yang membuatnya,” jawab Shen. “Bukan siapa yang berhak menyimpannya setelah diberikan.”
+“Karena berasal dari Lingjian,” kata Shen.
 
-“Seorang murid dapat memberikan barang miliknya sendiri. Ia tidak dapat memberikan barang milik sekte tanpa wewenang.”
+“Lambang sekte tidak dengan sendirinya membuktikan hak pemegangnya.”
 
-“Kalau begitu, tunjukkan bahwa benda ini tercatat sebagai barang yang harus dikembalikan.”
+“Benar. Karena itu saya menjelaskan bagaimana tanda tersebut diberikan.”
 
-Fang meletakkan tanda itu kembali di atas meja. “Catatan pengeluaran dan pemberian benda seperti ini berada di Lingjian. Tidak semua penyerahan kepada pekerja dicatat sebagai pemindahan hak milik.”
+Pemimpin Heiyun mengangkat tanda itu dan membaliknya. “Jelaskan haknya satu per satu.”
 
-“Berarti kalian tidak memiliki catatan yang menunjukkan bahwa saya mencurinya.”
+Shen menghadap kedua pihak. “Pada jalur luar tertentu yang berada di bawah pengawasan Lingjian, tanda ini dapat ditunjukkan kepada penjaga pos untuk meminta izin melintas tanpa menunggu pemeriksaan biasa yang berlaku bagi rombongan tak dikenal. Penjaga tetap memeriksa jumlah orang, barang, dan tujuan perjalanan. Tanda ini tidak membebaskan pemegangnya dari aturan setempat.”
 
-“Tidak adanya catatan pencurian bukan bukti bahwa pemberian itu sah.”
+Ia menunjuk lambang pedang pada permukaan logam.
 
-Keduanya saling menatap. Pemimpin Heiyun tidak menyela. Ia membiarkan jawaban itu menggantung sebelum mengambil tanda logam dan memeriksa kedua sisinya sendiri.
+“Jika pemegangnya tiba di tempat singgah atau pos luar yang mengakui tanda ini, ia dapat meminta perlindungan sementara. Itu bukan jaminan bahwa seluruh anggota Lingjian harus mengawal ke mana pun ia pergi. Penjaga setempat hanya berkewajiban memberi tempat aman dan menghubungi petugas yang mampu membantu, jika mereka tersedia.”
 
-“Shen mengatakan ia menerima benda ini sebagai pengakuan atas pekerjaan,” katanya. “Lingjian mengatakan benda itu milik sekte dan muridnya tidak berwenang menyerahkannya. Apakah ada saksi yang dapat menguatkan salah satu keterangan?”
+Shen kemudian menyentuh dua guratan di bagian belakang.
 
-Fang menjawab lebih dahulu. “Kami belum membawa catatan lama yang berkaitan dengan penyerahan benda itu. Kami juga belum memastikan siapa murid yang dimaksud.”
+“Dalam keadaan darurat, pemegangnya juga dapat meminta bantuan dasar dari pos yang mengakui tanda itu. Misalnya, pertolongan untuk orang terluka, tempat berlindung sementara, atau pengiriman kabar kepada petugas Lingjian terdekat. Bantuan mengikuti kemampuan pos dan keadaan saat itu. Tanda ini tidak dapat digunakan untuk memerintah murid, meminta senjata, menuntut uang, atau memaksa balai sekte mengerahkan orang.”
 
-“Apakah kalian mengetahui bahwa tanda ini pernah diberikan kepada Shen?”
+“Dan hak itu hanya berlaku di jalur atau tempat yang berada dalam kewenangan Lingjian?” tanya Fang.
 
-“Kami mengetahui bahwa ia membawanya sekarang. Itu tidak sama dengan mengetahui bagaimana ia memperolehnya.”
+“Benar. Tanda ini tidak berlaku di seluruh Jianghu.”
 
-Pemimpin Heiyun menoleh kepada Shen. “Apakah ada saksi dari pihakmu?”
+Fang mengangguk kecil. “Batas itu sesuai dengan fungsi tanda kewenangan yang kami kenal. Namun, masih ada persoalan tentang siapa yang berhak menyerahkannya dan apakah haknya dapat dialihkan kepada orang yang belum bebas dari status budak.”
 
-“Ada orang yang mengetahui pekerjaan yang saya selesaikan saat itu. Namun, saya tidak tahu apakah mereka melihat langsung ketika tanda ini diberikan.”
+Pemimpin Heiyun meletakkan tanda itu kembali. “Bagi kelompok kami, hak terbatas itu tetap memiliki nilai nyata. Kami menerima kontrak untuk mengawal pedagang, kereta barang, dan rombongan perjalanan melalui wilayah yang berbeda. Sebagian jalur yang kami gunakan bersinggungan dengan daerah di bawah pengawasan Lingjian. Jika anggota kami membawa tanda yang diakui, mereka dapat melewati pos tertentu dengan pemeriksaan yang jelas, memperoleh tempat berlindung sementara ketika terjadi gangguan, atau meminta bantuan dasar jika pengawal kami terluka.”
 
-“Apakah mereka berada di Shuanghe?”
+Ia memberi isyarat kepada pengurus kontrak yang berdiri di dekat pintu. Lelaki itu membuka buku catatan dan memperlihatkan beberapa lembar yang memuat rute serta cap pedagang.
 
-“Tidak.”
+“Setiap kontrak memiliki jadwal dan biaya,” lanjut pemimpin itu. “Jika rombongan tertahan tanpa alasan yang jelas, kami dapat kehilangan waktu, membayar tambahan untuk kuda dan penginapan, atau gagal memenuhi janji kepada pelanggan. Kami tidak menuntut jalan dibuka untuk semua orang. Kami ingin hak yang diberikan kepada anggota kami diperiksa dan dihormati sesuai batasnya.”
 
-Pemimpin Heiyun mengembalikan tanda itu kepada Shen. “Untuk sementara, keterangan kedua pihak belum dapat dipastikan.”
+Fang melihat catatan itu, tetapi tidak mengambilnya. “Kepentingan kalian dapat dipahami. Namun, kepentingan itu tidak membuktikan bahwa tanda tersebut diberikan secara sah.”
 
-Salah seorang murid Lingjian mengerutkan kening. “Sekte kami tidak mungkin membiarkan barangnya dibawa orang yang tidak berhak.”
+“Begitu pula asal tanda tidak membuktikan bahwa Lingjian dapat menariknya tanpa memeriksa penyerahannya.”
 
-Seorang anggota Heiyun di belakang pemimpinnya maju setengah langkah. “Dan Heiyun tidak akan menyerahkan anggota kami hanya karena pihak lain menyebut suatu benda sebagai miliknya.”
+Salah seorang murid Lingjian menyela. “Benda itu dibuat oleh sekte. Sekte berhak menentukan siapa yang boleh memakainya.”
 
-“Cukup,” kata Fang.
+Pemimpin Heiyun menoleh kepadanya. “Jika sekte memberikan hak kepada seseorang melalui wakil yang ditugaskan, apakah sekte dapat menyangkal seluruh akibatnya hanya karena orang itu kemudian tidak disukai?”
 
-Ia tidak meninggikan suara. Namun, pandangannya tertuju pada murid Lingjian yang tadi berbicara, membuat pemuda itu menutup mulut.
+“Tidak ada bukti bahwa wakil tersebut memiliki wewenang.”
 
-Fang kembali menghadap pemimpin Heiyun. “Kami tidak datang untuk mengambil Shen Kuo. Kami datang untuk meminta pengembalian tanda pedang.”
+“Karena itulah kita memeriksa. Bukan langsung merampas tanda dari orang yang memegangnya.”
 
-“Namun, tanda itu berada pada orang yang telah berada di bawah perlindungan kami.”
+Fang mengangkat satu tangan agar muridnya tidak kembali menyela.
 
-“Perlindungan kalian tidak mengubah asal-usul benda tersebut.”
+“Shen Kuo,” katanya, “siapa nama murid yang menyerahkan tanda itu?”
 
-“Begitu pula asal-usul benda tidak otomatis membuktikan tuntutan kalian.”
+“Saya bersedia menjelaskan keadaan penyerahannya. Namun, nama itu tidak akan mengubah apa yang saya kerjakan atau apa yang ia katakan ketika memberikan tanda tersebut.”
 
-Tidak ada yang menjawab selama beberapa saat.
+“Nama orang itu diperlukan untuk memeriksa kedudukannya dan tugas yang pernah diemban.”
 
-Qian berdiri di dekat pintu dengan satu tangan memegang peti kecil. Ia tidak memahami seluruh urusan pencatatan barang sekte. Namun, ia mengerti bahwa kedua pihak sedang memperebutkan sesuatu yang tidak hanya dinilai dari bahan dan lambangnya. Bagi Lingjian, tanda itu berkaitan dengan hak sekte atas barang yang pernah dikeluarkan. Bagi Shen, benda itu merupakan bukti bahwa pekerjaan yang dilakukannya dahulu pernah diakui oleh seseorang dari sekte yang sama.
+“Saya tidak menolak pemeriksaan. Saya hanya tidak akan mengarang keterangan yang tidak saya ketahui.”
 
-Keduanya tidak sedang membicarakan harga logam.
+Fang menahan pandangannya beberapa saat. “Kamu tahu nama murid itu?”
 
-Pemimpin Heiyun meletakkan kedua telapak tangannya di atas meja.
+Shen tidak segera menjawab. “Saya tahu namanya. Namun, sebelum saya menyebutkannya, saya ingin tahu apakah Lingjian akan memeriksa catatan tugas di pos luar atau hanya meminta saya menyerahkan tanda ini.”
 
-“Pertemuan hari ini belum menghasilkan kesepakatan. Kami tidak akan menyerahkan tanda itu sebelum dasar tuntutan Lingjian diperiksa. Kami juga tidak menyatakan bahwa perkara ini selesai hanya karena Shen telah memberikan keterangannya.”
+Pemimpin Heiyun mengetukkan satu jari ke meja. “Pertanyaan itu patut dijawab. Jika Lingjian ingin memeriksa keabsahan pemberian, pemeriksaan harus mencakup catatan tugas, saksi pekerjaan, dan kedudukan orang yang menyerahkan tanda. Tidak cukup hanya meminta benda itu kembali.”
 
-Fang mengangguk tipis. “Lingjian akan memeriksa catatan dan mencari tahu siapa yang menyerahkan tanda tersebut.”
+Fang mengangguk tipis. “Kami akan memeriksa catatan yang masih tersedia dan mencari tahu siapa yang bertugas di pos tersebut. Namun, kami belum dapat menjanjikan bahwa semua catatan lama masih tersimpan.”
 
-“Baik. Kami akan menunggu hasil pemeriksaan. Sampai saat itu, tanda tersebut tetap berada dalam penyimpanan Heiyun.”
+“Pemeriksaan dapat dimulai dari sana,” jawab pemimpin Heiyun. “Sampai ada hasil, tanda itu tetap berada pada Shen. Ia anggota kami dan sedang menjalankan kewajiban pelayanan yang telah disepakati. Kami tidak akan menyerahkan barang yang menjadi dasar haknya hanya karena tuntutan sepihak.”
 
-“Lingjian belum menyetujui bahwa kalian berhak menahannya.”
+Fang memandang Shen. “Lingjian tidak mengakui bahwa hak itu telah diberikan secara sah.”
 
-“Dan Heiyun belum menyetujui bahwa Lingjian berhak mengambilnya.”
+“Dan Heiyun tidak meminta kalian mengakuinya tanpa pemeriksaan,” jawab pemimpin itu. “Kami meminta kalian tidak menghapusnya sebelum perkara diperiksa.”
 
-Fang tidak membalas. Ia berdiri, diikuti dua murid yang mendampinginya. Pemimpin Heiyun juga bangkit. Tidak ada salam penutup yang hangat. Kedua pihak hanya saling memberi anggukan singkat sebelum keluar melalui pintu masing-masing.
+Ruangan menjadi hening. Qian berdiri di dekat pintu dengan satu tangan memegang peti kecil. Ia memahami lebih banyak daripada yang ia ketahui sehari sebelumnya. Tanda itu bukan pusaka atau senjata. Orang yang membawanya dapat melintasi jalur tertentu di bawah pengawasan Lingjian, meminta perlindungan sementara di pos yang mengakuinya, dan memperoleh bantuan dasar ketika keadaan mendesak. Hak tersebut terbatas, tetapi dapat mengurangi risiko dan biaya sebuah rombongan pengawal.
 
-Shen mengambil tanda logam itu dan menyimpannya kembali di balik jubah. Ketika melewati meja, ia tidak memandang Qian. Ia mengikuti anggota Heiyun menuju halaman samping, sementara Fang memberi perintah kepada murid-muridnya untuk menyiapkan laporan kepada Lingjian.
+Bagi Heiyun, persoalannya bukan sekadar mempertahankan sebuah benda logam. Jika tanda yang pernah diberikan kepada anggota mereka dapat dicabut tanpa pemeriksaan, anggota lain dapat meragukan apakah kesepakatan organisasi akan dihormati ketika berhadapan dengan kekuatan yang lebih besar. Pedagang yang menggunakan jasa mereka pun dapat mempertanyakan kemampuan Heiyun menjaga jalur dan menyelesaikan kontrak.
 
-Pertemuan itu berakhir tanpa kesepakatan.
+Bagi Lingjian, membiarkan tanda kewenangan digunakan tanpa dasar yang sah dapat membuka jalan bagi orang lain untuk mengklaim hak atas nama sekte. Mereka perlu memastikan siapa yang berwenang mengeluarkan tanda dan batas hak yang boleh diberikan.
+
+Pemimpin Heiyun menutup buku catatan yang dibawa pengurusnya.
+
+“Pertemuan hari ini belum menghasilkan kesepakatan. Kami akan menunggu hasil pemeriksaan Lingjian. Shen tetap memegang tanda itu selama pemeriksaan berlangsung. Jika ada bukti baru, kita dapat bertemu kembali dan membicarakan batas hak yang benar-benar dapat diakui.”
+
+Fang berdiri. “Saya akan menyampaikan hasil pembicaraan ini kepada pihak sekte. Namun, keputusan akhir tidak berada di tangan saya seorang.”
+
+“Begitu pula keputusan Heiyun tidak berada di tangan satu anggota,” jawab pemimpin itu.
+
+Kedua pihak memberi anggukan singkat. Para wakil meninggalkan ruangan melalui pintu masing-masing. Tidak ada ancaman atau tantangan duel. Perselisihan itu belum selesai, tetapi kedua kelompok telah menyebutkan hal yang harus diperiksa sebelum mengambil tindakan berikutnya.
 
 ***
 
-Setelah ruangan kosong, Qian meletakkan peti kecil di tempat semula. Pengawas barang masuk dan memeriksa meja, cangkir, serta wadah tempat tanda logam tadi diperiksa.
+Setelah ruangan kosong, Qian meletakkan peti kecil di tempat semula. Pengawas barang masuk dan memeriksa meja, cangkir, serta alas kain yang tadi digunakan.
 
 “Tidak ada yang tertinggal?”
 
@@ -214,24 +220,22 @@ Setelah ruangan kosong, Qian meletakkan peti kecil di tempat semula. Pengawas ba
 
 Qian mengangkat teko dengan tangan kanan. Jari telunjuk kirinya masih terasa perih ketika ia menahan gagang pintu. Di belakangnya, dua murid Lingjian berbicara dengan suara rendah.
 
-“Mereka sengaja menahan tanda itu.”
+“Fang Jichuan akan meminta catatan pos luar diperiksa.”
 
-“Fang Jichuan akan meminta catatan lama diperiksa.”
+“Kalau murid yang menyerahkan tanda itu sudah tidak bertugas di sana?”
 
-“Kalau murid yang memberikannya sudah tidak ada di sekte, bagaimana?”
-
-“Kalau begitu, kita harus mencari keterangan lain.”
+“Kita tetap harus mencari tahu siapa yang memberinya wewenang.”
 
 Qian tidak berhenti untuk mendengarkan lebih jauh. Ia membawa teko ke dapur, menyerahkannya kepada pelayan, lalu kembali mengambil kain lap.
 
-Di halaman samping, Shen telah kembali ke tempat penjagaan. Ia berdiri di dekat pintu dengan tanda pedang tetap tersembunyi di balik jubahnya. Seorang anggota Heiyun menyerahkan gulungan tugas. Shen membukanya, memeriksa tulisan di dalamnya, lalu mengambil posisi yang ditentukan.
+Di halaman samping, Shen telah kembali ke tempat penjagaan. Tanda pedang itu tersimpan kembali di balik jubahnya. Seorang pengurus menyerahkan gulungan jadwal, lalu menunjukkan giliran penjagaan berikutnya. Shen membaca namanya dan mengambil posisi yang ditentukan. Pemimpin Heiyun tidak menahannya di ruang pertemuan atau membebaskannya dari tugas hanya karena ia menjadi pokok sengketa.
 
-Bagi Lingjian, perkara itu belum selesai karena sebuah barang sekte belum dikembalikan. Bagi Heiyun, perkara itu belum selesai karena hak salah satu anggotanya dipersoalkan. Bagi Shen, tanda tersebut masih berada di tangannya, tetapi pengakuan yang menyertainya kini dipertanyakan di hadapan orang-orang yang dahulu memberinya tempat sebagai budak.
+Qian memperhatikan tanda itu ketika Shen bergerak melewati serambi. Benda kecil tersebut tidak menghapus kewajiban Shen kepada Heiyun, tetapi dapat mengubah cara penjaga pos Lingjian memperlakukannya jika hak yang melekat padanya diakui.
 
-Qian mengangkat ember dan kain ke ruang belakang. Tidak ada yang menanyakan pendapatnya. Ia tidak memiliki tempat dalam pembicaraan tadi, sama seperti ia tidak memiliki hak untuk menentukan pekerjaan yang harus dilakukannya.
+Di pinggang Qian, keping kayu bernomor bergoyang ketika ia kembali membawa ember. Cap pedang pada benda itu menandai dirinya sebagai milik Lingjian. Tanda logam Shen membawa hak yang masih diperdebatkan di hadapan dua kelompok.
 
-Namun, ia melihat bagaimana sebuah tanda kecil dapat membuat dua kelompok bersenjata menahan diri, memilih kata-kata, dan menolak mundur.
+Keduanya memuat lambang yang sama. Namun, orang yang memegangnya menjalani kehidupan yang berbeda.
 
-Di pinggangnya, keping kayu bernomor bergoyang ketika ia berjalan. Benda itu tidak diperebutkan siapa pun. Lingjian tidak perlu berunding untuk mengakui bahwa keping tersebut milik mereka.
+Qian menunduk dan melanjutkan pekerjaannya. Tidak ada yang menanyakan pendapatnya. Ia tetap harus membawa ember, membersihkan ruangan, dan mengikuti perintah pengawas. Sementara itu, sengketa tanda pedang akan berlanjut melalui pemeriksaan catatan dan saksi pekerjaan Shen.
 
-Qian terus melangkah membawa ember. Di halaman yang sama, tanda pedang Shen tetap menjadi perkara yang belum selesai.
+Untuk pertama kalinya, Qian melihat bahwa sebuah tanda dari Lingjian dapat memberi seseorang hak untuk meminta jalan dan perlindungan dari sekte itu sendiri. Ia belum tahu apakah hak semacam itu dapat mengubah nasib seorang budak. Namun, ia kini tahu bahwa lambang pedang tidak selalu berarti kepemilikan.
