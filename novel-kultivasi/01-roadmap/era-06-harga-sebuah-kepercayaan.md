@@ -1,5 +1,8 @@
 # Era 6 — Harga Sebuah Kepercayaan
 
+> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
+
+
 **Status:** rancangan era dan garis besar Bab 64–77 disetujui pengguna.  
 **Jumlah:** 14 bab.  
 **Rentang:** Bab 64–77.  
