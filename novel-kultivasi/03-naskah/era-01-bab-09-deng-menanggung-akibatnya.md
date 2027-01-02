@@ -22,19 +22,19 @@ Deng Shun berada di sisi roda.
 
 Tongkat pendeknya tergeletak di tanah. Kedua tangannya menekan sisi gerobak, sementara kaki kirinya menahan pijakan. Lutut kanannya tampak menekuk lebih dalam daripada biasanya.
 
-“Jangan tarik dari depan!” serunya. “Kalian justru membuat sisi kiri makin turun.”
+“Jangan tarik dari depan!” serunya. Deng mengangkat satu tangan untuk menghentikan tarikan. “Kalian justru membuat sisi kiri makin turun.”
 
-Seorang pekerja di belakang membalas, “Kalau tidak ditarik, gerobak ini tidak akan bergerak!”
+Seorang pekerja di belakang membalas, “Kalau tidak ditarik, gerobak ini tidak akan bergerak!” Ia masih menahan tali dengan kedua tangan.
 
 “Kalau ditarik sekarang, besinya akan jatuh.”
 
-Pengawas angkut berdiri beberapa langkah dari mereka. “Aku tidak peduli bagaimana caranya. Muatan harus sampai sebelum tengah hari.”
+Pengawas angkut berdiri beberapa langkah dari mereka, kedua tangan bertolak pinggang. “Aku tidak peduli bagaimana caranya. Muatan harus sampai sebelum tengah hari.”
 
 Deng mengangkat wajah. “Kalau begitu, suruh orang mengambil ganjal.”
 
-“Ganjal ada di gudang atas.”
+“Ganjal ada di gudang atas.” Pengawas itu menjawab ketus, seolah menyebut letaknya sudah cukup untuk menyelesaikan masalah.
 
-“Kalau begitu, ambil.”
+“Kalau begitu, ambil.” Deng tidak mengalihkan pandangan.
 
 Pengawas itu mengumpat. Ia menunjuk seorang pekerja muda untuk berlari mengambil kayu penahan, lalu memerintahkan yang lain tetap memegang gerobak. Tidak ada yang bergerak sampai ia selesai bicara.
 
@@ -54,9 +54,9 @@ Kali ini semua orang menurut.
 
 Ia menunjuk dua balok besi paling atas. “Ikat ulang muatan itu sebelum mencoba menggerakkan gerobak. Bebannya sudah bergeser. Kalau kalian memaksa roda keluar dari celah, balok di sisi kiri akan jatuh.”
 
-Pengawas angkut memandang tumpukan itu, lalu mengalihkan mata kepada Deng. “Kau yang bertanggung jawab kalau pekerjaan ini terlambat.”
+Pengawas angkut memandang tumpukan itu, lalu mengalihkan mata kepada Deng. “Kau yang bertanggung jawab kalau pekerjaan ini terlambat.” Rahangnya bergerak menahan kesal.
 
-“Kalau muatannya jatuh, pekerjaanmu akan lebih lama.”
+“Kalau muatannya jatuh, pekerjaanmu akan lebih lama.” Deng menjawab datar, meski napasnya mulai berat.
 
 Pengawas itu maju selangkah, tetapi seorang pekerja lain menyela. “Kita ikat ulang saja. Tali cadangan ada di gudang kecil.”
 
@@ -70,11 +70,11 @@ Qian menyelesaikan hitungan pengait terakhir. Ia meletakkan alat tulis, mengangk
 
 Gerobak akhirnya siap digerakkan. Mereka menempatkan kayu penahan di belakang roda, kemudian menggunakan batang panjang sebagai pengungkit untuk mengangkat sisi yang terperosok. Dua pekerja mendorong dari belakang. Seorang lagi menarik tali dari depan.
 
-“Sedikit saja,” kata Deng. “Jangan serentak. Tunggu aba-abaku.”
+“Sedikit saja,” kata Deng. Ia mengangkat telapak tangan sebagai tanda. “Jangan serentak. Tunggu aba-abaku.”
 
 Roda bergerak beberapa jari.
 
-“Berhenti.”
+“Berhenti.” Deng menurunkan telapak tangannya.
 
 Mereka berhenti.
 
@@ -82,9 +82,9 @@ Deng memeriksa celah batu. Ia meminta kayu penahan dipindahkan, lalu menyuruh me
 
 Deng hendak mengambil tongkatnya, tetapi saat membungkuk, lutut kanannya kehilangan tumpuan. Tubuhnya turun mendadak. Tangannya menangkap sisi gerobak sebelum ia jatuh.
 
-Seorang pekerja muda mendekat. “Pak Tua, kau masih bisa berjalan?”
+Seorang pekerja muda mendekat, wajahnya cemas melihat Deng menahan tubuh pada gerobak. “Pak Tua, kau masih bisa berjalan?”
 
-Deng tidak menjawab langsung. Ia menunggu sampai rasa nyeri mereda, kemudian meraih tongkatnya. “Bisa. Jangan berdiri menghalangi jalan.”
+Deng tidak menjawab langsung. Ia menunggu sampai rasa nyeri mereda, kemudian meraih tongkatnya. “Bisa. Jangan berdiri menghalangi jalan.” Deng meraih tongkatnya dan berusaha tegak tanpa menerima uluran tangan.
 
 Pekerja itu mundur. Pengawas angkut memeriksa ikatan muatan, lalu menunjuk jalan ke halaman atas.
 
@@ -110,19 +110,19 @@ Qian mengangkat keranjang. Ia berjalan melewati jalan samping, berlawanan arah d
 
 Tak lama kemudian, gerobak tiba di halaman atas. Para pekerja menurunkan muatan dengan bantuan balok kayu. Deng berdiri agak jauh, satu tangan bertumpu pada tongkat. Keringat membasahi pelipisnya. Ia tidak duduk, meskipun bangku kosong tersedia di dekat dinding.
 
-Pengawas angkut menghampirinya. “Kau tidak ikut menurunkan?”
+Pengawas angkut menghampirinya. “Kau tidak ikut menurunkan?” Pengawas angkut menunjuk tumpukan balok.
 
-“Kalau aku berdiri di sana, mereka akan kesulitan bergerak.”
+“Kalau aku berdiri di sana, mereka akan kesulitan bergerak.” Deng tetap di luar jalur pekerja.
 
 “Kau masih bisa mengangkat.”
 
-“Bisa bukan berarti harus.”
+“Bisa bukan berarti harus.” Deng mengangkat pandangan. Nada suaranya tenang, tetapi tidak memberi ruang untuk dipaksa.
 
 Pengawas itu menunjuk tumpukan balok. “Setelah ini ada muatan kedua.”
 
-Deng menatapnya. “Aku sudah menyelesaikan perjalanan yang diberikan.”
+Deng menatapnya. “Aku sudah menyelesaikan perjalanan yang diberikan.” Deng berdiri dengan tongkat sebagai tumpuan.
 
-“Daftar tugasmu belum selesai.”
+“Daftar tugasmu belum selesai.” Pengawas itu menyodorkan papan catatan.
 
 “Berikan bagian yang bisa kukerjakan tanpa mengangkat beban berat.”
 
@@ -136,7 +136,7 @@ Qian sedang membawa keranjang kosong ketika melihat Deng duduk di atas balok ren
 
 Qian memperlambat langkah.
 
-Deng menyadari kehadirannya. Ia menutup kembali kain itu.
+Deng menyadari kehadirannya. Ia segera menutup kembali kain itu dan mengangkat wajah.
 
 “Ada yang perlu kau bawa?” tanyanya.
 
@@ -144,9 +144,9 @@ Deng menyadari kehadirannya. Ia menutup kembali kain itu.
 
 “Kalau begitu, bawa ke tempatnya.”
 
-Qian meletakkan keranjang di dekat dinding. “Lututmu memburuk.”
+Qian meletakkan keranjang di dekat dinding. “Lututmu memburuk.” Qian memandang pembengkakan di sekitar sendi itu.
 
-“Sudah lama begini.”
+“Sudah lama begini.” Deng mengikat kain lebih rapat, lalu mengalihkan pandangan.
 
 “Perjalanan tadi terlalu berat.”
 
@@ -160,9 +160,9 @@ Qian menunggu.
 
 “Peti itu harus dibawa ke rak dekat pintu. Jangan angkat sekaligus. Geser satu per satu dengan papan pendek di bawahnya. Papan ada di sisi timur.”
 
-Qian memandangnya. “Kau ingin aku mengerjakannya?”
+Qian memandangnya. “Kau ingin aku mengerjakannya?” Qian menatap Deng, memastikan ia tidak salah menangkap maksudnya.
 
-“Aku sedang memberitahumu pekerjaan yang belum selesai.”
+“Aku sedang memberitahumu pekerjaan yang belum selesai.” Deng menjawab tanpa mengangkat kepala.
 
 “Baik.”
 
@@ -174,7 +174,7 @@ Pekerjaan itu memakan waktu lebih lama daripada mengangkatnya langsung. Namun, d
 
 Saat selesai, Deng sudah berdiri di dekat pintu. Tongkatnya menopang sisi kanan tubuh. Ia memeriksa posisi kedua peti, lalu mendorong salah satunya dengan ujung sepatu untuk memastikan tidak menghalangi jalan.
 
-“Yang itu terlalu dekat dengan jalur lewat,” katanya.
+“Yang itu terlalu dekat dengan jalur lewat,” katanya. Deng menunjuk ruang kosong di sisi pintu.
 
 Qian menggesernya beberapa jengkal.
 
@@ -204,7 +204,7 @@ Ketika kentongan pulang berbunyi, para pekerja mulai meninggalkan gudang. Deng m
 
 Di barak, Deng duduk di tempat tidurnya dan membuka kembali ikatan kain pada lutut. Qian meletakkan jatah makan di dekat tikarnya. Untuk beberapa saat, hanya terdengar suara mangkuk dan langkah pekerja yang baru masuk.
 
-“Peti-peti itu sudah di tempat yang benar,” kata Deng tanpa menoleh.
+“Peti-peti itu sudah di tempat yang benar,” kata Deng tanpa menoleh. Suaranya terdengar seperti pemeriksaan terakhir, bukan pujian.
 
 “Sudah.”
 
