@@ -1,6 +1,6 @@
 # Bab 10 — Tetua Balai Pengajaran
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Pagi itu, halaman penyimpanan belum sepenuhnya ramai ketika dua penjaga memerintahkan para pekerja mengosongkan jalur di sisi Balai Pengajaran. Sisa rangka sasaran yang patah masih berada di sana. Sebagian palang telah dipindahkan, tetapi roda pemandu, dudukan besi, dan potongan tali yang putus belum dibawa ke gudang.
 
