@@ -38,15 +38,15 @@ Kombinasi kedua bakat tersebut membentuk potensi gaya bertarung Qian, tetapi tid
 
 Sembilan lapis wuxia dalam Bible tetap berlaku. Sistem pascadantian Qian tidak memakai jenjang Jaringan Simpul:
 
-1. **Lian Ti** — fondasi tubuh.
-2. **Tong Jin** — kekuatan tersalur melalui tendon.
-3. **Duan Gu** — penempaan tulang.
-4. **Xue Yong** — sirkulasi darah dan daya tahan.
-5. **Nei Xi** — tenaga dalam awal dan pembentukan dantian pada jalur kultivasi umum.
-6. **Tong Mai** — meridian terbuka dan penggunaan qi melalui tubuh/jurus.
-7. **Hua Jin** — pelepasan tenaga dalam ke luar tubuh.
-8. **Yin Jin** — pemadatan dan pengendalian tenaga.
-9. **Dian Feng** — puncak wuxia manusia fana.
+1. **Tingkat 1 — Lian Ti**: fondasi tubuh.
+2. **Tingkat 2 — Tong Jin**: kekuatan tersalur melalui tendon.
+3. **Tingkat 3 — Duan Gu**: penempaan tulang.
+4. **Tingkat 4 — Xue Yong**: sirkulasi darah dan daya tahan.
+5. **Tingkat 5 — Nei Xi**: tenaga dalam awal dan pembentukan dantian pada jalur kultivasi umum.
+6. **Tingkat 6 — Tong Mai**: meridian terbuka dan penggunaan qi melalui tubuh/jurus.
+7. **Tingkat 7 — Hua Jin**: pelepasan tenaga dalam ke luar tubuh.
+8. **Tingkat 8 — Yin Jin**: pemadatan dan pengendalian tenaga.
+9. **Tingkat 9 — Dian Feng**: puncak wuxia manusia fana.
 
 Jenjang umum mengukur tingkat kultivasi dan kemampuan keseluruhan. Sistem pascadantian Qian belum memiliki jenjang pengganti yang ditetapkan; jangan membuat tangga level baru hanya untuk menggantikan enam jenjang lama.
 
