@@ -1,5 +1,7 @@
 # Bab 4 — Mata yang Menghitung Gerak
 
+> **Status: FINAL — DISETUJUI PENGGUNA.**
+
 Pagi itu, Qian dan Deng Shun diminta mengantar dua peti perlengkapan ke halaman samping Balai Pengajaran Sekte Lingjian. Peti pertama berisi pasak kayu dan tali pengikat. Peti kedua memuat bantalan untuk menyangga sasaran latihan. Satu gulung tali tambahan masih tertinggal di gudang dan harus mereka antar setelah perlengkapan diperiksa. Pekerjaan itu biasanya dilakukan pekerja gudang, tetapi beberapa orang sedang memperbaiki atap sehingga Ma Zhen memindahkan tugas tersebut kepada mereka.
 
 Deng berjalan lebih lambat dari biasanya. Lutut kanannya masih kaku setelah mengangkat keranjang besi sehari sebelumnya. Qian mengambil sisi peti yang lebih berat tanpa diminta. Mereka tidak membicarakan kesepakatan kemarin; selama pekerjaan berjalan, bantuan itu sudah menjadi bagian dari pertukaran mereka.
