@@ -80,17 +80,21 @@ Seorang lelaki yang membawa keranjang kosong tiba dari arah bawah bukit. Ia berh
 
 Qian tidak mendengar seluruh percakapan. Ia hanya menangkap satu hal: gerbang kawasan kerja bukan satu-satunya tempat orang diperiksa. Jalan keluar dari markas memiliki pemeriksaan sendiri.
 
-Sebuah kereta kosong mulai bergerak menuruni jalan. Kusirnya tidak terburu-buru; dua pekerja berjalan di belakang roda sambil membawa tali. Qian mengikuti beberapa langkah di belakang mereka. Jika ia dapat mencapai pos bersama rombongan itu, mungkin penjaga akan menganggapnya bagian dari pengiriman yang sama.
+Sebuah kereta kosong mulai bergerak menuruni jalan. Kusirnya tidak terburu-buru; dua pekerja berjalan di belakang roda sambil membawa tali. Qian memperhatikan mereka sampai kereta melewati pos kecil. Tak ada pemeriksaan panjang. Kusir hanya menunjukkan selembar kertas, lalu rombongan itu diizinkan turun.
 
-Ia baru melewati tikungan pertama ketika penjaga pos mengangkat kepala. Pandangannya berpindah dari kereta kepada Qian, lalu kembali ke jalan di belakangnya.
+Kesempatan itu tampak cukup sederhana. Qian meninggalkan pintu gudang dan mengikuti beberapa langkah di belakang kereta. Ia tidak lagi berjalan menuju tempat penyimpanan atau membawa barang. Untuk pertama kalinya hari itu, ia sengaja keluar dari jalur tugasnya.
 
-“Dari gudang mana?” serunya.
+Jika ia dapat mencapai tikungan berikutnya, mungkin ia bisa terus menuruni jalan sebelum ada yang menyadari bahwa dirinya tidak termasuk rombongan.
 
-Qian berhenti.
+“Dari gudang mana?” seru penjaga pos.
 
-Pertanyaan itu belum tentu berarti penjaga telah curiga. Namun, ia tidak memiliki surat jalan, tidak membawa barang, dan tidak tahu jawaban apa yang dapat menjelaskan kehadirannya di belakang kereta. Ia menurunkan pandangan seolah baru menyadari bahwa jalur itu bukan bagian dari tugasnya, lalu berbalik sebelum penjaga memanggilnya lagi.
+Qian berhenti. Jaraknya masih beberapa langkah dari pos. Penjaga itu belum mendekat, tetapi pandangannya telah tertuju kepadanya. Qian tidak memiliki surat jalan, tidak membawa barang, dan tidak tahu jawaban yang dapat menjelaskan mengapa ia mengikuti kereta.
 
-Ia kembali ke gudang dengan langkah yang tidak terlalu cepat. Tidak ada yang mengejarnya. Tidak ada yang menahannya. Ia telah mundur sebelum pertanyaan berikutnya datang.
+Ia menghitung jarak ke pos, lalu jalan menurun di belakangnya. Jika berlari, penjaga akan mengejar dan gerbang kawasan kerja di belakangnya juga akan mengetahui ada budak yang hilang. Ia tidak tahu apakah jalan di bawah memiliki penjagaan lain.
+
+Qian memutar badan dan kembali ke gudang sebelum penjaga sempat memanggilnya untuk diperiksa. Langkahnya tetap tenang. Ia tidak berlari dan tidak menoleh.
+
+Tak ada yang mengejarnya. Tak ada yang menangkapnya. Percobaan itu berhenti karena ia memilih mundur sebelum pemeriksaan benar-benar dimulai.
 
 Keping kayu di balik ikat pinggangnya memiliki tanda penerimaan. Itu cukup untuk membuktikan bahwa tugasnya selesai, tetapi bukan izin untuk berjalan ke mana pun.
 
