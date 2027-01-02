@@ -1,45 +1,55 @@
 # Indeks Rancangan Era — LANGIT KEDUA
 
-Dokumen ini hanya menjadi peta navigasi dan pencatat status. **Setiap era memiliki dokumen `.md` sendiri** yang memuat rancangan era dan garis besar bab-babnya. Dokumen ini bukan tempat menumpuk seluruh isi roadmap.
+Dokumen ini menjadi peta navigasi dan pencatat status roadmap. Setiap era memiliki dokumen tersendiri yang memuat rancangan, garis besar, dan batas kesinambungannya.
 
-## Urutan kerja wajib
+## Acuan struktur bab aktif
 
-1. Baca dan periksa pedoman yang relevan sebelum merancang setiap era: Bible, rupa tokoh, pengecekan konsistensi, sistem kultivasi dan teknik, serta peta perkembangan teknik.
-2. Rancang era satu per satu dari pembukaan menuju akhir. Tentukan fungsi, identitas dramatik, konflik, perkembangan karakter dan bela diri, klimaks, harga, serta hubungan sebab-akibat.
-3. Bahas dan revisi rancangan era satu per satu sampai pengguna menyetujuinya.
-4. **Segera setelah suatu era disetujui**, tentukan jumlah bab yang dibutuhkan dan susun garis besar setiap bab di dokumen era tersebut. Era yang belum disetujui tidak boleh memiliki garis besar bab.
-5. Ulangi langkah perancangan dan persetujuan untuk era berikutnya. Tidak perlu menunggu semua era selesai untuk mengerjakan garis besar bab era yang sudah disetujui.
-6. Setelah seluruh era dan garis besar bab selesai, lakukan audit lintas era, revisi, dan minta persetujuan lengkap.
-7. Prosa baru boleh dimulai setelah seluruh rancangan era dan garis besar bab disetujui.
+**[Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md)** adalah acuan utama untuk pembagian bab dan penomoran terbaru yang telah disetujui pengguna.
 
-Jumlah era dan panjang setiap era tidak ditetapkan sebelumnya. Era boleh ditambah, digabung, dipecah, dipindah, atau dihapus jika kebutuhan cerita dan kesinambungan mengharuskannya. Tidak ada target jumlah bab.
+Penomoran aktif setelah revisi:
+- Era 1: Bab 1–12
+- Era 2: Bab 13–24
+- Era 3: Bab 25–32
+- Era 4: Bab 33–41
+- Era 5: Bab 42–50
+- Era 6: Bab 51–62
+- Era 7: Bab 63–67
+
+Dokumen Era 1–6 di bawah tetap menjadi sumber detail cerita, keputusan kanon, sebab-akibat, dan batas perkembangan tokoh. Nomor bab lama di dalam dokumen tersebut harus dibaca menggunakan tabel pemetaan dalam dokumen Struktur Revisi sampai penyelarasan penuh selesai. Jika ada perbedaan nomor, dokumen Struktur Revisi yang berlaku untuk penomoran dan pembagian bab; isi cerita tidak berubah kecuali penggabungan yang tercantum di sana.
+
+## Urutan kerja
+
+1. Periksa pedoman yang relevan sebelum merancang atau merevisi era: Bible, rupa tokoh, pengecekan konsistensi, sistem kultivasi dan teknik, serta peta perkembangan teknik.
+2. Rancang dan audit era dengan memperhatikan fungsi, identitas dramatik, konflik, perkembangan karakter dan bela diri, klimaks, konsekuensi, serta hubungan sebab-akibat.
+3. Jumlah bab ditentukan oleh kebutuhan ritme cerita, bukan target angka. Gabungkan bab yang hanya memuat fase kecil dari satu rangkaian; pertahankan bab tersendiri untuk perubahan tujuan, keputusan penting, konsekuensi besar, eskalasi, fase pertarungan yang bermakna, pembalikan, dan klimaks.
+4. Jangan memadatkan bagian menarik hanya untuk mengurangi jumlah bab. Jangan pula membuat bab tersendiri untuk perjalanan, kedatangan, persiapan, atau transisi yang tidak memiliki perkembangan dramatik sendiri.
+5. Sebelum prosa, lakukan audit lintas era dan pastikan semua rujukan nomor bab, status, serta kesinambungan selaras.
 
 ## Daftar dokumen era
 
-| Urutan kerja | Rancangan era | Dokumen | Status |
+| Urutan | Rancangan era | Dokumen sumber | Status |
 |---|---|---|---|
-| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan era dan garis besar Bab 1–15 final dan disetujui |
-| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan era dan garis besar Bab 16–29 disetujui |
-| 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan era dan garis besar Bab 30–41 final dan disetujui |
-| 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan era dan garis besar Bab 42–53 final dan disetujui |
-| 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan era dan garis besar Bab 54–63 disetujui |
-| 6 | Harga Sebuah Kepercayaan | [Era 6](./era-06-harga-sebuah-kepercayaan.md) | Rancangan era dan garis besar Bab 64–77 disetujui |
+| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 1–12. |
+| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 13–24. |
+| 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 25–32. |
+| 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 33–41. |
+| 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 42–50. |
+| 6 | Harga Sebuah Kepercayaan | [Era 6](./era-06-harga-sebuah-kepercayaan.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 51–62. |
+| 7 | Nadi yang Tak Terbaca | [Struktur Revisi Era 7](./struktur-revisi-era-01-07.md#era-7--nadi-yang-tak-terbaca) | Struktur dan garis besar Bab 63–67 disetujui; dokumen era tersendiri belum dibuat. |
 
-Audit status dokumen terdahulu telah diselaraskan: Era 1 dan Era 3 tidak lagi memiliki daftar keputusan yang menunggu; daftar lama pada kedua dokumen merupakan catatan historis yang telah diselesaikan. Era 4 kini hanya menyisakan tiga pertanyaan jangka panjang: penyebab ketidakcocokan Qian dengan Qingfeng Xinfa, sumber pertama yang membantunya memahami ketidakcocokan itu, serta waktu dan cara petunjuk Meridian Tiga Arus diperkenalkan. Ketiganya sengaja belum diputuskan.
+## Pedoman dan catatan kesinambungan
 
-Era 5 dan Era 6 telah disetujui dan masing-masing memiliki dokumen roadmap tersendiri. Fondasi Era 5 yang telah dikunci mencakup nama metode kultivasi standar Lingjian, Qingfeng Xinfa (清锋心法), serta arah hubungan jangka panjang Tang Mu dan Xu Cheng. Tingkat kultivasi Qian tetap terbuka. Fondasi tokoh dan geografi utama Era 6 juga telah dikunci dalam dokumen Era 6; detail perantara dagang, koreografi senjata/formasi, dan nominal transaksi tetap terbuka untuk tahap prosa. Jumlah era setelah Era 6 belum dikunci. Daftar historis dalam roadmap lama tidak otomatis menjadi struktur final.
+- Sebelum merancang atau merevisi bab, cocokkan dengan bab-bab sebelumnya agar tidak mengulang fungsi dramatik, pola konflik, sumber pengetahuan, relasi, atau perkembangan karakter.
+- Qian adalah tokoh antihero. Tujuan awalnya adalah bertahan hidup dan memperoleh kebebasan; ambisi menjadi yang terkuat tumbuh kemudian dari pengalaman Jianghu.
+- Cerita tetap berpusat pada martial arts fantasy/wuxia. Jangan biarkan realisme modern menghapus logika fantasi, tenaga dalam, teknik, tabib, meridian, dan keajaiban dunia.
+- Kemampuan Qian belajar melalui pengamatan tidak berarti ia otomatis memahami atau menguasai gerakan. Tunjukkan batasnya melalui kejadian dan konsekuensi; jangan mengulang penjelasan yang sama kepada pembaca.
+- Meridian Tiga Arus tetap menjadi misteri aktif. Qingfeng Xinfa mulai menimbulkan ketidakteraturan setelah Qian mempelajarinya di Era 5.
+- Tingkat kultivasi Qian tetap terbuka kecuali ditetapkan melalui kejadian cerita.
+- Jangan menggunakan kembali detail dari rancangan yang dibatalkan sebagai kanon.
+- Pertemuan pertama Qian dengan Xie San terjadi di Era 7 ketika Qian masih murid luar. Pertemuan kedua berlangsung jauh kemudian setelah Qian meninggalkan Lingjian dan dantiannya hancur.
+- Kitab terlarang yang diterima Qian di Era 7 tidak langsung memberinya kekuatan atau menyelesaikan masalah qi. Perebutan kitab oleh tiga kubu Jianghu berkembang pada tahap berikutnya.
+- Masa lalu xianxia Xie San tetap rahasia dan tidak dibuka dalam Era 7.
 
-## Standar isi setiap dokumen era
+## Tahap berikutnya
 
-- Status rancangan dan keputusan yang sudah disetujui.
-- Fungsi era dalam keseluruhan perjalanan.
-- Keadaan awal Qian dan keadaan yang harus dicapai pada akhir era.
-- Pertanyaan dramatik, mesin konflik, pembukaan, eskalasi, ritme, dan variasi adegan.
-- Tokoh serta kelompok penting, masing-masing dengan tujuan, sumber daya, dan batas pengetahuan.
-- Perkembangan karakter, hubungan, bela diri, kultivasi, serta misteri.
-- Fungsi pertarungan dan konsekuensi fisik maupun nonfisik.
-- Klimaks, harga yang dibayar, penyelesaian konflik, dan jembatan sebab-akibat ke era berikutnya.
-- Hal yang masih terbuka, risiko pengulangan, serta hasil audit terhadap pedoman.
-- Setelah suatu era disetujui: jumlah bab yang diperlukan dan garis besar tiap bab.
-
-**Batas tahap saat ini:** ringkasan bab hanya boleh dibuat untuk era yang sudah disetujui; jangan membuat ringkasan untuk era yang belum disetujui dan jangan menulis prosa.
+Struktur pembagian dan penomoran Era 1–7 telah disetujui dan dicatat dalam dokumen Struktur Revisi. Tahap selanjutnya adalah menyelaraskan dokumen Era 1–6 dengan pembagian baru, membuat dokumen Era 7 tersendiri, lalu memeriksa semua rujukan silang dan pedoman agar tidak ada sisa nomor lama atau pertentangan status. Prosa belum dimulai.
