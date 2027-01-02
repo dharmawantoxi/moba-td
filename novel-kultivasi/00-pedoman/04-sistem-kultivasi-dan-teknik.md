@@ -54,15 +54,15 @@ Kapasitas penyimpanan, kendali, efisiensi, kualitas qi, pengalaman bertarung, te
 
 ### 2.1 Hubungan Tingkat Kultivasi dengan Kedudukan Murid Lingjian
 
-Status murid dan tingkat kultivasi adalah dua ukuran berbeda. Murid luar, murid dalam, dan murid inti menunjukkan kedudukan serta hak seseorang di dalam sekte; Lian Ti sampai Dian Feng menunjukkan perkembangan kemampuan bela dirinya. Kenaikan tingkat tidak otomatis mengubah status, dan status yang lebih tinggi tidak menjamin kemenangan atas setiap lawan.
+Status murid dan tingkat kultivasi adalah dua ukuran berbeda. Murid luar, murid dalam, dan murid inti menunjukkan kedudukan serta hak seseorang di dalam sekte; Tingkat 1, Lian Ti sampai Tingkat 9, Dian Feng menunjukkan perkembangan kemampuan bela dirinya. Kenaikan tingkat tidak otomatis mengubah status, dan status yang lebih tinggi tidak menjamin kemenangan atas setiap lawan.
 
 Sebagai gambaran umum Lingjian:
-- Murid luar baru biasanya masih berada pada Lian Ti atau Tong Jin. Murid luar yang telah lama berlatih dapat mencapai Duan Gu atau Xue Yong. Nei Xi termasuk pencapaian tinggi di kalangan murid luar; praktisi Tong Mai yang tetap berstatus murid luar tergolong tidak lazim dan biasanya memiliki alasan khusus atau belum melewati seleksi kedudukan.
-- Murid dalam umumnya telah membuktikan dasar yang matang dan mulai memasuki Nei Xi atau Tong Mai. Murid dalam yang lebih senior dapat mencapai Hua Jin, tetapi itu bukan syarat otomatis bagi setiap murid dalam.
+- Murid luar baru biasanya masih berada pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Murid luar yang telah lama berlatih dapat mencapai Tingkat 3, Duan Gu atau Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi di kalangan murid luar; praktisi Tingkat 6, Tong Mai yang tetap berstatus murid luar tergolong tidak lazim dan biasanya memiliki alasan khusus atau belum melewati seleksi kedudukan.
+- Murid dalam umumnya telah membuktikan dasar yang matang dan mulai memasuki Tingkat 5, Nei Xi atau Tingkat 6, Tong Mai. Murid dalam yang lebih senior dapat mencapai Tingkat 7, Hua Jin, tetapi itu bukan syarat otomatis bagi setiap murid dalam.
 - Murid inti dipilih dari murid dalam yang menonjol dalam kemampuan, pemahaman ilmu pedang, prestasi, dan kepercayaan sekte. Kedudukan ini tidak ditentukan oleh satu tingkat kultivasi tunggal.
-- Tingkat Yin Jin dan Dian Feng sangat jarang. Mereka biasanya berada di kalangan pendekar senior, tetua, atau tokoh puncak Jianghu; bukan ukuran normal bagi murid.
+- Tingkat Tingkat 8, Yin Jin dan Tingkat 9, Dian Feng sangat jarang. Mereka biasanya berada di kalangan pendekar senior, tetua, atau tokoh puncak Jianghu; bukan ukuran normal bagi murid.
 
-Rentang tersebut adalah kecenderungan, bukan ambang promosi yang kaku. Penilaian juga mempertimbangkan penguasaan teknik, hasil tugas, disiplin, potensi, kontribusi, dan kebutuhan sekte. Tidak semua murid luar akan mencapai Nei Xi, dan tidak semua orang yang mencapai Nei Xi otomatis menjadi murid dalam.
+Rentang tersebut adalah kecenderungan, bukan ambang promosi yang kaku. Penilaian juga mempertimbangkan penguasaan teknik, hasil tugas, disiplin, potensi, kontribusi, dan kebutuhan sekte. Tidak semua murid luar akan mencapai Tingkat 5, Nei Xi, dan tidak semua orang yang mencapai Tingkat 5, Nei Xi otomatis menjadi murid dalam.
 
 Murid luar memperoleh tempat tinggal di kawasan murid, jatah dasar, akses ke halaman latihan umum, pengajaran dasar yang dijadwalkan, serta izin mempelajari metode dan teknik dasar yang memang dibuka untuk tingkat mereka. Mereka diwajibkan mengikuti latihan, menjaga disiplin, dan menerima giliran tugas sekte—misalnya menjaga fasilitas, membantu persiapan Balai Pengajaran, mengawal pengiriman, atau menjalankan tugas lapangan sesuai kemampuan. Mereka dapat memperoleh kontribusi atau imbalan sesuai jenis tugas dan aturan sekte, lalu menggunakannya untuk menukar kebutuhan latihan, perlengkapan, atau sumber daya yang tersedia.
 
