@@ -1,7 +1,7 @@
 # Era 1 — Budak di Bawah Pedang Lingjian
 
 > **Status: FINAL — RANCANGAN ERA DAN GARIS BESAR BAB 1–12 TELAH DISELARASKAN DENGAN STRUKTUR YANG DISETUJUI PENGGUNA.**
-> Dokumen ini menjadi acuan aktif Era 1. Rancangan dan garis besar bab tidak boleh diubah tanpa permintaan atau persetujuan baru dari pengguna. Persetujuan Era 1 dan garis besar Bab 1–12 memenuhi gerbang untuk memulai prosa Era 1 sesuai protokol produksi per era dalam Bible.
+> Dokumen ini menjadi acuan kanon Era 1 yang telah ditutup. Rancangan dan garis besar Bab 1–12 serta prosa yang telah disetujui tidak boleh diubah tanpa permintaan atau persetujuan baru dari pengguna. Prosa Bab 1–12 telah selesai dan disetujui; Era 1 menjadi landasan kesinambungan bagi Era 2.
 
 ## 1. Keputusan desain utama
 
