@@ -1,6 +1,6 @@
 # Bab 3 — Pertukaran dengan Deng Shun
 
-**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 Pagi itu, Qian ditugaskan memindahkan dua keranjang besi dari gudang perlengkapan ke bengkel kecil di sisi utara kawasan kerja. Keranjang pertama berisi pasak, pengait, dan beberapa potong rantai pendek. Keranjang kedua berisi engsel serta penjepit kayu. Tidak ada satu pun barang yang terlalu besar, tetapi besinya padat dan pegangan keranjang terasa sempit ketika diangkat.
 
 Ma Zhen membagi pekerja menjadi beberapa kelompok. Qian mendapat satu keranjang. Seorang lelaki tua berdiri di dekat keranjang kedua sambil memeriksa tali pengikat pada pegangan.
