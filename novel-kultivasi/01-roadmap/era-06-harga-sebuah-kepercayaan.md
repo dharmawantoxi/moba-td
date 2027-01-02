@@ -1,11 +1,8 @@
 # Era 6 — Harga Sebuah Kepercayaan
 
-> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
-
-
-**Status:** rancangan era dan garis besar Bab 64–77 disetujui pengguna.  
-**Jumlah:** 14 bab.  
-**Rentang:** Bab 64–77.  
+**Status:** rancangan era dan garis besar Bab 51–62 disetujui pengguna.  
+**Jumlah:** 12 bab.  
+**Rentang:** Bab 51–62.  
 **Posisi:** setelah Era 5 — Arus yang Tak Sejalan.
 
 ## 1. Fungsi dalam perjalanan panjang
@@ -80,31 +77,33 @@ Akhir Era 6:
 
 ### Bagian I — Wilayah Tanpa Pemimpin
 
-#### Bab 64 — Di Luar Gerbang Lingjian
+#### Bab 51 — Tiga Panji, Tanpa Pemimpin
+
+**Materi dari bab lama 64 — Di Luar Gerbang Lingjian**
 
 Lingjian mengirim rombongan ke Wilayah Tiga Lintasan untuk mengurus pengiriman senjata dan mempertahankan hubungan dengan Persekutuan Dagang Lonceng Perunggu. Seorang murid dalam memimpin rombongan, sedangkan Qian dan beberapa murid luar membantu pengawalan serta perlengkapan. Qian menerima tugas itu untuk mengumpulkan modal dan memperoleh pengalaman di luar sekte. Dalam perjalanan, ia melihat kelompok-kelompok Panji Kelabu tidak lagi bergerak dengan satu susunan komando.
 
 **Fungsi:** membawa Qian ke Jianghu dalam kedudukan barunya sebagai murid luar dan menetapkan tujuan pribadinya.
 
-#### Bab 65 — Tiga Panji, Tanpa Pemimpin
+**Materi dari bab lama 65 — Tiga Panji, Tanpa Pemimpin**
 
 Qian mengetahui bahwa pemimpin Panji Kelabu menghilang dan tiga kepala cabang menolak tunduk satu sama lain. Cabang pertama ingin mempertahankan perkumpulan independen, cabang kedua bersedia bekerja sama dengan Balai Gerbang Besi, sedangkan cabang ketiga menjaga hubungan dengan pedagang dan menghindari bentrokan terbuka. Pertemuan mereka berakhir tanpa kesepakatan. Qian melihat bahwa setiap pihak membutuhkan dukungan dari luar.
 
 **Fungsi:** memperkenalkan perpecahan dan kepentingan yang saling bertentangan.
 
-#### Bab 66 — Orang yang Membeli Kabar
+#### Bab 52 — Orang yang Membeli Kabar
 
 Penghubung Persekutuan Dagang Lonceng Perunggu melihat Qian memperhatikan perubahan jumlah dan susunan pengawal. Ia menawarkan bayaran untuk informasi tentang kelompok mana yang masih mampu mengawal pengiriman. Qian menyampaikan hal yang dapat diperiksanya sendiri: jumlah orang, siapa yang menerima perintah kepala cabang tertentu, dan kelompok yang telah meninggalkan persinggahan. Ia menerima bayaran kecil dan sengaja menyimpan sebagian pengamatannya.
 
 **Fungsi:** memulai transaksi Qian melalui informasi terbatas yang bersumber jelas, bukan akses rahasia.
 
-#### Bab 67 — Kabar yang Mengubah Pilihan
+#### Bab 53 — Kabar yang Mengubah Pilihan
 
 Seorang pengurus cabang Panji Kelabu bertanya apakah Persekutuan Dagang Lonceng Perunggu masih akan menggunakan jasa mereka. Qian mengetahui pedagang sedang mempertimbangkan pengawal alternatif, tetapi belum memutuskan. Qian menyampaikan fakta itu dengan penekanan bahwa kesempatan mereka mungkin segera hilang. Pengurus tersebut bergerak cepat mengumpulkan anggota dan mencari dukungan. Pesaing menganggap pergerakan itu sebagai persiapan merebut kendali. Qian tidak memperkirakan kabarnya akan mendorong tindakan secepat itu.
 
 **Fungsi:** menunjukkan Qian mulai memengaruhi keputusan lewat cara menyampaikan fakta.
 
-#### Bab 68 — Benturan di Halaman Penginapan
+#### Bab 54 — Benturan di Halaman Penginapan
 
 Kecurigaan meningkat dan kelompok pesaing berusaha menghentikan pertemuan anggota yang dikumpulkan pengurus cabang. Bentrokan pecah di halaman penginapan. Senjata panjang menutup jalan keluar, sementara petarung bersenjata pendek menerobos dari sisi bangunan. Qian dan rombongan Lingjian terjebak. Qian menggunakan dasar pedangnya untuk membuka ruang mundur, tetapi tidak mengalahkan petarung berpengalaman. Beberapa orang terluka dan hubungan kedua cabang memburuk. Qian menyadari kabar yang ia jual ikut mendorong keadaan.
 
@@ -112,37 +111,39 @@ Kecurigaan meningkat dan kelompok pesaing berusaha menghentikan pertemuan anggot
 
 ### Bagian II — Kesepakatan yang Saling Menjerat
 
-#### Bab 69 — Gerbang Besi Menutup Jalan
+#### Bab 55 — Gerbang Besi Menutup Jalan
 
 Balai Gerbang Besi mengambil alih Pos Celah Batu Ganda dan menawarkan perlindungan kepada pedagang dengan syarat pengawal yang lewat menerima aturan serta pungutan mereka. Kepala cabang Panji Kelabu menolak. Bentrokan terjadi; Gerbang Besi menggunakan senjata berat dan tekanan langsung, sementara Panji Kelabu mengandalkan gerakan berpindah dan kerja sama. Lingjian mulai mempertimbangkan perubahan jalur pengiriman. Qian melihat bahwa penguasaan pos menentukan siapa yang boleh lewat dan kelompok mana yang mendapat pekerjaan.
 
 **Fungsi:** memperluas konflik menjadi perebutan kekuasaan regional.
 
-#### Bab 70 — Janji Tanpa Perlindungan
+#### Bab 56 — Janji Tanpa Perlindungan
 
 Seorang kepala cabang Panji Kelabu mendekati Qian melalui perantara dan menawarkan bayaran untuk informasi mengenai kemungkinan perubahan jalur pengiriman Lingjian. Qian menolak memberikan susunan perjalanan dan keputusan internal rombongan, tetapi menawarkan kabar bahwa pedagang sedang mempertimbangkan jalur alternatif dan pengawal baru. Ia menerima bayaran dan menyimpan informasi tentang waktu serta keputusan Lingjian yang belum diumumkan.
 
 **Fungsi:** Qian mulai mengambil risiko terhadap kepentingan sekte demi keuntungan pribadi, tetapi tetap membatasi informasi.
 
-#### Bab 71 — Pos yang Diperebutkan
+#### Bab 57 — Pos yang Diperebutkan
 
 Balai Gerbang Besi menyerang pos pengawalan lain yang dipertahankan Panji Kelabu di sekitar jalur perdagangan. Petarung Gerbang Besi maju dengan senjata berat, sementara pengawal Panji Kelabu memecah susunan dan menyerang sisi terbuka. Qian bersama anggota Lingjian menjaga jalur pengiriman dan ikut mempertahankan jalan keluar. Ia terdesak oleh penyerang yang lebih kuat dan memilih mundur bersama rombongan saat pertahanan runtuh. Beberapa anggota Panji Kelabu tertinggal dan ditangkap.
 
 **Fungsi:** menguji batas bela diri Qian dan memperlihatkan harga keputusan mundur.
 
-#### Bab 72 — Perintah Terakhir yang Diperebutkan
+#### Bab 58 — Perintah Terakhir yang Diperebutkan
+
+**Materi dari bab lama 72 — Perintah Terakhir yang Diperebutkan**
 
 Beredar kabar bahwa pemimpin Panji Kelabu meninggalkan perintah terakhir sebelum menghilang. Setiap kepala cabang mengemukakan versi berbeda. Qian mendengar satu versi dari pengurus yang pernah bertransaksi dengannya dan versi lain dari anggota lama yang tidak berpihak. Keterangan saling bertentangan dan tak dapat dibuktikan. Qian menyadari ketidakpastian itu digunakan untuk memperoleh dukungan, lalu mempertimbangkan siapa yang diuntungkan oleh perpecahan.
 
 **Fungsi:** memperdalam intrik tanpa mengubah era menjadi penyelidikan misteri.
 
-#### Bab 73 — Tiga Kesepakatan
+**Materi dari bab lama 73 — Tiga Kesepakatan**
 
 Qian melihat kepentingan Persekutuan Dagang Lonceng Perunggu, satu kepala cabang Panji Kelabu, dan pihak yang menolak ekspansi Gerbang Besi masih dapat dipertemukan sementara. Ia membuat kesepakatan terpisah: kepada pedagang ia menawarkan kabar kelompok pengawal yang masih independen; kepada kepala cabang ia memberi informasi bahwa pedagang belum menyerahkan seluruh pengawalan kepada Gerbang Besi. Qian tidak menjanjikan kemenangan, tetapi membuat kedua pihak melihat manfaat mempertahankan pilihan alternatif. Ia menerima bayaran dan janji keuntungan, tanpa mengungkap transaksi silang tersebut.
 
 **Fungsi:** titik ketika Qian sengaja memainkan kepentingan beberapa pihak untuk keuntungan pribadi.
 
-#### Bab 74 — Harga dari Sebuah Kesepakatan
+#### Bab 59 — Harga dari Sebuah Kesepakatan
 
 Salah satu pihak menemukan bahwa informasi yang diterimanya juga diketahui pesaing. Ia menghubungkan perantara dan waktu penyampaian kabar, lalu kehilangan kepercayaan kepada Qian. Perantara menarik tawaran keuntungan dan menuntut sebagian uang kembali. Zhai Kuang, petarung lapangan Gerbang Besi, juga mencari pembocor rencana jalur alternatif dan mencurigai Qian. Qian dicegat Zhai Kuang, terpaksa bertarung untuk membuka jalan keluar, dan berhasil melukai lengan lawannya secara ringan sebelum lolos dengan cedera yang mengganggu geraknya. Qian tidak mengalahkan Zhai Kuang. Ia kehilangan sebagian keuntungan dan memperoleh musuh yang lebih kuat.
 
@@ -150,19 +151,19 @@ Salah satu pihak menemukan bahwa informasi yang diterimanya juga diketahui pesai
 
 ### Bagian III — Pengiriman di Bawah Tiga Bendera
 
-#### Bab 75 — Malam Tanpa Panji
+#### Bab 60 — Malam Tanpa Panji
 
 Perpecahan Panji Kelabu tak dapat dipulihkan. Satu cabang bekerja sama dengan Gerbang Besi, satu mempertahankan independensi, dan cabang ketiga mengurangi keterlibatan dalam konflik serta membangun hubungan langsung dengan pedagang. Persekutuan Dagang Lonceng Perunggu membagi pengiriman kepada beberapa kelompok agar tidak ditekan satu kekuatan. Qian mengetahui pengiriman senjata Lingjian akan melewati wilayah yang diperebutkan dan Gerbang Besi menyiapkan upaya merebutnya. Kabar itu berasal dari percakapan pengawal dan perubahan persiapan di pos. Qian menyampaikan sebagian informasi kepada pemimpin rombongan Lingjian untuk melindungi kepentingannya, tanpa membuka transaksi rahasianya.
 
 **Fungsi:** mengarahkan kepentingan menuju krisis pengiriman dan menjelaskan alasan pribadi Qian bertindak.
 
-#### Bab 76 — Pengiriman di Bawah Tiga Bendera
+#### Bab 61 — Pengiriman di Bawah Tiga Bendera
 
 Pengiriman senjata Lingjian bergerak melewati wilayah tanpa satu jaringan pengawal bersama. Gerbang Besi berusaha merebut kendali pengiriman; kelompok independen Panji Kelabu menolak monopoli; kelompok lain menjaga kepentingannya sendiri. Peringatan Qian membuat pemimpin rombongan mengubah susunan pengawalan dan menghindari jalur serangan awal, tetapi bentrokan tetap terjadi ketika Gerbang Besi memotong jalur dan menyerang bagian pengiriman yang terpisah. Pendekar Lingjian mempertahankan formasi pedang, Gerbang Besi menekan dengan senjata berat, dan kelompok Panji Kelabu menyerang sisi lawan. Qian bertahan dengan dasar pedangnya dan pengalaman sebelumnya; ia tidak mengalahkan pemimpin lawan. Perubahan susunan pengawalan membantu menggagalkan serangan awal, tetapi sebagian barang hilang dan orang terluka. Tidak ada pihak yang menang penuh dan cabang Panji Kelabu mengambil jalan masing-masing.
 
 **Fungsi:** klimaks yang menyatukan keputusan Qian, pertarungan kelompok, dan perebutan kekuasaan tanpa menjadikannya pengendali pertempuran.
 
-#### Bab 77 — Jalan yang Terpecah
+#### Bab 62 — Jalan yang Terpecah
 
 Panji Kelabu resmi terpecah menjadi kelompok independen. Gerbang Besi memperluas pengaruh di beberapa pos, tetapi gagal menguasai seluruh jaringan. Persekutuan Dagang Lonceng Perunggu mempertahankan kebebasan dengan membagi hubungan dagang. Nasib pemimpin Panji Kelabu tetap tidak diketahui; tidak ada bukti yang memastikan apakah ia hidup, ditahan, atau sengaja menghilang. Qian menerima sebagian keuntungan yang dijanjikan, tetapi kerugian dan kesepakatan yang gagal membuat hasil akhirnya sedang. Ia memiliki modal pribadi dan satu hubungan dagang yang mungkin berguna. Zhai Kuang mengetahui keterlibatannya dan mengingat wajah serta namanya. Qian kembali ke Lingjian sebagai murid luar tanpa gelar atau ketenaran, membawa pengalaman pertarungan kelompok dan pemahaman bahwa informasi dapat mengubah pilihan orang tetapi tidak menjamin keselamatan pemiliknya.
 
@@ -225,4 +226,5 @@ Detail berikut belum dikunci dan dapat dikembangkan saat penulisan:
 - Besaran keuntungan Qian dan bentuk pembayarannya.
 - Nominal kerugian, pengembalian uang, serta pembagian hasil transaksi.
 
-**Gerbang persetujuan:** rancangan Era 6, seluruh garis besar Bab 64–77, serta fondasi tiga kepala cabang Panji Kelabu, petarung Zhai Kuang, dan geografi utama Wilayah Tiga Lintasan telah disetujui pengguna. Prosa belum dimulai; tahap berikutnya mengikuti roadmap keseluruhan dan audit lintas era.
+**Gerbang persetujuan:** rancangan Era 6, seluruh garis besar Bab 51–62, serta fondasi tiga kepala cabang Panji Kelabu, petarung Zhai Kuang, dan geografi utama Wilayah Tiga Lintasan telah disetujui pengguna. Prosa belum dimulai; tahap berikutnya mengikuti roadmap keseluruhan dan audit lintas era.
+
