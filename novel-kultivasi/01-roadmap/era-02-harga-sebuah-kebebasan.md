@@ -1,9 +1,6 @@
 # Era 2 — Harga Sebuah Kebebasan
 
-> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
-
-
-**Status: Rancangan era dan garis besar Bab 16–29 disetujui pengguna.**  
+**Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
 **Tahap: Roadmap per bab. Belum memasuki penulisan prosa.**
 
 ## Identitas era
@@ -28,50 +25,68 @@ Pertanyaan utama era: **apakah berpindah dari satu ikatan ke ikatan lain merupak
 
 ### Bagian I — Keluar dari Lingjian
 
-**Bab 16 — Rombongan dari Balai Urusan Dalam**  
+**Bab 13 — Kota yang Tidak Mengenal Lingjian**  
+
+**Materi dari bab lama 16 — Rombongan dari Balai Urusan Dalam**
+
 Qian ditugaskan sebagai pembawa barang dan pelayan dalam rombongan Lingjian yang dipimpin murid dalam Fang Jichuan menuju Kota Shuanghe. Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
 
-**Bab 17 — Kota yang Tidak Mengenal Lingjian**  
+**Materi dari bab lama 17 — Kota yang Tidak Mengenal Lingjian**
+
 Di Kota Shuanghe, Qian melihat kehidupan Jianghu yang tidak berpusat pada Lingjian. Nama besar sekte tidak membuat semua pihak tunduk. Ketegangan antara rombongan Lingjian dan Heiyun terasa, tetapi kedua pihak belum langsung bertarung.
 
-**Bab 18 — Orang yang Pernah Menjadi Budak**  
+**Bab 14 — Orang yang Pernah Menjadi Budak**  
+
 Qian bertemu Shen Kuo. Shen mengenali tanda budak Lingjian pada Qian dan menceritakan bahwa dirinya dahulu juga budak sekte selama bertahun-tahun. Pemimpin Heiyun menebus kontrak kepemilikannya, tetapi Shen kini terikat kewajiban pelayanan kepada kelompok itu. Shen tidak menawarkan diri sebagai guru atau penyelamat Qian.
 
-**Bab 19 — Tanda Pedang yang Diperselisihkan**  
+**Bab 15 — Tanda Pedang yang Diperselisihkan**  
+
 Sengketa dibuka secara resmi. Shen menyatakan tanda pedang itu diberikan seorang murid Lingjian sebagai pengakuan atas jasanya. Lingjian menyatakan tanda tersebut tetap merupakan milik sekte dan seharusnya dikembalikan. Kedua pihak tidak memiliki bukti yang langsung menutup perkara.
 
 ### Bagian II — Tawaran Kebebasan
 
-**Bab 20 — Jalan Keluar yang Ditawarkan**  
+**Bab 16 — Jalan Keluar yang Ditawarkan**  
+
+**Materi dari bab lama 20 — Jalan Keluar yang Ditawarkan**
+
 Shen menjelaskan bahwa ada pihak di luar Lingjian yang bersedia menebus budak apabila orang tersebut memiliki nilai bagi mereka. Ia menawarkan untuk memperkenalkan Qian kepada pemimpin Heiyun setelah sengketa selesai, tetapi Qian harus bergabung dan bekerja untuk kelompok itu. Qian mulai memahami bahwa kehidupan Shen juga memiliki kewajiban.
 
-**Bab 21 — Kepentingan di Balik Sengketa**  
+**Materi dari bab lama 21 — Kepentingan di Balik Sengketa**
+
 Kepentingan kedua pihak menjadi lebih jelas. Heiyun ingin pengakuan terhadap Shen dan menjaga kedudukan kelompoknya; Lingjian ingin melindungi nama sekte serta mencegah sengketa berkembang menjadi tanggung jawab yang lebih besar bagi murid yang menyerahkan tanda itu. Fang Jichuan berusaha mencari penyelesaian.
 
-**Bab 22 — Harga Sebuah Pengakuan**  
+**Bab 17 — Harga Sebuah Pengakuan**  
+
 Perundingan gagal. Lingjian menawarkan agar Shen mengembalikan tanda pedang dan menerima kompensasi, tetapi Heiyun menolak karena tawaran itu seolah menganggap Shen mengambil sesuatu yang bukan haknya. Bagi Shen, tanda itu merupakan pengakuan bahwa pengabdiannya dahulu pernah berarti.
 
-**Bab 23 — Pertaruhan di Halaman Pertemuan**  
+**Bab 18 — Pertaruhan di Halaman Pertemuan**  
+
 Kedua pihak menyepakati penyelesaian melalui duel resmi. Shen bertarung mewakili Heiyun, sementara Lingjian menunjuk seorang murid luar. Qian hanya bertugas membantu menyiapkan tempat pertemuan. Shen mengingatkan Qian agar tidak mengharapkan belas kasihan dari pihak mana pun.
 
-**Bab 24 — Pedang dan Pengalaman**  
+**Bab 19 — Pedang dan Pengalaman**  
+
 Duel berlangsung. Murid Lingjian menggunakan ilmu pedang sekte yang tertata, sedangkan Shen bertarung dengan gaya yang dibentuk oleh pengalaman menghadapi berbagai lawan dan keadaan nyata. Shen menang. Kemenangan itu tidak menjadikannya lebih kuat daripada seluruh Lingjian, tetapi mengubah posisi tawar dalam sengketa.
 
-**Bab 25 — Kemenangan yang Tidak Membebaskan**  
+**Bab 20 — Kemenangan yang Tidak Membebaskan**  
+
 Kedua pihak menyepakati penyelesaian setelah duel. Shen diizinkan mempertahankan tanda pedang dengan ketentuan yang disepakati; Heiyun memperoleh pengakuan atas kedudukannya, sementara Lingjian menghindari konflik yang lebih besar. Kemenangan tidak menghapus kewajiban Shen kepada Heiyun. Ia tetap harus menjalankan tugas dan membantu melindungi kelompok.
 
 ### Bagian III — Pilihan Qian
 
-**Bab 26 — Kehidupan di Luar Sekte**  
+**Bab 21 — Kehidupan di Luar Sekte**  
+
 Shen memperlihatkan kehidupan Heiyun kepada Qian. Kelompok itu memiliki hierarki, pemimpin, pembagian hasil, dan kewajiban. Sebagian anggota memperoleh bagian dari hasil pekerjaan, sementara yang lain menerima tugas berbahaya untuk melunasi utang atau memenuhi tanggung jawab. Qian melihat bahwa dunia luar bukan tempat tanpa aturan atau ikatan.
 
-**Bab 27 — Tawaran Kedua**  
+**Bab 22 — Tawaran Kedua**  
+
 Shen menawarkan untuk meminta pemimpin Heiyun menebus Qian dari Lingjian. Sebagai gantinya, Qian harus bergabung dan bekerja sampai biaya penebusan atau kewajibannya terpenuhi. Shen tidak menjanjikan pendidikan bela diri. Qian meminta waktu untuk mempertimbangkannya.
 
-**Bab 28 — Dua Bentuk Keterikatan**  
+**Bab 23 — Dua Bentuk Keterikatan**  
+
 Qian membandingkan perbudakan di Lingjian dengan kewajiban Shen kepada Heiyun. Ia memahami keduanya tidak sama: Shen telah bebas dari status kepemilikan dan memiliki kemungkinan untuk pergi setelah memenuhi kewajibannya. Qian mulai menyadari bahwa kemampuan bela diri dan kedudukan akan menentukan seberapa jauh seseorang dapat menentukan nasibnya sendiri.
 
-**Bab 29 — Harga yang Belum Sanggup Dibayar**  
+**Bab 24 — Harga yang Belum Sanggup Dibayar**  
+
 Qian menolak tawaran Shen. Bukan karena Lingjian lebih baik, melainkan karena ia tidak bersedia menukar satu ikatan dengan ikatan lain yang belum dapat ia kendalikan. Ia kembali ke Lingjian sebagai budak, tanpa status baru, pendidikan bela diri, atau hak tambahan. Namun, ia kini memahami bahwa ia harus menemukan jalan untuk memperoleh kemampuan dan pendidikan bela diri agar kelak dapat menentukan nasibnya sendiri.
 
 ## Hasil akhir era
@@ -95,3 +110,4 @@ Qian menolak tawaran Shen. Bukan karena Lingjian lebih baik, melainkan karena ia
 ## Catatan kesinambungan
 
 Rancangan ini disetujui sebagai garis besar Era 2. Setiap pengembangan prosa kelak wajib mempertahankan urutan sebab-akibat, hasil akhir, dan batas perkembangan Qian yang tercantum di sini. Detail mekanisme sengketa dan ketentuan penyelesaian dapat dijabarkan dalam prosa tanpa mengubah keputusan pokok era.
+
