@@ -1,0 +1,209 @@
+# Bab 1 — Harga Sebuah Hari
+
+Pagi di barak budak selalu dimulai sebelum matahari muncul.
+
+Bukan karena para pekerja rajin bangun, melainkan karena orang yang terlambat berdiri akan kehilangan tempat dalam antrean. Di dapur, bubur encer dibagikan sekali sehari sebelum giliran kerja pertama. Panci tidak menunggu siapa pun. Begitu isinya habis, pekerja yang datang belakangan harus menahan perut sampai pembagian berikutnya—jika memang ada.
+
+Chen Qian membuka mata ketika bunyi kentongan pertama memukul udara dingin. Ia tidak langsung bangkit. Selama beberapa tarikan napas, ia mendengarkan suara di sekelilingnya: tikar bergesek, batuk tertahan, seseorang mengumpat pelan karena sikunya terinjak, lalu langkah penjaga yang melewati sisi luar barak.
+
+Langkah itu menjauh.
+
+Baru setelahnya Qian duduk.
+
+Ruangan panjang tersebut dipenuhi bau jerami lembap, kain yang tidak sempat kering, dan tubuh-tubuh yang terlalu lama bekerja. Puluhan orang tidur berdesakan di atas tikar tipis. Sebagian masih memejamkan mata, tetapi tak seorang pun benar-benar kembali tidur. Kentongan kedua akan berbunyi sebentar lagi. Pada saat itu, pengawas mulai menghitung kepala.
+
+Qian melipat tikarnya hingga menjadi gulungan kecil. Gerakannya cepat, tanpa membuang tenaga. Ia mengenakan pakaian kerja yang tergantung di sisi tempat tidurnya: baju kain kasar berwarna kelabu kusam, celana longgar yang sudah beberapa kali ditambal, dan alas kaki dari anyaman serat. Kain di bagian siku lebih gelap karena keringat lama. Di telapak tangannya, kapalan menebal di bawah jari-jari.
+
+Ia mengikat tali pinggang, lalu meraba kantong kain kecil yang dijahit di bagian dalam baju. Kosong, kecuali sepotong tali pendek yang disimpannya untuk mengikat barang. Tidak ada uang di sana. Tidak pernah ada.
+
+Di luar barak, udara menusuk kulit. Kabut tipis masih menggantung di atas halaman pembagian makanan. Para budak membentuk antrean dengan mangkuk kayu masing-masing. Tidak ada percakapan keras. Orang-orang yang tinggal di tempat itu tahu bahwa suara terlalu lantang dapat mengundang perhatian yang tidak mereka inginkan.
+
+Qian berdiri di bagian tengah antrean. Dari sana ia bisa melihat panci, meja pencatatan, dan dua orang penjaga yang berjaga di sisi halaman. Ma Zhen belum datang. Tongkat kayu hitam milik pengawas itu juga belum terlihat.
+
+Seorang pekerja di depan Qian mengangkat mangkuk ketika giliran tiba. Pelayan dapur menuangkan bubur hingga sedikit melewati dasar mangkuk. Pekerja itu menatap isinya, lalu menggeser mangkuk ke depan.
+
+“Sedikit lagi,” katanya.
+
+Pelayan dapur tidak menoleh. “Jatahmu sudah.”
+
+“Biasanya lebih banyak.”
+
+“Kalau tidak mau, minggir.”
+
+Pekerja itu menahan mangkuknya beberapa saat. Di belakangnya, antrean mulai bergerak gelisah. Salah seorang penjaga memiringkan kepala. Pekerja itu akhirnya mundur tanpa mendapat tambahan.
+
+Qian memperhatikan panci.
+
+Permukaannya masih menyisakan bubur, tetapi bagian yang kental telah berkurang. Pelayan dapur mengaduknya sebelum menuangkan jatah berikutnya. Gerakan itu membuat bubur encer di bagian atas turun, sementara gumpalan beras yang lebih berat tertinggal di dasar. Orang yang mendapat giliran lebih awal memperoleh bagian lebih banyak. Orang yang datang belakangan menerima air hangat dengan beberapa butir beras.
+
+Ketika mangkuk Qian diletakkan di meja, ia tidak langsung mengangkatnya.
+
+Pelayan dapur menuangkan bubur. Takaran itu lebih sedikit daripada kemarin. Qian melihat garis bekas bubur pada bagian dalam mangkuknya sendiri, lalu memandang gayung kayu di tangan pelayan. Gayung itu tidak penuh.
+
+“Cukup,” kata pelayan tersebut.
+
+Qian mengangkat mangkuk.
+
+Di meja sebelah, seorang pencatat sedang menandai papan kayu. Setiap nama dicoret setelah jatah diberikan. Qian tidak dapat membaca seluruh tulisan kecil dari tempatnya berdiri, tetapi ia mengenali bentuk tanda untuk jumlah penuh. Pencatat itu membuat tanda yang sama setelah beberapa mangkuk menerima takaran lebih sedikit.
+
+Ia mengingatnya.
+
+Bukan hanya jatahnya yang berkurang. Pekerja di depannya juga menerima lebih sedikit. Dua orang di belakangnya mendapat bagian serupa. Namun, papan catatan tetap menerima tanda yang sama seperti hari-hari ketika panci masih penuh.
+
+Qian membawa mangkuknya menjauh dari meja. Ia tidak menoleh lagi kepada pencatat itu.
+
+Menuduh seseorang tanpa bukti hanya akan membuat orang itu mencari cara untuk membungkam penuduhnya. Bahkan jika ia benar, kebenaran tidak akan mengisi perutnya. Ia pernah melihat seorang budak kehilangan dua hari jatah karena membantah catatan kerja. Setelah itu, tak seorang pun berani menyebut nama pencatat yang sama.
+
+Qian duduk di tepi halaman, di dekat dinding batu yang menahan angin. Ia mengaduk bubur dengan ujung sendok kayu. Airnya terlalu banyak. Ia memakan separuh, lalu berhenti.
+
+Perutnya masih kosong, tetapi ia tahu bahwa menghabiskan semuanya sekarang akan membuat tubuhnya lemas sebelum tengah hari. Ia memiringkan mangkuk, meminum sedikit kuah, lalu menyisakan gumpalan beras yang terkumpul di dasar. Sisa itu dibungkus dengan selembar kain kecil dan disimpan di balik ikat pinggang.
+
+Makanan itu tidak cukup untuk disebut bekal. Namun, beberapa suap pada waktu yang tepat dapat membuat seseorang tetap berdiri.
+
+“Cepat habiskan!”
+
+Suara itu datang dari pintu halaman.
+
+Ma Zhen berjalan masuk dengan tongkat kayu hitam di tangan kanan. Tubuhnya kekar, lehernya tebal, dan hidungnya pernah patah hingga pangkalnya tampak sedikit miring. Ia mengenakan pakaian pengawas yang lebih baik daripada kain kerja para budak, meski ujung jubahnya tetap berdebu. Dua penjaga mengikuti dari belakang.
+
+Orang-orang segera menunduk dan mempercepat makan.
+
+Ma berhenti di depan meja pencatatan. Ia mengambil papan kayu, memeriksa tanda-tandanya, lalu mengetuk permukaannya dengan ujung tongkat.
+
+“Jumlah pembagian sama seperti kemarin?”
+
+Pencatat itu mengangguk. “Sama, Tuan Ma.”
+
+“Jangan sampai ada yang mengaku belum menerima jatah.”
+
+“Sudah dicatat semuanya.”
+
+Ma meletakkan papan itu. Matanya menyapu halaman dan berhenti pada Qian yang sedang membersihkan sisa bubur dari mangkuk.
+
+“Kau.”
+
+Qian berdiri. “Tuan Ma.”
+
+“Kenapa mangkukmu belum bersih?”
+
+“Sudah selesai.”
+
+Ma melirik mangkuk itu. Ada lapisan tipis bubur menempel di sisinya. Qian mengangkatnya sedikit agar terlihat jelas.
+
+“Kalau masih ada makanan, berarti kau belum selesai,” kata Ma.
+
+Qian menundukkan kepala. “Hamba akan membersihkannya.”
+
+Ia mengusap bagian dalam mangkuk dengan dua jari, lalu menjilat sisa bubur yang menempel. Rasa hambar bercampur kayu memenuhi mulutnya. Ma mengawasinya sampai mangkuk itu tampak bersih.
+
+“Jatah diberikan untuk bekerja, bukan untuk disimpan.”
+
+Qian tidak menjawab.
+
+Tongkat Ma mengetuk tanah sekali. “Hari ini kau ikut mengangkut karung dari gudang timur. Jangan lambat. Catatan hasil kemarin masih kurang.”
+
+“Baik, Tuan Ma.”
+
+Ma telah beralih sebelum Qian selesai menunduk.
+
+Qian meletakkan mangkuk di rak pengumpulan. Ia tidak mengeluarkan bungkusan kecil dari balik ikat pinggang. Jika Ma melihatnya, sisa makanan itu dapat dianggap sebagai pelanggaran pembagian. Ia akan kehilangan beberapa suap yang sudah susah payah disisihkan, mungkin juga menerima hukuman karena dianggap menyembunyikan jatah.
+
+Di halaman, orang-orang mulai dipisahkan menurut pekerjaan. Sebagian menuju tempat penimbunan kayu, sebagian membawa alat ke bengkel, dan kelompok Qian diarahkan ke gudang timur. Mereka harus memindahkan karung berisi bahan campuran untuk keperluan dapur dan perlengkapan. Karung-karung itu tidak terlalu besar, tetapi jumlahnya banyak. Setiap orang harus mengangkutnya dari gudang ke tempat penyimpanan di sisi luar kompleks kerja.
+
+Qian memilih karung yang jahitannya masih rapat. Ia mengangkatnya ke bahu dengan gerakan yang telah menjadi kebiasaan. Beratnya menekan tulang selangka. Ia menyesuaikan posisi kain agar beban tidak terus bergesekan pada tempat yang sama, lalu mulai berjalan.
+
+Jalur dari gudang timur melewati halaman sempit, kemudian membelok ke lorong yang mengarah ke pagar luar. Di ujung lorong terdapat gerbang kayu dengan dua penjaga. Gerbang itu bukan pintu utama sekte. Ia hanya memisahkan kawasan kerja dari jalur pengangkutan barang. Namun, dari sana orang dapat melihat jalan batu yang menurun ke kaki bukit.
+
+Qian pernah melihat jalan itu dari kejauhan.
+
+Ia tidak memperlambat langkah ketika melewati lorong. Karung di bahunya cukup berat untuk membuat orang yang mengawasi mengira ia hanya memikirkan pekerjaannya. Namun, matanya bergerak seperlunya.
+
+Penjaga kiri berdiri dekat tiang gerbang. Ia memegang tombak pendek dan lebih sering memandang ke arah halaman daripada ke jalan luar. Penjaga kanan duduk di bangku rendah. Setiap beberapa saat ia bangkit untuk memeriksa tanda pada kereta pengangkut. Gerbang tidak pernah benar-benar tertutup selama barang masih keluar masuk, tetapi setiap pekerja yang melewatinya harus membawa tanda tugas.
+
+Qian memperhatikan kereta yang baru datang. Seorang murid sekte berjalan di sampingnya, menunjukkan keping kayu bertanda cap Lingjian. Penjaga kiri memeriksa cap itu, lalu memberi isyarat agar kereta lewat. Dua pekerja yang mendorong roda tidak menunjukkan tanda masing-masing. Mereka hanya mengikuti kereta dan menundukkan kepala.
+
+Qian terus berjalan.
+
+Di tempat penyimpanan, ia menurunkan karung ke atas tumpukan. Bahunya terasa panas. Ia memutar lengan sekali, kemudian kembali ke gudang untuk mengambil beban berikutnya. Pada perjalanan kedua, ia melewati gerbang yang sama. Seorang budak lain membawa peti kecil. Penjaga kanan menghentikannya, memeriksa papan tugas, lalu menyuruhnya menunggu karena tanda yang dibawanya tidak sesuai dengan daftar pagi itu.
+
+Pekerja tersebut tidak membantah. Ia berdiri di sisi gerbang sambil memeluk petinya sampai seorang pengawas datang dan membenarkan catatan.
+
+Qian menyimpan kejadian itu.
+
+Pada perjalanan ketiga, ia melihat sesuatu yang berbeda. Ketika kereta kosong hendak kembali ke gudang, penjaga kiri berbicara dengan kusir dan membiarkan gerbang terbuka lebih lama. Dua murid melintas tanpa membawa barang. Salah satunya mengangkat tangan sebagai salam; penjaga itu membalas dengan anggukan.
+
+Gerbang tersebut tidak dijaga dengan cara yang sama bagi semua orang.
+
+Menjelang tengah hari, karung-karung telah berpindah ke tempat penyimpanan. Qian mengangkat beban terakhir dengan punggung yang mulai kaku. Ia tidak mengeluh. Keluhan tidak mengurangi berat barang, dan orang yang terlihat lambat biasanya mendapat tambahan pekerjaan.
+
+Saat kelompoknya kembali ke halaman gudang, Ma Zhen sudah menunggu. Tongkat hitamnya bersandar di bahu.
+
+“Jumlahnya?”
+
+Seorang pekerja menjawab, “Semua sudah dipindahkan.”
+
+“Hitungannya?”
+
+“Dua puluh tujuh karung, Tuan Ma.”
+
+Ma memandang tumpukan catatan di tangan pembantu gudang. “Kemarin dua puluh sembilan.”
+
+“Dua karung dikirim ke bengkel sebelum pembagian tugas.”
+
+“Kenapa tidak ada di laporan?”
+
+Pembantu gudang membuka mulut, lalu menutupnya kembali. Ia mencari catatan lain dengan tangan gemetar.
+
+Ma mengetuk papan di telapak tangannya. “Kalau setiap orang punya alasan, pekerjaan tidak akan selesai. Besok kalian mengganti kekurangannya.”
+
+Qian menurunkan pandangan.
+
+Ia tahu dua karung itu memang dibawa ke bengkel. Ia melihatnya ketika baru tiba di gudang. Namun, tidak ada gunanya menyela. Ma tidak sedang mencari jawaban. Ia sedang mencari orang yang bisa dibebani kekurangan.
+
+Pembantu gudang akhirnya menemukan catatan pengiriman. Ma membacanya sekilas, lalu mengembalikan papan itu dengan gerakan kasar.
+
+“Besok tetap datang lebih awal. Aku tidak mau mendengar alasan lagi.”
+
+Kelompok itu dibubarkan. Qian kembali ke sisi halaman untuk mengambil mangkuknya. Bubur siang tidak dibagikan. Mereka hanya diberi air hangat dan waktu singkat untuk duduk sebelum pekerjaan berikutnya dimulai.
+
+Ia duduk di bawah bayang-bayang gudang, mengeluarkan sisa makanan yang disimpan sejak pagi. Kain pembungkusnya sudah lembap oleh keringat. Ia membuka lipatan, memeriksa apakah ada debu yang menempel, lalu memakan gumpalan beras itu sedikit demi sedikit.
+
+Rasanya tidak lebih baik daripada bubur pagi. Namun, ia mengunyah perlahan agar makanan itu bertahan lebih lama.
+
+Di seberang halaman, dua pekerja berbicara dengan suara rendah. Salah satunya mengeluhkan jatah yang semakin kecil. Yang lain menyuruhnya diam. Mereka tidak menyebut Ma, tidak menyebut pencatat, dan tidak menyebut tanda pada papan. Kata-kata mereka berhenti ketika seorang penjaga lewat.
+
+Qian menelan suapan terakhir.
+
+Ia tidak memiliki bukti yang dapat dibawa kepada siapa pun. Ia hanya melihat takaran yang berkurang dan tanda yang tetap sama. Mungkin ada alasan lain yang tidak ia ketahui. Mungkin pencatat hanya menyalin angka yang diberikan. Mungkin Ma memerintahkan pengurangan itu. Apa pun jawabannya, hari ini ia tetap harus bekerja dengan makanan yang lebih sedikit.
+
+Ia membersihkan jari pada kain celana, lalu berdiri ketika kentongan berikutnya berbunyi.
+
+Pekerjaan sore lebih ringan, tetapi berlangsung lebih lama. Qian diminta memilah tali, mengikat beberapa bundel, dan memindahkan peti kecil ke rak. Saat bekerja, ia beberapa kali melihat jalan luar melalui celah pagar. Jalan itu menurun melewati lereng berbatu, lalu menghilang di balik pepohonan. Dari tempatnya berdiri, ia tidak dapat melihat ke mana jalan tersebut berakhir.
+
+Sore itu, gerbang kembali terbuka untuk sebuah kereta. Roda kayunya berderit ketika melewati ambang. Seorang penjaga memeriksa tanda, lalu mengangkat palang. Di belakang kereta, seorang pekerja membawa karung kosong. Ia tidak menoleh ke kiri atau kanan. Langkahnya cepat, seolah takut terlambat mengikuti rombongan.
+
+Qian mengikat bundel terakhir.
+
+Ia tidak pernah mengira gerbang itu mustahil dilewati. Kayunya tidak setebal tembok benteng. Penjaganya juga bukan pendekar yang tidak dapat dikalahkan. Tetapi jalan di baliknya tidak menyediakan makanan, tempat tidur, atau orang yang akan menyembunyikan seorang budak buron. Jika tertangkap, ia akan dikembalikan dengan hukuman yang lebih berat. Jika tidak tertangkap, ia tetap harus menghadapi dunia luar tanpa uang dan tanpa kemampuan untuk melindungi diri.
+
+Sebuah pintu dapat terbuka, tetapi itu belum tentu jalan keluar.
+
+Kentongan penutup hari berbunyi menjelang gelap. Para pekerja mengembalikan alat dan berbaris untuk diperiksa. Qian berdiri di antara mereka, menunggu penjaga menghitung jumlah orang. Ma Zhen datang belakangan, memeriksa papan tugas, lalu menyuruh semua orang kembali ke barak.
+
+“Besok jangan ada yang terlambat,” katanya. “Jatah tidak akan menunggu.”
+
+Orang-orang bergerak tanpa menjawab.
+
+Qian berjalan di belakang kelompok. Bahunya nyeri, telapak tangannya terasa kasar, dan perutnya kembali kosong. Ia menghitung sisa tenaga yang masih dimilikinya, lalu mengingat letak gerbang, kebiasaan kedua penjaga, tanda pada kereta, serta orang yang harus datang untuk mengesahkan perjalanan.
+
+Ia belum mempunyai cara untuk pergi.
+
+Namun, ia mulai mengetahui hal-hal yang perlu dipahami sebelum mencoba.
+
+Di barak, ia menyimpan mangkuk di bawah tikar dan berbaring tanpa melepas pakaian. Besok pagi, antrean akan terbentuk lagi. Panci akan dibuka, gayung akan bergerak, dan papan pencatatan akan menerima tanda yang mungkin sama seperti hari ini.
+
+Satu hari telah berlalu. Jatahnya berkurang, tenaganya terkuras, dan tidak ada yang berubah.
+
+Qian memejamkan mata.
+
+Untuk saat ini, ia hanya perlu memastikan bahwa esok masih menjadi miliknya.
