@@ -1,6 +1,6 @@
 # Bab 2 — Gerbang yang Tidak Bisa Dilewati
 
-**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Kentongan pagi membangunkan barak sebelum langit berubah warna.
 
