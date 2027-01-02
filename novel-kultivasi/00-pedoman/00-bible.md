@@ -26,7 +26,7 @@ Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Lan
 | Panjang bab | 2000–3000 kata per bab |
 | Genre | Tragedi martial arts fantasy, revenge, antihero, cultivation, intrik, dan romance tragis saat Qian dewasa |
 | Nada | Gelap, keras, dan berdarah; kekerasan memiliki sebab-akibat dan konsekuensi |
-| Transisi genre | Wuxia menuju xianxia Saptaloka hanya ketika build-up cerita matang; tanpa patokan bab |
+| Transisi genre | Wuxia menuju xianxia Saptaloka dimulai pada Bab 1500 atau sesudahnya; build-up cerita tetap harus matang |
 | Fase wuxia | Tiongkok klasik fiktif |
 | Fase xianxia | Sanskrit buatan untuk Saptaloka |
 | Dunia atas | Tujuh Langit sebagai rancangan cakrawala dunia; isi dan durasinya mengikuti cerita |
@@ -43,7 +43,7 @@ Dokumen ini menyimpan fondasi, keputusan sementara, dan kesinambungan kerja *Lan
 - Pembagian era dan arc adalah alat bantu pengorganisasian. Rentangnya boleh diperpanjang, dipersingkat, dipecah, digabung, atau disusun ulang jika kebutuhan sebab-akibat dan kematangan cerita menuntutnya.
 - Peristiwa besar tidak boleh terjadi hanya karena roadmap mencapai nomor tertentu. Persiapannya harus terlihat melalui motivasi, informasi, konflik, pilihan, kemampuan, dan konsekuensi yang telah dibangun.
 - Perkembangan kekuatan tidak wajib mengikuti tempo tetap. Qian dapat tertahan, gagal, mundur, mengubah pendekatan, atau berkembang pesat jika penyebabnya meyakinkan dan dampaknya konsisten.
-- Peralihan genre terjadi ketika dunia, skala konflik, kemampuan, misteri, dan perjalanan karakter telah menyediakan landasan yang cukup. Petunjuk xianxia boleh muncul lebih awal, tetapi tidak otomatis berarti genre harus segera berubah.
+- Peralihan genre utama dari wuxia ke xianxia Saptaloka tidak dimulai sebelum Bab 1500; titik mulainya adalah Bab 1500 atau sesudahnya. Dunia, skala konflik, kemampuan, misteri, dan perjalanan karakter tetap harus menyediakan landasan yang matang. Petunjuk, tokoh, atau unsur xianxia boleh muncul lebih awal, tetapi tidak otomatis mengubah genre utama cerita.
 - Novel berakhir ketika konflik utama, misteri yang dijanjikan, perkembangan karakter, dan konsekuensi pilihan tokoh memperoleh penyelesaian yang layak. Tidak ada target bab atau tenggat untuk mencapai ending.
 - Roadmap dan seluruh keputusan cerita adalah alat kerja yang dapat direvisi. Persetujuan sebelumnya tidak membuat suatu bagian kebal evaluasi.
 - Kualitas pengalaman pembaca menjadi ukuran utama: ketegangan, rasa ingin tahu, emosi, aksi, perkembangan karakter, kejelasan sebab-akibat, dan konsekuensi.
