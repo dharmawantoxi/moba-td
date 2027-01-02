@@ -15,7 +15,7 @@ Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Era 1 (Bab 1–12) t
 
 - `00-pedoman/` — Bible, karakter, sistem, dan aturan.
 - `01-roadmap/` — indeks dan dokumen terpisah untuk setiap era.
-- `03-naskah/` — tempat menyimpan draf prosa baru; penulisan dilakukan bertahap per era yang telah memenuhi syarat.
+- `03-naskah/` — tempat menyimpan prosa, baik draf yang menunggu evaluasi maupun bab final yang telah disetujui; penulisan dilakukan bertahap per era yang telah memenuhi syarat.
 
 ## Status kerja
 
