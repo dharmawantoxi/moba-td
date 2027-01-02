@@ -35,7 +35,7 @@ Dokumen Era 1–6 di bawah tetap menjadi sumber detail cerita, keputusan kanon, 
 | 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 33–41. |
 | 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 42–50. |
 | 6 | Harga Sebuah Kepercayaan | [Era 6](./era-06-harga-sebuah-kepercayaan.md) | Rancangan dan isi era disetujui; pembagian bab direvisi menjadi Bab 51–62. |
-| 7 | Nadi yang Tak Terbaca | [Struktur Revisi Era 7](./struktur-revisi-era-01-07.md#era-7--nadi-yang-tak-terbaca) | Struktur dan garis besar Bab 63–67 disetujui; dokumen era tersendiri belum dibuat. |
+| 7 | Nadi yang Tak Terbaca | [Era 7](./era-07-nadi-yang-tak-terbaca.md) | Struktur dan garis besar Bab 63–67 disetujui; dokumen era tersedia. |
 
 ## Pedoman dan catatan kesinambungan
 
@@ -52,4 +52,4 @@ Dokumen Era 1–6 di bawah tetap menjadi sumber detail cerita, keputusan kanon, 
 
 ## Tahap berikutnya
 
-Struktur pembagian dan penomoran Era 1–7 telah disetujui dan dicatat dalam dokumen Struktur Revisi. Tahap selanjutnya adalah menyelaraskan dokumen Era 1–6 dengan pembagian baru, membuat dokumen Era 7 tersendiri, lalu memeriksa semua rujukan silang dan pedoman agar tidak ada sisa nomor lama atau pertentangan status. Prosa belum dimulai.
+Struktur pembagian dan penomoran Era 1–7 telah disetujui dan dicatat dalam dokumen Struktur Revisi. Tahap selanjutnya adalah menyelaraskan dokumen Era 1–6 dengan pembagian baru, memeriksa semua rujukan silang dan pedoman agar tidak ada sisa nomor lama atau pertentangan status. Prosa belum dimulai.
