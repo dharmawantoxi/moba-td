@@ -148,7 +148,7 @@ Ia tidak tahu siapa yang meninggalkan jejak itu atau kapan tanah tersebut terinj
 
 Penjaga menunjuk Qian dan budak berbekas luka di dagu. Keduanya mengambil perlengkapan ringan dan berjalan ke depan. Para murid tetap berada beberapa langkah di belakang, sementara budak lain menunggu dengan peti-peti yang belum dibawa.
 
-Qian melewati tanda batu. Jalan di depannya semakin sempit. Ia menurunkan pandangan untuk memastikan tempat kakinya berpijak, lalu melihat beberapa jejak lain di tanah lembap dan kerikil yang bergeser di dekat sisi lereng. Ia belum mengetahui apa arti tanda-tanda itu.
+Qian melewati tanda batu. Jalan di depannya semakin sempit. Ia menurunkan pandangan untuk memastikan tempat kakinya berpijak, lalu melihat beberapa jejak lain di tanah lembap dan kerikil yang bergeser di dekat sisi lereng. Ketika ia memindahkan beban ke kaki depan, lapisan kerikil di bawah sandal itu bergerak. Peti alat di tangannya tertarik ke samping. Qian segera merendahkan tubuh dan menahan peti dekat pahanya sampai kedua kakinya kembali mendapat pijakan. Beberapa pasak di dalam peti beradu. Ia menunggu sebentar, lalu melanjutkan langkah dengan jarak yang lebih pendek. Ia belum mengetahui apa arti tanda-tanda di tanah itu.
 
 “Teruskan sampai tikungan,” kata penjaga dari belakang.
 
