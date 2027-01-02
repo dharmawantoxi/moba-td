@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–14 telah disetujui pengguna; Bab 15 Era 2 menjadi bab berikutnya.**
+Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–14 telah disetujui pengguna; Bab 15 Era 2 telah ditulis sebagai draf dan menunggu evaluasi.**
 
 ## Dokumen utama
 
@@ -22,7 +22,7 @@ Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–14 telah dis
 - Seluruh prosa lama telah dihapus; tidak ada naskah lama yang menjadi kanon otomatis.
 - Rancangan era dan garis besar bab Era 1–7 telah disetujui dan tercatat dalam indeks roadmap, dengan rentang Bab 1–67.
 - Bab 1–12 Era 1 telah final dan disetujui pengguna.
-- Era 2 telah memasuki tahap prosa: Bab 13 — **Kota yang Tidak Mengenal Lingjian** dan Bab 14 — **Orang yang Pernah Menjadi Budak** telah final dan disetujui pengguna. Bab 15 menjadi bab berikutnya.
+- Era 2 telah memasuki tahap prosa: Bab 13 — **Kota yang Tidak Mengenal Lingjian** dan Bab 14 — **Orang yang Pernah Menjadi Budak** telah final dan disetujui pengguna. Bab 15 telah ditulis sebagai draf dan menunggu evaluasi pengguna.
 - Perencanaan era setelah Era 7 tetap terbuka dan berjalan paralel; hal itu tidak menghalangi penulisan era yang telah siap.
 - Draf setiap bab harus diperiksa dan disetujui secara terpisah. Persetujuan roadmap bukan persetujuan otomatis atas prosa.
 - Tidak ada target jumlah bab keseluruhan, jumlah era, atau jadwal tetap untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
