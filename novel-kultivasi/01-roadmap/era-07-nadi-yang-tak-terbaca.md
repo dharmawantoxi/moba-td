@@ -2,7 +2,7 @@
 
 **Status: Struktur era dan garis besar Bab 63–67 disetujui pengguna.**  
 **Tahap: Roadmap per bab; prosa belum dimulai.**  
-**Acuan penomoran:** [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md).
+**Acuan penomoran:** pembagian Bab 63–67 yang tercantum dalam dokumen Era 7 ini.
 
 ## Identitas era
 
