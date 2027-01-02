@@ -148,10 +148,12 @@ Ia tidak tahu siapa yang meninggalkan jejak itu atau kapan tanah tersebut terinj
 
 Penjaga menunjuk Qian dan budak berbekas luka di dagu. Keduanya mengambil perlengkapan ringan dan berjalan ke depan. Para murid tetap berada beberapa langkah di belakang, sementara budak lain menunggu dengan peti-peti yang belum dibawa.
 
+Qian sempat menoleh. Para murid berada di belakang garis mereka, dengan pedang masih tergantung di pinggang. Mereka dapat mengawasi kedua budak itu, tetapi tidak ada yang diperintahkan berjalan lebih dahulu untuk memeriksa tikungan. Jika sesuatu menghadang di depan, Qian dan budak di sampingnya yang akan menemukannya lebih dulu. Ia kembali menghadap jalan.
+
 Qian melewati tanda batu. Jalan di depannya semakin sempit. Ia menurunkan pandangan untuk memastikan tempat kakinya berpijak, lalu melihat beberapa jejak lain di tanah lembap dan kerikil yang bergeser di dekat sisi lereng. Ketika ia memindahkan beban ke kaki depan, lapisan kerikil di bawah sandal itu bergerak. Peti alat di tangannya tertarik ke samping. Qian segera merendahkan tubuh dan menahan peti dekat pahanya sampai kedua kakinya kembali mendapat pijakan. Beberapa pasak di dalam peti beradu. Ia menunggu sebentar, lalu melanjutkan langkah dengan jarak yang lebih pendek. Ia belum mengetahui apa arti tanda-tanda di tanah itu.
 
 “Teruskan sampai tikungan,” kata penjaga dari belakang.
 
 Qian melangkah maju. Di belakangnya, para murid mulai bergerak membawa perlengkapan mereka sendiri. Kelompok itu memasuki jalur yang belum mereka periksa seluruhnya. Qian tetap berada paling depan bersama budak lainnya, tanpa senjata dan tanpa hak untuk menentukan apakah jalan tersebut aman.
 
-Di hadapannya, tikungan menutup pandangan ke bagian jalur berikutnya. Ia mengencangkan pegangan pada alat gali dan melanjutkan langkah sesuai perintah.
+Di hadapannya, tikungan menutup pandangan ke bagian jalur berikutnya. Jejak-jejak di tanah lembap berlanjut ke balik batu, menuju bagian yang belum terlihat. Qian tidak tahu apa yang menunggu di sana. Ia hanya tahu bahwa dirinya diperintahkan untuk menemukannya lebih dahulu, sementara orang-orang bersenjata tetap berada di belakang. Ia mengencangkan pegangan pada alat gali, lalu melangkah melewati tikungan.
