@@ -1,7 +1,7 @@
 # Era 2 — Harga Sebuah Kebebasan
 
 **Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
-**Tahap: Roadmap per bab. Belum memasuki penulisan prosa.**
+**Tahap: Persiapan penulisan prosa; audit transisi dari penutup Era 1 harus diterapkan pada pembukaan Bab 13.**
 
 ## Identitas era
 
@@ -11,14 +11,14 @@ Pertanyaan utama era: **apakah berpindah dari satu ikatan ke ikatan lain merupak
 
 ## Keadaan awal dan akhir Qian
 
-- **Awal:** Qian masih budak Lingjian dan ditempatkan dalam rombongan yang berangkat ke Kota Shuanghe. Ia belum memperoleh pendidikan bela diri resmi.
+- **Awal:** Setelah penugasan berisiko di jalur barat pada penutup Era 1 selesai, Qian kembali ke Lingjian. Ia tetap budak dan masih tercatat sebagai tenaga yang dapat dialokasikan untuk tugas berisiko. Ketika Balai Urusan Dalam membutuhkan tenaga bagi rombongan ke Kota Shuanghe, Qian kembali ditempatkan sebagai pembawa barang dan pelayan. Ia belum memperoleh pendidikan bela diri resmi.
 - **Akhir:** Qian tetap menjadi budak Lingjian. Ia menolak tawaran Shen Kuo untuk ditebus melalui Kelompok Pengawal Heiyun karena tidak ingin menukar satu keterikatan dengan ikatan lain yang belum dapat ia kendalikan. Namun, pandangannya tentang Jianghu dan harga kebebasan telah berubah.
 
 ## Tokoh dan kelompok penting
 
 - **Qian:** tetap berorientasi pada kelangsungan hidup dan kebebasan. Ia mengamati kehidupan di luar Lingjian, tetapi tidak menjadi penyelamat, petarung utama, atau murid Shen.
 - **Shen Kuo:** mantan budak Lingjian yang kontrak kepemilikannya ditebus oleh pemimpin Kelompok Pengawal Heiyun. Ia kini memiliki kewajiban pelayanan kepada kelompok tersebut. Ia bukan mentor atau penyelamat tanpa pamrih bagi Qian.
-- **Fang Jichuan:** murid dalam Lingjian yang memimpin rombongan dan mengupayakan penyelesaian sengketa.
+- **Fang Jichuan:** murid luar senior Lingjian yang memimpin rombongan dan mengupayakan penyelesaian sengketa. Kedudukan ini mengikuti profil tokoh dan pengenalan Fang dalam Bab 4 Era 1.
 - **Kelompok Pengawal Heiyun:** kelompok Jianghu di luar Lingjian dengan struktur, kepentingan, dan kewajiban internal sendiri.
 
 ## Garis besar bab
@@ -29,7 +29,9 @@ Pertanyaan utama era: **apakah berpindah dari satu ikatan ke ikatan lain merupak
 
 **Materi dari bab lama 16 — Rombongan dari Balai Urusan Dalam**
 
-Qian ditugaskan sebagai pembawa barang dan pelayan dalam rombongan Lingjian yang dipimpin murid dalam Fang Jichuan menuju Kota Shuanghe. Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
+Bab 13 harus membuka dengan jembatan waktu dan sebab-akibat yang ringkas: penugasan jalur barat dari akhir Era 1 telah selesai, Qian kembali ke Lingjian, lalu Balai Urusan Dalam mengalokasikannya lagi dari Daftar Budak Tugas Berisiko untuk kebutuhan tenaga rombongan. Jangan mengubah penugasan awal Bab 12 menjadi konflik besar baru atau memberi Qian kebebasan memilih penempatan.
+
+Qian ditugaskan sebagai pembawa barang dan pelayan dalam rombongan Lingjian yang dipimpin murid luar senior Fang Jichuan menuju Kota Shuanghe. Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
 
 **Materi dari bab lama 17 — Kota yang Tidak Mengenal Lingjian**
 
