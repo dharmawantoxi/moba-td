@@ -154,7 +154,7 @@ Pengawas barang Lingjian memanggil dari pintu utama. Lelaki itu memegang daftar 
 
 Qian menundukkan kepala singkat kepada Shen dari kejauhan, lalu berjalan kembali ke bangunan utama.
 
-“Kau terlalu lama,” kata pengawas.
+“Kamu terlalu lama,” kata pengawas.
 
 “Cangkir pecah. Tangan saya terluka dan harus dibersihkan.”
 
