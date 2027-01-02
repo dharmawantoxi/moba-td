@@ -19,7 +19,8 @@ Pertanyaan utama era: **apakah berpindah dari satu ikatan ke ikatan lain merupak
 - **Qian:** tetap berorientasi pada kelangsungan hidup dan kebebasan. Ia mengamati kehidupan di luar Lingjian, tetapi tidak menjadi penyelamat, petarung utama, atau murid Shen.
 - **Shen Kuo:** mantan budak Lingjian yang kontrak kepemilikannya ditebus oleh pemimpin Kelompok Pengawal Heiyun. Ia kini memiliki kewajiban pelayanan kepada kelompok tersebut. Ia bukan mentor atau penyelamat tanpa pamrih bagi Qian.
 - **Fang Jichuan:** murid luar senior Lingjian yang memimpin rombongan dan mengupayakan penyelesaian sengketa. Kedudukan ini mengikuti profil tokoh dan pengenalan Fang dalam Bab 4 Era 1.
-- **Kelompok Pengawal Heiyun:** kelompok Jianghu di luar Lingjian dengan struktur, kepentingan, dan kewajiban internal sendiri.
+- **Kelompok Pengawal Heiyun:** organisasi pengawal Jianghu independen, bukan sekte bela diri atau rombongan tentara bayaran tanpa ikatan tetap. Heiyun menerima kontrak pengawalan pedagang, kereta barang, rombongan perjalanan, dan pengamanan jalur perdagangan antarkota. Strukturnya terdiri atas pemimpin kelompok, pengurus kontrak dan perbekalan, kepala rombongan, anggota pengawal, serta anggota yang menjalani kewajiban pelayanan. Penghasilan berasal dari pembayaran kontrak, pembagian hasil pekerjaan, dan kesepakatan perlindungan. Kedudukannya tidak setingkat sekte besar, tetapi jaringan dagang, hubungan antarkelompok, pengalaman, dan reputasinya membuatnya diperhitungkan. Kepercayaan anggota dan pihak pengguna jasa merupakan modal penting; sengketa yang merusak hak anggota atau kedudukan organisasi dapat mengganggu kemampuan Heiyun memperoleh kontrak dan menjaga anggotanya.
+- **Kepentingan Heiyun dalam sengketa:** tanda pedang yang dibawa Shen bukan pusaka bela diri atau benda peningkat tenaga dalam. Tanda itu merupakan tanda kewenangan Lingjian yang dapat memberi hak terbatas untuk melintas pada jalur/tempat tertentu di bawah kewenangan sekte, memperoleh perlindungan sementara dalam jangkauan Lingjian, serta meminta bantuan dasar saat darurat sesuai kemampuan dan aturan setempat. Hak itu tidak mutlak, tidak berlaku di semua tempat, dan tidak memberi kuasa memerintah anggota Lingjian. Hak lintas dan perlindungan tersebut bernilai praktis bagi organisasi pengawal yang menjalankan kontrak lintas wilayah. Heiyun juga berkepentingan menjaga kepercayaan anggota dan memastikan kekuatan yang lebih besar tidak mencabut hak yang pernah diberikan kepada anggota Heiyun secara sepihak tanpa pemeriksaan. Rincian otorisasi, pengakuan, dan batas pelaksanaan hak harus diperlihatkan secara jelas dalam prosa sebelum menjadi dasar keputusan.
 
 ## Garis besar bab
 
@@ -60,7 +61,7 @@ Qian bertemu Shen Kuo. Shen mengenali tanda budak Lingjian pada Qian dan menceri
 
 **Bab 15 — Tanda Pedang yang Diperselisihkan**  
 
-Sengketa dibuka secara resmi. Shen menyatakan tanda pedang itu diberikan seorang murid Lingjian sebagai pengakuan atas jasanya. Lingjian menyatakan tanda tersebut tetap merupakan milik sekte dan seharusnya dikembalikan. Kedua pihak tidak memiliki bukti yang langsung menutup perkara.
+Sengketa dibuka secara resmi. Sebelum tuntutan kedua pihak dipertentangkan, pembaca harus memahami fungsi tanda pedang: tanda itu membawa hak lintas terbatas, perlindungan sementara, dan permintaan bantuan dasar dalam wilayah atau tempat di bawah kewenangan Lingjian. Hak tersebut bernilai praktis bagi Heiyun yang menjalankan kontrak pengawalan melalui berbagai wilayah. Shen menyatakan seorang murid Lingjian memberikan tanda itu sebagai pengakuan atas pekerjaan yang telah ia selesaikan. Lingjian mempertanyakan kewenangan murid tersebut untuk menyerahkan tanda beserta hak yang melekat padanya. Persoalan mencakup keabsahan pemberian, batas hak pemegang, dan tanggung jawab Lingjian; bukan sekadar siapa memiliki benda logam. Kedua pihak belum memiliki bukti yang langsung menutup perkara.
 
 ### Bagian II — Tawaran Kebebasan
 
@@ -72,11 +73,11 @@ Shen menjelaskan bahwa ada pihak di luar Lingjian yang bersedia menebus budak ap
 
 **Materi dari bab lama 21 — Kepentingan di Balik Sengketa**
 
-Kepentingan kedua pihak menjadi lebih jelas. Heiyun ingin pengakuan terhadap Shen dan menjaga kedudukan kelompoknya; Lingjian ingin melindungi nama sekte serta mencegah sengketa berkembang menjadi tanggung jawab yang lebih besar bagi murid yang menyerahkan tanda itu. Fang Jichuan berusaha mencari penyelesaian.
+Kepentingan kedua pihak harus dijelaskan melalui informasi dan tindakan yang konkret. Heiyun berkepentingan mempertahankan hak praktis yang dibawa tanda itu bagi pekerjaan pengawalan, melindungi kepercayaan anggota, dan mencegah kekuatan yang lebih besar membatalkan hak anggota secara sepihak. Lingjian berkepentingan menjaga kewenangan penerbitan tanda, membatasi hak yang dapat diberikan murid, serta menghindari tanggung jawab atas penggunaan tanda yang mungkin diserahkan tanpa wewenang. Fang Jichuan berusaha mencari penyelesaian yang tidak mengakui tuntutan tanpa dasar maupun memperbesar sengketa.
 
 **Bab 17 — Harga Sebuah Pengakuan**  
 
-Perundingan gagal. Lingjian menawarkan agar Shen mengembalikan tanda pedang dan menerima kompensasi, tetapi Heiyun menolak karena tawaran itu seolah menganggap Shen mengambil sesuatu yang bukan haknya. Bagi Shen, tanda itu merupakan pengakuan bahwa pengabdiannya dahulu pernah berarti.
+Perundingan gagal. Lingjian menawarkan agar Shen mengembalikan tanda pedang dan menerima kompensasi, tetapi Heiyun menolak karena tawaran itu tidak menjawab hak praktis yang telah diberikan, keabsahan tindakan murid yang menyerahkannya, maupun dampak pencabutan sepihak terhadap kepercayaan anggota dan kedudukan Heiyun. Bagi Shen, tanda itu juga merupakan bukti bahwa pekerjaan yang dilakukannya dahulu diakui; ia tidak ingin diperlakukan seolah memperoleh atau menahan tanda itu tanpa dasar.
 
 **Bab 18 — Pertaruhan di Halaman Pertemuan**  
 
