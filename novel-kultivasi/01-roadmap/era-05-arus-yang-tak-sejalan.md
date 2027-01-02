@@ -1,10 +1,7 @@
 # Era 5 — Arus yang Tak Sejalan
 
-> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
-
-
-**Rentang bab:** 54–63  
-**Jumlah bab:** 10  
+**Rentang bab:** 42–50  
+**Jumlah bab:** 9  
 **Status:** Rancangan era dan seluruh garis besar bab disetujui.
 
 ## Fungsi era
@@ -39,34 +36,46 @@ Konflik utama adalah ketidakcocokan metode kultivasi Lingjian dengan tubuh Qian.
 
 ## Garis besar bab
 
-### Bab 54 — Ruang yang Tidak Sama
+### Bab 42 — Ruang yang Tidak Sama
+
 Qian memulai kehidupan sebagai murid luar dan memperoleh akses pada fasilitas serta pendidikan resmi. Namun, ia segera melihat bahwa perubahan status tidak menghapus ketimpangan: murid lain memiliki dasar, sumber daya, dan pengalaman yang jauh lebih baik. Ia harus memahami posisi barunya tanpa menganggap kesempatan yang didapat sebagai jaminan keberhasilan.
 
-### Bab 55 — Pijakan Sebelum Bilah
+### Bab 43 — Pijakan Sebelum Bilah
+
 Han Zhenyu memulai pengajaran pedang dengan menekankan pijakan, perpindahan berat, kerja pinggang dan bahu, serta lintasan bilah. Qian harus mengoreksi kebiasaan gerak yang terbentuk dari pengalaman sebelumnya. Pengamatan membantunya mengenali beberapa kesalahan, tetapi tubuhnya belum terbiasa menjalankan koreksi secara konsisten. Bab ini membangun dasar formal, bukan ujian atau kemenangan.
 
-### Bab 56 — Pola Napas Lingjian
+### Bab 44 — Pola Napas Lingjian
+
 Qian diperkenalkan pada metode kultivasi standar Lingjian, **Qingfeng Xinfa (清锋心法), Metode Hati Bilah Jernih**. Metode ini mengajarkan pengaturan napas, kestabilan sirkulasi, dan penyaluran qi yang terukur untuk mendukung ketepatan ilmu pedang Lingjian. Qian dapat mengikuti penjelasan dan urutan dasarnya, tetapi ketika mencoba menjalankan sirkulasi, aliran tenaga terasa berat dan tidak teratur. Ia belum mengetahui sebabnya dan tidak memiliki dasar untuk mendiagnosis keadaan tersebut. Ketidakcocokan muncul sebagai pengalaman yang membingungkan, bukan sebagai pengungkapan rahasia.
 
-### Bab 57 — Pertukaran di Halaman Latihan
+### Bab 45 — Pertukaran di Halaman Latihan
+
 Dalam latihan sehari-hari, Qian dan Tang Mu saling memberi bantuan praktis. Tang menjelaskan sebagian kebiasaan dan aturan tidak tertulis di antara murid luar, sedangkan Qian membantu Tang menyadari kesalahan pada pijakan. Pertukaran ini memperlihatkan hubungan yang tumbuh dari kepentingan dan manfaat timbal balik, bukan persahabatan tanpa batas.
 
-### Bab 58 — Orang yang Sudah Berlari Lebih Dulu
+### Bab 46 — Orang yang Sudah Berlari Lebih Dulu
+
 Qian melihat perbedaan nyata antara dirinya dan Xu Cheng. Dasar pedang Xu lebih matang karena pengalaman serta sumber daya yang telah dimilikinya sebelum masuk ke lingkungan murid luar. Perbandingan itu memaksa Qian mengakui jarak kemampuan yang tidak dapat ditutup hanya dengan ketekunan sesaat. Xu tidak perlu merendahkan atau mencelakainya untuk menjadi lawan pembanding yang berarti.
 
-### Bab 59 — Sirkulasi yang Tersendat
+### Bab 47 — Sirkulasi yang Tersendat
+
+**Materi dari bab lama 59 — Sirkulasi yang Tersendat**
+
 Qian mengulang metode kultivasi Lingjian secara pribadi karena takut tertinggal. Ketika tekanan dan ketidakteraturan aliran meningkat, ia memilih berhenti sebelum keadaan memburuk. Ia menyembunyikan kesulitannya dari pengajar karena khawatir aksesnya pada pendidikan akan dibatasi. Keputusan itu memperlihatkan sifat waspada dan kepentingan bertahan hidupnya, sekaligus menambah risiko karena ia tidak mencari bantuan.
 
-### Bab 60 — Koreksi Han Zhenyu
+**Materi dari bab lama 60 — Koreksi Han Zhenyu**
+
 Han menyadari bahwa Qian mengubah pola napas ketika menjalankan metode. Ia menegur dan memintanya kembali mengikuti urutan standar. Han mengira persoalannya terletak pada koordinasi dan kurangnya pengalaman, bukan pada struktur tubuh Qian. Qian tidak mampu menjelaskan masalahnya dengan tepat dan harus memilih antara mengungkap kesulitan yang belum ia pahami atau mengikuti instruksi yang terasa berbahaya baginya.
 
-### Bab 61 — Tiga Orang, Satu Garis
+### Bab 48 — Tiga Orang, Satu Garis
+
 Latihan kelompok menuntut para murid menyelaraskan gerakan pedang dan napas. Qian berusaha tidak memaksakan sirkulasi yang membuat tubuhnya tidak nyaman, tetapi keputusan itu mengganggu keseragaman gerak kelompok. Kegagalan tersebut menimbulkan akibat sosial dan memperlihatkan bahwa strategi menjaga diri dapat berbenturan dengan tuntutan latihan bersama.
 
-### Bab 62 — Jarak yang Tidak Dapat Dipaksakan
+### Bab 49 — Jarak yang Tidak Dapat Dipaksakan
+
 Dalam latihan berpasangan yang terkendali, Qian berhadapan dengan Xu Cheng. Qian mampu membaca sebagian gerakan lawan, tetapi pemahaman itu tidak cukup untuk mengatasi perbedaan dasar, ketepatan, dan pengalaman. Ia berhenti memaksakan sirkulasi dan mengandalkan pijakan serta mekanika pedang yang telah dipelajari. Qian tetap kalah dan mengalami cedera ringan, tetapi menghindari akibat yang lebih serius.
 
-### Bab 63 — Arus yang Tak Sejalan
+### Bab 50 — Arus yang Tak Sejalan
+
 Han membatasi latihan sirkulasi Qian sampai ia mampu menyelesaikan dasar metode di bawah pengawasan. Qian tetap menjadi murid luar dan memiliki dasar pedang awal yang nyata, tetapi belum mampu menjalankan sirkulasi standar secara stabil. Ia mulai mempertanyakan apakah metode Lingjian dapat menjadi jalan yang sesuai baginya, tanpa mengetahui penyebab ketidakcocokan atau memiliki jawaban untuk mengatasinya.
 
 ## Keadaan akhir
@@ -90,3 +99,4 @@ Han membatasi latihan sirkulasi Qian sampai ia mampu menyelesaikan dasar metode 
 - Hindari mengulang pola perundungan, ujian masuk, atau rangkaian latihan dasar tanpa fungsi dramatik baru.
 - Pertarungan harus tetap mudah divisualisasikan dan memiliki konsekuensi yang terasa.
 - Nama resmi metode kultivasi Lingjian telah dikunci sebagai Qingfeng Xinfa (清锋心法). Arah hubungan jangka panjang Tang Mu dan Xu Cheng juga telah dikunci sebagaimana dijelaskan pada bagian tokoh. Tingkat kultivasi Qian, sumber pertama yang kelak membantu Qian memahami ketidakcocokan, serta waktu dan cara petunjuk Meridian Tiga Arus berkembang tetap terbuka untuk era berikutnya.
+
