@@ -2,31 +2,37 @@
 
 **Status: DRAF — BELUM DISETUJUI.**
 
-“Roda kanan masih menahan,” kata Deng.
+Pagi itu, halaman samping Balai Pengajaran telah dipenuhi murid dan pengajar. Barisan bangku kayu disusun menghadap sasaran latihan. Beberapa murid luar berdiri di dekat serambi, sedangkan para pengajar menempati bagian depan. Di tengah halaman, rangka sasaran bergerak telah dipasang pada jalur pemandunya.
 
-Ia baru saja menguji dudukan sasaran dengan menariknya dari sisi rangka. Gerakannya tidak jauh, tetapi cukup untuk membuat roda pemandu kanan berhenti sesaat sebelum berputar lagi. Qian memegang tali pengendali di dekat pengait. Serat yang berjumbai tampak jelas ketika tali menegang.
+Qian datang bersama para pekerja sebelum kentongan kedua. Ia menerima tali pengendali dari pengawas perlengkapan dan diminta berdiri di sisi kiri rangka. Tiga pekerja lain menempati posisi di sepanjang jalur. Dua orang mengatur tarikan tali, sementara seorang lagi bertugas menjaga pemberat agar tidak bergeser.
 
-“Coba sekali lagi,” perintah pengawas perlengkapan.
-
-Deng menatapnya. “Kalau diberi beban dan ditarik cepat, dudukan bisa menyimpang.”
-
-“Rangka sudah dipasang sesuai jadwal. Murid-murid sudah berkumpul.” Pengawas menunjuk jalur sasaran. “Kalian jalankan sesuai aba-aba. Jangan mengubah posisi sendiri.”
-
-Deng tidak segera menjauh. Ia memeriksa roda itu sekali lagi, lalu menoleh kepada Qian.
+Deng Shun berada di luar barisan operator. Ia ditugaskan mengumpulkan perkakas dan memastikan tidak ada barang tertinggal di dekat halaman. Lutut kanannya membuatnya tidak ditempatkan untuk menarik tali. Namun, sebelum Qian mengambil posisi, Deng sempat memandang bagian tali dekat simpul.
 
 “Jangan melilitkan tali ke pergelangan tangan,” katanya pelan. “Kalau rangka bergerak tidak terkendali, lepaskan.”
 
-Pengawas memanggil para pekerja ke tempat masing-masing. Deng ditugaskan mengumpulkan perkakas dan memastikan tidak ada barang tertinggal di dekat halaman; lutut kanannya membuatnya tidak ditempatkan sebagai operator. Qian dan tiga pekerja lain tetap berada di sepanjang jalur. Dua orang mengatur tarikan tali, seorang menjaga pemberat, dan Qian memegang tali pengendali di sisi kiri.
+Qian mengangguk.
 
-Murid dan pengajar telah memenuhi bangku serta serambi. Mereka datang untuk menyaksikan demonstrasi ilmu pedang, bukan untuk memeriksa rangka yang membawa sasaran kayu melintasi halaman.
+Deng tidak mengulang peringatannya. Ia berjalan ke sisi gudang dan meletakkan kotak perkakas di dekat dinding.
 
-Pengawas menunjuk garis kapur di tanah.
+Pengawas perlengkapan memeriksa posisi para pekerja. Ia menunjuk tanda kapur di tanah.
 
 “Kalian tetap di belakang garis ini saat sasaran bergerak. Tarik ketika aba-aba diberikan. Jangan mengubah arah sendiri.”
 
-Garis itu hanya berjarak beberapa langkah dari jalur rangka. Tiang penyangga berdiri dekat tempat Qian memegang tali. Jika dudukan keluar dari lintasan, ruang untuk menghindar hampir tidak ada.
+Qian melihat garis itu. Jaraknya hanya beberapa langkah dari jalur rangka. Di sisi kiri, tiang penyangga berdiri dekat tempatnya memegang tali. Bila dudukan bergerak keluar jalur, ruang untuk menghindar sangat sempit.
 
-Qian memeriksa simpul pengikat sekali lagi. Bagian yang berjumbai masih berada dekat pengait. Beberapa serat di sekitarnya telah diikat ulang, tetapi bagian yang menipis tidak berubah. Tali cadangan yang terlalu pendek untuk rangka itu telah dibawa kembali ke gudang.
+Ia memeriksa simpul pengikat. Serat yang berjumbai masih berada di dekat pengait. Beberapa bagian telah diikat ulang, tetapi bagian yang menipis tidak berubah. Tali cadangan yang tidak sesuai panjangnya sudah dibawa kembali ke gudang.
+
+“Siapkan posisi,” kata pengawas.
+
+Para pekerja menarik tali sedikit demi sedikit. Dudukan sasaran bergerak maju. Roda pemandu di sisi kanan berputar, tetapi tersendat ketika dudukan mendekati ujung jalur. Tarikan berikutnya membuat roda bergerak lagi. Bunyi gesekan terdengar dari porosnya.
+
+Qian menoleh kepada pengawas.
+
+“Rodanya masih macet.”
+
+“Tarik sesuai aba-aba,” jawab pengawas. “Jangan mengubah posisi.”
+
+Qian mengendurkan tali. Ia tidak menarik lebih jauh sampai aba-aba berikutnya.
 
 Di bagian depan halaman, seorang pengajar naik ke panggung pendek. Ia menjelaskan bahwa demonstrasi hari itu akan memperlihatkan ketepatan tebasan terhadap sasaran bergerak. Para murid diminta memperhatikan pijakan, arah bilah, dan saat tenaga dilepaskan. Tidak ada penjelasan mengenai keadaan rangka atau para pekerja yang mengoperasikannya.
 
