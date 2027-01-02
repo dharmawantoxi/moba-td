@@ -17,7 +17,7 @@ Era ini tidak menceritakan reformasi Lingjian dan tidak membebaskan Qian. Ia mem
 
 Era pembuka harus mencapai lima hal:
 
-1. Membuat pembaca merasakan kehidupan budak Lingjian melalui tindakan, kekurangan, ancaman, dan keputusan sehari-hari—bukan paparan sejarah sekte.
+1. Memperkenalkan dunia wuxia dan memberi orientasi yang jelas tentang Sekte Lingjian, kedudukannya di Zhongyuan, serta susunan kekuasaannya. Pengenalan hadir melalui lingkungan, pengamatan, percakapan, dan pengalaman Qian; hindari paparan sejarah yang memutus alur. Pembaca harus memahami sejak awal bahwa barak, halaman kerja, dan gerbang dalam pembukaan berada di lingkungan Sekte Lingjian.
 2. Menanamkan kebencian Qian kepada Lingjian melalui perlakuan yang dialaminya, bukan tragedi keluarga atau dendam warisan.
 3. Memperlihatkan bakat pengamatan sebagai cara Qian membaca dunia, sekaligus menunjukkan jurang antara memahami gerakan dan mampu melakukannya.
 4. Menguji sifat antihero Qian melalui pilihan yang melindungi dirinya tetapi menimbulkan harga bagi Deng.
@@ -57,7 +57,8 @@ Konflik bergerak melalui perubahan nyata: jatah berkurang, pekerjaan bertambah, 
 ### Rasa dan ritme
 
 - Pembaca harus merasa bahwa Qian hidup di tempat yang keras, tetapi bukan dunia yang berhenti bergerak ketika ia tidak melihatnya.
-- Adegan pembuka langsung menempatkan Qian dalam masalah konkret. Riwayat hidupnya disisipkan melalui kebiasaan dan reaksi, bukan diceritakan panjang.
+- Adegan pembuka langsung menempatkan Qian dalam masalah konkret, tetapi juga memberi orientasi dunia: Zhongyuan dan Jianghu, posisi Lingjian sebagai sekte pedang regional, hirarki Pemimpin Sekte hingga pekerja dan budak, serta perbedaan antara murid dan orang yang tidak memiliki status murid. Informasi disebarkan melalui sudut pandang dan pengalaman Qian, bukan satu blok paparan ensiklopedis.
+- Ciri fisik Qian harus tampak sejak kemunculan pertamanya sesuai dokumen `02-rupa-tokoh.md`.
 - Tekanan meningkat melalui keputusan yang makin mahal, bukan lewat tumpukan hukuman dan rapat.
 - Ada ruang untuk keajaiban martial arts fantasy: dari kejauhan Qian dapat menyaksikan latihan pedang, gerak kaki yang melampaui pekerja biasa, kendali napas, dan tenaga dalam. Ia hanya memahami bagian yang dapat dilihat.
 - Pertarungan sedikit, singkat, dan tidak seimbang. Setiap benturan harus terasa secara fisik; Qian tidak boleh menang karena bakat pengamatan menggantikan kekuatan.
@@ -262,7 +263,9 @@ Jumlah bab final: **12 bab**. Penggabungan mempertahankan ruang bagi kehidupan Q
 
 ### Bab 1 — Harga Sebuah Hari
 
-Qian menjalani rutinitas sebagai budak Lingjian. Saat pembagian makanan, ia menyadari jatahnya dan beberapa pekerja lain dikurangi, sementara catatan pembagian tetap menunjukkan jumlah penuh. Ia tahu ada kecurangan, tetapi memilih tidak menuduh siapa pun tanpa bukti karena tuduhan terbuka hanya akan membuatnya menjadi sasaran Ma Zhen. Ia menghemat sebagian makanan dan mengatur tenaga agar tetap sanggup menyelesaikan giliran kerja. Dalam tugas berikutnya, ia melihat kesempatan untuk mencapai jalur luar area kerja dan mulai memperhatikan pola penjagaan. Bab ditutup ketika ia menyadari bahwa peluang keluar dari satu gerbang belum tentu memberinya jalan untuk hidup bebas.
+Bab pembuka terlebih dahulu memberi pembaca pijakan tentang dunia wuxia di Zhongyuan dan Jianghu yang dipenuhi sekte, perguruan, keluarga bela diri, pendekar pengembara, pedagang, serta kelompok bersenjata. Fokus kemudian mengerucut ke Sekte Lingjian, sekte pedang besar tingkat regional yang berpengaruh tetapi bukan kekuatan tertinggi di seluruh Zhongyuan. Melalui lingkungan markas, tanda balai, jalur murid, dan percakapan yang didengar Qian, pembaca mengenal Pemimpin Sekte, Dewan Tetua, Balai Pengajaran, Balai Disiplin, Balai Urusan Dalam, Balai Tugas, murid dalam dan luar, serta pekerja dan budak yang berada di luar jenjang murid. Qian sendiri diperkenalkan secara visual sesuai pedoman rupa tokoh: remaja berusia empat belas tahun, berwajah tampan, bertubuh ramping dan padat karena kerja berat, berambut hitam sederhana, bermata gelap waspada, serta memiliki kapalan di telapak tangan.
+
+Di tengah pengenalan itu, Qian menjalani rutinitas sebagai budak Lingjian. Saat pembagian makanan, ia menyadari jatahnya dan beberapa pekerja lain dikurangi, sementara catatan pembagian tetap menunjukkan jumlah penuh. Ia tahu ada kecurangan, tetapi memilih tidak menuduh siapa pun tanpa bukti karena tuduhan terbuka hanya akan membuatnya menjadi sasaran Ma Zhen. Ia menghemat sebagian makanan dan mengatur tenaga agar tetap sanggup menyelesaikan giliran kerja. Dalam tugas berikutnya, ia melihat kesempatan untuk mencapai jalur luar area kerja dan mulai memperhatikan pola penjagaan. Bab ditutup ketika ia menyadari bahwa peluang keluar dari satu gerbang belum tentu memberinya jalan untuk hidup bebas.
 
 **Fungsi:** memperkenalkan keadaan Qian, kuasa Ma, dan tujuan awal Qian untuk bertahan hidup serta memperoleh kebebasan.
 
