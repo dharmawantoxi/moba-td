@@ -1,6 +1,6 @@
 # Bab 7 — Kambing Hitam
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 
 Perintah pertama setelah tabib membawa korban ke ruang perawatan bukanlah menghentikan pekerjaan, melainkan membersihkan halaman.
 
@@ -10,7 +10,7 @@ Qian berdiri di dekat tali yang putus. Punggungnya masih terasa perih ketika ia 
 
 “Angkat bagian yang tidak patah. Sisanya kumpulkan di dekat gudang,” perintah pengawas perlengkapan.
 
-Seorang pekerja menunjuk rangka yang miring. “Bagaimana dengan roda yang macet?”
+Seorang pekerja menunjuk rangka yang miring. “Bagaimana dengan roda yang macet?” Ia menjaga jarak, tidak berani mendekati dudukan yang masih miring.
 
 “Jangan sentuh sebelum diperiksa.”
 
@@ -22,7 +22,7 @@ Mereka mulai bekerja. Dua orang mengangkat palang yang terlepas, sementara yang 
 
 Dari arah serambi terdengar langkah cepat. Ma Zhen memasuki halaman dengan tongkat kayu hitam di tangan kanan. Lehernya yang tebal bergerak ketika ia memandang rangka yang rusak. Hidungnya yang pernah patah tampak sedikit miring. Ia tidak langsung mendekati pekerja yang terluka; pandangannya lebih dahulu tertuju pada tali yang terputus dan dudukan yang keluar dari jalur.
 
-“Apa yang kalian lakukan?” tanyanya.
+“Apa yang kalian lakukan?” tanyanya. Tongkatnya mengetuk tanah ketika ia berhenti di depan kelompok.
 
 Pengawas perlengkapan menghampirinya. “Rangka sasaran keluar dari lintasan. Tali putus setelah roda pemandu tertahan.”
 
@@ -40,15 +40,15 @@ Tidak ada yang segera menjawab. Pekerja yang tadi ditarik Qian menundukkan kepal
 
 “Roda itu macet sebelum demonstrasi dimulai,” kata Qian.
 
-Ma mengalihkan pandangan kepadanya. “Aku tidak bertanya kepadamu.”
+Ma mengalihkan pandangan kepadanya dengan cepat. “Aku tidak bertanya kepadamu.”
 
 “Roda pemandu sudah tersendat ketika kami mengujinya. Tali juga telah berjumbai di dekat simpul.”
 
 “Kamu yang memegang tali kiri?”
 
-“Benar, Tuan Ma.”
+“Benar, Tuan Ma.” Qian menjaga suaranya tetap rata.
 
-“Lalu kamu meninggalkan posisi.”
+“Lalu kamu meninggalkan posisi.” Ma mengangkat dagu sedikit, seolah jawaban itu sudah cukup untuk menetapkan kesalahan.
 
 “Rangka bergerak tidak lurus. Saya melihat sisi kanan tertahan dan tali di tangan saya menegang. Saya sudah meminta mereka berhenti. Ketika rangka mulai keluar dari jalur, saya menyuruh pekerja di sebelah saya melepaskan tali.”
 
@@ -56,7 +56,7 @@ Ma mengalihkan pandangan kepadanya. “Aku tidak bertanya kepadamu.”
 
 “Jika saya mempertahankannya, rangka itu akan menghantam kami.”
 
-Ma mendekat. Ujung tongkatnya menunjuk tali yang putus.
+Ma mendekat. Ujung tongkatnya mengarah ke dada Qian. Ujung tongkatnya menunjuk tali yang putus.
 
 “Pekerjaan kalian adalah menjalankan perintah, bukan memutuskan sendiri kapan pekerjaan harus dihentikan. Rangka itu tidak akan bergerak jika kalian mengendalikan tali dengan benar.”
 
@@ -72,13 +72,13 @@ Qian melanjutkan sebelum Ma mengalihkan pembicaraan. “Pak Deng memeriksa tali 
 
 Deng berjalan mendekat. Langkahnya tidak cepat karena lutut kanannya. Ia berhenti beberapa langkah dari Qian, tetapi tidak menatapnya.
 
-Ma mengangkat tongkat. “Kamu melaporkan kerusakan?”
+Ma mengangkat tongkat. “Kamu melaporkan kerusakan?” Ma memutar tubuh ke arah Deng.
 
-“Saya menyampaikan keadaan tali dan roda kepada Tuan Ma sebelum demonstrasi,” jawab Deng. Suaranya tenang, tetapi rahangnya mengeras. “Saya mengatakan tali itu berjumbai dan roda pemandu sesekali macet. Saya meminta rangka diperiksa sebelum digunakan.”
+Deng berhenti beberapa langkah darinya. “Saya menyampaikan keadaan tali dan roda kepada Tuan Ma sebelum demonstrasi,” jawabnya. Suaranya tenang, tetapi rahangnya mengeras. “Saya mengatakan tali itu berjumbai dan roda pemandu sesekali macet. Saya meminta rangka diperiksa sebelum digunakan.”
 
-“Kenapa baru sekarang kamu mengatakannya?”
+“Kenapa baru sekarang kamu mengatakannya?” Ma menyipitkan mata.
 
-“Saya sudah mengatakannya sebelum pekerjaan diteruskan.”
+“Saya sudah mengatakannya sebelum pekerjaan diteruskan.” Deng tidak menaikkan suara, tetapi rahangnya tetap mengeras.
 
 “Apakah kamu memiliki catatan?”
 
@@ -92,9 +92,9 @@ Pengawas mengangguk. “Saya melihat tali dan mencoba memutar roda. Saya sudah m
 
 “Saya menerima perintah untuk meneruskan persiapan. Tali cadangan yang tersedia tidak mencapai pengait.”
 
-Ma menatapnya beberapa saat. “Kamu seharusnya mencari tali lain.”
+Ma menatapnya beberapa saat. “Kamu seharusnya mencari tali lain.” Ma menatap pengawas itu tajam.
 
-“Tidak ada tali lain yang sesuai di peti perlengkapan.”
+“Tidak ada tali lain yang sesuai di peti perlengkapan.” Pengawas menjawab sambil menundukkan kepala.
 
 “Cukup.”
 
@@ -104,7 +104,7 @@ Qian menyadari bahwa penyebutan nama Deng telah mengubah arah pembicaraan. Sebel
 
 Deng akhirnya menoleh kepadanya.
 
-“Kamu tidak perlu menyebut namaku.”
+“Kamu tidak perlu menyebut namaku.” Deng akhirnya menatap Qian. Wajahnya tidak menunjukkan amarah besar, tetapi suaranya terdengar lebih dingin daripada sebelumnya.
 
 Qian tidak menjawab.
 
@@ -154,7 +154,7 @@ Ma menatapnya. “Kamu juga meninggalkan pos.”
 
 “Kalau saya tidak melepaskan tali, pekerja di sebelah saya mungkin tertimpa juga.”
 
-Ma mendekat sampai ujung tongkatnya berada di depan dada Qian. “Kamu menganggap tindakanmu menyelamatkan seseorang membuatmu boleh mengabaikan perintah?”
+Ma mendekat sampai ujung tongkatnya berada di depan dada Qian. “Kamu menganggap tindakanmu menyelamatkan seseorang membuatmu boleh mengabaikan perintah?” Suaranya merendah, membuat para pekerja di sekitar mereka menahan gerak.
 
 Qian tidak menjawab. Ia tidak memiliki kekuatan untuk menghalangi tongkat itu, dan ia tahu bahwa jawaban yang salah dapat membuat keadaan lebih buruk.
 
@@ -168,7 +168,7 @@ Ketika mereka selesai memisahkan perlengkapan, pengawas meminta Qian membawa pec
 
 “Pak Deng—”
 
-“Jangan sekarang.”
+“Jangan sekarang.” Deng memotongnya tanpa menoleh.
 
 “Saya tidak bermaksud—”
 
@@ -176,9 +176,9 @@ Ketika mereka selesai memisahkan perlengkapan, pengawas meminta Qian membawa pec
 
 Qian menggenggam sisi papan yang dibawanya. “Saya tidak ingin Tuan Ma menyalahkan semua pekerja.”
 
-“Lalu kamu memilih menyebutku.”
+“Lalu kamu memilih menyebutku.” Deng kembali menghadapnya, tatapannya tidak bergeser.
 
-“Saya harus menjelaskan bahwa kerusakan itu sudah diketahui sebelum demonstrasi.”
+“Saya harus menjelaskan bahwa kerusakan itu sudah diketahui sebelum demonstrasi.” Qian menggenggam sisi papan yang dibawanya.
 
 “Dan kamu dapat mengatakan bahwa laporan telah disampaikan tanpa menyebut siapa yang menyampaikannya.”
 
