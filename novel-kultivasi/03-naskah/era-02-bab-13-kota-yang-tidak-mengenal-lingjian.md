@@ -2,7 +2,7 @@
 
 **Status: REVISI — MENUNGGU EVALUASI PENGGUNA.**
 
-Kerikil di bawah kaki Qian kembali bergeser. Di balik tikungan itu terbentang bagian paling sempit dari Tanjakan Batu Sela, jalur angkut yang menghubungkan Gudang Pengumpulan Barat dengan Lingjian. Tiga hari lagi, kereta-kereta pembawa bahan penempaan dijadwalkan melewati jalan tersebut. Kelompok mereka dikirim untuk memastikan apakah jalur itu sanggup menahan muatan, bukan sekadar untuk melihat keadaan lereng.
+Kerikil di bawah kaki Qian kembali bergeser. Di balik tikungan terbentang bagian paling sempit Tanjakan Batu Sela—bagian yang harus dinyatakan layak atau ditutup sebelum kereta bahan penempaan dikirim ke Lingjian.
 
 Ia menghentikan langkah. Peti alat yang dibawanya diturunkan perlahan ke tanah, sementara budak berbekas luka di dagu berdiri beberapa langkah di depan. Tikungan itu menghalangi pandangan mereka terhadap rombongan di belakang. Dari balik tonjolan batu terdengar bunyi gesekan berat, disusul suara ranting patah.
 
