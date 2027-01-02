@@ -1,6 +1,6 @@
 # Bab 9 — Deng Menanggung Akibatnya
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Kentongan pertama berbunyi ketika Qian baru selesai mengikat bajunya.
 
