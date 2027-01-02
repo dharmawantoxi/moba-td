@@ -1,6 +1,6 @@
 # Bab 11 — Tanggung Jawab yang Dilempar
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Pukulan tongkat kayu menghantam bilah pedang dan memantul dengan bunyi nyaring.
 
