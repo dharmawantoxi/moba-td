@@ -34,44 +34,92 @@ Kombinasi kedua bakat tersebut membentuk potensi gaya bertarung Qian, tetapi tid
 
 ---
 
-## 2. Sistem Kultivasi Umum Tetap Sembilan Lapis
+## 2. Sistem Kultivasi Umum: Sembilan Tingkat Wuxia
 
-Sembilan lapis wuxia dalam Bible tetap berlaku. Sistem pascadantian Qian tidak memakai jenjang Jaringan Simpul:
+Sembilan tingkat mengukur kematangan tenaga dalam dan kemampuan bela diri secara menyeluruh. **Qi dibangkitkan sejak Tingkat 1, Lian Ti.** Praktisi tingkat awal sudah dapat melepaskan tenaga dalam keluar tubuh dalam bentuk sederhana; Tingkat 7 bukan gerbang pertama pelepasan qi, melainkan lompatan menuju manifestasi qi yang jauh lebih nyata, stabil, dan kompleks.
 
-1. **Tingkat 1 — Lian Ti**: fondasi tubuh.
-2. **Tingkat 2 — Tong Jin**: kekuatan tersalur melalui tendon.
-3. **Tingkat 3 — Duan Gu**: penempaan tulang.
-4. **Tingkat 4 — Xue Yong**: sirkulasi darah dan daya tahan.
-5. **Tingkat 5 — Nei Xi**: tenaga dalam awal dan pembentukan dantian pada jalur kultivasi umum.
-6. **Tingkat 6 — Tong Mai**: meridian terbuka dan penggunaan qi melalui tubuh/jurus.
-7. **Tingkat 7 — Hua Jin**: pelepasan tenaga dalam ke luar tubuh.
-8. **Tingkat 8 — Yin Jin**: pemadatan dan pengendalian tenaga.
-9. **Tingkat 9 — Dian Feng**: puncak wuxia manusia fana.
+| Tingkat | Ranah | Inti perubahan |
+|---|---|---|
+| 1 | Lian Ti | Kebangkitan qi, sirkulasi awal, penguatan tubuh/senjata, denyut qi eksternal jarak sangat dekat. |
+| 2 | Tong Jin | Penyaluran stabil melalui otot dan tendon, semburan pendek terarah, pelepasan berulang dalam rangkaian gerak. |
+| 3 | Duan Gu | Daya tembus, pemusatan qi, gelombang pendek, dan ketahanan terhadap tekanan tenaga. |
+| 4 | Xue Yong | Sirkulasi seluruh tubuh, penguatan berkesinambungan, gerak luar biasa, dan serangan qi beruntun. |
+| 5 | Nei Xi | Cadangan qi matang, teknik jarak menengah, dan lapisan pelindung qi terbatas. |
+| 6 | Tong Mai | Kendali meridian presisi, pembagian/pengalihan aliran, perubahan lintasan, dan teknik berlapis. |
+| 7 | Hua Jin | Manifestasi qi menjadi bentuk bela diri nyata dengan fungsi, tekanan, dan jangkauan yang khas. |
+| 8 | Yin Jin | Pemadatan, kestabilan, dan kendali manifestasi qi setelah dilepaskan. |
+| 9 | Dian Feng | Penyatuan tubuh, qi, kehendak, dan prinsip bela diri pada puncak manusia fana. |
 
-Jenjang umum mengukur tingkat kultivasi dan kemampuan keseluruhan. Sistem pascadantian Qian belum memiliki jenjang pengganti yang ditetapkan; jangan membuat tangga level baru hanya untuk menggantikan enam jenjang lama.
+### 2.1 Rincian kemampuan per tingkat
 
-Kapasitas penyimpanan, kendali, efisiensi, kualitas qi, pengalaman bertarung, teknik, senjata, dan keadaan tubuh tetap memengaruhi hasil pertarungan. Tingkat kultivasi tidak menentukan kemenangan secara otomatis.
+**Tingkat 1 — Lian Ti: kebangkitan qi**
 
-### 2.1 Hubungan Tingkat Kultivasi dengan Kedudukan Murid Lingjian
+Praktisi mulai merasakan qi dan membangkitkan sirkulasi dasar. Qi dapat memperkuat pukulan, tendangan, pijakan, atau senjata. Pelepasan eksternalnya masih berupa denyut atau letupan singkat yang terjadi dekat tubuh: dorongan dari telapak, semburan pada saat benturan, atau percikan tenaga dari bilah. Bentuknya belum stabil, jangkauannya sangat dekat, dan penggunaannya cepat menguras tenaga. Kemampuan ini sudah melampaui manusia biasa, tetapi belum menjadi serangan jarak jauh yang bebas.
 
-Status murid dan tingkat kultivasi adalah dua ukuran berbeda. Murid luar, murid dalam, dan murid inti menunjukkan kedudukan serta hak seseorang di dalam sekte; Tingkat 1, Lian Ti sampai Tingkat 9, Dian Feng menunjukkan perkembangan kemampuan bela dirinya. Kenaikan tingkat tidak otomatis mengubah status, dan status yang lebih tinggi tidak menjamin kemenangan atas setiap lawan.
+**Tingkat 2 — Tong Jin: penyaluran dan pelepasan awal**
 
-Sebagai gambaran umum Lingjian:
-- Murid luar baru biasanya masih berada pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Murid luar yang telah lama berlatih dapat mencapai Tingkat 3, Duan Gu atau Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi di kalangan murid luar; praktisi Tingkat 6, Tong Mai yang tetap berstatus murid luar tergolong tidak lazim dan biasanya memiliki alasan khusus atau belum melewati seleksi kedudukan.
-- Murid dalam umumnya telah membuktikan dasar yang matang dan mulai memasuki Tingkat 5, Nei Xi atau Tingkat 6, Tong Mai. Murid dalam yang lebih senior dapat mencapai Tingkat 7, Hua Jin, tetapi itu bukan syarat otomatis bagi setiap murid dalam.
-- Murid inti dipilih dari murid dalam yang menonjol dalam kemampuan, pemahaman ilmu pedang, prestasi, dan kepercayaan sekte. Kedudukan ini tidak ditentukan oleh satu tingkat kultivasi tunggal.
-- Tingkat Tingkat 8, Yin Jin dan Tingkat 9, Dian Feng sangat jarang. Mereka biasanya berada di kalangan pendekar senior, tetua, atau tokoh puncak Jianghu; bukan ukuran normal bagi murid.
+Qi dapat dialirkan lebih konsisten melalui otot, tendon, dan persendian. Praktisi mampu melepaskan semburan pendek dengan arah yang disengaja, memperkuat senjata selama rangkaian serangan, atau menghasilkan dorongan qi yang mengganggu keseimbangan lawan dari jarak dekat. Mereka mulai menggabungkan penguatan tubuh dan pelepasan qi tanpa kehilangan seluruh kendali gerak. Daya dan jangkauannya tetap terbatas.
 
-Rentang tersebut adalah kecenderungan, bukan ambang promosi yang kaku. Penilaian juga mempertimbangkan penguasaan teknik, hasil tugas, disiplin, potensi, kontribusi, dan kebutuhan sekte. Tidak semua murid luar akan mencapai Tingkat 5, Nei Xi, dan tidak semua orang yang mencapai Tingkat 5, Nei Xi otomatis menjadi murid dalam.
+**Tingkat 3 — Duan Gu: daya tembus**
 
-Murid luar memperoleh tempat tinggal di kawasan murid, jatah dasar, akses ke halaman latihan umum, pengajaran dasar yang dijadwalkan, serta izin mempelajari metode dan teknik dasar yang memang dibuka untuk tingkat mereka. Mereka diwajibkan mengikuti latihan, menjaga disiplin, dan menerima giliran tugas sekte—misalnya menjaga fasilitas, membantu persiapan Balai Pengajaran, mengawal pengiriman, atau menjalankan tugas lapangan sesuai kemampuan. Mereka dapat memperoleh kontribusi atau imbalan sesuai jenis tugas dan aturan sekte, lalu menggunakannya untuk menukar kebutuhan latihan, perlengkapan, atau sumber daya yang tersedia.
+Struktur tubuh dan sirkulasi cukup kuat untuk menahan tekanan qi yang lebih besar. Praktisi dapat memusatkan tenaga pada titik serang, menghantam melalui sebagian pertahanan, atau melepaskan gelombang pendek dari telapak maupun senjata. Pertahanan qi mulai mampu mengurangi serangan yang sebelumnya akan melukai berat. Namun, serangan yang dipusatkan mengurangi perlindungan pada bagian lain dan tetap dapat dipatahkan oleh teknik yang tepat.
 
-Hak itu tidak berarti akses bebas. Manual tingkat lanjut, teknik inti, ruang latihan khusus, sumber daya langka, dan pengajaran pribadi dibatasi menurut izin serta kedudukan. Murid luar juga tidak bebas meninggalkan markas ketika sedang memegang tugas atau kewajiban; perjalanan keluar memerlukan izin atau penugasan yang sah. Pelanggaran disiplin, kegagalan tugas, atau perselisihan dapat mengurangi hak, menunda akses, atau berujung pada hukuman.
+**Tingkat 4 — Xue Yong: kesinambungan**
 
-Murid dalam umumnya memperoleh pengajaran lebih dekat, akses pada teknik dan sumber daya yang lebih tinggi, serta kesempatan mengikuti tugas yang lebih penting. Sebagai gantinya, tuntutan, tanggung jawab, dan pengawasan terhadap mereka juga meningkat. Murid inti memperoleh perhatian khusus dari sekte, tetapi terikat harapan dan kepentingan yang lebih besar.
+Qi dapat beredar ke seluruh tubuh secara lebih menyeluruh dan dipertahankan selama pertarungan. Kecepatan, kekuatan, lompatan, daya tahan, dan kemampuan mempertahankan tenaga meningkat nyata. Praktisi dapat melewati rintangan yang mustahil bagi orang biasa, mempertahankan penguatan tubuh sambil menyerang, dan melepaskan beberapa serangan qi dalam satu rangkaian. Keunggulan utamanya adalah kesinambungan, bukan hanya satu ledakan yang lebih besar.
 
+**Tingkat 5 — Nei Xi: cadangan dan teknik jarak menengah**
 
----
+Dantian dan cadangan qi berkembang cukup matang untuk menopang teknik yang lebih kuat. Pelepasan melalui telapak atau senjata dapat melintasi jarak menengah dan tetap memiliki daya setelah meninggalkan tubuh. Praktisi dapat membentuk lapisan pelindung qi untuk menahan atau membelokkan serangan, tetapi perlindungan itu mengonsumsi cadangan dan tidak menutup seluruh tubuh secara sempurna. Kualitas teknik, kapasitas cadangan, dan efisiensi mulai sangat membedakan kemampuan antarpraktisi.
+
+**Tingkat 6 — Tong Mai: kendali meridian**
+
+Praktisi mampu mengatur distribusi qi dengan presisi tinggi. Mereka dapat memusatkan, membagi, mengalihkan, dan menyelaraskan aliran untuk mengubah lintasan serangan, memperkuat bagian tubuh tertentu pada saat yang tepat, atau menjaga lebih dari satu efek qi dalam satu rangkaian. Teknik menjadi lebih sulit dibaca karena tenaga tidak selalu mengikuti arah gerak senjata atau anggota tubuh. Kendali rumit tetap menuntut konsentrasi; gangguan ritme, luka, atau tekanan lawan dapat merusak susunan aliran.
+
+**Tingkat 7 — Hua Jin: manifestasi**
+
+Ini adalah lompatan kualitatif dan salah satu batas prestise tertinggi Jianghu. Qi tidak lagi hanya dilepaskan sebagai semburan atau gelombang, tetapi dapat diubah menjadi manifestasi bela diri yang memiliki bentuk dan fungsi lebih jelas: bilah tenaga, telapak raksasa, lapisan tekanan, atau bentuk serangan khas suatu aliran. Manifestasi dapat menyerang tanpa kontak langsung dan memengaruhi ruang pertarungan secara nyata. Bentuk serta skalanya bergantung pada metode, pengalaman, dan kapasitas praktisi; bukan setiap orang Tingkat 7 otomatis mampu menciptakan bentuk yang sama. Ranah ini sangat jarang dicapai.
+
+**Tingkat 8 — Yin Jin: pemadatan dan kendali manifestasi**
+
+Praktisi mampu memadatkan manifestasi qi agar lebih stabil, mempertahankan bentuknya setelah dilepaskan, mengubah lintasan atau susunannya, dan mengarahkannya dengan kendali jauh melampaui Tingkat 7. Serangan dapat menembus pertahanan qi yang lebih rendah atau berubah fungsi di tengah lintasan. Mereka dapat menekan area pertarungan dengan teknik berlapis, tetapi tetap terikat pada cadangan, konsentrasi, metode, dan kondisi medan. Ini ranah yang hanya dimiliki sedikit tokoh besar Jianghu.
+
+**Tingkat 9 — Dian Feng: puncak manusia fana**
+
+Tubuh, qi, kehendak, pengalaman, dan prinsip bela diri telah menyatu pada tingkat tertinggi yang dikenal dunia fana. Praktisi dapat membuat perubahan kecil pada gerak menghasilkan akibat besar, mengendalikan pertarungan melalui tekanan dan ketepatan, serta mengerahkan manifestasi qi dengan daya dan efisiensi luar biasa. Perbedaannya dari Tingkat 8 bukan sekadar ukuran serangan, melainkan kedalaman pemahaman dan kesempurnaan penerapan prinsip bela diri. Mereka tetap manusia fana: tidak terbang bebas ke langit, tidak hidup tanpa batas, dan belum memasuki hukum kultivasi Saptaloka.
+
+### 2.2 Kelangkaan dan kedudukan di Jianghu
+
+- **Tingkat 1–2:** jenjang awal yang dapat dicapai murid baru, pengawal terlatih, pendekar muda, dan praktisi yang baru membangkitkan qi. Tidak semua orang awam mampu mencapainya.
+- **Tingkat 3–4:** praktisi terlatih yang telah memiliki kemampuan bela diri nyata; dapat menjadi petarung andalan kelompok kecil, pengawal berpengalaman, atau murid sekte yang berkembang.
+- **Tingkat 5–6:** pendekar mapan. Tingkat 5 sudah merupakan pencapaian tinggi di banyak kelompok bela diri; Tingkat 6 membutuhkan bakat, sumber daya, pemahaman, dan pengalaman yang lebih jarang.
+- **Tingkat 7:** pendekar besar yang namanya layak dikenal di wilayah luas Jianghu. Sangat sedikit praktisi mencapainya. Ini bukan pencapaian normal murid dalam atau syarat rutin jabatan sekte.
+- **Tingkat 8:** tokoh puncak yang dapat mengubah keseimbangan kekuatan suatu wilayah atau perguruan besar. Jumlahnya sangat sedikit.
+- **Tingkat 9:** legenda hidup dunia fana. Hanya segelintir orang pada satu masa yang mungkin mencapainya.
+
+Pemetaan tersebut adalah gambaran kelangkaan, bukan batas mutlak. Usia, status, kekayaan, afiliasi, atau jabatan tidak otomatis menentukan tingkat kultivasi. Kualitas teknik, pengalaman, senjata, kondisi tubuh, kecerdikan, dan kecocokan metode tetap memengaruhi hasil pertarungan.
+
+### 2.3 Hubungan tingkat kultivasi dengan kedudukan murid Lingjian
+
+Status murid dan tingkat kultivasi adalah dua ukuran berbeda. Murid luar, murid dalam, dan murid inti menunjukkan kedudukan serta hak seseorang di dalam sekte; Tingkat 1 sampai Tingkat 9 menunjukkan perkembangan kemampuan bela dirinya.
+
+- Murid luar baru umumnya berada pada **Tingkat 1, Lian Ti** atau **Tingkat 2, Tong Jin**. Murid luar berpengalaman dapat mencapai **Tingkat 3, Duan Gu** atau **Tingkat 4, Xue Yong**.
+- **Tingkat 5, Nei Xi** merupakan pencapaian tinggi di kalangan murid luar. Praktisi **Tingkat 6, Tong Mai** yang tetap berstatus murid luar tidak lazim dan memerlukan alasan khusus.
+- Murid dalam umumnya berada pada **Tingkat 3–5**; murid dalam senior atau sangat menonjol dapat mencapai **Tingkat 6, Tong Mai**. **Tingkat 7, Hua Jin** bukan standar murid dalam dan hanya mungkin dicapai individu luar biasa.
+- Murid inti dipilih berdasarkan gabungan kemampuan, pemahaman ilmu pedang, prestasi, potensi, dan kepercayaan sekte. Status inti tidak menjamin seseorang telah mencapai Tingkat 7.
+- **Tingkat 7, Hua Jin** lebih wajar ditemukan pada tetua, pemimpin kelompok penting, atau pendekar besar dari berbagai kekuatan Jianghu. **Tingkat 8, Yin Jin** dan **Tingkat 9, Dian Feng** berada jauh di atas jenjang murid dan sangat langka bahkan di kalangan pemimpin serta tetua.
+
+Rentang tersebut adalah kecenderungan, bukan ambang promosi yang kaku. Penilaian juga mempertimbangkan penguasaan teknik, hasil tugas, disiplin, potensi, kontribusi, dan kebutuhan sekte. Tidak semua murid luar akan mencapai Tingkat 5, dan tidak semua orang yang mencapai Tingkat 5 otomatis menjadi murid dalam.
+
+### 2.4 Prinsip penerapan dalam cerita
+
+- Pelepasan qi sederhana sudah ada sejak Tingkat 1. Jangan menulis seolah praktisi di bawah Tingkat 7 hanya dapat mengayunkan senjata secara biasa.
+- Jangan membuat seluruh tingkat hanya berbeda dalam ukuran ledakan atau panjang jangkauan. Setiap tingkat harus memperkenalkan perubahan kualitatif pada cara qi digunakan.
+- Teknik yang sama dapat memiliki hasil berbeda menurut metode, kualitas qi, pengalaman, dan kecocokan penggunanya.
+- Pelepasan qi bukan berarti setiap serangan otomatis mengenai sasaran. Arah, waktu, lintasan, pertahanan, medan, dan keputusan lawan tetap penting.
+- Manifestasi Tingkat 7 ke atas bukan sihir bebas atau kemampuan tanpa batas. Bentuknya harus berakar pada prinsip bela diri, metode, dan karakter praktisi.
+- Tingkat kultivasi bukan jaminan kemenangan. Perbedaan tingkat memberi keunggulan nyata, tetapi taktik, pengalaman, jumlah lawan, kondisi tubuh, senjata, dan keadaan pertarungan tetap berpengaruh.
+- Sembilan tingkat ini tetap merupakan puncak sistem bela diri dunia fana. Jangan mengubahnya menjadi xianxia sebelum transisi genre yang ditetapkan dalam Bible.
 
 ## 3. Metode Kultivasi Qian Saat Ini
 
@@ -138,7 +186,7 @@ Ritme napas membantu mengatur penyerapan dan kestabilan. Gerak tubuh serta kontr
 - Luka dada, sesak napas, racun, gangguan ritme, rasa sakit, atau teknik lawan yang mengacaukan sirkulasi dapat memutus aliran.
 - Memaksa qi melewati jalur yang tidak siap dapat menimbulkan aliran balik, peradangan, kerusakan meridian, atau cedera organ.
 - Tempat miskin qi memperlambat penyerapan. Tempat kaya qi tidak otomatis aman jika qi lingkungannya liar atau tidak cocok.
-- Pada tahap awal, qi hanya dapat dipertahankan di dalam tubuh atau disalurkan sangat dekat melalui senjata. Pelepasan eksternal bukan kemampuan awal.
+- Batas pelepasan eksternal yang sangat dekat pada tahap awal dalam rancangan pascadantian ini hanya berlaku bagi kondisi khusus Qian setelah dantian hancur dan Sirkulasi Tanpa Pusat belum matang. Ini bukan aturan umum sembilan tingkat wuxia; praktisi biasa telah dapat melepaskan qi secara sederhana sejak Tingkat 1, Lian Ti.
 
 ### 4.4 Perkembangan Berbasis Kemampuan, Bukan Jenjang
 
