@@ -1,0 +1,177 @@
+# Bab 14 — Orang yang Pernah Menjadi Budak
+
+**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+
+Pagi di penginapan dimulai sebelum para pedagang membuka seluruh kios di jalan utama. Para pelayan mengangkut air dari sumur belakang, sementara anggota Kelompok Pengawal Heiyun bergantian menjaga halaman. Rombongan Lingjian menempati bangunan utama. Orang-orang Heiyun menggunakan bangunan samping yang dipisahkan lorong beratap dan sebuah halaman kecil.
+
+Qian menerima tugas membawa teko, cangkir, dan nampan kayu ke ruang pertemuan sementara. Ia tidak diberi tahu siapa yang akan hadir. Pengawas barang hanya memerintahkan agar minuman diletakkan di meja luar dan seluruh perlengkapan dibawa kembali setelah selesai.
+
+Bahu kanannya masih terasa nyeri ketika ia mengangkat nampan. Benturan di Tanjakan Batu Sela belum sepenuhnya pulih. Ia memilih membawa teko dengan tangan kiri dan menahan sisi nampan menggunakan lengan kanan. Bebannya tidak berat, tetapi air panas di dalam teko membuatnya harus menjaga langkah.
+
+Di ujung lorong, dua anggota Heiyun berdiri di depan pintu halaman samping. Keduanya mengenakan pakaian perjalanan berwarna kelabu gelap dengan lambang awan hitam pada dada. Salah seorang membawa tombak pendek. Yang lain memegang pedang bersarung di pinggang.
+
+“Berhenti di sana,” kata pembawa tombak.
+
+“Saya diperintahkan mengantar minuman ke ruang pertemuan,” jawab Qian.
+
+“Letakkan di luar. Tidak ada pelayan Lingjian yang masuk tanpa izin.”
+
+Qian menurunkan pandangan ke nampan. “Saya akan meletakkannya di meja luar.”
+
+Ia baru melangkah ke sisi meja ketika seorang murid Lingjian keluar dari ruang pertemuan. Pemuda itu mengenakan jubah biru dengan pedang di pinggang. Ia melihat Qian, kemudian menatap dua penjaga Heiyun.
+
+“Dia membawa perlengkapan untuk rombongan kami. Biarkan dia masuk.”
+
+Pembawa tombak tidak bergeser. “Ruang ini sedang digunakan pihak kami. Orang yang tidak berkepentingan menunggu di luar.”
+
+“Dia pelayan yang menjalankan perintah Lingjian.”
+
+“Kalau begitu, perintahkan dia menunggu.”
+
+Murid Lingjian itu mengerutkan kening. Tangannya bergerak ke gagang pedang. Qian segera mundur setapak. Ia tidak ingin berada di antara dua orang bersenjata yang sedang mempersoalkan hak untuk memberi perintah.
+
+“Jangan menghunus senjata di halaman penginapan,” kata seseorang dari dalam.
+
+Fang Jichuan muncul di ambang pintu. Jubah biru murid luar seniornya masih rapi, dan bekas luka di pipi kiri tampak jelas ketika ia memandang kedua penjaga. Ia mengangkat satu tangan kepada murid Lingjian agar menjauh dari pedangnya.
+
+“Qian, letakkan nampan di meja itu. Setelahnya kembali ke tempat perlengkapan.”
+
+Murid Lingjian tadi menahan keberatan, tetapi akhirnya melepaskan gagang pedang. Qian bergerak ke meja. Ketika ia memutar tubuh, ujung tombak penjaga Heiyun bergeser untuk memberi ruang. Gerakan itu menyenggol sisi nampan.
+
+Salah satu cangkir jatuh. Air panas tumpah ke punggung tangan kiri Qian dan mengenai lantai. Ia menarik tangan dengan cepat. Rasa panas menjalar dari pergelangan ke jari. Nampan miring, tetapi ia menahannya sebelum teko ikut jatuh.
+
+“Jaga barangmu,” kata penjaga bertombak.
+
+Qian menggigit bagian dalam pipinya. Ia tidak menjawab. Kulit punggung tangannya memerah. Ia meletakkan teko di meja, lalu mengambil cangkir yang jatuh. Pecahannya menyayat ujung jari telunjuk.
+
+Fang memandang penjaga itu. “Kalian meminta orang menunggu, tetapi senjata kalian sendiri mengenai barang yang dibawa pelayan. Pastikan jalan masuk tetap lapang. Tidak perlu mengulanginya.”
+
+Penjaga itu menurunkan tombak. Ia tidak meminta maaf, tetapi juga tidak menghalangi Qian lagi.
+
+“Bawa tanganmu ke tempat air,” kata Fang kepada Qian. “Setelah itu laporkan kepada pengawas barang.”
+
+Qian mengangguk. Ia mengambil pecahan cangkir dengan kain, lalu berjalan ke sumur belakang. Air dingin mengurangi rasa panas pada kulitnya. Ia membilas luka kecil di jari sampai tidak ada serpihan yang tertinggal, kemudian membungkusnya dengan kain bersih. Luka itu tidak dalam, tetapi ia tidak dapat menggenggam kuat untuk sementara.
+
+Saat kembali melalui lorong, Qian melihat seorang lelaki berdiri di dekat tiang halaman samping. Usianya sekitar tiga puluh tahun. Tubuhnya padat dengan bahu lebar dan lengan yang tampak terlatih. Kulitnya kecokelatan, rambut hitamnya diikat rendah, dan sebuah bekas luka tipis terlihat di bawah telinga kanan. Ia mengenakan jubah kelabu gelap tanpa hiasan berlebihan. Lambang awan hitam terpasang pada bagian dada.
+
+Lelaki itu sedang berbicara dengan penjaga bertombak. Suaranya rendah dan tenang, tetapi penjaga tersebut mendengarkan tanpa menyela. Setelah pembicaraan selesai, lelaki itu menoleh ke arah Qian.
+
+Matanya berhenti pada keping tanda yang tergantung di ikat pinggang Qian. Keping kayu hitam itu memuat cap pedang Lingjian dan nomor pencatatan budak. Qian biasanya menutupinya dengan lipatan pakaian ketika bekerja. Tadi, saat menghindari tombak, kain di pinggangnya tersingkap.
+
+“Budak Lingjian?” tanya lelaki itu.
+
+Qian berhenti. “Benar.”
+
+“Namamu?”
+
+“Chen Qian.”
+
+Lelaki itu memandang keping tanda tersebut sekali lagi. “Sudah berapa lama berada di sana?”
+
+“Sejak kecil.”
+
+Ia mengangguk pelan. “Aku juga pernah menjadi budak Lingjian.”
+
+Qian tidak segera menjawab. Ia memeriksa wajah lelaki itu, lalu lambang awan hitam pada jubahnya. “Anda Shen Kuo?”
+
+“Benar.”
+
+Nama itu telah beberapa kali terdengar dalam perjalanan. Para murid Lingjian membicarakannya sebagai orang yang membawa tanda pedang sekte dan kini berada di bawah perlindungan Heiyun. Qian tidak menyangka lelaki yang mereka persoalkan pernah hidup dalam keadaan yang sama dengannya.
+
+Shen melihat kain yang membalut jari Qian. “Tanganmu terluka.”
+
+“Cangkir pecah ketika penjaga menggeser tombaknya.”
+
+“Sudah dibersihkan?”
+
+“Sudah.”
+
+Shen tidak menyentuh luka itu atau memanggil tabib. Ia hanya mengangguk, lalu memberi ruang agar Qian dapat melewatinya. Sikapnya tidak menunjukkan bahwa ia hendak mengambil alih urusan Qian.
+
+Qian tetap berdiri. “Anda dahulu budak Lingjian?”
+
+“Bertahun-tahun.” Shen menyandarkan satu tangan pada tiang. “Aku dibeli ketika masih kecil. Aku bekerja di tempat penyimpanan, mengangkut barang, dan mengikuti perintah orang yang memegang daftar. Aku tidak memiliki hak memilih tugas. Jika ada pekerjaan yang dianggap terlalu berbahaya bagi murid, budak dapat diperintahkan mengerjakannya.”
+
+Qian mengenal keadaan itu. Ia tidak membutuhkan penjelasan tentang bagaimana perintah diberikan atau apa yang terjadi jika seorang budak menolak.
+
+“Bagaimana Anda keluar?” tanyanya.
+
+“Pemimpin Kelompok Pengawal Heiyun menebus kontrak kepemilikanku. Ia membayar nilai yang diminta Lingjian dan mengurus pengalihan kepemilikannya. Setelah urusan itu selesai, aku tidak lagi tercatat sebagai budak sekte.”
+
+“Lalu Anda bebas?”
+
+Shen terdiam sebentar. “Statusku berubah. Kewajibanku tidak hilang.”
+
+Ia menjelaskan bahwa pemimpin Heiyun tidak membayar penebusan itu sebagai pemberian tanpa syarat. Shen menerima tempat di dalam kelompok dan harus menjalankan tugas yang ditetapkan dalam kesepakatan mereka. Ia mengawal rombongan, menjaga anggota, mengikuti perintah pemimpin, serta memenuhi tanggung jawab kelompok. Selama kewajibannya belum selesai, ia tidak dapat meninggalkan Heiyun sesuka hati.
+
+“Apakah mereka dapat menjual Anda kembali?” tanya Qian.
+
+“Tidak. Aku bukan barang milik mereka. Namun, aku juga tidak dapat mengabaikan perjanjian yang membuatku keluar dari Lingjian.” Shen memandang halaman tempat beberapa anggota Heiyun sedang memeriksa perlengkapan. “Ada perbedaan antara menjadi milik seseorang dan memiliki kewajiban kepada sebuah kelompok. Perbedaan itu penting, meskipun keduanya tetap membatasi pilihan.”
+
+Qian menunduk melihat keping kayu di pinggangnya. Nomor pencatatannya masih terukir jelas. Ia tidak tahu berapa besar nilai penebusan yang dibayar untuk Shen, atau syarat apa yang diterima lelaki itu. Ia juga tidak tahu apakah pemimpin Heiyun akan bersedia membayar untuk orang lain.
+
+“Apakah Anda menyesal menerima penebusan itu?” tanyanya.
+
+“Tidak.” Jawaban Shen singkat. “Aku tidak ingin kembali menjadi milik Lingjian. Tetapi aku tidak akan mengatakan bahwa hidupku sekarang tanpa beban.”
+
+“Apakah Anda dapat pergi setelah kewajiban itu selesai?”
+
+“Jika semua syarat perjanjian dipenuhi dan pemimpin kelompok tidak memiliki tuntutan lain yang sah, aku dapat menentukan langkah berikutnya. Itu tidak sama dengan keadaanmu sekarang.”
+
+Qian mengangkat wajah. “Mengapa Anda menceritakan ini kepada saya?”
+
+“Karena aku melihat tanda itu. Aku tahu apa artinya.” Shen tidak mengalihkan pandangan. “Aku tidak mengenalmu. Aku juga tidak tahu apa yang akan kamu lakukan setelah mendengar ceritaku.”
+
+“Apakah Anda hendak menawarkan sesuatu?”
+
+“Tidak.”
+
+Jawaban itu membuat Qian diam. Shen tidak menyodorkan jalan keluar, tidak menjanjikan penebusan, dan tidak meminta Qian mempercayainya.
+
+“Aku bukan guru,” lanjut Shen. “Aku tidak datang untuk mengajarimu bela diri atau membawamu pergi dari Lingjian. Urusan yang sedang kami hadapi dengan sektemu belum selesai. Aku juga memiliki kewajiban sendiri.”
+
+Dari arah halaman terdengar suara seorang anggota Heiyun memanggil namanya.
+
+“Shen Kuo! Giliranmu menjaga pintu belakang. Orang yang menggantikanmu belum datang.”
+
+Shen menoleh. Seorang anggota Heiyun yang lebih muda berdiri dekat tangga dengan gulungan daftar tugas. Wajahnya tegang karena beberapa orang sedang menunggu pergantian penjagaan.
+
+“Aku akan kembali sekarang,” jawab Shen.
+
+“Pemimpin meminta seluruh penjaga berada di pos sebelum pertemuan dimulai.”
+
+Shen mengangguk. Ia tidak membantah atau meminta orang lain menggantikannya. Sebelum pergi, ia kembali memandang Qian.
+
+“Jangan biarkan orang lain menentukan apa yang harus kamu pikirkan hanya karena mereka pernah mengalami hal yang sama. Pengalamanku tidak harus menjadi pilihanmu.”
+
+Ia berjalan menuju lorong belakang. Anggota Heiyun yang memanggilnya menyerahkan gulungan tugas dan menunjukkan posisi penjagaan. Shen menerima daftar itu, memeriksa namanya, lalu mengambil tombak pendek dari rak senjata. Ia menempatkan diri di dekat pintu belakang tanpa meminta perlakuan khusus.
+
+Qian masih berdiri di dekat tiang. Ia melihat Shen menjalankan perintah kelompok yang telah menebusnya. Tidak ada rantai pada pergelangan lelaki itu, tidak ada keping kayu bernomor di pinggangnya, dan tidak ada penjaga yang mengawasi setiap langkahnya. Namun, ia tetap harus memenuhi tugas yang telah disepakati.
+
+“Qian.”
+
+Pengawas barang Lingjian memanggil dari pintu utama. Lelaki itu memegang daftar perlengkapan dan tampak tidak senang karena Qian belum kembali.
+
+Qian menundukkan kepala singkat kepada Shen dari kejauhan, lalu berjalan kembali ke bangunan utama.
+
+“Kau terlalu lama,” kata pengawas.
+
+“Cangkir pecah. Tangan saya terluka dan harus dibersihkan.”
+
+“Jangan sampai barang lain rusak. Setelah ini, bantu angkat peti di ruang penyimpanan.”
+
+Qian mengangkat tangan yang dibalut kain. “Jari ini belum dapat menggenggam kuat.”
+
+Pengawas memeriksanya sekilas. “Gunakan tangan kanan. Bawa peti yang ringan. Jika pekerjaan selesai, laporkan.”
+
+Qian menerima perintah itu tanpa membantah. Ia tidak memperoleh waktu istirahat tambahan. Cangkir yang pecah akan dicatat sebagai kerusakan perlengkapan, sedangkan luka di tangannya menjadi urusan yang harus ia tanggung sendiri.
+
+Menjelang siang, rombongan Lingjian dan Heiyun mulai menyiapkan pertemuan awal. Fang Jichuan meminta para muridnya tidak membawa pertikaian ke luar halaman penginapan. Pemimpin Heiyun juga mengatur anggota yang boleh hadir. Shen tetap berada pada tugas penjagaan dan tidak ikut masuk ke ruang pertemuan.
+
+Qian membawa peti ringan ke ruang penyimpanan. Ketika ia menurunkannya, keping tanda budak di pinggangnya terlepas dari lipatan kain dan jatuh ke lantai. Ia segera mengambilnya. Cap pedang Lingjian masih terlihat pada permukaannya.
+
+Ia memasang kembali keping itu di ikat pinggang. Di halaman samping, Shen Kuo sedang berjaga di pintu belakang. Lelaki itu pernah berada dalam daftar yang sama dengannya, tetapi kini memiliki tempat dan kewajiban yang berbeda.
+
+Qian belum mengetahui isi perjanjian penebusan Shen. Ia juga belum mengetahui apakah Kelompok Pengawal Heiyun akan pernah menawarkan hal serupa kepadanya. Untuk saat ini, ia masih membawa tanda Lingjian dan harus menjalankan perintah rombongan.
+
+Namun, kini ia mengetahui satu hal yang sebelumnya hanya berupa kabar dari percakapan para murid: seseorang dapat keluar dari kepemilikan Lingjian tanpa memperoleh kehidupan yang sepenuhnya bebas.
