@@ -12,7 +12,7 @@ Qian sudah beberapa kali melihat murid luar dari kejauhan. Mereka bukan pekerja,
 
 Seorang murid yang mengawasi perlengkapan menunjuk tempat di dekat tiang.
 
-“Letakkan peti di sana. Setelah diperiksa, jangan menghalangi jalur latihan.”
+“Letakkan peti di sana. Setelah diperiksa, jangan menghalangi jalur latihan.” Murid pengawas itu menunjuk tempat di dekat tiang tanpa mengalihkan perhatian dari daftar.
 
 Deng menunjuk tempat yang dimaksud. Mereka menurunkan peti, lalu membuka penutupnya agar isi dapat diperiksa.
 
@@ -24,9 +24,9 @@ Murid tersebut mencatat sesuatu pada papan kecil. “Tunggu sampai selesai diper
 
 Qian mengangguk. Ia melihat beberapa murid luar berhenti berlatih untuk mengambil air. Di dekat serambi, papan panjang memuat nama-nama, tanda kehadiran, dan pembagian tugas. Seorang murid mencocokkan namanya dengan daftar sebelum membawa dua ember ke sisi halaman. Di bawah papan itu tergantung gulungan pengumuman dengan cap Balai Urusan Dalam.
 
-“Setiap hari mereka juga bekerja?” tanya Qian pelan.
+“Setiap hari mereka juga bekerja?” tanya Qian pelan. Matanya mengikuti murid yang membawa ember.
 
-Deng mengikuti arah pandangnya. “Murid sekte bukan berarti hanya berlatih.”
+Deng mengikuti arah pandangnya. “Murid sekte bukan berarti hanya berlatih.” Ia mengucapkannya sambil mengencangkan ikatan peti, seolah mengingatkan Qian agar tidak menganggap kehidupan murid hanya dari apa yang tampak di halaman.
 
 “Pekerjaan seperti apa?”
 
@@ -54,7 +54,7 @@ Qian masih berjongkok di samping peti. Ia mengangkat kepala.
 
 Salah seorang murid luar mengangkat tangan. “Saudara Senior, apakah bentuk ini termasuk Enam Bentuk Pedang Lingfeng?”
 
-“Benar. Ini bentuk keempat. Kalian boleh mempelajari keenam bentuk dasar setelah menguasai pijakan dan menerima izin pengajar. Jangan melompat ke bentuk berikutnya hanya karena ingin cepat terlihat hebat.”
+Fang melirik murid itu, lalu mengangguk. “Benar. Ini bentuk keempat. Kalian boleh mempelajari keenam bentuk dasar setelah menguasai pijakan dan menerima izin pengajar. Jangan melompat ke bentuk berikutnya hanya karena ingin cepat terlihat hebat.”
 
 Murid senior mengangkat pedang. Kaki kirinya maju setengah langkah, sementara kaki kanan berada sedikit menyamping. Ujung pedang mengarah ke bawah. Bahunya tampak santai, tetapi tangan yang menggenggam gagang tidak bergeser.
 
@@ -72,15 +72,15 @@ Qian justru memperhatikan kaki Fang. Tumit belakang bergeser sedikit sebelum teb
 
 “Jangan hanya melihat retakannya,” kata Fang. “Tebasan ini tidak mengandalkan ayunan lebar. Qi dihimpun, dialirkan melalui lengan ke bilah, lalu dipusatkan pada titik sentuhan. Daya tembusnya merusak bagian dalam sasaran. Ia tidak melepaskan gelombang pedang yang melesat jauh.”
 
-Seorang murid menyentuh kayu yang pecah. “Jadi kekuatannya berasal dari qi?”
+Seorang murid menyentuh kayu yang pecah, lalu segera menarik tangannya ketika serpihan kecil terlepas. “Jadi kekuatannya berasal dari qi?”
 
-“Dari kendali, bukan sekadar jumlah qi.” Fang mengembalikan pedang kepada pembawanya. “Pada Tingkat 1, Lian Ti, seorang praktisi mulai mengendalikan qi untuk memperkuat tubuh dan menyalurkannya ke senjata. Pada Tingkat 2, Tong Jin, alirannya lebih stabil. Ia sudah dapat melepaskan denyut atau semburan pendek ke luar tubuh dalam bentuk sederhana, lalu mengarahkannya pada jarak dekat. Itu belum sama dengan serangan jarak jauh.”
+“Dari kendali, bukan sekadar jumlah qi.” Fang mengembalikan pedang kepada pembawanya. Fang mengembalikan pedang kepada pembawanya. “Pada Tingkat 1, Lian Ti, seorang praktisi mulai mengendalikan qi untuk memperkuat tubuh dan menyalurkannya ke senjata. Pada Tingkat 2, Tong Jin, alirannya lebih stabil. Ia sudah dapat melepaskan denyut atau semburan pendek ke luar tubuh dalam bentuk sederhana, lalu mengarahkannya pada jarak dekat. Itu belum sama dengan serangan jarak jauh.”
 
 “Lalu tingkat berikutnya?” tanya seorang murid.
 
-“Daya, ketepatan, dan kendalinya berkembang bertahap. Tingkat 3 dan 4 memperkuat pemusatan serta kesinambungan aliran. Pada tingkat lebih tinggi, praktisi dapat mengendalikan qi dengan jauh lebih presisi dan akhirnya membentuk manifestasi. Jangan menghafal nama tingkat untuk menyombongkan diri. Kalian bahkan belum mampu menjaga pijakan selama sepuluh rangkaian.”
+Fang menyapu pandangan ke barisan murid sebelum menjawab. “Daya, ketepatan, dan kendalinya berkembang bertahap. Tingkat 3 dan 4 memperkuat pemusatan serta kesinambungan aliran. Pada tingkat lebih tinggi, praktisi dapat mengendalikan qi dengan jauh lebih presisi dan akhirnya membentuk manifestasi. Jangan menghafal nama tingkat untuk menyombongkan diri. Kalian bahkan belum mampu menjaga pijakan selama sepuluh rangkaian.”
 
-Beberapa murid tertawa kecil. Fang menunjuk sasaran yang retak.
+Beberapa murid tertawa kecil. Fang membiarkan suara itu reda, lalu menunjuk sasaran yang retak.
 
 “Teknik ini juga punya syarat. Jika pijakan terganggu, lintasan bilah berubah, atau sasaran bergeser sebelum sentuhan, pemusatan qi gagal. Tenaga bisa terbuang atau bilah terpental. Kalian harus menguasai dasar sebelum mencoba meniru hasil akhirnya.”
 
@@ -134,7 +134,7 @@ Qian memperhatikan perubahan kecil pada kaki dan bahunya. Ia mencoba menyusun ge
 
 “Jangan berdiri terlalu dekat,” kata Deng.
 
-Qian menoleh. “Aku hanya melihat.”
+Qian menoleh, alisnya sedikit terangkat. “Aku hanya melihat.”
 
 “Melihat boleh. Tapi jangan sampai kita menunggu perintah baru karena pekerjaan belum selesai.”
 
@@ -166,7 +166,7 @@ Deng melirik ke arah halaman yang tak terlihat dari tempat mereka berdiri. “Ka
 
 “Tidak. Hanya pijakannya.”
 
-“Dan kayu itu hampir menimpa kakimu.”
+“Dan kayu itu hampir menimpa kakimu.” Deng menatapnya tajam sebelum kembali menggeser kayu lain ke rak.
 
 Qian tidak menjawab. Ia mengangkat kembali potongan kayu itu dengan cara yang biasa diajarkan Deng sehari sebelumnya. Kali ini beban terangkat tanpa membuat tubuhnya oleng.
 
@@ -174,7 +174,7 @@ Deng menggeser kayu lain ke rak. “Gerakan orang itu dibuat untuk mengayunkan p
 
 “Aku melihat berat tubuhnya berpindah.”
 
-“Berat tubuhku juga berpindah ketika berjalan. Itu tidak membuatku bisa menebas sasaran seperti dia.”
+“Berat tubuhku juga berpindah ketika berjalan. Itu tidak membuatku bisa menebas sasaran seperti dia.” Deng mengembuskan napas pendek, lalu kembali mengatur kayu di rak.
 
 Qian menatap tangan Deng yang sedang mengatur kayu. Jari-jari lelaki tua itu bergerak mantap, tetapi lutut kanannya tetap dijaga agar tidak menanggung beban terlalu besar.
 
