@@ -2,218 +2,160 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Sejak pagi itu, papan pembagian kerja di halaman Balai Pengajaran memiliki satu tambahan: setiap perubahan penempatan budak yang terlibat dalam demonstrasi harus dicatat dan disahkan oleh pengurus balai.
+Suara pedang terdengar sebelum kentongan pagi selesai dipukul.
 
-Tulisan itu kecil, ditempel di sudut bawah papan. Namun, Ma Zhen membacanya dua kali sebelum menyerahkan keping-keping tugas kepada pencatat.
+Di halaman Balai Pengajaran, dua murid luar sedang berlatih berpasangan. Pedang mereka beradu cepat, memercikkan bunyi nyaring yang menggema sampai ke gudang. Salah seorang mundur setengah langkah, memutar pergelangan, lalu menyapu bilah lawannya ke samping. Tenaga dalam berdenyut di sepanjang pedang. Benturan berikutnya melepaskan letupan pendek yang menggetarkan debu di tanah.
 
-“Siapa yang menambahkan aturan ini?” tanyanya.
+Qian melewati halaman itu sambil memanggul seikat tongkat penyangga. Ia tidak berhenti. Para murid dapat mengulang gerakan sampai puas, sedangkan para budak harus memastikan barang yang diperintahkan tiba sebelum pengawas menoleh.
 
-“Pengurus Balai Pengajaran.”
+“Jangan lewat tengah!” bentak seorang penjaga. “Bawa lewat sisi tembok!”
 
-“Sejak kapan mereka mengatur pembagian tenaga kerja?”
+Qian mengubah arah. Tongkat-tongkat di bahunya bergeser dan salah satu ujungnya membentur tengkuk. Ia menahan beban dengan satu tangan, lalu meneruskan langkah. Di belakangnya, benturan pedang kembali terdengar. Kali ini disusul seruan seorang pengajar yang menyuruh kedua murid mengulang kuda-kuda.
 
-Pencatat tidak menjawab. Ia hanya menunjuk cap merah di bawah tulisan tersebut.
+Sejak insiden demonstrasi, halaman itu tidak pernah benar-benar sepi. Murid masih berlatih, pengajar masih menguji ketepatan jurus, dan pekerja masih mengangkut perlengkapan. Hanya ada lebih banyak orang yang memperhatikan siapa memerintahkan apa.
 
-Ma mengetukkan tongkatnya ke lantai. “Bagikan tugas seperti biasa. Jangan biarkan pekerjaan tertunda hanya karena selembar catatan.”
+Ma Zhen berdiri di dekat gudang ketika Qian tiba. Tongkat hitamnya mengetuk lantai.
 
-Qian menerima keping kayu bertanda gudang timur. Ia tidak memperhatikan wajah Ma lebih lama dari yang diperlukan. Sejak demonstrasi, tugasnya beberapa kali berubah, tetapi tidak pernah menjadi lebih ringan. Hari itu ia harus menghitung peti pengikat, memisahkan tali yang masih layak, dan mengantar daftar persediaan ke ruang penyimpanan.
+“Letakkan di sana. Setelah itu, bawa dua peti pengikat ke halaman belakang.”
 
-Di halaman, dua pengurus Balai Pengajaran datang membawa gulungan dokumen. Mereka tidak menuju tempat rangka sasaran pernah berdiri. Mereka langsung masuk ke bangunan administrasi, diikuti seorang murid senior yang membawa kotak kayu bersegel.
+Qian menurunkan tongkat-tongkat itu. Punggungnya masih terasa kaku jika ia mengangkat beban terlalu tinggi. Ia tidak mengeluh. Ma sudah melihatnya berjalan dan tidak menganggap rasa sakit sebagai alasan untuk mengurangi pekerjaan.
 
-Pemeriksaan telah berpindah dari halaman ke meja pencatatan.
+Di dekat pintu, seorang pengurus Balai Pengajaran berbicara dengan pencatat. Mereka meminta Ma datang sebelum tengah hari untuk memberikan keterangan tentang penempatan para pekerja pada hari demonstrasi.
 
-Qian tidak tahu apa yang dibicarakan di dalam. Ia hanya melihat para pelayan keluar-masuk membawa lembaran, kemudian mendengar nama Ma disebut dari balik pintu yang tidak tertutup rapat.
+Ma mengerutkan kening. “Aku sudah menjelaskan bahwa para budak hanya menjalankan aba-aba.”
 
-“Daftar tenaga kerja ini dibuat oleh pengawas,” kata seseorang.
+“Keterangan dari pihak lain belum lengkap,” jawab pengurus itu.
 
-“Susunan demonstrasi dibuat oleh balai,” sahut suara lain.
+“Kalau mereka tidak meninggalkan posisi, kecelakaan itu tidak akan menjadi lebih buruk.”
 
-“Orang-orang itu ditempatkan berdasarkan kebutuhan perlengkapan.”
+Pengurus tersebut tidak membalas. Ia hanya mengatakan bahwa Tetua Gu meminta semua pihak yang terlibat menjelaskan bagian masing-masing.
 
-“Dan siapa yang menyetujui mereka berdiri di sana?”
+Ma memandang para pekerja yang sedang mengangkat peti. “Kalian dengar? Kalau nanti ditanya, jawab bahwa kalian diperintahkan mengikuti aba-aba. Jangan membuat cerita sendiri.”
 
-Percakapan terputus ketika pintu dibuka. Seorang pelayan keluar dengan dua gulungan di tangan. Ia hampir menabrak Qian yang sedang membawa peti kecil.
+Qian mengangkat peti pertama. Ia tidak menjawab. Ia tahu Ma sedang menyiapkan satu jawaban untuk semua orang: para budak diperintah, para budak bergerak, dan para budak harus menanggung kesalahan jika sesuatu berjalan buruk.
 
-“Minggir.”
+Menjelang tengah hari, Qian dipanggil ke serambi samping Balai Pengajaran. Ia tidak sendirian. Dua pekerja lain sudah menunggu di sana, begitu pula seorang penjaga perlengkapan dan murid yang bertugas mengatur jalannya demonstrasi. Tidak ada meja panjang atau deretan pengurus. Gu Shouyuan berdiri di sisi serambi, berbicara singkat dengan seorang pengajar.
 
-Qian merapat ke dinding. Pelayan itu berlalu tanpa meminta maaf.
+Ma datang beberapa saat kemudian.
 
-Menjelang tengah hari, Qian diminta mengantar daftar persediaan ke ruang penyimpanan dokumen. Ia menyerahkan papan catatan kepada seorang juru tulis muda, lalu menunggu karena peti yang dibawanya harus dicocokkan dengan jumlah barang.
+“Ini orang-orang yang berada di dekat rangka,” katanya. “Mereka semua tahu tugasnya.”
 
-Di atas meja, beberapa lembar dokumen terbuka. Qian tidak membaca isinya. Ia hanya mengenali bentuk daftar yang biasa digunakan untuk mencatat jumlah pekerja dan pembagian tugas. Satu lembar memuat nama-nama budak yang dipanggil untuk persiapan demonstrasi. Di bagian bawah terdapat tanda pengesahan dari pengawas tenaga kerja. Lembar lain mencatat susunan rangka, posisi pengendali, serta jalur gerak sasaran dengan cap Balai Pengajaran.
+Gu menoleh. “Mereka akan menjelaskan apa yang mereka lihat. Bukan mengulang penjelasanmu.”
 
-Juru tulis membandingkan kedua lembar itu.
+Ma menangkupkan tangan, tetapi rahangnya mengeras.
 
-“Nama dan jumlahnya cocok,” katanya kepada pengurus yang berdiri di seberang meja. “Tetapi daftar tenaga kerja tidak mencantumkan jarak aman.”
+Gu meminta penjaga perlengkapan bicara lebih dahulu. Lelaki itu menjelaskan bagian mana yang telah diperiksa dan bagian mana yang masih dipakai menjelang demonstrasi. Pengajar yang menyusun lintasan sasaran kemudian menjelaskan posisi murid dan aba-aba yang diberikan. Keterangan mereka tidak selalu sama. Satu orang mengingat tali pengikat telah diganti, sementara yang lain menyebut penggantian itu hanya dilakukan pada bagian luar.
 
-“Itu bukan urusan pengawas tenaga kerja.”
+Gu mendengarkan tanpa menyela panjang. Sesekali ia meminta mereka memperjelas urutan kejadian. Tidak ada yang diminta menebak penyebab kerusakan yang tidak mereka lihat sendiri.
 
-“Kalau begitu, siapa yang memastikan jarak mereka dari lintasan?”
+Ketika giliran para pekerja tiba, Ma segera berkata, “Mereka meninggalkan posisi. Itu yang harus dicatat.”
 
-Pengurus itu mengambil lembar kedua. “Balai menetapkan susunan alat. Pengawas menempatkan orang sesuai daftar.”
+Gu menatapnya. “Aku belum bertanya kepadamu.”
 
-“Jadi, keduanya menetapkan bagian masing-masing tanpa mencatat siapa yang memastikan keduanya aman ketika digabungkan?”
+Ma menutup mulut.
 
-Tidak ada jawaban segera.
+Pekerja pertama mengaku tetap memegang tali sampai rangka menghantam sisi penyangga. Pekerja kedua mengatakan ia melepaskan pegangan setelah melihat palang bergerak ke arahnya. Keduanya bicara terbata-bata. Mereka lebih terbiasa menerima perintah daripada menjelaskan kejadian di hadapan tetua.
 
-Qian menunduk ketika juru tulis melirik ke arahnya. Setelah jumlah peti cocok, ia menerima tanda terima dan kembali ke gudang. Ia tidak membawa kesimpulan apa pun dari ruangan itu. Namun, ketika melewati serambi, ia melihat dua pengurus yang tadi datang kini berdiri berjauhan. Salah satunya membawa gulungan yang sama, sedangkan yang lain memanggil seorang murid untuk mengambil catatan tambahan.
+Qian dipanggil setelah mereka.
 
-Pekerjaan di gudang berlanjut sampai kentongan siang. Qian memilah tali berdasarkan keadaan seratnya. Tali yang masih kuat digulung dan disimpan. Tali yang aus dipotong menjadi ikatan pendek untuk pekerjaan ringan. Ia tidak perlu memikirkan demonstrasi untuk mengetahui bahwa barang yang rusak tetap dapat dipakai jika orang yang memerintah tidak peduli pada akibatnya.
+Gu tidak memintanya berdiri lebih dekat. “Kau berada di sisi roda pemandu?”
 
-Sore harinya, seorang pencatat datang mencari Ma. Ia membawa lembar permintaan keterangan tertulis, bukan daftar pertanyaan untuk para pekerja.
+“Benar, Tetua.”
 
-Ma membacanya sambil berdiri.
+“Apa yang kau lihat sebelum rangka bergerak keluar dari lintasan?”
 
-“Balai sudah menerima penjelasan dariku.”
+“Roda pemandu tertahan. Tali menegang. Rangka mulai berputar ke arah pekerja di sebelah saya.”
 
-“Pengurus meminta jawaban tertulis mengenai pembagian tenaga kerja dan perubahan penempatan sebelum demonstrasi.”
+“Lalu?”
 
-“Saya sudah menjelaskan bahwa susunan alat bukan wewenang saya.”
+“Saya melepaskan tali dan menarik diri dari jalurnya.”
 
-“Bagian itu tidak ditanyakan.”
+Ma menyela, “Dia meninggalkan pos tanpa aba-aba.”
 
-Ma mengangkat pandangan. “Lalu apa yang kalian inginkan?”
+Gu mengangkat satu tangan. “Aku sedang mendengar keterangannya.”
 
-“Catatan siapa yang menerima permintaan tenaga, siapa yang menentukan jumlah pekerja, dan siapa yang mengesahkan penempatan mereka.”
+Qian melanjutkan setelah Ma diam. “Kalau saya tetap memegang tali, tarikan rangka akan menyeret orang di sebelah saya.”
 
-Ma menggulung kertas itu dengan gerakan pendek. “Berikan waktu sampai besok.”
+“Apakah kau mendengar aba-aba untuk menghentikan demonstrasi?”
 
-Pencatat mengangguk, lalu pergi.
+“Tidak.”
 
-Qian sedang membawa gulungan tali melewati halaman ketika percakapan itu terjadi. Ia tidak berhenti. Ma juga tidak memanggilnya.
+“Apakah ada orang yang memerintahkanmu meninggalkan posisi?”
 
-Pada hari kedua, pekerjaan gudang berubah. Seorang pengurus meminta agar semua barang yang berkaitan dengan demonstrasi dipisahkan dari persediaan biasa. Tali, pasak, roda pemandu cadangan, dan pengait diletakkan di rak berbeda. Setiap barang diberi tanda, sementara jumlahnya dicocokkan dengan catatan lama.
+“Tidak, Tetua.”
 
-Pekerjaan itu membuat beberapa budak harus mengulang penghitungan. Ada barang yang tercatat masih tersimpan, padahal telah dipakai. Ada pula tali pengganti yang tercantum dalam daftar, tetapi tidak ditemukan di rak.
+Gu mengangguk kecil. “Cukup. Kau boleh kembali bekerja.”
 
-“Siapa yang mengambilnya?” tanya juru tulis.
+Qian tidak diminta menjelaskan apa yang seharusnya dilakukan para pengawas. Ia juga tidak diminta menentukan siapa yang bersalah. Keterangannya hanya satu bagian dari kejadian yang sedang diperiksa.
 
-Penjaga gudang mengangkat kedua tangan. “Saya tidak tahu. Catatan hanya menyebut barang keluar untuk persiapan.”
+Ma masih belum puas. “Tetua, perintah kepada para pekerja sudah jelas. Kalau setiap orang memutuskan sendiri kapan harus bergerak, tidak ada pekerjaan yang dapat dijalankan.”
 
-“Siapa yang menandatangani?”
+Gu menoleh kepadanya. “Kepatuhan pekerja bukan jawaban untuk pertanyaan mengapa mereka ditempatkan di lintasan berbahaya. Jangan memakai satu hal untuk menutup hal yang lain.”
 
-“Tidak ada tanda tangan. Hanya tanda dari bagian perlengkapan.”
+“Namun mereka memang meninggalkan pos.”
 
-Juru tulis menahan napas. Ia tidak memarahi penjaga gudang. Ia meminta lembar itu disisihkan dan menyuruh orang lain mencari catatan pengeluaran.
+“Dan pihak yang mengatur demonstrasi tetap harus menjelaskan penempatan mereka. Pemeriksaan ini tidak akan berhenti pada kesalahan yang paling mudah dibebankan.”
 
-Qian terus menghitung. Ia tidak ikut mencari siapa yang mengambil tali, apalagi mengajukan dugaan. Jika jumlahnya tidak cocok, ia menuliskan angka yang benar-benar ada di hadapannya. Tugasnya hanya memastikan barang yang dihitung sesuai dengan barang yang diserahkan.
+Gu lalu meminta pengurus meneruskan permintaan keterangan kepada pihak perlengkapan dan para pengajar yang bertanggung jawab atas susunan demonstrasi. Ia tidak menjatuhkan hukuman kepada Ma. Ia juga tidak membatalkan hukuman yang sudah diterima Qian.
 
-Menjelang sore, Ma datang bersama seorang pengurus Balai Pengajaran. Mereka berdiri di depan rak yang baru dipisahkan. Pengurus itu menunjuk tanda pada peti.
+Qian meninggalkan serambi dan kembali ke gudang. Dari halaman latihan, suara pedang beradu lagi. Dua murid yang tadi berlatih kini berganti pasangan. Salah seorang mengayunkan pedang dari bawah, tetapi lawannya memutar bilah untuk menahan serangan. Tenaga dalam bergetar di titik benturan, membuat kedua pedang terpental beberapa jari sebelum kembali saling mengunci.
 
-“Barang-barang ini akan tetap berada di bawah pengawasan kami sampai pemeriksaan selesai.”
+Pengajar mereka memukul lantai dengan tongkat.
 
-“Gudang ini berada di bawah pengaturan tenaga kerja,” kata Ma.
+“Jangan menahan benturan dengan pergelangan saja. Salurkan tenaga dari pijakan. Ulangi!”
 
-“Barangnya milik Balai Pengajaran.”
+Kedua murid mengambil posisi. Mereka bisa gagal, memperbaiki gerakan, lalu mencoba lagi di bawah pengawasan orang yang menguasai ilmu itu. Qian mengangkat peti dan melewati halaman tanpa menoleh lagi.
 
-“Orang-orang yang menyimpan dan mengangkutnya berada di bawah saya.”
+Hari-hari berikutnya berjalan dengan cara yang berbeda hanya bagi orang-orang yang terlibat dalam pemeriksaan. Para pekerja tetap bangun sebelum matahari tinggi. Mereka mengangkut, membersihkan, memilah, dan menyusun perlengkapan. Para murid tetap berlatih. Dari beberapa halaman terdengar suara bilah baja, dari halaman lain terdengar letupan tenaga dalam ketika seorang murid menguji serangan jarak dekat.
 
-“Karena itu, kami tidak meminta Anda menyerahkan gudang. Kami meminta barang yang terkait perkara tidak dipindahkan tanpa catatan.”
+Di sela pekerjaan, pengurus Balai Pengajaran memanggil orang-orang yang belum memberikan keterangan. Penjaga gudang diminta menjelaskan barang yang keluar sebelum demonstrasi. Seorang pengendali sasaran diminta mengulang urutan aba-aba. Para pengajar diminta menjelaskan siapa yang menentukan jarak antara lintasan dan tempat para pekerja berdiri.
 
-Ma memandang rak-rak itu. “Kalian hendak menganggap setiap tali sebagai bukti?”
+Qian tidak mengikuti percakapan itu. Ia hanya beberapa kali melihat orang yang sama melintas dengan wajah semakin tegang. Ada yang keluar sambil menggeleng, ada yang langsung kembali ke halaman latihan, dan ada yang dipanggil lagi karena keterangannya berbeda dengan keterangan orang lain.
 
-“Kami hendak memastikan tidak ada barang yang hilang sebelum pemeriksaan selesai.”
+Ma masih mengatur pembagian kerja. Tongkatnya masih terdengar di halaman dan para budak masih menunduk ketika ia lewat. Namun, setiap kali ia hendak mengubah penempatan pekerja yang terlibat dalam demonstrasi, seorang pengurus meminta alasan perubahan itu dicatat. Ma tidak lagi dapat memindahkan mereka begitu saja tanpa ada yang memperhatikan.
 
-“Kalau begitu, kirim orang sendiri untuk menjaganya.”
+Suatu pagi, ia memerintahkan Qian dan dua pekerja lain memindahkan rangka kayu dari gudang belakang. Qian sudah meraih salah satu ujung ketika pengurus Balai Pengajaran datang.
 
-“Penjagaan sudah ditetapkan. Para pekerja tetap menjalankan tugas, tetapi setiap pengeluaran harus dicatat oleh kedua pihak.”
+“Bagian itu masih diperiksa. Jangan dipindahkan.”
 
-Ma tidak menjawab. Ia berbalik dan berjalan keluar. Tongkatnya mengetuk lantai lebih keras daripada biasanya.
+Ma menoleh tajam. “Rangka ini menghalangi jalan.”
 
-Qian kembali mengangkat peti. Tidak ada yang berubah pada berat beban di tangannya, tetapi kini ia harus menunggu dua orang membubuhkan tanda sebelum barang dapat dipindahkan.
+“Gunakan jalur lain untuk sementara. Barang yang berkaitan dengan demonstrasi harus tetap di tempat sampai pemeriksaan selesai.”
 
-Hari ketiga, Ma menyerahkan jawaban tertulis. Ia membacakan isinya kepada seorang juru tulis di ruang administrasi. Qian kebetulan sedang mengantar peti kecil berisi pasak, dan penjaga menyuruhnya menunggu sampai jalan di depan pintu kosong.
+“Para pekerja tidak bisa menunggu setiap kali kalian ingin melihat sesuatu.”
 
-Suara Ma terdengar jelas dari dalam.
+“Kalau begitu, tugaskan mereka pada pekerjaan lain.”
 
-“Saya menerima permintaan tenaga kerja dari Balai Pengajaran. Saya menyediakan jumlah orang sesuai kebutuhan yang disampaikan. Penempatan teknis dan jarak dari sasaran bukan keputusan saya.”
+Ma mengetukkan tongkatnya sekali. Ia tampak hendak membantah, tetapi akhirnya menunjuk tumpukan kayu di sisi gudang.
 
-Juru tulis membalik lembar.
+“Pindahkan yang itu.”
 
-“Di sini tercantum bahwa Anda menerima pemberitahuan tentang kondisi perlengkapan sebelum demonstrasi.”
+Qian dan dua pekerja lain beralih. Tidak ada yang berubah pada jumlah pekerjaan mereka. Hanya saja, Ma kini harus menahan sebagian perintahnya di hadapan orang-orang Balai Pengajaran.
 
-“Saya menerima laporan mengenai keausan. Tidak ada keterangan bahwa alat itu tidak dapat digunakan.”
+Deng juga masih bekerja. Rekomendasi untuk pindah ke bagian perbaikan belum kembali kepadanya. Ia beberapa kali terlihat mengangkut muatan bersama kelompok yang sama seperti sebelumnya. Lutut kanannya masih kaku, tetapi ia tidak meminta Qian menggantikannya. Jika mereka berpapasan, Deng hanya memberi isyarat seperlunya untuk menghindari tabrakan atau menyelesaikan pekerjaan yang saling berhubungan.
 
-“Siapa yang memutuskan laporan itu tidak mengharuskan pekerjaan dihentikan?”
+Qian tidak mencoba membuka percakapan. Ia tahu satu pekerjaan yang pernah ia bantu selesaikan tidak menghapus akibat yang ditanggung Deng. Lelaki tua itu masih kehilangan kesempatan yang seharusnya bisa mengubah beban hariannya, dan Qian belum memiliki sesuatu untuk mengembalikannya.
 
-“Saya bukan pemeriksa perlengkapan.”
+Pada hari ketiga, Qian melihat seorang murid yang ikut mengatur demonstrasi berlatih di halaman utama. Pedangnya bergerak cepat, memotong tiga sasaran jerami yang dipasang berjajar. Tebasan terakhir berhenti beberapa jari dari tiang, tetapi tekanan bilahnya membuat jerami di belakang sasaran terbelah dan berhamburan.
 
-“Namun Anda tetap meneruskan penempatan tenaga.”
+Murid lain berseru kagum. Pengajar yang mengawasi hanya mengangguk dan menyuruhnya mengulang dengan pijakan yang lebih rapat.
 
-“Saya tidak memiliki alasan untuk menghentikan seluruh pekerjaan berdasarkan laporan yang belum disahkan bagian perlengkapan.”
+Di sisi halaman, para budak sedang membawa keranjang berisi potongan tali dan pasak. Tidak seorang pun meminta mereka berhenti untuk menonton. Qian mengangkat keranjang lebih tinggi agar tidak membentur lutut pekerja di depannya.
 
-“Apakah Anda meminta pemeriksaan sebelum pekerja ditempatkan?”
+Ia pernah berdiri di dekat lintasan yang sama ketika rangka bergerak lepas. Kini para murid kembali menguji ketepatan tebasan, sementara para pekerja mengangkut sisa perlengkapan dari tempat yang tidak boleh mereka masuki tanpa perintah. Dunia bela diri Lingjian tidak berhenti karena seorang pekerja terluka. Bagi murid, demonstrasi itu telah menjadi kejadian yang lewat. Bagi para budak, akibatnya masih menempel pada tubuh dan pekerjaan mereka.
 
-Ma terdiam sejenak.
+Menjelang sore, seorang pengurus menyampaikan bahwa pemeriksaan awal belum menghasilkan keputusan akhir. Bagian perlengkapan masih harus menjelaskan catatan pemeliharaan. Balai Pengajaran harus mempertanggungjawabkan susunan demonstrasi dan penempatan pengendali sasaran. Ma diminta menjelaskan mengapa ia meneruskan penempatan tenaga setelah menerima laporan tentang kondisi perlengkapan.
 
-“Saya meneruskan laporan kepada pihak yang berwenang.”
+Ma belum dicopot dari tugasnya. Ia masih dapat membagi pekerjaan, menahan rekomendasi, dan membuat hari seorang budak menjadi lebih berat. Namun, kini tindakannya terhadap para pekerja yang terlibat dalam demonstrasi tidak lagi luput dari perhatian.
 
-“Adakah catatan penyerahan laporan itu?”
+Tidak ada pengumuman bahwa hukuman Qian dibatalkan. Tidak ada keputusan yang mengembalikan rekomendasi Deng. Pekerja yang terluka masih menjalani pemulihan, dan para budak lain tetap harus datang ketika kentongan pertama berbunyi.
 
-“Tidak semua urusan dilakukan dengan surat.”
+Malam itu, Qian duduk di tepi tikar sambil mengendurkan ikat pinggang. Punggungnya tidak lagi sesakit hari-hari pertama, tetapi bagian yang pernah dihantam rotan masih terasa ketika ia membungkuk terlalu cepat. Di luar barak, suara latihan dari halaman yang jauh terdengar samar. Sebuah pedang membelah udara, lalu disusul benturan keras.
 
-Juru tulis menulis sesuatu. “Kalau begitu, keterangan Anda akan dicatat sebagai penjelasan lisan yang belum didukung bukti penyerahan.”
+Ia memandang telapak tangannya sendiri. Tidak ada tanda bahwa beberapa hari pemeriksaan telah mengubah apa pun yang dapat ia miliki atau lakukan. Gu telah menolak menjadikan para budak sebagai penanggung seluruh kesalahan. Itu berarti Ma tidak bisa lagi menyebut perkara selesai hanya dengan menunjuk orang-orang yang berada di bawah perintahnya.
 
-“Catat sesuka kalian. Saya tidak akan mengakui keputusan yang bukan wewenang saya.”
+Namun, penolakan itu belum membuka gerbang bagi Qian. Besok ia tetap harus menerima keping tugas dari tangan pengawas. Deng masih akan berjalan dengan lutut yang sakit. Para pekerja lain masih akan mengangkat beban yang tidak mereka pilih.
 
-Pintu terbuka. Seorang pengurus keluar membawa lembar jawaban Ma. Ia melihat Qian yang masih menunggu.
+Pemeriksaan dapat memaksa orang berkuasa menjawab pertanyaan. Tetapi selama Qian masih tercatat sebagai budak Lingjian, ia tetap harus hidup di bawah perintah mereka.
 
-“Kenapa belum kembali bekerja?”
-
-“Menunggu jalan kosong, Tuan.”
-
-“Kalau begitu, lewat sisi kiri.”
-
-Qian mengangkat peti dan pergi. Ia tidak tahu apakah jawaban Ma akan diterima. Ia hanya tahu bahwa orang-orang di dalam ruangan itu kini saling meminta tanda, catatan, dan pengesahan yang sebelumnya tidak dianggap perlu.
-
-Sore itu, pembagian tugas kembali dilakukan. Ma masih berdiri di depan papan dan menyebut nama para pekerja. Namun, ketika seorang budak yang terlibat dalam demonstrasi dipindahkan ke kelompok angkut, pencatat tidak langsung menyerahkan keping tugas. Ia membawa papan itu kepada pengurus yang berjaga.
-
-Ma menatapnya tajam.
-
-“Perubahan ini hanya untuk hari ini,” katanya.
-
-“Mohon tunggu pengesahan.”
-
-“Saya yang mengatur orang-orang ini.”
-
-“Dan saya yang harus mencatat perubahan yang diminta Balai Pengajaran.”
-
-Beberapa pekerja menunduk, berpura-pura sibuk memeriksa keping tugas. Ma akhirnya membubuhkan tanda pada papan, lalu menyerahkannya. Tidak ada pertengkaran terbuka. Tidak ada pula yang berani tersenyum.
-
-Qian mendapat tugas mengangkut peti ke gudang belakang. Ia menyelesaikannya bersama dua budak lain. Setelah peti terakhir diletakkan, ia mengambil keping tugas berikutnya. Hari berjalan seperti biasa, hanya lebih lambat karena setiap perubahan membutuhkan persetujuan tambahan.
-
-Pada hari keempat, pengurus Balai Pengajaran menyampaikan hasil pemeriksaan awal kepada beberapa orang yang berkepentingan. Qian tidak dipanggil. Ia sedang membersihkan ruang penyimpanan ketika para pengurus melintas di serambi.
-
-Dari percakapan singkat yang terdengar, ia menangkap bahwa belum ada satu pihak pun yang menerima seluruh tanggung jawab. Bagian perlengkapan tetap diminta menjelaskan catatan pemeliharaan yang tidak lengkap. Balai Pengajaran harus menjelaskan susunan demonstrasi dan penempatan pengendali sasaran. Ma diminta mempertanggungjawabkan keputusan meneruskan tenaga setelah menerima laporan kerusakan.
-
-Tidak ada keputusan untuk membebaskan atau menghukum para budak yang bekerja pada hari itu. Tidak ada pula pengumuman bahwa hukuman Qian dibatalkan.
-
-Menjelang petang, Ma kembali ke papan tugas. Pengurus yang selama beberapa hari mengawasi perubahan penempatan telah pergi, tetapi tanda aturan baru masih menempel di sana. Ma membaca daftar, lalu memerintahkan pencatat membagikan tugas untuk esok hari.
-
-Qian menerima kepingnya. Gudang belakang lagi.
-
-Di dekat gerbang halaman, dua murid Balai Urusan Dalam datang membawa gulungan bersegel. Mereka tidak menuju gudang atau ruang perlengkapan, melainkan langsung menemui pengurus yang bertanggung jawab atas tenaga kerja. Salah satu dari mereka menyerahkan surat dan menunggu tanda penerimaan.
-
-Ma yang sedang merapikan papan menoleh.
-
-“Ada urusan apa?”
-
-“Permintaan tenaga untuk kelompok tugas luar,” jawab murid itu. “Balai Urusan Dalam sedang mengumpulkan daftar orang yang dapat dialokasikan.”
-
-“Berapa banyak?”
-
-“Jumlah dan syaratnya tercantum di surat. Pengurus akan memeriksanya.”
-
-Ma mengulurkan tangan seolah hendak mengambil surat, tetapi murid itu menyerahkannya kepada pencatat lebih dahulu. Setelah tanda penerimaan dibubuhkan, barulah gulungan itu dibawa masuk.
-
-Ma kembali memandang papan tugas. Wajahnya tidak menunjukkan apa yang sedang dipikirkannya.
-
-Qian telah berjalan beberapa langkah ketika mendengar murid itu menambahkan bahwa permintaan tersebut harus dijawab secepatnya. Ia tidak mengetahui jenis pekerjaan yang dimaksud, apalagi siapa yang akan dipilih. Ia hanya melihat surat bersegel itu berpindah dari tangan seorang murid ke meja pengurus, sementara daftar nama budak tetap tergantung di papan.
-
-Perkara demonstrasi belum selesai. Ma belum kehilangan kedudukannya, dan pihak Balai Pengajaran belum menetapkan siapa yang harus menanggung seluruh akibat. Namun, pekerjaan baru sudah menunggu tenaga yang dapat dialihkan.
-
-Qian menyimpan keping tugas di telapak tangan dan melanjutkan langkah menuju barak.
-
-Esok pagi, namanya mungkin kembali dipanggil untuk mengangkut peti, membersihkan gudang, atau berdiri di tempat yang ditunjuk. Ia tidak memiliki hak untuk menentukan pekerjaan mana yang boleh diberikan kepadanya.
-
-Di belakangnya, surat dari Balai Urusan Dalam masih tergeletak di atas meja, belum dibuka di hadapan para pekerja.
+Ia berbaring miring dan memejamkan mata. Di luar, latihan pedang berakhir. Untuk malam itu, suara bilah yang beradu akhirnya berhenti.
