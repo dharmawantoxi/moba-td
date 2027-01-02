@@ -68,7 +68,7 @@ Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menembus
 
 “Bukan menembus dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tenaga dalam mengikuti bilah. Jika hanya mengandalkan otot, sasaran ini akan terpental atau terbelah dari luar.”
 
-Seorang murid yang lebih muda mengangkat tangan. “Apakah itu karena Saudara Senior sudah mencapai Hua Jin?”
+Seorang murid yang lebih muda mengangkat tangan. “Apakah itu karena Saudara Senior sudah mencapai Tingkat 7, Hua Jin?”
 
 Murid senior itu meliriknya. “Kau bahkan belum menjaga napasmu tetap teratur selama sepuluh rangkaian. Jangan sibuk menebak tingkat orang lain.”
 
@@ -76,23 +76,23 @@ Beberapa murid tertawa kecil. Murid muda itu menunduk, tetapi tidak tampak tersi
 
 “Kalau begitu, bagaimana membedakan tingkat seorang praktisi?” tanya murid lain.
 
-“Jangan menilai hanya dari satu tebasan. Ada sembilan tingkat dalam jalur bela diri manusia fana.” Murid senior mengangkat pedang dan meletakkan ujungnya ke tanah. “Tingkat pertama, Lian Ti, melatih fondasi tubuh. Tingkat kedua, Tong Jin, membuat kekuatan tersalur melalui tendon. Tingkat ketiga, Duan Gu, menempa tulang. Tingkat keempat, Xue Yong, memperkuat aliran darah dan daya tahan. Keempatnya masih termasuk penempaan tubuh.”
+“Jangan menilai hanya dari satu tebasan. Ada sembilan tingkat dalam jalur bela diri manusia fana.” Murid senior mengangkat pedang dan meletakkan ujungnya ke tanah. “Tingkat 1, Lian Ti, melatih fondasi tubuh. Tingkat 2, Tong Jin, membuat kekuatan tersalur melalui tendon. Tingkat 3, Duan Gu, menempa tulang. Tingkat 4, Xue Yong, memperkuat aliran darah dan daya tahan. Keempatnya masih termasuk penempaan tubuh.”
 
-Ia mengangkat satu jari. “Tingkat kelima, Nei Xi, adalah saat tenaga dalam mulai terbentuk dan dantian menjadi pusat pengolahannya. Tingkat keenam, Tong Mai, berarti meridian telah terbuka sehingga qi dapat digunakan dalam jurus. Tingkat ketujuh, Hua Jin, memungkinkan tenaga dalam dilepaskan keluar tubuh. Tingkat kedelapan, Yin Jin, memadatkan dan mengendalikan tenaga dengan lebih halus. Tingkat kesembilan, Dian Feng, adalah puncak jalur manusia fana.”
+Ia mengangkat satu jari. “Tingkat 5, Nei Xi, adalah saat tenaga dalam mulai terbentuk dan dantian menjadi pusat pengolahannya. Tingkat 6, Tong Mai, berarti meridian telah terbuka sehingga qi dapat digunakan dalam jurus. Tingkat 7, Hua Jin, memungkinkan tenaga dalam dilepaskan keluar tubuh. Tingkat 8, Yin Jin, memadatkan dan mengendalikan tenaga dengan lebih halus. Tingkat 9, Dian Feng, adalah puncak jalur manusia fana.”
 
 Ia berhenti sejenak, membiarkan para murid mencerna urutan itu.
 
-“Jangan mengira setiap orang yang mencapai satu lapis akan memiliki kemampuan sama. Metode, kendali, pengalaman, dan teknik tetap menentukan. Orang yang baru memasuki Tong Mai bisa saja kalah dari praktisi Nei Xi yang lebih berpengalaman.”
+“Jangan mengira setiap orang yang mencapai satu lapis akan memiliki kemampuan sama. Metode, kendali, pengalaman, dan teknik tetap menentukan. Orang yang baru memasuki Tingkat 6, Tong Mai bisa saja kalah dari praktisi Tingkat 5, Nei Xi yang lebih berpengalaman.”
 
-Qian menyimpan urutannya dalam ingatan. Tingkat pertama, Lian Ti. Tingkat kedua, Tong Jin. Tingkat ketiga, Duan Gu. Tingkat keempat, Xue Yong. Tingkat kelima, Nei Xi. Tingkat keenam, Tong Mai. Tingkat ketujuh, Hua Jin. Tingkat kedelapan, Yin Jin. Tingkat kesembilan, Dian Feng. Nomor dan nama itu lebih mudah diingat daripada deretan istilah tanpa urutan. Setiap tingkat memiliki perbedaan yang dapat mengubah cara seseorang bergerak dan bertarung.
+Qian menyimpan urutannya dalam ingatan. Tingkat 1, Lian Ti. Tingkat 2, Tong Jin. Tingkat 3, Duan Gu. Tingkat 4, Xue Yong. Tingkat 5, Nei Xi. Tingkat 6, Tong Mai. Tingkat 7, Hua Jin. Tingkat 8, Yin Jin. Tingkat 9, Dian Feng. Nomor dan nama itu lebih mudah diingat daripada deretan istilah tanpa urutan. Setiap tingkat memiliki perbedaan yang dapat mengubah cara seseorang bergerak dan bertarung.
 
 Murid senior kemudian menunjuk kelompok di halaman.
 
-“Sebagian besar murid luar baru masih membangun fondasi pada Lian Ti atau Tong Jin. Mereka yang sudah lama berlatih biasanya berusaha mencapai Duan Gu dan Xue Yong. Nei Xi termasuk pencapaian tinggi bagi murid luar. Jangan mengira semua orang di halaman ini sudah memiliki tenaga dalam.”
+“Sebagian besar murid luar baru masih membangun fondasi pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Mereka yang sudah lama berlatih biasanya berusaha mencapai Tingkat 3, Duan Gu dan Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi bagi murid luar. Jangan mengira semua orang di halaman ini sudah memiliki tenaga dalam.”
 
-“Kalau begitu, murid dalam semuanya sudah mencapai Nei Xi?” tanya murid muda tadi.
+“Kalau begitu, murid dalam semuanya sudah mencapai Tingkat 5, Nei Xi?” tanya murid muda tadi.
 
-“Tidak semuanya. Kedudukan murid bukan sekadar angka tingkat kultivasi. Murid dalam dipilih karena dasar, kemampuan, prestasi, dan kepercayaan sekte. Banyak yang berada di Nei Xi atau Tong Mai. Ada yang lebih tinggi, ada pula yang baru memasuki tahap itu. Murid inti dipilih dari mereka yang menonjol, bukan diberikan kepada siapa pun yang sekadar mencapai satu lapis.”
+“Tidak semuanya. Kedudukan murid bukan sekadar angka tingkat kultivasi. Murid dalam dipilih karena dasar, kemampuan, prestasi, dan kepercayaan sekte. Banyak yang berada di Tingkat 5, Nei Xi atau Tingkat 6, Tong Mai. Ada yang lebih tinggi, ada pula yang baru memasuki tahap itu. Murid inti dipilih dari mereka yang menonjol, bukan diberikan kepada siapa pun yang sekadar mencapai satu lapis.”
 
 “Lalu mengapa ada murid luar yang lebih kuat daripada murid dalam?”
 
@@ -208,7 +208,7 @@ Ia tidak tahu berapa lama murid itu telah berlatih, atau berapa banyak kesalahan
 
 Qian kembali berjalan.
 
-Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama yang didengarnya. Lian Ti hingga Dian Feng. Di antara nama-nama itu ada jarak yang tidak dapat ditempuh hanya dengan menonton satu demonstrasi.
+Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama yang didengarnya. Tingkat 1, Lian Ti hingga Tingkat 9, Dian Feng. Di antara nama-nama itu ada jarak yang tidak dapat ditempuh hanya dengan menonton satu demonstrasi.
 
 Ia juga mengingat penjelasan tentang murid luar. Mereka memiliki tempat tinggal, makanan, pengajaran, dan akses pada ilmu yang tidak boleh disentuh budak. Sebagai gantinya, mereka menjalankan tugas dan tunduk pada aturan sekte. Mereka bukan orang bebas, tetapi setidaknya mereka memiliki jalan untuk memperkuat diri.
 
