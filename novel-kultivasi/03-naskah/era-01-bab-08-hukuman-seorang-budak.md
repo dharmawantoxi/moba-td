@@ -1,12 +1,12 @@
 # Bab 8 — Hukuman Seorang Budak
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 
 Kentongan pertama belum berbunyi ketika Qian dipanggil keluar dari barak.
 
 Udara masih gelap. Sebagian besar budak baru saja bangun dan sedang melipat tikar. Seorang penjaga berdiri di ambang pintu, membawa papan catatan kecil. Ia menyebut nama Qian tanpa menaikkan suara.
 
-“Ma Zhen menunggumu di halaman kerja.”
+“Ma Zhen menunggumu di halaman kerja.” Penjaga itu menyebutnya sambil tetap memegang papan catatan.
 
 Qian mengikat tali pinggangnya. Punggungnya masih perih akibat goresan serpihan kayu kemarin. Tabib telah membersihkan luka itu, mengeluarkan serpihan yang tertinggal, lalu mengoleskan ramuan penutup luka. Goresannya tidak dalam, tetapi kain yang bergesekan dengannya membuat kulit terasa panas.
 
@@ -14,23 +14,23 @@ Ia mengikuti penjaga tanpa bertanya.
 
 Di halaman kerja, Ma Zhen berdiri di dekat meja pencatatan. Tongkat kayu hitamnya bersandar pada sisi meja. Di atas permukaan kayu terletak papan catatan para pekerja yang berada di sekitar rangka sasaran. Seorang pencatat duduk di belakangnya, sementara dua penjaga menunggu di dekat pintu gudang.
 
-“Berdiri di sana,” kata Ma.
+“Berdiri di sana,” kata Ma. Ia tidak mengangkat kepala dari papan catatan.
 
 Qian berhenti beberapa langkah dari meja.
 
 Ma membalik papan catatan. Jarinya berhenti pada nama Qian. Di sebelah nama itu terdapat tanda bahwa ia meninggalkan posisi saat demonstrasi berlangsung.
 
-“Kamu tahu kenapa dipanggil?”
+“Kamu tahu kenapa dipanggil?” Ma akhirnya mengangkat mata.
 
-“Karena saya meninggalkan pos ketika rangka bergerak keluar dari jalur.”
+“Karena saya meninggalkan pos ketika rangka bergerak keluar dari jalur.” Qian berdiri tegak meski punggungnya masih perih.
 
-“Jadi kamu mengakui pelanggaran.”
+“Jadi kamu mengakui pelanggaran.” Ma mengetuk tanda di samping nama Qian.
 
 “Saya melepaskan tali setelah roda pemandu tertahan dan rangka mulai berputar. Kalau saya tetap memegangnya, pekerja di sebelah saya bisa tertimpa.”
 
 Ma mengangkat mata. “Aku tidak meminta penjelasan tentang apa yang mungkin terjadi.”
 
-“Namun, itulah yang terjadi, Tuan Ma.”
+“Namun, itulah yang terjadi, Tuan Ma.” Qian tidak menarik kembali ucapannya.
 
 Ujung tongkat hitam mengetuk meja.
 
@@ -44,15 +44,15 @@ Qian tidak menjawab.
 
 Ma menunggu sesaat, lalu menggeser papan catatan ke arah pencatat. “Tulis: meninggalkan pos tanpa izin dan tidak menjalankan aba-aba.”
 
-Pencatat mencelupkan kuas. “Apakah keterangan tentang rangka yang keluar jalur dicatat juga, Tuan?”
+Pencatat mencelupkan kuas, tetapi tangannya tertahan sesaat. “Apakah keterangan tentang rangka yang keluar jalur dicatat juga, Tuan?”
 
-Ma memandangnya. “Catat pelanggarannya.”
+Ma memandangnya. “Catat pelanggarannya.” Tatapan itu membuat pencatat segera menunduk dan menggerakkan kuas.
 
 Kuas bergerak di atas papan.
 
 Qian memperhatikan tulisan itu. Ia tidak dapat membaca setiap guratan dari tempatnya berdiri, tetapi ia mengenali susunan kolom yang biasa dipakai untuk mencatat kesalahan pekerja. Tidak ada ruang bagi alasan. Di samping namanya, catatan kemarin tentang keterlibatannya dalam kecelakaan telah diringkas menjadi dua baris.
 
-“Orang yang tertimpa palang masih dirawat,” kata Qian. “Saya tidak tahu apakah ia sudah sadar.”
+“Orang yang tertimpa palang masih dirawat,” kata Qian. Ia menatap papan catatan, bukan wajah Ma. “Saya tidak tahu apakah ia sudah sadar.”
 
 “Itu urusan tabib.”
 
@@ -62,7 +62,7 @@ Ma mengambil tongkatnya dari meja. “Kamu masih ingin mengajariku bagaimana pek
 
 “Tidak, Tuan Ma.”
 
-“Kalau begitu, dengarkan. Di tempat ini, budak tidak menentukan perintah mana yang pantas ditaati. Kamu diberi tugas. Kamu meninggalkan tugas. Ada akibatnya.”
+“Kalau begitu, dengarkan. Di tempat ini, budak tidak menentukan perintah mana yang pantas ditaati. Ma berbicara perlahan, menekan setiap kata. Kamu diberi tugas. Kamu meninggalkan tugas. Ada akibatnya.”
 
 Ma memberi isyarat kepada salah seorang penjaga. Penjaga itu membuka pintu gudang kecil di sisi halaman dan mengambil sebatang rotan hukuman. Rotan tersebut lebih panjang daripada lengan bawah Qian, lentur, dan permukaannya telah menggelap karena sering digunakan.
 
@@ -70,7 +70,7 @@ Qian melihatnya, lalu memandang Ma.
 
 “Berapa kali?” tanya Ma.
 
-“Dua belas pukulan,” jawab penjaga yang membawa rotan.
+Penjaga yang membawa rotan berdiri tegak. “Dua belas pukulan.”
 
 Ma mengangguk seolah jumlah itu telah ditetapkan sejak awal. “Punggung dan paha. Jangan mengenai luka yang sedang dirawat. Setelah itu dia kembali bekerja.”
 
@@ -132,7 +132,7 @@ Seorang penjaga menangkap lengannya sebelum ia jatuh.
 
 “Bisa berdiri?” tanyanya.
 
-Qian mengangguk.
+Qian mengangguk, meski lututnya sempat goyah.
 
 “Kalau begitu, jangan berpura-pura.”
 
@@ -144,9 +144,9 @@ Qian menatapnya. Ada kalimat yang ingin keluar, tetapi ia menahannya. Bukan kare
 
 “Pergi ke gudang timur. Pindahkan peti yang belum dihitung.”
 
-“Punggung saya—”
+“Punggung saya—” Qian menahan napas ketika rasa sakit menarik punggung bawahnya.
 
-“Pekerjaanmu belum selesai.”
+“Pekerjaanmu belum selesai.” Ma sudah kembali melihat papan catatan.
 
 Qian menundukkan kepala. “Baik, Tuan Ma.”
 
@@ -154,13 +154,13 @@ Ia berjalan meninggalkan halaman dengan langkah pendek. Setiap ayunan kaki menar
 
 Di sana, peti-peti perlengkapan tersusun di dekat dinding. Seorang pekerja yang lebih tua sedang memeriksa tanda pada tutupnya. Ia memandang Qian ketika remaja itu masuk, lalu melihat cara Qian berdiri.
 
-“Mereka memukulmu?”
+“Mereka memukulmu?” Pekerja itu melirik punggung Qian yang dijaga kaku.
 
 Qian tidak menjawab. Ia mengulurkan tangan untuk mengangkat peti paling dekat.
 
-“Jangan angkat yang berat,” kata pekerja itu.
+“Jangan angkat yang berat,” kata pekerja itu. Ia menurunkan suara dan melirik ke arah pintu gudang.
 
-“Kalau saya tidak mengangkatnya, Ma akan bertanya.”
+“Kalau saya tidak mengangkatnya, Ma akan bertanya.” Qian sudah menempatkan tangan di sisi peti.
 
 Pekerja itu mengatupkan bibir. Ia tidak menawarkan diri menggantikan Qian. Di tempat itu, membantu orang yang sedang dihukum dapat membuat nama sendiri ikut masuk ke catatan.
 
@@ -206,7 +206,7 @@ Bekas pukulan terasa membengkak di bawah kulit. Tidak ada tulang yang patah, tet
 
 Di sudut barak, seseorang berbaring sambil menghadap dinding. Orang itu adalah pekerja yang pernah ditarik Qian menjauh dari rangka. Lengan kirinya masih dibalut kain. Ia memandang Qian cukup lama sebelum akhirnya bicara.
 
-“Kalau kemarin kamu tidak menarikku, palang itu mungkin menghantam kepalaku.”
+“Kalau kemarin kamu tidak menarikku, palang itu mungkin menghantam kepalaku.” Pekerja itu menatap Qian dengan wajah sungguh-sungguh.
 
 Qian mengikat kembali bajunya. “Kamu masih bisa menggerakkan tangan?”
 
@@ -218,7 +218,7 @@ Pekerja itu menatapnya. “Aku dengar kamu dihukum.”
 
 Qian tidak menjawab.
 
-“Aku berterima kasih,” katanya pelan. “Tapi aku juga tidak ingin kehilangan jatah atau dipindahkan karena dianggap ikut melawan perintah. Aku punya orang yang harus kuberi makan.”
+“Aku berterima kasih,” katanya pelan. Ia mengalihkan pandangan ke balutan di lengannya. “Tapi aku juga tidak ingin kehilangan jatah atau dipindahkan karena dianggap ikut melawan perintah. Aku punya orang yang harus kuberi makan.”
 
 Qian mengangguk kecil. Ia memahami jawaban itu. Rasa terima kasih tidak menghapus ketakutan seseorang terhadap hukuman berikutnya.
 
