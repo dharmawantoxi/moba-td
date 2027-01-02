@@ -226,55 +226,69 @@ Gaya ini bukan jurus yang selalu berhasil. Lawan dapat membaca pola, memaksanya 
 
 Qian tidak diberi nama aliran bela diri resmi sejak awal. Identitas alirannya terbentuk secara alami setelah prinsip teknik-tekniknya matang.
 
-### 6.2 Teknik Pedang
+### 6.2 Gerbang kemampuan qi untuk teknik pribadi
 
-| Nama kerja | Prinsip dan fungsi | Batas utama |
-|---|---|---|
-| **Tiga Langkah Pemutus Irama** | Konsep kandidat teknik pribadi awal: menguji respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka. | Belum menjadi kemampuan Qian; proses pembentukan dan kemunculannya harus ditetapkan dalam roadmap setelah Era 7. |
-| **Pedang Arus Bersilang** | Mengubah lintasan dan dukungan tenaga di dalam satu rangkaian gerak pedang. | Membutuhkan kendali pergelangan dan koordinasi tinggi; perubahan berlebihan mengurangi daya tebas. |
-| **Tebasan Berlapis** | Melepaskan tenaga dalam dalam dua tahap; serangan susulan memanfaatkan reaksi terhadap serangan pertama. | Membutuhkan waktu presisi dan qi tambahan; gagal jika lawan tidak bereaksi seperti perkiraan. |
-| **Tebasan Pelepas Arus** | Menggabungkan tebasan dengan pelepasan qi dari bilah untuk serangan jarak jauh. | Baru mungkin setelah tingkat kultivasi memungkinkan qi keluar tubuh; konsumsi besar dan lintasan dapat dihindari atau dipatahkan. |
+Gerbang berikut adalah kemampuan umum sembilan tingkat, bukan pernyataan bahwa Qian telah mencapainya pada era atau bab tertentu.
 
-### 6.3 Teknik Pertahanan
+- **Tingkat 1, Lian Ti:** qi dapat memperkuat tubuh atau senjata dan dilepaskan sebagai denyut sangat dekat. Ini belum sama dengan serangan jarak jauh.
+- **Tingkat 2, Tong Jin:** semburan pendek dapat diarahkan dan diulang secara terbatas.
+- **Tingkat 3, Duan Gu:** qi dapat dipusatkan untuk daya tembus dan gelombang pendek yang lebih kuat.
+- **Tingkat 4, Xue Yong:** penguatan dan sirkulasi dapat dipertahankan lebih lama, mendukung rangkaian serangan serta pergerakan yang diperkuat qi.
+- **Tingkat 5, Nei Xi:** cadangan matang memungkinkan pelepasan jarak menengah dan lapisan pelindung qi terbatas.
+- **Tingkat 6, Tong Mai:** kendali presisi memungkinkan pembagian, pengalihan, dan perubahan lintasan aliran.
+- **Tingkat 7, Hua Jin:** qi dapat dibentuk menjadi manifestasi bela diri yang nyata.
+- **Tingkat 8, Yin Jin:** manifestasi dapat dipadatkan, dipertahankan, dan dikendalikan setelah dilepaskan.
+- **Tingkat 9, Dian Feng:** penerapan prinsip bela diri, tubuh, qi, dan kehendak mencapai puncak dunia fana.
 
-| Nama kerja | Prinsip dan fungsi | Batas utama |
-|---|---|---|
-| **Pertahanan Alih Arus** | Mengurangi tekanan benturan melalui sudut tubuh, pijakan, gerak, dan distribusi tenaga. | Tidak meniadakan kekuatan lawan; perbedaan tenaga besar tetap dapat melukai atau menjatuhkan Qian. |
-| **Penjagaan Terarah** *(konsep)* | Mengarahkan aliran ke bagian tubuh yang diperkirakan menerima serangan. | Hanya mungkin setelah Qian mampu menjaga sirkulasi; salah membaca serangan membuka bagian lain. |
-| **Jaring Aliran** *(konsep jauh)* | Menggunakan beberapa jalur sirkulasi untuk mempertahankan kestabilan saat menerima tekanan. | Belum menjadi teknik aktif; tidak boleh ditulis sebelum mekanisme Aliran Silang matang. |
+Gerbang tingkat tidak menggantikan syarat pribadi. Qian tetap harus mempelajari metode yang tepat, memperoleh sumber teknik, berlatih, dan membuktikan penguasaan.
 
-### 6.4 Qinggong dan Pergerakan
+### 6.3 Teknik Pedang
 
-| Nama kerja | Prinsip dan fungsi | Batas utama |
-|---|---|---|
-| **Langkah Patah Irama** | Mengubah tempo langkah untuk mengatur jarak dan waktu serangan. | Tidak memberi kecepatan luar biasa dengan sendirinya. |
-| **Langkah Pindah Arus** | Mengalihkan tenaga melalui kaki dan pinggang untuk dorongan singkat serta perubahan arah. | Menguras qi jika diulang; memerlukan koordinasi dan pijakan. |
-| **Lintasan Tanpa Jejak** | Qinggong tingkat tinggi yang memadukan momentum, titik tumpu, lompatan, perubahan arah, dan pendaratan. | Bukan teleportasi atau penghapusan jejak gaib; tetap dibatasi kondisi medan dan kemampuan lawan. |
+| Nama kerja | Prinsip dan fungsi | Gerbang kemampuan umum | Batas utama |
+|---|---|---|---|
+| **Tiga Langkah Pemutus Irama** | Menguji respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka. | Tidak mensyaratkan pelepasan qi; bentuk yang memakai qi mengikuti kemampuan aktual. | Bergantung pada pembacaan respons dan dapat gagal jika lawan tidak memberi reaksi yang diperkirakan. |
+| **Pedang Arus Bersilang** | Mengubah lintasan dan distribusi tenaga di dalam satu rangkaian gerak pedang. | Kendali qi presisi, umumnya setara Tingkat 6, Tong Mai untuk bentuk penuh. | Membutuhkan koordinasi tinggi; perubahan berlebihan mengurangi daya tebas atau mengganggu aliran. |
+| **Tebasan Berlapis** | Mengatur serangan bertahap sehingga tiap lapis memaksa respons berbeda. | Bentuk fisik dapat muncul lebih awal; bentuk qi berlapis memerlukan kendali berkesinambungan, umumnya setara Tingkat 4–5. | Membutuhkan waktu dan qi tambahan; gagal jika lawan tidak bereaksi seperti perkiraan atau memutus rangkaian. |
+| **Tebasan Pelepas Arus** | Menggabungkan tebasan dengan pelepasan qi dari bilah untuk serangan jarak menengah. | Umumnya setara Tingkat 5, Nei Xi atau lebih, dengan metode yang mendukung pelepasan jarak menengah. | Menghabiskan cadangan, memiliki lintasan yang dapat dibaca, dan dapat dihindari atau dipatahkan. |
 
-### 6.5 Serangan Jarak Jauh
+### 6.4 Teknik Pertahanan
 
-| Nama kerja | Prinsip dan fungsi | Batas utama |
-|---|---|---|
-| **Hantaman Arus** | Dorongan qi terarah melalui telapak tangan atau senjata untuk mengganggu keseimbangan atau menyerang. | Jangkauan dan daya berkurang seiring jarak; mudah dihindari jika lintasan terbaca. |
-| **Tebasan Pelepas Arus** | Pelepasan qi melalui bilah pedang. | Memerlukan kemampuan pelepasan qi sesuai tingkat kultivasi; menghabiskan cadangan dan memerlukan kendali. |
+| Nama kerja | Prinsip dan fungsi | Gerbang kemampuan umum | Batas utama |
+|---|---|---|---|
+| **Pertahanan Alih Arus** | Mengurangi tekanan benturan melalui sudut tubuh, pijakan, gerak, dan distribusi tenaga. | Dasar bela diri matang; pengalihan qi aktif mengikuti tingkat kendali qi. | Tidak meniadakan kekuatan lawan; perbedaan tenaga besar tetap dapat melukai atau menjatuhkan Qian. |
+| **Penjagaan Terarah** *(konsep)* | Mengarahkan qi ke bagian tubuh yang diperkirakan menerima serangan. | Memerlukan sirkulasi dan kendali qi yang stabil, umumnya setara Tingkat 3–4 untuk bentuk sederhana. | Salah membaca serangan membuka bagian lain; qi tidak dapat melindungi seluruh tubuh tanpa biaya. |
+| **Jaring Aliran** *(konsep jauh)* | Menggunakan beberapa jalur sirkulasi untuk mempertahankan kestabilan saat menerima tekanan. | Kendali meridian presisi dan pembagian aliran, umumnya setara Tingkat 6 atau lebih; bentuk pribadi Qian bergantung pada pemahaman Meridian Tiga Arus. | Belum menjadi teknik aktif; tidak boleh muncul sebelum mekanisme aliran dan harga penggunaannya dibangun. |
 
-### 6.6 Teknik Puncak
+### 6.5 Qinggong dan Pergerakan
+
+| Nama kerja | Prinsip dan fungsi | Gerbang kemampuan umum | Batas utama |
+|---|---|---|---|
+| **Langkah Patah Irama** | Mengubah tempo langkah untuk mengatur jarak dan waktu serangan. | Dasar gerak dan kendali tubuh; tidak mensyaratkan qi. | Tidak memberi kecepatan luar biasa dengan sendirinya. |
+| **Langkah Pindah Arus** | Mengalihkan tenaga melalui kaki dan pinggang untuk dorongan singkat serta perubahan arah. | Sirkulasi berkesinambungan, umumnya setara Tingkat 4, Xue Yong untuk bentuk qi aktif. | Menguras qi jika diulang; memerlukan koordinasi dan pijakan. |
+| **Lintasan Tanpa Jejak** | Qinggong tingkat tinggi yang memadukan momentum, titik tumpu, lompatan, perubahan arah, dan pendaratan. | Gerak tingkat lanjut dan kendali tubuh/qi tinggi, umumnya setara Tingkat 6–7 untuk bentuk penuh. | Bukan teleportasi, menghilang, atau terbang bebas; tetap dibatasi medan dan kemampuan lawan. |
+
+### 6.6 Serangan Jarak Jauh
+
+| Nama kerja | Prinsip dan fungsi | Gerbang kemampuan umum | Batas utama |
+|---|---|---|---|
+| **Hantaman Arus** | Dorongan qi terarah melalui telapak tangan atau senjata untuk mengganggu keseimbangan atau menyerang. | Denyut eksternal sangat dekat dimungkinkan sejak Tingkat 1; bentuk pendek yang terarah dan dapat diulang umumnya setara Tingkat 2–3. | Bentuk awal bukan proyektil jarak jauh; daya berkurang cepat seiring jarak dan lintasan dapat dihindari. |
+| **Tebasan Pelepas Arus** | Pelepasan qi melalui bilah pedang. | Umumnya setara Tingkat 5, Nei Xi untuk jangkauan menengah; bentuk lebih kompleks dapat membutuhkan Tingkat 6 atau lebih. | Menghabiskan cadangan, memerlukan kendali, dan tidak otomatis mengenai sasaran. |
+
+### 6.7 Teknik Puncak
 
 **Tiga Arus Menembus Langit — Sanliu Chuanyun (三流穿云)** adalah nama kerja kandidat teknik tingkat tinggi yang mungkin memadukan Aliran Inti, Cabang, dan Silang dalam satu rangkaian pertarungan. Teknik ini belum menjadi kemampuan Qian dan tidak boleh diperlakukan sebagai hasil yang pasti.
 
 Teknik ini memungkinkan Qian mengubah distribusi, posisi, dan waktu pelepasan tenaga sesuai respons lawan. Ia dapat menggabungkan pergerakan, serangan pedang, dan pelepasan tenaga susulan. Teknik ini bukan satu serangan tetap dan bukan penghancur gunung otomatis. Daya hancurnya mengikuti tingkat kultivasi, kualitas energi, kapasitas jaringan, dan kondisi pertarungan.
 
-Kegagalan koordinasi, gangguan simpul, salah membaca lawan, atau cadangan qi yang tidak cukup dapat menggagalkan rangkaian.
+Kegagalan koordinasi, gangguan aliran, salah membaca lawan, atau cadangan qi yang tidak cukup dapat menggagalkan rangkaian. Bentuk penuhnya baru dapat dipertimbangkan setelah Qian memahami dan menguji hubungan Aliran Inti, Aliran Cabang, serta Aliran Silang; nama teknik tidak boleh mendahului proses tersebut.
 
-### 6.7 Kepemilikan dan Tahap Pengembangan
+### 6.8 Kepemilikan dan Tahap Pengembangan
 
 - Daftar di atas berisi konsep dan nama kerja, bukan daftar teknik yang telah dikuasai Qian. Tidak ada jurus pribadi bernama yang telah menjadi kemampuan Qian pada akhir Era 7.
 - Jika suatu konsep kelak benar-benar dikembangkan Qian, teknik itu menjadi teknik pribadinya, bukan teknik eksklusif Lingjian atau perguruan lain. Nama, prinsip, fungsi, batas, sumber, dan kepemilikannya harus ditetapkan saat proses pembentukannya dirancang.
 - Teknik resmi Lingjian yang ia pelajari secara sah tetap memiliki asal dan afiliasi Lingjian. Mengembangkan teknik pribadi dari prinsip umum yang dipahami tidak berarti Qian boleh menyalin manual atau rangkaian rahasia Lingjian secara utuh.
 - Teknik milik perguruan, keluarga, atau organisasi lain tidak boleh digunakan tanpa izin/pewarisan sah atau jalur perolehan tidak sah yang dijelaskan.
 - Pengamatan tidak otomatis memberi nama, urutan lengkap, metode qi, hak penggunaan, atau kemampuan mengeksekusi teknik orang lain.
-
----
 
 ## 7. Jalur Kultivasi Setelah Penghancuran Dantian
 
