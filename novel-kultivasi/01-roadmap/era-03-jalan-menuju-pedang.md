@@ -1,9 +1,6 @@
 # Era 3 — Jalan Menuju Pedang
 
-> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
-
-
-> **Status: final dan disetujui pengguna.** Rancangan era dan garis besar Bab 30–41 telah disetujui pada 1 Januari 2027. Dokumen ini menjadi acuan aktif Era 3. Jangan mengubah keputusan yang telah disetujui tanpa permintaan atau persetujuan baru dari pengguna.
+> **Status: final dan disetujui pengguna.** Rancangan era dan garis besar Bab 25–32 telah disetujui pada 1 Januari 2027. Dokumen ini menjadi acuan aktif Era 3. Jangan mengubah keputusan yang telah disetujui tanpa permintaan atau persetujuan baru dari pengguna.
 
 ## 1. Fungsi Era
 
@@ -73,40 +70,60 @@ Rekomendasi pada akhir era harus lahir dari bukti yang terkumpul melalui beberap
 
 ## 8. Garis Besar Bab
 
-### Bab 30 — Kembali ke Kandang Pedang
+### Bab 25 — Kembali ke Kandang Pedang
+
 Qian kembali ke Lingjian setelah perjalanan ke Shuanghe. Ia ditempatkan lagi dalam pekerjaan budak tugas berisiko. Pengalaman bertemu Shen Kuo membuatnya melihat bahwa kemampuan bela diri dapat mengubah posisi seseorang, tetapi ia belum memiliki jalan untuk mempelajarinya. Ia mulai mencari informasi tentang bagaimana budak bisa memperoleh kesempatan mengikuti Uji Calon Murid.
 
-### Bab 31 — Harga Sebuah Kesempatan
+### Bab 26 — Harga Sebuah Kesempatan
+
 Qian mengetahui bahwa kesempatan tersebut tidak diberikan hanya karena seseorang dianggap berbakat. Harus ada pihak yang bersedia mengajukan, bukti kemampuan yang dapat dipertanggungjawabkan, dan alasan mengapa sekte mau mengambil risiko memberi kesempatan kepada seorang budak. Ia juga menemukan bahwa beberapa orang berkepentingan mempertahankan pembatasan itu.
 
-### Bab 32 — Arena yang Memilih Pemenang
+### Bab 27 — Arena yang Memilih Pemenang
+
+**Materi dari bab lama 32 — Arena yang Memilih Pemenang**
+
 Lingjian mempersiapkan kegiatan latihan dan pengujian taktis antarkelompok murid. Qian ditugaskan sebagai tenaga pendukung arena. Ia menyaksikan bahwa kemenangan dalam latihan tidak hanya ditentukan oleh kehebatan individu, tetapi juga oleh koordinasi, penguasaan ruang, dan kemampuan membaca kebiasaan lawan.
 
-### Bab 33 — Kesalahan yang Tidak Terlihat
+**Materi dari bab lama 33 — Kesalahan yang Tidak Terlihat**
+
 Dalam latihan kelompok, salah satu kelompok murid terus gagal menghadapi pola serangan tertentu. Para murid saling menyalahkan dan pengajar menilai masalahnya terletak pada kurangnya kecepatan. Qian melihat bahwa masalah sebenarnya adalah kebiasaan mereka mempertahankan jarak dan sudut serang yang sama. Ia menyampaikan pengamatan itu secara tidak langsung kepada seorang murid yang bersedia mendengarkan.
 
-### Bab 34 — Orang yang Mengambil Pengakuan
+### Bab 28 — Orang yang Mengambil Pengakuan
+
+**Materi dari bab lama 34 — Orang yang Mengambil Pengakuan**
+
 Saran Qian digunakan untuk memperbaiki strategi kelompok, tetapi murid yang menyampaikannya kepada pengajar mengaku menemukan solusi itu sendiri. Qian tidak langsung membongkar kebohongan tersebut. Ia justru mengamati bagaimana pengakuan dan kedudukan bekerja di Lingjian. Namun, ia mulai mempertimbangkan bahwa membiarkan orang lain mengambil hasil pengamatannya dapat membuat dirinya tetap tidak terlihat.
 
-### Bab 35 — Satu Gerakan, Dua Kesimpulan
+**Materi dari bab lama 35 — Satu Gerakan, Dua Kesimpulan**
+
 Dalam latihan berikutnya, kelompok tersebut menghadapi pola yang berbeda. Solusi sebelumnya tidak lagi efektif. Qian menyadari bahwa ia sendiri terlalu cepat menyimpulkan pola dari pengamatan terbatas. Ia memperbaiki penilaiannya dan menunjukkan bahwa perubahan kecil pada pijakan lawan dapat mengubah seluruh arah serangan. Kali ini ia menyampaikan alasannya langsung kepada pengajar, tanpa mengklaim mampu melakukan teknik yang sedang dibahas.
 
-### Bab 36 — Murid yang Menolak Dibantu Budak
+### Bab 29 — Pola yang Berubah
+
+**Materi dari bab lama 36 — Murid yang Menolak Dibantu Budak**
+
 Salah satu murid luar merasa direndahkan karena menerima masukan dari seorang budak. Ia menantang Qian untuk membuktikan bahwa pengamatannya bukan sekadar kebetulan. Qian menerima, tetapi tidak menjadikan tantangan itu duel. Ia meminta pengujian melalui simulasi gerak yang terbatas. Qian berhasil membaca satu pola, tetapi gagal membaca perubahan berikutnya dan dipaksa mengakui batas kemampuannya.
 
-### Bab 37 — Pola yang Berubah
+**Materi dari bab lama 37 — Pola yang Berubah**
+
 Seorang pengajar menguji pengamatan Qian dengan beberapa variasi gerakan yang sengaja dibuat berbeda. Qian tidak selalu benar. Ia mulai membedakan mana kesimpulan yang memiliki dasar kuat dan mana yang hanya dugaan. Pengajar melihat bahwa kemampuan Qian bukan menyalin jurus, melainkan membaca hubungan antara gerak, posisi, dan respons. Namun, ia belum menganggap Qian layak menjadi murid.
 
-### Bab 38 — Kepentingan di Balik Arena
+### Bab 30 — Kepentingan di Balik Arena
+
+**Materi dari bab lama 38 — Kepentingan di Balik Arena**
+
 Persaingan internal muncul ketika hasil latihan akan digunakan untuk menentukan kelompok murid yang mendapat kesempatan mewakili Lingjian dalam kegiatan bersama perguruan lain. Beberapa pihak ingin mempertahankan susunan lama karena kepentingan pribadi. Ada pula pihak yang ingin menggunakan kemampuan Qian tanpa memberinya pengakuan. Qian menyadari bahwa menjadi berguna belum tentu membuat seseorang dihargai.
 
-### Bab 39 — Keputusan Seorang Budak
+**Materi dari bab lama 39 — Keputusan Seorang Budak**
+
 Qian menemukan kesempatan untuk memperlihatkan kemampuan analisisnya dalam persoalan yang lebih sulit. Ia harus memilih apakah akan membantu kelompok yang sebelumnya mengambil pengakuan atas idenya atau membiarkan mereka gagal. Qian memilih membantu hanya sejauh kepentingannya sendiri tidak dirugikan. Ia tidak bertindak karena kesetiaan, melainkan karena kegagalan kelompok itu dapat menutup kesempatan yang sedang ia kejar.
 
-### Bab 40 — Bukti yang Tidak Bisa Diambil
+### Bab 31 — Bukti yang Tidak Bisa Diambil
+
 Hasil latihan menunjukkan bahwa beberapa penilaian Qian benar dan beberapa lainnya keliru. Namun, kali ini terdapat saksi yang mengetahui kontribusinya secara langsung. Pengajar yang sebelumnya menguji Qian mengajukan penilaian bahwa budak tersebut memiliki kemampuan membaca prinsip gerak yang layak diuji lebih lanjut. Rekomendasi itu ditentang pihak yang tidak ingin budak memperoleh jalur masuk ke pendidikan murid.
 
-### Bab 41 — Gerbang Uji Calon Murid
+### Bab 32 — Gerbang Uji Calon Murid
+
 Setelah mempertimbangkan bukti dari beberapa kejadian, seorang pejabat Lingjian yang berwenang mengajukan Qian untuk mengikuti Uji Calon Murid. Rekomendasi itu tidak membebaskannya dan tidak menjadikannya murid. Qian masih budak, masih terikat pada tugas sekte, dan belum tentu lulus. Namun, untuk pertama kalinya ia memperoleh kesempatan resmi untuk membuktikan apakah dirinya pantas memasuki jalur pendidikan bela diri.
 
 ## 9. Klimaks dan Jembatan ke Era Berikutnya
@@ -137,3 +154,4 @@ Empat pokok yang sebelumnya dicatat sebagai belum diputuskan telah diselesaikan 
 4. **Kegiatan bersama perguruan lain:** tetap menjadi latar kepentingan latihan dan bukan pusat konflik Era 3. Batas fokus ini telah dijaga dalam garis besar final.
 
 Tidak ada keputusan Era 3 yang masih menunggu penetapan. Rujukan pelaksanaan keputusan di atas berada pada garis besar Era 3 dan Era 4; bagian ini tidak mengubah atau menambahkan peristiwa baru.
+
