@@ -165,7 +165,7 @@ Pengiriman senjata Lingjian bergerak melewati wilayah tanpa satu jaringan pengaw
 
 #### Bab 62 — Jalan yang Terpecah
 
-Panji Kelabu resmi terpecah menjadi kelompok independen. Gerbang Besi memperluas pengaruh di beberapa pos, tetapi gagal menguasai seluruh jaringan. Persekutuan Dagang Lonceng Perunggu mempertahankan kebebasan dengan membagi hubungan dagang. Nasib pemimpin Panji Kelabu tetap tidak diketahui; tidak ada bukti yang memastikan apakah ia hidup, ditahan, atau sengaja menghilang. Qian menerima sebagian keuntungan yang dijanjikan, tetapi kerugian dan kesepakatan yang gagal membuat hasil akhirnya sedang. Ia memiliki modal pribadi dan satu hubungan dagang yang mungkin berguna. Zhai Kuang mengetahui keterlibatannya dan mengingat wajah serta namanya. Qian kembali ke Lingjian sebagai murid luar tanpa gelar atau ketenaran, membawa pengalaman pertarungan kelompok dan pemahaman bahwa informasi dapat mengubah pilihan orang tetapi tidak menjamin keselamatan pemiliknya.
+Panji Kelabu resmi terpecah menjadi kelompok independen. Gerbang Besi memperluas pengaruh di beberapa pos, tetapi gagal menguasai seluruh jaringan. Persekutuan Dagang Lonceng Perunggu mempertahankan kebebasan dengan membagi hubungan dagang. Nasib pemimpin Panji Kelabu tetap tidak diketahui; tidak ada bukti yang memastikan apakah ia hidup, ditahan, atau sengaja menghilang. Qian menerima sebagian keuntungan yang dijanjikan, tetapi kerugian dan kesepakatan yang gagal membuat hasil akhirnya sedang. Ia memiliki modal pribadi dan satu hubungan dagang yang mungkin berguna. Zhai Kuang mengetahui keterlibatannya dan mengingat wajah serta namanya. Qian kembali ke Lingjian sebagai murid luar tanpa gelar atau ketenaran, membawa pengalaman pertarungan kelompok dan pemahaman bahwa informasi dapat mengubah pilihan orang tetapi tidak menjamin keselamatan pemiliknya. Cedera yang mengganggu geraknya sejak bentrokan dengan Zhai Kuang diperiksa oleh tabib Lingjian setelah kepulangannya. Ia menjalani perawatan yang tersedia di sekte dan membatasi gerak sampai kondisinya cukup pulih untuk menjalankan kegiatan sebagai murid luar. Roadmap tidak menetapkan jenis luka atau ramuan tertentu; rincian fisiknya harus mengikuti adegan pertarungan Bab 59 ketika prosa ditulis. Cedera tersebut tidak boleh dihilangkan begitu saja, tetapi juga tidak boleh diberi akibat permanen yang belum ditetapkan.
 
 **Fungsi:** menutup konflik dengan perubahan kekuasaan, keuntungan terbatas, hubungan baru, dan musuh untuk perjalanan berikutnya.
 
@@ -183,7 +183,7 @@ Batas yang wajib dijaga:
 2. Ia tidak menjadi ahli intrik secara mendadak; ia dapat salah menilai orang dan akibat.
 3. Ia belum menciptakan jurus pribadi, belum mengetahui Meridian Tiga Arus, dan belum menyelesaikan ketidakcocokan metode Lingjian.
 4. Pengamatan tidak otomatis membuatnya mampu memimpin kelompok atau mengalahkan pendekar kuat.
-5. Cedera Bab 59 harus memiliki konsekuensi dan pemulihan yang masuk akal hingga klimaks.
+5. Cedera Bab 59 harus berpengaruh pada gerak Qian dalam bagian akhir era. Setelah kembali, tabib Lingjian memeriksanya dan Qian menjalani perawatan; pada jeda sebelum Era 7 kondisinya telah cukup pulih untuk bepergian, tanpa menghapus pengalaman sakit atau mengarang cacat permanen. Rincian luka dan perawatan mengikuti adegan prosa.
 6. Musuh dari Gerbang Besi tidak boleh menjadi pengejar tanpa batas atau lawan setara secara mendadak.
 7. Qian tetap antihero yang bertindak berdasarkan tujuan dan perhitungan, bukan kejam tanpa alasan.
 
