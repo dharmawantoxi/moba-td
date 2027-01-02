@@ -168,7 +168,7 @@ Namun, ada satu hal yang terus mengganggu pikirannya. Semua nama teknik dan meto
 
 Qian dan Deng kembali bekerja. Ketika mereka selesai membuka penutup peti, murid pengawas menghitung pasak dan bantalan, lalu memberi tanda pada daftar.
 
-Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang Tebasan Pemecah Inti. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek.
+Sebelum mereka beranjak, seorang murid luar yang masih muda mendekati rak senjata. Ia mengambil pedang kayu dan mulai mengulang bentuk gerak Tebasan Pemecah Inti. Kakinya maju, berat tubuh berpindah, lalu bilah bergerak dalam lintasan pendek. Ia hanya melatih urutan gerak dan ketepatan lintasan; pedang kayu itu tidak dialiri qi dan tebasannya belum menghasilkan daya tembus seperti demonstrasi Fang.
 
 Gerakannya belum rapi. Pada percobaan ketiga, ujung pedang turun terlalu cepat dan bahunya terangkat.
 
