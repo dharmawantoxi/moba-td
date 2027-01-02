@@ -1,12 +1,12 @@
 # Bab 1 — Harga Sebuah Hari
 
-Di Zhongyuan, nama sebuah sekte dapat menentukan bagaimana orang memperlakukan seseorang bahkan sebelum mereka bertemu. Para pedagang menghitung jalur dagang berdasarkan wilayah pengaruh perguruan bela diri. Pengawal karavan mencari perlindungan dari keluarga pendekar atau sekte yang menguasai jalan tertentu. Pendekar pengembara menawarkan kemampuan mereka kepada orang yang sanggup membayar. Di kota-kota, orang membicarakan perguruan pedang, aliran tombak, keluarga yang mewariskan teknik telapak, kelompok bersenjata, dan para ahli yang memilih hidup jauh dari aturan sekte.
+Di Zhongyuan, reputasi sebuah sekte memengaruhi cara orang memperlakukan anggotanya bahkan sebelum mereka bertemu. Para pedagang menghitung jalur dagang berdasarkan wilayah pengaruh perguruan bela diri. Pengawal karavan mencari perlindungan dari keluarga pendekar atau sekte yang menguasai jalan tertentu. Pendekar pengembara menawarkan kemampuan mereka kepada orang yang sanggup membayar. Di kota-kota, orang membicarakan perguruan pedang, aliran tombak, keluarga yang mewariskan teknik telapak, kelompok bersenjata, dan para ahli yang memilih hidup jauh dari aturan sekte.
 
-Semua itu disebut bagian dari Jianghu.
+Kehidupan para pendekar, perguruan, keluarga bela diri, dan kelompok bersenjata itu dikenal sebagai Jianghu.
 
-Kekaisaran Dacheng memiliki pejabat, hukum, dan pasukannya sendiri, tetapi pengaruh mereka tidak selalu menjangkau setiap jalan pegunungan atau wilayah yang dikuasai kekuatan bela diri. Sebuah sekte besar dapat menjaga jalur dagang, mengatur perguruan kecil, menerima murid dari keluarga berpengaruh, atau berselisih dengan kekuatan lain karena sumber daya. Di antara kekuatan regional Zhongyuan, Sekte Lingjian dikenal sebagai sekte pedang yang memiliki pengaruh kuat. Namanya dihormati di wilayah sekitar markas, dan pedangnya dikenal oleh para pedagang senjata. Namun, Lingjian bukan sekte terkuat di seluruh Zhongyuan. Masih ada banyak perguruan, keluarga bela diri, dan kekuatan lain yang tidak tunduk kepadanya.
+Kekaisaran Dacheng memiliki pejabat, hukum, dan pasukannya sendiri, tetapi pengaruh mereka tidak selalu menjangkau setiap jalan pegunungan atau wilayah yang dikuasai kekuatan bela diri. Sebuah sekte besar dapat menjaga jalur dagang, mengatur perguruan kecil, menerima murid dari keluarga berpengaruh, atau berselisih dengan kekuatan lain karena sumber daya. Di antara kekuatan regional Zhongyuan, Sekte Lingjian dikenal sebagai sekte pedang yang berpengaruh kuat. Namanya dihormati di wilayah sekitar markas, dan pedangnya dikenal oleh para pedagang senjata. Namun, Lingjian bukan sekte terkuat di seluruh Zhongyuan. Masih ada banyak perguruan, keluarga bela diri, dan kekuatan lain yang tidak tunduk kepadanya.
 
-Chen Qian mengetahui sebagian kecil dari dunia itu tanpa pernah benar-benar menjadi bagian darinya.
+Chen Qian hanya mengetahui sebagian kecil kehidupan Jianghu dari percakapan orang-orang yang bekerja di Lingjian. Ia sendiri tidak pernah menjadi bagian dari kalangan pendekar.
 
 Pada usia empat belas tahun, ia sudah menghabiskan sebagian besar hidup yang dapat diingatnya di dalam lingkungan Lingjian. Ia dibeli sebagai budak ketika masih kecil. Ia tidak mengingat wajah orang tua, nama tempat asal, atau kehidupan sebelum dibawa ke sekte. Yang ia kenal adalah barak, halaman kerja, gudang, pengawas, jatah makanan, dan perintah yang harus dilaksanakan.
 
@@ -18,7 +18,7 @@ Langkah itu menjauh.
 
 Baru setelahnya Qian duduk.
 
-Ruangan panjang tersebut dipenuhi bau jerami lembap, kain yang tidak sempat kering, dan tubuh-tubuh yang terlalu lama bekerja. Puluhan orang tidur berdesakan di atas tikar tipis. Sebagian masih memejamkan mata, tetapi tak seorang pun benar-benar kembali tidur. Kentongan kedua akan berbunyi sebentar lagi. Pada saat itu, pengawas mulai menghitung kepala.
+Ruangan panjang tersebut dipenuhi bau jerami lembap, kain yang tidak sempat kering, dan tubuh-tubuh yang terlalu lama bekerja. Puluhan orang tidur berdesakan di atas tikar tipis. Sebagian masih memejamkan mata, tetapi tak seorang pun benar-benar kembali tidur. Kentongan kedua akan terdengar sebentar lagi. Pada saat itu, pengawas mulai menghitung kepala.
 
 Qian melipat tikarnya hingga menjadi gulungan kecil. Tubuhnya ramping, tetapi otot di bahu, lengan, dan punggungnya mengeras karena bertahun-tahun melakukan pekerjaan fisik. Ia tidak memiliki tubuh seorang pendekar. Bahunya mulai terbentuk, tetapi kekuatan yang dimilikinya berasal dari mengangkat, menarik, dan memindahkan barang, bukan dari latihan bela diri. Kapalan menebal di telapak tangannya, terutama di bawah jari-jari.
 
@@ -28,7 +28,7 @@ Qian mengenakan pakaian kerja yang tergantung di sisi tempat tidurnya: baju kain
 
 Di luar barak, udara menusuk kulit. Kabut tipis masih menggantung di atas halaman pembagian makanan. Para budak membentuk antrean dengan mangkuk kayu masing-masing. Tidak ada percakapan keras. Orang-orang yang tinggal di tempat itu tahu bahwa suara terlalu lantang dapat mengundang perhatian yang tidak mereka inginkan.
 
-Barak tersebut berada di kawasan kerja Sekte Lingjian, jauh dari tempat tinggal para murid dan bangunan utama tempat para tetua berkumpul. Dari halaman, Qian dapat melihat atap beberapa bangunan di bagian lebih tinggi kompleks. Papan nama Balai Pengajaran terpasang di atas gerbang batu menuju halaman latihan. Di sisi lain terdapat bangunan Balai Urusan Dalam, tempat catatan tenaga kerja, persediaan, dan pembagian tugas disimpan. Jalan menuju Balai Disiplin dijaga lebih ketat. Balai Tugas berada di bagian yang menghadap jalur keluar markas, tempat para murid menerima penugasan di luar lingkungan sekte.
+Barak tersebut berada di kawasan kerja Sekte Lingjian, jauh dari tempat tinggal para murid dan bangunan utama tempat para tetua berkumpul. Papan nama sekte terpasang pada gerbang batu yang menghubungkan kawasan itu dengan jalan utama markas. Dari halaman, Qian dapat melihat atap beberapa bangunan di bagian lebih tinggi kompleks. Papan nama Balai Pengajaran terpasang di atas gerbang batu menuju halaman latihan. Di sisi lain terdapat bangunan Balai Urusan Dalam, tempat catatan tenaga kerja, persediaan, dan pembagian tugas disimpan. Jalan menuju Balai Disiplin dijaga lebih ketat. Balai Tugas mengatur misi dan pekerjaan para murid di luar markas.
 
 Qian tidak pernah diizinkan memasuki sebagian besar bangunan itu. Ia mengenal namanya karena papan penunjuk, pengumuman, dan percakapan orang-orang yang bekerja di sana.
 
@@ -76,13 +76,13 @@ Bukan hanya jatahnya yang berkurang. Pekerja di depannya juga menerima lebih sed
 
 Qian membawa mangkuknya menjauh dari meja. Ia tidak menoleh lagi kepada pencatat itu.
 
-Menuduh seseorang tanpa bukti hanya akan membuat orang itu mencari cara untuk membungkam penuduhnya. Bahkan jika ia benar, kebenaran tidak akan mengisi perutnya. Ia pernah melihat seorang budak kehilangan dua hari jatah karena membantah catatan kerja. Setelah itu, tak seorang pun berani menyebut nama pencatat yang sama.
+Menuduh seseorang tanpa bukti hanya akan membuat orang itu mencari cara untuk menghukumnya. Bahkan jika tuduhannya benar, ia tetap tidak akan mendapat tambahan makanan. Ia pernah melihat seorang budak kehilangan dua hari jatah karena membantah catatan kerja. Setelah itu, tak seorang pun berani menyebut nama pencatat yang sama.
 
 Qian duduk di tepi halaman, di dekat dinding batu yang menahan angin. Ia mengaduk bubur dengan ujung sendok kayu. Airnya terlalu banyak. Ia memakan separuh, lalu berhenti.
 
 Perutnya masih kosong, tetapi ia tahu bahwa menghabiskan semuanya sekarang akan membuat tubuhnya lemas sebelum tengah hari. Ia memiringkan mangkuk, meminum sedikit kuah, lalu menyisakan gumpalan beras yang terkumpul di dasar. Sisa itu dibungkus dengan selembar kain kecil dan disimpan di balik ikat pinggang.
 
-Makanan itu tidak cukup untuk disebut bekal. Namun, beberapa suap pada waktu yang tepat dapat membuat seseorang tetap berdiri.
+Makanan itu tidak cukup untuk disebut bekal. Namun, beberapa suap pada waktu yang tepat dapat membantu seseorang menyelesaikan pekerjaan.
 
 “Cepat habiskan!”
 
@@ -90,7 +90,7 @@ Suara itu datang dari pintu halaman.
 
 Ma Zhen berjalan masuk dengan tongkat kayu hitam di tangan kanan. Tubuhnya kekar, lehernya tebal, dan hidungnya pernah patah hingga pangkalnya tampak sedikit miring. Ia mengenakan pakaian pengawas yang lebih baik daripada kain kerja para budak, meski ujung jubahnya tetap berdebu. Dua penjaga mengikuti dari belakang.
 
-Orang-orang segera menunduk dan mempercepat makan.
+Orang-orang segera menunduk dan makan lebih cepat.
 
 Ma berhenti di depan meja pencatatan. Ia mengambil papan kayu, memeriksa tanda-tandanya, lalu mengetuk permukaannya dengan ujung tongkat.
 
@@ -202,7 +202,7 @@ Ia tidak memiliki bukti yang dapat dibawa kepada siapa pun. Ia hanya melihat tak
 
 Ia membersihkan jari pada kain celana, lalu berdiri ketika kentongan berikutnya berbunyi.
 
-Pekerjaan sore lebih ringan, tetapi berlangsung lebih lama. Qian diminta memilah tali, mengikat beberapa bundel, dan memindahkan peti kecil ke rak. Saat bekerja, ia beberapa kali melihat jalan luar melalui celah pagar. Jalan itu menurun melewati lereng berbatu, lalu menghilang di balik pepohonan. Dari tempatnya berdiri, ia tidak dapat melihat ke mana jalan tersebut berakhir.
+Pekerjaan sore tidak seberat pengangkutan karung, tetapi berlangsung lebih lama. Qian diminta memilah tali, mengikat beberapa bundel, dan memindahkan peti kecil ke rak. Saat bekerja, ia beberapa kali melihat jalan luar melalui celah pagar. Jalan itu menurun melewati lereng berbatu, lalu menghilang di balik pepohonan. Dari tempatnya berdiri, ia tidak dapat melihat ke mana jalan tersebut berakhir.
 
 Sore itu, gerbang kembali terbuka untuk sebuah kereta. Roda kayunya berderit ketika melewati ambang. Seorang penjaga memeriksa tanda, lalu mengangkat palang. Di belakang kereta, seorang pekerja membawa karung kosong. Ia tidak menoleh ke kiri atau kanan. Langkahnya cepat, seolah takut terlambat mengikuti rombongan.
 
@@ -212,7 +212,7 @@ Ia tidak pernah mengira gerbang itu mustahil dilewati. Kayunya tidak setebal tem
 
 Di luar Lingjian, orang-orang hidup dengan aturan yang berbeda. Seorang pendekar pengembara dapat menerima pekerjaan dari pedagang, tetapi ia juga dapat menjadi sasaran perampas jalan. Sebuah perguruan kecil mungkin menerima murid, tetapi belum tentu mampu melindungi mereka dari sekte yang lebih kuat. Keluarga bela diri dapat memiliki teknik turun-temurun, sementara orang tanpa guru harus mencari kesempatan untuk belajar atau membayar mahal untuk mendapat petunjuk. Tenaga dalam dan kemampuan menggunakan senjata menentukan banyak hal di Jianghu. Qian belum memiliki keduanya.
 
-Sebuah pintu dapat terbuka, tetapi itu belum tentu jalan keluar.
+Gerbang itu dapat dilewati, tetapi melintasinya tanpa bekal dan perlindungan tidak akan membuatnya bebas.
 
 Kentongan penutup hari berbunyi menjelang gelap. Para pekerja mengembalikan alat dan berbaris untuk diperiksa. Qian berdiri di antara mereka, menunggu penjaga menghitung jumlah orang. Ma Zhen datang belakangan, memeriksa papan tugas, lalu menyuruh semua orang kembali ke barak.
 
