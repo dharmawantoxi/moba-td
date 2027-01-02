@@ -2,7 +2,7 @@
 
 Di Zhongyuan, reputasi sebuah sekte memengaruhi cara orang memperlakukan anggotanya bahkan sebelum mereka bertemu. Para pedagang menghitung jalur dagang berdasarkan wilayah pengaruh perguruan bela diri. Pengawal karavan mencari perlindungan dari keluarga pendekar atau sekte yang menguasai jalan tertentu. Pendekar pengembara menawarkan kemampuan mereka kepada orang yang sanggup membayar. Di kota-kota, orang membicarakan perguruan pedang, aliran tombak, keluarga yang mewariskan teknik telapak, kelompok bersenjata, dan para ahli yang memilih hidup jauh dari aturan sekte.
 
-Kehidupan para pendekar, perguruan, keluarga bela diri, dan kelompok bersenjata itu dikenal sebagai Jianghu.
+Kehidupan para pendekar, perguruan, keluarga bela diri, dan kelompok bersenjata itu dikenal sebagai Jianghu. Para pendekar melatih tubuh, mengolah tenaga dalam, dan mempelajari teknik senjata maupun tangan kosong. Ilmu pedang, tombak, telapak, serta langkah ringan memiliki aliran dan cara latihan yang berbeda. Pendekar yang telah mencapai tingkat tinggi dapat menyalurkan tenaga dalam ke gerakan dan senjatanya, menghasilkan daya yang tidak dimiliki orang biasa.
 
 Kekaisaran Dacheng memiliki pejabat, hukum, dan pasukannya sendiri, tetapi pengaruh mereka tidak selalu menjangkau setiap jalan pegunungan atau wilayah yang dikuasai kekuatan bela diri. Sebuah sekte besar dapat menjaga jalur dagang, mengatur perguruan kecil, menerima murid dari keluarga berpengaruh, atau berselisih dengan kekuatan lain karena sumber daya. Di antara kekuatan regional Zhongyuan, Sekte Lingjian dikenal sebagai sekte pedang yang berpengaruh kuat. Namanya dihormati di wilayah sekitar markas, dan pedangnya dikenal oleh para pedagang senjata. Namun, Lingjian bukan sekte terkuat di seluruh Zhongyuan. Masih ada banyak perguruan, keluarga bela diri, dan kekuatan lain yang tidak tunduk kepadanya.
 
@@ -12,7 +12,7 @@ Pada usia empat belas tahun, ia sudah menghabiskan sebagian besar hidup yang dap
 
 Pagi di barak budak selalu dimulai sebelum matahari muncul.
 
-Qian membuka mata ketika kentongan pertama memukul udara dingin. Ia tidak langsung bangkit. Selama beberapa tarikan napas, ia mendengarkan suara di sekelilingnya: tikar bergesek, batuk tertahan, seseorang mengumpat pelan karena sikunya terinjak, lalu langkah penjaga yang melewati sisi luar barak.
+Qian membuka mata ketika bunyi kentongan pertama terdengar di udara pagi yang dingin. Ia tidak langsung bangkit. Selama beberapa tarikan napas, ia mendengarkan suara di sekelilingnya: tikar bergesek, batuk tertahan, seseorang mengumpat pelan karena sikunya terinjak, lalu langkah penjaga yang melewati sisi luar barak.
 
 Langkah itu menjauh.
 
@@ -22,7 +22,7 @@ Ruangan panjang tersebut dipenuhi bau jerami lembap, kain yang tidak sempat keri
 
 Qian melipat tikarnya hingga menjadi gulungan kecil. Tubuhnya ramping, tetapi otot di bahu, lengan, dan punggungnya mengeras karena bertahun-tahun melakukan pekerjaan fisik. Ia tidak memiliki tubuh seorang pendekar. Bahunya mulai terbentuk, tetapi kekuatan yang dimilikinya berasal dari mengangkat, menarik, dan memindahkan barang, bukan dari latihan bela diri. Kapalan menebal di telapak tangannya, terutama di bawah jari-jari.
 
-Wajahnya tampan untuk seorang anak yang hidup dalam keadaan seperti itu. Alis hitamnya tegas, matanya gelap dan tenang, hidungnya lurus, dan garis rahangnya mulai terlihat. Rambut hitamnya dipotong sederhana agar tidak mengganggu pekerjaan. Tatapannya jarang menetap terlalu lama pada satu orang. Ia terbiasa memperhatikan tangan, pijakan, jarak, dan jalan keluar sebelum memutuskan apa yang harus dilakukan.
+Ia seorang remaja berwajah tampan, dengan alis hitam tegas, mata gelap yang tenang dan waspada, hidung lurus, serta garis rahang yang mulai terlihat.  Rambut hitamnya dipotong sederhana agar tidak mengganggu pekerjaan. Tatapannya jarang menetap terlalu lama pada satu orang. Ia terbiasa memperhatikan tangan, pijakan, jarak, dan jalan keluar sebelum memutuskan apa yang harus dilakukan.
 
 Qian mengenakan pakaian kerja yang tergantung di sisi tempat tidurnya: baju kain kasar berwarna kelabu kusam, celana longgar yang sudah beberapa kali ditambal, dan alas kaki dari anyaman serat. Kain di bagian siku lebih gelap karena keringat lama. Ia mengikat tali pinggang, lalu meraba kantong kain kecil yang dijahit di bagian dalam baju. Kosong, kecuali sepotong tali pendek yang disimpannya untuk mengikat barang. Tidak ada uang di sana. Tidak pernah ada.
 
