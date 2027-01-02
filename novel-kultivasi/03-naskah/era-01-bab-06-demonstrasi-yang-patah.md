@@ -82,7 +82,7 @@ Tebasan dilepaskan.
 
 Bilah Fang bergerak dari atas ke bawah dalam lintasan pendek. Tidak ada gelombang qi yang melesat dari pedang. Pada saat bilah menyentuh sasaran, tenaga dalam yang dialirkan melalui lengan dan pedang dipusatkan pada titik benturan. Permukaan sasaran retak tepat di sana. Retakan itu menjalar menembus lapisan luar hingga serat bagian dalam, lalu seluruh papan pecah dengan bunyi keras. Daya tebasnya bekerja pada sasaran yang disentuh bilah, bukan pada sesuatu yang berada jauh di depan Fang.
 
-Hantaman tersebut diteruskan ke dudukan kayu.
+Saat sasaran pecah, sisa dorongan benturan dan pecahan papan menghantam dudukan kayu. Bukan gelombang qi yang merambat ke rangka.
 
 Rangka menerima hentakan ketika roda pemandu di sisi kanan tertahan. Dudukan tidak dapat meluncur mengikuti arah dorongan. Bagian kiri bergerak lebih dahulu, sedangkan sisi kanan tertahan pada poros. Tali penarik menegang sampai serat yang telah aus terpisah.
 
