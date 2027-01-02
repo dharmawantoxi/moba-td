@@ -120,11 +120,13 @@ Pei Zhaolin adalah murid luar Sekte Yunjin, sebuah perguruan pedang regional yan
 
 Pei Zhaolin memiliki gaya pedang yang berbeda dari Lingjian, dengan perubahan irama dan jangkauan yang membuat Qian kesulitan membaca serangannya pada awal pertemuan. Ia menjadi penghubung pertama Qian dengan murid dari kekuatan bela diri lain. Jangan menjadikannya sahabat, rival abadi, atau wakil dari seluruh Sekte Yunjin. Pandangannya terhadap Qian dapat berubah berdasarkan duel dan perilaku yang ia saksikan.
 
-### Fang Jichuan — Pemimpin Kelompok Tugas Lapangan Era 2
+### Fang Jichuan — Murid Luar Senior dan Pemimpin Kelompok Tugas Lapangan Era 2
 
-**Murid luar senior berusia dua puluh tiga tahun, bertubuh tegap, berkulit kecokelatan, berambut hitam yang diikat tali hitam, dan memiliki bekas luka lama di pipi kiri.**
+**Murid luar senior berusia dua puluh tiga tahun, bertubuh tegap, berkulit kecokelatan, berambut hitam yang diikat tali hitam, dan memiliki bekas luka lama di pipi kiri. Ia membawa pedang lurus bersarung polos dan mengenakan jubah biru murid luar dengan sulaman garis perak di lengan sebagai penanda kedudukan senior.**
 
-Fang Jichuan membawa pedang lurus dengan sarung polos. Ia telah beberapa kali mengikuti tugas lapangan, tetapi bukan pendekar tingkat tinggi dan bukan pengajar. Ia berbicara singkat, memeriksa medan sebelum bergerak, serta menilai jumlah lawan dan kondisi anggota sebelum mengambil keputusan. Ia tidak suka keberanian yang mengabaikan risiko. Dalam tugas pencarian Song Jue, ia memegang komando dan memerintahkan mundur setelah dua anggota terluka. Ia bukan mentor tetap Qian dan tidak perlu muncul lagi jika cerita tidak membutuhkannya.
+Fang Jichuan pertama kali diperkenalkan dalam Bab 4 ketika memperagakan Tebasan Pemecah Inti kepada murid luar di halaman Balai Pengajaran. Ia menjelaskan teknik dan tingkatan kultivasi kepada para murid yang lebih muda, tetapi bukan pengajar resmi atau ahli tertinggi Lingjian. Perkenalan itu menjadi dasar agar Qian mengenali dan mengingatnya ketika kelak berinteraksi lagi sebagai murid luar.
+
+Fang telah beberapa kali mengikuti tugas lapangan. Ia berbicara singkat, memeriksa medan sebelum bergerak, serta menilai jumlah lawan dan kondisi anggota sebelum mengambil keputusan. Ia tidak suka keberanian yang mengabaikan risiko. Dalam tugas pencarian Song Jue pada Era 2, ia memegang komando dan memerintahkan mundur setelah dua anggota terluka. Ia bukan mentor tetap Qian; hubungan mereka berkembang melalui kedudukan senior-junior dan tugas yang mempertemukan kepentingan mereka, bukan melalui bimbingan pribadi tanpa alasan.
 
 ### Zhao Ning — Anggota Kelompok Tugas Lapangan Era 2
 
