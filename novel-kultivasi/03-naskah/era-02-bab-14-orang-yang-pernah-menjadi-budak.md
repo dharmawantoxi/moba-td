@@ -74,7 +74,7 @@ Lelaki itu memandang keping tanda tersebut sekali lagi. “Sudah berapa lama ber
 
 Ia mengangguk pelan. “Aku juga pernah menjadi budak Lingjian.”
 
-Qian tidak segera menjawab. Ia memeriksa wajah lelaki itu, lalu lambang awan hitam pada jubahnya. “Anda Shen Kuo?”
+Qian tidak segera menjawab. Ia memeriksa wajah lelaki itu, lalu lambang awan hitam pada jubahnya. “kamu Shen Kuo?”
 
 “Benar.”
 
@@ -90,41 +90,41 @@ Shen melihat kain yang membalut jari Qian. “Tanganmu terluka.”
 
 Shen tidak menyentuh luka itu atau memanggil tabib. Ia hanya mengangguk, lalu memberi ruang agar Qian dapat melewatinya. Sikapnya tidak menunjukkan bahwa ia hendak mengambil alih urusan Qian.
 
-Qian tetap berdiri. “Anda dahulu budak Lingjian?”
+Qian tetap berdiri. “kamu dahulu budak Lingjian?”
 
 “Bertahun-tahun.” Shen menyandarkan satu tangan pada tiang. “Aku dibeli ketika masih kecil. Aku bekerja di tempat penyimpanan, mengangkut barang, dan mengikuti perintah orang yang memegang daftar. Aku tidak memiliki hak memilih tugas. Jika ada pekerjaan yang dianggap terlalu berbahaya bagi murid, budak dapat diperintahkan mengerjakannya.”
 
 Qian mengenal keadaan itu. Ia tidak membutuhkan penjelasan tentang bagaimana perintah diberikan atau apa yang terjadi jika seorang budak menolak.
 
-“Bagaimana Anda keluar?” tanyanya.
+“Bagaimana kamu keluar?” tanyanya.
 
 “Pemimpin Kelompok Pengawal Heiyun menebus kontrak kepemilikanku. Ia membayar nilai yang diminta Lingjian dan mengurus pengalihan kepemilikannya. Setelah urusan itu selesai, aku tidak lagi tercatat sebagai budak sekte.”
 
-“Lalu Anda bebas?”
+“Lalu kamu bebas?”
 
 Shen terdiam sebentar. “Statusku berubah. Kewajibanku tidak hilang.”
 
-Ia menjelaskan bahwa pemimpin Heiyun tidak membayar penebusan itu sebagai pemberian tanpa syarat. Shen menerima tempat di dalam kelompok dan harus menjalankan tugas yang ditetapkan dalam kesepakatan mereka. Ia mengawal rombongan, menjaga anggota, mengikuti perintah pemimpin, serta memenuhi tanggung jawab kelompok. Selama kewajibannya belum selesai, ia tidak dapat meninggalkan Heiyun sesuka hati.
+Ia menjelaskan bahwa pemimpin Heiyun tidak membayar penebusan itu sebagai pemberian tanpa syarat. Shen menerima tempat di dalam kelompok dan harus menjalankan tugas yang ditetapkan dalam kesepakatan mereka. Ia mengawal rombongan, menjaga anggota, mengikuti perintah pemimpin, serta memenuhi tanggung jawab kelompok. Heiyun menerima pekerjaan dari pedagang dan pemilik barang untuk mengawal kereta, rombongan perjalanan, serta jalur perdagangan. Pengurus kontrak dan perbekalan mengatur pembayaran serta muatan; kepala rombongan memimpin pengawal di perjalanan; anggota seperti Shen menjalankan penjagaan dan tugas sesuai kesepakatan. Upah kontrak menjadi pemasukan kelompok dan dibagikan menurut peran serta kewajiban masing-masing. Selama kewajibannya belum selesai, Shen tidak dapat meninggalkan Heiyun sesuka hati.
 
-“Apakah mereka dapat menjual Anda kembali?” tanya Qian.
+“Apakah mereka dapat menjual kamu kembali?” tanya Qian.
 
 “Tidak. Aku bukan barang milik mereka. Namun, aku juga tidak dapat mengabaikan perjanjian yang membuatku keluar dari Lingjian.” Shen memandang halaman tempat beberapa anggota Heiyun sedang memeriksa perlengkapan. “Ada perbedaan antara menjadi milik seseorang dan memiliki kewajiban kepada sebuah kelompok. Perbedaan itu penting, meskipun keduanya tetap membatasi pilihan.”
 
 Qian menunduk melihat keping kayu di pinggangnya. Nomor pencatatannya masih terukir jelas. Ia tidak tahu berapa besar nilai penebusan yang dibayar untuk Shen, atau syarat apa yang diterima lelaki itu. Ia juga tidak tahu apakah pemimpin Heiyun akan bersedia membayar untuk orang lain.
 
-“Apakah Anda menyesal menerima penebusan itu?” tanyanya.
+“Apakah kamu menyesal menerima penebusan itu?” tanyanya.
 
 “Tidak.” Jawaban Shen singkat. “Aku tidak ingin kembali menjadi milik Lingjian. Tetapi aku tidak akan mengatakan bahwa hidupku sekarang tanpa beban.”
 
-“Apakah Anda dapat pergi setelah kewajiban itu selesai?”
+“Apakah kamu dapat pergi setelah kewajiban itu selesai?”
 
 “Jika semua syarat perjanjian dipenuhi dan pemimpin kelompok tidak memiliki tuntutan lain yang sah, aku dapat menentukan langkah berikutnya. Itu tidak sama dengan keadaanmu sekarang.”
 
-Qian mengangkat wajah. “Mengapa Anda menceritakan ini kepada saya?”
+Qian mengangkat wajah. “Mengapa kamu menceritakan ini kepada saya?”
 
 “Karena aku melihat tanda itu. Aku tahu apa artinya.” Shen tidak mengalihkan pandangan. “Aku tidak mengenalmu. Aku juga tidak tahu apa yang akan kamu lakukan setelah mendengar ceritaku.”
 
-“Apakah Anda hendak menawarkan sesuatu?”
+“Apakah kamu hendak menawarkan sesuatu?”
 
 “Tidak.”
 
