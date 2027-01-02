@@ -12,9 +12,9 @@ Pertanyaan itu tidak akan terjawab dengan berdiri di halaman dan memandang dari 
 
 Setelah pembagian bubur, kelompok pekerja dikumpulkan di depan gudang. Ma Zhen datang membawa papan tugas. Ia menyebut nama, jumlah barang, dan tempat tujuan tanpa menjelaskan lebih jauh. Ketika sampai pada nama Qian, ia menunjuk beberapa gulung tali pengikat dan dua peti kecil.
 
-“Kau bawa ini ke gudang luar. Serahkan kepada penjaga persediaan. Setelah itu kembali ke sini.”
+“Kau bawa ini ke gudang luar. Serahkan kepada penjaga persediaan. Setelah itu kembali ke sini.” Pengawas itu menyodorkan keping tugas tanpa menunggu pertanyaan.
 
-Qian menunduk. “Baik.”
+Qian menunduk. “Baik.” Ia menerima keping itu dengan kedua tangan.
 
 Ma menyerahkan keping kayu tipis dengan cap Balai Urusan Dalam. Pada satu sisinya terdapat goresan yang menandai jenis barang dan tujuan pengiriman. Di sisi lain ada tanda kecil yang menunjukkan jumlah pekerja yang ditugaskan.
 
@@ -46,7 +46,7 @@ Penjaga itu memeriksa cap, lalu membandingkannya dengan papan kecil yang tergant
 
 “Penjaga persediaan.”
 
-Penjaga itu mengamati wajah Qian sebentar. “Jangan berhenti di jalan. Setelah barang diterima, kembali melalui gerbang ini.”
+Penjaga itu mengamati wajah Qian sebentar, seolah memastikan ia memahami batas tugasnya. “Jangan berhenti di jalan. Setelah barang diterima, kembali melalui gerbang ini.”
 
 Qian mengangguk.
 
@@ -124,7 +124,7 @@ Penjaga itu tidak langsung mengembalikan keping. Ia menatap Qian, kemudian meman
 
 Penjaga kanan mengambil papan catatan. Jarinya bergerak menyusuri beberapa baris. Qian berdiri diam dengan peti kosong di tangan. Ia dapat merasakan berat peti itu semakin menekan lengan, tetapi tidak menggeser posisinya.
 
-“Namamu?” tanya penjaga kanan.
+“Namamu?” tanya penjaga kanan. Tatapannya berpindah dari keping kayu ke wajah Qian.
 
 “Qian.”
 
@@ -160,9 +160,9 @@ Menjelang siang, sebuah keributan kecil terdengar dari halaman sebelah. Seorang 
 
 “Aku masih bisa memilah barang,” kata Luo. “Tidak perlu mengangkat beban berat.”
 
-Ma memandang kakinya. “Kau sudah dua kali menjatuhkan barang.”
+Ma memandang kaki Luo, lalu mengangkat alis. “Kau sudah dua kali menjatuhkan barang.”
 
-“Peti itu licin. Aku bisa mengikatnya lebih dulu.”
+“Peti itu licin. Aku bisa mengikatnya lebih dulu.” Luo berusaha berdiri tegak meski lututnya goyah.
 
 “Gudang tidak membayar orang untuk duduk dan mengikat tali.”
 
@@ -170,9 +170,9 @@ Luo menunduk. “Beri aku pekerjaan yang tidak perlu mengangkat.”
 
 Ma mengambil papan tugas dari tangan pembantu pencatat dan membuat satu tanda. “Mulai besok kau dipindahkan ke tempat pengumpulan batu di lereng. Mereka membutuhkan orang untuk memilah pecahan dan membersihkan jalur.”
 
-Luo terdiam. “Kakiku tidak kuat menuruni lereng.”
+Luo terdiam. Jemarinya mengencang pada tongkat. “Kakiku tidak kuat menuruni lereng.”
 
-“Kalau tidak sanggup, katakan saja kau tidak sanggup bekerja.”
+“Kalau tidak sanggup, katakan saja kau tidak sanggup bekerja.” Ma mengucapkannya tanpa melembutkan suara.
 
 “Aku masih bisa—”
 
