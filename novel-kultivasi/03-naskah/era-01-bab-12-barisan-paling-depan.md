@@ -1,6 +1,6 @@
 # Bab 12 — Barisan Paling Depan
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Pemeriksaan atas insiden demonstrasi belum menghasilkan keputusan. Pihak Balai Pengajaran masih mengumpulkan keterangan, sedangkan Ma tetap menjalankan pembagian kerja di gudang. Pagi itu, Qian sedang mengangkat peti kayu ketika seorang petugas Balai Urusan Dalam datang bersama dua penjaga. Mereka membawa gulungan daftar dan papan catatan. Petugas itu mengenakan jubah abu-abu dengan tanda balai di bagian dada. Ia tidak memeriksa barang yang sedang dipindahkan. Ia langsung meminta pengawas gudang menunjukkan daftar budak yang dapat dialokasikan untuk tugas luar.
 
