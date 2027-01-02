@@ -131,7 +131,7 @@ Klimaks Era 4 adalah perubahan status Qian yang sah setelah ia memenuhi standar 
 4. Jangan mengisi era dengan latihan dasar tanpa perkembangan dramatik.
 5. Jangan membuat Qian tiba-tiba mampu menandingi murid resmi atau menguasai teknik rahasia hanya dengan melihat.
 6. Jangan menganggap rekomendasi sebagai kelulusan ujian, pembebasan, atau pengangkatan menjadi murid.
-7. Bedakan fungsi Bab 35 dan 36: Bab 45 menguji pembacaan medan dan adaptasi terhadap lingkungan; Bab 46 menguji pemahaman serta pelaksanaan gerakan pedang.
+7. Bedakan fungsi Bab 35 dan 36: Bab 35 menguji pembacaan medan dan adaptasi terhadap lingkungan; Bab 36 menguji pemahaman serta pelaksanaan gerakan pedang.
 8. Bab 37 harus menjadi demonstrasi pertarungan lintas senjata yang memperlihatkan penguasaan jarak dan ruang, bukan uraian teori senjata semata.
 9. Setiap bab harus memberi pengalaman atau perubahan keadaan yang berbeda; variasi lokasi atau tokoh saja tidak cukup.
 
