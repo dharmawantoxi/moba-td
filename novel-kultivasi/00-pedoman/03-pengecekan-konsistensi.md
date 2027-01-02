@@ -1,11 +1,14 @@
 # Pengecekan Konsistensi: LANGIT KEDUA
 
-> **Status:** daftar periksa inti yang berlaku untuk tahap roadmap dan ringkasan bab. Catatan audit prosa lama tidak lagi menjadi acuan aktif karena seluruh prosa telah dihapus dan alur sedang direkonstruksi dari awal hingga akhir.
+ > **Status:** daftar periksa inti untuk roadmap dan prosa. Prosa baru ditulis bertahap per era setelah rancangan era dan seluruh garis besar bab dalam era tersebut disetujui. Setiap draf bab diperiksa terhadap pedoman, kanon, dan bab-bab sebelumnya sebelum diajukan kepada pengguna.
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: audit konsistensi kanon dan roadmap Era 1–7, yang seluruh rancangan era dan garis besar babnya telah disetujui (Bab 1–67), lalu melanjutkan perencanaan era berikutnya.
-- Folder `03-naskah/` sengaja kosong. Jangan menulis prosa sebelum seluruh perjalanan cerita dari pembukaan hingga ending dan garis besar babnya selesai dirancang, diaudit, serta disetujui.
+- Tahap aktif: penulisan prosa Era 1 secara berurutan, satu bab utuh pada satu waktu, sambil melanjutkan perencanaan era berikutnya.
+- Prosa boleh dimulai untuk era yang rancangan dan seluruh garis besar babnya telah disetujui. Tidak perlu menunggu seluruh perjalanan cerita sampai ending selesai dirancang.
+- Setelah setiap draf bab selesai, periksa kesinambungan dengan Bible, rupa tokoh, sistem kultivasi dan teknik, roadmap era aktif, serta semua bab sebelumnya. Ajukan kepada pengguna untuk evaluasi; jangan lanjut ke bab berikutnya sebelum pengguna menyetujui draf saat ini.
+- Persetujuan roadmap tidak otomatis berarti persetujuan prosa. Perubahan pada bab yang telah disetujui hanya dilakukan atas permintaan pengguna.
+- Perencanaan era mendatang dapat berjalan paralel, tetapi prosa era aktif tidak boleh mengunci peristiwa besar atau jawaban misteri yang belum dirancang.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar dan transisi genre.
 - Bible adalah sumber fondasi; indeks roadmap hanya navigasi, sedangkan setiap dokumen era yang telah disetujui menjadi sumber arah plot untuk era tersebut.
 - Rancangan era dan audit lama hanya bahan historis. Jangan menganggapnya kanon hanya karena pernah ditulis.
