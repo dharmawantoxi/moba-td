@@ -1,6 +1,6 @@
 # Bab 8 — Hukuman Seorang Budak
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Kentongan pertama belum berbunyi ketika Qian dipanggil keluar dari barak.
 
