@@ -1,5 +1,8 @@
 # Era 5 — Arus yang Tak Sejalan
 
+> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
+
+
 **Rentang bab:** 54–63  
 **Jumlah bab:** 10  
 **Status:** Rancangan era dan seluruh garis besar bab disetujui.
