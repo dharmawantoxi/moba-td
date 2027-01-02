@@ -29,8 +29,8 @@ Penomoran aktif:
 
 | Urutan | Rancangan era | Dokumen sumber | Status |
 |---|---|---|---|
-| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan, garis besar, dan prosa Bab 1–12 selesai serta disetujui; era ditutup. |
-| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan dan garis besar Bab 13–24 disetujui; draf Bab 13 telah ditulis dan menunggu evaluasi pengguna. |
+| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Bab 1–11 final; Bab 12 sedang direvisi terarah atas permintaan pengguna untuk memperjelas misi jalur barat. |
+| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan dan garis besar Bab 13–24 disetujui; Bab 13 sedang direvisi untuk menuntaskan misi jalur barat secara konkret sebelum alur Shuanghe. |
 | 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan dan garis besar Bab 25–32 disetujui; prosa menunggu giliran setelah Era 2. |
 | 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan dan garis besar Bab 33–41 disetujui; prosa menunggu giliran setelah Era 3. |
 | 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan dan garis besar Bab 42–50 disetujui; prosa menunggu giliran setelah Era 4. |
@@ -54,4 +54,4 @@ Penomoran aktif:
 
 Era 1 telah selesai: Bab 1–12 telah ditulis, diperiksa, dan disetujui pengguna. Jangan memulai ulang atau mengubah prosa Era 1 tanpa permintaan baru.
 
-Draf Bab 13 — **Kota yang Tidak Mengenal Lingjian** telah ditulis dengan tiga rangkaian berurutan: penyelesaian misi jalur barat, penempatan dan keberangkatan bersama rombongan, lalu pengenalan Kota Shuanghe. Draf tersebut menunggu evaluasi pengguna. Jangan melanjutkan ke Bab 14 sebelum Bab 13 dievaluasi dan disetujui. Pertahankan keputusan pokok Era 2 yang telah disetujui. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7.
+Bab 12 — **Barisan Paling Depan** dan Bab 13 — **Kota yang Tidak Mengenal Lingjian** sedang direvisi terarah agar misi jalur barat memiliki tujuan, sasaran, dan hasil yang tegas: memeriksa apakah Tanjakan Batu Sela dapat dilalui kereta bahan penempaan dari Gudang Pengumpulan Barat. Bab 13 kemudian melanjutkan ke penempatan rombongan Shuanghe dan kedatangan di kota. Kedua naskah menunggu evaluasi pengguna. Jangan melanjutkan ke Bab 14 sebelum Bab 13 dievaluasi dan disetujui. Pertahankan keputusan pokok Era 2 yang telah disetujui. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7.
