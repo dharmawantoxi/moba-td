@@ -1,5 +1,6 @@
 # Bab 3 — Pertukaran dengan Deng Shun
 
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 Pagi itu, Qian ditugaskan memindahkan dua keranjang besi dari gudang perlengkapan ke bengkel kecil di sisi utara kawasan kerja. Keranjang pertama berisi pasak, pengait, dan beberapa potong rantai pendek. Keranjang kedua berisi engsel serta penjepit kayu. Tidak ada satu pun barang yang terlalu besar, tetapi besinya padat dan pegangan keranjang terasa sempit ketika diangkat.
 
 Ma Zhen membagi pekerja menjadi beberapa kelompok. Qian mendapat satu keranjang. Seorang lelaki tua berdiri di dekat keranjang kedua sambil memeriksa tali pengikat pada pegangan.
@@ -8,15 +9,15 @@ Rambut lelaki itu putih dan diikat pendek. Tubuhnya kurus karena usia dan pekerj
 
 “Deng Shun,” kata pembantu gudang. “Kamu bawa keranjang kedua.”
 
-Deng mengangguk. Ia memasukkan kedua tangan ke pegangan, mengangkat keranjang beberapa jengkal, lalu menurunkannya kembali.
+Deng mengangguk. Ia memasukkan kedua tangan ke pegangan, mengangkat keranjang beberapa jengkal, lalu menurunkannya kembali. Dahinya berkerut ketika sisi kanan bergeser.
 
 “Pegangannya longgar,” katanya.
 
-“Sudah diperiksa kemarin,” jawab pembantu gudang.
+“Sudah diperiksa kemarin,” jawab pembantu gudang tanpa mendekat.
 
-“Bagian kanan bergerak ketika diangkat.”
+“Bagian kanan bergerak ketika diangkat.” Deng menggoyangkan pegangan itu sekali agar kerusakannya terlihat.
 
-“Kalau rusak, laporkan kepada Ma. Jangan menahan pekerjaan.”
+“Kalau rusak, laporkan kepada Ma. Jangan menahan pekerjaan.” Pembantu gudang sudah berbalik sebelum Deng menjawab.
 
 Deng tidak membantah. Ia mengambil seutas tali dari rak dan melilitkannya pada sambungan pegangan. Ikatannya cepat dan rapi. Setelah menarik tali itu dua kali untuk menguji kekuatannya, ia kembali mengangkat keranjang.
 
@@ -40,9 +41,9 @@ Ia mengatur posisi kaki, memeriksa ikatan tali, kemudian mengangkat kembali kera
 
 Deng menggerakkan lutut kanannya perlahan. Wajahnya menegang sebentar.
 
-“Lutut Pak Deng sakit?” tanya Qian.
+Qian melirik cara Deng menahan beban pada kaki kiri. “Lutut Pak Deng sakit?”
 
-“Sudah lama.”
+“Sudah lama.” Deng menjawab sambil mengusap sisi lututnya sekilas, lalu kembali memeriksa ikatan.
 
 “Seharusnya keranjang ini dibawa dua orang.”
 
@@ -56,13 +57,13 @@ Qian mengangguk. Ia hendak kembali ketika Deng memanggilnya.
 
 “Cara kamu mengangkat tadi membuat bahumu menahan seluruh beban.”
 
-Qian menoleh.
+Qian menoleh. Ia sempat melihat bahunya sendiri sebelum kembali menatap Deng.
 
-“Keranjangmu tidak terlalu berat,” lanjut Deng. “Namun, kalau kamu terus mengangkat dengan cara itu, punggungmu akan cepat lelah.”
+“Keranjangmu tidak terlalu berat,” lanjut Deng. “Namun, kalau kamu terus mengangkat dengan cara itu, punggungmu akan cepat lelah.” Nada lelaki tua itu tidak menggurui; ia hanya menunjuk bagian tubuh yang dimaksud.
 
 “Saya sudah terbiasa mengangkat barang.”
 
-“Terbiasa belum tentu benar.”
+“Terbiasa belum tentu benar.” Deng mengangkat sebelah alis, lalu mengambil potongan kayu untuk memperagakan.
 
 Deng mengambil sepotong kayu pendek dari meja. Ia meletakkannya di lantai, lalu berdiri dengan kedua kaki terbuka selebar bahu. Lututnya sedikit ditekuk. Punggungnya tetap tegak.
 
@@ -104,7 +105,7 @@ Deng mengambil keranjang kosong dan meletakkannya di lantai.
 
 “Perguruan apa?” tanya Qian.
 
-“Perguruan kecil yang tidak lagi ada. Namanya tidak akan membantumu.”
+Deng tidak langsung menjawab. Ia merapikan tali pada pegangan sebelum berkata, “Perguruan kecil yang tidak lagi ada. Namanya tidak akan membantumu.”
 
 Deng tidak menjelaskan lebih jauh. Ia kembali memeriksa tali pada keranjang.
 
@@ -112,7 +113,7 @@ Qian melihat tangan kirinya. Bekas luka di punggung tangan itu tampak lama, deng
 
 “Pak Deng ingin bekerja di bengkel?” tanya Qian.
 
-“Bagian perbaikan perlengkapan,” jawab Deng. “Mereka membutuhkan orang yang bisa mengikat, menyambung, dan memperbaiki barang. Lututku tidak kuat mengangkat beban sepanjang hari, tetapi tanganku masih bisa bekerja.”
+Deng menoleh ke arah meja tempat engsel dan tali ditumpuk. “Bagian perbaikan perlengkapan,” jawabnya. “Mereka membutuhkan orang yang bisa mengikat, menyambung, dan memperbaiki barang. Lututku tidak kuat mengangkat beban sepanjang hari, tetapi tanganku masih bisa bekerja.”
 
 “Sudah mengajukan permintaan?”
 
@@ -122,13 +123,13 @@ Deng mengikat kembali tali pegangan keranjang. Ia tidak menyebut nama Ma, tetapi
 
 “Kalau saya membantu membawa barang, Pak Deng dapat menyelesaikan pekerjaan perbaikan lebih cepat,” kata Qian.
 
-Deng menatapnya. “Kamu tidak perlu menawarkan bantuan tanpa alasan.”
+Deng menatapnya beberapa saat. “Kamu tidak perlu menawarkan bantuan tanpa alasan.” Suaranya tetap rendah, tetapi sorot matanya menguji maksud Qian.
 
-“Saya ingin belajar cara mengatur napas ketika membawa beban. Saya juga bisa membantu pekerjaan yang membutuhkan dua orang.”
+“Saya ingin belajar cara mengatur napas ketika membawa beban. Saya juga bisa membantu pekerjaan yang membutuhkan dua orang.” Qian tidak menunduk kali ini.
 
-Deng diam sejenak. “Kamu ingin belajar bela diri?”
+Deng diam sejenak. Ia mengamati wajah Qian, mencari tanda bahwa jawaban itu hanya alasan. “Kamu ingin belajar bela diri?”
 
-“Saya ingin tubuh saya tidak cepat habis ketika bekerja. Kalau ada hal lain yang bisa saya pelajari, saya tidak akan menolaknya.”
+“Saya ingin tubuh saya tidak cepat habis ketika bekerja. Kalau ada hal lain yang bisa saya pelajari, saya tidak akan menolaknya.” Qian menjawab tanpa tergesa.
 
 Jawaban itu membuat Deng mengamati Qian beberapa saat. Ia tidak tersenyum atau menunjukkan kekaguman.
 
@@ -142,7 +143,7 @@ Ia memperagakan gerakan itu tanpa mengangkat apa pun. Dada dan perutnya bergerak
 
 Qian mencoba mengikutinya. Tarikan pertamanya terlalu panjang. Ia mengembuskan napas sebelum sempat mengangkat tangan.
 
-“Tidak perlu dibuat panjang,” kata Deng. “Bernapaslah sewajarnya. Yang penting jangan terburu-buru dan jangan menahan udara ketika tenaga mulai dikeluarkan.”
+“Tidak perlu dibuat panjang,” kata Deng. Ia mengangkat satu tangan, memberi isyarat agar Qian menghentikan tarikan napas yang terlalu dalam. “Bernapaslah sewajarnya. Yang penting jangan terburu-buru dan jangan menahan udara ketika tenaga mulai dikeluarkan.”
 
 Qian mencoba lagi. Kali ini ia mengambil napas, mengangkat keranjang kosong, lalu mengembuskannya perlahan ketika memindahkan beban ke meja.
 
@@ -172,7 +173,7 @@ Deng mulai memilah barang. Qian membantu memindahkan keranjang kosong ke sisi me
 
 “Tidak masalah.”
 
-“Jangan terlalu sering mengatakan tidak masalah. Kalau kamu membantu, pastikan memang tidak membuat pekerjaanmu sendiri terbengkalai.”
+“Jangan terlalu sering mengatakan tidak masalah. Kalau kamu membantu, pastikan memang tidak membuat pekerjaanmu sendiri terbengkalai.” Deng mengatakannya sambil tetap memilah engsel, tetapi ia menunggu sampai Qian mengangguk sebelum melanjutkan pekerjaan.
 
 Qian mengingat perkataan itu. Ia kembali memeriksa barang yang menjadi tanggung jawabnya sebelum meninggalkan bengkel.
 
