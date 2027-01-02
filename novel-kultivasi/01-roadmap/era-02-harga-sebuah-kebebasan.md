@@ -1,7 +1,7 @@
 # Era 2 — Harga Sebuah Kebebasan
 
 **Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
-**Tahap: Draf Bab 13 telah ditulis dan menunggu evaluasi pengguna.**
+**Tahap: Bab 12 dan Bab 13 sedang direvisi terarah untuk memperjelas misi jalur barat; kedua naskah menunggu evaluasi pengguna.**
 
 ## Identitas era
 
@@ -31,16 +31,17 @@ Bab 13 diperpanjang untuk menutup secara langsung penugasan jalur barat yang dim
 
 **Rangkaian A — Penyelesaian penugasan jalur barat**
 
-- Bab dibuka tepat setelah Qian melewati tikungan di jalur barat bersama budak lain. Lanjutkan ancaman yang sudah ditanam di akhir Bab 12, terutama jejak di tanah lembap dan pergerakan kerikil di dekat lereng. Jangan mengulang pembukaan atau menjelaskan ulang keputusan penugasan.
-- Tuntaskan misi melalui rangkaian kejadian konkret yang memperlihatkan bahaya jalur tersebut dan posisi rentan para budak di barisan depan. Qian boleh menggunakan pengamatan, akal, dan keputusan pragmatis untuk bertahan, tetapi jangan memberinya kemampuan bela diri, teknik, atau penguasaan tenaga dalam yang belum ia miliki.
-- Konflik tidak boleh berubah menjadi pola Bab 1–12 yang sama: Qian menemukan kejanggalan kerja, memberi peringatan, menyelamatkan orang, lalu dihukum atau disalahkan. Ancaman dan penyelesaiannya harus memiliki mekanisme serta taruhan yang berbeda dan berasal dari keadaan jalur barat yang telah dibangun.
-- Berikan penyelesaian yang jelas terhadap tujuan penugasan: kelompok mengetahui apa yang terjadi di jalur itu dan dapat menyelesaikan tugas atau melaporkan hasilnya. Jangan menyisakan misi seolah belum selesai hanya untuk memindahkan Qian ke alur berikutnya.
-- Tunjukkan akibat yang wajar dari kejadian tersebut pada Qian dan para budak yang terlibat. Jangan otomatis menghadiahkan pembebasan, upah, status, rekomendasi, atau pengakuan bela diri kepada Qian.
-- Setelah tugas selesai, kelompok kembali ke Lingjian. Perjalanan pulang boleh diringkas sesuai kebutuhan ritme, tetapi jangan menghilangkan akibat penting dari misi.
+- Misi resmi: Balai Penempaan membutuhkan pemeriksaan jalur angkut barat antara Gudang Pengumpulan Barat dan Lingjian karena pengiriman bahan penempaan dijadwalkan bergerak tiga hari kemudian, sementara Tanjakan Batu Sela dilaporkan menyempit setelah hujan. Kelompok harus memastikan apakah kereta bermuatan dapat melewati jalur utama; jika tidak, mereka wajib memeriksa cabang utara dan menentukan batas penggunaannya.
+- Perlengkapan berupa tali, pasak, dan alat gali memiliki fungsi jelas: memasang penanda dan tali penuntun pada jalur yang masih kokoh, bukan membangun ulang lereng yang runtuh. Misi tidak memberi izin kepada kelompok untuk memaksakan kereta melewati medan yang tidak layak.
+- Bab dibuka tepat setelah Qian melewati tikungan di jalur barat. Ancaman hewan liar dan longsoran menjadi hambatan fisik yang memperlihatkan mengapa pemeriksaan perlu dilakukan, tetapi Qian tidak menjadi pemecah masalah atau penyelamat. Ia bertahan secara pragmatis; murid yang bertanggung jawab menangani ancaman dan menentukan rute.
+- Cabang utara ternyata hanya layak bagi pejalan kaki dan kelompok kecil, bukan kereta bermuatan. Hasil misi harus tegas: jalur utama ditutup sementara, cabang utara diberi batas penggunaan, dan tidak ada rute pengganti yang aman bagi kereta.
+- Kelompok kembali dengan laporan yang menyatakan pengiriman bahan dari Gudang Pengumpulan Barat harus ditunda atau dialihkan sampai jalur utama diperkuat atau rute lain disiapkan. Dengan demikian, tujuan operasional misi selesai meskipun jalan tidak berhasil dibuka.
+- Tunjukkan akibat wajar: seorang budak terluka berat, Qian mengalami benturan ringan, perlengkapan rusak, dan tidak ada upah, pembebasan, status, rekomendasi, atau pengakuan bela diri. Setelah laporan diserahkan, Qian tetap budak dan kembali ke daftar penempatan.
+- Setelah tugas selesai, kelompok kembali ke Lingjian. Perjalanan pulang boleh diringkas tanpa menghilangkan akibat penting.
 
 **Rangkaian B — Penempatan untuk rombongan Shuanghe**
 
-- Setelah Qian kembali, statusnya tetap budak Lingjian. Namanya tetap berada dalam Daftar Budak Tugas Berisiko; penyelesaian satu tugas tidak menghapusnya dari daftar atau memberinya hak memilih pekerjaan.
+- Setelah Qian kembali dan laporan jalur barat diterima, statusnya tetap budak Lingjian. Namanya tetap berada dalam Daftar Budak Tugas Berisiko; penyelesaian satu tugas tidak menghapusnya dari daftar atau memberinya hak memilih pekerjaan.
 - Balai Urusan Dalam kemudian mengalokasikannya sebagai pembawa barang dan pelayan untuk rombongan Lingjian yang dipimpin murid luar senior Fang Jichuan menuju Kota Shuanghe. Penempatan ini merupakan keputusan balai, bukan tawaran yang dapat diterima atau ditolak Qian.
 - Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
 - Peralihan dari tugas jalur barat ke penugasan rombongan harus terasa masuk akal dalam urutan waktu. Hindari kesan bahwa Qian baru kembali lalu seketika dikirim lagi tanpa jeda atau proses penempatan yang dapat dipahami.
