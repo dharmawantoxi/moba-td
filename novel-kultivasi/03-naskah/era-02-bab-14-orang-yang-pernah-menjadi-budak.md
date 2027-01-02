@@ -1,6 +1,6 @@
 # Bab 14 — Orang yang Pernah Menjadi Budak
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Malam setelah rombongan tiba, tidak ada pertemuan resmi antara Lingjian dan Heiyun. Kedua kelompok tetap berada di bagian penginapan masing-masing. Penjagaan diperketat di lorong yang menghubungkan bangunan utama dengan halaman samping, sementara para murid Lingjian dan anggota Heiyun hanya berhubungan ketika harus mengatur tempat atau perlengkapan.
 
