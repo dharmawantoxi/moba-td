@@ -282,6 +282,14 @@ Teknik ini memungkinkan Qian mengubah distribusi, posisi, dan waktu pelepasan te
 
 Kegagalan koordinasi, gangguan aliran, salah membaca lawan, atau cadangan qi yang tidak cukup dapat menggagalkan rangkaian. Bentuk penuhnya baru dapat dipertimbangkan setelah Qian memahami dan menguji hubungan Aliran Inti, Aliran Cabang, serta Aliran Silang; nama teknik tidak boleh mendahului proses tersebut.
 
+### 6.8 Kepemilikan dan Tahap Pengembangan
+
+- Daftar di atas berisi konsep dan nama kerja, bukan daftar teknik yang telah dikuasai Qian. Tidak ada jurus pribadi bernama yang telah menjadi kemampuan Qian pada akhir Era 7.
+- Jika suatu konsep kelak benar-benar dikembangkan Qian, teknik itu menjadi teknik pribadinya, bukan teknik eksklusif Lingjian atau perguruan lain. Nama, prinsip, fungsi, batas, sumber, dan kepemilikannya harus ditetapkan saat proses pembentukannya dirancang.
+- Teknik resmi Lingjian yang ia pelajari secara sah tetap memiliki asal dan afiliasi Lingjian. Mengembangkan teknik pribadi dari prinsip umum yang dipahami tidak berarti Qian boleh menyalin manual atau rangkaian rahasia Lingjian secara utuh.
+- Teknik milik perguruan, keluarga, atau organisasi lain tidak boleh digunakan tanpa izin/pewarisan sah atau jalur perolehan tidak sah yang dijelaskan.
+- Pengamatan tidak otomatis memberi nama, urutan lengkap, metode qi, hak penggunaan, atau kemampuan mengeksekusi teknik orang lain.
+
 ### 6.9 Manifestasi dan Dampak Jurus Bernama
 
 Setiap jurus bernama harus dapat dibayangkan sebagai rangkaian kejadian yang terlihat dan memiliki akibat. Penjelasan tidak boleh berhenti pada nama, tujuan, atau kalimat umum seperti "tenaga dalam menghantam lawan". Saat jurus penting diperkenalkan atau digunakan dalam pertarungan, naskah harus menjelaskan unsur yang relevan berikut:
@@ -310,14 +318,6 @@ Kategori manifestasi yang dapat digunakan sebagai rujukan, bukan daftar wajib:
 Gerbang tingkat harus konsisten dengan Bagian 2.1: Tingkat 1–2 sudah memungkinkan pelepasan sederhana jarak sangat dekat; Tingkat 3–4 memungkinkan pemusatan dan rangkaian yang lebih kuat; Tingkat 5 mendukung pelepasan jarak menengah serta pelindung terbatas; Tingkat 6 memberi kendali aliran yang presisi; Tingkat 7 membuka manifestasi berbentuk; Tingkat 8–9 meningkatkan pemadatan, kestabilan, kendali, dan efisiensi. Tingkat bukan jaminan bahwa semua praktisi memiliki bentuk jurus yang sama.
 
 **Contoh pembacaan prinsip — Tebasan Pemecah Inti:** jurus Fang Jichuan ini memusatkan qi pada titik kontak bilah untuk menembus pertahanan luar dan merusak struktur bagian dalam. Karena prinsipnya adalah pemusatan pada benturan, manifestasinya tidak harus berupa gelombang besar yang terbang dari pedang. Adegan dapat memperlihatkan qi terkumpul pada bagian bilah yang akan mengenai sasaran, lalu dilepaskan tepat ketika kontak terjadi; sasaran menerima kerusakan internal yang lebih besar daripada kerusakan permukaan yang tampak. Jika titik kontak meleset, sudut benturan berubah, atau aliran Fang terganggu, daya tembusnya berkurang. Rincian visual tambahan hanya boleh ditetapkan jika diperlihatkan dalam naskah atau ditambahkan secara konsisten ke catatan teknik; jangan mengarang warna, suara, atau efek tetap tanpa kebutuhan.
-
-### 6.8 Kepemilikan dan Tahap Pengembangan
-
-- Daftar di atas berisi konsep dan nama kerja, bukan daftar teknik yang telah dikuasai Qian. Tidak ada jurus pribadi bernama yang telah menjadi kemampuan Qian pada akhir Era 7.
-- Jika suatu konsep kelak benar-benar dikembangkan Qian, teknik itu menjadi teknik pribadinya, bukan teknik eksklusif Lingjian atau perguruan lain. Nama, prinsip, fungsi, batas, sumber, dan kepemilikannya harus ditetapkan saat proses pembentukannya dirancang.
-- Teknik resmi Lingjian yang ia pelajari secara sah tetap memiliki asal dan afiliasi Lingjian. Mengembangkan teknik pribadi dari prinsip umum yang dipahami tidak berarti Qian boleh menyalin manual atau rangkaian rahasia Lingjian secara utuh.
-- Teknik milik perguruan, keluarga, atau organisasi lain tidak boleh digunakan tanpa izin/pewarisan sah atau jalur perolehan tidak sah yang dijelaskan.
-- Pengamatan tidak otomatis memberi nama, urutan lengkap, metode qi, hak penggunaan, atau kemampuan mengeksekusi teknik orang lain.
 
 ## 7. Jalur Kultivasi Setelah Penghancuran Dantian
 
