@@ -366,3 +366,20 @@ Pemulihan dalam *Langit Kedua* mengikuti dunia martial arts fantasy. Tidak ada s
 - Penyembuhan tidak harus instan. Luka berat dapat membutuhkan beberapa tahap, bahan langka, atau tenaga dalam tabib. Namun jangan menjadikan cedera sebagai alasan berulang untuk meniadakan latihan, pertarungan, dan perkembangan fantasi.
 - Cedera Chen Qian harus ditangani dengan metode yang masuk akal di dalam dunia ini. Jangan menggambarkan perawatan utamanya sebagai sekadar mencuci luka, membalut kain, lalu menunggu seperti pengobatan modern biasa.
 - Konsekuensi luka tetap dipertahankan bila relevan, tetapi pemulihan juga harus memberi ruang bagi keajaiban dan kemajuan khas martial arts fantasy.
+
+## 18. Kejelasan Informasi dan Orientasi Pembaca
+
+Prosa *Langit Kedua* harus memberi pembaca informasi yang cukup untuk memahami siapa yang terlibat, apa yang sedang diperebutkan, bagaimana suatu hal bekerja, dan mengapa akibatnya penting. Pembaca tidak membaca Bible, roadmap, atau catatan penulis. Informasi yang hanya diketahui penulis tidak boleh dianggap otomatis diketahui pembaca.
+
+- Setiap unsur baru yang menjadi dasar konflik atau keputusan—termasuk benda, pusaka, tanda pengenal, aturan, jabatan, organisasi, teknik, istilah bela diri, tempat, perjanjian, dan hubungan antarkelompok—harus diperkenalkan dengan konteks yang cukup sebelum atau ketika unsur itu mulai menentukan tindakan tokoh.
+- Jelaskan fungsi praktis unsur tersebut, siapa yang mengakui atau membutuhkannya, batas atau aturan penggunaannya, serta keuntungan, kerugian, hak, kewajiban, atau risiko yang melekat padanya. Jangan hanya menyebut nama atau bentuk fisiknya lalu mengharapkan pembaca menebak nilainya.
+- Jika dua pihak memperebutkan sesuatu, pembaca harus memahami apa yang akan diperoleh atau hilang masing-masing pihak, mengapa klaim mereka berbeda, dan apa taruhan jika salah satu pihak menang. Perselisihan tidak boleh dibangun di atas nilai penting yang belum pernah dijelaskan.
+- Informasi dapat disampaikan secara alami melalui tindakan, dialog, reaksi, pengalaman, atau narasi yang menyatu dengan adegan. Hindari penjelasan panjang yang terasa seperti catatan ensiklopedia, tetapi jangan mengorbankan kejelasan hanya demi menyembunyikan informasi.
+- Bedakan misteri yang memang sengaja ditahan dari informasi dasar yang wajib dipahami. Asal-usul rahasia, motif tersembunyi, atau jawaban teka-teki boleh ditunda; fungsi dasar benda, konteks konflik, identitas pihak yang sedang bertindak, dan sebab-akibat yang diperlukan untuk memahami adegan tidak boleh dibuat kabur tanpa tujuan dramatik.
+- Istilah atau mekanisme yang sudah diperkenalkan tidak perlu dijelaskan ulang secara lengkap setiap kali muncul. Gunakan pengingat singkat hanya jika jeda panjang, perubahan konteks, atau kompleksitas adegan membuatnya diperlukan.
+- Jangan mengandalkan kesimpulan tokoh sebagai pengganti penjelasan bagi pembaca. Jika Qian menyadari suatu fakta penting, tunjukkan petunjuk yang mendasari kesimpulannya dan berikan konteks yang memungkinkan pembaca mengikuti penalarannya.
+- Hindari prosa generik. Setiap adegan harus memiliki detail konkret yang khas—tindakan, kondisi tempat, perilaku tokoh, benda yang digunakan, tekanan sosial, teknik, atau akibat—bukan rangkaian dialog dan kesimpulan umum yang dapat dipindahkan ke cerita mana pun.
+- Jangan menjejalkan semua latar sekaligus. Berikan informasi pada saat pembaca membutuhkannya, dengan porsi yang cukup untuk memahami adegan dan taruhan saat itu. Informasi tambahan dapat dibuka kemudian selama tidak membuat konflik yang sedang berlangsung menjadi tidak terbaca.
+- Sebelum bab diajukan, periksa apakah pembaca yang belum membaca dokumen perencanaan dapat memahami alur kejadian, tujuan para pihak, fungsi unsur penting, dan konsekuensi pilihan tokoh. Jika tidak, tambahkan konteks yang hilang tanpa mengubah misteri yang memang sengaja dipertahankan.
+
+Prinsip utamanya: **jangan membuat pembaca menebak informasi dasar yang seharusnya dijelaskan; simpan teka-teki untuk hal yang memang dimaksudkan sebagai misteri.**
