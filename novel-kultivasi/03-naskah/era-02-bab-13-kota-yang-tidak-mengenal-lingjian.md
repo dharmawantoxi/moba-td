@@ -42,7 +42,7 @@ Pemuda itu tiba dengan pedang terhunus. Ia tidak langsung menyerang. Matanya men
 
 Babi hutan mengangkat kepala. Darah mengalir dari bawah rahangnya, tetapi tubuhnya masih kuat. Hewan itu menyeruduk ke arah pemimpin kelompok.
 
-Pemuda tersebut memutar pergelangan tangan. Pedangnya bergerak pendek, tidak membentuk ayunan lebar. Ketika bilah bertemu bagian leher hewan itu, tenaga dalam terkumpul pada titik benturan. Suara hantaman terdengar tumpul. Tubuh babi hutan tersentak ke samping, seolah benturan itu menembus lebih dalam daripada luka yang tampak.
+Pemuda tersebut memutar pergelangan tangan. Pedangnya bergerak pendek, tidak membentuk ayunan lebar. Ketika bilah bertemu bagian leher hewan itu, tenaga dalam terkumpul pada titik benturan. Suara hantaman terdengar tumpul. Tenaga dalam pada bilah menghantam bagian leher dan membuat tubuh babi hutan tersentak ke samping.
 
 Murid itu melangkah mengikuti gerak hewan. Tebasan berikutnya memotong bagian leher yang telah terbuka. Babi hutan masih berusaha maju, tetapi kaki depannya kehilangan kekuatan. Tubuh besarnya jatuh menghantam tanah, menggeser kerikil sampai ke tepi lereng.
 
@@ -186,7 +186,7 @@ Penjaga mengembalikan dokumen dan memberi isyarat agar rombongan masuk. Tidak ad
 
 Di dalam kota, suara tawar-menawar bercampur dengan derap kuda dan panggilan penjaja. Papan nama perguruan kecil tergantung di atas toko senjata. Di sebuah halaman terbuka, beberapa pendekar berlatih tombak tanpa memedulikan rombongan yang lewat. Lambang Lingjian tidak membuat tempat itu mendadak sunyi.
 
-Rombongan berhenti di sebuah penginapan yang telah disepakati sebagai tempat tinggal sementara. Para budak menurunkan peti sesuai perintah. Qian mengangkat satu kotak kayu dari kereta, lalu meletakkannya di ruang penyimpanan. Ketika kembali ke halaman, ia melihat beberapa orang berjubah gelap berdiri di bawah serambi seberang. Pada lengan mereka terpasang lambang awan hitam.
+Rombongan berhenti di sebuah penginapan yang telah disepakati sebagai tempat tinggal sementara. Para budak menurunkan peti sesuai perintah. Qian mengangkat satu kotak kayu dari kereta, lalu meletakkannya di ruang penyimpanan. Ketika kembali ke halaman, ia melihat beberapa orang berjubah gelap berdiri di bawah serambi seberang. Pada lengan mereka terpasang lambang awan hitam.\n\nDi dekat mereka, dua pengawal sedang memeriksa roda kereta barang milik seorang pedagang. Seorang lelaki membawa buku kontrak dan mencocokkan cap pada lembar penerimaan dengan tanda di peti. Pengawal lain membagi giliran jaga kepada tiga anggota, lalu menunjuk kusir yang harus mengawasi kuda. Mereka tidak sedang berlatih atau menunggu perintah sekte. Pekerjaan mereka berkaitan dengan barang dan orang yang harus diantar sampai tujuan.
 
 Salah seorang murid Lingjian memperhatikan mereka dan merendahkan suara.
 
@@ -196,7 +196,7 @@ Fang mengikuti arah pandang murid itu. Ia tidak mendekat, juga tidak memerintahk
 
 “Biarkan mereka,” katanya. “Kita datang untuk berbicara.”
 
-Orang-orang berjubah gelap itu juga tidak bergerak menghampiri. Mereka hanya mengamati rombongan dari serambi, seolah kedatangan Lingjian merupakan sesuatu yang telah mereka perkirakan.
+Orang-orang berjubah gelap itu tidak bergerak menghampiri. Mereka tetap mengamati rombongan dari serambi. Kedatangan Lingjian tidak mengubah sikap mereka.
 
 Qian kembali mengangkat peti terakhir. Di halaman penginapan itu, dua kelompok bersenjata berada dalam jarak pandang satu sama lain. Tidak ada yang memberi jalan, tidak ada yang menundukkan kepala, dan tidak ada yang terburu-buru menunjukkan kekuatan.
 
