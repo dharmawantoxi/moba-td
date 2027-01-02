@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan novel. **Tahap aktif: menyusun garis besar bab untuk era yang telah disetujui, sambil merancang era berikutnya satu per satu. Prosa belum boleh ditulis.**
+Pusat kerja perencanaan novel. **Tahap aktif: audit konsistensi kanon dan roadmap Era 1–7, lalu melanjutkan perencanaan era berikutnya. Prosa belum boleh ditulis.**
 
 ## Dokumen utama
 
@@ -21,8 +21,8 @@ Pusat kerja perencanaan novel. **Tahap aktif: menyusun garis besar bab untuk era
 
 - Seluruh prosa lama telah dihapus dari `03-naskah/`; folder tersebut tetap kosong selama tahap perencanaan.
 - Roadmap tunggal lama telah digantikan oleh indeks dan dokumen era terpisah.
-- Rancangan era dan garis besar bab Era 1–6 telah disetujui dan tercatat dalam indeks roadmap.
-- Tahap aktif berikutnya adalah merancang arsitektur Era 7. Belum ada dokumen Era 7 yang disetujui atau garis besar bab Era 7 yang boleh disusun.
+- Rancangan era dan garis besar bab Era 1–7 telah disetujui dan tercatat dalam indeks roadmap, dengan rentang Bab 1–67.
+- Tahap aktif adalah audit konsistensi lintas dokumen untuk Era 1–7, kemudian melanjutkan perencanaan era berikutnya sampai keseluruhan perjalanan cerita selesai dirancang dan disetujui.
 - Kandidat plot dan profil tokoh untuk era mendatang tetap bahan pertimbangan, bukan kanon otomatis. Jumlah era dan panjang setiap era tetap terbuka.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar, transisi Wuxia–Xianxia, maupun ending.
 - Prosa belum boleh ditulis sampai seluruh rancangan era dan garis besar bab selesai dievaluasi serta disetujui.
