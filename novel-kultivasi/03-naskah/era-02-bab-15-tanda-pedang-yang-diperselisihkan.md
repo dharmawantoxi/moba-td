@@ -1,6 +1,6 @@
 # Bab 15 — Tanda Pedang yang Diperselisihkan
 
-**Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Menjelang siang, Qian selesai memindahkan peti-peti ringan dari halaman utama ke ruang penyimpanan. Jari telunjuk kirinya masih terbalut kain. Luka akibat pecahan cangkir tidak dalam, tetapi kulit di sekitarnya terasa tertarik setiap kali ia menggenggam terlalu kuat. Bahu kanannya juga belum pulih sepenuhnya sejak penugasan di Tanjakan Batu Sela.
 
