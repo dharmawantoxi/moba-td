@@ -1,5 +1,7 @@
 # Bab 2 — Gerbang yang Tidak Bisa Dilewati
 
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
+
 Kentongan pagi membangunkan barak sebelum langit berubah warna.
 
 Qian sudah duduk ketika beberapa orang di sekitarnya masih menggulung tikar. Bahunya belum pulih dari pekerjaan kemarin. Ada rasa nyeri yang tertinggal di pangkal leher dan sepanjang punggung, tetapi ia menggerakkan kedua lengan perlahan sampai sendinya terasa lebih longgar.
