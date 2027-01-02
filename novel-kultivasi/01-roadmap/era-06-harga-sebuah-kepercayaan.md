@@ -226,5 +226,5 @@ Detail berikut belum dikunci dan dapat dikembangkan saat penulisan:
 - Besaran keuntungan Qian dan bentuk pembayarannya.
 - Nominal kerugian, pengembalian uang, serta pembagian hasil transaksi.
 
-**Gerbang persetujuan:** rancangan Era 6, seluruh garis besar Bab 51–62, serta fondasi tiga kepala cabang Panji Kelabu, petarung Zhai Kuang, dan geografi utama Wilayah Tiga Lintasan telah disetujui pengguna. Prosa belum dimulai; tahap berikutnya mengikuti roadmap keseluruhan dan audit lintas era.
+**Gerbang persetujuan:** rancangan Era 6, seluruh garis besar Bab 51–62, serta fondasi tiga kepala cabang Panji Kelabu, petarung Zhai Kuang, dan geografi utama Wilayah Tiga Lintasan telah disetujui pengguna. Era 6 memenuhi syarat untuk ditulis setelah bab-bab era sebelumnya selesai dan kesinambungannya diperiksa; tidak perlu menunggu seluruh roadmap sampai ending.
 
