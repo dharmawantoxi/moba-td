@@ -1,5 +1,6 @@
 # Bab 1 — Harga Sebuah Hari
 
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 Di Zhongyuan, reputasi sebuah sekte memengaruhi cara orang memperlakukan anggotanya bahkan sebelum mereka bertemu. Para pedagang menghitung jalur dagang berdasarkan wilayah pengaruh perguruan bela diri. Pengawal karavan mencari perlindungan dari keluarga pendekar atau sekte yang menguasai jalan tertentu. Pendekar pengembara menawarkan kemampuan mereka kepada orang yang sanggup membayar. Di kota-kota, orang membicarakan perguruan pedang, aliran tombak, keluarga yang mewariskan teknik telapak, kelompok bersenjata, dan para ahli yang memilih hidup jauh dari aturan sekte.
 
 Kehidupan para pendekar, perguruan, keluarga bela diri, dan kelompok bersenjata itu dikenal sebagai Jianghu. Para pendekar melatih tubuh, mengolah tenaga dalam, dan mempelajari teknik senjata maupun tangan kosong. Ilmu pedang, tombak, telapak, serta langkah ringan memiliki aliran dan cara latihan yang berbeda. Pendekar yang telah mencapai tingkat tinggi dapat menyalurkan tenaga dalam ke gerakan dan senjatanya, menghasilkan daya yang tidak dimiliki orang biasa.
@@ -46,15 +47,15 @@ Ia berdiri di bagian tengah antrean. Dari sana ia bisa melihat panci, meja penca
 
 Seorang pekerja di depan Qian mengangkat mangkuk ketika gilirannya tiba. Pelayan dapur menuangkan bubur hingga sedikit melewati dasar mangkuk. Pekerja itu menatap isinya, lalu menggeser mangkuk ke depan.
 
-“Sedikit lagi,” katanya.
+“Sedikit lagi,” katanya. Pekerja itu menggeser mangkuknya lebih dekat ke gayung, matanya mengikuti sisa bubur di dasar panci.
 
-Pelayan dapur tidak menoleh. “Jatahmu sudah.”
+Pelayan dapur tidak menoleh. “Jatahmu sudah.” Tangannya sudah bergerak ke mangkuk berikutnya.
 
-“Biasanya lebih banyak.”
+“Biasanya lebih banyak.” Suara pekerja itu mengecil ketika ia menyadari antrean di belakangnya mulai gelisah.
 
-“Kalau tidak mau, minggir.”
+“Kalau tidak mau, minggir.” Pelayan itu akhirnya meliriknya sekilas, tanpa mengubah takaran.
 
-Pekerja itu menahan mangkuknya beberapa saat. Di belakangnya, antrean mulai bergerak gelisah. Salah seorang penjaga memiringkan kepala. Pekerja itu akhirnya mundur tanpa mendapat tambahan.
+Pekerja itu menahan mangkuknya beberapa saat. Rahangnya mengeras, tetapi pandangannya jatuh pada penjaga yang mulai memperhatikannya. Ia akhirnya mundur tanpa mendapat tambahan.
 
 Qian memperhatikan panci.
 
@@ -64,7 +65,7 @@ Ketika mangkuk Qian diletakkan di meja, ia tidak langsung mengangkatnya.
 
 Pelayan dapur menuangkan bubur. Takaran itu lebih sedikit daripada kemarin. Qian melihat garis bekas bubur pada bagian dalam mangkuknya sendiri, lalu memandang gayung kayu di tangan pelayan. Gayung itu tidak penuh.
 
-“Cukup,” kata pelayan tersebut.
+“Cukup,” kata pelayan tersebut. Gayungnya sudah terangkat menjauh sebelum Qian sempat menanggapi.
 
 Qian mengangkat mangkuk.
 
@@ -86,6 +87,8 @@ Makanan itu tidak cukup untuk disebut bekal. Namun, beberapa suap pada waktu yan
 
 “Cepat habiskan!”
 
+Bentakan itu memotong suara sendok dan mangkuk. Beberapa budak tersentak, lalu buru-buru menunduk ke makanan mereka.
+
 Suara itu datang dari pintu halaman.
 
 Ma Zhen berjalan masuk dengan tongkat kayu hitam di tangan kanan. Tubuhnya kekar, lehernya tebal, dan hidungnya pernah patah hingga pangkalnya tampak sedikit miring. Ia mengenakan pakaian pengawas yang lebih baik daripada kain kerja para budak, meski ujung jubahnya tetap berdebu. Dua penjaga mengikuti dari belakang.
@@ -94,11 +97,11 @@ Orang-orang segera menunduk dan makan lebih cepat.
 
 Ma berhenti di depan meja pencatatan. Ia mengambil papan kayu, memeriksa tanda-tandanya, lalu mengetuk permukaannya dengan ujung tongkat.
 
-“Jumlah pembagian sama seperti kemarin?”
+“Jumlah pembagian sama seperti kemarin?” Ma mengetuk papan dengan ujung tongkat, matanya tetap tertuju pada tanda-tanda di sana.
 
-Pencatat itu mengangguk. “Sama, Tuan Ma.”
+Pencatat itu mengangguk cepat. “Sama, Tuan Ma.”
 
-“Jangan sampai ada yang mengaku belum menerima jatah.”
+“Jangan sampai ada yang mengaku belum menerima jatah.” Nada Ma datar, tetapi ketukan tongkatnya membuat pencatat itu segera merapatkan kedua tangan.
 
 “Sudah dicatat semuanya.”
 
@@ -106,17 +109,17 @@ Ma meletakkan papan itu. Matanya menyapu halaman dan berhenti pada Qian yang sed
 
 “Kamu.”
 
-Qian berdiri. “Ya, Tuan Ma.”
+Qian segera berdiri. “Ya, Tuan Ma.”
 
-“Kenapa mangkukmu belum bersih?”
+Ma memiringkan kepala ke arah mangkuknya. “Kenapa mangkukmu belum bersih?”
 
-“Sudah selesai.”
+“Sudah selesai.” Qian mengangkat mangkuk itu sedikit, menjaga wajahnya tetap tertunduk.
 
 Ma melirik mangkuk itu. Ada lapisan tipis bubur menempel di sisinya. Qian mengangkatnya sedikit agar terlihat jelas.
 
-“Kalau masih ada makanan, berarti kamu belum selesai,” kata Ma.
+“Kalau masih ada makanan, berarti kamu belum selesai,” kata Ma. Sudut mulutnya menegang, seolah perkara sekecil itu pun tak boleh dibiarkan lewat.
 
-Qian menundukkan kepala. “Saya akan membersihkannya.”
+Qian menundukkan kepala. “Saya akan membersihkannya.” Ia tidak mencoba menjelaskan lagi.
 
 Ia mengusap bagian dalam mangkuk dengan dua jari, lalu menjilat sisa bubur yang menempel. Rasa hambar bercampur kayu memenuhi mulutnya. Ma mengawasinya sampai mangkuk itu tampak bersih.
 
@@ -162,21 +165,21 @@ Menjelang tengah hari, karung-karung telah berpindah ke tempat penyimpanan. Qian
 
 Saat kelompoknya kembali ke halaman gudang, Ma Zhen sudah menunggu. Tongkat hitamnya bersandar di bahu.
 
-“Jumlahnya?”
+“Jumlahnya?” Ma mengulurkan tangan meminta catatan.
 
-Seorang pekerja menjawab, “Semua sudah dipindahkan.”
+Seorang pekerja menjawab, “Semua sudah dipindahkan.” Ia berdiri kaku di depan tumpukan.
 
 “Hitungannya?”
 
-“Dua puluh tujuh karung, Tuan Ma.”
+“Dua puluh tujuh karung, Tuan Ma.” Jawaban itu keluar lebih pelan.
 
 Ma memandang tumpukan catatan di tangan pembantu gudang. “Kemarin dua puluh sembilan.”
 
 “Dua karung dikirim ke bengkel sebelum pembagian tugas.”
 
-“Kenapa tidak ada di laporan?”
+“Kenapa tidak ada di laporan?” Ma mengangkat pandangan dari papan.
 
-Pembantu gudang membuka mulut, lalu menutupnya kembali. Ia mencari catatan lain dengan tangan gemetar.
+Pembantu gudang membuka mulut, lalu menutupnya kembali. Jarinya bergerak gugup membolak-balik catatan lain.
 
 Ma mengetuk papan di telapak tangannya. “Kalau setiap orang punya alasan, pekerjaan tidak akan selesai. Besok kalian mengganti kekurangannya.”
 
