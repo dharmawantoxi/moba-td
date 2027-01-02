@@ -137,13 +137,19 @@ Setiap ringkasan bab harus menjelaskan:
 
 Jangan membuat bab hanya untuk memenuhi jumlah. Bab boleh digabung, dipecah, dipindah, atau dihapus jika ritmenya lebih kuat.
 
-## 9. Gerbang sebelum prosa
+## 9. Gerbang sebelum prosa per era
 
-Prosa baru boleh dimulai setelah:
-- seluruh perjalanan dari pembukaan hingga ending telah dirancang dalam dokumen era yang terpisah;
-- setiap era telah memiliki fungsi, konflik, perubahan karakter, klimaks, konsekuensi, dan telah disetujui pengguna;
-- setelah persetujuan seluruh rancangan era, garis besar bab seluruh era telah disusun di dokumen masing-masing dan diperiksa;
-- misteri dan foreshadowing memiliki rencana pengungkapan;
-- perkembangan bela diri dan kultivasi konsisten;
-- akhir cerita menjawab janji utama novel;
-- roadmap lengkap telah disetujui.
+Prosa untuk suatu era boleh dimulai tanpa menunggu seluruh roadmap sampai ending selesai, apabila semua syarat berikut terpenuhi:
+- fondasi dan pedoman yang relevan telah diperiksa;
+- rancangan era tersebut telah disetujui pengguna;
+- garis besar seluruh bab dalam era tersebut telah disusun, diaudit, dan disetujui pengguna;
+- perkembangan karakter, bela diri, konflik, sebab-akibat, dan konsekuensi dalam era tersebut konsisten dengan kanon sebelumnya;
+- misteri atau foreshadowing yang dipakai dalam era tersebut tidak bertentangan dengan arah yang sudah disepakati.
+
+Pelaksanaan:
+- Tulis prosa secara berurutan, satu bab utuh pada satu waktu.
+- Periksa setiap draf terhadap Bible, rupa tokoh, sistem kultivasi dan teknik, peta perkembangan teknik, roadmap era aktif, serta bab-bab sebelumnya.
+- Draf prosa harus dievaluasi pengguna sebelum dianggap disetujui; persetujuan roadmap tidak otomatis mengesahkan prosa.
+- Perencanaan era berikutnya boleh berjalan paralel, tetapi prosa era aktif tidak boleh menetapkan lebih dahulu peristiwa besar atau jawaban misteri yang masih menjadi wilayah rancangan era mendatang.
+- Lakukan audit kesinambungan saat menutup satu era dan sebelum memasuki era berikutnya. Audit global tetap diperlukan pada titik-titik perubahan arsitektur besar, tetapi bukan syarat untuk mulai menulis era yang sudah siap.
+
