@@ -1,6 +1,6 @@
 # Bab 1 — Harga Sebuah Hari
 
-**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 Di Zhongyuan, reputasi sebuah sekte memengaruhi cara orang memperlakukan anggotanya bahkan sebelum mereka bertemu. Para pedagang menghitung jalur dagang berdasarkan wilayah pengaruh perguruan bela diri. Pengawal karavan mencari perlindungan dari keluarga pendekar atau sekte yang menguasai jalan tertentu. Pendekar pengembara menawarkan kemampuan mereka kepada orang yang sanggup membayar. Di kota-kota, orang membicarakan perguruan pedang, aliran tombak, keluarga yang mewariskan teknik telapak, kelompok bersenjata, dan para ahli yang memilih hidup jauh dari aturan sekte.
 
 Kehidupan para pendekar, perguruan, keluarga bela diri, dan kelompok bersenjata itu dikenal sebagai Jianghu. Para pendekar melatih tubuh, mengolah tenaga dalam, dan mempelajari teknik senjata maupun tangan kosong. Ilmu pedang, tombak, telapak, serta langkah ringan memiliki aliran dan cara latihan yang berbeda. Pendekar yang telah mencapai tingkat tinggi dapat menyalurkan tenaga dalam ke gerakan dan senjatanya, menghasilkan daya yang tidak dimiliki orang biasa.
