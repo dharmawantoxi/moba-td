@@ -4,9 +4,10 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: penulisan prosa Era 1 secara berurutan, satu bab utuh pada satu waktu, sambil melanjutkan perencanaan era berikutnya.
+- Tahap aktif: Era 1 (Bab 1–12) telah selesai ditulis dan disetujui pengguna. Tahap berikutnya adalah audit transisi Era 1–2 dan persiapan penulisan prosa Era 2 (Bab 13–24).
 - Prosa boleh dimulai untuk era yang rancangan dan seluruh garis besar babnya telah disetujui. Tidak perlu menunggu seluruh perjalanan cerita sampai ending selesai dirancang.
 - Setelah setiap draf bab selesai, periksa kesinambungan dengan Bible, rupa tokoh, sistem kultivasi dan teknik, roadmap era aktif, serta semua bab sebelumnya. Ajukan kepada pengguna untuk evaluasi; jangan lanjut ke bab berikutnya sebelum pengguna menyetujui draf saat ini.
+- Setelah seluruh bab dalam satu era disetujui, tandai era tersebut selesai, pertahankan prosa sebagai kanon, dan lakukan audit transisi terhadap pembukaan era berikutnya sebelum memulai prosa baru.
 - Persetujuan roadmap tidak otomatis berarti persetujuan prosa. Perubahan pada bab yang telah disetujui hanya dilakukan atas permintaan pengguna.
 - Perencanaan era mendatang dapat berjalan paralel, tetapi prosa era aktif tidak boleh mengunci peristiwa besar atau jawaban misteri yang belum dirancang.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar dan transisi genre.
