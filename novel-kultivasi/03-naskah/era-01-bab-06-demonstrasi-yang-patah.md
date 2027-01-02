@@ -80,7 +80,7 @@ Pekerja di sebelahnya masih memegang tali. Ia menoleh ke arah pengawas, menunggu
 
 Tebasan dilepaskan.
 
-Bilah Fang bergerak dari atas ke bawah dalam lintasan pendek. Pada saat menyentuh sasaran, tenaga dalam mengalir melalui pedang. Tidak ada ledakan besar yang memenuhi halaman, tetapi udara di sekitar bilah bergetar. Permukaan sasaran retak pada titik sentuhan. Retakan itu menjalar ke bagian dalam, lalu seluruh papan pecah dengan bunyi keras.
+Bilah Fang bergerak dari atas ke bawah dalam lintasan pendek. Tidak ada gelombang qi yang melesat dari pedang. Pada saat bilah menyentuh sasaran, tenaga dalam yang dialirkan melalui lengan dan pedang dipusatkan pada titik benturan. Permukaan sasaran retak tepat di sana. Retakan itu menjalar menembus lapisan luar hingga serat bagian dalam, lalu seluruh papan pecah dengan bunyi keras. Daya tebasnya bekerja pada sasaran yang disentuh bilah, bukan pada sesuatu yang berada jauh di depan Fang.
 
 Hantaman tersebut diteruskan ke dudukan kayu.
 
