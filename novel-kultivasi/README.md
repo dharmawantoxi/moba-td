@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 12 dan Bab 13 sedang menjalani revisi terarah untuk memperjelas misi jalur barat; kedua naskah menunggu evaluasi pengguna.**
+Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–13 telah disetujui pengguna; Bab 14 Era 2 sedang disusun sebagai draf untuk evaluasi.**
 
 ## Dokumen utama
 
