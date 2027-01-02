@@ -1,7 +1,7 @@
 # Era 2 — Harga Sebuah Kebebasan
 
 **Status: Rancangan era dan garis besar Bab 13–24 disetujui pengguna.**  
-**Tahap: Persiapan penulisan prosa; audit transisi dari penutup Era 1 harus diterapkan pada pembukaan Bab 13.**
+**Tahap: Draf Bab 13 telah ditulis dan menunggu evaluasi pengguna.**
 
 ## Identitas era
 
