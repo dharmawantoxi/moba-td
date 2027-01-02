@@ -157,15 +157,20 @@ Sebelum teknik menjadi bagian tetap dari cerita, catat:
 
 | Unsur | Pertanyaan wajib |
 |---|---|
-| Sumber | Dari pengajaran sah, prinsip umum, pengalaman, manual, atau eksperimen mana teknik berasal? |
+| Sumber dan kepemilikan | Dari pengajaran sah, prinsip umum, pengalaman, manual, atau eksperimen mana teknik berasal? Siapa pemilik atau afiliasinya? |
 | Fungsi | Masalah taktis apa yang diselesaikan? |
-| Prinsip | Bagaimana pijakan, tubuh, bilah, jarak, ritme, dan qi bekerja? |
-| Gerbang tingkat | Kemampuan umum minimum apa yang diperlukan? Apakah teknik memakai qi, pelepasan eksternal, kendali meridian, atau manifestasi? |
+| Prinsip | Bagaimana pijakan, tubuh, senjata, jarak, ritme, dan qi bekerja? |
+| Penghimpunan tenaga | Dari mana qi dihimpun dan melalui jalur apa ia dialirkan? |
+| Aktivasi | Gerakan atau kondisi apa yang memicu pelepasan jurus? |
+| Manifestasi | Apa bentuk qi saat dilepaskan atau saat melekat pada tubuh/senjata? Apakah terlihat jelas atau hanya terasa sebagai tekanan? |
+| Lintasan dan jangkauan | Ke mana manifestasi bergerak, seberapa jauh, seberapa cepat, seberapa lebar, dan apakah lintasannya dapat berubah? |
+| Dampak benturan | Apa akibatnya pada tubuh, pertahanan, senjata, benda, atau lingkungan? Bedakan dorongan, potongan, tembusan, tekanan, dan kerusakan internal. |
+| Akibat lanjutan | Apakah manifestasi lenyap, pecah, menyebar, menembus, tertahan, atau bertahan setelah kontak? |
+| Gerbang tingkat | Kemampuan umum minimum apa yang diperlukan? Apakah teknik memakai penguatan, pelepasan eksternal, kendali meridian, atau manifestasi berbentuk? |
 | Syarat pribadi | Apakah Qian telah memperoleh pengajaran, pengalaman, kondisi tubuh, dan kendali yang dibutuhkan? |
-| Kelemahan | Lawan seperti apa atau keadaan apa yang dapat mematahkannya? |
-| Harga | Apa yang dikorbankan: tenaga, napas, posisi, waktu, rasa sakit, atau peluang? |
-| Kegagalan pertama | Kapan dan mengapa teknik tidak bekerja? |
-| Revisi | Apa yang dipelajari Qian dari kegagalan tersebut? |
+| Penangkal dan kelemahan | Bagaimana lawan dapat menghindari, menahan, mengalihkan, atau mematahkan teknik? Kondisi apa yang mengurangi efektivitasnya? |
+| Harga | Apa yang dikorbankan: qi, napas, konsentrasi, posisi, waktu, ketahanan tubuh, atau peluang? |
+| Kegagalan dan revisi | Kapan teknik pertama kali gagal, mengapa, dan apa yang diubah setelahnya? |
 | Identitas | Apa yang membuat teknik ini berbeda dari teknik Qian yang lain dan dari jurus perguruan lain? |
 
 ## 6. Pemeriksaan pertarungan
@@ -193,3 +198,55 @@ Sebelum pertarungan ditulis atau diringkas, pastikan:
 - Jangan menyamakan tingkat kultivasi dengan hasil duel otomatis.
 - Jangan mengabaikan cedera yang benar-benar dialami Qian atau menyembuhkannya tanpa konsekuensi yang jelas.
 - Jangan memakai jenjang, simpul, atau nomor bab dari rancangan lama sebagai jadwal perkembangan.
+
+## 8. Manifestasi Jurus Bernama
+
+Setiap jurus bernama harus memiliki bentuk dan akibat yang dapat dibayangkan pembaca. Catatan teknik tidak cukup hanya menyebut nama, fungsi, atau hasil akhirnya. Untuk jurus yang penting dalam cerita, tetapkan unsur berikut sesuai prinsip dan skala jurus:
+
+1. **Penghimpunan:** sumber qi, jalur sirkulasi, dan bagian tubuh atau senjata yang menerima aliran.
+2. **Aktivasi:** gerak pemicu, perubahan pijakan, putaran tubuh, gerak senjata, atau kondisi yang diperlukan.
+3. **Bentuk pelepasan:** wujud qi ketika keluar atau ketika menyelimuti tubuh/senjata. Tentukan apakah berupa lapisan, denyut, semburan, gelombang, bilah qi, tekanan, pusaran, perisai, manifestasi berbentuk, atau bentuk lain.
+4. **Lintasan:** arah, kecepatan, jangkauan, lebar, pola gerak, dan kemungkinan perubahan arah setelah dilepaskan.
+5. **Benturan:** akibat spesifik pada sasaran dan lingkungan. Bedakan daya dorong, daya potong, daya tembus, tekanan, getaran, panas, dan kerusakan internal; jangan menyatukan semuanya menjadi "daya hancur".
+6. **Sisa efek:** apakah qi lenyap saat kontak, pecah, menyebar, menembus, tertahan, atau terus menekan.
+7. **Penangkal:** cara lawan menghindari, menahan, mengalihkan, atau memutus jurus.
+8. **Harga dan kegagalan:** konsumsi qi, konsentrasi, waktu persiapan, jeda, posisi rentan, serta keadaan yang membuat jurus meleset atau melemah.
+
+### 8.1 Ragam manifestasi
+
+Kategori berikut adalah kemungkinan bentuk, bukan template wajib. Satu jurus dapat menggabungkan beberapa bentuk, sedangkan jurus lain dapat bekerja tanpa manifestasi visual yang mencolok.
+
+- **Lapisan atau penguatan:** qi melekat pada tubuh atau senjata untuk meningkatkan daya potong, benturan, atau pertahanan.
+- **Denyut atau semburan:** pelepasan singkat dari telapak, kepalan, kaki, atau senjata. Bentuk awalnya dekat dan cepat melemah sesuai tingkat.
+- **Gelombang atau bilah qi:** pelepasan yang bergerak meninggalkan tubuh atau senjata. Lintasan, lebar, jangkauan, dan daya harus ditentukan.
+- **Tekanan, pusaran, atau perisai:** qi memengaruhi area sekitar untuk menahan, membelokkan, menekan, atau mengganggu gerak lawan.
+- **Manifestasi berbentuk:** qi mengambil bentuk bela diri yang jelas, misalnya bilah tenaga atau telapak besar. Gerbang umumnya Tingkat 7, Hua Jin; pemadatan dan kendali setelah dilepaskan berkembang pada Tingkat 8–9.
+- **Manifestasi gerak:** qi mendukung pijakan, lompatan, dorongan, atau perubahan arah. Jangan menyebutnya teleportasi atau penerbangan bebas tanpa dasar sistem dunia.
+
+### 8.2 Konsistensi dengan tingkat kultivasi
+
+- **Tingkat 1–2:** penguatan tubuh/senjata, denyut dan semburan sangat dekat, serta pelepasan pendek terarah pada Tingkat 2. Jangan menggambarkannya sebagai proyektil jarak menengah.
+- **Tingkat 3–4:** pemusatan qi, daya tembus, gelombang pendek, penguatan berkesinambungan, dan rangkaian serangan qi.
+- **Tingkat 5:** pelepasan jarak menengah dan lapisan pelindung qi terbatas.
+- **Tingkat 6:** pembagian, pengalihan, penyelarasan, dan perubahan lintasan qi dengan presisi.
+- **Tingkat 7:** manifestasi qi berbentuk dengan fungsi, tekanan, dan jangkauan yang khas.
+- **Tingkat 8–9:** manifestasi lebih padat, stabil, dapat dipertahankan atau dikendalikan setelah dilepaskan, dengan efisiensi dan penerapan prinsip yang jauh lebih matang.
+
+Tingkat adalah gerbang kemampuan umum, bukan jaminan bahwa semua praktisi menghasilkan bentuk yang sama. Metode, kapasitas, pengalaman, teknik, kondisi tubuh, dan kecocokan aliran menentukan hasil. Jangan memberi Qian kemampuan hanya karena tingkat umum memungkinkan; ia tetap harus memperoleh metode dan membangun penguasaan pribadi.
+
+### 8.3 Contoh penerapan pada Tebasan Pemecah Inti
+
+Tebasan Pemecah Inti milik Fang Jichuan memusatkan qi pada titik kontak bilah untuk menembus pertahanan luar dan merusak struktur bagian dalam. Karena prinsipnya adalah pemusatan pada benturan, jurus ini tidak harus menghasilkan gelombang qi besar yang melesat dari pedang.
+
+Gambaran yang konsisten dapat memperlihatkan Fang mengalirkan qi ke bagian bilah yang akan mengenai sasaran, lalu melepaskannya tepat saat kontak. Sasaran dapat mengalami kerusakan internal yang lebih besar daripada kerusakan permukaan yang terlihat. Jika titik kontak meleset, sudut benturan berubah, pertahanan lawan mengalihkan tekanan, atau aliran Fang terganggu, daya tembusnya berkurang. Jangan menetapkan warna, suara, atau efek visual tambahan sebagai fakta tetap sebelum dipilih dan diperlihatkan secara konsisten dalam naskah.
+
+### 8.4 Aturan penerapan dalam prosa
+
+- Saat jurus pertama kali diperkenalkan, berikan gambaran yang cukup lengkap agar pembaca memahami bentuk dan mekanismenya.
+- Saat jurus digunakan kembali, jangan mengulang seluruh penjelasan. Pilih detail yang paling penting bagi perubahan adegan: aktivasi, lintasan, benturan, atau akibat.
+- Jika jurus dilepaskan tetapi tidak mengenai sasaran, jelaskan ke mana serangan bergerak dan bagaimana ia gagal atau kehilangan daya.
+- Jika jurus ditahan atau dialihkan, tunjukkan apa yang menerima tekanan dan bagaimana teknik penangkal bekerja.
+- Jika jurus menghasilkan kerusakan besar, gambarkan sasaran dan lingkungan yang terdampak sesuai skala kemampuan; jangan mengecilkan manifestasi demi realisme sehari-hari.
+- Jangan menambahkan cahaya, warna, suara, elemen api/es/petir, atau bentuk makhluk hanya sebagai hiasan. Setiap ciri harus berasal dari prinsip teknik dan menjadi konsisten.
+- Jangan membuat semua jurus menjadi gelombang energi atau proyektil. Variasi bentuk harus lahir dari fungsi dan prinsip bela diri.
+
