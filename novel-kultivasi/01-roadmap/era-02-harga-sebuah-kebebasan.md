@@ -25,17 +25,33 @@ Pertanyaan utama era: **apakah berpindah dari satu ikatan ke ikatan lain merupak
 
 ### Bagian I — Keluar dari Lingjian
 
-**Bab 13 — Kota yang Tidak Mengenal Lingjian**  
+**Bab 13 — Kota yang Tidak Mengenal Lingjian**
 
-**Materi dari bab lama 16 — Rombongan dari Balai Urusan Dalam**
+Bab 13 diperpanjang untuk menutup secara langsung penugasan jalur barat yang dimulai pada akhir Bab 12, kemudian membawa Qian memasuki alur utama Era 2. Kedua rangkaian ini harus terasa sebagai satu aliran sebab-akibat, bukan dua bab yang disambung dengan lompatan waktu mendadak.
 
-Bab 13 harus membuka dengan jembatan waktu dan sebab-akibat yang ringkas: penugasan jalur barat dari akhir Era 1 telah selesai, Qian kembali ke Lingjian, lalu Balai Urusan Dalam mengalokasikannya lagi dari Daftar Budak Tugas Berisiko untuk kebutuhan tenaga rombongan. Jangan mengubah penugasan awal Bab 12 menjadi konflik besar baru atau memberi Qian kebebasan memilih penempatan.
+**Rangkaian A — Penyelesaian penugasan jalur barat**
 
-Qian ditugaskan sebagai pembawa barang dan pelayan dalam rombongan Lingjian yang dipimpin murid luar senior Fang Jichuan menuju Kota Shuanghe. Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
+- Bab dibuka tepat setelah Qian melewati tikungan di jalur barat bersama budak lain. Lanjutkan ancaman yang sudah ditanam di akhir Bab 12, terutama jejak di tanah lembap dan pergerakan kerikil di dekat lereng. Jangan mengulang pembukaan atau menjelaskan ulang keputusan penugasan.
+- Tuntaskan misi melalui rangkaian kejadian konkret yang memperlihatkan bahaya jalur tersebut dan posisi rentan para budak di barisan depan. Qian boleh menggunakan pengamatan, akal, dan keputusan pragmatis untuk bertahan, tetapi jangan memberinya kemampuan bela diri, teknik, atau penguasaan tenaga dalam yang belum ia miliki.
+- Konflik tidak boleh berubah menjadi pola Bab 1–12 yang sama: Qian menemukan kejanggalan kerja, memberi peringatan, menyelamatkan orang, lalu dihukum atau disalahkan. Ancaman dan penyelesaiannya harus memiliki mekanisme serta taruhan yang berbeda dan berasal dari keadaan jalur barat yang telah dibangun.
+- Berikan penyelesaian yang jelas terhadap tujuan penugasan: kelompok mengetahui apa yang terjadi di jalur itu dan dapat menyelesaikan tugas atau melaporkan hasilnya. Jangan menyisakan misi seolah belum selesai hanya untuk memindahkan Qian ke alur berikutnya.
+- Tunjukkan akibat yang wajar dari kejadian tersebut pada Qian dan para budak yang terlibat. Jangan otomatis menghadiahkan pembebasan, upah, status, rekomendasi, atau pengakuan bela diri kepada Qian.
+- Setelah tugas selesai, kelompok kembali ke Lingjian. Perjalanan pulang boleh diringkas sesuai kebutuhan ritme, tetapi jangan menghilangkan akibat penting dari misi.
 
-**Materi dari bab lama 17 — Kota yang Tidak Mengenal Lingjian**
+**Rangkaian B — Penempatan untuk rombongan Shuanghe**
 
-Di Kota Shuanghe, Qian melihat kehidupan Jianghu yang tidak berpusat pada Lingjian. Nama besar sekte tidak membuat semua pihak tunduk. Ketegangan antara rombongan Lingjian dan Heiyun terasa, tetapi kedua pihak belum langsung bertarung.
+- Setelah Qian kembali, statusnya tetap budak Lingjian. Namanya tetap berada dalam Daftar Budak Tugas Berisiko; penyelesaian satu tugas tidak menghapusnya dari daftar atau memberinya hak memilih pekerjaan.
+- Balai Urusan Dalam kemudian mengalokasikannya sebagai pembawa barang dan pelayan untuk rombongan Lingjian yang dipimpin murid luar senior Fang Jichuan menuju Kota Shuanghe. Penempatan ini merupakan keputusan balai, bukan tawaran yang dapat diterima atau ditolak Qian.
+- Rombongan berangkat untuk menyelesaikan sengketa dengan Kelompok Pengawal Heiyun mengenai Shen Kuo, mantan budak Lingjian yang membawa tanda pedang Lingjian. Qian ikut sebagai tenaga kerja, bukan karena kemampuan bela dirinya.
+- Peralihan dari tugas jalur barat ke penugasan rombongan harus terasa masuk akal dalam urutan waktu. Hindari kesan bahwa Qian baru kembali lalu seketika dikirim lagi tanpa jeda atau proses penempatan yang dapat dipahami.
+
+**Rangkaian C — Kota yang tidak mengenal Lingjian**
+
+- Setibanya di Kota Shuanghe, lanjutkan materi inti Bab 13 yang telah disetujui: Qian melihat kehidupan Jianghu yang tidak berpusat pada Lingjian.
+- Nama besar sekte tidak membuat semua pihak tunduk. Perlihatkan hal ini melalui sikap warga, pedagang, kelompok bersenjata, atau pihak yang berurusan dengan rombongan—bukan melalui penjelasan panjang.
+- Ketegangan antara rombongan Lingjian dan Heiyun mulai terasa, tetapi kedua pihak belum langsung bertarung. Akhiri bab dengan pijakan yang kuat menuju pertemuan dan sengketa Shen Kuo pada Bab 14–15.
+
+Materi lama Bab 16 — “Rombongan dari Balai Urusan Dalam” dan Bab 17 — “Kota yang Tidak Mengenal Lingjian” tetap menjadi bahan inti rangkaian B dan C, bukan bab terpisah. Penambahan rangkaian A memperluas Bab 13 untuk membayar langsung janji cerita dari akhir Bab 12; tidak mengubah urutan atau nomor Bab 14–24.
 
 **Bab 14 — Orang yang Pernah Menjadi Budak**  
 
