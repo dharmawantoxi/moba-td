@@ -1,5 +1,8 @@
 # Era 3 — Jalan Menuju Pedang
 
+> **Catatan struktur aktif:** Pembagian dan penomoran bab lama dalam dokumen sumber ini telah digantikan oleh [Struktur Revisi Bab Era 1–7](./struktur-revisi-era-01-07.md). Gunakan pemetaan di dokumen tersebut untuk nomor dan penggabungan bab. Isi rinci di bawah tetap menjadi sumber cerita dan kesinambungan; penggabungan tidak menghapus materi penting.
+
+
 > **Status: final dan disetujui pengguna.** Rancangan era dan garis besar Bab 30–41 telah disetujui pada 1 Januari 2027. Dokumen ini menjadi acuan aktif Era 3. Jangan mengubah keputusan yang telah disetujui tanpa permintaan atau persetujuan baru dari pengguna.
 
 ## 1. Fungsi Era
