@@ -1,6 +1,6 @@
 # Langit Kedua
 
-Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–14 telah disetujui pengguna; Bab 15 Era 2 telah ditulis sebagai draf dan menunggu evaluasi.**
+Pusat kerja perencanaan dan penulisan novel. **Tahap aktif: Bab 1–15 telah disetujui pengguna; Bab 16 Era 2 telah ditulis sebagai draf dan menunggu evaluasi.**
 
 ## Dokumen utama
 
