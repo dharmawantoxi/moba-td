@@ -159,3 +159,19 @@ Pelaksanaan:
 - Perencanaan era berikutnya boleh berjalan paralel, tetapi prosa era aktif tidak boleh menetapkan lebih dahulu peristiwa besar atau jawaban misteri yang masih menjadi wilayah rancangan era mendatang.
 - Lakukan audit kesinambungan saat menutup satu era dan sebelum memasuki era berikutnya. Audit global tetap diperlukan pada titik-titik perubahan arsitektur besar, tetapi bukan syarat untuk mulai menulis era yang sudah siap.
 
+## 10. Audit Kejelasan dan Kebutuhan Informasi Pembaca
+
+Lakukan audit ini pada setiap draf prosa, bukan hanya saat menyusun roadmap. Pembaca tidak memiliki akses otomatis ke Bible, roadmap, atau catatan penulis.
+
+- Apakah tokoh, kelompok, tempat, benda, istilah, aturan, dan hubungan yang penting bagi adegan sudah diperkenalkan dengan konteks yang cukup?
+- Jika ada benda atau tanda yang diperebutkan, apakah fungsi, kegunaan, nilai, pihak yang berhak mengakuinya, dan alasan sengketanya telah dijelaskan sebelum pembaca diminta menganggapnya penting?
+- Apakah pembaca memahami apa yang dipertaruhkan setiap pihak, apa yang akan mereka peroleh atau kehilangan, serta akibat jika klaim mereka diterima atau ditolak?
+- Apakah sebab-akibat tindakan dapat diikuti tanpa mengharuskan pembaca menebak informasi yang hanya ada di kepala penulis?
+- Apakah kesimpulan Qian atau tokoh lain didukung petunjuk yang terlihat atau informasi yang sudah tersedia bagi pembaca?
+- Apakah misteri yang ditahan benar-benar misteri yang disengaja, bukan fungsi dasar atau konteks konflik yang belum dijelaskan?
+- Apakah penjelasan disisipkan secara alami melalui adegan, tindakan, dialog, reaksi, atau narasi, tanpa berubah menjadi paparan ensiklopedis?
+- Apakah istilah yang sudah dikenal cukup diingatkan tanpa mengulang penjelasan panjang yang sama?
+- Apakah detail adegan cukup spesifik sehingga tidak terasa generik atau dapat dipindahkan begitu saja ke bab lain?
+- Dapatkah pembaca yang tidak membaca dokumen perencanaan memahami siapa melakukan apa, mengapa mereka melakukannya, dan mengapa hasilnya penting?
+
+Jika jawaban atas pertanyaan penting masih tidak, revisi draf sebelum diajukan. Jangan menyelesaikan masalah dengan membuat tokoh menjelaskan sesuatu secara artifisial; cari tempat dan cara yang paling alami untuk memberikan konteks yang dibutuhkan.
