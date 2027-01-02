@@ -6,29 +6,29 @@ Pukulan tongkat kayu menghantam bilah pedang dan memantul dengan bunyi nyaring.
 
 Qian sedang mengangkut dua keranjang pasir melewati halaman samping Balai Pengajaran ketika latihan itu berlangsung. Seorang murid luar menyerang dari sisi kanan. Lawannya memiringkan tubuh, menggeser kaki belakang, lalu membiarkan bilah kayu lawan meluncur melewati bahunya. Sebelum penyerang sempat menarik senjata, ujung pedang kayunya sudah berhenti di depan dada lawan.
 
-“Lambat,” kata pengajar yang mengawasi. “Kau membaca gerak bahunya, tetapi kakimu terlambat mengikuti.”
+“Lambat,” kata pengajar yang mengawasi. Tongkatnya menunjuk kaki murid yang menyerang. “Kau membaca gerak bahunya, tetapi kakimu terlambat mengikuti.”
 
 Kedua murid mengulang posisi. Kali ini, pengajar itu mengangkat tongkat dan menusuk lurus. Murid yang bertahan memutar pergelangan. Tenaga dalam mengalir ke bilah kayunya; benturan membuat tongkat pengajar terpental ke samping, meski kedua kaki murid itu bergeser setengah tapak.
 
-“Jangan menahan semuanya di lengan. Pijakanmu yang harus menerima dorongan.”
+“Jangan menahan semuanya di lengan. Pijakanmu yang harus menerima dorongan.” Pengajar mengetuk tanah di dekat kaki murid itu dengan ujung tongkat.
 
 Qian terus berjalan. Pasir di dalam keranjang berguncang mengikuti langkahnya. Ia sempat memperhatikan bagaimana murid itu memindahkan berat tubuh, tetapi beban di tangannya membuat ia harus menjaga langkah sendiri. Jika pasir tumpah, ia yang akan diminta mengumpulkannya.
 
 Di sisi halaman, beberapa pekerja sedang menyusun papan pelindung. Sejak kecelakaan demonstrasi, sebagian jalur di sekitar Balai Pengajaran dibatasi. Mereka tidak boleh menyentuh perlengkapan yang masih diperiksa, tetapi pekerjaan lain tetap harus diselesaikan. Tumpukan kayu yang biasanya diletakkan dekat gudang dipindahkan ke sisi timur. Jalur angkut menjadi lebih sempit, membuat setiap keranjang harus dibawa bergantian.
 
-“Jangan lewat dekat tiang latihan!” seru seorang penjaga.
+“Jangan lewat dekat tiang latihan!” seru seorang penjaga sambil mengangkat tangan.
 
 Qian berbelok. Salah satu keranjang membentur pinggulnya. Ia mengencangkan pegangan dan melanjutkan langkah tanpa menjawab.
 
 Ma Zhen berdiri di depan gudang, berbicara dengan seorang pengurus Balai Pengajaran. Tongkat hitamnya bertumpu di lantai. Di dekat mereka, seorang pencatat memegang papan berisi daftar pekerja.
 
-“Orang-orang yang berada di lintasan sudah memberi keterangan,” kata pengurus itu. “Kami masih perlu mencocokkannya dengan catatan penempatan dan laporan perlengkapan.”
+“Orang-orang yang berada di lintasan sudah memberi keterangan,” kata pengurus itu. Ia meratakan lembar catatan di atas meja. “Kami masih perlu mencocokkannya dengan catatan penempatan dan laporan perlengkapan.”
 
-“Penempatan tenaga kerja berada di bawah urusanku,” jawab Ma. “Aku sudah menyerahkan daftar yang diminta.”
+“Penempatan tenaga kerja berada di bawah urusanku,” jawab Ma. Tongkatnya bertumpu di lantai, sementara dagunya terangkat sedikit. “Aku sudah menyerahkan daftar yang diminta.”
 
-“Daftar itu menunjukkan siapa yang bertugas. Bukan siapa yang menentukan posisi mereka.”
+“Daftar itu menunjukkan siapa yang bertugas. Bukan siapa yang menentukan posisi mereka.” Pengurus itu menahan lembar catatan di hadapan Ma, tidak menariknya kembali.
 
-Ma mengetukkan tongkatnya sekali. “Posisi mengikuti kebutuhan pekerjaan.”
+Ma mengetukkan tongkatnya sekali. “Posisi mengikuti kebutuhan pekerjaan.” Ma mengetukkan tongkat sekali, lalu mengalihkan pandangan ke sisi gudang.
 
 “Karena itulah keterangan pihak yang menyusun demonstrasi juga diperlukan.”
 
@@ -40,11 +40,11 @@ Pekerjaan berlangsung sampai matahari meninggi. Para murid berganti pasangan lat
 
 Qian sedang mengangkat papan ketika sebuah pedang latihan meluncur keluar dari tangan seorang murid. Senjata itu berputar di udara dan jatuh beberapa langkah di depannya.
 
-“Ambilkan!” seru murid tersebut.
+“Ambilkan!” seru murid tersebut. Ia mengulurkan tangan tanpa meninggalkan tempat latihannya.
 
 Qian meletakkan papan, memungut pedang kayu, lalu menyerahkannya dengan kedua tangan. Murid itu mengambilnya tanpa ucapan terima kasih dan kembali ke tempat latihan.
 
-“Pergelanganmu terlalu kaku,” tegur pengajar. “Kalau senjata terlepas saat menghadapi lawan sungguhan, kau tidak akan punya waktu untuk mengambilnya kembali.”
+“Pergelanganmu terlalu kaku,” tegur pengajar. Ia membetulkan posisi ibu jari murid itu pada gagang pedang. “Kalau senjata terlepas saat menghadapi lawan sungguhan, kau tidak akan punya waktu untuk mengambilnya kembali.”
 
 Murid itu mengangguk. Ia mengatur ulang genggamannya, lalu mulai berlatih lagi.
 
@@ -58,35 +58,35 @@ Penjaga perlengkapan menjelaskan bahwa tali penarik telah tercatat sebagai baran
 
 “Siapa yang menunjukkan tempat para pekerja harus berdiri?” tanya pengurus.
 
-Murid itu menyebut nama seorang pengajar. Penjaga perlengkapan menyebut bahwa ia menerima daftar kebutuhan dari pihak yang berbeda. Jawaban mereka tidak sepenuhnya bertentangan, tetapi juga tidak membentuk satu penjelasan yang utuh.
+Murid itu melirik penjaga perlengkapan sebelum menyebut nama seorang pengajar. Penjaga perlengkapan menyebut bahwa ia menerima daftar kebutuhan dari pihak yang berbeda. Jawaban mereka tidak sepenuhnya bertentangan, tetapi juga tidak membentuk satu penjelasan yang utuh.
 
 Pengurus mencatatnya. Ia tidak memaksa mereka menyepakati satu versi.
 
 Ketika giliran Qian tiba, ia berdiri di depan serambi dengan tangan di sisi tubuh.
 
-“Kau berada dekat roda pemandu?” tanya pengurus.
+“Kau berada dekat roda pemandu?” tanya pengurus. Ia menatap Qian dari balik lembar catatan.
 
 “Benar.”
 
 “Apakah sebelum rangka bergerak kau melihat sesuatu yang tidak biasa?”
 
-“Roda sempat tertahan. Tali menegang, lalu rangka mulai berputar keluar dari lintasan.”
+Qian menjawab setelah jeda singkat. “Roda sempat tertahan. Tali menegang, lalu rangka mulai berputar keluar dari lintasan.”
 
 “Apakah kau sudah memperingatkan pekerja di sebelahmu?”
 
-“Sudah.”
+“Sudah.” Qian tidak menambahkan apa pun.
 
 “Apakah ada aba-aba untuk menghentikan gerakan?”
 
 “Tidak ada yang saya dengar.”
 
-“Lalu kau melepaskan tali?”
+“Lalu kau melepaskan tali?” Pengurus mengangkat mata dari catatan.
 
-“Ya. Jika tetap saya pegang, tarikan rangka akan menyeret orang di sebelah.”
+“Ya. Jika tetap saya pegang, tarikan rangka akan menyeret orang di sebelah.” Qian berdiri tanpa mengubah sikap.
 
-Pengurus menulis beberapa baris. “Kau tidak perlu menambahkan dugaan tentang bagian yang tidak kau lihat.”
+Pengurus menulis beberapa baris. “Kau tidak perlu menambahkan dugaan tentang bagian yang tidak kau lihat.” Pengurus menggerakkan kuas ke baris berikutnya.
 
-“Saya hanya menjelaskan yang saya lihat.”
+“Saya hanya menjelaskan yang saya lihat.” Nada Qian tetap datar.
 
 “Baik. Kau boleh kembali bekerja.”
 
@@ -106,15 +106,15 @@ Ma tetap membagi tenaga kerja. Namun, perubahan kecil mulai terlihat. Jika ia me
 
 Pagi itu, Ma menunjuk Qian dan dua pekerja lain ke gudang belakang.
 
-“Pindahkan rangka kayu di dekat dinding.”
+“Pindahkan rangka kayu di dekat dinding.” Ma menunjuk ke arah tumpukan dengan ujung tongkat.
 
 Salah seorang pekerja mulai mengangkat ujungnya. Sebelum mereka sempat menggesernya, pengurus Balai Pengajaran datang.
 
-“Bagian itu belum boleh dipindahkan.”
+“Bagian itu belum boleh dipindahkan.” Pengurus Balai Pengajaran datang dari lorong dan mengangkat telapak tangan untuk menghentikan pekerja.
 
 “Rangka itu menghalangi jalan,” kata Ma.
 
-“Gunakan jalur sebelah. Bagian yang berkaitan dengan demonstrasi tetap di tempat sampai pemeriksaan perlengkapan selesai.”
+“Gunakan jalur sebelah. Bagian yang berkaitan dengan demonstrasi tetap di tempat sampai pemeriksaan perlengkapan selesai.” Pengurus itu berbicara tegas, lalu menunggu sampai pekerja menurunkan kembali rangka.
 
 Ma mengarahkan ujung tongkatnya ke tumpukan lain. “Pindahkan yang itu.”
 
@@ -126,7 +126,7 @@ Dari halaman utama terdengar suara seseorang jatuh. Bukan benturan keras, melain
 
 Seorang murid muda mendorong tubuhnya dari tanah. Pedang kayu tergeletak beberapa langkah darinya. Lawannya berdiri dengan posisi siap, menunggu aba-aba.
 
-“Kau menghindar terlalu jauh,” kata pengajar. “Kau selamat dari tebasan pertama, tetapi menyerahkan ruang untuk serangan berikutnya.”
+“Kau menghindar terlalu jauh,” kata pengajar. Ia menunjuk ruang kosong yang terbuka di sisi murid muda itu. “Kau selamat dari tebasan pertama, tetapi menyerahkan ruang untuk serangan berikutnya.”
 
 Murid muda itu mengusap debu dari lengan bajunya.
 
@@ -134,7 +134,7 @@ Murid muda itu mengusap debu dari lengan bajunya.
 
 Ia mengambil pedangnya. Lawannya mengangkat senjata. Kali ini, saat tebasan datang, murid muda itu hanya bergeser setengah langkah. Pedang kayu mereka bertemu. Ia menangkis dengan sudut bilah, memutar pinggang, lalu mendorong lawannya mundur.
 
-Pengajar mengangguk. “Lebih baik.”
+Pengajar mengangguk kecil. “Lebih baik.”
 
 Qian membawa kayu melewati halaman. Debu dari tempat latihan beterbangan sampai ke jalur angkut. Ia menghindarinya dengan memiringkan wajah, tetapi tidak berhenti. Murid itu boleh mengulang sampai gerakannya benar. Qian harus menyelesaikan tumpukan sebelum pengawas menghitung hasil kerja.
 
@@ -142,7 +142,7 @@ Deng masih ditempatkan di kelompok angkut. Rekomendasi untuk pindah ke bagian pe
 
 Qian melihatnya pada siang hari ketika mereka sama-sama mengambil alat di gudang. Deng sedang memeriksa tali pengikat yang akan dipakai untuk mengangkut balok. Ia menarik seratnya, menguji simpul, lalu menyerahkannya kepada pekerja lain.
 
-“Yang ini jangan dipakai untuk beban berat,” katanya. “Serat dekat simpulnya sudah menipis.”
+“Yang ini jangan dipakai untuk beban berat,” katanya. Deng menarik serat tali itu di antara ibu jari dan telunjuk. “Serat dekat simpulnya sudah menipis.”
 
 Pekerja itu mengganti tali tanpa membantah. Deng kemudian mengambil tongkat dan melangkah ke luar.
 
