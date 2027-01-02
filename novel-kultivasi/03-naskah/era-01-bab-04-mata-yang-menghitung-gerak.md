@@ -96,7 +96,7 @@ Ada jeda kecil antara tarikan napas dan gerak bilah. Terlalu singkat untuk diseb
 
 Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menghantarkan tenaga sampai ke bagian dalam.”
 
-“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tebasan ini memakai bentuk pedang yang benar, lalu tenaga dalam dialirkan mengikuti bilah pada saat sentuhan. Alirannya dipusatkan pada titik benturan agar menembus lapisan luar dan merusak bagian dalam sasaran. Itulah cara tebasan ini memecah pertahanan yang keras, bukan sekadar mengandalkan daya potong. Jika pijakan dan arah tenaga keliru, qi hanya akan terbuang atau membuat bilah terpental.”
+“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Qi dihimpun dan dikendalikan dari pusat tenaga, lalu dialirkan melalui lengan menuju bilah. Pada saat bilah menyentuh sasaran, aliran itu dipusatkan pada titik benturan. Daya tembusnya terkumpul di sana untuk menembus lapisan luar dan merusak bagian dalam, bukan menyebar menjadi gelombang yang melesat dari pedang. Karena itu, jangkauannya tetap sepanjang bilah dan ketepatan sentuhan jauh lebih penting daripada lebar ayunan. Jika pijakan terganggu, lintasan dipotong, atau sasaran bergeser sebelum bilah menyentuhnya, pemusatan qi akan gagal; tenaga dapat terbuang atau bilah terpental. Teknik ini menuntut waktu dan kendali yang tepat, bukan sekadar ayunan kuat.”
 
 “Apakah itu pelepasan tenaga dalam?” tanya seorang murid yang lebih muda.
 
