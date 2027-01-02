@@ -128,6 +128,12 @@ Fang Jichuan pertama kali diperkenalkan dalam Bab 4 ketika memperagakan Tebasan 
 
 Fang telah beberapa kali mengikuti tugas lapangan. Ia berbicara singkat, memeriksa medan sebelum bergerak, serta menilai jumlah lawan dan kondisi anggota sebelum mengambil keputusan. Ia tidak suka keberanian yang mengabaikan risiko. Dalam tugas pencarian Song Jue pada Era 2, ia memegang komando dan memerintahkan mundur setelah dua anggota terluka. Ia bukan mentor tetap Qian; hubungan mereka berkembang melalui kedudukan senior-junior dan tugas yang mempertemukan kepentingan mereka, bukan melalui bimbingan pribadi tanpa alasan.
 
+### Shen Kuo — Mantan Budak Lingjian dan Anggota Kelompok Pengawal Heiyun
+
+**Lelaki berusia sekitar tiga puluh tahun, bertubuh padat dengan bahu lebar, berkulit kecokelatan, berambut hitam yang diikat rendah, dan memiliki bekas luka tipis di bawah telinga kanan. Ia mengenakan jubah perjalanan kelabu gelap dengan lambang awan hitam Heiyun pada dada.**
+
+Shen Kuo pernah menjadi budak Lingjian selama bertahun-tahun. Pemimpin Kelompok Pengawal Heiyun menebus kontrak kepemilikannya, sehingga ia tidak lagi berstatus budak sekte. Penebusan itu disertai perjanjian pelayanan dan kewajiban kepada Heiyun. Ia bukan orang bebas tanpa ikatan, tetapi kedudukannya berbeda dari budak yang masih dimiliki Lingjian. Ia berbicara tenang, tidak banyak menjelaskan hal yang tidak ditanyakan, dan tidak menganggap pengalaman masa lalunya memberinya hak untuk menentukan pilihan orang lain. Jangan menjadikannya guru atau penyelamat Qian; hubungan mereka bermula dari pengenalan terhadap tanda budak Lingjian dan pengalaman yang pernah mereka alami, bukan janji penebusan atau pengajaran bela diri.
+
 ### Zhao Ning — Anggota Kelompok Tugas Lapangan Era 2
 
 **Murid luar berusia sekitar empat belas tahun, bertubuh kurus, dengan alis kanan terbelah bekas luka kecil dan rambut yang diikat rendah.**
