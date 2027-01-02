@@ -1,6 +1,6 @@
 # Bab 13 — Kota yang Tidak Mengenal Lingjian
 
-**Status: REVISI — MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Kerikil di bawah kaki Qian kembali bergeser. Di balik tikungan terbentang bagian paling sempit Tanjakan Batu Sela—bagian yang harus dinyatakan layak atau ditutup sebelum kereta bahan penempaan dikirim ke Lingjian.
 
