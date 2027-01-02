@@ -183,7 +183,7 @@ Batas yang wajib dijaga:
 2. Ia tidak menjadi ahli intrik secara mendadak; ia dapat salah menilai orang dan akibat.
 3. Ia belum menciptakan jurus pribadi, belum mengetahui Meridian Tiga Arus, dan belum menyelesaikan ketidakcocokan metode Lingjian.
 4. Pengamatan tidak otomatis membuatnya mampu memimpin kelompok atau mengalahkan pendekar kuat.
-5. Cedera Bab 74 harus memiliki konsekuensi dan pemulihan yang masuk akal hingga klimaks.
+5. Cedera Bab 59 harus memiliki konsekuensi dan pemulihan yang masuk akal hingga klimaks.
 6. Musuh dari Gerbang Besi tidak boleh menjadi pengejar tanpa batas atau lawan setara secara mendadak.
 7. Qian tetap antihero yang bertindak berdasarkan tujuan dan perhitungan, bukan kejam tanpa alasan.
 
@@ -208,7 +208,7 @@ Tidak satu pun dari mereka sepenuhnya benar atau sepenuhnya salah. Perbedaan kep
 
 **Zhai Kuang** adalah petarung lapangan Balai Gerbang Besi berusia sekitar 38 tahun. Tubuhnya kekar, wajahnya kasar, dan terdapat bekas luka melintang di pipi kiri. Ia bukan pemimpin balai atau pendekar terkuatnya. Tugasnya mengamankan operasi perebutan pos dan mencari pihak yang membocorkan informasi. Ia disiplin, tidak banyak bicara, dan menganggap kegagalan tugas sebagai persoalan reputasi.
 
-Dalam Bab 74, Zhai Kuang mencurigai Qian sebagai salah satu sumber kebocoran berdasarkan hubungan waktu dan peredaran informasi. Saat mencegat Qian, ia terlibat pertarungan yang memaksa Qian membuka jalan keluar. Qian berhasil melukai lengan Zhai secara ringan dan melarikan diri, tetapi tidak mengalahkannya. Zhai mengingat wajah Qian dan menganggapnya pengganggu yang mempermalukannya dalam tugas. Kecurigaan itu menjadi alasan personal untuk mengawasi atau mencari Qian bila kesempatan dan kepentingan tugas memungkinkan, bukan alasan untuk mengejar Qian tanpa batas.
+Dalam Bab 59, Zhai Kuang mencurigai Qian sebagai salah satu sumber kebocoran berdasarkan hubungan waktu dan peredaran informasi. Saat mencegat Qian, ia terlibat pertarungan yang memaksa Qian membuka jalan keluar. Qian berhasil melukai lengan Zhai secara ringan dan melarikan diri, tetapi tidak mengalahkannya. Zhai mengingat wajah Qian dan menganggapnya pengganggu yang mempermalukannya dalam tugas. Kecurigaan itu menjadi alasan personal untuk mengawasi atau mencari Qian bila kesempatan dan kepentingan tugas memungkinkan, bukan alasan untuk mengejar Qian tanpa batas.
 
 ### Kota dan jalur Wilayah Tiga Lintasan
 
