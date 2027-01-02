@@ -1,6 +1,6 @@
 # Bab 7 — Kambing Hitam
 
-**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
+**Status: FINAL — DISETUJUI PENGGUNA.**
 
 Perintah pertama setelah tabib membawa korban ke ruang perawatan bukanlah menghentikan pekerjaan, melainkan membersihkan halaman.
 
