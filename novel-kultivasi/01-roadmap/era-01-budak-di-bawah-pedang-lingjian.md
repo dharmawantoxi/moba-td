@@ -377,10 +377,10 @@ Bab berakhir ketika kelompok mulai bergerak memasuki wilayah tugas dan Qian meny
 - Bab 1–2 menetapkan kondisi hidup dan alasan Qian belum dapat kabur.
 - Bab 3–4 membangun hubungan Deng dan bakat pengamatan tanpa memberi Qian kemampuan bela diri yang belum diperoleh.
 - Bab 5–7 menanam sebab, peringatan, pilihan Qian, dan akibat insiden demonstrasi.
-- Bab 8–10 menunjukkan Qian membela diri secara verbal, lalu menghadapi akibat sebagai budak; tidak ada duel atau kemampuan bela diri mendadak.
-- Bab 11 memperdalam keretakan Qian–Deng melalui kerugian konkret yang dialami Deng.
-- Bab 12 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
-- Bab 13 memperlihatkan Gu meminta pemeriksaan melalui jalur internal; proses berlangsung selama beberapa hari sementara Qian dan para pekerja tetap menjalankan tugas budak.
+- Bab 7–8 menunjukkan Qian membela diri secara verbal, lalu menghadapi akibat sebagai budak; tidak ada duel atau kemampuan bela diri mendadak.
+- Bab 9 memperdalam keretakan Qian–Deng melalui kerugian konkret yang dialami Deng.
+- Bab 10 memperkenalkan Gu melalui tanggung jawabnya sebagai tetua Balai Pengajaran; ia tidak menguji atau mengenali bakat Qian.
+- Bab 11 memperlihatkan Gu meminta pemeriksaan melalui jalur internal; proses berlangsung selama beberapa hari sementara Qian dan para pekerja tetap menjalankan tugas budak.
 - Bab 12 memperlihatkan permintaan tenaga berisiko muncul ketika pemeriksaan masih berjalan, lalu Ma mengusulkan Qian dan Balai Urusan Dalam memproses penempatannya.
 - Bab 12 menutup era dengan Qian bergerak bersama kelompok tugas; ia tetap budak, belum mengikuti Uji Calon Murid, dan belum memperoleh status atau hak murid.
 
