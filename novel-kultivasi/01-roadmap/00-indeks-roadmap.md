@@ -29,8 +29,8 @@ Penomoran aktif:
 
 | Urutan | Rancangan era | Dokumen sumber | Status |
 |---|---|---|---|
-| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan dan garis besar Bab 1–12 disetujui; siap ditulis. |
-| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan dan garis besar Bab 13–24 disetujui; prosa menunggu giliran setelah Era 1. |
+| 1 | Budak di Bawah Pedang Lingjian | [Era 1](./era-01-budak-di-bawah-pedang-lingjian.md) | Rancangan, garis besar, dan prosa Bab 1–12 selesai serta disetujui; era ditutup. |
+| 2 | Harga Sebuah Kebebasan | [Era 2](./era-02-harga-sebuah-kebebasan.md) | Rancangan dan garis besar Bab 13–24 disetujui; tahap berikutnya untuk persiapan dan penulisan prosa setelah audit transisi. |
 | 3 | Jalan Menuju Pedang | [Era 3](./era-03-jalan-menuju-pedang.md) | Rancangan dan garis besar Bab 25–32 disetujui; prosa menunggu giliran setelah Era 2. |
 | 4 | Gerbang Murid Luar | [Era 4](./era-04-gerbang-murid-luar.md) | Rancangan dan garis besar Bab 33–41 disetujui; prosa menunggu giliran setelah Era 3. |
 | 5 | Arus yang Tak Sejalan | [Era 5](./era-05-arus-yang-tak-sejalan.md) | Rancangan dan garis besar Bab 42–50 disetujui; prosa menunggu giliran setelah Era 4. |
@@ -52,4 +52,6 @@ Penomoran aktif:
 
 ## Tahap berikutnya
 
-Mulai penulisan prosa Era 1 dari Bab 1 — **Harga Sebuah Hari**. Bab disusun sebagai draf utuh, kemudian diperiksa dan dievaluasi sebelum Bab 2. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7 yang telah disetujui.
+Era 1 telah selesai: Bab 1–12 telah ditulis, diperiksa, dan disetujui pengguna. Jangan memulai ulang atau mengubah prosa Era 1 tanpa permintaan baru.
+
+Lanjutkan ke persiapan prosa Era 2 dari Bab 13 — **Kota yang Tidak Mengenal Lingjian**. Sebelum menulis, pastikan transisi dari penugasan jalur barat pada akhir Bab 12 menuju penugasan rombongan Kota Shuanghe dijelaskan secara ringkas dan masuk akal di Bab 13. Pertahankan semua keputusan pokok Era 2 yang telah disetujui. Perencanaan Era 8 dan seterusnya dapat dilanjutkan paralel tanpa mengubah kanon Era 1–7.
