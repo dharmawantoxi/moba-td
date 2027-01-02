@@ -84,6 +84,33 @@ Nama-nama berikut orisinal bergaya Tiongkok klasik. Dilarang mengganti sekte uta
 - **Kota Tieyuan** — kota terdekat tambang, pusat tempa dan dagang di kaki Beishan.
 - **Sekte Lingjian** — sekte pedang pemilik tambang; pedangnya ditempa dari bijih Beishan dan terkenal di jianghu.
 
+## 4B. Kelompok Pengawal Heiyun
+
+Kelompok Pengawal Heiyun adalah organisasi pengawal Jianghu yang berdiri di luar struktur sekte. Heiyun bukan sekte bela diri dan bukan pula rombongan tentara bayaran tanpa ikatan tetap. Organisasi ini menerima kontrak pengawalan pedagang, kereta barang, rombongan perjalanan, serta pengamanan jalur perdagangan. Pekerjaannya membuat mereka berhubungan dengan kota-kota, pedagang, sekte, keluarga bela diri, dan kelompok Jianghu lain.
+
+Wilayah operasinya meliputi jalur perdagangan antarkota dan daerah yang memiliki hubungan dengan berbagai kekuatan Jianghu. Kedudukan Heiyun tidak setingkat sekte besar, tetapi jaringan pekerjaan, hubungan dagang, pengalaman pengawalan, dan reputasinya dalam memenuhi kontrak membuat keberadaannya diperhitungkan. Heiyun tidak dapat memaksakan kehendak kepada sekte besar, tetapi juga bukan kelompok yang dapat diperlakukan seolah tidak memiliki kedudukan.
+
+Struktur internal Heiyun mencakup:
+- **Pemimpin kelompok:** menetapkan arah organisasi, menerima atau menolak kontrak penting, mengatur hubungan dengan kekuatan luar, serta memutuskan perkara internal yang besar.
+- **Pengurus kontrak dan perbekalan:** mencatat kesepakatan, pembayaran, pembagian hasil, kebutuhan perjalanan, dan kewajiban yang timbul dari pekerjaan.
+- **Kepala rombongan:** memimpin pelaksanaan kontrak dan mengatur pengawal di lapangan.
+- **Anggota pengawal:** menjalankan pengawalan, penjagaan, pengintaian jalur, dan tugas perlindungan sesuai kemampuan.
+- **Anggota dengan kewajiban pelayanan:** orang yang memperoleh tempat, perlindungan, penebusan utang, atau bantuan tertentu dengan imbalan masa pelayanan atau tugas yang disepakati.
+
+Sumber penghasilan Heiyun berasal dari pembayaran kontrak, pembagian hasil pekerjaan, dan kesepakatan perlindungan dengan pihak yang menggunakan jasa mereka. Pembagian hasil serta beban tugas tidak selalu sama. Anggota yang memiliki kewajiban tertentu dapat menerima tugas lebih berat atau bagian hasil yang lebih kecil sampai kewajibannya terpenuhi. Ketentuan setiap orang bergantung pada perjanjian yang diterima; jangan menyamakan kewajiban pelayanan dengan status budak atau kepemilikan.
+
+Heiyun menjaga reputasi karena kepercayaan merupakan modal utama organisasi pengawal. Mereka harus dapat dipercaya oleh pihak yang menyewa jasa sekaligus oleh anggota yang mempertaruhkan nyawa dalam pekerjaan. Karena itu, sengketa yang menyentuh hak anggota, kesepakatan dengan pihak luar, atau pengakuan atas kewenangan organisasi dapat memengaruhi kemampuan Heiyun memperoleh kontrak dan mempertahankan anggotanya. Heiyun tetap memiliki kepentingan sendiri dan tidak otomatis bertindak demi keadilan atau kemurahan hati.
+
+### Tanda pedang Lingjian yang dibawa Shen Kuo
+
+Tanda pedang yang dibawa Shen Kuo berasal dari Lingjian dan bukan pusaka bela diri, senjata, atau benda yang meningkatkan tenaga dalam. Tanda tersebut merupakan tanda kewenangan yang dapat memberikan hak terbatas kepada pemegang yang diakui: melintas melalui jalur atau tempat tertentu di bawah kewenangan Lingjian, memperoleh perlindungan sementara di tempat yang berada dalam jangkauan Lingjian, serta meminta bantuan dasar dalam keadaan darurat sesuai batas kemampuan dan aturan setempat.
+
+Hak tersebut tidak berarti Lingjian wajib memenuhi semua permintaan, tidak berlaku tanpa batas wilayah atau keadaan, dan tidak memberi pemegangnya kewenangan memerintah murid maupun balai Lingjian. Rincian pengakuan pemegang, batas penggunaan, dan tanggung jawab pihak yang menerbitkan tanda harus dijelaskan dalam cerita sebelum menjadi penentu sengketa.
+
+Perselisihan Shen menyangkut lebih dari kepemilikan logam. Shen menyatakan seorang murid Lingjian menyerahkan tanda itu sebagai pengakuan atas pekerjaan yang telah ia selesaikan. Lingjian mempertanyakan apakah murid tersebut berwenang mengalihkan tanda dan hak yang melekat padanya. Jika penyerahan itu sah, Lingjian harus mengakui akibat dari kewenangan yang pernah diberikan; jika tidak, sekte berkepentingan mencegah tanda dan haknya digunakan tanpa dasar.
+
+Bagi Heiyun, keabsahan tanda itu menyentuh kepentingan nyata organisasi. Anggotanya dapat menjalankan kontrak di jalur yang berhubungan dengan wilayah Lingjian, sehingga hak lintas dan perlindungan terbatas dapat memengaruhi keselamatan, waktu, dan biaya pekerjaan. Selain itu, Heiyun harus menjaga kepercayaan anggota serta kedudukannya dalam berunding dengan kekuatan yang lebih besar. Heiyun tidak menuntut hak tanpa batas, tetapi menolak agar hak yang telah diberikan kepada anggotanya dicabut sepihak tanpa pemeriksaan dan penyelesaian yang dapat dipertanggungjawabkan.
+
 ## 4A. Sekte Lingjian
 
 Sekte Lingjian adalah sekte bela diri aliran pedang dan salah satu kekuatan besar tingkat regional di Zhongyuan. Pengaruhnya kuat di wilayah tempat markasnya berdiri dan namanya dikenal lebih luas di Jianghu, tetapi Lingjian bukan sekte terkuat di seluruh Kekaisaran Dacheng. Dunia Jianghu jauh lebih luas daripada Lingjian.
