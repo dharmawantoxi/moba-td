@@ -1,10 +1,10 @@
 # Bab 12 — Barisan Paling Depan
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: REVISI TERARAH — MENUNGGU EVALUASI PENGGUNA.**
 
 Pemeriksaan atas insiden demonstrasi belum menghasilkan keputusan. Pihak Balai Pengajaran masih mengumpulkan keterangan, sedangkan Ma tetap menjalankan pembagian kerja di gudang. Pagi itu, Qian sedang mengangkat peti kayu ketika seorang petugas Balai Urusan Dalam datang bersama dua penjaga. Mereka membawa gulungan daftar dan papan catatan. Petugas itu mengenakan jubah abu-abu dengan tanda balai di bagian dada. Ia tidak memeriksa barang yang sedang dipindahkan. Ia langsung meminta pengawas gudang menunjukkan daftar budak yang dapat dialokasikan untuk tugas luar.
 
-“Permintaan tenaga datang dari kelompok tugas di jalur barat,” katanya. Ia membuka gulungan dan menahan ujungnya dengan telapak tangan. “Mereka memerlukan beberapa orang untuk membawa perlengkapan, memeriksa jalan, dan melakukan pekerjaan awal di lokasi. Penugasan berada di luar area aman sekte.”
+“Permintaan tenaga datang dari Balai Penempaan untuk jalur angkut barat,” katanya. Ia membuka gulungan dan menahan ujungnya dengan telapak tangan. “Tiga hari lagi, bahan penempaan dari Gudang Pengumpulan Barat dijadwalkan dikirim ke Lingjian. Bagian jalan di Tanjakan Batu Sela dilaporkan menyempit setelah hujan. Kelompok tugas harus memastikan apakah kereta bermuatan dapat melewatinya. Jika bagian itu masih dapat digunakan, mereka akan memasang pasak dan tali penuntun pada titik rawan. Jika tidak, mereka harus memeriksa cabang jalan lain dan menandai jalur yang tidak boleh dilalui.”
 
 Pengawas gudang menoleh kepada Ma Zhen yang baru tiba dari halaman kerja. Tongkat hitam Ma menyentuh lantai dua kali sebelum ia berhenti di dekat meja.
 
@@ -100,11 +100,11 @@ Pagi berikutnya, halaman pengumpulan perlengkapan telah dipenuhi peti, gulungan 
 
 Seorang murid sekte berdiri di depan kelompok. Ia bertubuh tinggi dan kurus, dengan rambut yang diikat rapi di belakang kepala. Jubah luarnya berwarna gelap, dan sebuah pedang tergantung di pinggang kirinya. Ia berbicara dengan suara jelas dan tidak mengulang instruksi untuk orang yang tidak memperhatikan.
 
-“Kelompok kita menuju jalur barat, melewati lereng batu sebelum mencapai tempat pekerjaan. Tujuan pertama adalah mencapai titik kerja di sisi lereng dan memastikan jalur dapat dilewati oleh rombongan berikutnya. Tugas kita memeriksa kondisi jalan, membawa perlengkapan sampai lokasi, dan menyiapkan bagian awal yang telah ditentukan. Murid akan dibagi menjadi dua kelompok. Kelompok pertama memeriksa jalur dan menentukan tempat berhenti. Kelompok kedua mengawasi perlengkapan dan menyusul setelah jalur dinyatakan dapat dilewati.”
+“Kita menuju Tanjakan Batu Sela pada jalur angkut antara Gudang Pengumpulan Barat dan Lingjian. Bahan penempaan akan dikirim melalui jalan itu tiga hari lagi. Tugas kita bukan membuka jalan dengan paksa. Kita harus menentukan apakah kereta bermuatan dapat lewat dengan aman. Jika bisa, kita pasang pasak dan tali penuntun pada bagian sempit agar kereta melintas satu per satu. Jika tidak, kita periksa cabang utara untuk mengetahui apakah ada jalan pengganti yang cukup lebar dan landai. Semua titik berbahaya harus ditandai dan dicatat sebelum kita kembali. Murid akan memeriksa jalur; para pembawa perlengkapan membantu pekerjaan awal setelah lokasi dinyatakan aman.”
 
 Seorang murid di belakang mengangkat tangan. “Apakah kita perlu membawa seluruh pasak sampai lokasi pertama?”
 
-“Tidak. Sebagian diturunkan di tempat berhenti. Kita akan menentukan jumlahnya setelah melihat keadaan jalur.”
+“Tidak. Pasak dan tali hanya dipasang jika tanahnya cukup kuat. Jangan mengira kita boleh memaksa kereta lewat jika hasil pemeriksaan menyatakan jalur tidak layak.”
 
 “Jika jalur utama tertutup?”
 
@@ -144,7 +144,7 @@ Dari tempat itu, jalur barat terlihat menyempit di antara dua sisi lereng. Tanah
 
 Ia tidak tahu siapa yang meninggalkan jejak itu atau kapan tanah tersebut terinjak. Ia juga tidak mengetahui apakah perubahan permukaan itu berkaitan dengan pekerjaan kelompok atau sesuatu yang lain. Para murid sedang membicarakan susunan perlengkapan. Tidak seorang pun menjelaskan tanda-tanda di tanah kepada para budak.
 
-“Dua orang paling depan,” perintah pemimpin kelompok. “Periksa pijakan sampai tikungan. Jangan melewati tanda batu yang sudah ditentukan. Setelah itu, laporkan keadaan jalur.”
+“Dua orang paling depan,” perintah pemimpin kelompok. “Periksa pijakan sampai tikungan dan lihat apakah bagian sempit di baliknya cukup kuat untuk dilalui kereta. Jangan melewati tanda batu yang sudah ditentukan. Setelah itu, laporkan keadaan jalur. Kalian tidak perlu menguji tanah dengan menginjak bagian yang tampak runtuh.”
 
 Penjaga menunjuk Qian dan budak berbekas luka di dagu. Keduanya mengambil perlengkapan ringan dan berjalan ke depan. Para murid tetap berada beberapa langkah di belakang, sementara budak lain menunggu dengan peti-peti yang belum dibawa.
 
