@@ -282,6 +282,35 @@ Teknik ini memungkinkan Qian mengubah distribusi, posisi, dan waktu pelepasan te
 
 Kegagalan koordinasi, gangguan aliran, salah membaca lawan, atau cadangan qi yang tidak cukup dapat menggagalkan rangkaian. Bentuk penuhnya baru dapat dipertimbangkan setelah Qian memahami dan menguji hubungan Aliran Inti, Aliran Cabang, serta Aliran Silang; nama teknik tidak boleh mendahului proses tersebut.
 
+### 6.9 Manifestasi dan Dampak Jurus Bernama
+
+Setiap jurus bernama harus dapat dibayangkan sebagai rangkaian kejadian yang terlihat dan memiliki akibat. Penjelasan tidak boleh berhenti pada nama, tujuan, atau kalimat umum seperti "tenaga dalam menghantam lawan". Saat jurus penting diperkenalkan atau digunakan dalam pertarungan, naskah harus menjelaskan unsur yang relevan berikut:
+
+1. **Penghimpunan tenaga:** dari mana qi dihimpun dan jalur tubuh, meridian, atau senjata yang dilaluinya.
+2. **Aktivasi:** gerakan tubuh atau senjata yang memulai jurus, termasuk perubahan pijakan, pinggang, bahu, lengan, genggaman, atau napas bila relevan.
+3. **Manifestasi saat dilepaskan:** apa yang tampak atau dapat dirasakan setelah qi keluar. Bentuknya dapat berupa lapisan pada senjata, denyut, semburan, gelombang, bilah qi, tekanan, pusaran, perisai, atau bentuk lain yang sesuai prinsip jurus.
+4. **Lintasan dan jangkauan:** arah, kecepatan relatif, pola gerak, jarak efektif, lebar serangan, dan apakah lintasan dapat berubah setelah dilepaskan.
+5. **Benturan dan dampak:** apa yang terjadi pada sasaran, pertahanan, senjata, tanah, atau lingkungan; bedakan daya dorong, daya potong, daya tembus, panas, tekanan, getaran, dan kerusakan internal bila memang menjadi sifat jurus.
+6. **Akibat lanjutan:** apakah manifestasi lenyap saat benturan, pecah, menyebar, menembus, tertahan, atau masih memberi tekanan setelah kontak.
+7. **Penangkal dan kegagalan:** bagaimana jurus dapat dihindari, ditahan, dialihkan, dipatahkan, atau dibuat meleset; jelaskan kondisi yang mengurangi efektivitasnya.
+8. **Harga penggunaan:** konsumsi qi, konsentrasi, waktu persiapan, perubahan posisi, jeda pemulihan, atau risiko pada tubuh dan senjata.
+
+Tidak semua jurus membutuhkan uraian panjang pada setiap pemakaian. Setelah bentuk dan mekanismenya diperkenalkan dengan jelas, adegan berikutnya boleh memakai deskripsi lebih ringkas selama arah, dampak, dan konsekuensi tetap terbaca. Jangan mengulang seluruh penjelasan mekanisme setiap kali nama jurus disebut.
+
+**Manifestasi tidak harus selalu berupa cahaya atau proyektil.** Qi dapat tetap melekat pada tubuh atau senjata, dilepaskan sebagai tekanan yang nyaris tak terlihat, atau menghasilkan perubahan gerak tanpa bentuk visual yang tebal. Pilihan bentuk mengikuti prinsip jurus. Sebaliknya, bila jurus memang menghasilkan manifestasi besar, jangan mengecilkannya menjadi sekadar "angin" atau "tekanan" tanpa menjelaskan bentuk dan skala yang tampak.
+
+Kategori manifestasi yang dapat digunakan sebagai rujukan, bukan daftar wajib:
+- **Lapisan/penguatan:** qi menyelimuti atau memadat pada tubuh maupun senjata, memperkuat daya potong, benturan, atau pertahanan.
+- **Denyut/semburan:** pelepasan singkat dari telapak, kepalan, kaki, atau senjata; bentuk awalnya dekat dan cepat melemah sesuai tingkat.
+- **Gelombang/bilah qi:** pelepasan yang bergerak meninggalkan tubuh atau senjata, dengan lintasan, lebar, jarak, dan daya yang harus ditentukan.
+- **Tekanan/pusaran/perisai:** qi memengaruhi area sekitar, menahan, membelokkan, menekan, atau mengganggu gerak lawan.
+- **Manifestasi berbentuk:** qi mengambil bentuk bela diri yang lebih jelas, seperti bilah tenaga atau telapak besar; kemampuan ini merupakan lompatan Tingkat 7 dan berkembang lebih stabil pada Tingkat 8–9.
+- **Manifestasi gerak:** qi mendukung pijakan, lompatan, perubahan arah, atau perpindahan; jangan menyebutnya teleportasi atau penerbangan bebas kecuali hukum dunia kelak secara khusus mengizinkannya.
+
+Gerbang tingkat harus konsisten dengan Bagian 2.1: Tingkat 1–2 sudah memungkinkan pelepasan sederhana jarak sangat dekat; Tingkat 3–4 memungkinkan pemusatan dan rangkaian yang lebih kuat; Tingkat 5 mendukung pelepasan jarak menengah serta pelindung terbatas; Tingkat 6 memberi kendali aliran yang presisi; Tingkat 7 membuka manifestasi berbentuk; Tingkat 8–9 meningkatkan pemadatan, kestabilan, kendali, dan efisiensi. Tingkat bukan jaminan bahwa semua praktisi memiliki bentuk jurus yang sama.
+
+**Contoh pembacaan prinsip — Tebasan Pemecah Inti:** jurus Fang Jichuan ini memusatkan qi pada titik kontak bilah untuk menembus pertahanan luar dan merusak struktur bagian dalam. Karena prinsipnya adalah pemusatan pada benturan, manifestasinya tidak harus berupa gelombang besar yang terbang dari pedang. Adegan dapat memperlihatkan qi terkumpul pada bagian bilah yang akan mengenai sasaran, lalu dilepaskan tepat ketika kontak terjadi; sasaran menerima kerusakan internal yang lebih besar daripada kerusakan permukaan yang tampak. Jika titik kontak meleset, sudut benturan berubah, atau aliran Fang terganggu, daya tembusnya berkurang. Rincian visual tambahan hanya boleh ditetapkan jika diperlihatkan dalam naskah atau ditambahkan secara konsisten ke catatan teknik; jangan mengarang warna, suara, atau efek tetap tanpa kebutuhan.
+
 ### 6.8 Kepemilikan dan Tahap Pengembangan
 
 - Daftar di atas berisi konsep dan nama kerja, bukan daftar teknik yang telah dikuasai Qian. Tidak ada jurus pribadi bernama yang telah menjadi kemampuan Qian pada akhir Era 7.
@@ -328,6 +357,7 @@ Urutan berikut diselaraskan dengan roadmap Era 1–7 yang telah disetujui. Perke
 - Jangan membuat Qian menguasai teknik hanya karena memahami prinsipnya.
 - Tunjukkan latihan, sumber informasi, percobaan, kegagalan, revisi, dan pengujian teknik.
 - Setiap teknik bernama harus memiliki prinsip kerja, fungsi taktis, kebutuhan qi, status kepemilikan, batas, dan cara lawan dapat menghadapinya. Teknik yang bergantung pada Jaringan Simpul lama berstatus arsip; teknik pascadantian baru hanya boleh diuji setelah penghancuran dantian dan setelah Sirkulasi Tanpa Pusat benar-benar dibangun melalui proses.
+- Setiap jurus bernama yang tampil penting harus memiliki gambaran penghimpunan, aktivasi, manifestasi saat dilepaskan, lintasan/jangkauan, dampak benturan, akibat lanjutan, penangkal, dan harga penggunaan sesuai kebutuhan adegan. Bentuk qi harus mengikuti prinsip jurus dan gerbang tingkat; jangan membuat semua jurus menjadi proyektil bercahaya atau mengecilkan manifestasi besar yang memang telah dibangun.
 - Jangan membuat semua teknik menjadi variasi tebasan pedang. Teknik pertahanan, pergerakan, serangan jarak jauh, senjata lain, dan tangan kosong tetap dapat hadir sesuai pengalaman.
 - Jangan memaksakan kemenangan Qian. Lawan yang lebih kuat, salah baca, medan, cedera, jumlah musuh, dan taktik dapat mengubah hasil.
 - Pertarungan harus sinematik, jelas koreografinya, intens, dan sesuai skala martial arts fantasy.
