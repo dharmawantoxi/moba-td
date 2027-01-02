@@ -134,13 +134,19 @@ Pengawas mengerutkan kening. “Kalau begitu, gunakan tali cadangan.”
 
 “Tali cadangan perlu diperiksa juga sebelum dipasang.”
 
-Pengawas menghela napas, lalu mengambil tali lain dari peti. Ia memeriksa permukaannya sekilas dan menyerahkannya kepada pekerja di sisi rangka. Tidak ada orang yang memanggil petugas perlengkapan untuk memeriksa roda pemandu.
+Pengawas mengambil tali lain dari peti dan memeriksa permukaannya sekilas. Ketika tali itu dibentangkan di sepanjang jalur, ujungnya tidak mencapai pengait pada dudukan sasaran. Panjangnya tidak sesuai untuk rangka tersebut.
+
+“Tidak ada tali lain?” tanya Deng.
+
+Pengawas menggeleng. “Yang ini saja tersedia di peti.”
+
+Ia menggulung kembali tali cadangan. Tidak ada orang yang memanggil petugas perlengkapan untuk mencari pengganti yang sesuai atau memeriksa roda pemandu. Setelah menunggu beberapa saat tanpa perintah penghentian, pengawas meminta pekerja memasang kembali tali semula. Bagian yang berjumbai tetap berada dekat simpul pengait.
 
 Deng kembali bekerja pada bagian yang tidak berhubungan dengan tali. Qian membantu menahan palang dan mengumpulkan pasak yang jatuh. Mereka menyelesaikan pemasangan penyangga, membersihkan sisa serutan kayu, lalu memindahkan perkakas ke sisi halaman.
 
-Menjelang siang, beberapa murid luar datang untuk melihat persiapan. Salah seorang dari mereka menanyakan apakah rangka sasaran sudah dapat digunakan. Pengawas menjawab bahwa pemeriksaan akhir belum selesai. Murid itu melihat tali cadangan yang terpasang, lalu kembali ke serambi.
+Menjelang siang, beberapa murid luar datang untuk melihat persiapan. Salah seorang dari mereka menanyakan apakah rangka sasaran sudah dapat digunakan. Pengawas menjawab bahwa pemeriksaan akhir belum selesai. Murid itu melihat pekerja mengikat kembali tali penarik pada rangka, lalu kembali ke serambi.
 
-Qian berdiri di dekat roda pemandu ketika seorang pekerja menarik tali untuk menguji gerak dudukan. Roda berputar. Dudukan bergerak beberapa jengkal, lalu berhenti ketika tarikan dilepaskan. Pekerja itu menarik lagi. Kali ini roda sempat tertahan sebelum bergerak kembali.
+Qian berdiri di dekat roda pemandu ketika seorang pekerja menarik tali untuk menguji gerak dudukan. Tali lama menegang. Serat yang berjumbai di dekat simpul tampak terpisah ketika tarikan bertambah kuat. Roda berputar, tetapi sempat tertahan sebelum dudukan bergerak beberapa jengkal. Pekerja itu mengendurkan tali, memeriksa simpul sekilas, lalu menariknya lagi. Roda kembali tersendat.
 
 “Roda itu masih tersendat,” kata Qian.
 
@@ -154,14 +160,14 @@ Pekerja itu mengencangkan tali pada tangannya dan kembali ke sisi rangka. Qian t
 
 Deng menghampirinya. “Bawa pasak yang tersisa ke peti.”
 
-Qian mengumpulkan pasak satu per satu. Sebelum meninggalkan halaman, ia melihat tali cadangan terpasang pada rangka dan roda pemandu berada pada posisi semula. Rangka itu tampak siap digunakan dari jarak beberapa langkah. Namun, ketika pekerja tadi mengujinya, roda sempat berhenti lagi.
+Qian mengumpulkan pasak satu per satu. Sebelum meninggalkan halaman, ia melihat tali lama terpasang kembali pada rangka. Bagian yang berjumbai masih berada dekat simpul pengait, sedangkan roda pemandu berada pada posisi semula. Rangka itu tampak siap digunakan dari jarak beberapa langkah. Namun, ketika pekerja tadi mengujinya, tali menegang dan roda sempat berhenti lagi.
 
 Deng membawa kotak perkakas kembali ke gudang. Qian mengikuti di belakangnya. Tidak ada pembicaraan lain sampai mereka selesai menyerahkan alat.
 
-Sore itu, nama Deng tercatat sebagai orang yang telah menyampaikan laporan kerusakan. Nama Ma tercatat sebagai pengawas yang menerima laporan dan meneruskan persiapan. Qian tidak melihat isi lengkap catatan yang dikirim ke Balai Pengajaran. Ia hanya tahu bahwa tali yang rusak belum diganti oleh petugas perlengkapan dan roda pemandu masih menunjukkan gangguan ketika diuji.
+Sore itu, nama Deng tercatat sebagai orang yang telah menyampaikan laporan kerusakan. Nama Ma tercatat sebagai pengawas yang menerima laporan dan meneruskan persiapan. Qian tidak melihat isi lengkap catatan yang dikirim ke Balai Pengajaran. Ia hanya tahu bahwa tali yang berjumbai telah dipasang kembali karena tali cadangan tidak sesuai panjangnya, sementara roda pemandu masih menunjukkan gangguan ketika diuji.
 
 Ketika kentongan sore berbunyi, seorang pekerja datang membawa daftar tugas berikutnya. Ia menyebut beberapa nama untuk membantu pengoperasian rangka sasaran pada persiapan demonstrasi berikutnya. Nama Qian termasuk di dalamnya.
 
-Qian menerima perintah itu tanpa bertanya. Ia melihat Deng yang masih berdiri di dekat gudang. Lelaki tua itu tidak mengatakan apa pun, tetapi pandangannya sempat tertuju pada tali cadangan yang baru saja dibawa kembali ke halaman.
+Qian menerima perintah itu tanpa bertanya. Ia melihat Deng yang masih berdiri di dekat gudang. Lelaki tua itu tidak mengatakan apa pun, tetapi pandangannya sempat tertuju pada bagian tali lama yang berjumbai dan telah dipasang kembali pada rangka.
 
 Qian mengikuti pekerja yang memanggil namanya. Ia belum tahu bagaimana rangka itu akan digunakan dalam demonstrasi. Ia hanya tahu bahwa laporan Deng belum menghentikan persiapan, dan bahwa ia sendiri telah dimasukkan ke dalam daftar orang yang akan bekerja di dekat rangka tersebut.
