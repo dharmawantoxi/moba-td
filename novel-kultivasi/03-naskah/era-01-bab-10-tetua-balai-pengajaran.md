@@ -1,6 +1,6 @@
 # Bab 10 — Tetua Balai Pengajaran
 
-**Status: FINAL — DISETUJUI PENGGUNA.**
+**Status: DRAF — REVISI MENUNGGU EVALUASI PENGGUNA.**
 
 Pagi itu, halaman penyimpanan belum sepenuhnya ramai ketika dua penjaga memerintahkan para pekerja mengosongkan jalur di sisi Balai Pengajaran. Sisa rangka sasaran yang patah masih berada di sana. Sebagian palang telah dipindahkan, tetapi roda pemandu, dudukan besi, dan potongan tali yang putus belum dibawa ke gudang.
 
@@ -12,158 +12,92 @@ Para pekerja berhenti di tepi halaman. Qian menurunkan keranjang kosong yang dib
 
 Deng berada di sisi lain halaman. Tongkatnya menopang tubuh, sementara lutut kanannya tampak kaku ketika ia mengubah tumpuan. Ia tidak melihat ke arah Qian. Sejak kemarin, keduanya hanya berbicara seperlunya jika pekerjaan menuntut mereka berhubungan.
 
-Seorang murid berlari melintasi serambi. Ia tidak mengenakan perlengkapan latihan dan membawa gulungan kertas yang diikat tali. Setelah berbicara singkat dengan penjaga gerbang halaman, ia berbalik menuju bangunan utama.
+Seorang murid berlari melintasi serambi dengan gulungan kertas terikat di tangannya. Ia berbicara singkat kepada penjaga, lalu bergegas masuk ke bangunan utama.
 
 “Siapa yang datang?” bisik seorang pekerja.
 
-Penjaga yang berdiri paling dekat segera menoleh. “Jaga mulut. Kalian tunggu.”
+“Jaga mulut. Kalian tunggu,” tegur penjaga.
 
-Beberapa saat kemudian, orang-orang di serambi menyingkir memberi jalan kepada seorang tetua.
+Tak lama kemudian, para murid di serambi menyingkir memberi jalan kepada seorang tetua.
 
-Gu Shouyuan tidak datang dengan rombongan besar. Hanya seorang murid senior dan dua pengurus Balai Pengajaran yang mengikutinya. Rambutnya mulai memutih, tersisir rapi di belakang kepala. Jubahnya sederhana, berpotongan bersih tanpa hiasan mencolok. Langkahnya tenang dan tegak. Ia tidak perlu mempercepat gerak untuk membuat orang-orang di halaman menghentikan percakapan.
+Gu Shouyuan datang hanya bersama seorang murid senior dan dua pengurus Balai Pengajaran. Rambutnya mulai memutih, tersisir rapi di belakang kepala. Jubahnya sederhana, tanpa hiasan mencolok. Langkahnya tenang. Ia tidak perlu meninggikan suara untuk membuat percakapan di halaman mereda.
 
 Para murid yang masih berada di sekitar serambi segera memberi hormat.
 
 “Salam, Tetua Gu.”
 
-Gu membalas dengan anggukan singkat. Tatapannya bergerak dari rangka yang rusak ke garis kapur di tanah, lalu berhenti pada palang yang tergeletak di luar lintasan.
+Gu membalas dengan anggukan. Tatapannya menyapu rangka yang rusak, palang yang terlempar, lalu garis kapur yang terputus oleh guratan panjang di tanah.
 
-“Ini bagian yang terlempar?” tanyanya.
+“Ini lokasi demonstrasi?” tanyanya.
 
-“Benar, Tetua,” jawab pengurus Balai Pengajaran. “Sisa rangka setelah kejadian.”
+“Benar, Tetua,” jawab salah seorang pengurus.
 
-Gu tidak langsung mendekat. Ia memperhatikan jarak antara palang dan garis kapur, kemudian berjalan ke sisi tempat para pekerja dahulu mengendalikan tali. Seorang penjaga hendak mengikutinya, tetapi Gu mengangkat tangan kecil. Penjaga itu berhenti.
+Gu berjalan mendekati batas lintasan. Ia berhenti di dekat bekas seretan rangka dan memandang tempat para pekerja dahulu mengendalikan tali. Seorang penjaga hendak mengikutinya, tetapi Gu mengangkat tangan kecil. Penjaga itu berhenti.
 
 “Di mana para pekerja ditempatkan?”
 
-Pengurus menunjuk beberapa tanda kapur yang hampir terhapus. “Mereka berdiri di sepanjang sisi ini. Dua orang di dekat tiang, tiga orang di belakang roda pemandu, dan seorang di sisi pengikat.”
+Pengurus menunjuk tanda kapur yang hampir terhapus. “Di sepanjang sisi ini. Beberapa berada dekat tiang dan roda pemandu.”
 
-“Sedekat ini?”
+Gu memandang jarak antara tanda-tanda itu dengan lintasan rangka. Wajahnya tidak berubah, tetapi ia cukup lama berdiri di sana hingga pengurus itu menundukkan kepala.
 
-Pengurus itu tidak segera menjawab. “Itu posisi yang ditetapkan untuk mengendalikan sasaran.”
+“Jarak untuk para murid yang menyaksikan demonstrasi sudah ditentukan,” kata Gu. “Namun, orang-orang yang menggerakkan sasaran justru berdiri di dekat lintasannya.”
 
-Gu menunduk sedikit. Ujung sepatunya berhenti sebelum menyentuh guratan panjang di tanah. Ia mengamati arah bekas seretan, kemudian memandang bagian rangka yang patah.
+Pengurus itu merapatkan kedua tangan. “Mereka harus mengendalikan rangka dari dekat agar geraknya mengikuti aba-aba.”
 
-“Jarak aman untuk murid yang menyaksikan demonstrasi ditentukan dengan jelas,” katanya. “Mengapa orang yang menggerakkan sasaran ditempatkan di dalam lintasan yang sama?”
+“Dan siapa yang memastikan tempat itu aman bagi mereka?”
 
-“Rangka harus dikendalikan dari dekat agar gerak sasaran tetap sesuai aba-aba.”
+Pengurus tersebut tidak segera menjawab.
 
-“Siapa yang menetapkan posisi mereka?”
+Qian memperhatikan dari dekat keranjangnya. Ia belum pernah melihat tetua ini dari dekat. Tidak ada tanda bahwa Gu datang untuk mencarinya. Perhatiannya tertuju pada halaman dan orang-orang yang mengatur demonstrasi.
 
-Pengurus itu melirik ke arah seorang lelaki berjubah pengajar yang baru tiba dari serambi. Lelaki tersebut memberi hormat kepada Gu sebelum menjawab.
-
-“Penempatan pekerja mengikuti susunan perlengkapan yang sudah disiapkan. Pengawas tenaga kerja mengatur orang-orangnya, sementara kami menentukan posisi rangka.”
-
-“Jadi, kedua pihak mengetahui bahwa mereka harus berdiri di sini.”
-
-“Benar, Tetua.”
-
-Gu mengamati pengajar itu beberapa saat. “Apakah jarak tersebut pernah diperiksa dari sudut pandang keselamatan pekerja?”
-
-Pengajar itu menarik napas. “Kami memeriksa jalur gerak sasaran. Tidak ada yang memperkirakan rangka akan keluar sejauh itu.”
-
-“Pertanyaanku bukan seberapa jauh rangka bergerak setelah gagal. Aku bertanya apakah posisi pekerja diperiksa sebelum demonstrasi.”
-
-Pengajar itu terdiam.
-
-Di dekat keranjang, Qian memperhatikan percakapan itu tanpa mengangkat kepala terlalu lama. Ia mengenali susunan jubah para pengajar, tetapi belum pernah melihat tetua ini dari dekat. Tidak ada tanda bahwa Gu datang untuk mencarinya. Perhatiannya tertuju pada halaman, rangka, dan orang-orang yang bertanggung jawab atas demonstrasi.
-
-Ma Zhen tiba dari pintu samping bersama seorang pencatat. Tongkat hitamnya mengetuk tanah dua kali sebelum ia berhenti di hadapan Gu.
+Ma Zhen tiba dari pintu samping. Tongkat hitamnya mengetuk tanah dua kali sebelum ia berhenti dan memberi hormat.
 
 “Salam, Tetua Gu.”
 
-Gu menoleh. “Kau pengawas tenaga kerja?”
+Gu menoleh kepadanya. “Kau pengawas tenaga kerja?”
 
 “Ma Zhen. Saya mengatur para pekerja yang ditugaskan di halaman ini.”
 
-“Apakah kau mengetahui bahwa mereka ditempatkan sedekat itu dengan lintasan sasaran?”
+“Para pekerja ditempatkan di dalam lintasan. Apakah kau mengetahui hal itu?”
 
-Ma menangkupkan tangan. “Saya menerima susunan kerja dari pihak Balai Pengajaran. Tugas saya menyediakan jumlah pekerja yang diminta dan memastikan mereka mengikuti aba-aba.”
+Ma menangkupkan tangan. “Saya menyediakan jumlah pekerja sesuai permintaan Balai Pengajaran dan memastikan mereka mengikuti aba-aba.”
 
-“Apakah kau pernah menyampaikan keberatan tentang posisi itu?”
+Gu tidak segera menjawab. Ia kembali memandang garis kapur, lalu rangka yang patah.
 
-Ma tidak langsung menjawab. Matanya bergerak sekilas ke arah rangka yang patah.
+“Orang-orang itu menjalankan pekerjaan yang diperintahkan kepada mereka. Keselamatan mereka tidak boleh dianggap sebagai urusan di luar tanggung jawab balai.”
 
-“Perlengkapan telah diperiksa sebelum digunakan. Para pekerja juga diberi instruksi untuk mempertahankan posisi.”
+Ma menundukkan kepala. “Saya mengerti, Tetua.”
 
-Gu menatapnya. “Itu bukan jawaban atas pertanyaanku.”
+“Pastikan pekerja yang terluka mendapat perawatan. Jangan ganggu tabib yang menanganinya.”
 
-Ma menundukkan kepala sedikit lebih dalam. “Saya tidak menetapkan lintasan rangka, Tetua.”
+“Seorang pekerja masih berada di ruang perawatan,” jawab pengurus. “Dua lainnya mengalami luka ringan.”
 
-“Dan pengajar tadi mengatakan posisi pekerja diatur bersama pengawas tenaga kerja.”
-
-“Penempatan mereka mengikuti kebutuhan pengoperasian.”
-
-“Kalau begitu, jangan mengubah pembicaraan tentang posisi menjadi pembicaraan tentang kepatuhan pekerja.”
-
-Suasana halaman menjadi hening. Pencatat di belakang Ma menahan kuas di atas papan kecil. Para pekerja tidak berani saling pandang terlalu lama.
-
-Gu kembali mengamati rangka. “Siapa yang terluka?”
-
-“Seorang pekerja masih berada di ruang perawatan,” jawab pengurus Balai Pengajaran. “Tabib sudah memeriksanya. Dua pekerja lain mengalami luka ringan.”
-
-“Apakah orang yang terluka itu masih dapat menerima kunjungan?”
-
-“Tabib belum mengizinkan banyak orang masuk.”
-
-“Jangan ganggu perawatannya. Pastikan kebutuhan yang diminta tabib disediakan.”
+“Penuhi kebutuhan yang diminta tabib.”
 
 Pengurus itu segera memberi hormat.
 
-Gu lalu menatap potongan tali yang tergeletak di dekat dudukan. Serat-seratnya telah mengembang pada bagian yang putus. Ia tidak menyentuhnya.
+Gu lalu menunjuk potongan tali yang tergeletak dekat dudukan. Serat-seratnya mengembang pada bagian yang putus.
 
-“Apakah bagian ini sudah dicatat?”
+“Jangan pindahkan sisa perlengkapan ini sebelum kondisinya dicatat. Biarkan tempatnya tetap seperti sekarang.”
 
-“Belum seluruhnya, Tetua. Kami menunggu perintah untuk memindahkan perlengkapan.”
+“Baik, Tetua.”
 
-“Jangan pindahkan bagian yang tersisa sebelum pihak Balai Pengajaran mencatat kondisinya. Catat juga letak rangka ketika ditemukan, bukan hanya barang yang rusak.”
+“Setelah itu, sampaikan laporan awal melalui jalur Balai Pengajaran. Pihak yang mengatur demonstrasi dan pihak yang menyediakan tenaga kerja harus menjelaskan bagian masing-masing.”
 
-Pengurus itu mengangguk.
+Ia tidak meminta siapa pun memperagakan kembali tebasan, juga tidak menyentuh pedang atau mencoba menilai kekuatan serangan. Setelah memastikan pengurus memahami perintahnya, Gu berbalik menuju serambi.
 
-Ma menggeser tongkatnya. “Tetua, para pekerja yang bertugas sudah diperiksa. Salah seorang meninggalkan pos ketika rangka bergerak. Kami telah menangani pelanggaran itu.”
+Ma tidak membantah. Ia hanya menggeser tongkatnya dan memberi jalan. Para pekerja tetap diam sampai rombongan tetua melewati pintu.
 
-Gu mengalihkan pandangan kepadanya. “Kau sudah menangani pelanggaran pekerja?”
+Tidak ada seorang pun yang memanggil Qian. Tidak ada pertanyaan tentang bagaimana ia melihat rangka bergerak atau mengapa ia melepaskan tali. Kedatangan Gu tidak mengubah kedudukannya di halaman itu.
 
-“Benar.”
+Penjaga kemudian memerintahkan para pekerja mengumpulkan alat yang tidak termasuk bagian rangka. Sisa perlengkapan yang rusak dibiarkan di tempatnya. Ma berbicara singkat dengan pencatat, lalu membagi ulang pekerjaan tanpa memberi penjelasan kepada para budak.
 
-“Apakah itu berarti tanggung jawab atas penempatan mereka juga sudah diperiksa?”
-
-Ma terdiam sesaat. “Saya hanya menangani bagian tenaga kerja.”
-
-“Kalau begitu, jangan menyatakan persoalan ini selesai.”
-
-Tidak ada bentakan dalam suara Gu. Namun, pengajar yang berdiri di dekatnya segera menundukkan kepala. Ma pun tidak meneruskan penjelasan.
-
-Gu berjalan beberapa langkah ke arah garis kapur. Dari sana, ia dapat melihat seluruh lintasan yang dahulu dilalui rangka. Ia meminta pengurus menunjukkan posisi murid yang memperagakan tebasan, tempat para penonton duduk, serta jalur yang seharusnya dilalui sasaran. Pengurus menjelaskan satu per satu. Gu mendengarkan tanpa menyela, lalu meminta agar susunan itu dicatat sebagaimana adanya.
-
-Qian tidak dapat mendengar semua percakapan. Ia hanya menangkap beberapa bagian ketika pengurus menunjuk tanah. Ia melihat bahwa Gu tidak meminta siapa pun memperagakan kembali tebasan. Tetua itu juga tidak menyentuh pedang atau mencoba menilai kekuatan serangan. Ia sedang melihat tempat orang-orang berdiri ketika kecelakaan terjadi.
-
-“Pekerja yang berada di sisi kiri,” kata Gu kemudian. “Apakah mereka masih bertugas di bawah pengawas yang sama?”
-
-Ma menjawab, “Sebagian besar masih berada dalam pembagian kerja saya.”
-
-“Pastikan mereka tidak dipaksa mengangkat bagian rangka yang rusak sebelum pemeriksaan selesai. Gunakan tenaga lain untuk memindahkannya setelah pencatatan.”
-
-Ma menangkupkan tangan. “Baik, Tetua.”
-
-Gu tidak memberi perintah lain kepadanya. Ia kembali berbicara kepada pengurus Balai Pengajaran, meminta laporan awal tentang penyelenggaraan demonstrasi disampaikan melalui jalur balai. Setelah itu, ia menoleh kepada murid senior yang mengikutinya dan menyuruhnya memastikan tabib tidak kekurangan bahan perawatan.
-
-Sebelum meninggalkan halaman, Gu berhenti di dekat garis kapur yang terputus oleh bekas seretan rangka. Tatapannya turun sebentar, kemudian berpindah ke para pekerja.
-
-“Orang-orang ini datang untuk menjalankan pekerjaan yang diperintahkan kepada mereka,” katanya kepada pengurus. “Balai Pengajaran tidak boleh menganggap keselamatan mereka berada di luar tanggung jawab hanya karena mereka bukan murid.”
-
-Pengurus itu membungkuk. “Kami akan menyampaikannya, Tetua.”
-
-Gu berbalik dan berjalan menuju serambi. Murid senior serta dua pengurus mengikuti di belakangnya. Tidak ada seorang pun yang memanggil Qian. Tidak ada pertanyaan tentang bagaimana ia melihat rangka bergerak atau mengapa ia meninggalkan tali. Kedatangannya tidak mengubah kedudukan Qian di halaman itu.
-
-Setelah rombongan Gu melewati pintu, para pekerja tetap berdiri menunggu. Ma berbicara singkat dengan pencatatnya, lalu memerintahkan penjaga membagi ulang pekerjaan. Kali ini, mereka hanya diminta mengumpulkan alat yang tidak termasuk bagian rangka dan membiarkan sisa perlengkapan di tempatnya.
-
-Qian mengangkat keranjang kosong. Punggungnya kembali terasa tertarik ketika ia membungkuk, sehingga ia mengubah posisi kaki sebelum berdiri tegak. Ia tidak melihat ke arah Ma. Di sisi halaman, Deng sedang berbicara dengan pekerja lain tentang balok yang harus dipindahkan. Lelaki tua itu tidak menoleh kepadanya.
+Qian mengangkat keranjang kosong. Punggungnya kembali terasa tertarik ketika ia membungkuk, sehingga ia mengubah posisi kaki sebelum berdiri tegak. Di sisi halaman, Deng sedang berbicara dengan pekerja lain tentang balok yang harus dipindahkan. Lelaki tua itu tidak menoleh kepadanya.
 
 Ketika kelompok mereka mulai bergerak, Qian sempat memandang garis kapur di tanah. Beberapa bagian telah terhapus oleh jejak kaki, tetapi batas tempat para pekerja berdiri masih terlihat. Garis itu dibuat untuk mengatur pekerjaan, bukan untuk melindungi orang-orang yang melakukannya.
 
-Gu Shouyuan telah melihatnya. Namun, melihat saja belum mengubah apa pun.
+Gu Shouyuan telah melihatnya. Namun, kedatangannya belum mengubah apa pun bagi orang-orang yang berdiri di balik garis itu.
 
-Qian kembali mengangkat keranjang dan mengikuti barisan pekerja. Ia masih seorang budak, masih harus menerima perintah, dan masih belum tahu apakah orang yang terluka akan dapat berjalan seperti sebelumnya. Kedatangan seorang tetua hanya membuat pertanyaan yang selama ini ditanggung para pekerja kini terdengar di hadapan orang-orang Balai Pengajaran.
+Qian kembali mengangkat keranjang dan mengikuti barisan pekerja. Ia masih seorang budak, masih harus menerima perintah, dan masih belum tahu apakah orang yang terluka akan dapat berjalan seperti sebelumnya.
 
-Jawabannya belum datang.
+Di belakangnya, sisa rangka tetap tergeletak di halaman. Untuk pertama kalinya, orang-orang Balai Pengajaran harus menyampaikan laporan tentang apa yang terjadi. Bagi Qian, hari kerja tetap berlanjut seperti biasa.
