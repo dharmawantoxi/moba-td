@@ -56,87 +56,41 @@ Salah seorang murid luar mengangkat tangan. “Saudara Senior, apakah bentuk ini
 
 “Benar. Ini bentuk keempat. Kalian boleh mempelajari keenam bentuk dasar setelah menguasai pijakan dan menerima izin pengajar. Jangan melompat ke bentuk berikutnya hanya karena ingin cepat terlihat hebat.”
 
-Murid senior mengangkat pedang. “Enam Bentuk Pedang Lingfeng adalah dasar ilmu pedang yang dibuka bagi murid luar. Bentuknya tidak rumit, tetapi setiap gerak memiliki tujuan. Ada bentuk untuk menyambut serangan, memotong garis masuk, menutup sisi tubuh, memecah pertahanan, mengubah arah bilah, dan mengakhiri rangkaian. Kalian tidak akan memahami gunanya jika hanya menghafal urutan.”
-
-Ia mengembalikan pedang sebentar kepada pembawanya, lalu menunjuk murid lain yang berdiri di tepi halaman.
-
-“Dan jangan lupakan Langkah Menapak Kabut. Itu bukan jurus untuk menghilang. Ia mengajarkan cara mengubah pijakan tanpa membuang keseimbangan. Murid yang hanya menghafal bentuk pedang akan mudah kehilangan posisi ketika lawannya tidak berdiri diam.”
-
-Seorang murid bertanya, “Apakah semua teknik Lingjian dibuka untuk murid luar?”
-
-“Tidak. Kalian mendapat dasar yang memang diperuntukkan bagi murid luar. Metode dan teknik tertentu membutuhkan sumbangan kontribusi, rekomendasi pengajar, atau izin balai. Ilmu pedang tingkat lanjut dan beberapa metode khusus hanya diajarkan kepada murid dalam atau orang yang mendapat izin langsung. Manual bukan barang yang boleh disalin sesuka hati.”
-
-Murid senior melanjutkan, “Lingjian dikenal sebagai sekte pedang, tetapi bukan berarti semua orang di sini hanya belajar mengayunkan pedang. Ada latihan tombak untuk menjaga barisan dan menghadapi lawan berkuda, tongkat untuk pertahanan serta pengendalian jarak, juga teknik telapak untuk keadaan ketika senjata tidak dapat digunakan. Namun, ilmu-ilmu itu bukan pengganti jalan utama sekte. Dasar pedang tetap menjadi ukuran penting bagi murid yang ingin berkembang di Lingjian.”
-
-Qian memperhatikan rak senjata. Ia sebelumnya mengira pedang adalah satu-satunya senjata yang dianggap pantas di tempat ini. Ternyata sekte itu memiliki lebih banyak cara bertarung, meskipun semuanya berada di bawah aturan dan kepentingan yang sama.
-
-Murid senior mengambil posisi. Kaki kirinya maju setengah langkah, sementara kaki kanan berada sedikit menyamping. Ujung pedang mengarah ke bawah. Tidak ada gerakan besar. Bahunya tampak santai, tetapi tangan yang menggenggam gagang pedang tidak bergeser sedikit pun.
+Murid senior mengangkat pedang. Kaki kirinya maju setengah langkah, sementara kaki kanan berada sedikit menyamping. Ujung pedang mengarah ke bawah. Bahunya tampak santai, tetapi tangan yang menggenggam gagang tidak bergeser.
 
 Ia menarik napas.
 
-“Tebasan Pemecah Inti,” katanya.
+“Tebasan Pemecah Inti.”
 
 Bilah bergerak.
 
-Tebasan itu datang begitu cepat hingga mata Qian hanya menangkap kilatan. Suara benturannya pendek, hampir tertelan desir angin. Pedang menyentuh sasaran sesaat lalu berhenti di sisi tubuh murid senior.
+Qian hanya menangkap kilatan pendek. Pedang menyentuh sasaran sesaat, lalu berhenti di sisi tubuh Fang. Sesaat kemudian, bagian dalam kayu berderak. Retakan menjalar dari titik sentuhan dan membelah sasaran dari dalam. Lapisan luarnya pecah beberapa saat setelah bilah telah berhenti.
 
-Sesaat kemudian, bagian dalam sasaran kayu berderak.
+Seruan kagum terdengar dari para murid.
 
-Retakan menjalar dari titik sentuhan, merambat ke tengah, lalu membelah lapisan luar. Serpihan kayu jatuh ke tanah. Sasaran itu masih berdiri, tetapi bagian dalamnya telah hancur.
+Qian justru memperhatikan kaki Fang. Tumit belakang bergeser sedikit sebelum tebasan dilepaskan. Berat tubuh berpindah ke depan tanpa membuat pinggangnya jatuh. Bahu, siku, dan bilah bergerak hampir bersamaan. Ada jeda singkat antara tarikan napas dan gerak pedang—terlalu cepat untuk disebut berhenti, tetapi cukup jelas untuk ia ingat.
 
-Para murid mengeluarkan seruan kagum.
+“Jangan hanya melihat retakannya,” kata Fang. “Tebasan ini tidak mengandalkan ayunan lebar. Qi dihimpun, dialirkan melalui lengan ke bilah, lalu dipusatkan pada titik sentuhan. Daya tembusnya merusak bagian dalam sasaran. Ia tidak melepaskan gelombang pedang yang melesat jauh.”
 
-Qian tidak melihat sasaran itu lebih dulu. Matanya tertahan pada kaki murid senior.
+Seorang murid menyentuh kayu yang pecah. “Jadi kekuatannya berasal dari qi?”
 
-Sebelum tebasan dilepaskan, tumit belakangnya bergeser sedikit. Berat tubuh yang semula tampak bertumpu pada kedua kaki berpindah ke depan, tetapi pinggangnya tidak ikut jatuh. Bahu dan siku bergerak hampir bersamaan. Pedang meluncur dalam lintasan pendek, bukan ayunan lebar seperti yang biasa dilakukan murid pemula.
+“Dari kendali, bukan sekadar jumlah qi.” Fang mengembalikan pedang kepada pembawanya. “Pada Tingkat 1, Lian Ti, seorang praktisi mulai mengendalikan qi untuk memperkuat tubuh dan menyalurkannya ke senjata. Pada Tingkat 2, Tong Jin, alirannya lebih stabil. Ia sudah dapat melepaskan denyut atau semburan pendek ke luar tubuh dalam bentuk sederhana, lalu mengarahkannya pada jarak dekat. Itu belum sama dengan serangan jarak jauh.”
 
-Ada jeda kecil antara tarikan napas dan gerak bilah. Terlalu singkat untuk disebut berhenti, tetapi cukup jelas bagi Qian untuk mengingatnya.
+“Lalu tingkat berikutnya?” tanya seorang murid.
 
-“Lihat bagian sasaran yang pecah,” kata murid senior. “Tenaga tidak berhenti pada permukaan.”
+“Daya, ketepatan, dan kendalinya berkembang bertahap. Tingkat 3 dan 4 memperkuat pemusatan serta kesinambungan aliran. Pada tingkat lebih tinggi, praktisi dapat mengendalikan qi dengan jauh lebih presisi dan akhirnya membentuk manifestasi. Jangan menghafal nama tingkat untuk menyombongkan diri. Kalian bahkan belum mampu menjaga pijakan selama sepuluh rangkaian.”
 
-Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menghantarkan tenaga sampai ke bagian dalam.”
+Beberapa murid tertawa kecil. Fang menunjuk sasaran yang retak.
 
-“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Qi dihimpun dan dikendalikan dari pusat tenaga, lalu dialirkan melalui lengan menuju bilah. Pada saat bilah menyentuh sasaran, aliran itu dipusatkan pada titik benturan. Daya tembusnya terkumpul di sana untuk menembus lapisan luar dan merusak bagian dalam, bukan menyebar menjadi gelombang yang melesat dari pedang. Karena itu, jangkauannya tetap sepanjang bilah dan ketepatan sentuhan jauh lebih penting daripada lebar ayunan. Jika pijakan terganggu, lintasan dipotong, atau sasaran bergeser sebelum bilah menyentuhnya, pemusatan qi akan gagal; tenaga dapat terbuang atau bilah terpental. Teknik ini menuntut waktu dan kendali yang tepat, bukan sekadar ayunan kuat.”
+“Teknik ini juga punya syarat. Jika pijakan terganggu, lintasan bilah berubah, atau sasaran bergeser sebelum sentuhan, pemusatan qi gagal. Tenaga bisa terbuang atau bilah terpental. Kalian harus menguasai dasar sebelum mencoba meniru hasil akhirnya.”
 
-“Apakah itu pelepasan tenaga dalam?” tanya seorang murid yang lebih muda.
+Seorang murid lain bertanya, “Apakah semua murid luar boleh mempelajarinya?”
 
-“Sebagian. Tetapi jangan campuradukkan semua kemampuan qi.” Murid senior mengetukkan ujung pedang ke tanah. “Seorang praktisi yang baru membangkitkan qi pada Tingkat 1, Lian Ti, sudah dapat mengalirkannya untuk memperkuat tubuh atau senjata. Dalam keadaan tertentu, ia bahkan dapat melepaskan denyut pendek dari telapak atau bilah pada jarak sangat dekat. Itu belum berarti ia mampu mengirim serangan jauh.”
+“Ilmu dasar pedang dibuka sesuai tingkat dan penilaian pengajar. Teknik tertentu memerlukan rekomendasi, kontribusi, atau izin balai. Ada metode yang hanya diajarkan kepada murid dalam. Kedudukan bukan ukuran mutlak kekuatan, tetapi menentukan hak, tanggung jawab, dan akses yang diberikan sekte.”
 
-Ia mengangkat dua jari.
+Fang mengangkat pedang dan menunjuk rak senjata. “Lingjian dikenal sebagai sekte pedang, tetapi murid juga mempelajari tombak, tongkat, dan teknik tangan kosong sesuai kebutuhan. Pedang tetap menjadi jalan utama yang dinilai di sini. Kalian tidak perlu mempelajari semuanya sekaligus.”
 
-“Pada Tingkat 2, Tong Jin, penyaluran melalui otot dan tendon lebih stabil. Semburan pendek dapat diarahkan dan diulang dalam rangkaian gerak. Tingkat 3, Duan Gu, memberi daya pemusatan dan daya tembus yang lebih baik. Tingkat 4, Xue Yong, memungkinkan sirkulasi seluruh tubuh dipertahankan sehingga penguatan dan serangan qi dapat dilakukan beruntun.”
-
-“Lalu Tingkat 5?” tanya murid lain.
-
-“Nei Xi. Cadangan qi lebih matang dan serangan jarak menengah mulai dapat dipertahankan. Tingkat 6, Tong Mai, adalah kendali meridian yang lebih presisi. Praktisi dapat membagi atau mengalihkan aliran dengan cara yang tidak mudah dilakukan orang di bawahnya.”
-
-Murid muda yang tadi bertanya kembali mengangkat tangan. “Kalau begitu, apakah Saudara Senior sudah mencapai Tingkat 7, Hua Jin?”
-
-Murid senior itu meliriknya. “Kau bahkan belum menjaga napasmu tetap teratur selama sepuluh rangkaian. Jangan sibuk menebak tingkat orang lain.”
-
-Beberapa murid tertawa kecil. Murid muda itu menunduk, tetapi tidak tampak tersinggung.
-
-“Jadi apa yang berbeda pada Tingkat 7?” tanya seorang murid yang lebih tua.
-
-“Manifestasi.” Murid senior mengangkat pedang dan mengarahkannya ke sasaran yang telah retak. “Pada tingkat itu, qi dapat dibentuk menjadi wujud bela diri yang lebih nyata—bilah tenaga, telapak, lapisan tekanan, atau bentuk lain sesuai metode penggunanya. Bukan sekadar denyut atau semburan yang lepas dari tubuh. Tingkat 8, Yin Jin, memadatkan dan mengendalikan manifestasi itu dengan lebih baik. Tingkat 9, Dian Feng, adalah puncak yang dikenal dalam jalur bela diri manusia fana.”
-
-Ia menurunkan pedang.
-
-“Jangan mengira seseorang yang dapat melepaskan qi sederhana sudah mencapai Hua Jin. Dan jangan mengira orang yang mencapai satu tingkat otomatis mampu menggunakan semua teknik pada tingkat itu. Metode, kendali, pengalaman, dan kecocokan tetap menentukan.”
-
-Qian menyimpan urutannya dalam ingatan. Tingkat 1, Lian Ti. Tingkat 2, Tong Jin. Tingkat 3, Duan Gu. Tingkat 4, Xue Yong. Tingkat 5, Nei Xi. Tingkat 6, Tong Mai. Tingkat 7, Hua Jin. Tingkat 8, Yin Jin. Tingkat 9, Dian Feng. Nama dan urutannya lebih mudah diingat setelah ia mendengar apa yang berubah pada setiap tingkat.
-
-Murid senior kemudian menunjuk kelompok di halaman.
-
-“Sebagian besar murid luar baru masih membangun fondasi pada Tingkat 1, Lian Ti atau Tingkat 2, Tong Jin. Mereka yang sudah lama berlatih biasanya berusaha mencapai Tingkat 3, Duan Gu dan Tingkat 4, Xue Yong. Tingkat 5, Nei Xi termasuk pencapaian tinggi bagi murid luar. Tingkat 6, Tong Mai tidak lazim di antara mereka. Jangan mengira semua orang di halaman ini sudah memiliki tenaga dalam yang matang.”
-
-“Kalau begitu, murid dalam semuanya sudah mencapai Tingkat 5, Nei Xi?” tanya murid muda tadi.
-
-“Tidak semuanya. Kedudukan murid bukan sekadar angka tingkat kultivasi. Murid dalam dipilih karena dasar, kemampuan, prestasi, dan kepercayaan sekte. Banyak yang berada di Tingkat 3 sampai 5. Murid dalam senior atau yang sangat menonjol dapat mencapai Tingkat 6. Murid inti dipilih dari mereka yang benar-benar menonjol, bukan diberikan kepada siapa pun yang sekadar mencapai satu lapis.”
-
-“Lalu mengapa ada murid luar yang lebih kuat daripada murid dalam?”
-
-“Karena manusia tidak tumbuh dengan kecepatan sama. Ada yang berbakat tetapi tidak disiplin. Ada yang tekun tetapi kekurangan sumber daya. Ada yang punya kemampuan bertarung bagus, tetapi belum dipercaya memegang urusan penting.” Murid senior menatap mereka satu per satu. “Status menentukan hak dan tanggung jawab di dalam Lingjian. Tingkat kultivasi menunjukkan kemampuan yang telah dicapai. Keduanya berkaitan, tetapi bukan hal yang sama.”
+Ia mengembalikan pedang kepada pembawanya. “Sekarang kembali berlatih. Perhatikan pijakan dan kendali. Jangan mengejar tebasan yang belum sanggup kalian lakukan.”
 
 Qian menoleh sekilas kepada Deng. Lelaki tua itu mendengarkan sambil merapikan tali peti.
 
@@ -256,14 +210,12 @@ Ia tidak tahu berapa lama murid itu telah berlatih, atau berapa banyak kesalahan
 
 Qian kembali berjalan.
 
-Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat sembilan nama tingkat kultivasi yang didengarnya, dari Lian Ti hingga Dian Feng. Ia juga mengingat tiga nama dari ilmu bela diri Lingjian: Enam Bentuk Pedang Lingfeng, Langkah Menapak Kabut, dan Tebasan Pemecah Inti. Nama-nama itu bukan sekadar sebutan untuk gerakan. Masing-masing memiliki aturan, kegunaan, dan syarat untuk dipelajari.
+Malamnya, ketika para pekerja telah kembali ke barak, Qian duduk di tepi tikarnya. Ia mengingat nama Tebasan Pemecah Inti dan dua tingkat awal yang disebut Fang. Pada tingkat pertama, qi dapat digunakan untuk memperkuat tubuh dan senjata. Pada tingkat kedua, alirannya cukup stabil untuk dilepaskan dalam semburan sederhana ke luar tubuh. Jarak antara penjelasan itu dan kemampuannya sendiri masih jauh.
 
-Ia juga mengingat penjelasan tentang murid luar. Mereka memiliki tempat tinggal, makanan, pengajaran, dan akses pada ilmu yang tidak boleh disentuh budak. Sebagai gantinya, mereka menjalankan tugas dan tunduk pada aturan sekte. Mereka bukan orang bebas, tetapi setidaknya mereka memiliki jalan untuk memperkuat diri.
+Ia juga mengingat bahwa murid luar memiliki tempat tinggal, pengajaran, dan akses pada ilmu dasar yang tidak boleh disentuh budak. Mereka tetap terikat kewajiban sekte, tetapi memiliki jalan untuk memperkuat diri.
 
-Qian menatap telapak tangannya yang kapalan.
+Qian menatap telapak tangannya yang kapalan. Jalan itu belum terbuka baginya. Ia bahkan belum diizinkan memasuki halaman latihan sebagai murid.
 
-Jalan itu belum terbuka baginya. Ia bahkan belum diizinkan memasuki halaman latihan sebagai murid. Namun, sekarang ia tahu apa yang berada di balik seragam biru itu—bukan sekadar kedudukan yang lebih baik, melainkan hak untuk belajar, sumber daya untuk berkembang, dan kesempatan untuk menjadi seseorang yang tidak mudah diperlakukan seperti barang.
+Di benaknya, sasaran kayu masih berdiri sesaat setelah Tebasan Pemecah Inti dilepaskan, sebelum retakan dari dalam membuatnya pecah. Ia mengingat tumit Fang yang bergeser, berat tubuh yang berpindah, dan jeda napas yang singkat. Ia dapat menyusun bagian-bagian gerakan itu dalam ingatan, tetapi belum memahami aliran qi yang membuatnya bekerja.
 
-Ia merebahkan tubuh. Di benaknya, sasaran kayu itu masih berdiri sesaat setelah Tebasan Pemecah Inti dilepaskan, sebelum retakan dari dalam membuatnya pecah.
-
-Ia belum memahami bagaimana tenaga dalam mengikuti bilah. Tetapi untuk pertama kalinya, ia dapat membayangkan bahwa jalan seorang pendekar bukan hanya soal kekuatan tubuh atau satu gerakan yang mengagumkan. Di dalam Lingjian, bahkan ilmu dasar memiliki susunan, tingkatan, dan pintu yang harus dibuka satu demi satu.
+Qian merebahkan tubuh. Ia belum memperoleh ilmu bela diri, tetapi kini tahu bahwa di balik satu tebasan terdapat kendali, latihan, dan aturan yang tidak terlihat dari luar.
