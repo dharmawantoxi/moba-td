@@ -2,7 +2,7 @@
 
 **Status: DRAF — MENUNGGU EVALUASI PENGGUNA.**
 
-Pagi itu, Qian sedang mengangkat peti kayu dari gudang ketika seorang petugas Balai Urusan Dalam datang bersama dua penjaga. Mereka membawa gulungan daftar dan papan catatan. Petugas itu mengenakan jubah abu-abu dengan tanda balai di bagian dada. Ia tidak memeriksa barang yang sedang dipindahkan. Ia langsung meminta pengawas gudang menunjukkan daftar budak yang dapat dialokasikan untuk tugas luar.
+Pemeriksaan atas insiden demonstrasi belum menghasilkan keputusan. Pihak Balai Pengajaran masih mengumpulkan keterangan, sedangkan Ma tetap menjalankan pembagian kerja di gudang. Pagi itu, Qian sedang mengangkat peti kayu ketika seorang petugas Balai Urusan Dalam datang bersama dua penjaga. Mereka membawa gulungan daftar dan papan catatan. Petugas itu mengenakan jubah abu-abu dengan tanda balai di bagian dada. Ia tidak memeriksa barang yang sedang dipindahkan. Ia langsung meminta pengawas gudang menunjukkan daftar budak yang dapat dialokasikan untuk tugas luar.
 
 “Permintaan tenaga datang dari kelompok tugas di jalur barat,” katanya. Ia membuka gulungan dan menahan ujungnya dengan telapak tangan. “Mereka memerlukan beberapa orang untuk membawa perlengkapan, memeriksa jalan, dan melakukan pekerjaan awal di lokasi. Penugasan berada di luar area aman sekte.”
 
@@ -22,7 +22,7 @@ Ma membaca lembar permintaan itu. Matanya berhenti pada bagian yang mencantumkan
 
 “Mereka menyampaikan jumlah dan jenis pekerjaan. Balai yang memeriksa daftar tenaga, lalu mengesahkan penempatan. Pengawas setempat boleh mengajukan nama, tetapi keputusan akhir berada pada petugas penempatan.”
 
-Petugas itu berbicara tanpa tergesa-gesa. Ia tidak memberi Ma ruang untuk menganggap permintaan tersebut sebagai perintah pribadi. Ma mengangguk tipis, lalu menyerahkan kembali lembar itu.
+Petugas itu berbicara tanpa tergesa-gesa. Ia menjelaskan bahwa permintaan tersebut harus diproses oleh Balai Urusan Dalam dan tidak dapat diputuskan Ma seorang diri. Ma mengangguk tipis, lalu menyerahkan kembali lembar itu.
 
 “Pekerja yang terbiasa membawa beban dan tidak mudah tertinggal dapat dipertimbangkan.”
 
@@ -100,7 +100,7 @@ Pagi berikutnya, halaman pengumpulan perlengkapan telah dipenuhi peti, gulungan 
 
 Seorang murid sekte berdiri di depan kelompok. Ia bertubuh tinggi dan kurus, dengan rambut yang diikat rapi di belakang kepala. Jubah luarnya berwarna gelap, dan sebuah pedang tergantung di pinggang kirinya. Ia berbicara dengan suara jelas dan tidak mengulang instruksi untuk orang yang tidak memperhatikan.
 
-“Kelompok kita menuju jalur barat, melewati lereng batu sebelum mencapai tempat pekerjaan. Tugas utama adalah memeriksa kondisi jalan, memastikan perlengkapan dapat dibawa sampai lokasi, dan menyiapkan bagian awal yang telah ditentukan. Murid akan dibagi menjadi dua kelompok. Kelompok pertama memeriksa jalur dan menentukan tempat berhenti. Kelompok kedua mengawasi perlengkapan dan menyusul setelah jalur dinyatakan dapat dilewati.”
+“Kelompok kita menuju jalur barat, melewati lereng batu sebelum mencapai tempat pekerjaan. Tujuan pertama adalah mencapai titik kerja di sisi lereng dan memastikan jalur dapat dilewati oleh rombongan berikutnya. Tugas kita memeriksa kondisi jalan, membawa perlengkapan sampai lokasi, dan menyiapkan bagian awal yang telah ditentukan. Murid akan dibagi menjadi dua kelompok. Kelompok pertama memeriksa jalur dan menentukan tempat berhenti. Kelompok kedua mengawasi perlengkapan dan menyusul setelah jalur dinyatakan dapat dilewati.”
 
 Seorang murid di belakang mengangkat tangan. “Apakah kita perlu membawa seluruh pasak sampai lokasi pertama?”
 
