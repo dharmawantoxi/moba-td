@@ -2,7 +2,7 @@
 
 **Status: DRAF — BELUM DISETUJUI.**
 
-Roda pemandu kanan tersendat untuk kedua kalinya.
+Roda pemandu kanan tersendat.
 
 Tali di tangan Qian menegang. Dudukan sasaran bergerak setengah langkah, lalu sisi kanannya tertahan sementara sisi kiri masih tertarik. Simpul dekat pengait bergeser. Serat-serat yang berjumbai menegang.
 
