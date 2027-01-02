@@ -4,11 +4,12 @@
 
 ## 1. Status proyek dan prioritas
 
-- Tahap aktif: Era 1 (Bab 1–12) telah selesai ditulis dan disetujui pengguna. Draf Bab 13 Era 2 telah disusun untuk menuntaskan misi jalur barat sebelum beralih ke penugasan rombongan Shuanghe; draf menunggu evaluasi pengguna.
+- Tahap aktif: Bab 1–11 Era 1 tetap kanon. Bab 12 sedang direvisi atas permintaan pengguna untuk menetapkan tujuan operasional misi jalur barat; Bab 13 juga direvisi agar menyelesaikan misi tersebut sebelum penugasan rombongan Shuanghe. Kedua naskah menunggu evaluasi pengguna.
 - Prosa boleh dimulai untuk era yang rancangan dan seluruh garis besar babnya telah disetujui. Tidak perlu menunggu seluruh perjalanan cerita sampai ending selesai dirancang.
 - Setelah setiap draf bab selesai, periksa kesinambungan dengan Bible, rupa tokoh, sistem kultivasi dan teknik, roadmap era aktif, serta semua bab sebelumnya. Ajukan kepada pengguna untuk evaluasi; jangan lanjut ke bab berikutnya sebelum pengguna menyetujui draf saat ini.
 - Setelah seluruh bab dalam satu era disetujui, tandai era tersebut selesai, pertahankan prosa sebagai kanon, dan lakukan audit transisi terhadap pembukaan era berikutnya sebelum memulai prosa baru.
 - Jika bab penutup suatu era mengakhiri cerita di tengah penugasan atau konflik yang belum selesai, bab pembuka era berikutnya harus terlebih dahulu membayar kesinambungan itu secara langsung. Jangan melompat ke konflik atau penugasan baru sebelum peristiwa yang sudah dimulai memperoleh penyelesaian yang layak. Penyelesaian tersebut dapat ditempatkan dalam bab pembuka era berikutnya tanpa mengubah nomor bab atau arah utama era baru.
+- Setiap penugasan lapangan harus menyebutkan pihak yang membutuhkan hasilnya, sasaran konkret, batas wewenang kelompok, perlengkapan yang relevan, serta kriteria tugas dianggap selesai. Bahaya di perjalanan tidak boleh menjadi pengganti tujuan misi.
 - Persetujuan roadmap tidak otomatis berarti persetujuan prosa. Perubahan pada bab yang telah disetujui hanya dilakukan atas permintaan pengguna.
 - Perencanaan era mendatang dapat berjalan paralel, tetapi prosa era aktif tidak boleh mengunci peristiwa besar atau jawaban misteri yang belum dirancang.
 - Tidak ada target jumlah bab, jumlah era, atau nomor bab untuk peristiwa besar dan transisi genre.
