@@ -1,6 +1,6 @@
 # Bab 4 — Mata yang Menghitung Gerak
 
-Pagi itu, Qian dan Deng Shun diminta mengantar dua peti perlengkapan ke halaman samping Balai Pengajaran Sekte Lingjian. Peti pertama berisi pasak kayu dan tali pengikat. Peti kedua memuat bantalan untuk menyangga sasaran latihan. Pekerjaan itu biasanya dilakukan pekerja gudang, tetapi beberapa orang sedang memperbaiki atap sehingga Ma Zhen memindahkan tugas tersebut kepada mereka.
+Pagi itu, Qian dan Deng Shun diminta mengantar dua peti perlengkapan ke halaman samping Balai Pengajaran Sekte Lingjian. Peti pertama berisi pasak kayu dan tali pengikat. Peti kedua memuat bantalan untuk menyangga sasaran latihan. Satu gulung tali tambahan masih tertinggal di gudang dan harus mereka antar setelah perlengkapan diperiksa. Pekerjaan itu biasanya dilakukan pekerja gudang, tetapi beberapa orang sedang memperbaiki atap sehingga Ma Zhen memindahkan tugas tersebut kepada mereka.
 
 Deng berjalan lebih lambat dari biasanya. Lutut kanannya masih kaku setelah mengangkat keranjang besi sehari sebelumnya. Qian mengambil sisi peti yang lebih berat tanpa diminta. Mereka tidak membicarakan kesepakatan kemarin; selama pekerjaan berjalan, bantuan itu sudah menjadi bagian dari pertukaran mereka.
 
@@ -94,7 +94,7 @@ Ada jeda kecil antara tarikan napas dan gerak bilah. Terlalu singkat untuk diseb
 
 Seorang murid mendekat dan menyentuh retakan di kayu. “Saudara Senior menghantarkan tenaga sampai ke bagian dalam.”
 
-“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tebasan ini memakai bentuk pedang yang benar, lalu tenaga dalam dialirkan mengikuti bilah pada saat sentuhan. Jika pijakan dan arah tenaga keliru, qi hanya akan terbuang atau membuat bilah terpental.”
+“Bukan dengan kekuatan lengan.” Murid senior mengembalikan pedang kepada pembawanya. “Tebasan ini memakai bentuk pedang yang benar, lalu tenaga dalam dialirkan mengikuti bilah pada saat sentuhan. Alirannya dipusatkan pada titik benturan agar menembus lapisan luar dan merusak bagian dalam sasaran. Itulah cara tebasan ini memecah pertahanan yang keras, bukan sekadar mengandalkan daya potong. Jika pijakan dan arah tenaga keliru, qi hanya akan terbuang atau membuat bilah terpental.”
 
 “Apakah itu pelepasan tenaga dalam?” tanya seorang murid yang lebih muda.
 
