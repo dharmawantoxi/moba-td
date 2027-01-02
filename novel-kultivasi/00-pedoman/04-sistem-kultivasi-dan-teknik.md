@@ -88,12 +88,12 @@ Dantian lama menjadi pusat penyimpanan/pengolahan pada tahap sebelum kehancurann
 
 ---
 
-## 4. Jika Dantian Hancur: Kandidat Sirkulasi Tanpa Pusat
+## 4. Jalur Pascadantian: Kandidat Sirkulasi Tanpa Pusat
 
 ### 4.1 Syarat rancangan
 
-- Penghancuran dantian permanen adalah kemungkinan plot yang belum dikunci. Jika dipertahankan, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua. Waktu serta sebabnya ditentukan oleh roadmap final, bukan nomor bab.
-- Jika peristiwa ini dipilih, dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
+- Penghancuran dantian permanen telah ditetapkan terjadi jauh setelah Qian meninggalkan Sekte Lingjian. Peristiwa ini tidak terjadi selama Era 1–7; sebab dan pelaksanaannya harus dibangun dalam roadmap lanjutan.
+- Dantian lama tidak dipulihkan dan Qian tidak membentuk dantian kedua.
 - Dalam skenario tersebut, cadangan qi yang tersimpan hilang atau tercerai. Sirkulasi Tiga Arus yang lama kehilangan pusat pengolahan dan tidak dapat diteruskan begitu saja.
 - Hanya jika skenario ini dipilih, **Sirkulasi Tanpa Pusat** menjadi kandidat metode baru. Ia tidak menyimpan qi dalam simpul, organ pengganti, atau dantian mini.
 - Tidak ada jumlah simpul, jenjang kematangan, atau nomor bab pencapaian yang wajib.
@@ -163,7 +163,7 @@ Qian tidak diberi nama aliran bela diri resmi sejak awal. Identitas alirannya te
 
 | Nama kerja | Prinsip dan fungsi | Batas utama |
 |---|---|---|
-| **Tiga Langkah Pemutus Irama** | Teknik awal ciptaan Qian. Rangkaian gerak untuk menguji respons, mengubah tempo/sudut, lalu memanfaatkan perubahan posisi lawan. | Belum sempurna; dapat dibaca, dipatahkan, dan kurang efektif terhadap pertahanan rapat atau jangkauan jauh. |
+| **Tiga Langkah Pemutus Irama** | Konsep kandidat teknik pribadi awal: menguji respons, mengubah tempo/sudut, lalu memanfaatkan celah yang benar-benar terbuka. | Belum menjadi kemampuan Qian; proses pembentukan dan kemunculannya harus ditetapkan dalam roadmap setelah Era 7. |
 | **Pedang Arus Bersilang** | Mengubah lintasan dan dukungan tenaga di dalam satu rangkaian gerak pedang. | Membutuhkan kendali pergelangan dan koordinasi tinggi; perubahan berlebihan mengurangi daya tebas. |
 | **Tebasan Berlapis** | Melepaskan tenaga dalam dalam dua tahap; serangan susulan memanfaatkan reaksi terhadap serangan pertama. | Membutuhkan waktu presisi dan qi tambahan; gagal jika lawan tidak bereaksi seperti perkiraan. |
 | **Tebasan Pelepas Arus** | Menggabungkan tebasan dengan pelepasan qi dari bilah untuk serangan jarak jauh. | Baru mungkin setelah tingkat kultivasi memungkinkan qi keluar tubuh; konsumsi besar dan lintasan dapat dihindari atau dipatahkan. |
@@ -193,7 +193,7 @@ Qian tidak diberi nama aliran bela diri resmi sejak awal. Identitas alirannya te
 
 ### 6.6 Teknik Puncak
 
-**Tiga Arus Menembus Langit — Sanliu Chuanyun (三流穿云)** adalah nama kerja teknik tingkat tinggi yang memadukan Aliran Inti, Cabang, dan Silang dalam satu rangkaian pertarungan.
+**Tiga Arus Menembus Langit — Sanliu Chuanyun (三流穿云)** adalah nama kerja kandidat teknik tingkat tinggi yang mungkin memadukan Aliran Inti, Cabang, dan Silang dalam satu rangkaian pertarungan. Teknik ini belum menjadi kemampuan Qian dan tidak boleh diperlakukan sebagai hasil yang pasti.
 
 Teknik ini memungkinkan Qian mengubah distribusi, posisi, dan waktu pelepasan tenaga sesuai respons lawan. Ia dapat menggabungkan pergerakan, serangan pedang, dan pelepasan tenaga susulan. Teknik ini bukan satu serangan tetap dan bukan penghancur gunung otomatis. Daya hancurnya mengikuti tingkat kultivasi, kualitas energi, kapasitas jaringan, dan kondisi pertarungan.
 
@@ -201,40 +201,44 @@ Kegagalan koordinasi, gangguan simpul, salah membaca lawan, atau cadangan qi yan
 
 ### 6.7 Kepemilikan dan Tahap Pengembangan
 
-- Semua teknik ciptaan Qian di atas merupakan teknik pribadi Qian, bukan teknik eksklusif Lingjian atau perguruan lain.
-- Nama-nama teknik baru adalah nama kerja yang dapat dipoles. Prinsip, fungsi, batas, dan kepemilikan pribadinya tetap dijaga.
+- Daftar di atas berisi konsep dan nama kerja, bukan daftar teknik yang telah dikuasai Qian. Tidak ada jurus pribadi bernama yang telah menjadi kemampuan Qian pada akhir Era 7.
+- Jika suatu konsep kelak benar-benar dikembangkan Qian, teknik itu menjadi teknik pribadinya, bukan teknik eksklusif Lingjian atau perguruan lain. Nama, prinsip, fungsi, batas, sumber, dan kepemilikannya harus ditetapkan saat proses pembentukannya dirancang.
 - Teknik resmi Lingjian yang ia pelajari secara sah tetap memiliki asal dan afiliasi Lingjian. Mengembangkan teknik pribadi dari prinsip umum yang dipahami tidak berarti Qian boleh menyalin manual atau rangkaian rahasia Lingjian secara utuh.
 - Teknik milik perguruan, keluarga, atau organisasi lain tidak boleh digunakan tanpa izin/pewarisan sah atau jalur perolehan tidak sah yang dijelaskan.
 - Pengamatan tidak otomatis memberi nama, urutan lengkap, metode qi, hak penggunaan, atau kemampuan mengeksekusi teknik orang lain.
 
 ---
 
-## 7. Dua Kemungkinan Jalur Kultivasi Setelah Keretakan Besar
+## 7. Jalur Kultivasi Setelah Penghancuran Dantian
 
-| Aspek | Jika dantian tetap utuh | Jika dantian hancur permanen |
-|---|---|---|
-| Pusat penyimpanan | Dantian tetap menjadi pusat sesuai kondisi dan kemampuan Qian | Tidak ada pusat atau cadangan penyimpanan |
-| Metode | Fondasi Lingjian, penyesuaian, dan kemungkinan Sirkulasi Tiga Arus | Sirkulasi Tanpa Pusat menjadi kandidat jalur baru; harus dibangun melalui proses |
-| Penggunaan qi | Mengumpulkan, menyimpan, dan mengedarkan qi sesuai kemampuan | Mempertahankan aliran kecil yang terus bergerak |
-| Distribusi | Melalui meridian dengan pusat dantian | Melalui Aliran Inti, Cabang, dan Silang tanpa pusat |
-| Teknik lama | Berkembang melalui pengujian dan penyesuaian | Tidak otomatis berfungsi; harus diubah atau dipelajari kembali |
-| Kelemahan utama | Kapasitas, kendali, pengalaman, dan efisiensi | Tidak ada cadangan, laju aliran terbatas, rentan gangguan napas dan sirkulasi |
+Penghancuran dantian Qian telah ditetapkan terjadi secara permanen jauh setelah ia meninggalkan Lingjian. Karena itu, jalur dantian utuh bukan lagi cabang keputusan yang setara dalam rancangan ini.
 
-Jika dantian hancur permanen, perubahan itu akan memengaruhi tubuh, metode kultivasi, teknik, dan kehidupan Qian. Sirkulasi Tanpa Pusat bukan versi yang lebih unggul secara mutlak. Jika jalur ini dipilih, keunikannya adalah kemampuan mempertahankan serta mengubah aliran tanpa pusat penyimpanan, dengan harga berupa keterbatasan cadangan, kebutuhan konsentrasi, dan risiko gangguan. Jika dantian tidak dihancurkan, rancangan pascadantian ini tidak menjadi bagian perjalanan Qian.
+| Aspek | Keadaan setelah dantian hancur |
+|---|---|
+| Pusat penyimpanan | Dantian lama hancur permanen; tidak ada dantian kedua, organ pengganti, atau cadangan penyimpanan baru. |
+| Metode | Metode lama tidak dapat diteruskan begitu saja. Sirkulasi Tanpa Pusat tetap rancangan kandidat yang harus dibangun melalui proses. |
+| Penggunaan qi | Aliran kecil harus dipertahankan terus bergerak; qi yang tidak digunakan perlahan tercerai dan tidak dapat dipanggil sebagai cadangan besar. |
+| Distribusi | Aliran Inti, Cabang, dan Silang menjadi kerangka fungsi yang perlu diuji, bukan kemampuan yang langsung dikuasai. |
+| Teknik lama | Tidak otomatis berfungsi; setiap teknik harus diuji dan disesuaikan dengan kondisi tubuh serta metode baru. |
+| Kelemahan utama | Tidak ada cadangan besar, laju aliran terbatas, kebutuhan konsentrasi tinggi, dan kerentanan terhadap gangguan napas maupun sirkulasi. |
+
+Sirkulasi Tanpa Pusat bukan versi yang lebih unggul secara mutlak daripada kultivasi biasa. Jika berhasil dibangun, keunikannya adalah kemampuan mempertahankan serta mengubah aliran tanpa pusat penyimpanan. Harga, keterbatasan, dan risiko harus tetap terasa dalam pertarungan dan kehidupan Qian.
 
 ---
 
 ## 8. Tahap Perkembangan yang Telah Ditetapkan
 
-Urutan berikut diselaraskan dengan roadmap yang sudah disetujui. Perkembangan setelah Era 5 tetap terbuka dan tidak boleh diperlakukan sebagai jadwal tetap.
+Urutan berikut diselaraskan dengan roadmap Era 1–7 yang telah disetujui. Perkembangan setelah Era 7 tetap terbuka dan harus mengikuti roadmap lanjutan; konsep teknik tidak boleh dianggap kemampuan sebelum prosesnya dibangun.
 
 1. **Era 1:** Qian hanya memperoleh dasar tubuh dan pernapasan terbatas dari Deng Shun. Ia belum mengikuti pendidikan bela diri resmi, belum mempelajari metode kultivasi Lingjian, belum mengendalikan qi secara sengaja, dan belum mengenali Meridian Tiga Arus.
 2. **Era 2:** Qian tetap budak dan belum memperoleh pendidikan bela diri, teknik baru, atau metode kultivasi. Pengalaman di luar Lingjian memperluas pemahamannya tentang Jianghu dan harga kebebasan.
 3. **Era 3:** Qian mengembangkan kemampuan menilai strategi, posisi, pola gerak, dan respons melalui pengamatan serta pengalaman. Ia belum menerima pendidikan resmi, belum menguasai teknik pedang, dan belum memiliki kendali qi yang disengaja.
 4. **Era 4:** Qian lulus Uji Calon Murid dan diterima sebagai murid luar setelah status budaknya diselesaikan secara resmi. Ia baru memperoleh akses awal ke metode latihan Lingjian; belum menguasainya. Kesulitan awal mengikuti metode tersebut menjadi petunjuk, bukan pengungkapan struktur meridiannya.
 5. **Era 5:** pendidikan bela diri resmi Qian mulai berjalan. Ia mempelajari dasar ilmu pedang dan metode kultivasi Lingjian. Ketidakcocokan metode standar dengan tubuhnya berkembang sebagai konflik utama, tetapi Qian belum memahami penyebabnya, belum bebas mengubah metode, dan belum menguasai Sirkulasi Tiga Arus.
-6. **Setelah Era 5:** perkembangan Meridian Tiga Arus, teknik pribadi, konflik Jianghu yang lebih luas, serta perubahan besar dalam kedudukan Qian hanya mengikuti keputusan roadmap yang kelak disetujui. Tidak ada peristiwa, konflik, atau hasil tertentu yang diasumsikan sebelum dirancang dan disetujui.
-7. **Sirkulasi Tanpa Pusat:** hanya relevan jika roadmap kelak menetapkan dantian Qian hancur permanen. Jangan menjadwalkan metode ini, pelarian, atau pertemuan Xie San berdasarkan nomor era/bab yang belum disetujui.
+6. **Era 6:** Qian terlibat aktif dalam konflik kepentingan Jianghu dan transaksi informasi. Ia tetap menggunakan kemampuan yang telah diperoleh; ia belum menciptakan jurus pribadi, belum mengetahui Meridian Tiga Arus, dan belum menyelesaikan ketidakcocokan metode Lingjian.
+7. **Era 7:** Qian mencari tabib untuk memahami ketidakteraturan qi, tetapi tidak memperoleh jawaban lengkap. Ia bertemu Xie San untuk pertama kali pada Bab 66–67 ketika masih menjadi murid luar Lingjian, lalu menyimpan kitab terlarang tanpa memahami nilai atau bahayanya. Ia tetap murid luar, belum mengetahui Meridian Tiga Arus, dan belum menguasai Sirkulasi Tiga Arus. Tidak ada jurus pribadi bernama yang matang.
+8. **Setelah Era 7:** perkembangan teknik pribadi, pemahaman Meridian Tiga Arus, konflik Jianghu, dan perubahan kedudukan Qian harus mengikuti roadmap lanjutan yang disetujui. Penghancuran dantian permanen terjadi jauh setelah Qian meninggalkan Lingjian, bukan selama Era 1–7.
+9. **Sirkulasi Tanpa Pusat:** rancangan metode pascadantian yang hanya dapat dibangun setelah penghancuran dantian permanen. Ia bukan kemampuan otomatis dan harus melalui sumber pengetahuan, percobaan, kegagalan, serta pengujian.
 
 ## 9. Aturan Penulisan dan Pemeriksaan
 
@@ -242,7 +246,7 @@ Urutan berikut diselaraskan dengan roadmap yang sudah disetujui. Perkembangan se
 - Jangan membuat Qian mengetahui nama, sejarah, afiliasi, atau rahasia teknik dari pengamatan saja.
 - Jangan membuat Qian menguasai teknik hanya karena memahami prinsipnya.
 - Tunjukkan latihan, sumber informasi, percobaan, kegagalan, revisi, dan pengujian teknik.
-- Setiap teknik bernama harus memiliki prinsip kerja, fungsi taktis, kebutuhan qi, status kepemilikan, batas, dan cara lawan dapat menghadapinya. Teknik yang bergantung pada Jaringan Simpul lama berstatus arsip; teknik pascadantian baru harus diuji dengan Sirkulasi Tanpa Pusat.
+- Setiap teknik bernama harus memiliki prinsip kerja, fungsi taktis, kebutuhan qi, status kepemilikan, batas, dan cara lawan dapat menghadapinya. Teknik yang bergantung pada Jaringan Simpul lama berstatus arsip; teknik pascadantian baru hanya boleh diuji setelah penghancuran dantian dan setelah Sirkulasi Tanpa Pusat benar-benar dibangun melalui proses.
 - Jangan membuat semua teknik menjadi variasi tebasan pedang. Teknik pertahanan, pergerakan, serangan jarak jauh, senjata lain, dan tangan kosong tetap dapat hadir sesuai pengalaman.
 - Jangan memaksakan kemenangan Qian. Lawan yang lebih kuat, salah baca, medan, cedera, jumlah musuh, dan taktik dapat mengubah hasil.
 - Pertarungan harus sinematik, jelas koreografinya, intens, dan sesuai skala martial arts fantasy.
