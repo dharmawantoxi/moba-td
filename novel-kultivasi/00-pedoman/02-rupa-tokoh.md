@@ -26,11 +26,11 @@ Pada akhir Era 1, Qian masih berstatus budak, tetapi tidak lagi hanya ditempatka
 
 ### Chen Qian dewasa, nanti
 
-Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas luka dan kondisi tubuh akibat konflik besar harus mengikuti keputusan final roadmap. Penghancuran dantian belum diputuskan; jangan menggambarkannya sebagai fakta sebelum alur menetapkannya.
+Rupa remaja itu berkembang menjadi ketampanan seorang pendekar. Bahunya melebar, tubuhnya menjadi kuat dan efisien, dan tatapan waspadanya berubah menjadi penilaian yang tajam. Pedang menjadi senjata sejatinya. Bekas luka dan kondisi tubuh akibat konflik besar harus mengikuti kejadian konkret. Dantian Qian kelak dihancurkan secara permanen jauh setelah ia meninggalkan Lingjian; jangan menggambarkan kondisi pascadantian sebelum peristiwa itu benar-benar terjadi.
 
 ## 2. Xie San / Devan
 
-**Pertemuan pertama dengan Chen Qian berlangsung setelah Qian melarikan diri dari Lingjian.** Pada pertemuan itu ia hanya menghentikan pendarahan dan memberi petunjuk awal; ia tidak memulihkan dantian, tidak mengembalikan qi, dan tidak langsung menjadi guru tetap Qian.
+**Pertemuan pertama dengan Chen Qian berlangsung pada Era 7, Bab 66–67, ketika Qian masih menjadi murid luar Lingjian.** Pertemuan itu tidak mengungkap asal-usul Xie San, tidak menjadikannya guru tetap, dan tidak menyembuhkan atau mengubah kondisi Qian. **Pertemuan kedua berlangsung jauh kemudian, setelah Qian meninggalkan Lingjian dan dantiannya dihancurkan secara permanen.** Kedua pertemuan harus memiliki fungsi dan keadaan yang berbeda.
 
 **Pengemis berpakaian biru compang-camping yang sesekali berdiri terlalu diam untuk manusia biasa — dan saat diam itulah ia paling menakutkan.**
 
